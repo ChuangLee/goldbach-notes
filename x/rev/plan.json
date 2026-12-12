@@ -5,7 +5,8 @@
 1,
 2,
 3,
-4
+4,
+5
 ],
 "state_r1": {
 "nodes": 65,
@@ -92,21 +93,24 @@
 "bv.py: T(th2) alone under BV, first dead th2 by N; table of (eps, th2*)"
 ],
 "out": [
-"x/rev/gen/R5/",
-"depth>=3 subtrees under G4_*, TWO",
-"cuts r5 keyed by tolerance class"
+"x/rev/gen/R5/ (near.py, c5.py, chen.py, table.py, near.jsonl, chen.json, table.json, nodes.jsonl, over.json, price.json)"
 ]
 },
 {
 "round": 6,
-"op": "adversarial worlds",
+"op": "adversarial worlds against the ledger + lower-bound sieve leaf",
 "do": [
-"evolve new fake worlds: selectors c_W maximising the number of open leaves that hold while root_W fails (integer programming on window; seeds: parity twin, hole, tau-mod-4 flips from bus 27)",
-"every new world re-kills the tree; worlds are stored as programs in x/rev/pred/worlds/"
+"merge V2 receipt and [B] jobs 58-61, 67 if present; survival table of the six ledger cuts by N and eps",
+"MLB finite shadow: rho_S(u) with I rows in BV-mean to level th1 in .5,.55,.6,.65 (EH tolerance), u in 3.5..5: where rho crosses 2 kappa J(u) P/M; compare chen.json th1=.585/.60/.505",
+"lower-bound linear sieve weights of level >1/2 for a=N: decompose the beta-sieve lower weights into triply well-factorable pieces (which d-ranges fail); Codex V3 after V2 ends, one question: is 153/256 available for a minorant of 1_{P^-(m)>N^(1/u)}, u in (3.4,4]",
+"evolve fake worlds per ledger cut: maximise the number of ledger leaves held while P=0 (seeds: odd world, Liouville world, Omega=5 world of c3, reservoir world of t5, S-vacating world); store as programs in x/rev/pred/worlds/",
+"parity leaf OL4 as a function of delta: for each u the world with largest L_S/M_S under I+T(th2) (near.py axis rows) -> table delta_max(u,th2); read which rows it violates",
+"kill matrix leaves x worlds for the LED subtree"
 ],
 "out": [
-"worlds list grows 5->k",
-"kill matrix leaves x worlds"
+"x/rev/gen/R6/",
+"x/rev/pred/worlds/ grows",
+"kill matrix LED leaves x worlds"
 ]
 },
 {
@@ -216,5 +220,31 @@
 ],
 "V2": "running at round-4 close",
 "B_jobs": "51 answered (bus 54); 50, 52 open; 58-61 sent"
+},
+"state_r5": {
+"nodes": 176,
+"leaves": 125,
+"open": 72,
+"depth": 8,
+"cuts": 44,
+"cut_sizes": {
+"2": 12,
+"3": 3,
+"5": 1,
+"1": 26,
+"6": 2
+},
+"priced_cuts": 31,
+"blind_cuts": 13,
+"ledger": "P_S=(M_S-L_S)/2-sum W_(2j+1,S); subtree LED: {HLmu},{TSF},{T1P,ODDc},{T1s,W635},{CN3s,T5q},{OL4,MLB}",
+"theorem_cuts": {
+"T.5": "open leaf HLmu/TSF; th2 known: none even at d=1; needed 1/2+ (finite shadow .40-.46)",
+"CNT3,T.3": "open CN3s + T(1/5+) (finite shadow .2-.35); pure form {T_1 at pi/log N, odd layer counts}",
+"OL,WZS": "open OL4 + MLB (lower-bound sieve level .585 for a=N; known 1/2; 153/256 exists for triply well-factorable weights)",
+"RC3,RLd": "both open, ratio form, I3 theorem; RC3 not reachable by switching at kappa=K/2"
+},
+"survival": "local 2^14 -> 2^16 only; job 60 and 67 open for 2^18, 2^20",
+"V2": "running; partial law.json grade d",
+"B_jobs": "50, 52 answered (bus 63, 64), pulse cut bus 65; 58-61, 67 open"
 }
 }

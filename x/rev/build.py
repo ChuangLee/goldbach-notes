@@ -93,9 +93,12 @@ T = [
 ("ABCr","L",["R0"],"ABC: constrains only high-power/small-radical configurations [uses ABC]",None,"notes/07-abc-leverage.md","x","p",0),
 ]
 # --- round 2: generated nodes (upstream gaps.json + arXiv:2306.17769 table via gen/R2/ingest.py; V1 leaves when present)
-EX = [json.loads(l) for f in ("/gen/R2/nodes.jsonl", "/gen/V1/leaves.jsonl", "/gen/R3/nodes.jsonl") + (("/gen/R4/nodes.jsonl",) if rnd >= 4 else ()) if os.path.exists(D + f) for l in open(D + f)]
+EX = [json.loads(l) for f in ("/gen/R2/nodes.jsonl", "/gen/V1/leaves.jsonl", "/gen/R3/nodes.jsonl") + (("/gen/R4/nodes.jsonl",) if rnd >= 4 else ()) + (("/gen/R5/nodes.jsonl",) if rnd >= 5 else ()) if os.path.exists(D + f) for l in open(D + f)]
 ST4 = {"G3_1": "x", "G3_3": "x"} if rnd >= 4 else {}     # r4: LP cuts found at N=16384 that have a prime-free world at N=65536 / 262144 ([B] job 51, gen/R4/relax.jsonl)
 for n in EX: n["st"] = ST4.get(n["id"], n["st"])
+OV5 = json.load(open(D + "/gen/R5/over.json")) if rnd >= 5 and os.path.exists(D + "/gen/R5/over.json") else {}     # r5: corrected statements / sources of earlier nodes (citations checked against the sources)
+for n in EX: n.update({k: v for k, v in OV5.get(n["id"], {}).items()})
+T = [(t[0], t[1], t[2], OV5.get(t[0], {}).get("stmt", t[3]), t[4], OV5.get(t[0], {}).get("src", t[5])) + tuple(t[6:]) for t in T]
 XW = {n["id"]: (n["pred"], n["worlds"]) for n in EX if n.get("pred") and "/" in n["pred"]}     # r3: nodes carrying their own predicate file and world row (V1, R3)
 T += [(n["id"], n["kind"], n["parents"], n["stmt"], None if n["id"] in XW else n.get("pred"), n["src"], n["st"], n["g"], n.get("c", 6)) for n in EX]
 RK = dict(T2M="A", M34="A", SINC="A", RC3="A")                       # anchors re-kinded: bridge proved upstream (T2M, M34, SINC) / case split (RC3, edge grade i)
@@ -126,7 +129,7 @@ for i, n in N.items():
     if pn[i]: n["worlds"] = [int(res[pn[i]][w][1] == 0) for w in WN]
 for i, (pf, ww) in XW.items(): N[i]["pred"] = pf; N[i]["worlds"] = (list(ww) + [None] * NW)[:NW]
 # --- r3 unified price: pi = exclusion power on the prime-free selector polytope (gen/R3/price.json), same unit for every leaf; None = world-blind
-PRF = "/gen/R4/price.json" if rnd >= 4 and os.path.exists(D + "/gen/R4/price.json") else "/gen/R3/price.json"
+PRF = "/gen/R5/price.json" if rnd >= 5 and os.path.exists(D + "/gen/R5/price.json") else "/gen/R4/price.json" if rnd >= 4 and os.path.exists(D + "/gen/R4/price.json") else "/gen/R3/price.json"
 PR = json.load(open(D + PRF)) if rnd >= 3 and os.path.exists(D + PRF) else None
 def price(i):
     n = N[i]
@@ -194,7 +197,7 @@ with open(D + "/cuts.jsonl", "w") as f:
     for c in ([] if PR else C): f.write(json.dumps([rnd, sorted(c), round(sum(cost[x] for x in c), 3), "auto; cost=-log(delta*) on " + ",".join(sorted(set(c) & set(TOL))) if set(c) & set(TOL) else "auto; hand cost"]) + "\n")
 CLSMAP = dict(asym="HSs LLC Bq EHs RATc T2M M34 SINC DM T2c11 T2c12 T2c13 T2c22 T2c23 T2c33 M34a SNc MB41 BM44 HUAd NA46 PANd FIR FIB", prop="Z Dg OCI THETA L0 Wd",
               sign="OL OLd OLa LAY RC3 RC3a RC3b RC3c RC3d RLd MGCr TWd", exact="S14p SOTH", comb="ZHa ZHb",
-              cap="TW0 TW2 TW3 TW4 CN3 CN2 I6 I7 TAUc", minor="G1_03 G1_04 G1_07 G1_08 G1_11")
+              cap="TW0 TW2 TW3 TW4 CN3 CN2 I6 I7 TAUc", ledger="HLmu TSF T1P ODDc T1s W635 CN3s T5q OL4 MLB", minor="G1_03 G1_04 G1_07 G1_08 G1_11")
 cls = {x: k for k, v in CLSMAP.items() for x in v.split()}
 cut_cls = collections.Counter("+".join(sorted({cls.get(x, "?") for x in c})) for c in C)
 scan = json.load(open(D + "/pred/scan-real.json")) if os.path.exists(D + "/pred/scan-real.json") else None

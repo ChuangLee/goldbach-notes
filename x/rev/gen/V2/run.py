@@ -17,10 +17,12 @@ import argparse
 import json
 import math
 from functools import lru_cache
+from itertools import product as digit_words
 
 import numpy as np
 from scipy.fft import irfft, next_fast_len, rfft
 from scipy.optimize import linprog
+from scipy import sparse
 
 
 ROOT = Path(__file__).resolve().parent
@@ -78,28 +80,59 @@ def support(n, p, k, seed, run_length=1, extend=True, cycle=False):
 
 
 def smooth_world(n, p, k, run_length, anchors):
-    """Analytic family. anchors are base-d digits; enumeration gives a seed-free search.
+    """Analytic family with enumerable base-d anchor digits.
     Raw guard width 3k, box average over k consecutive integer translates.
-    The output is f on p; all positive entries form the support.
+    Return f on the supplied prime chunk.
     """
     d = 2*run_length + 2
     middle = (n - k + 1) // 2
     t = np.abs(p - middle)
-    raw_t = np.arange(int(t.max())+k)
-    word, pos = np.divmod(raw_t // (3*k), d)
-    group, step = np.divmod(word, d//2)
     u = np.asarray(anchors)
-    if len(u) < int(group.max())+2 or np.any((u < 0) | (u >= d)):
+    cell, offset = np.divmod(t, 3*k)
+    if len(u) < int(((cell.max()+1)//d)//(d//2))+2 or np.any((u < 0) | (u >= d)):
         raise ValueError("one base-d digit at each superblock boundary")
-    phase = u[group] - np.minimum(2*step, (u[group]-u[group+1]) % d)
-    typ = (pos+phase) % d
-    result = np.zeros(len(p))
-    for side, mask in ((p < middle, typ < run_length),
-                       (p > middle, (typ > run_length) & (typ < d-1))):
-        prefix = np.r_[0, np.cumsum(mask)]
-        ok = side & (2*t > k)
-        result[ok] = (d/run_length) * (prefix[t[ok]+k]-prefix[t[ok]])/k
-    return result
+    def selected(c):
+        word, pos = np.divmod(c, d)
+        group, step = np.divmod(word, d//2)
+        phase = u[group] - np.minimum(2*step, (u[group]-u[group+1]) % d)
+        typ = (pos+phase) % d
+        return (((p < middle) & (typ < run_length)) |
+                ((p > middle) & (typ > run_length) & (typ < d-1)))
+    first = np.minimum(k, 3*k-offset)
+    return (d/run_length/k) * (2*t > k) * (first*selected(cell) + (k-first)*selected(cell+1))
+
+
+def first_smooth(n, k, cap, accept):
+    """Deterministic selector for the analytic family, in lexicographic anchor order.
+
+    accept(values) tests a tape, with values taking chunks of odd primes.
+    No dense length-N grid is needed to evaluate a chunk. For a finite unit test
+    pass lambda values: unit_test(n, p, values(p), H, C_V, C_F).
+    """
+    if not (n >= 6 and n % 2 == 0 and 1 <= k <= n//2 and cap > 2):
+        raise ValueError("even N, 1 <= k <= N/2, cap > 2")
+    r = 1
+    while 2 + 2/r > cap:
+        r = 2*r + 1
+    d = 2*r + 2
+    middle = (n-k+1)//2
+    last_cell = max(middle, n-middle)//(3*k) + 1
+    count = (last_cell//d)//(d//2)+2
+    for anchors in digit_words(range(d), repeat=count):
+        def values(p, u=anchors):
+            return smooth_world(n, np.asarray(p, dtype=np.int64), k, r, u)
+        if accept(values):
+            return r, anchors
+    return None
+
+
+def unit_test(n, p, w, h0, cv, cf):
+    g = linear_units(n)
+    if intervals(p,w,g)[0] > 1 or progressions(n,p,w,g)[0] > 1:
+        return False
+    if variance(prefix_error(n,p,w))[h0-1:].max() > cv:
+        return False
+    return fourier(n,p,w)[1] <= cf
 
 
 def balanced_weights(chosen, cap):
@@ -137,6 +170,86 @@ def progressions(n, p, w, unit, qmax=None):
             peak = abs(float(dev[a]))
             arg = (q, a, 1 if dev[a] >= 0 else -1)
     return peak / unit, arg
+
+
+def progression_intervals(n, p, w, goal=None):
+    """Strong linear check on every residue restricted to every contained interval."""
+    delta = w-1
+    largest = float(np.max(np.abs(delta)))
+    peak = 0.
+    arg = (1,0,0,n,1)
+    violations = []
+    unit = linear_units(n)
+    for q in range(1,math.floor(math.sqrt(n)*math.log(n))+1):
+        cutoff = peak if goal is None else min(peak,goal*unit)
+        if largest*((n-1)//q+1) <= cutoff:
+            break
+        residues = p % q
+        if largest*np.bincount(residues).max() <= cutoff:
+            continue
+        order = np.argsort(residues,kind="stable")
+        cuts = np.r_[0,np.flatnonzero(np.diff(residues[order]))+1]
+        prefix = np.r_[0.,np.cumsum(delta[order])]
+        lo = np.minimum(prefix[cuts],np.minimum.reduceat(prefix[1:],cuts))
+        hi = np.maximum(prefix[cuts],np.maximum.reduceat(prefix[1:],cuts))
+        spans = hi-lo
+        top = int(np.argmax(spans))
+        keep = {top} if spans[top] > peak else set()
+        if goal is not None:
+            keep.update(np.flatnonzero(spans > goal*unit+1e-8).tolist())
+        for c in sorted(keep):
+            begin = cuts[c]
+            end = cuts[c+1] if c+1 < len(cuts) else len(p)
+            part = prefix[begin:end+1]
+            i, j = int(part.argmin()), int(part.argmax())
+            l, r = sorted((i,j))
+            row = (q,int(residues[order[begin]]),int(p[order[begin+l]]),
+                   int(p[order[begin+r-1]]),1 if j >= i else -1)
+            if spans[c] > peak:
+                peak, arg = float(spans[c]), row
+            if goal is not None and spans[c] > goal*unit+1e-8:
+                violations.append(row)
+    return peak/unit, arg, violations
+
+
+def sliced_fit(n,p,chosen,cap,h0,goal=.992):
+    """L1 projection onto separated progression intervals and variance tangents."""
+    w = balanced_weights(chosen,cap)
+    start = w[chosen]
+    ns = len(start)
+    ident = sparse.eye(ns,format="csr")
+    box = sparse.vstack([sparse.hstack([ident,-ident]),sparse.hstack([-ident,-ident])])
+    rows, rhs, seen = [], [], set()
+    unit = linear_units(n)
+    for _ in range(35):
+        linear, _, cuts = progression_intervals(n,p,w,goal)
+        r = prefix_error(n,p,w)
+        v = variance(r)
+        h = int(np.argmax(v[h0-1:]))+h0
+        if max(linear,v[h-1]) <= goal+1e-7:
+            return w
+        for cut in cuts:
+            if cut in seen:
+                continue
+            q,a,left,right,sign = cut
+            mask = (p%q == a) & (left <= p) & (p <= right)
+            rows.append(sign*mask[chosen])
+            rhs.append(unit*goal+sign*int(mask.sum()))
+            seen.add(cut)
+        value, grad = variance_tangent(n,p,r,h)
+        rows.append(grad[chosen])
+        rhs.append(goal-value+float(grad@w))
+        constraints = sparse.hstack([sparse.csr_matrix(np.asarray(rows)),
+                                     sparse.csr_matrix((len(rows),ns))])
+        result = linprog(np.r_[np.zeros(ns),np.ones(ns)],
+                         A_ub=sparse.vstack([box,constraints],format="csr"),
+                         b_ub=np.r_[start,-start,rhs],
+                         bounds=[(0,cap)]*ns+[(0,None)]*ns, method="highs")
+        if not result.success:
+            break
+        w = np.zeros(len(p))
+        w[chosen] = np.clip(result.x[:ns],0,cap)
+    return None
 
 
 def prefix_error(n, p, w):
@@ -187,7 +300,7 @@ def arith(q):
     return mu / phi
 
 
-def fourier(n, p, w, floor=.18, oversample=32):
+def fourier(n, p, w, oversample=32, minimum_floor=.01):
     """Continuum enclosure, including all reduced a/q and all real beta.
 
     Both classical main terms are checked: integral from 0 to N and sum 1..N.
@@ -203,43 +316,81 @@ def fourier(n, p, w, floor=.18, oversample=32):
     spec = rfft(tape).conj()
     spec *= np.exp((-1j * np.pi / oversample) * (np.arange(len(spec)) % (2 * oversample)))
     unit = math.sqrt(n) * math.log(n) ** 2
-    qmax = max(1, math.ceil(((mass+n) / (floor * unit)) ** 2))
-    low, high = 0., floor
+    low, high = 0., 0.
     witness = None
-    for q in range(1, qmax + 1):
-        coeff = arith(q)
-        total = mass + n * abs(coeff)
-        reach = (total / (max(low, floor) * unit)) ** 2 / q - 1
-        if reach < 0:
-            continue
-        # Conjugation covers negative centers. |beta| outside reach/N is trivial.
-        centers = [a for a in range(q // 2 + 1) if math.gcd(a, q) == 1]
+    bin_size = 64
+    indices = np.arange(0, len(spec), bin_size)
+    interpolation = math.pi**2/(8*oversample**2)
+    envelope = np.maximum.reduceat(np.abs(spec), indices) + mass*interpolation + 1e-8
+    # Each bin owns its right-hand grid cell as well.
+    envelope[:-1] = np.maximum(envelope[:-1], np.abs(spec[indices[1:]]) + mass*interpolation + 1e-8)
+
+    def scan(q, centers, reach, coeff, total):
         for a in centers:
+            if math.gcd(a, q) != 1:
+                continue
             center = a / q
             start = math.floor(size * center - oversample * reach)
-            stop = math.ceil(size * center + oversample * reach) + 1
-            grid = np.arange(start, max(start + 2, stop), dtype=np.int64)
-            pos = grid % size
-            half = np.minimum(pos, size-pos)
-            val = np.where(pos <= size//2, spec[half], spec[half].conj())
-            beta = (grid - center * size) / size
-            arc = n * np.sinc(n * beta)
-            phase = np.exp(-1j * np.pi * ((n*a) % (2*q)) / q)
-            # The discrete formula uses its continuous extension at integer beta.
-            b0 = beta - np.rint(beta)
-            arc_d = n * np.sinc(n*b0) / np.sinc(b0) * np.exp(1j*np.pi*b0)
-            for kind, main in (("integral", arc), ("sum", arc_d)):
-                error = np.abs(val - coeff * phase * main)
-                scaled = error / (unit * np.sqrt(q * (1 + n * np.abs(beta))))
-                i = int(scaled.argmax())
-                if scaled[i] > low:
-                    low = float(scaled[i])
-                    witness = (a, q, float(beta[i]), kind)
-                near = np.minimum(np.abs(beta[:-1]), np.abs(beta[1:]))
-                near[beta[:-1] * beta[1:] <= 0] = 0
-                upper = (np.maximum(error[:-1], error[1:]) +
-                         math.pi ** 2 * total / (8 * oversample ** 2))
-                high = max(high, float(np.max(upper / (unit * np.sqrt(q * (1 + n*near))))))
+            end = max(start+1, math.ceil(size * center + oversample * reach))
+            for left in range(start, end, 32768):
+                scan_chunk(q, a, center, left, min(left+32768, end), coeff, total)
+
+    def scan_chunk(q, a, center, left, right, coeff, total):
+        nonlocal low, high, witness
+        grid = np.arange(left, right+1, dtype=np.int64)
+        pos = grid % size
+        half = np.minimum(pos, size-pos)
+        val = np.where(pos <= size//2, spec[half], spec[half].conj())
+        beta = (grid - center * size) / size
+        arc = n * np.sinc(n * beta)
+        phase = np.exp(-1j * np.pi * ((n*a) % (2*q)) / q)
+        b0 = beta - np.rint(beta)
+        arc_d = n * np.sinc(n*b0) / np.sinc(b0) * np.exp(1j*np.pi*b0)
+        near = np.minimum(np.abs(beta[:-1]), np.abs(beta[1:]))
+        near[beta[:-1] * beta[1:] <= 0] = 0
+        for kind, main in (("integral", arc), ("sum", arc_d)):
+            error = np.abs(val - coeff * phase * main)
+            scaled = error / (unit * np.sqrt(q * (1 + n * np.abs(beta))))
+            i = int(scaled.argmax())
+            if scaled[i] > low:
+                low = float(scaled[i])
+                witness = (a, q, float(beta[i]), kind)
+            upper = np.maximum(error[:-1], error[1:]) + interpolation * total
+            high = max(high, float(np.max(upper / (unit * np.sqrt(q * (1+n*near))))))
+    # Cheap lower bound. Then exclude the whole complement at this measured level.
+    for q in range(1, 13):
+        c = arith(q)
+        scan(q, range(q//2+1), 8., c, mass+n*abs(c))
+    floor = max(minimum_floor, low)
+    high = max(floor, high)
+    # phi(q) >= sqrt(q/2) gives the triangle bound above qmax at every beta.
+    denom = floor*unit
+    root = (mass + math.sqrt(mass*mass + 4*denom*math.sqrt(2)*n))/(2*denom)
+    qmax = math.ceil(root*root)+1
+    for level in range(qmax.bit_length()):
+        first = 2**level
+        limit = min(2*first-1, qmax)
+        cutoff = max(floor, low) * unit * math.sqrt(first) - n*min(1., math.sqrt(2/first))
+        if cutoff > mass+1e-8:
+            break
+        flags = np.r_[False, envelope >= cutoff-1e-8, False].astype(np.int8)
+        runs = np.flatnonzero(np.diff(flags)).reshape(-1, 2)
+        for q in range(first, limit+1):
+            coeff = arith(q)
+            total = mass+n*abs(coeff)
+            reach = (total/(max(floor, low)*unit))**2/q-1
+            if reach < 0:
+                continue
+            if len(runs) > 16 or cutoff <= 0:
+                centers = range(q//2+1)
+            else:
+                possible = set()
+                for b, e in runs:
+                    lo = max(0, math.ceil(q*(b*bin_size/size-reach/n)-1e-10))
+                    hi = min(q//2, math.floor(q*(e*bin_size/size+reach/n)+1e-10))
+                    possible.update(range(lo, hi+1))
+                centers = sorted(possible)
+            scan(q, centers, reach, coeff, total)
     return low, high + 1e-8, witness
 
 
@@ -288,7 +439,7 @@ def cut_weights(n, p, chosen, w, cap, h0, goal=.965):
         if not result.success:
             raise RuntimeError(result.message)
         w = np.zeros(len(p))
-        w[ix] = result.x[:-1]
+        w[ix] = np.clip(result.x[:-1], 0., cap)
     return best[1]
 
 
@@ -305,7 +456,7 @@ def hmin(v):
 
 
 def lower_bound(n, k, h0):
-    """One forced empty window in each reflected pair; includes long-scale lifts."""
+    """Use one forced empty window per reflected pair, allowing long-scale differences."""
     best = 0.
     for s in range(1, min(k, (n+1)//2)+1):
         if s >= h0:
@@ -343,6 +494,13 @@ def pick(n, p, k, cap, targets):
                 best = (score, seed, cycle, w)
             if score <= .985:
                 break
+        if cap == 3 and progression_intervals(n,p,best[3])[0] > 1:
+            for _, seed, cycle in choices:
+                S = support(n,p,k,seed,cycle=cycle)
+                w = sliced_fit(n,p,S,cap,h)
+                if w is not None:
+                    best = (0.,seed,cycle,w)
+                    break
         fits.append((h, *best[1:]))
     return fits
 
@@ -350,19 +508,24 @@ def pick(n, p, k, cap, targets):
 def grid(n):
     ell = math.log(n)
     ks = sorted({math.floor(ell**a) for a in (1.25, 1.5, 1.75, 2.)} |
-                {round(v*ell**2) for v in (.64, .82, 1.3, 1.7, 2.4)})
+                {round(v*ell**2) for v in (.47, .64, .82, 1.3, 1.7, 2.4)})
     for k in ks:
         yield k, 4., ([1] if k < .82*ell**2 else [1, math.ceil(8*ell**2)])
     yield math.floor(ell**1.5), 3., [1]
 
 
-def metrics(n, p, w):
+def metrics(n, p, w, minimum_floor=.01):
     unit = linear_units(n)
     iv, ia = intervals(p, w, unit)
     ap, aa = progressions(n, p, w, unit)
-    fv, fu, fa = fourier(n, p, w)
+    fv, fu, fa = fourier(n, p, w, minimum_floor=minimum_floor)
+    sliced, sa, _ = progression_intervals(n,p,w)
+    count_main = np.sum(1 / np.log(np.arange(2, n+1, dtype=float)))
+    # integral_2^N dt/log(t) <= sum_{m=2}^N 1/log(m) by monotonicity.
+    count_cap = max(np.abs(w-1).sum(), w.sum()+count_main) / (math.sqrt(n)*math.log(n)**2)
     return ((float(ap), float(iv), fv, fu),
-            {"AP": list(aa), "I_indices": list(ia), "F": list(fa)},
+            {"AP": list(aa), "I_indices": list(ia), "F": list(fa), "count_F_ub":float(count_cap),
+             "sliced":float(sliced), "sliced_arg":list(sa)},
             variance(prefix_error(n, p, w)))
 
 
@@ -370,22 +533,148 @@ def surface_rows(n, k, cap, hfit, filename, data, arg, v):
     ap, iv, f_lo, f_hi = data
     D = {"N0": n, "k": k, "B": cap, "fit_H0": hfit, "grade": "n",
          "world": str(filename)}
-    for fam, low, high in (("AP", 0., ap), ("I", 0., iv), ("F", 0., f_hi)):
+    ilow = linear_floor(n,k,cap)
+    for fam, low, high in (("AP", 0., ap), ("I", ilow, iv), ("F", 0., f_hi)):
         attr = ({"witness_residual": [f_lo, f_hi], "arg": arg["F"]} if fam == "F"
                 else {"witness_residual": high, "arg": arg["AP" if fam == "AP" else "I_indices"]})
-        yield dict(D, family=fam, tau_star=[low, high], **attr)
+        row = dict(D, family=fam, tau_star=[low, high], **attr)
+        if low > 1:
+            row.update(dead=True, certificate=linear_exclusion(n,primes(n),k,cap))
+        yield row
+    yield dict(D, family="F_count", tau_star=[0.,arg["count_F_ub"]],
+               witness_residual=arg["count_F_ub"], bound="mass_triangle")
+    yield dict(D, family="APxI", tau_star=[ilow,arg["sliced"]],
+               witness_residual=arg["sliced"], arg=arg["sliced_arg"])
     nh = hmin(v)
     for h in sorted({1, hfit, min(n, nh), *(min(n, h) for h in (128, 512, 2048, n//2, n))}):
         ih = int(np.argmax(v[h-1:]))+h
         val = float(v[ih-1])
         floor = lower_bound(n, k, h)
-        for fam, upper in (("V", val), ("AP+I+V+F", max(val, ap, iv, f_hi))):
-            yield dict(D, family=fam, H0=h, tau_star=[floor, upper],
+        for fam, low, upper in (("V", floor, val),
+                                ("AP+I+V+F", max(ilow,floor), max(val,ap,iv,f_hi,arg["count_F_ub"]))):
+            row = dict(D, family=fam, H0=h, tau_star=[low, upper],
                        witness_residual=upper, max_variance_h=ih, variance_Hmin=nh)
+            if low > 1:
+                row.update(dead=True, certificate=(variance_exclusion(n,k,h) if floor > 1
+                                                    else linear_exclusion(n,primes(n),k,cap)))
+            yield row
 
 
 def encode(row):
     return json.dumps(row, ensure_ascii=False, allow_nan=False, separators=(",", ":"))
+
+
+def linear_exclusion(n, p, k, cap, tau=1.):
+    """Positive p empties its whole reflected interval. An interval sums cap on survivors."""
+    unit = tau*linear_units(n)
+    lo = np.searchsorted(p, n-2*k+2-p)
+    hi = np.searchsorted(p, n-p, side="right")
+    surv = (hi-lo <= unit) & ~((n-2*k+2 <= 2*p) & (2*p <= n))
+    prefix = np.r_[0., np.cumsum(1.-cap*surv)]
+    gaps = prefix-np.minimum.accumulate(prefix)
+    end = int(np.argmax(gaps))
+    if gaps[end] <= unit:
+        return None
+    begin = int(prefix[:end+1].argmin())
+    return {"rule":"I_reflection_cap", "p_first":int(p[begin]), "p_last":int(p[end-1]),
+            "true":end-begin, "survivors":int(surv[begin:end].sum()), "cap":cap,
+            "deficit":float(gaps[end]), "tolerance_count":unit, "interval_multiplier":1}
+
+
+@lru_cache(maxsize=None)
+def linear_floor(n, k, cap):
+    p = primes(n)
+    lo, hi = 0., len(p)/linear_units(n) + 1
+    for _ in range(34):
+        mid = (lo+hi)/2
+        if linear_exclusion(n,p,k,cap,mid):
+            lo = mid
+        else:
+            hi = mid
+    return lo
+
+
+def variance_exclusion(n, k, h0):
+    # Locate a single row of the lifted empty-interval lower bound with value > 1.
+    if lower_bound(n, k, h0) <= 1:
+        return None
+    left, right = 0, k
+    while right-left > 1:
+        s = (left+right)//2
+        if lower_bound(n, s, h0) > 1:
+            right = s
+        else:
+            left = s
+    return {"rule":"V_empty_pairs", "s":right, "ratio":lower_bound(n,right,h0),
+            "h_used":([right] if right >= h0 else [h0,h0+right])}
+
+
+def prices(rows):
+    profiles = []
+    for n in SIZES:
+        p = primes(n)
+        cap = 4.
+        l, r = 0, n//2
+        while r-l > 1:
+            k = (l+r)//2
+            if linear_exclusion(n,p,k,cap):
+                r = k
+            else:
+                l = k
+        linear_dead = r
+        byfile = {}
+        for row in rows:
+            if row["N0"] == n and row["B"] <= cap:
+                byfile.setdefault(row["world"], {})[row["family"]] = row
+        cases = []
+        for h in sorted({1,128,512,2048,n//2,n}):
+            floor, ceiling, sources = {}, {}, {}
+            for keys, label in ((("AP","I","F","F_count"),"linear_F"), ((),"V"),
+                                (("AP","I","F","F_count"),"all"),
+                                (("APxI","F","F_count"),"all_sliced")):
+                eligible = [name for name, pack in byfile.items()
+                            if all(pack[key]["tau_star"][1] <= 1 for key in keys)
+                            and (label == "linear_F" or pack["V"]["variance_Hmin"] <= h)]
+                target = max(eligible, key=lambda a:byfile[a]["I"]["k"], default=None)
+                floor[label] = byfile[target]["I"]["k"] if target else 0
+                sources[label] = target
+            l, r = 0, n//2+1
+            while r-l > 1:
+                k = (l+r)//2
+                if lower_bound(n,k,h) > 1:
+                    r = k
+                else:
+                    l = k
+            vdead = r if r <= n//2 else None
+            ceiling.update(linear_F=linear_dead-1, V=(vdead-1 if vdead else n//2),
+                           all=min(linear_dead, vdead or n//2+1)-1)
+            ceiling["all_sliced"] = ceiling["all"]
+            cases.append({"H0":h, "lower":floor, "upper":ceiling, "worlds":sources,
+                          "variance_first_excluded":vdead, "variance_certificate":
+                              variance_exclusion(n,vdead,h) if vdead else None})
+        real_data, _, real_v = metrics(n,p,np.ones(len(p)),minimum_floor=.08)
+        profiles.append({"grade":"n", "N0":n, "B":cap,
+                         "real_units":{"AP":0., "I":0., "V":float(real_v.max()),
+                                       "F":[real_data[2],real_data[3]]},
+                         "linear_first_excluded":linear_dead,
+                         "linear_certificate":linear_exclusion(n,p,linear_dead,cap), "cases":cases})
+    return profiles
+
+
+def save_surface(rows):
+    product("surface.jsonl").write_text("".join(encode(row)+"\n" for row in rows))
+    product("price.json").write_text(json.dumps(prices(rows), indent=2, allow_nan=False)+"\n")
+
+
+def save_world(n,p,k,cap,hfit,seed,cycle,w):
+    positive = w > 0
+    assert edge_count(n,p[positive],k) == 0 and w.min() >= 0 and w.max() <= cap
+    filename = product("worlds", f"n{n}-k{k}-b{cap:g}-h{hfit}.npz")
+    data,arg,v = metrics(n,p,w)
+    np.savez_compressed(filename,N0=n,k=k,B=cap,fit_H0=hfit,seed=seed,cycle=cycle,
+                        p=p[positive],f=w[positive],J_units=v)
+    print(n,k,cap,hfit,*(round(x,3) for x in data),round(float(v.max()),3),hmin(v),flush=True)
+    return list(surface_rows(n,k,cap,hfit,filename,data,arg,v))
 
 
 def build():
@@ -394,26 +683,69 @@ def build():
         p = primes(n)
         for k, cap, targets in grid(n):
             for hfit, seed, cycle, w in pick(n, p, k, cap, targets):
-                positive = w > 0
-                assert edge_count(n, p[positive], k) == 0 and w.min() >= 0 and w.max() <= cap
-                filename = product("worlds", f"n{n}-k{k}-b{cap:g}-h{hfit}.npz")
-                data, arg, v = metrics(n, p, w)
-                np.savez_compressed(filename, N0=n, k=k, B=cap, fit_H0=hfit, seed=seed,
-                                    cycle=cycle, p=p[positive], f=w[positive], J_units=v)
-                rows.extend(surface_rows(n, k, cap, hfit, filename, data, arg, v))
-                print(n, k, cap, hfit, *(round(x, 3) for x in data),
-                      round(float(v.max()), 3), hmin(v), flush=True)
-    dest = product("surface.jsonl")
-    dest.write_text("".join(encode(row)+"\n" for row in rows))
+                rows.extend(save_world(n,p,k,cap,hfit,seed,cycle,w))
+    save_surface(rows)
 
 
-def verify():
+def verify_templates():
+    for n in (1024, 1026):
+        odd = np.arange(1,n,2)
+        for k in (1,2,7,16):
+            for r in (1,3):
+                d = 2*r+2
+                groups = np.arange(n//(3*k*d*(d//2))+4)
+                anchors = (groups**2 + 3*groups) % d
+                total = np.zeros(len(odd))
+                for shift in range(d):
+                    f = smooth_world(n,odd,k,r,(anchors+shift)%d)
+                    assert f.min() >= 0 and f.max() <= d/r+1e-12
+                    assert edge_count(n,odd[f>0],k) == 0
+                    total += f
+                keep = 2*np.abs(odd-(n-k+1)//2) > k
+                assert np.allclose(total,d*keep,atol=2e-12)
+
+
+def same_numbers(a, b):
+    if isinstance(a, dict):
+        return a.keys() == b.keys() and all(same_numbers(a[k],b[k]) for k in a)
+    if isinstance(a, list):
+        return len(a) == len(b) and all(same_numbers(x,y) for x,y in zip(a,b))
+    if isinstance(a, float):
+        return math.isclose(a,b,abs_tol=2e-9,rel_tol=2e-9)
+    return a == b
+
+
+def stored_arg_value(row, n, p, w):
+    if row["family"] == "APxI":
+        q,a,l,r,sign = row["arg"]
+        mask = (p%q == a) & (l <= p) & (p <= r)
+        return sign*np.sum((w-1)[mask])/linear_units(n)
+    if row["family"] == "AP":
+        q, a, sign = row["arg"]
+        assert 1 <= q <= math.sqrt(n)*math.log(n) and 0 <= a < q
+        return sign*np.sum((w-1)[p % q == a])/linear_units(n)
+    if row["family"] == "I":
+        i, j, sign = row["arg"]
+        assert 0 <= i <= j <= len(p)
+        return sign*np.sum(w[i:j]-1)/linear_units(n)
+    a, q, beta, kind = row["arg"]
+    assert math.gcd(a,q) == 1 and q >= 1 and kind in ("integral","sum")
+    main = (n*np.sinc(n*beta)*np.exp(1j*np.pi*n*beta) if kind == "integral"
+            else np.exp(2j*np.pi*beta*np.arange(1,n+1)).sum())
+    actual = abs(np.dot(w*np.log(p.astype(float)),np.exp(2j*np.pi*(a/q+beta)*p.astype(float)))
+                 - arith(q)*main)
+    return actual / (math.sqrt(q*n*(1+abs(beta)*n))*math.log(n)**2)
+
+
+def verify(measure=False):
+    verify_templates()
     rows = [json.loads(s) for s in product("surface.jsonl").read_text().splitlines()]
     groups = {}
     for row in rows:
         groups.setdefault(row["world"], []).append(row)
     expected = {(n, k, cap, hfit) for n in SIZES for k, cap, hs in grid(n) for hfit in hs}
     found = set()
+    measured = []
     for name, old in groups.items():
         file = product("worlds", Path(name).name)
         if str(file) != name:
@@ -430,34 +762,43 @@ def verify():
             data, arg, v = metrics(n, p, w)
             assert np.allclose(v, z["J_units"], rtol=2e-10, atol=2e-10)
             r = prefix_error(n, p, w)
-            for h in {1, k, n//2, n, int(v.argmax())+1, int(v[hfit-1:].argmax())+hfit}:
+            critical = {1, k, n//2, n, int(v.argmax())+1, int(v[hfit-1:].argmax())+hfit,
+                        max(1,min(n,hmin(v)-1)), min(n,hmin(v))}
+            critical.update(np.flatnonzero(np.abs(v-1)<1e-8)+1)
+            for h in critical:
                 direct = np.sum((r[h:]-r[:-h])**2)/(h*n*math.log(n)**2)
                 assert abs(direct-v[h-1]) < 2e-8
-            a, q, beta, kind = arg["F"]
-            alpha = a/q + beta
-            main = (n*np.sinc(n*beta)*np.exp(1j*np.pi*n*beta) if kind == "integral"
-                    else np.exp(2j*np.pi*beta*np.arange(1, n+1)).sum())
-            actual = abs(np.dot(w*np.log(p.astype(float)), np.exp(2j*np.pi*alpha*p.astype(float)))
-                         - arith(q)*main)
-            unit = math.sqrt(q*n*(1+abs(beta)*n))*math.log(n)**2
-            assert abs(actual/unit - data[2]) < 3e-8
+            actual = stored_arg_value({"family":"F","arg":arg["F"]},n,p,w)
+            assert abs(actual-data[2]) < 3e-8
         new = list(surface_rows(n, k, cap, hfit, file, data, arg, v))
+        found.add((n, k, cap, hfit))
+        measured.extend(new)
+        if measure:
+            continue
         assert len(new) == len(old)
         for x, y in zip(new, old):
             assert x.keys() == y.keys()
             for key in x:
-                if key in ("tau_star", "witness_residual"):
-                    assert np.allclose(x[key], y[key], rtol=2e-9, atol=2e-9)
+                if key == "arg":
+                    val = stored_arg_value(y,n,p,w)
+                    expected_val = y["witness_residual"][0] if y["family"] == "F" else y["witness_residual"]
+                    assert abs(val-expected_val) < 3e-8
                 else:
-                    assert x[key] == y[key]
+                    assert same_numbers(y[key],x[key])
             assert x["tau_star"][0] <= x["tau_star"][1] + 1e-8
-        found.add((n, k, cap, hfit))
     assert found == expected
-    print(encode({"grade":"n", "worlds":len(groups), "rows":len(rows), "edges":0}))
+    if measure:
+        save_surface(measured)
+    else:
+        assert same_numbers(json.loads(product("price.json").read_text()),prices(measured))
+    print(encode({"grade":"n", "worlds":len(groups), "rows":len(measured), "edges":0}))
 
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("command", nargs="?", choices=("build", "verify"), default="build")
+    parser.add_argument("command", nargs="?", choices=("build", "verify", "measure"), default="build")
     opts = parser.parse_args()
-    (verify if opts.command == "verify" else build)()
+    if opts.command == "build":
+        build()
+    else:
+        verify(measure=opts.command == "measure")

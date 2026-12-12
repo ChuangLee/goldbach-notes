@@ -1,5 +1,5 @@
 {
-"round": 4,
+"round": 5,
 "depth": 8,
 "multi_parent": {
 "GRH": [
@@ -62,26 +62,25 @@
 "LWW": [
 "TW0",
 "MGCr"
+],
+"TAX": [
+"HLmu",
+"TSF",
+"T1P"
+],
+"MLBn": [
+"MLB",
+"EH7"
 ]
 },
 "cut_sizes": {
-"2": 8,
+"2": 12,
 "3": 3,
 "5": 1,
-"1": 24,
+"1": 26,
 "6": 2
 },
 "cut_kills": [
-[
-[
-"TY1"
-],
-[
-"liouville",
-"random",
-"hole"
-]
-],
 [
 [
 "GCH",
@@ -98,6 +97,16 @@
 "rough100",
 "rough300"
 ]
+],
+[
+[
+"TY1"
+],
+[
+"liouville",
+"random",
+"hole"
+]
 ]
 ],
 "cheapest": [
@@ -105,6 +114,30 @@
 [
 "FIB",
 "FIR"
+],
+[
+false,
+0.0,
+0.0,
+0
+]
+],
+[
+[
+"ODDc",
+"T1P"
+],
+[
+false,
+0.0,
+0.0,
+0
+]
+],
+[
+[
+"T1s",
+"W635"
 ],
 [
 false,
@@ -156,6 +189,18 @@ false,
 ],
 [
 [
+"CN3s",
+"T5q"
+],
+[
+false,
+0.6097,
+0.61,
+0
+]
+],
+[
+[
 "CN3",
 "TW3"
 ],
@@ -165,45 +210,10 @@ false,
 0.832,
 0
 ]
-],
-[
-[
-"I3w",
-"I7",
-"TW3"
-],
-[
-false,
-0.832,
-0.832,
-0
-]
-],
-[
-[
-"OLa"
-],
-[
-false,
-0.9319,
-0.932,
-0
-]
-],
-[
-[
-"OLd"
-],
-[
-false,
-0.9319,
-0.932,
-0
-]
 ]
 ],
 "price": {
-"unit": "pi(X)=1-B*(I(1/2))/B*(I(1/2)+X), B*=min cap of a prime-free selector world, data tolerance sqrt(sum f^2) (tau=1); pi=1: X alone leaves no prime-free world; shift_log2=log2(B*(th2,+X)/B*(th2)), None=+inf | r4: tol = tolerance class of the leaf's rows, piG = price with Type-I rows at G1; two-sided unit for tape statements: (cap B2*, window k)",
+"unit": "pi(X)=1-B*(I(1/2))/B*(I(1/2)+X), B*=min cap of a prime-free selector world, data tolerance sqrt(sum f^2) (tau=1); pi=1: X alone leaves no prime-free world; shift_log2=log2(B*(th2,+X)/B*(th2)), None=+inf | r4: tol = tolerance class of the leaf's rows, piG = price with Type-I rows at G1; two-sided unit for tape statements: (cap B2*, window k) | r5: ledger leaves priced by their R3/R4 family",
 "classes": {
 "blind": 12,
 "blind2:tape-linear AP data of any level; stripe worlds of cap 2/(1-4k/L) pass it for L<N/log^2: the edge to root uses f in {0,1}": 2,
@@ -229,9 +239,16 @@ false,
 "r4:hard:WZS": 1,
 "r4:fam:I.7": 1,
 "r4:fam:CNT2": 1,
-"r4:fam:CNT3": 1
+"r4:fam:CNT3": 1,
+"r5:fam:T.5": 2,
+"r5:fam:T.0": 2,
+"r5:odd layers": 2,
+"r5:fam:CNT3": 1,
+"r5:fam:T.2": 1,
+"r5:hard:OL": 1,
+"r5:I beyond 1/2 (lower-bound sieve weights)": 1
 },
-"priced_cuts": 25,
+"priced_cuts": 31,
 "blind_cuts": 13
 },
 "tol": {
@@ -246,15 +263,15 @@ false,
 "RC3c": 0.15533999999999998,
 "RC3d": 0.15533999999999998
 },
-"nodes": 155,
-"leaves": 110,
+"nodes": 176,
+"leaves": 125,
 "leaf_st": {
 "k": 20,
-"o": 62,
+"o": 72,
 "x": 7,
 "e": 6,
-"c": 2,
-"n": 13
+"c": 3,
+"n": 17
 },
 "kills": [
 [
@@ -285,7 +302,7 @@ false,
 ]
 ]
 ],
-"cuts": 38,
+"cuts": 44,
 "leaf_freq": [
 [
 "I7",
@@ -300,15 +317,15 @@ false,
 2
 ],
 [
-"RC3b",
-2
-],
-[
 "RC3c",
 2
 ],
 [
 "RC3d",
+2
+],
+[
+"RC3b",
 2
 ],
 [
@@ -324,7 +341,27 @@ false,
 1
 ],
 [
+"ODDc",
+1
+],
+[
+"T1P",
+1
+],
+[
+"W635",
+1
+],
+[
+"T1s",
+1
+],
+[
 "CN2",
+1
+],
+[
+"CN2r",
 1
 ],
 [
@@ -336,15 +373,27 @@ false,
 1
 ],
 [
-"CN2r",
-1
-],
-[
 "RLd",
 1
 ],
 [
+"CN3s",
+1
+],
+[
+"T5q",
+1
+],
+[
 "I3w",
+1
+],
+[
+"MLB",
+1
+],
+[
+"OL4",
 1
 ],
 [
@@ -376,15 +425,19 @@ false,
 1
 ],
 [
-"G1_07",
-1
-],
-[
 "G1_08",
 1
 ],
 [
+"G1_07",
+1
+],
+[
 "G1_11",
+1
+],
+[
+"HLmu",
 1
 ],
 [
@@ -408,11 +461,11 @@ false,
 1
 ],
 [
-"TWd",
+"MGCr",
 1
 ],
 [
-"MGCr",
+"TWd",
 1
 ],
 [
@@ -428,6 +481,10 @@ false,
 1
 ],
 [
+"TSF",
+1
+],
+[
 "G1_03",
 1
 ],
@@ -436,11 +493,19 @@ false,
 1
 ],
 [
-"T2c22",
+"T2c13",
+1
+],
+[
+"T2c12",
 1
 ],
 [
 "T2c23",
+1
+],
+[
+"T2c22",
 1
 ],
 [
@@ -449,14 +514,6 @@ false,
 ],
 [
 "T2c11",
-1
-],
-[
-"T2c13",
-1
-],
-[
-"T2c12",
 1
 ],
 [
@@ -504,19 +561,19 @@ false,
 1
 ],
 [
-"S14p",
-1
-],
-[
 "SOTH",
 1
 ],
 [
-"ZHa",
+"S14p",
 1
 ],
 [
 "ZHb",
+1
+],
+[
+"ZHa",
 1
 ]
 ],
@@ -527,6 +584,7 @@ false,
 "CN2r",
 "CN3",
 "CN3r",
+"CN3s",
 "Dg",
 "EH7",
 "FIB",
@@ -536,6 +594,7 @@ false,
 "G1_07",
 "G1_08",
 "G1_11",
+"HLmu",
 "HSs",
 "HUAd",
 "I3w",
@@ -543,23 +602,31 @@ false,
 "K1",
 "LLC",
 "MB41",
+"MLB",
 "NA46",
 "OCI",
+"ODDc",
+"OL4",
 "OLw",
 "PANd",
 "RATc",
 "S14p",
 "SNc",
 "SOTH",
+"T1P",
+"T1s",
 "T2c11",
 "T2c12",
 "T2c13",
 "T2c22",
 "T2c23",
 "T2c33",
+"T5q",
 "THETA",
+"TSF",
 "TW3",
 "TW4",
+"W635",
 "WZSw",
 "Wd",
 "Z",
@@ -588,11 +655,11 @@ false,
 "layer": [
 "LAY"
 ],
-"tw": [
-"TWd"
-],
 "t1": [
 "MGCr"
+],
+"tw": [
+"TWd"
 ],
 "tw55": [
 "Bq",
@@ -618,6 +685,7 @@ false,
 ],
 "cut_classes": {
 "asym": 15,
+"ledger": 6,
 "cap": 3,
 "?": 3,
 "sign": 5,

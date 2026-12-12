@@ -1,0 +1,23 @@
+{
+"EH7n": {
+"stmt": "near: Goldbach class a=N: level 153/256 uniformly in |a|<x^(1+eps), triply well-factorable weights (Lichtman 2309.08522 Thm 1.7); 66/107 holds for |a|<x^eps only; 3/5 triply well-factorable, 7/12 upper-bound linear sieve weights, fixed a (Maynard 2006.07088); 5/8 (Pascadi 2505.00653); BV 1/2 all weights",
+"src": "arXiv:2309.08522; arXiv:2006.07088; arXiv:2505.00653"
+},
+"BAS": {
+"stmt": "Bombieri asymptotic sieve: R(nu) for all nu<1 => sum a_n Lambda_k(n) ~ k H A(x) log^(k-1) x for every k>=2 (no free parameter); the parameter delta in [-1,1] lives in the sums over exactly k primes: factor (1+(-1)^k delta), extremes a_n=1+-lam(n); for fixed nu<1 the asymptotic fails for every k (Ford Thm 1)",
+"src": "Bombieri 1976 via Ford arXiv:math/0401215 (1.3), Thm 1; Friedlander-Iwaniec Annals 148 (1998)"
+},
+"LWW": {
+"stmt": "near: sum_{p<=x} mu(p+2)=o(pi(x)), no rate (Thm 1); Remark 2: (loglog x)^-A expected; Remark 3: shift h~x under quasi-RH for Dirichlet L, stated without proof; Remark 1: lambda not carried out; sec 5 = major arcs (Montgomery-Vaughan mean value, sparse large-value set via Matomaki-Radziwill Lemma 8); distance to T_1 leaf: the shift, lambda, and a rate pi(N)/log N",
+"src": "Lu-Wang-Wu arXiv:2610.20242 v2 [depends on preprint]"
+},
+"WZS": {
+"src": "proofs/T11-three-primes.md (2) [dep preprint: Wang-Zhu-Song arXiv:2612.04863, constant K=6.78273257]; M=S(N)H/log N (Hardy-Littlewood main term, central window)"
+},
+"WZSw": {
+"stmt": "ratio form: #{p: Omega(N-p)=3, P^-(N-p)>N^(1/4)} <= 0.49927925 * #{p: P^-(N-p)>N^(1/4)} (parity-sensitive: false in the odd world; not the T11 bound, which is relative to the main term X: see WZ3, MLB)"
+},
+"K1": {
+"stmt": "datum resolving the reflection-antisymmetric part f(p)-f(N-p) of the tape on G_N={p: N-p prime}: tape-linear data see it only at sqrt(|G_N|) scale, one-sided rows not at all; quadratic kernel on p+q in a window H needs relative error <k/H"
+}
+}
