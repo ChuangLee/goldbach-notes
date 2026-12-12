@@ -1,8 +1,8 @@
 {
   "repo": "CGandGameEngineLearner/goldbach-proofs",
   "branch": "main",
-  "last_checked_sha": "109c910b65f547c4857c590b465e10323573bd64",
-  "commit_utc": "2026-12-12T11:13:06Z",
+  "last_checked_sha": "12a4b803d240c203e0448f25489dd019ebc263a5",
+  "commit_utc": "2026-12-12T11:38:34Z",
   "initial_snapshot": "5e4ba051a2c84b5170d8bc807e45a832722a23be",
   "priority_paths": [
     "research/ROADMAP.md",
@@ -209,22 +209,70 @@
       "path": "lean/Conjectures/Goldbach/Zsqrt2TotallyPositiveTernaryV2.lean",
       "commit": "109c910b65f547c4857c590b465e10323573bd64",
       "blob": "021da8aae24db92a4983e0459d8dc0965cec581f"
+    },
+    {
+      "id": "Conjectures.Goldbach.GranvilleDiscreteVarianceBound",
+      "path": "lean/Conjectures/Goldbach/GranvilleDiscreteVarianceBound.lean",
+      "commit": "12a4b803d240c203e0448f25489dd019ebc263a5",
+      "blob": "d7f96af088fa363fe499e4d69f8a9c3eaaa75992"
+    },
+    {
+      "id": "Conjectures.Goldbach.GranvilleEmptyBlockCharge",
+      "path": "lean/Conjectures/Goldbach/GranvilleEmptyBlockCharge.lean",
+      "commit": "12a4b803d240c203e0448f25489dd019ebc263a5",
+      "blob": "5df6ae31b9840df37f1f7aed90feef23b12343cb"
+    },
+    {
+      "id": "Conjectures.Goldbach.GranvilleMovingSmoothDensity",
+      "path": "lean/Conjectures/Goldbach/GranvilleMovingSmoothDensity.lean",
+      "commit": "12a4b803d240c203e0448f25489dd019ebc263a5",
+      "blob": "b43f28cf82ef9b601914701ab8847aac5c3c5fc1"
+    },
+    {
+      "id": "Conjectures.Goldbach.GranvilleMovingSmoothIndicator",
+      "path": "lean/Conjectures/Goldbach/GranvilleMovingSmoothIndicator.lean",
+      "commit": "12a4b803d240c203e0448f25489dd019ebc263a5",
+      "blob": "7e8539ccaf2c9e35e72c4760bde6da76886ea128"
+    },
+    {
+      "id": "Conjectures.Goldbach.GranvilleStartFamily",
+      "path": "lean/Conjectures/Goldbach/GranvilleStartFamily.lean",
+      "commit": "12a4b803d240c203e0448f25489dd019ebc263a5",
+      "blob": "8521a9247de240f39be6512c482c4aa6fbded6c6"
+    },
+    {
+      "id": "Conjectures.Goldbach.GranvilleVarianceComparison",
+      "path": "lean/Conjectures/Goldbach/GranvilleVarianceComparison.lean",
+      "commit": "12a4b803d240c203e0448f25489dd019ebc263a5",
+      "blob": "4b1e5c8a5c75440f354261b980495b9947132ad1"
+    },
+    {
+      "id": "Conjectures.Goldbach.GranvilleVarianceWindowAdapter",
+      "path": "lean/Conjectures/Goldbach/GranvilleVarianceWindowAdapter.lean",
+      "commit": "12a4b803d240c203e0448f25489dd019ebc263a5",
+      "blob": "4169024361bb031090e76ce3165a59f2b1d6201b"
+    },
+    {
+      "id": "Conjectures.Goldbach.GranvilleWindowRounding",
+      "path": "lean/Conjectures/Goldbach/GranvilleWindowRounding.lean",
+      "commit": "12a4b803d240c203e0448f25489dd019ebc263a5",
+      "blob": "0f3df5f3a57ef5b69b12991855994da50bf0e8c4"
     }
   ],
   "last_scan": {
-    "notes": "experiments/M12/UPSTREAM.md",
+    "notes": "experiments/M13/UPSTREAM.md",
     "segments": [
       {
-        "base": "b407742ccdd5f0f4ea0764259069d756c6a34f66",
-        "head": "109c910b65f547c4857c590b465e10323573bd64",
-        "commits": 18,
-        "files": 231
+        "base": "109c910b65f547c4857c590b465e10323573bd64",
+        "head": "12a4b803d240c203e0448f25489dd019ebc263a5",
+        "commits": 24,
+        "files": 35
       }
     ],
     "related_branches": [
       {
-        "branch": "research/goldbach-chowla-typical-split",
-        "commit": "813858e94c6aaee3f1dd5866bd0e6b7bf6fad07b"
+        "branch": "codex/goldbach-farey-central-rough-pairs",
+        "commit": "45005c7d26def02651d5ddcafc1933dde395a103"
       }
     ]
   }
