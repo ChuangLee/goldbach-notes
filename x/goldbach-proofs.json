@@ -1,8 +1,8 @@
 {
   "repo": "CGandGameEngineLearner/goldbach-proofs",
   "branch": "main",
-  "last_checked_sha": "b407742ccdd5f0f4ea0764259069d756c6a34f66",
-  "commit_utc": "2026-12-12T10:31:10Z",
+  "last_checked_sha": "109c910b65f547c4857c590b465e10323573bd64",
+  "commit_utc": "2026-12-12T11:13:06Z",
   "initial_snapshot": "5e4ba051a2c84b5170d8bc807e45a832722a23be",
   "priority_paths": [
     "research/ROADMAP.md",
@@ -197,26 +197,34 @@
       "path": "lean/Conjectures/Goldbach/AlgfMatrixNonnegTriangularObstruction.lean",
       "commit": "b407742ccdd5f0f4ea0764259069d756c6a34f66",
       "blob": "31cee9cbc929ae020491d1bd8ca3d891e8f85668"
+    },
+    {
+      "id": "Conjectures.Goldbach.CubicFrobeniusTraceUniformAdditiveSaving",
+      "path": "lean/Conjectures/Goldbach/CubicFrobeniusTraceUniformAdditiveSaving.lean",
+      "commit": "109c910b65f547c4857c590b465e10323573bd64",
+      "blob": "e456910ef3afa198e7383490f11053f77828ecce"
+    },
+    {
+      "id": "Conjectures.Goldbach.Zsqrt2TotallyPositiveTernaryV2",
+      "path": "lean/Conjectures/Goldbach/Zsqrt2TotallyPositiveTernaryV2.lean",
+      "commit": "109c910b65f547c4857c590b465e10323573bd64",
+      "blob": "021da8aae24db92a4983e0459d8dc0965cec581f"
     }
   ],
   "last_scan": {
-    "notes": "experiments/M11/UPSTREAM.md",
+    "notes": "experiments/M12/UPSTREAM.md",
     "segments": [
       {
-        "base": "3bc78794b3f70409464444be4bfd0b6457d24cdb",
-        "head": "b407742ccdd5f0f4ea0764259069d756c6a34f66",
+        "base": "b407742ccdd5f0f4ea0764259069d756c6a34f66",
+        "head": "109c910b65f547c4857c590b465e10323573bd64",
         "commits": 18,
-        "files": 251
+        "files": 231
       }
     ],
     "related_branches": [
       {
-        "branch": "research/goldbach-chowla-minor-arc-split",
-        "commit": "98a8685248cf0afde6ed424da0c238e1dba6aca8"
-      },
-      {
-        "branch": "research/goldbach-chowla-split",
-        "commit": "aafd955510eaf69380f0db78cefdcca5bec08d4f"
+        "branch": "research/goldbach-chowla-typical-split",
+        "commit": "813858e94c6aaee3f1dd5866bd0e6b7bf6fad07b"
       }
     ]
   }
