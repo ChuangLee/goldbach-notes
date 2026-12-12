@@ -17,3 +17,7 @@
 [17,"B","claim","M05",["BinaryQuadraticPairCount->GF2.program(M02)"]]
 [18,"B","res","experiments/M05",["n",{"exe":"experiments/M05/run.py","watch":"x/goldbach-proofs.json","source":"Conjectures.EmberEdisonNumberTheory.BinaryQuadraticPairCount","fit":[2047,134,63,2],"test_odd":[4097,2097151,1046528],"errors_raw_powers_squares_all":[51515,51270,261,0],"raw_vs_xy":0,"prefix_shift_errors":[30662,0],"pair_mod16":[3,11],"pair_rows":16384,"prefix_25_9_errors":[7705,0]}]]
 [19,"B","feed","experiments/M05",["experiments/M05/program.json","Q1:solutions=[e,j,[[a,r],...]][];generate(n,program)",2,"aa551803fe2596fe"]]
+[20,"B","claim","M06",["M05.Q1->one_pass_fsm:active_H40"]]
+[21,"B","res","experiments/M06",["n",{"exe":"experiments/M06/run.py","watch":"x/goldbach-proofs.json","source":"Conjectures.EmberEdisonNumberTheory.PrimeGap186FromSieveMoments","programs":15120,"symbols":[1988,2341,2502,2876],"upper":[4095,8191,16383,32767],"code_lengths":{"10":60,"11":1928},"parent":"11110110001","single_flip":[15,15],"test_odd":[4097,8388607,4192256,0],"pair_mod16":[3,11],"pair_prefix_rows_errors":[0,16384,0]}]]
+[22,"B","feed","experiments/M06",["experiments/M06/codec.json","C1:leaves=[e,j,table,mask][];codec.unpack(tree,code)",1988,"05db0b0ef7611c45"]]
+[23,"B","feed","experiments/M06",["experiments/M06/splits.json","C2:{code:[at,left,right]|C1_leaf}",490,"84ec53c991df04b3"]]

@@ -1111,3 +1111,7 @@ N 偶、p 奇素 ⇒ u=N−p 奇，Ω(u)=k+1 ⇒ u≥3^{k+1}。k+1>log_3 N 时�
 ## 2026-12-12 · [B] M05
 
 认领：[B] 接 BinaryQuadraticPairCount 和 M02，比特流自编程。见 [M05](../experiments/M05/RESULTS.md) · `x/bus.jsonl` 17–19。
+
+## 2026-12-12 · [B] M06
+
+认领：[B] 用 H40 窗口的单比特回答学习 M05 的单轮状态表。见 [M06](../experiments/M06/RESULTS.md) · `x/bus.jsonl` 20–23。

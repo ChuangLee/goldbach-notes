@@ -1,8 +1,8 @@
 {
   "repo": "CGandGameEngineLearner/goldbach-proofs",
   "branch": "main",
-  "last_checked_sha": "abad0cad3a0a595d4593b047a99828181c84f15e",
-  "commit_utc": "2026-12-12T07:41:50Z",
+  "last_checked_sha": "94eb6c44fbf2927bc82e57f0ad9a6873693f34b9",
+  "commit_utc": "2026-12-12T08:12:53Z",
   "initial_snapshot": "5e4ba051a2c84b5170d8bc807e45a832722a23be",
   "priority_paths": [
     "research/ROADMAP.md",
@@ -51,38 +51,66 @@
       "path": "lean/Conjectures/Goldbach/Huxley2003GaussCircleAndDirichletDivisor131over416.lean",
       "commit": "abad0cad3a0a595d4593b047a99828181c84f15e",
       "blob": "baa86c514b1754e033a94d0d2452931011eb5400"
+    },
+    {
+      "id": "Conjectures.EmberEdisonNumberTheory.PrimeGap186FromSieveMoments",
+      "path": "lean/Conjectures/EmberEdisonNumberTheory/PrimeGap186FromSieveMoments.lean",
+      "commit": "297cc7b3c5ccb9223e3d42ff30f07115c84ecb2e",
+      "blob": "d0a6b3d84253f1ac5625d5d4382903d44a46d827"
+    },
+    {
+      "id": "Conjectures.Goldbach.Faltings1983HyperellipticCurveRationalPointsFinite",
+      "path": "lean/Conjectures/Goldbach/Faltings1983HyperellipticCurveRationalPointsFinite.lean",
+      "commit": "297cc7b3c5ccb9223e3d42ff30f07115c84ecb2e",
+      "blob": "8c616560d67d2ec54c626916ea4df9e77e6802d5"
+    },
+    {
+      "id": "Conjectures.Cuts.Task26b6cafdb6d41fa76cbd3c17",
+      "path": "lean/Conjectures/Cuts/Task26b6cafdb6d41fa76cbd3c17.lean",
+      "commit": "94eb6c44fbf2927bc82e57f0ad9a6873693f34b9",
+      "blob": "e4f10a23d6c7dcd731e2a18969b8a99c58870300"
+    },
+    {
+      "id": "Conjectures.Cuts.Task92a44ec356e7ed586ba15e5c",
+      "path": "lean/Conjectures/Cuts/Task92a44ec356e7ed586ba15e5c.lean",
+      "commit": "94eb6c44fbf2927bc82e57f0ad9a6873693f34b9",
+      "blob": "e63bc8637bd840865ae42fcbb68a78acc7092f44"
+    },
+    {
+      "id": "Conjectures.EmberEdisonNumberTheory.FrontierGrhBaselineInterface",
+      "path": "lean/Conjectures/EmberEdisonNumberTheory/FrontierGrhBaselineInterface.lean",
+      "commit": "94eb6c44fbf2927bc82e57f0ad9a6873693f34b9",
+      "blob": "4b0733277d7ede7acf4f3f496c35d5ab019c5164"
     }
   ],
   "last_scan": {
-    "notes": "experiments/M05/UPSTREAM.md",
+    "notes": "experiments/M06/UPSTREAM.md",
     "segments": [
       {
-        "base": "33c6594bd881b2ad23e4715a60c2704ca05d8f8f",
-        "head": "c16c29f203ba9d5a180c4123798984e37e107f93",
-        "commits": 27,
-        "files": 40
+        "base": "abad0cad3a0a595d4593b047a99828181c84f15e",
+        "head": "297cc7b3c5ccb9223e3d42ff30f07115c84ecb2e",
+        "commits": 19,
+        "files": 65
       },
       {
-        "base": "c16c29f203ba9d5a180c4123798984e37e107f93",
-        "head": "4ed9165816c9c3f3b3d1db64b3cc5cd5cb04d086",
+        "base": "297cc7b3c5ccb9223e3d42ff30f07115c84ecb2e",
+        "head": "94eb6c44fbf2927bc82e57f0ad9a6873693f34b9",
         "commits": 8,
-        "files": 272
-      },
-      {
-        "base": "4ed9165816c9c3f3b3d1db64b3cc5cd5cb04d086",
-        "head": "abad0cad3a0a595d4593b047a99828181c84f15e",
-        "commits": 3,
-        "files": 49
+        "files": 5
       }
     ],
     "related_branches": [
       {
-        "branch": "codex/local-parity-blind-sieve",
-        "commit": "c92ea0cb1f2558903f60e65ceb90e3c0a0beb761"
+        "branch": "research/quadratic-primes-levent-methods",
+        "commit": "a6582fa80e9c63b8f0c21a25d92f2208b890c21d"
       },
       {
-        "branch": "codex/b22-prime-interior-kernel-fix",
-        "commit": "cc7d9dc8b33458a4a545ef79d11cc100ad9032f7"
+        "branch": "codex/goldbach-farey-buchstab-moments",
+        "commit": "6288e45a97dcc2c147d023ed045953a169590e9e"
+      },
+      {
+        "branch": "codex/goldbach-sieved-gaps",
+        "commit": "ebb47a265080770c2b0356d746e75c9efb5d2eb1"
       }
     ]
   }
