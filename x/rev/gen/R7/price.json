@@ -2,21 +2,21 @@
 "unit": "pi(X)=1-B*(I(1/2))/B*(I(1/2)+X), B*=min cap of a prime-free selector world, data tolerance sqrt(sum f^2) (tau=1); pi=1: X alone leaves no prime-free world; shift_log2=log2(B*(th2,+X)/B*(th2)), None=+inf | r4: tol = tolerance class of the leaf's rows, piG = price with Type-I rows at G1; two-sided unit for tape statements: (cap B2*, window k) | r5: ledger leaves priced by their R3/R4 family | r7: SPEC priced by [B] job 59 (spectral bundle)",
 "leaf": {
 "OLd": {
-"pi": 0.9319,
+"pi": 0.9519,
 "pm": "hard:OL",
 "d": 0.6331,
 "tol": "hard",
 "piG": 0.8125
 },
 "OLa": {
-"pi": 0.9319,
+"pi": 0.9519,
 "pm": "hard:OL",
 "d": 0.6331,
 "tol": "hard",
 "piG": 0.8125
 },
 "RLd": {
-"pi": 0.3728,
+"pi": 0.3836,
 "pm": "hard:RLd",
 "d": 0.0349,
 "tol": "hard",
@@ -117,28 +117,28 @@
 "piG": null
 },
 "RC3a": {
-"pi": -0.0,
+"pi": 0.0,
 "pm": "hard:RC3",
 "d": -0.0767,
 "tol": "hard",
 "piG": 0.0
 },
 "RC3b": {
-"pi": -0.0,
+"pi": 0.0,
 "pm": "hard:RC3",
 "d": -0.0767,
 "tol": "hard",
 "piG": 0.0
 },
 "RC3c": {
-"pi": -0.0,
+"pi": 0.0,
 "pm": "hard:RC3",
 "d": -0.0767,
 "tol": "hard",
 "piG": 0.0
 },
 "RC3d": {
-"pi": -0.0,
+"pi": 0.0,
 "pm": "hard:RC3",
 "d": -0.0767,
 "tol": "hard",
@@ -229,7 +229,7 @@
 "kav": "averaged over N in windows: X^(8/33+eps) asymptotic (MRT 2019), X^(7/108+eps) existence (Jia); GRH: log^(6+eps) asymptotic (KPP 1993), C log^2 existence"
 },
 "OLw": {
-"pi": 0.9319,
+"pi": 0.9519,
 "pm": "r4:hard:OL",
 "tol": "hard",
 "piG": 0.8125

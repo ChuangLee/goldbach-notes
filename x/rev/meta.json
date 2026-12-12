@@ -1,0 +1,250 @@
+{
+"schema": "M1",
+"scope": "reverse search from a conjecture C to sufficient-condition leaves; distilled from x/rev rounds 1-8 (Goldbach); reuse by replacing the universe and the data rows",
+"yield_table": [
+{
+"op": "capacity LP: every leaf as a constraint on the object-free polytope, price = displacement of the min cap B*",
+"rounds": [
+2,
+3
+],
+"yield": "high",
+"got": "one unit for all leaves; phase line th1+th2=1 (later matched to Huang-Li, a theorem the LP did not know); LP-found cuts; 'pi=0 alone, dead together' (prices are not additive)",
+"cost": "64-256 rows x 1.6k-5.7k cols, seconds at 2^14"
+},
+{
+"op": "anatomy of the strongest surviving world (where the removed mass goes, which rows bind, bang-bang share)",
+"rounds": [
+4,
+5,
+6,
+7
+],
+"yield": "highest",
+"got": "ledger law P=(M-L)/2-W_odd (five cuts = one identity); vacated mass = budget (rho = rho0 - .353 eps log N); hidden layer Omega=2 -> 3 -> 5; killed the ladder law by reading that the hidden mass is not rough",
+"cost": "one LP + profile per cut"
+},
+{
+"op": "kill matrix: enumerate leaf subsets, maximal feasible = worlds, minimal infeasible = cuts; then row algebra (identical rows, complements, covers, GF(2) rank)",
+"rounds": [
+6,
+7
+],
+"yield": "high",
+"got": "11 leaves -> rank 4-5; world coordinates (l, parity triple); 3 dominated cuts removed; staircase rule depth+height>3",
+"cost": "118-496 LPs per table"
+},
+{
+"op": "tolerance shift (random scale -> theorem shape G1 -> mean budget BV(eps)) and N shift (2^14 -> 2^20)",
+"rounds": [
+4,
+5,
+6,
+7
+],
+"yield": "high as a falsifier",
+"got": "removed {I3,CNT3,T0}, downgraded {CNT3,T.3}, exposed which cuts are identity-level (dead at every tolerance), moved MLB from 'automatic' to 'active leaf' at 2^20",
+"cost": "needs the second machine above 2^16"
+},
+{
+"op": "closure law in the leaves' own units (fit the LP response linearly in the tolerance, then solve for the threshold)",
+"rounds": [
+6,
+7,
+8
+],
+"yield": "high",
+"got": "eps*(kappa), K8a: (1-delta)(rho0-.353 eps log N) > 2 kappa J(4) P/M, predicted then confirmed by LP at 4 points",
+"cost": "4 LPs per N"
+},
+{
+"op": "source check of every cited implication against the paper text",
+"rounds": [
+3,
+5
+],
+"yield": "high per cost",
+"got": "six node statements corrected (FI, Lichtman 66/107 vs 153/256, Bombieri delta, WZS units, Lu-Wang-Wu remarks)",
+"cost": "one scan"
+},
+{
+"op": "asymptotic translation by a max-effort derivation task (finite LP law -> statement with all quantifiers)",
+"rounds": [
+4,
+6,
+7
+],
+"yield": "medium-high",
+"got": "V2 window law k=(log N)^a, V3 th^- <= 33/64 and kappa 2.04/2.86/3.16",
+"cost": "one long task each; V1 arrived two rounds late"
+},
+{
+"op": "LP dual certificate (Farkas vector as a minorant in the row dictionary)",
+"rounds": [
+3
+],
+"yield": "medium",
+"got": "certificate = lam*Lambda_R2 - Lambda_R1 (corr .86-.94): confirms the mechanism, produced no new leaf",
+"cost": "free with the LP"
+},
+{
+"op": "exact identity search (cost-weighted basis pursuit over 6186 atoms; integer null space of two-sided convolution tables)",
+"rounds": [
+6
+],
+"yield": "medium (negative result)",
+"got": "the ledger family is the only sparse skeleton; no two-sided identity touches 1_P beyond C(1,1_P); one equivalence (L6i)",
+"cost": "X<=4096 locally"
+},
+{
+"op": "bulk ingestion of an upstream lemma graph (1406 frozen statements) by template",
+"rounds": [
+2
+],
+"yield": "low",
+"got": "40 nodes; 7 statements conclude the root; depth sits in lemma chains, not in sufficient conditions",
+"cost": "one script"
+},
+{
+"op": "fixed named fake worlds (liouville, random, rough, hole, odd, rough100/300) as killers",
+"rounds": [
+1,
+2,
+6
+],
+"yield": "low after round 2",
+"got": "4 leaf kills in round 1, 2 cut kills in round 2, none later; all named worlds fail the base data under a mean budget (1.3-41x)",
+"cost": "cheap"
+},
+{
+"op": "hand costs 1..9 on leaves",
+"rounds": [
+1,
+2
+],
+"yield": "none",
+"got": "replaced by pi",
+"cost": "-"
+},
+{
+"op": "generic rows: random bilinear coefficients (256), named bilinear directions (24 pairs), representation-number rows r_-4, r_-8, shared selector across dilations/translations, log-power savings",
+"rounds": [
+3,
+4,
+7
+],
+"yield": "none",
+"got": "displacement 0 (or no finite shadow)",
+"cost": "cheap; run once as controls"
+},
+{
+"op": "second universe (two-sided tape) for blind leaves",
+"rounds": [
+4,
+5,
+6
+],
+"yield": "medium",
+"got": "window unit, price log^2 N for K1; 12 Fourier leaves become root-equivalent (no information); 11 blind cuts stay unpriced",
+"cost": "SA + LP at N0<=16384"
+}
+],
+"laws_of_the_method": [
+"a cut that stays dead at every tolerance is an exact identity; a cut that needs a tolerance is a quantitative theorem in disguise: sort cuts by this bit first",
+"leaf prices are not additive: two leaves of price 0 can form a dead cut; rank leaves by the kill matrix, not by pi",
+"the number of world coordinates equals the rank of the kill matrix and is much smaller than the number of leaves; stop generating leaves when the rank stops growing",
+"every law read off one optimal world is a hypothesis about that world; it becomes a law when it predicts an LP that was not yet run (K8a, c*(th2)) or dies there (ladder law)",
+"a cut found at one N under a generous tolerance is a candidate: confirm at three N and at the theorem tolerance before it enters the tree",
+"the degree-1 relaxation only sees identities linear in the object; a leaf that the linear dictionary cannot place is degree 2 (energy) and is priced by an L2 capacity",
+"the cheapest counterexample of all cuts of one identity family is the same world; hand over that world, not the leaf list"
+],
+"procedure": [
+{
+"step": 1,
+"do": "universe: fix the support of the object, replace its indicator by a weight w>=0 with the object-free face w(object)=0; root false on that face; capacity B* = min sup w under the data",
+"out": "lib (predicates x worlds), LP engine"
+},
+{
+"step": 2,
+"do": "seed: cited conditional theorems as nodes with executable finite predicates; no re-derivation; status k/c/o/x/e/n",
+"out": "tree, minimal open-leaf cuts"
+},
+{
+"step": 3,
+"do": "price: pi(X)=1-B*(base)/B*(base+X) for every leaf; three tolerance classes taken from theorems (per-row shape, mean budget eps, generous control)",
+"out": "price table; controls with displacement 0"
+},
+{
+"step": 4,
+"do": "LP-found cuts: families whose conjunction empties the polytope; keep those dead at the theorem tolerance at three sizes",
+"out": "theorem-tolerance cuts"
+},
+{
+"step": 5,
+"do": "anatomy of the last surviving world of each such cut: mass by layer, binding rows, portable program; state the identity it suggests",
+"out": "identity family (here: ledger), world programs"
+},
+{
+"step": 6,
+"do": "confirm the identity by exact skeleton search with the family's atoms forbidden/allowed",
+"out": "uniqueness or a second family"
+},
+{
+"step": 7,
+"do": "kill matrix over the family's leaves; row algebra; coordinates",
+"out": "reduced cut list, world lattice, laws.jsonl"
+},
+{
+"step": 8,
+"do": "fit each cut's LP response in its tolerance, write the closure inequality in the leaves' units, predict an unrun LP, run it",
+"out": "closure laws, eps*, delta*"
+},
+{
+"step": 9,
+"do": "distance: for each leaf the deepest theorem in the same unit (source-checked), asymptotic translation by a derivation task",
+"out": "gap table"
+},
+{
+"step": 10,
+"do": "hand-off: pick by (parity-type leaves, class, finite gap); deliver leaf + N-portable target world + separating statistic + first experiment",
+"out": "final.json"
+}
+],
+"budget": {
+"local": "2^14 exact, 2^16 with 3G cap; 20-minute rule",
+"remote": "2^18-2^22 sparse engines, spectral bundle",
+"derivation_tasks": "one at a time, one question each",
+"rounds": "8: seed 1-2, price 3, universes/tolerances 4, anatomy 5, kill 6, algebra 7, inventory 8"
+},
+"stop_rules": [
+"rank of the kill matrix unchanged over two rounds",
+"cheapest counterexample identical for all cuts",
+"no new identity family from skeleton search"
+],
+"files": {
+"engine": [
+"x/rev/gen/R3/price.py",
+"x/rev/gen/R5/c5.py",
+"x/rev/gen/R6/c6.py"
+],
+"kill": [
+"x/rev/gen/R6/kill.py",
+"x/rev/gen/R7/alg.py"
+],
+"anatomy": [
+"x/rev/gen/R4/wall.py",
+"x/rev/gen/R5/near.py",
+"x/rev/gen/R7/axis.py",
+"x/rev/gen/R8/target.py"
+],
+"closure": [
+"x/rev/gen/R7/mlb.py",
+"x/rev/gen/R8/olgrade.py"
+],
+"skeleton": [
+"x/rev/gen/R6/skel.py",
+"x/rev/gen/R6/twos.py"
+],
+"build": "x/rev/spec.json:build"
+}
+}

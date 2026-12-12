@@ -1,0 +1,1711 @@
+{
+"round": 8,
+"loader": "x/rev/pred/worlds/led.py:selector(name,N,m,isp,mf) ; cell.py:selector(N,th2,m,isp,mf), p3",
+"coords": "l = deepest L-pin held; parity = (OL4,WZ3,MLB) held bits; kind cell = N-portable program on prime-factor cells (G=10 log-cells), pt = pointwise at its own N",
+"led": [
+{
+"id": "cheap_16384_0.1_CN3s-T5q",
+"N": 16384,
+"eps": 0.1,
+"kind": "cell",
+"cap": 0.6743,
+"holds": null,
+"breaks": null,
+"cut": [
+"CN3s",
+"T5q"
+],
+"drop": "T5q",
+"file": "x/rev/pred/worlds/cheap_16384_0.1_CN3s-T5q.json",
+"l": null,
+"odd": null,
+"parity": null,
+"spec_ratio": null,
+"transport": null
+},
+{
+"id": "cheap_16384_0.1_HLmu",
+"N": 16384,
+"eps": 0.1,
+"kind": "cell",
+"cap": 0.6724,
+"holds": null,
+"breaks": null,
+"cut": [
+"HLmu"
+],
+"drop": "HLmu",
+"file": "x/rev/pred/worlds/cheap_16384_0.1_HLmu.json",
+"l": null,
+"odd": null,
+"parity": null,
+"spec_ratio": null,
+"transport": null
+},
+{
+"id": "cheap_16384_0.1_OL4-MLB-WZ3",
+"N": 16384,
+"eps": 0.1,
+"kind": "cell",
+"cap": 0.6724,
+"holds": null,
+"breaks": null,
+"cut": [
+"OL4",
+"MLB",
+"WZ3"
+],
+"drop": "OL4",
+"file": "x/rev/pred/worlds/cheap_16384_0.1_OL4-MLB-WZ3.json",
+"l": null,
+"odd": null,
+"parity": null,
+"spec_ratio": null,
+"transport": [
+{
+"N": 16384,
+"cells_hit": 0.841,
+"mass_ratio": 0.974,
+"rho_S": 0.6962,
+"L_w_over_M_w": 0.95,
+"C2_w_over_C2": 1.6501,
+"E2": 1.3394,
+"T1_w_kappa": 3.392
+},
+{
+"N": 65536,
+"cells_hit": 0.368,
+"mass_ratio": 0.9671,
+"rho_S": 0.7515,
+"L_w_over_M_w": 0.9507,
+"C2_w_over_C2": 1.6616,
+"E2": 1.1963,
+"T1_w_kappa": 3.082
+},
+{
+"N": 262144,
+"cells_hit": 0.391,
+"mass_ratio": 0.9809,
+"rho_S": 0.7827,
+"L_w_over_M_w": 0.9558,
+"C2_w_over_C2": 1.6626,
+"E2": 1.2011,
+"T1_w_kappa": 3.343
+},
+{
+"N": 1048576,
+"cells_hit": 0.404,
+"mass_ratio": 0.9825,
+"rho_S": 0.7731,
+"L_w_over_M_w": 0.9669,
+"C2_w_over_C2": 1.6662,
+"E2": 1.1879,
+"T1_w_kappa": 3.485
+}
+]
+},
+{
+"id": "cheap_16384_0.1_T1P-ODDc",
+"N": 16384,
+"eps": 0.1,
+"kind": "cell",
+"cap": 0.6778,
+"holds": null,
+"breaks": null,
+"cut": [
+"T1P",
+"ODDc"
+],
+"drop": "T1P",
+"file": "x/rev/pred/worlds/cheap_16384_0.1_T1P-ODDc.json",
+"l": null,
+"odd": null,
+"parity": null,
+"spec_ratio": null,
+"transport": null
+},
+{
+"id": "cheap_16384_0.1_T1s-W635",
+"N": 16384,
+"eps": 0.1,
+"kind": "cell",
+"cap": 0.6765,
+"holds": null,
+"breaks": null,
+"cut": [
+"T1s",
+"W635"
+],
+"drop": "T1s",
+"file": "x/rev/pred/worlds/cheap_16384_0.1_T1s-W635.json",
+"l": null,
+"odd": null,
+"parity": null,
+"spec_ratio": null,
+"transport": null
+},
+{
+"id": "cheap_16384_0.1_TSF",
+"N": 16384,
+"eps": 0.1,
+"kind": "cell",
+"cap": 0.6724,
+"holds": null,
+"breaks": null,
+"cut": [
+"TSF"
+],
+"drop": "TSF",
+"file": "x/rev/pred/worlds/cheap_16384_0.1_TSF.json",
+"l": null,
+"odd": null,
+"parity": null,
+"spec_ratio": null,
+"transport": null
+},
+{
+"id": "cheap_16384_0.3_CN3s-T5q",
+"N": 16384,
+"eps": 0.3,
+"kind": "cell",
+"cap": 0.3198,
+"holds": null,
+"breaks": null,
+"cut": [
+"CN3s",
+"T5q"
+],
+"drop": "T5q",
+"file": "x/rev/pred/worlds/cheap_16384_0.3_CN3s-T5q.json",
+"l": null,
+"odd": null,
+"parity": null,
+"spec_ratio": null,
+"transport": null
+},
+{
+"id": "cheap_16384_0.3_HLmu",
+"N": 16384,
+"eps": 0.3,
+"kind": "cell",
+"cap": 0.3154,
+"holds": null,
+"breaks": null,
+"cut": [
+"HLmu"
+],
+"drop": "HLmu",
+"file": "x/rev/pred/worlds/cheap_16384_0.3_HLmu.json",
+"l": null,
+"odd": null,
+"parity": null,
+"spec_ratio": null,
+"transport": null
+},
+{
+"id": "cheap_16384_0.3_OL4-MLB-WZ3",
+"N": 16384,
+"eps": 0.3,
+"kind": "cell",
+"cap": 0.3154,
+"holds": null,
+"breaks": null,
+"cut": [
+"OL4",
+"MLB",
+"WZ3"
+],
+"drop": "OL4",
+"file": "x/rev/pred/worlds/cheap_16384_0.3_OL4-MLB-WZ3.json",
+"l": null,
+"odd": null,
+"parity": null,
+"spec_ratio": null,
+"transport": [
+{
+"N": 16384,
+"cells_hit": 0.841,
+"mass_ratio": 0.974,
+"rho_S": 0.5916,
+"L_w_over_M_w": 0.8293,
+"C2_w_over_C2": 1.3154,
+"E2": 1.2499,
+"T1_w_kappa": 1.698
+},
+{
+"N": 65536,
+"cells_hit": 0.368,
+"mass_ratio": 0.9673,
+"rho_S": 0.6375,
+"L_w_over_M_w": 0.8192,
+"C2_w_over_C2": 1.3146,
+"E2": 1.1113,
+"T1_w_kappa": 1.807
+},
+{
+"N": 262144,
+"cells_hit": 0.391,
+"mass_ratio": 0.9763,
+"rho_S": 0.6587,
+"L_w_over_M_w": 0.8382,
+"C2_w_over_C2": 1.315,
+"E2": 1.1196,
+"T1_w_kappa": 1.883
+},
+{
+"N": 1048576,
+"cells_hit": 0.404,
+"mass_ratio": 0.9774,
+"rho_S": 0.6478,
+"L_w_over_M_w": 0.8531,
+"C2_w_over_C2": 1.3154,
+"E2": 1.117,
+"T1_w_kappa": 1.906
+}
+]
+},
+{
+"id": "cheap_16384_0.3_T1P-ODDc",
+"N": 16384,
+"eps": 0.3,
+"kind": "cell",
+"cap": 0.3267,
+"holds": null,
+"breaks": null,
+"cut": [
+"T1P",
+"ODDc"
+],
+"drop": "T1P",
+"file": "x/rev/pred/worlds/cheap_16384_0.3_T1P-ODDc.json",
+"l": null,
+"odd": null,
+"parity": null,
+"spec_ratio": null,
+"transport": null
+},
+{
+"id": "cheap_16384_0.3_T1s-W635",
+"N": 16384,
+"eps": 0.3,
+"kind": "cell",
+"cap": 0.3165,
+"holds": null,
+"breaks": null,
+"cut": [
+"T1s",
+"W635"
+],
+"drop": "T1s",
+"file": "x/rev/pred/worlds/cheap_16384_0.3_T1s-W635.json",
+"l": null,
+"odd": null,
+"parity": null,
+"spec_ratio": null,
+"transport": null
+},
+{
+"id": "cheap_16384_0.3_TSF",
+"N": 16384,
+"eps": 0.3,
+"kind": "cell",
+"cap": 0.3154,
+"holds": null,
+"breaks": null,
+"cut": [
+"TSF"
+],
+"drop": "TSF",
+"file": "x/rev/pred/worlds/cheap_16384_0.3_TSF.json",
+"l": null,
+"odd": null,
+"parity": null,
+"spec_ratio": null,
+"transport": null
+},
+{
+"id": "cheap_65536_0.1_CN3s-T5q",
+"N": 65536,
+"eps": 0.1,
+"kind": "cell",
+"cap": 0.4248,
+"holds": null,
+"breaks": null,
+"cut": [
+"CN3s",
+"T5q"
+],
+"drop": "T5q",
+"file": "x/rev/pred/worlds/cheap_65536_0.1_CN3s-T5q.json",
+"l": null,
+"odd": null,
+"parity": null,
+"spec_ratio": null,
+"transport": null
+},
+{
+"id": "cheap_65536_0.1_HLmu",
+"N": 65536,
+"eps": 0.1,
+"kind": "cell",
+"cap": 0.4248,
+"holds": null,
+"breaks": null,
+"cut": [
+"HLmu"
+],
+"drop": "HLmu",
+"file": "x/rev/pred/worlds/cheap_65536_0.1_HLmu.json",
+"l": null,
+"odd": null,
+"parity": null,
+"spec_ratio": null,
+"transport": null
+},
+{
+"id": "cheap_65536_0.1_OL4-MLB-WZ3",
+"N": 65536,
+"eps": 0.1,
+"kind": "cell",
+"cap": 0.4248,
+"holds": null,
+"breaks": null,
+"cut": [
+"OL4",
+"MLB",
+"WZ3"
+],
+"drop": "OL4",
+"file": "x/rev/pred/worlds/cheap_65536_0.1_OL4-MLB-WZ3.json",
+"l": null,
+"odd": null,
+"parity": null,
+"spec_ratio": null,
+"transport": [
+{
+"N": 16384,
+"cells_hit": 0.79,
+"mass_ratio": 1.0059,
+"rho_S": 0.6131,
+"L_w_over_M_w": 0.9118,
+"C2_w_over_C2": 1.4248,
+"E2": 1.3614,
+"T1_w_kappa": 1.988
+},
+{
+"N": 65536,
+"cells_hit": 0.867,
+"mass_ratio": 0.9827,
+"rho_S": 0.6598,
+"L_w_over_M_w": 0.9013,
+"C2_w_over_C2": 1.422,
+"E2": 1.2925,
+"T1_w_kappa": 2.532
+},
+{
+"N": 262144,
+"cells_hit": 0.857,
+"mass_ratio": 0.9715,
+"rho_S": 0.6861,
+"L_w_over_M_w": 0.9103,
+"C2_w_over_C2": 1.4235,
+"E2": 1.2699,
+"T1_w_kappa": 2.825
+},
+{
+"N": 1048576,
+"cells_hit": 0.857,
+"mass_ratio": 0.9618,
+"rho_S": 0.6757,
+"L_w_over_M_w": 0.9239,
+"C2_w_over_C2": 1.4246,
+"E2": 1.2498,
+"T1_w_kappa": 2.84
+}
+]
+},
+{
+"id": "cheap_65536_0.1_T1P-ODDc",
+"N": 65536,
+"eps": 0.1,
+"kind": "cell",
+"cap": 0.4248,
+"holds": null,
+"breaks": null,
+"cut": [
+"T1P",
+"ODDc"
+],
+"drop": "T1P",
+"file": "x/rev/pred/worlds/cheap_65536_0.1_T1P-ODDc.json",
+"l": null,
+"odd": null,
+"parity": null,
+"spec_ratio": null,
+"transport": null
+},
+{
+"id": "cheap_65536_0.1_T1s-W635",
+"N": 65536,
+"eps": 0.1,
+"kind": "cell",
+"cap": 0.4248,
+"holds": null,
+"breaks": null,
+"cut": [
+"T1s",
+"W635"
+],
+"drop": "T1s",
+"file": "x/rev/pred/worlds/cheap_65536_0.1_T1s-W635.json",
+"l": null,
+"odd": null,
+"parity": null,
+"spec_ratio": null,
+"transport": null
+},
+{
+"id": "cheap_65536_0.1_TSF",
+"N": 65536,
+"eps": 0.1,
+"kind": "cell",
+"cap": 0.4248,
+"holds": null,
+"breaks": null,
+"cut": [
+"TSF"
+],
+"drop": "TSF",
+"file": "x/rev/pred/worlds/cheap_65536_0.1_TSF.json",
+"l": null,
+"odd": null,
+"parity": null,
+"spec_ratio": null,
+"transport": null
+},
+{
+"id": "led_16384_0.1_00",
+"N": 16384,
+"eps": 0.1,
+"kind": "pt",
+"cap": 8.3444,
+"holds": [
+"CN3s",
+"MLB",
+"ODDc",
+"OL4",
+"W635"
+],
+"breaks": [
+"HLmu",
+"T1P",
+"T1s",
+"T5q",
+"TSF",
+"WZ3"
+],
+"cut": null,
+"drop": null,
+"file": "x/rev/pred/worlds/led_16384_0.1_00.json",
+"l": 0,
+"odd": [
+"ODDc",
+"W635",
+"CN3s"
+],
+"parity": "101",
+"spec_ratio": [
+3.0561,
+3.1793,
+3.4174
+],
+"transport": null
+},
+{
+"id": "led_16384_0.1_01",
+"N": 16384,
+"eps": 0.1,
+"kind": "cell",
+"cap": 0.6778,
+"holds": [
+"CN3s",
+"MLB",
+"ODDc",
+"W635",
+"WZ3"
+],
+"breaks": [
+"HLmu",
+"OL4",
+"T1P",
+"T1s",
+"T5q",
+"TSF"
+],
+"cut": null,
+"drop": null,
+"file": "x/rev/pred/worlds/led_16384_0.1_01.json",
+"l": 0,
+"odd": [
+"ODDc",
+"W635",
+"CN3s"
+],
+"parity": "011",
+"spec_ratio": [
+1.135,
+1.1598,
+1.1872
+],
+"transport": null
+},
+{
+"id": "led_16384_0.1_02",
+"N": 16384,
+"eps": 0.1,
+"kind": "pt",
+"cap": 9.925,
+"holds": [
+"CN3s",
+"MLB",
+"OL4",
+"T1P",
+"T1s"
+],
+"breaks": [
+"HLmu",
+"ODDc",
+"T5q",
+"TSF",
+"W635",
+"WZ3"
+],
+"cut": null,
+"drop": null,
+"file": "x/rev/pred/worlds/led_16384_0.1_02.json",
+"l": 2,
+"odd": [
+"CN3s"
+],
+"parity": "101",
+"spec_ratio": [
+3.8988,
+3.6016,
+3.8142
+],
+"transport": null
+},
+{
+"id": "led_16384_0.1_03",
+"N": 16384,
+"eps": 0.1,
+"kind": "pt",
+"cap": 2.1607,
+"holds": [
+"CN3s",
+"MLB",
+"T1P",
+"T1s",
+"WZ3"
+],
+"breaks": [
+"HLmu",
+"ODDc",
+"OL4",
+"T5q",
+"TSF",
+"W635"
+],
+"cut": null,
+"drop": null,
+"file": "x/rev/pred/worlds/led_16384_0.1_03.json",
+"l": 2,
+"odd": [
+"CN3s"
+],
+"parity": "011",
+"spec_ratio": [
+2.4131,
+2.3689,
+2.2073
+],
+"transport": null
+},
+{
+"id": "led_16384_0.1_04",
+"N": 16384,
+"eps": 0.1,
+"kind": "pt",
+"cap": 9.9325,
+"holds": [
+"MLB",
+"OL4",
+"T1P",
+"T1s",
+"T5q"
+],
+"breaks": [
+"CN3s",
+"HLmu",
+"ODDc",
+"TSF",
+"W635",
+"WZ3"
+],
+"cut": null,
+"drop": null,
+"file": "x/rev/pred/worlds/led_16384_0.1_04.json",
+"l": 3,
+"odd": [],
+"parity": "101",
+"spec_ratio": [
+3.3369,
+3.4354,
+3.6475
+],
+"transport": null
+},
+{
+"id": "led_16384_0.1_05",
+"N": 16384,
+"eps": 0.1,
+"kind": "pt",
+"cap": 6.632,
+"holds": [
+"MLB",
+"T1P",
+"T1s",
+"T5q",
+"WZ3"
+],
+"breaks": [
+"CN3s",
+"HLmu",
+"ODDc",
+"OL4",
+"TSF",
+"W635"
+],
+"cut": null,
+"drop": null,
+"file": "x/rev/pred/worlds/led_16384_0.1_05.json",
+"l": 3,
+"odd": [],
+"parity": "011",
+"spec_ratio": [
+3.0998,
+3.388,
+3.1186
+],
+"transport": null
+},
+{
+"id": "led_16384_0.3_00",
+"N": 16384,
+"eps": 0.3,
+"kind": "pt",
+"cap": 54.6033,
+"holds": [
+"CN3s",
+"HLmu",
+"MLB",
+"OL4",
+"T1P",
+"T1s",
+"TSF"
+],
+"breaks": [
+"ODDc",
+"T5q",
+"W635",
+"WZ3"
+],
+"cut": null,
+"drop": null,
+"file": "x/rev/pred/worlds/led_16384_0.3_00.json",
+"l": 4,
+"odd": [
+"CN3s"
+],
+"parity": "101",
+"spec_ratio": [
+7.837,
+6.5937,
+7.1238
+],
+"transport": null
+},
+{
+"id": "led_16384_0.3_01",
+"N": 16384,
+"eps": 0.3,
+"kind": "pt",
+"cap": 54.6033,
+"holds": [
+"CN3s",
+"HLmu",
+"MLB",
+"T1P",
+"T1s",
+"TSF",
+"WZ3"
+],
+"breaks": [
+"ODDc",
+"OL4",
+"T5q",
+"W635"
+],
+"cut": null,
+"drop": null,
+"file": "x/rev/pred/worlds/led_16384_0.3_01.json",
+"l": 4,
+"odd": [
+"CN3s"
+],
+"parity": "011",
+"spec_ratio": [
+7.6816,
+6.4455,
+7.3225
+],
+"transport": null
+},
+{
+"id": "led_16384_0.3_02",
+"N": 16384,
+"eps": 0.3,
+"kind": "pt",
+"cap": 54.624,
+"holds": [
+"CN3s",
+"HLmu",
+"OL4",
+"T1P",
+"T1s",
+"TSF",
+"WZ3"
+],
+"breaks": [
+"MLB",
+"ODDc",
+"T5q",
+"W635"
+],
+"cut": null,
+"drop": null,
+"file": "x/rev/pred/worlds/led_16384_0.3_02.json",
+"l": 4,
+"odd": [
+"CN3s"
+],
+"parity": "110",
+"spec_ratio": [
+7.6827,
+6.45,
+7.2952
+],
+"transport": null
+},
+{
+"id": "led_16384_0.3_03",
+"N": 16384,
+"eps": 0.3,
+"kind": "pt",
+"cap": 54.1363,
+"holds": [
+"CN3s",
+"MLB",
+"OL4",
+"T1P",
+"T1s",
+"T5q",
+"TSF"
+],
+"breaks": [
+"HLmu",
+"ODDc",
+"W635",
+"WZ3"
+],
+"cut": null,
+"drop": null,
+"file": "x/rev/pred/worlds/led_16384_0.3_03.json",
+"l": 4,
+"odd": [
+"CN3s"
+],
+"parity": "101",
+"spec_ratio": [
+8.3344,
+6.9881,
+7.9205
+],
+"transport": null
+},
+{
+"id": "led_16384_0.3_04",
+"N": 16384,
+"eps": 0.3,
+"kind": "pt",
+"cap": 53.0041,
+"holds": [
+"CN3s",
+"MLB",
+"T1P",
+"T1s",
+"T5q",
+"TSF",
+"WZ3"
+],
+"breaks": [
+"HLmu",
+"ODDc",
+"OL4",
+"W635"
+],
+"cut": null,
+"drop": null,
+"file": "x/rev/pred/worlds/led_16384_0.3_04.json",
+"l": 4,
+"odd": [
+"CN3s"
+],
+"parity": "011",
+"spec_ratio": [
+8.251,
+7.1155,
+7.9851
+],
+"transport": null
+},
+{
+"id": "led_16384_0.3_05",
+"N": 16384,
+"eps": 0.3,
+"kind": "pt",
+"cap": 56.1404,
+"holds": [
+"CN3s",
+"OL4",
+"T1P",
+"T1s",
+"T5q",
+"TSF",
+"WZ3"
+],
+"breaks": [
+"HLmu",
+"MLB",
+"ODDc",
+"W635"
+],
+"cut": null,
+"drop": null,
+"file": "x/rev/pred/worlds/led_16384_0.3_05.json",
+"l": 4,
+"odd": [
+"CN3s"
+],
+"parity": "110",
+"spec_ratio": [
+8.3407,
+7.1657,
+8.036
+],
+"transport": null
+},
+{
+"id": "led_16384_0.3_06",
+"N": 16384,
+"eps": 0.3,
+"kind": "pt",
+"cap": 6.1905,
+"holds": [
+"HLmu",
+"MLB",
+"OL4",
+"T1P",
+"T1s",
+"T5q",
+"TSF"
+],
+"breaks": [
+"CN3s",
+"ODDc",
+"W635",
+"WZ3"
+],
+"cut": null,
+"drop": null,
+"file": "x/rev/pred/worlds/led_16384_0.3_06.json",
+"l": 4,
+"odd": [],
+"parity": "101",
+"spec_ratio": [
+2.6973,
+2.8269,
+3.1236
+],
+"transport": null
+},
+{
+"id": "led_16384_0.3_07",
+"N": 16384,
+"eps": 0.3,
+"kind": "pt",
+"cap": 3.3907,
+"holds": [
+"HLmu",
+"MLB",
+"T1P",
+"T1s",
+"T5q",
+"TSF",
+"WZ3"
+],
+"breaks": [
+"CN3s",
+"ODDc",
+"OL4",
+"W635"
+],
+"cut": null,
+"drop": null,
+"file": "x/rev/pred/worlds/led_16384_0.3_07.json",
+"l": 4,
+"odd": [],
+"parity": "011",
+"spec_ratio": [
+2.1793,
+2.4053,
+2.4754
+],
+"transport": null
+},
+{
+"id": "led_16384_0.3_08",
+"N": 16384,
+"eps": 0.3,
+"kind": "pt",
+"cap": 4.1945,
+"holds": [
+"HLmu",
+"OL4",
+"T1P",
+"T1s",
+"T5q",
+"TSF",
+"WZ3"
+],
+"breaks": [
+"CN3s",
+"MLB",
+"ODDc",
+"W635"
+],
+"cut": null,
+"drop": null,
+"file": "x/rev/pred/worlds/led_16384_0.3_08.json",
+"l": 4,
+"odd": [],
+"parity": "110",
+"spec_ratio": [
+2.424,
+2.328,
+2.6679
+],
+"transport": null
+},
+{
+"id": "led_16384_0.3_09",
+"N": 16384,
+"eps": 0.3,
+"kind": "cell",
+"cap": 0.485,
+"holds": [
+"CN3s",
+"HLmu",
+"MLB",
+"ODDc",
+"W635",
+"WZ3"
+],
+"breaks": [
+"OL4",
+"T1P",
+"T1s",
+"T5q",
+"TSF"
+],
+"cut": null,
+"drop": null,
+"file": "x/rev/pred/worlds/led_16384_0.3_09.json",
+"l": 4,
+"odd": [
+"ODDc",
+"W635",
+"CN3s"
+],
+"parity": "011",
+"spec_ratio": [
+1.1755,
+1.1883,
+1.2244
+],
+"transport": null
+},
+{
+"id": "led_16384_0.3_10",
+"N": 16384,
+"eps": 0.3,
+"kind": "pt",
+"cap": 8.736,
+"holds": [
+"CN3s",
+"HLmu",
+"MLB",
+"OL4",
+"W635"
+],
+"breaks": [
+"ODDc",
+"T1P",
+"T1s",
+"T5q",
+"TSF",
+"WZ3"
+],
+"cut": null,
+"drop": null,
+"file": "x/rev/pred/worlds/led_16384_0.3_10.json",
+"l": 4,
+"odd": [
+"W635",
+"CN3s"
+],
+"parity": "101",
+"spec_ratio": [
+3.8251,
+3.1379,
+3.6928
+],
+"transport": null
+},
+{
+"id": "led_16384_0.3_11",
+"N": 16384,
+"eps": 0.3,
+"kind": "pt",
+"cap": 7.6524,
+"holds": [
+"CN3s",
+"HLmu",
+"OL4",
+"W635",
+"WZ3"
+],
+"breaks": [
+"MLB",
+"ODDc",
+"T1P",
+"T1s",
+"T5q",
+"TSF"
+],
+"cut": null,
+"drop": null,
+"file": "x/rev/pred/worlds/led_16384_0.3_11.json",
+"l": 4,
+"odd": [
+"W635",
+"CN3s"
+],
+"parity": "110",
+"spec_ratio": [
+3.5662,
+2.9852,
+3.3613
+],
+"transport": null
+},
+{
+"id": "led_16384_0.3_12",
+"N": 16384,
+"eps": 0.3,
+"kind": "cell",
+"cap": 11.1919,
+"holds": [
+"CN3s",
+"MLB",
+"ODDc",
+"OL4",
+"W635"
+],
+"breaks": [
+"HLmu",
+"T1P",
+"T1s",
+"T5q",
+"TSF",
+"WZ3"
+],
+"cut": null,
+"drop": null,
+"file": "x/rev/pred/worlds/led_16384_0.3_12.json",
+"l": 0,
+"odd": [
+"ODDc",
+"W635",
+"CN3s"
+],
+"parity": "101",
+"spec_ratio": [
+3.0397,
+3.1534,
+3.2369
+],
+"transport": null
+},
+{
+"id": "led_16384_0.3_13",
+"N": 16384,
+"eps": 0.3,
+"kind": "pt",
+"cap": 22.9639,
+"holds": [
+"CN3s",
+"MLB",
+"OL4",
+"T1P",
+"W635"
+],
+"breaks": [
+"HLmu",
+"ODDc",
+"T1s",
+"T5q",
+"TSF",
+"WZ3"
+],
+"cut": null,
+"drop": null,
+"file": "x/rev/pred/worlds/led_16384_0.3_13.json",
+"l": 1,
+"odd": [
+"W635",
+"CN3s"
+],
+"parity": "101",
+"spec_ratio": [
+7.0743,
+6.2083,
+5.6236
+],
+"transport": null
+},
+{
+"id": "led_16384_0.3_14",
+"N": 16384,
+"eps": 0.3,
+"kind": "pt",
+"cap": 22.9639,
+"holds": [
+"CN3s",
+"MLB",
+"T1P",
+"W635",
+"WZ3"
+],
+"breaks": [
+"HLmu",
+"ODDc",
+"OL4",
+"T1s",
+"T5q",
+"TSF"
+],
+"cut": null,
+"drop": null,
+"file": "x/rev/pred/worlds/led_16384_0.3_14.json",
+"l": 1,
+"odd": [
+"W635",
+"CN3s"
+],
+"parity": "011",
+"spec_ratio": [
+7.0402,
+6.0697,
+5.799
+],
+"transport": null
+},
+{
+"id": "led_16384_0.3_15",
+"N": 16384,
+"eps": 0.3,
+"kind": "cell",
+"cap": 2.4746,
+"holds": [
+"CN3s",
+"ODDc",
+"OL4",
+"W635",
+"WZ3"
+],
+"breaks": [
+"HLmu",
+"MLB",
+"T1P",
+"T1s",
+"T5q",
+"TSF"
+],
+"cut": null,
+"drop": null,
+"file": "x/rev/pred/worlds/led_16384_0.3_15.json",
+"l": 0,
+"odd": [
+"ODDc",
+"W635",
+"CN3s"
+],
+"parity": "110",
+"spec_ratio": [
+1.7888,
+1.7034,
+1.7757
+],
+"transport": null
+},
+{
+"id": "led_16384_0.3_16",
+"N": 16384,
+"eps": 0.3,
+"kind": "pt",
+"cap": 38.6872,
+"holds": [
+"CN3s",
+"OL4",
+"T1P",
+"W635",
+"WZ3"
+],
+"breaks": [
+"HLmu",
+"MLB",
+"ODDc",
+"T1s",
+"T5q",
+"TSF"
+],
+"cut": null,
+"drop": null,
+"file": "x/rev/pred/worlds/led_16384_0.3_16.json",
+"l": 1,
+"odd": [
+"W635",
+"CN3s"
+],
+"parity": "110",
+"spec_ratio": [
+7.9834,
+6.0757,
+6.2424
+],
+"transport": null
+},
+{
+"id": "led_16384_0.3_17",
+"N": 16384,
+"eps": 0.3,
+"kind": "pt",
+"cap": 34.2113,
+"holds": [
+"HLmu",
+"MLB",
+"OL4",
+"T1P",
+"W635"
+],
+"breaks": [
+"CN3s",
+"ODDc",
+"T1s",
+"T5q",
+"TSF",
+"WZ3"
+],
+"cut": null,
+"drop": null,
+"file": "x/rev/pred/worlds/led_16384_0.3_17.json",
+"l": 4,
+"odd": [
+"W635"
+],
+"parity": "101",
+"spec_ratio": [
+6.0901,
+6.0157,
+6.0116
+],
+"transport": null
+},
+{
+"id": "led_16384_0.3_18",
+"N": 16384,
+"eps": 0.3,
+"kind": "pt",
+"cap": 22.9639,
+"holds": [
+"HLmu",
+"MLB",
+"T1P",
+"W635",
+"WZ3"
+],
+"breaks": [
+"CN3s",
+"ODDc",
+"OL4",
+"T1s",
+"T5q",
+"TSF"
+],
+"cut": null,
+"drop": null,
+"file": "x/rev/pred/worlds/led_16384_0.3_18.json",
+"l": 4,
+"odd": [
+"W635"
+],
+"parity": "011",
+"spec_ratio": [
+6.1777,
+5.1314,
+5.1003
+],
+"transport": null
+},
+{
+"id": "led_16384_0.3_19",
+"N": 16384,
+"eps": 0.3,
+"kind": "pt",
+"cap": 34.2113,
+"holds": [
+"HLmu",
+"OL4",
+"T1P",
+"W635",
+"WZ3"
+],
+"breaks": [
+"CN3s",
+"MLB",
+"ODDc",
+"T1s",
+"T5q",
+"TSF"
+],
+"cut": null,
+"drop": null,
+"file": "x/rev/pred/worlds/led_16384_0.3_19.json",
+"l": 4,
+"odd": [
+"W635"
+],
+"parity": "110",
+"spec_ratio": [
+6.1307,
+6.0057,
+6.0106
+],
+"transport": null
+},
+{
+"id": "led_65536_0.1_00",
+"N": 65536,
+"eps": 0.1,
+"kind": "pt",
+"cap": 5.8494,
+"holds": [
+"CN3s",
+"MLB",
+"ODDc",
+"OL4",
+"W635"
+],
+"breaks": [
+"HLmu",
+"T1P",
+"T1s",
+"T5q",
+"TSF",
+"WZ3"
+],
+"cut": null,
+"drop": null,
+"file": "x/rev/pred/worlds/led_65536_0.1_00.json",
+"l": 0,
+"odd": [
+"ODDc",
+"W635",
+"CN3s"
+],
+"parity": "101",
+"spec_ratio": null,
+"transport": null
+},
+{
+"id": "led_65536_0.1_01",
+"N": 65536,
+"eps": 0.1,
+"kind": "cell",
+"cap": 0.4248,
+"holds": [
+"CN3s",
+"MLB",
+"ODDc",
+"W635",
+"WZ3"
+],
+"breaks": [
+"HLmu",
+"OL4",
+"T1P",
+"T1s",
+"T5q",
+"TSF"
+],
+"cut": null,
+"drop": null,
+"file": "x/rev/pred/worlds/led_65536_0.1_01.json",
+"l": 0,
+"odd": [
+"ODDc",
+"W635",
+"CN3s"
+],
+"parity": "011",
+"spec_ratio": null,
+"transport": null
+},
+{
+"id": "led_65536_0.1_02",
+"N": 65536,
+"eps": 0.1,
+"kind": "pt",
+"cap": 5.8494,
+"holds": [
+"CN3s",
+"MLB",
+"OL4",
+"T1P",
+"T1s"
+],
+"breaks": [
+"HLmu",
+"ODDc",
+"T5q",
+"TSF",
+"W635",
+"WZ3"
+],
+"cut": null,
+"drop": null,
+"file": "x/rev/pred/worlds/led_65536_0.1_02.json",
+"l": 2,
+"odd": [
+"CN3s"
+],
+"parity": "101",
+"spec_ratio": null,
+"transport": null
+},
+{
+"id": "led_65536_0.1_03",
+"N": 65536,
+"eps": 0.1,
+"kind": "pt",
+"cap": 66.6792,
+"holds": [
+"CN3s",
+"MLB",
+"OL4",
+"T1P",
+"W635"
+],
+"breaks": [
+"HLmu",
+"ODDc",
+"T1s",
+"T5q",
+"TSF",
+"WZ3"
+],
+"cut": null,
+"drop": null,
+"file": "x/rev/pred/worlds/led_65536_0.1_03.json",
+"l": 1,
+"odd": [
+"W635",
+"CN3s"
+],
+"parity": "101",
+"spec_ratio": null,
+"transport": null
+},
+{
+"id": "led_65536_0.1_04",
+"N": 65536,
+"eps": 0.1,
+"kind": "cell",
+"cap": 1.3679,
+"holds": [
+"CN3s",
+"MLB",
+"T1P",
+"T1s",
+"WZ3"
+],
+"breaks": [
+"HLmu",
+"ODDc",
+"OL4",
+"T5q",
+"TSF",
+"W635"
+],
+"cut": null,
+"drop": null,
+"file": "x/rev/pred/worlds/led_65536_0.1_04.json",
+"l": 2,
+"odd": [
+"CN3s"
+],
+"parity": "011",
+"spec_ratio": null,
+"transport": null
+},
+{
+"id": "led_65536_0.1_05",
+"N": 65536,
+"eps": 0.1,
+"kind": "pt",
+"cap": 53.7773,
+"holds": [
+"CN3s",
+"MLB",
+"T1P",
+"W635",
+"WZ3"
+],
+"breaks": [
+"HLmu",
+"ODDc",
+"OL4",
+"T1s",
+"T5q",
+"TSF"
+],
+"cut": null,
+"drop": null,
+"file": "x/rev/pred/worlds/led_65536_0.1_05.json",
+"l": 1,
+"odd": [
+"W635",
+"CN3s"
+],
+"parity": "011",
+"spec_ratio": null,
+"transport": null
+},
+{
+"id": "led_65536_0.1_06",
+"N": 65536,
+"eps": 0.1,
+"kind": "pt",
+"cap": 7.0556,
+"holds": [
+"MLB",
+"OL4",
+"T1P",
+"T1s",
+"T5q"
+],
+"breaks": [
+"CN3s",
+"HLmu",
+"ODDc",
+"TSF",
+"W635",
+"WZ3"
+],
+"cut": null,
+"drop": null,
+"file": "x/rev/pred/worlds/led_65536_0.1_06.json",
+"l": 3,
+"odd": [],
+"parity": "101",
+"spec_ratio": null,
+"transport": null
+},
+{
+"id": "led_65536_0.1_07",
+"N": 65536,
+"eps": 0.1,
+"kind": "pt",
+"cap": 5.4129,
+"holds": [
+"MLB",
+"T1P",
+"T1s",
+"T5q",
+"WZ3"
+],
+"breaks": [
+"CN3s",
+"HLmu",
+"ODDc",
+"OL4",
+"TSF",
+"W635"
+],
+"cut": null,
+"drop": null,
+"file": "x/rev/pred/worlds/led_65536_0.1_07.json",
+"l": 3,
+"odd": [],
+"parity": "011",
+"spec_ratio": null,
+"transport": null
+}
+],
+"cell": [
+"cell_16384_0.2",
+"cell_16384_0.25",
+"cell_16384_0.3",
+"cell_16384_0.35",
+"cell_16384_0.4",
+"cell_65536_0.2"
+],
+"two_sided": {
+"programs": "x/rev/gen/R4/two.py, two_sa.py (vertex-cover and stripe worlds), x/rev/gen/V2/ (window k=(log N)^a, cap 2+O(sqrt(k)/log N))",
+"law": "x/rev/gen/V2/law.json"
+},
+"named": {
+"file": "x/rev/pred/lib.py",
+"worlds": [
+"real",
+"liouville",
+"random",
+"rough",
+"hole",
+"odd",
+"rough100",
+"rough300"
+]
+}
+}

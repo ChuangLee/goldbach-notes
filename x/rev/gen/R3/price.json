@@ -2,17 +2,17 @@
 "unit": "pi(X)=1-B*(I(1/2))/B*(I(1/2)+X), B*=min cap of a prime-free selector world, data tolerance sqrt(sum f^2) (tau=1); pi=1: X alone leaves no prime-free world; shift_log2=log2(B*(th2,+X)/B*(th2)), None=+inf",
 "leaf": {
 "OLd": {
-"pi": 0.9319,
+"pi": 0.9519,
 "pm": "hard:OL",
 "d": 0.6331
 },
 "OLa": {
-"pi": 0.9319,
+"pi": 0.9519,
 "pm": "hard:OL",
 "d": 0.6331
 },
 "RLd": {
-"pi": 0.3728,
+"pi": 0.3836,
 "pm": "hard:RLd",
 "d": 0.0349
 },
@@ -78,22 +78,22 @@
 "pm": "fam:TAU4"
 },
 "RC3a": {
-"pi": -0.0,
+"pi": 0.0,
 "pm": "hard:RC3",
 "d": -0.0767
 },
 "RC3b": {
-"pi": -0.0,
+"pi": 0.0,
 "pm": "hard:RC3",
 "d": -0.0767
 },
 "RC3c": {
-"pi": -0.0,
+"pi": 0.0,
 "pm": "hard:RC3",
 "d": -0.0767
 },
 "RC3d": {
-"pi": -0.0,
+"pi": 0.0,
 "pm": "hard:RC3",
 "d": -0.0767
 },

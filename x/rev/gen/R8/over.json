@@ -1,0 +1,14 @@
+{
+"T1P": {
+"stmt": "T_1(N)=sum_{p<N} lam(N-p) = O(kap pi(N)/log N), kap<2 (rate one log beyond o(pi(N))); real kappa=|T_1|log N/pi(N): max 1.28, .66, .47 over 1500 even N in each of [2^14,2^16), [2^16,2^18), [2^18,2^20) (gen/R8/target.json); T_1 has a negative centre ordered by S(N), see T1c"
+},
+"T1s": {
+"stmt": "T_1(N) known to sqrt(pi(N)) around its true value (the LP datum is centred at the real T_1); read as T_1=0+-sqrt(pi(N)) it fails at real N: |T_1|/sqrt(pi) median .82, q95 2.8, max 7.8 on 4500 even N in [2^14,2^20) (gen/R8/target.json, t1var.json)"
+},
+"OL4": {
+"stmt": "L_S <= delta M_S on S_u (delta=0 at u=4: OL); truth m(u)/omega(u)=-.0216 (u=4), -.0018 (u=5); on S_4 (Omega<=3) identical to C2_S <= P_S + C3_S, i.e. rough-semiprime share C2/M <= 1/2: real max .482, .479, .473 on the three windows of gen/R8/target.json (limit .4884); graded form OLg; hand-off leaf H1 (x/rev/final.json)"
+},
+"MLB": {
+"stmt": "M_S >= 2 kappa J(u) X on S_u (u=4): budget form rho0(th1,N) - sl*eps >= 2 kappa J(4) P/M with sl = .353 log N (N=2^14..2^20), rho0 = .938,.942,.907,.852; eps*(K/2) = 16384:0.1119, 65536:0.1104, 262144:0.0934, 1048576:0.0702 against 1/log N = .103,.090,.080,.072: crossed between 2^18 and 2^20; asymptotic form: lower-bound linear sieve for a=N at level th1>=.585 (kappa=K/2), .60 (kappa=4), .505 (kappa=2); hand-off leaf H2 (x/rev/final.json); kappa-family: MLB(kappa) reached 2.04 [d] / 2.86 [n], WZ3(kappa) known at kappa>=K/2=3.39, switching parity limit kappa=2; V4 (Buchstab exchange on the failing shell) running at round-8 close"
+}
+}

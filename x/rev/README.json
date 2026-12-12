@@ -1,0 +1,203 @@
+{
+"round": 8,
+"cwd": "repo root",
+"build": "tools/run-limited.sh -m 1 python3 x/rev/gen/R3/table.py && tools/run-limited.sh -m 1 python3 x/rev/gen/R4/table.py && tools/run-limited.sh -m 1 python3 x/rev/gen/R5/table.py && tools/run-limited.sh -m 1 python3 x/rev/gen/R6/table.py && tools/run-limited.sh -m 1 python3 x/rev/gen/R7/alg.py && tools/run-limited.sh -m 1 python3 x/rev/gen/R7/mlb.py && tools/run-limited.sh -m 1 python3 x/rev/gen/R7/c3growth.py && tools/run-limited.sh -m 1 python3 x/rev/gen/R7/table.py && tools/run-limited.sh -m 1 python3 x/rev/gen/R8/target.py && tools/run-limited.sh -m 1 python3 x/rev/gen/R8/t1var.py && tools/run-limited.sh -m 1 python3 x/rev/gen/R8/final.py && tools/run-limited.sh -m 1 python3 x/rev/build.py 8 && tools/run-limited.sh -m 1 python3 x/rev/gen/R8/readme.py",
+"products": {
+"x/rev/tree.jsonl": {
+"cmd": "tools/run-limited.sh -m 1 python3 x/rev/build.py 8",
+"sha256": "ef4a09e5b9ee2a4d3d9580b1fb9e41130d5ebd9618f8d886ac1f60a266be005b",
+"bytes": 71886
+},
+"x/rev/cuts.jsonl": {
+"cmd": "tools/run-limited.sh -m 1 python3 x/rev/build.py 8 (rounds 1-7 rows kept from earlier builds)",
+"sha256": "21425502a9edd2822fafece6fb53ba390da828fe5b9a2a25fef6b5fd4cb2cd04",
+"bytes": 43774
+},
+"x/rev/summary.json": {
+"cmd": "tools/run-limited.sh -m 1 python3 x/rev/build.py 8",
+"sha256": "1c29ec7083eb125c58cc08906bb07d93e0ff1ac3ef3513769a0104d4adea0217",
+"bytes": 6139
+},
+"x/rev/laws.jsonl": {
+"cmd": "tools/run-limited.sh -m 1 python3 x/rev/gen/R7/alg.py && tools/run-limited.sh -m 1 python3 x/rev/gen/R8/final.py",
+"sha256": "1e5a8acebe4126420a355e4531932b90226c5fc9e5e20610d00789df27cd0829",
+"bytes": 6562
+},
+"x/rev/final.json": {
+"cmd": "tools/run-limited.sh -m 1 python3 x/rev/gen/R8/final.py",
+"sha256": "2048532ed6d71bebd3c8bc221109d45e933b9ee5549764b27eee05e5a3df0f67",
+"bytes": 15436
+},
+"x/rev/kill.json": {
+"cmd": "tools/run-limited.sh -m 1 python3 x/rev/gen/R8/final.py",
+"sha256": "bb64f8ba55e3c7750ad587a4613acabfb8b5352980cf83acfcfad7c2c6320df4",
+"bytes": 8128
+},
+"x/rev/worlds.json": {
+"cmd": "tools/run-limited.sh -m 1 python3 x/rev/gen/R8/final.py",
+"sha256": "484644b170bbc9e123b2a16e876d0cc4b6ad787bb3e73780c720aa97eaea2894",
+"bytes": 20691
+},
+"x/rev/meta.json": {
+"cmd": "static (round 8)",
+"sha256": "8bbc40d5c9f246d9883a9e7b562544bb27d8985ff47a5dc19b518984a52cf3af",
+"bytes": 8404
+},
+"x/rev/plan.json": {
+"cmd": "static",
+"sha256": "9e9fb226f16e81e25823b23821755c415b9984bfb35b76156cd0a8ed9547863d",
+"bytes": 15220
+},
+"x/rev/spec.json": {
+"cmd": "static",
+"sha256": "7dd2846cc84d7ba11daf9614976621dbf4399d8691dc2a032600f5b8e7378094",
+"bytes": 8029
+},
+"x/rev/gen/R3/table.json": {
+"cmd": "tools/run-limited.sh -m 1 python3 x/rev/gen/R3/table.py",
+"sha256": "e08aad89fff68faa8ef6f2d902de06f44cae7c2c9d23f8f6aedb2d318da79094",
+"bytes": 55338
+},
+"x/rev/gen/R4/table.json": {
+"cmd": "tools/run-limited.sh -m 1 python3 x/rev/gen/R4/table.py",
+"sha256": "b05d4b1f7c51171e1486793617b28b262c14f3c9db39c607a1c13546fc1784d9",
+"bytes": 70351
+},
+"x/rev/gen/R5/table.json": {
+"cmd": "tools/run-limited.sh -m 1 python3 x/rev/gen/R5/table.py",
+"sha256": "da6bb50dc7df27e092d5244857b5bf08086d63b82d5d02f368829fb6349070a7",
+"bytes": 99887
+},
+"x/rev/gen/R6/table.json": {
+"cmd": "tools/run-limited.sh -m 1 python3 x/rev/gen/R6/table.py",
+"sha256": "b489a34326f45f00e291aa3128292301732b8163621386b6c63bb5dd6f9118b7",
+"bytes": 50928
+},
+"x/rev/gen/R7/table.json": {
+"cmd": "tools/run-limited.sh -m 1 python3 x/rev/gen/R7/table.py",
+"sha256": "37f794b454afe4cdc223f5b6d4fb56b861b0e800fad8ba2616d3380223e6abba",
+"bytes": 47382
+},
+"x/rev/gen/R7/alg.json": {
+"cmd": "tools/run-limited.sh -m 1 python3 x/rev/gen/R7/alg.py",
+"sha256": "dddb2ae8598db0ca82ac4f262453ed7772d731642aaf008c3c4d18cc3a14964b",
+"bytes": 8778
+},
+"x/rev/gen/R8/target.json": {
+"cmd": "tools/run-limited.sh -m 1 python3 x/rev/gen/R8/target.py",
+"sha256": "868b4d1e19fc0e3800ed593ef52993bf74f4093d83fa567c55f5f002965143c3",
+"bytes": 6883
+},
+"x/rev/gen/R8/t1var.json": {
+"cmd": "tools/run-limited.sh -m 1 python3 x/rev/gen/R8/t1var.py",
+"sha256": "5086d9de536fcd9126300b85e718c0611560d76022915c86529d2a939f7d5c4b",
+"bytes": 770
+},
+"x/rev/gen/R8/olgrade.jsonl": {
+"cmd": "tools/run-limited.sh -m 2 python3 x/rev/gen/R8/olgrade.py 16384 0.1,0.03,0.3 ; -m 3 ... 65536 0.1 (appends)",
+"sha256": "5bc1fdbfd74d6c71541727744a60c3634e341a24eafb27aa53a81fe0b7b16d0e",
+"bytes": 4336
+},
+"x/rev/pred/worlds.json": {
+"cmd": "tools/run-limited.sh -m 2 python3 x/rev/pred/lib.py all 65536 262144",
+"sha256": "8b0a8119979d63fb228c3c65ca364938108bc4cd9ff6e4ad21f573d9ab607841",
+"bytes": 4666
+},
+"x/rev/pred/scan-real.json": {
+"cmd": "tools/run-limited.sh -m 2 python3 x/rev/pred/scan.py",
+"sha256": "a8cc773e18771a17668acbee79c5915262aba66eed51cb250b784350181ed262",
+"bytes": 672
+}
+},
+"world_programs": {
+"x/rev/pred/worlds/cell.py": "3c8679f44c0c7b3f8946d71d2565b6c8d6507ee522cd30530eb7067d3caea04b",
+"x/rev/pred/worlds/cell_16384_0.2.json": "2ea37f8e1550c5995079b3fecaa9152b93b6e1221abbc91090be72a2188f7500",
+"x/rev/pred/worlds/cell_16384_0.25.json": "35a88d112e16fbb47286640d3100292baf1de5f368cee47550cd0d1e8104ab6a",
+"x/rev/pred/worlds/cell_16384_0.3.json": "7515891df4e9a93ecf4e8097b210c462c53cf9819fba8260d394b24b8f3f0186",
+"x/rev/pred/worlds/cell_16384_0.35.json": "e577eeb37067c4fd68b60ddefd0e6b822a52cb7e38b52d3c8c922ef97f50f556",
+"x/rev/pred/worlds/cell_16384_0.4.json": "23994c02c15a60877b46b27013767e9bcd0358346b62758703b5b970bbd9cb29",
+"x/rev/pred/worlds/cell_65536_0.2.json": "3f3d8b1d699a5b41125d928da5ce87402dbf895ee50463748d90f02e6ec8a2e5",
+"x/rev/pred/worlds/cheap_16384_0.1_CN3s-T5q.json": "c736c9424a5e8ace0d540f468fb424372fc5a22bf4a2cb4d5e1594c5dc91c3a7",
+"x/rev/pred/worlds/cheap_16384_0.1_HLmu.json": "0373f18dc5c3fa3d847063b2701aca131b975762cd7021e321f98ae49cd306cd",
+"x/rev/pred/worlds/cheap_16384_0.1_OL4-MLB-WZ3.json": "b54454cc596aa0849eb211467968e81f1a3520a3abcc5179ea95994805656f37",
+"x/rev/pred/worlds/cheap_16384_0.1_T1P-ODDc.json": "dba001085c96cd1ef95c65417f0d1c2d633c876cb0708ecc3fcb3dee5ae3f574",
+"x/rev/pred/worlds/cheap_16384_0.1_T1s-W635.json": "a9778ffa85eeb8ac0a794cb660ba09091f14b50f9fe94f33133ae6a32399b7d5",
+"x/rev/pred/worlds/cheap_16384_0.1_TSF.json": "3979fc2728cf5406e7d7cf47d8d86778a135095ce48ccbf2f156fb323fc5df23",
+"x/rev/pred/worlds/cheap_16384_0.3_CN3s-T5q.json": "4c3cfc39ab1f2de90d07264c3eaf9c963a5322b8f818db151ebc08440edbcd56",
+"x/rev/pred/worlds/cheap_16384_0.3_HLmu.json": "7f5dfad79c51e7e71de829c7e07665f89c200b856f51d15a14ccd2607040be85",
+"x/rev/pred/worlds/cheap_16384_0.3_OL4-MLB-WZ3.json": "ff7f70933d7caf0618310714edc3c592f6fcabf7b91c7318ab4ab65a5363d8c5",
+"x/rev/pred/worlds/cheap_16384_0.3_T1P-ODDc.json": "40313022abdd1a30fe896ec7adf5c13b9dfaee69b7bf5142448484c8525a3bea",
+"x/rev/pred/worlds/cheap_16384_0.3_T1s-W635.json": "5b2cba2e5a8c0ddb0cc5f293c544ce3f2a2d9db6147538de4c8802a504205cf8",
+"x/rev/pred/worlds/cheap_16384_0.3_TSF.json": "6b8cbd47580e595783d0a0a880b68fee81fae6e7b25e18b8a6582d21fb45aaa8",
+"x/rev/pred/worlds/cheap_65536_0.1_CN3s-T5q.json": "4c5d8ceac7d6c73514f877fbf6b37fae012864d2be9483c4a9a75124249855b9",
+"x/rev/pred/worlds/cheap_65536_0.1_HLmu.json": "8449384f2d3163422ad4812a24c7f759f7905227f45726f23473d11540db58e5",
+"x/rev/pred/worlds/cheap_65536_0.1_OL4-MLB-WZ3.json": "a2aa35aeb22e925a1d59f9d90bcf9d61ef2bcb5251f6da50bc611c693b8dde67",
+"x/rev/pred/worlds/cheap_65536_0.1_T1P-ODDc.json": "d11dd1e4e6bc3c5ce40bb8ac3fefcdbe6296947a2cd1433a1a9ab3478f47089c",
+"x/rev/pred/worlds/cheap_65536_0.1_T1s-W635.json": "775a99b012f56948ada7856977a1cb06335e43c6471e2bde5751d542104c2f30",
+"x/rev/pred/worlds/cheap_65536_0.1_TSF.json": "cb1f82be4afe3e12a115a268b60f915015ded4b0b93315d7353516ffcb50fe23",
+"x/rev/pred/worlds/led.py": "2b9efffcea88e565e4b9de3796620c26d288ed1a69d1408c27147ef71829bb6c",
+"x/rev/pred/worlds/led_16384_0.1_00.json": "27680e91f0110168beb6a0db44407ef6507d6591614232e2f682e63fb3516ba9",
+"x/rev/pred/worlds/led_16384_0.1_01.json": "c1b5609b04537d09677f9951b2ee3b67bf0f92d83fc894585b5c004ef97fed62",
+"x/rev/pred/worlds/led_16384_0.1_02.json": "6aeafa468a69723684788aaf44ef4a63ce90c57e684c2e240eb68704ddca9a96",
+"x/rev/pred/worlds/led_16384_0.1_03.json": "f3f58da6b4b0163000d8f35570989bdc74a2fa169c361f712f2dfca55d8378df",
+"x/rev/pred/worlds/led_16384_0.1_04.json": "266aff678af57127dfa5be3da9e54d7d0a6e122c3375cf6336a52bd66b5f66cf",
+"x/rev/pred/worlds/led_16384_0.1_05.json": "7e6a66df3575d51cf66ec69cc7c270e3f7540fe3bd55125c42f1b810d604f189",
+"x/rev/pred/worlds/led_16384_0.3_00.json": "5bd70efe089b6ab245e85155533c1a0431a751e2e66dca4a886cacbea326813f",
+"x/rev/pred/worlds/led_16384_0.3_01.json": "18d16f44dfd8cdc94f90a07ef885bca24f7ddad05f400c32f536d327599f79ec",
+"x/rev/pred/worlds/led_16384_0.3_02.json": "c7fecf081878696acc3e88f40826ef6abf105795c0b83d2438f6bc699c086109",
+"x/rev/pred/worlds/led_16384_0.3_03.json": "11bb1565447b8c641d807326e594d435c5943052c387a2e2cccf2b6347f9180d",
+"x/rev/pred/worlds/led_16384_0.3_04.json": "2c9ad8439145d04a5c6c30387961307ed162cfb818a253099bae17ac949796b6",
+"x/rev/pred/worlds/led_16384_0.3_05.json": "801d4f2bcf49eb41af3638b4f3f979af79cd1f665a6ef4988094ff232d5a53af",
+"x/rev/pred/worlds/led_16384_0.3_06.json": "cd3a4afc3f2447e09fc200e7a31d7cd81a8106f6d1e6a0dd4e25786fd9aef67b",
+"x/rev/pred/worlds/led_16384_0.3_07.json": "7a7bf651bb5843585be217d1b3ea2acf9a0242744d5d99681a44d07d075ef555",
+"x/rev/pred/worlds/led_16384_0.3_08.json": "96b073cac92cf44ce4612064834984de3c732912148d9cfb7bc86a1330b95a4e",
+"x/rev/pred/worlds/led_16384_0.3_09.json": "68eb25e2366b0d6e72474e8a87f99fbe8ba3815fd15362058c6826853f00723d",
+"x/rev/pred/worlds/led_16384_0.3_10.json": "69b300d963a3c35d37256b73cf5b3f33d5e6ca578dc6c0b30ed50946dd12ca06",
+"x/rev/pred/worlds/led_16384_0.3_11.json": "a240942933dc9c2d4a020658174fcd88b8ce6c7c211ac1445a02e77f9daab0fa",
+"x/rev/pred/worlds/led_16384_0.3_12.json": "cec0d09d589b3b0e360f2d27e83b2dfc83c5e8051d7b9c8faa217503c2928efa",
+"x/rev/pred/worlds/led_16384_0.3_13.json": "cf9e7b4e8481fdfa4cb47b3df1ca3e469cc103fd128b4290f1e327ee0ab1c8e1",
+"x/rev/pred/worlds/led_16384_0.3_14.json": "ce70eecdf49e03660d21c32b34951d15f487df560e1f7292c9ba078672e25245",
+"x/rev/pred/worlds/led_16384_0.3_15.json": "8f70097ed0cac0e46cc58cc69376873e19df3a3a62642770dcd852fc6a1b1620",
+"x/rev/pred/worlds/led_16384_0.3_16.json": "507e8b5342f25d3e5ac5c7fca0cf65c6780a4c8563952d8f70b2a603917b0145",
+"x/rev/pred/worlds/led_16384_0.3_17.json": "4593e48882410fc4ad3b82eb15ceb3cf6dcc76c529c78afecc12266ae3d8cbb7",
+"x/rev/pred/worlds/led_16384_0.3_18.json": "0a9aa78ac1ae8f01189711ad57a05eba86dc848cf17465278c5216214863a2b7",
+"x/rev/pred/worlds/led_16384_0.3_19.json": "dd382bf0d8833920e75fac4f358b5c6842e8f4e1d04b1e8b1f30d9d054b881c7",
+"x/rev/pred/worlds/led_65536_0.1_00.json": "407a95b97bf2b4f9ca5142cf7ff1058f31947398336ca62b379a1e83dad83685",
+"x/rev/pred/worlds/led_65536_0.1_01.json": "4c628d5b42ca5ae99b4b9080cdb28b80ff51386a618c33647f0020479cf29171",
+"x/rev/pred/worlds/led_65536_0.1_02.json": "90175c22b82b18737f3db26f3f8bb8a9fe923c46453eefeff3cfc48140a21a03",
+"x/rev/pred/worlds/led_65536_0.1_03.json": "8d4741dc74e6a9a1ea65d4661626c7588b24392ec889dd1b2673dc13c35b746c",
+"x/rev/pred/worlds/led_65536_0.1_04.json": "9a580918f74758025647c9a86742379551d327ec6baaaba7279ba6dee9fd979c",
+"x/rev/pred/worlds/led_65536_0.1_05.json": "9097c62fa8c5b9aa6f8839fedc4bb9e1d8e2312303b55d12c07e174a0a103e02",
+"x/rev/pred/worlds/led_65536_0.1_06.json": "c39cdcdacd96de0a3ea0777a87d0efcfc4b84ee86a9f63fc4fc7fa4257141f67",
+"x/rev/pred/worlds/led_65536_0.1_07.json": "939b3cda2fc7fc213546e40dab9f3cd83fe0f67819aa2debdbc99b15bfd65495"
+},
+"raw_rows": {
+"x/rev/gen/R2/gp.jsonl": "85b0fa9b4b9954fc63727804b29c5201ab651a529d80de900735b7e89e6cbab1",
+"x/rev/gen/R2/lp_cap.jsonl": "27935b901908010ec0e09535ef6f369d7a447913a9be83c6754f51ad7b686c4f",
+"x/rev/gen/R2/lp_fake.jsonl": "66e6ff9cd9cd28d9b72449cd67c4db754dad33725ecb287d8222e967f19679fd",
+"x/rev/gen/R3/price.jsonl": "e3287029bdf3a9997453741f04aabc9ec37e27c31ecaac32a6f82ce6d1ecff0c",
+"x/rev/gen/R4/bv.jsonl": "0929ee414747d89307b0a51362a71659bcb8b3485e9ebf6222db74c19708af1b",
+"x/rev/gen/R4/corner.jsonl": "fd96fba1a80e216ef102b67d6b8be44fd8744d94b8432995e54ec24b3c423cb1",
+"x/rev/gen/R4/grh.jsonl": "cf7861b42e2c01a94a88517cc6dcf58b7eafd87a4921ae80072ffdf9d8a97599",
+"x/rev/gen/R4/relax.jsonl": "ca4a3582515bdbedb74868486b15a3d4804981c42616a87733756930eecdeb85",
+"x/rev/gen/R4/spec.jsonl": "d27bc34b028773b2cf733b9bfd9360653c96d2b88c8543df8485dbc789cc51bf",
+"x/rev/gen/R4/two.jsonl": "1618e93c7216c89f12d15cb741d20d5f0ebbf46f0f9db23c82ff12429b030917",
+"x/rev/gen/R4/wall.jsonl": "fd89c713ff3600e2e10825e7cc42e3c57e36bb9b7760431d64ec16fa2b42e296",
+"x/rev/gen/R5/near.jsonl": "ea6f2879d31a63743b48a8782d3ec7eef5ddc646e35255216b282c414cbc4c00",
+"x/rev/gen/R6/kill.jsonl": "687f2dbff12f07567696bf5064c9b158dc83e81cf412cb65dc6bab2bac6e6fbc",
+"x/rev/gen/R6/rough6.jsonl": "6a8141024d9470704448f4f2aa8d76cc513228deebc3d7396e6effbb0f372996",
+"x/rev/gen/R6/skel.jsonl": "13218dbb273e7777d86ed52a841a6977bdfa37439a9dc26d858884b172df3bfa",
+"x/rev/gen/R6/surv.jsonl": "0a0911ecb7decb56e8d32e3d16a3b40eaef5ec47ccb7126f134b959bfbd0edd9",
+"x/rev/gen/R7/axis.jsonl": "cae7db6c2aa154dd96347058f97eac58b17665ee3e31f5ff5c7b8104257c6840",
+"x/rev/gen/R7/energy.jsonl": "7a3d8017b9ccc4a36af7491a55a900cf0f415b35c991081e0aa6ed9740518cf7",
+"x/rev/gen/R7/ii.jsonl": "3c6c3e96c0081072be40a56190fc896ca0614c1216f63c2b691361e52c4a54a7",
+"x/rev/gen/R7/iidiag.jsonl": "e51632d6b4466ecb903e892796f192f6a7befa5116f9fd7710714b6d4d5863bd",
+"x/rev/gen/R7/pbit.jsonl": "c76b864bb6865ac68d318240301d4be904ec6ab26bc1863ee85d16b332fd7a81",
+"x/rev/gen/R8/olgrade.jsonl": "5bc1fdbfd74d6c71541727744a60c3634e341a24eafb27aa53a81fe0b7b16d0e",
+"x/rev/gen/V1/leaves.jsonl": "bf6b912bcaf813f978a78bf6da3dc683432636acae64ef97949346208c39e499",
+"x/rev/gen/V2/surface.jsonl": "3159135c0f81fc09eac118528215245eb826a8709b07e26c7fd3002208187906"
+},
+"world_cmd": "led_*, cheap_*: tools/run-limited.sh -m 3 python3 x/rev/gen/R6/kill.py N eps enum,cheap ; cell_*: x/rev/gen/R4/wall.py ; loader x/rev/pred/worlds/led.py",
+"raw_note": "raw LP rows are inputs of the table.py aggregators; each file's generating line is the RUN header of the script of the same stem; rows produced on [B] carry the bus job id in x/bus.jsonl",
+"verify": "python3 -c \"import json,hashlib;R=json.load(open('x/rev/README.json'));bad=[k for g in ('products',) for k,v in R[g].items() if k!='x/rev/README.json' and hashlib.sha256(open(k,'rb').read()).hexdigest()!=v['sha256']];print(bad or 'ok')\""
+}
