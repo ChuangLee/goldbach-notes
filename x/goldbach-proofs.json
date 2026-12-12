@@ -1,0 +1,44 @@
+{
+  "repo": "CGandGameEngineLearner/goldbach-proofs",
+  "branch": "main",
+  "last_checked_sha": "33c6594bd881b2ad23e4715a60c2704ca05d8f8f",
+  "commit_utc": "2026-12-12T07:12:33Z",
+  "initial_snapshot": "5e4ba051a2c84b5170d8bc807e45a832722a23be",
+  "priority_paths": [
+    "research/ROADMAP.md",
+    "research/checkpoint/",
+    "research/gaps.json",
+    "lean/Conjectures/Goldbach/"
+  ],
+  "policy": {
+    "methods": "critical_transfer",
+    "claimed_theorems": "use_as_stated_with_hypotheses_and_version",
+    "revisions": "refresh_dependencies"
+  },
+  "inputs": [
+    {
+      "id": "Conjectures.Goldbach.RoughFifthBridge",
+      "path": "lean/Conjectures/Goldbach/RoughFifthBridge.lean",
+      "commit": "5e4ba051a2c84b5170d8bc807e45a832722a23be",
+      "blob": "f895072ef1761664890bb982cca4b1f7ae37179f"
+    },
+    {
+      "id": "LiouvilleAudit.prime_of_signed_budget",
+      "path": "research/checkpoint/LiouvillePrimeExtraction.lean",
+      "commit": "5e4ba051a2c84b5170d8bc807e45a832722a23be",
+      "blob": "c36b3e88a3367cd575a1ba4e5d85e3a589406b36"
+    },
+    {
+      "id": "LiouvilleAudit.prime_of_negative_sum",
+      "path": "research/checkpoint/LiouvillePrimeExtraction.lean",
+      "commit": "5e4ba051a2c84b5170d8bc807e45a832722a23be",
+      "blob": "c36b3e88a3367cd575a1ba4e5d85e3a589406b36"
+    },
+    {
+      "id": "linnik-k3-grh-eh",
+      "path": "research/checkpoint/2026-12-07-linnik-k3-grh-eh/README.md",
+      "commit": "5e4ba051a2c84b5170d8bc807e45a832722a23be",
+      "blob": "de4eada475ba56b390e59a68c1b003e1bab78497"
+    }
+  ]
+}

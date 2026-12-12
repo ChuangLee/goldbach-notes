@@ -1,0 +1,46 @@
+[
+  {
+    "power": 5,
+    "targets": 4095,
+    "samples": 395508,
+    "positive": 4093,
+    "naive_errors": 0,
+    "first": null,
+    "max_excess": 0,
+    "bit_errors": 0,
+    "negative": 2105,
+    "signed": 4093
+  },
+  {
+    "power": 6,
+    "targets": 4095,
+    "samples": 476975,
+    "positive": 4093,
+    "naive_errors": 661,
+    "first": [
+      370,
+      8,
+      9
+    ],
+    "max_excess": 2,
+    "bit_errors": 0,
+    "negative": 1074,
+    "signed": 4093
+  },
+  {
+    "power": null,
+    "targets": 4095,
+    "samples": 711508,
+    "positive": 4093,
+    "naive_errors": 2756,
+    "first": [
+      370,
+      8,
+      9
+    ],
+    "max_excess": 20,
+    "bit_errors": 0,
+    "negative": 400,
+    "signed": 4093
+  }
+]

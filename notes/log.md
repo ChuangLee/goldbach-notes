@@ -1103,3 +1103,7 @@ N 偶、p 奇素 ⇒ u=N−p 奇，Ω(u)=k+1 ⇒ u≥3^{k+1}。k+1>log_3 N 时�
 ## 2026-12-12 · [B] M02、M03 交接
 
 [数值] `x/bus.jsonl` 9–14 · [M02 双读数](../experiments/M02/RESULTS.md) · [M03 匿名记录](../experiments/M03/RESULTS.md)。
+
+## 2026-12-12 · [B] M04 外部跟踪
+
+认领：[B] 跟踪 [goldbach-proofs](https://github.com/CGandGameEngineLearner/goldbach-proofs)，方法批判性迁移，已证明结果按原条件直接引用。[基准](../x/goldbach-proofs.json) · [M04 对照](../experiments/M04/RESULTS.md) · `x/bus.jsonl` 15–16。
