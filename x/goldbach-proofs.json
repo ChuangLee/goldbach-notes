@@ -1,8 +1,8 @@
 {
   "repo": "CGandGameEngineLearner/goldbach-proofs",
   "branch": "main",
-  "last_checked_sha": "b73e1c43abaeb1531c8934f704a958de594cb6ab",
-  "commit_utc": "2026-12-12T20:00:21Z",
+  "last_checked_sha": "995f73409768ea1663d059c9b367d9a08d2dd89e",
+  "commit_utc": "2026-12-12T20:29:36Z",
   "initial_snapshot": "5e4ba051a2c84b5170d8bc807e45a832722a23be",
   "priority_paths": [
     "research/ROADMAP.md",
@@ -5459,28 +5459,232 @@
         8,
         19
       ]
+    },
+    {
+      "id": "Conjectures.Cuts.Task1ee90a51fc18cb9f5c92b41a",
+      "path": "lean/Conjectures/Cuts/Task1ee90a51fc18cb9f5c92b41a.lean",
+      "commit": "995f73409768ea1663d059c9b367d9a08d2dd89e",
+      "blob": "9bc79095d167b7ff86f1a0063f85de9070b3b684",
+      "lines": [
+        6,
+        6
+      ]
+    },
+    {
+      "id": "Conjectures.EmberEdisonNumberTheory.FrontierLinnikProductFejer",
+      "path": "lean/Conjectures/EmberEdisonNumberTheory/FrontierLinnikProductFejer.lean",
+      "commit": "995f73409768ea1663d059c9b367d9a08d2dd89e",
+      "blob": "82ebaba0e275095ed44ea07a6104b39f6bdac906",
+      "lines": [
+        10,
+        33
+      ]
+    },
+    {
+      "id": "Conjectures.EmberEdisonNumberTheory.FrontierLinnikSignedFiveThree",
+      "path": "lean/Conjectures/EmberEdisonNumberTheory/FrontierLinnikSignedFiveThree.lean",
+      "commit": "995f73409768ea1663d059c9b367d9a08d2dd89e",
+      "blob": "e2f0d649cdb535983fc4dde9e2659074587f8ab0",
+      "lines": [
+        10,
+        16
+      ]
+    },
+    {
+      "id": "Conjectures.Erdos.P367",
+      "path": "lean/Conjectures/Erdos/P367.lean",
+      "commit": "995f73409768ea1663d059c9b367d9a08d2dd89e",
+      "blob": "ff771f2185b231634e905825f617ffa7446d337b",
+      "lines": [
+        650,
+        663
+      ]
+    },
+    {
+      "id": "Conjectures.Erdos.P373",
+      "path": "lean/Conjectures/Erdos/P373.lean",
+      "commit": "995f73409768ea1663d059c9b367d9a08d2dd89e",
+      "blob": "2dacea97741cd4d0f8edcccdf1e923776cd49d87",
+      "lines": [
+        777,
+        782
+      ]
+    },
+    {
+      "id": "Conjectures.Erdos.P393",
+      "path": "lean/Conjectures/Erdos/P393.lean",
+      "commit": "995f73409768ea1663d059c9b367d9a08d2dd89e",
+      "blob": "6ce1669898c809dfdea0bba303ba645c81292657",
+      "lines": [
+        37,
+        42
+      ]
+    },
+    {
+      "id": "Conjectures.Erdos.P935",
+      "path": "lean/Conjectures/Erdos/P935.lean",
+      "commit": "995f73409768ea1663d059c9b367d9a08d2dd89e",
+      "blob": "8f5ce965f53b0828f8413477018f6f70e54e46fc",
+      "lines": [
+        536,
+        548
+      ]
+    },
+    {
+      "id": "Conjectures.Erdos.P936",
+      "path": "lean/Conjectures/Erdos/P936.lean",
+      "commit": "995f73409768ea1663d059c9b367d9a08d2dd89e",
+      "blob": "47633d980b3c65b84a32ab76f7e30ef1fb3cece2",
+      "lines": [
+        109,
+        119
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.AlpogeExtendedRiemannHypothesis",
+      "path": "lean/Conjectures/Goldbach/AlpogeExtendedRiemannHypothesis.lean",
+      "commit": "995f73409768ea1663d059c9b367d9a08d2dd89e",
+      "blob": "458fd6d6d219d7855fc93988b4f2e628db84dffd",
+      "lines": [
+        15,
+        18
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.FixedEvenForbiddenRootProductDensity",
+      "path": "lean/Conjectures/Goldbach/FixedEvenForbiddenRootProductDensity.lean",
+      "commit": "995f73409768ea1663d059c9b367d9a08d2dd89e",
+      "blob": "e4f631a042edb5a48578ab852cc9bf079ec8ae1c",
+      "lines": [
+        91,
+        105
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.FixedEvenLeastPrimeBandFreezing",
+      "path": "lean/Conjectures/Goldbach/FixedEvenLeastPrimeBandFreezing.lean",
+      "commit": "995f73409768ea1663d059c9b367d9a08d2dd89e",
+      "blob": "2b255d968748fb3b0e1faa8f77dd757fccf19d68",
+      "lines": [
+        54,
+        82
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.FixedEvenMovingExactCenterEnergy",
+      "path": "lean/Conjectures/Goldbach/FixedEvenMovingExactCenterEnergy.lean",
+      "commit": "995f73409768ea1663d059c9b367d9a08d2dd89e",
+      "blob": "ae5a2f77533b9e7c504a09ae41cdc0badcd3de30",
+      "lines": [
+        821,
+        837
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.FixedEvenPairedVectorSieveLowerTail",
+      "path": "lean/Conjectures/Goldbach/FixedEvenPairedVectorSieveLowerTail.lean",
+      "commit": "995f73409768ea1663d059c9b367d9a08d2dd89e",
+      "blob": "dbbc96b78e81b435ffc7e83751f6042906f9c1e8",
+      "lines": [
+        3,
+        23
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.FixedEvenRoughSimplexCoefficientSign",
+      "path": "lean/Conjectures/Goldbach/FixedEvenRoughSimplexCoefficientSign.lean",
+      "commit": "995f73409768ea1663d059c9b367d9a08d2dd89e",
+      "blob": "61e302c2bae574bf360f5453219365bff5a7998c",
+      "lines": [
+        53,
+        70
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.FixedEvenShortDivisorEventDomination",
+      "path": "lean/Conjectures/Goldbach/FixedEvenShortDivisorEventDomination.lean",
+      "commit": "995f73409768ea1663d059c9b367d9a08d2dd89e",
+      "blob": "9bc59fbfab71df4da21871320a256a4660d1960b",
+      "lines": [
+        80,
+        102
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.FixedEvenSmallPrimeDivisorPairing",
+      "path": "lean/Conjectures/Goldbach/FixedEvenSmallPrimeDivisorPairing.lean",
+      "commit": "995f73409768ea1663d059c9b367d9a08d2dd89e",
+      "blob": "b0f8a8113df4c123836e89f085053fb7d24c7206",
+      "lines": [
+        3,
+        18
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.FixedEvenStripMovingZerosLogIntegral",
+      "path": "lean/Conjectures/Goldbach/FixedEvenStripMovingZerosLogIntegral.lean",
+      "commit": "995f73409768ea1663d059c9b367d9a08d2dd89e",
+      "blob": "46fff6d76c23b836b2f3f910917ca3ef51bc0a8a",
+      "lines": [
+        284,
+        297
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.FixedEvenStripTwoBoundaryLogarithms",
+      "path": "lean/Conjectures/Goldbach/FixedEvenStripTwoBoundaryLogarithms.lean",
+      "commit": "995f73409768ea1663d059c9b367d9a08d2dd89e",
+      "blob": "19828a570c483296da7712c125f9b3e3a007ae93",
+      "lines": [
+        668,
+        686
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.OaiDec12B05ExtendedRiemannHypothesis",
+      "path": "lean/Conjectures/Goldbach/OaiDec12B05ExtendedRiemannHypothesis.lean",
+      "commit": "995f73409768ea1663d059c9b367d9a08d2dd89e",
+      "blob": "be44a3a47acfcee9631ab442e7401eeaa674da59",
+      "lines": [
+        33,
+        36
+      ]
+    },
+    {
+      "id": "Conjectures.Tfc.Tf011SmoothTests",
+      "path": "lean/Conjectures/Tfc/Tf011SmoothTests.lean",
+      "commit": "995f73409768ea1663d059c9b367d9a08d2dd89e",
+      "blob": "0371e15a6af3665e7f0e25e1bda0d0b0fa4d7b14",
+      "lines": [
+        3152,
+        3189
+      ]
+    },
+    {
+      "id": "Conjectures.TwinPrimes.BalancedSwitchBand0568",
+      "path": "lean/Conjectures/TwinPrimes/BalancedSwitchBand0568.lean",
+      "commit": "995f73409768ea1663d059c9b367d9a08d2dd89e",
+      "blob": "209524150bddc07209a1710586640e52bcac24f6",
+      "lines": [
+        8,
+        16
+      ]
     }
   ],
   "last_scan": {
-    "notes": "experiments/M27/UPSTREAM.md",
+    "notes": "experiments/M28/UPSTREAM.md",
     "segments": [
       {
-        "base": "3f188efcddb7fa9a5d9a3537268d5eca10d017ca",
-        "head": "069dade103887db7a2de7806340137a835ee5da6",
-        "commits": 32,
-        "files": 271
-      },
-      {
-        "base": "069dade103887db7a2de7806340137a835ee5da6",
-        "head": "b73e1c43abaeb1531c8934f704a958de594cb6ab",
-        "commits": 34,
-        "files": 64
+        "base": "b73e1c43abaeb1531c8934f704a958de594cb6ab",
+        "head": "995f73409768ea1663d059c9b367d9a08d2dd89e",
+        "commits": 31,
+        "files": 152
       }
     ],
     "related_branches": [
       {
-        "branch": "codex/goldbach-two-short-windows",
-        "commit": "abfbf972138b0c5f6c737aa510c6132dbd6580e5"
+        "branch": "codex/goldbach-binary-shift-research",
+        "commit": "10aeb5897b9d8eafd2af7e2c3a02515242551a65"
       }
     ]
   }
