@@ -42,7 +42,7 @@ T = [
 ("Z","L",["PI"],"fixed weight w: Z_w(N) >= -I_w^2+eps (zero margin)",None,"notes/00-status.md:1","o","i",8),
 ("Dg","L",["PI"],"E qualified fixed bin b: D_b <= M*/2",None,"notes/00-status.md:1; T12","o","i",8),
 ("Oq","A",["PI"],"z=N^(1/4): odd mass >= half & B3/M<0.4993 => positive proportion",None,"notes/00-status.md:1","c","p",0),
-("OL","L",["Oq","LIO"],"sum_{p<N, P^-(N-p)>N^(1/4)} lambda(N-p) <= 0","O","notes/00-status.md:1 (O)","o","n",6),
+("OL","O",["Oq"],"sum_{p<N, P^-(N-p)>N^(1/4)} lambda(N-p) <= 0","O","notes/00-status.md:1 (O)","o","n",6),
 ("WZS","L",["Oq"],"B_3/M < 0.49927925","c3_4","[dep preprint: WZS 4.1]","c","p",0),
 ("OCI","L",["PI"],"odd-character truncated cross term <= K phi(N) - 2 kappa uniformly in even N",None,GP+"ROADMAP 2026-11-25; tracks/odd-character-interference","o","i",8),
 ("THETA","L",["PI"],"theta reflection: common normalized realization of both reflected vectors + strict spectral gap after errors",None,GP+"ROADMAP 2026-11-25; tracks/theta-reflection","o","i",9),
@@ -76,56 +76,107 @@ T = [
 ("CHEN","L",["R0"],"N=p+P2; GRH: explicit 1+3, 1+4 for all N",None,"Chen1973; "+GP+"checkpoint/2026-11-26,27","n","p",0),
 ("EXC","L",["R0"],"E(X) << X^(7/12+eps); GRH: X^(69/200+eps)",None,"arXiv:2610.15559; Aquila 2026-12 (web scan r1)","n","i",0),
 ("EXC1","L",["R0"],"E(2X)-E(X) < 1 for all large X",None,GP+"tracks/exceptions","e","p",0),
+# --- round 2: one layer under the one-sided Liouville object (gen:2; x/rev/gen/R2/alladi.json, lp_cap.jsonl)
+("OLd","L",["OL"],"L_4(N) <= 0 directly","O","gen:2","o","n",0),
+("OLa","L",["OL"],"lambda-sifted law on complements at u=4: L_z/M_z = m(4)/omega(4)+o(1) = -0.0216 (Alladi m: (um)'=-m(u-1)); tolerance 0.0216","O","Alladi1982 (integers); gen:2 alladi.json","o","d",0),
+("OLc","L",["OL"],"C2 <= M/2 at u=4 (semiprime share upper bound within 2.4% of its limit 0.4884)","O","gen:2 (exact restatement of OL: Omega<=3 on the support)","e","p",0),
+("LSV","A",["RL"],"lambda-sieve: twisted Type-I level th2 on A={N-p} => linear sieve on classes lambda=+-1: E<=F(s)/2, O>=f(s)/2, s=u*th2 => L<=aM with (1+a)/(1-a)=F(s)/f(s); u=5: a=0.18 needs th2>=0.60, a=0.4 needs th2>0.507","rfb_L","Jurkat-Richert linear sieve (cited); gen:2 alladi.json","c","d",0),
+("MGCr","L",["LSV"],"T_1(N)=sum_p lambda(N-p) << pi(N)/(log N)^(1+delta) at each large even N (upstream MGC is o(pi(N)): rate missing by one log)","t1","gen:2; gp@b4cb6fc:moebius-goldbach-complement","o","n",0),
+("TWBV","O",["LSV"],"sum_{1<d<=N^th2} |T_d(N)| << pi(N)/(log N)^A, T_d=sum_{p=N mod d} lambda((N-p)/d)","tw","gen:2","o","n",0),
+("TWd","L",["TWBV"],"TWBV(th2) directly, th2 in (0.5,0.6]","tw","gen:2","o","n",7),
+("FI","A",["HLp"],"asymptotic sieve for primes on A={N-p}: (R) Type-I level > X^(2/3) & (B) bilinear => asymptotic","hl","Friedlander-Iwaniec 1998 Ann.Math.148","c","p",0),
+("FIR","L",["FI"],"Type-I level > 2/3 for {N-p}: sum_{d<=N^(2/3+eps)} |pi(N;d,N)-pi(N)/phi(d)| << N/log^A",None,"FI1998 (R)","o","i",9),
+("FIB","L",["FI"],"bilinear (B): sum_m |sum_{n~Nn, mn in A, (n,m Pi)=1} beta(n)| small for D^(1/2)/Delta < Nn < X^(1/2)/delta",None,"FI1998 (B)","o","i",8),
 ("ABCr","L",["R0"],"ABC: constrains only high-power/small-radical configurations [uses ABC]",None,"notes/07-abc-leverage.md","x","p",0),
 ]
+# --- round 2: generated nodes (upstream gaps.json + arXiv:2306.17769 table via gen/R2/ingest.py; V1 leaves when present)
+EX = [json.loads(l) for f in ("/gen/R2/nodes.jsonl", "/gen/V1/leaves.jsonl") if os.path.exists(D + f) for l in open(D + f)]
+T += [(n["id"], n["kind"], n["parents"], n["stmt"], n.get("pred"), n["src"], n["st"], n["g"], n.get("c", 6)) for n in EX]
+RK = dict(T2M="A", M34="A", SINC="A", RC3="A")                       # anchors re-kinded: bridge proved upstream (T2M, M34, SINC) / case split (RC3, edge grade i)
+AP = dict(HuLi=["PAN"], Bq=["TWBV"], Oq=["LIO"])                                             # added parents: Huang-Li => Pan's condition; (8) => TWBV (class-0 slice)
+NP = dict(DM="t2", M34a="t2", Bq="tw55", EHs="tw55", RC3a="rfb_c3", RC3b="rfb_c3", RC3c="rfb_c3", RC3d="rfb_c3")
+NEC = {"tw", "tw55", "t1"}                                          # necessary-only finite proxies: a world can fail them, holding grants nothing                 # predicates attached in round 2
+WHY = {"HSs": "spectral: X_N zero-free region, not a per-N finite check below N~1e6", "LLC": "spectral plane; needs Li-Liu operator code", "RATc": "world-independent (L-function hypothesis)",
+       "OCI": "needs zero data of odd characters mod N", "THETA": "automorphic normalisation", "S14p": "existential over estimators", "SOTH": "existential over identities",
+       "Z": "needs T11 weight code", "Dg": "needs T12 bin code", "Wd": "needs T11 certificate code", "T2M": "now A-node", "SINC": "now A-node", "M34": "now A-node"}
+T = [(t[0], RK.get(t[0], t[1]), t[2] + AP.get(t[0], []), t[3], NP.get(t[0], t[4]), t[5], t[6], t[7], t[8]) for t in T]
 ids = [t[0] for t in T]; assert len(set(ids)) == len(ids)
+NW = len(WN)
 N = {t[0]: dict(id=t[0], kind=t[1], parents=t[2], stmt=t[3], pred=("x/rev/pred/lib.py:" + t[4]) if t[4] else None, src=t[5], st=t[6],
-                worlds=[None] * 5, g=t[7]) for t in T}
+                worlds=[None] * NW, g=t[7]) for t in T}
+for i in WHY:
+    if i in N and not N[i]["pred"]: N[i]["np"] = WHY[i]
 cost = {t[0]: t[8] for t in T}; pn = {t[0]: t[4] for t in T}
+# cost = -log(delta*) where a one-sided tolerance is available [d: limit densities alladi.json; n: window margin]; V1 frontier overrides when present
+AL = {r["u"]: r for r in json.load(open(D + "/gen/R2/alladi.json"))["rows"]} if os.path.exists(D + "/gen/R2/alladi.json") else {}
+import math
+TOL = {}
+if AL:
+    TOL = dict(OLd=-AL[4]["L_over_M"], OLa=-AL[4]["L_over_M"], RLd=0.18 - AL[5]["L_over_M"], RC3=0.40 - AL[5]["oddcomp_over_M"], LAY=0.1009, MGCr=0.5)
+    for a in "abcd": TOL["RC3" + a] = 0.30 - AL[5]["oddcomp_over_M"]
+for i, d in TOL.items():
+    if i in cost: cost[i] = round(-math.log(d), 3)
 for i, n in N.items():
     if pn[i]: n["worlds"] = [int(res[pn[i]][w][1] == 0) for w in WN]
 ch = collections.defaultdict(list)
 for i, n in N.items():
     for p in n["parents"]: ch[p].append(i)
-# --- automatic world kill (spec rule): open leaf that fails in real, or holds in a root-false world with no sibling breaking it
+# --- world kill, V1.2: open leaf failing in real is dead; a cut is dead if the tree evaluates to true in a root-false world when exactly the cut's
+#     leaves (those holding there) and the k/c leaves (holding unless their pred fails there) are granted
 kills = []
 for i, n in N.items():
-    if n["kind"] != "L" or n["st"] != "o" or not pn[i]: continue
-    w = n["worlds"]
-    if w[0] == 0: n["st"] = "x"; kills.append([i, "real", res[pn[i]]["real"]]); continue
-    for k in range(1, 5):
-        if w[k] != 1: continue
-        ok = all(N[p]["kind"] == "A" and any(N[s]["worlds"][k] == 0 for s in ch[p] if s != i) for p in n["parents"])
-        if not ok: n["st"] = "x"; kills.append([i, WN[k], res[pn[i]][WN[k]]]); break
+    if n["kind"] == "L" and n["st"] == "o" and pn[i] and n["worlds"][0] == 0: n["st"] = "x"; kills.append([i, "real", res[pn[i]]["real"]])
+def ev(i, k, cut, seen=()):
+    n = N[i]
+    if i in seen or n["st"] in ("x", "n", "e"): return False
+    if n["kind"] == "L":
+        if n["st"] in ("k", "c"): return n["worlds"][k] != 0
+        return i in cut and n["worlds"][k] == 1 and pn[i] not in NEC
+    cs = [ev(c, k, cut, seen + (i,)) for c in ch[i] if N[c]["st"] not in ("n",)]
+    cs = [v for c, v in zip([c for c in ch[i] if N[c]["st"] not in ("n",)], cs) if not (N[c]["st"] in ("x", "e") and n["kind"] == "O")]
+    return (all(cs) and bool(cs)) if n["kind"] == "A" else any(cs)
 # --- minimal open-leaf cuts
 def cuts(i, seen=()):
     n = N[i]
     if i in seen: return []
     if n["kind"] == "L": return {"k": [frozenset()], "c": [frozenset()], "o": [frozenset([i])]}.get(n["st"], [])
     if n["st"] == "x": return []
-    cs = [cuts(c, seen + (i,)) for c in ch[i]]
+    cs = [cuts(c, seen + (i,)) for c in ch[i] if N[c]["st"] != "n"]
     if n["kind"] == "A":
         if not cs or any(not c for c in cs): return []
         out = [frozenset().union(*combo) for combo in itertools.product(*cs)]
     else: out = [c for sub in cs for c in sub]
     out = set(out); return [c for c in out if not any(d < c for d in out)]
-C = sorted(cuts("R0"), key=lambda c: (sum(cost[x] for x in c), sorted(c)))
+C0 = cuts("R0"); C = []; ckill = []
+for c in C0:
+    kw = [WN[k] for k in range(1, NW) if ev("R0", k, c)]
+    if kw: ckill.append([sorted(c), kw])
+    else: C.append(c)
+alive = set(x for c in C for x in c)
+for c, kw in ckill:
+    for x in c:
+        if x not in alive and N[x]["st"] == "o" and len(c) == 1: N[x]["st"] = "x"; kills.append([x, kw[0], res[pn[x]][kw[0]]])
+C = sorted(C, key=lambda c: (sum(cost[x] for x in c), sorted(c)))
 freq = collections.Counter(x for c in C for x in c)
 sig = collections.Counter(); obj = {}
 for c in C:
     for x in c: obj.setdefault(pn[x] or "none", set()).add(x)
 with open(D + "/tree.jsonl", "w") as f:
-    for i in ids: f.write(json.dumps(N[i], ensure_ascii=False) + "\n")
+    for i in ids: f.write(json.dumps(dict(N[i], pk="nec" if pn[i] in NEC else None, c=cost[i] if N[i]["kind"] == "L" and N[i]["st"] == "o" else None), ensure_ascii=False) + "\n")
 old = [l for l in open(D + "/cuts.jsonl")] if os.path.exists(D + "/cuts.jsonl") else []
 old = [l for l in old if json.loads(l)[0] != rnd]
 with open(D + "/cuts.jsonl", "w") as f:
     f.writelines(old)
-    for c in C: f.write(json.dumps([rnd, sorted(c), sum(cost[x] for x in c), "auto"]) + "\n")
-CLSMAP = dict(asym="HSs LLC Bq EHs RATc T2M M34 SINC DM", prop="Z Dg OCI THETA L0 Wd", sign="OL LAY RC3 RLd", exact="S14p SOTH")
+    for c in C: f.write(json.dumps([rnd, sorted(c), round(sum(cost[x] for x in c), 3), "auto; cost=-log(delta*) on " + ",".join(sorted(set(c) & set(TOL))) if set(c) & set(TOL) else "auto; hand cost"]) + "\n")
+CLSMAP = dict(asym="HSs LLC Bq EHs RATc T2M M34 SINC DM T2c11 T2c12 T2c13 T2c22 T2c23 T2c33 M34a SNc MB41 BM44 HUAd NA46 PANd FIR FIB", prop="Z Dg OCI THETA L0 Wd",
+              sign="OL OLd OLa LAY RC3 RC3a RC3b RC3c RC3d RLd MGCr TWd", exact="S14p SOTH", comb="ZHa ZHb")
 cls = {x: k for k, v in CLSMAP.items() for x in v.split()}
 cut_cls = collections.Counter("+".join(sorted({cls.get(x, "?") for x in c})) for c in C)
 scan = json.load(open(D + "/pred/scan-real.json")) if os.path.exists(D + "/pred/scan-real.json") else None
 st = collections.Counter(n["st"] for n in N.values() if n["kind"] == "L")
-summ = dict(round=rnd, nodes=len(N), leaves=sum(n["kind"] == "L" for n in N.values()), leaf_st=dict(st), kills=kills, cuts=len(C),
+def dep(i, seen=()):
+    return 0 if i in seen else 1 + max([dep(c, seen + (i,)) for c in ch[i]], default=0)
+multi = {i: n["parents"] for i, n in N.items() if len(n["parents"]) > 1}
+summ = dict(round=rnd, depth=dep("R0"), multi_parent=multi, cut_sizes=dict(collections.Counter(len(c) for c in C)), cut_kills=ckill, cheapest=[[sorted(c), round(sum(cost[x] for x in c), 3)] for c in C[:6]], tol=TOL, nodes=len(N), leaves=sum(n["kind"] == "L" for n in N.values()), leaf_st=dict(st), kills=kills, cuts=len(C),
             leaf_freq=freq.most_common(), pred_classes={k: sorted(v) for k, v in obj.items()}, window=W["window"], worlds=WN, cut_classes=dict(cut_cls), class_def=dict(asym="implies full HL asymptotic (strictly more than root)", prop="implies central positive proportion", sign="one-sided Liouville sign on rough reflected support", exact="exact quadratic-form identity + sign"), scan_real=scan)
 json.dump(summ, open(D + "/summary.json", "w"), ensure_ascii=False, indent=0); print(json.dumps(summ, ensure_ascii=False))

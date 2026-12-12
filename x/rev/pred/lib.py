@@ -7,9 +7,11 @@
 #   random    c = 2*xi_m*[m not prime]   xi iid Bernoulli(1/2), seed 1
 #   rough     c = [m composite, (m,30)=1]
 #   hole      c = [m not prime]          real minus exactly the prime complements
+#   odd       c = 2*[lambda(m)=-1, m not prime]   (V1.2) Selberg parity twin on the prime side; upstream wheel-local-parity-countermodel
+#   rough100, rough300  c = [m composite, P^-(m) > w]   (V1.2) experiments/L19-worlds ladder (gen_rough2.py), selector form
 # root_W(N) = sum_p c_W(N-p) [N-p prime] > 0.   pred(N_lo,N_hi,world) -> [rows, violations, margin]
 import numpy as np, sys, json, math
-WORLDS = ["real", "liouville", "random", "rough", "hole"]
+WORLDS = ["real", "liouville", "random", "rough", "hole", "odd", "rough100", "rough300"]
 _S = {}
 def sieve(X):
     if _S.get("X", 0) >= X: return _S
@@ -33,6 +35,8 @@ def ctx(N, world):
     elif world == "random": w = 2.0 * s["xi"][m] * (~s["isp"][m])
     elif world == "rough": w = 1.0 * ((~s["isp"][m]) & s["c30"][m] & (m > 1))
     elif world == "hole": w = 1.0 * (~s["isp"][m])
+    elif world == "odd": w = 2.0 * ((s["lam"][m] == -1) & (~s["isp"][m]))
+    elif world.startswith("rough"): w = 1.0 * ((~s["isp"][m]) & (s["mf"][m] > int(world[5:])) & (m > 1))
     return dict(N=N, p=p, m=m, w=w, Om=s["Om"][m], lam=s["lam"][m].astype(np.float64), isp=s["isp"][m], mf=s["mf"][m])
 def HL(N, central=False):
     S = 1.3203236; n = N; d = 3
@@ -110,9 +114,53 @@ def _rho(X):
             v = y * y + 2 * x * x; np.add.at(r, v[v <= X], 1)
         _CL["rho"] = r
     return _CL["rho"]
-PRED = dict(root=p_root, root_central=p_root_central, PI=p_PI, hl=p_hl, typeI=p_typeI, O=p_O, c3_4=p_c3_4, rfb_c3=p_rfb_c3,
+def p_zhang(c):                  # arXiv:2306.17769 Thm 4.9 first hypothesis on the world support: an isolated complement
+    N = c["N"]; n = N // 2; k = (c["p"] < n) & (c["w"] > 0); m = c["m"][k]; p = c["p"][k]
+    if len(m) == 0: return -1.0
+    mf = _S["mf"]; cnt = {}; fac = []
+    r = m.copy()
+    fs = [set() for _ in m]
+    while True:
+        a = r > 1
+        if not a.any(): break
+        q = np.where(a, mf[np.where(a, r, 2)], 1).astype(np.int64)
+        for i in np.nonzero(a)[0]: fs[i].add(int(q[i]))
+        r = np.where(a, r // np.maximum(q, 1), r)
+    for f in fs:
+        for q in f: cnt[q] = cnt.get(q, 0) + 1
+    iso = sum(1 for i, f in enumerate(fs) if math.gcd(int(p[i]), n) == 1 and all(cnt[q] == 1 for q in f))
+    return iso / len(m) if iso else -1.0
+def _tw(c, th):                  # T_d = sum_{d|m} c(m) lambda(m/d), d odd squarefree, (d,N)=1, 1<d<=N^th ; A_d = sum_{d|m} c(m)
+    N = c["N"]; T = A = 0.0; lw = c["w"] * c["lam"]; lam = _S["lam"]; Om = _S["Om"]
+    for d in range(3, int(N ** th) + 1, 2):
+        if math.gcd(d, N) > 1 or _S["Om"][d] != _om(d): continue
+        k = c["m"] % d == 0
+        if not k.any(): continue
+        T += abs(float(lam[d]) * lw[k].sum()); A += c["w"][k].sum()
+    return T, A
+def _om(d):
+    k = 0; mf = _S["mf"]
+    while d > 1:
+        q = int(mf[d]); k += 1
+        while d % q == 0: d //= q
+    return k
+def p_tw(c, th=0.3):             # twisted Type-I cancellation ratio at level N^th (finite proxy: ratio < 1/2)
+    T, A = _tw(c, th); return 0.5 - T / A if A else None
+def p_tw55(c): return p_tw(c, 0.55)
+def p_t1(c):                     # d=1: |sum c(m) lambda(m)| below half the prime-count scale  W / ln N  (upstream MGC at rate 1/log)
+    W = c["w"].sum(); return 0.5 - abs((c["w"] * c["lam"]).sum()) / (W / math.log(c["N"])) if W else None
+def p_t2(c, th=1 / 3):           # Vaughan split on the reflected end: Lambda = Lsharp_U + Lflat, U=N^th ; margin = 1 + sum c Lflat / sum c Lsharp
+    N = c["N"]; m = c["m"]; lg = np.log(np.maximum(m, 1)); sh = np.zeros(len(m)); lam = _S["lam"]
+    for d in range(1, int(N ** th) + 1):
+        if _S["Om"][d] != _om(d): continue
+        k = m % d == 0; sh[k] += float(lam[d]) * (lg[k] - math.log(d))
+    tot = (c["w"] * c["isp"] * lg).sum(); s = (c["w"] * sh).sum()
+    return tot / s if s > 0 else -1.0
+PRED = dict(zhang=p_zhang, tw=p_tw, tw55=p_tw55, t1=p_t1, t2=p_t2, root=p_root, root_central=p_root_central, PI=p_PI, hl=p_hl, typeI=p_typeI, O=p_O, c3_4=p_c3_4, rfb_c3=p_rfb_c3,
             rfb_L=p_rfb_L, rfb_id=p_rfb_id, neg=p_neg, layer=p_layer, gc=p_gc, sig14=p_sig14, sig14_nocross=p_sig14_nocross)
+ROWS = dict(zhang=24, tw=24, tw55=12, t2=24)
 def pred(name, N_lo, N_hi, world, rows=96):
+    rows = ROWS.get(name, rows)
     sieve(N_hi); f = PRED[name]
     step = max(2, ((N_hi - N_lo) // rows) | 1) ; step += step & 1 == 1 and 1 or 0
     Ns = range(N_lo + (N_lo & 1), N_hi + 1, step if name not in ("sig14", "sig14_nocross") else 2)

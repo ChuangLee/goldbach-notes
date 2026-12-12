@@ -1,25 +1,151 @@
-{"schema":"P1","rounds":8,"done":[1],
- "state_r1":{"nodes":65,"leaves":45,"open":21,"dead":8,"equiv":5,"near":5,"cuts":19,"cut_classes":{"asym":9,"prop":6,"sign":3,"exact":1},
-  "fact":"19 cuts, 17 singletons: the cited literature is a bouquet, not a tree; depth comes only from machine generation",
-  "kills":["GCH:world-blind","TY1:liouville,random,hole","NEG:real 91/96","S14n:real 96/96"],
-  "thin":"OL real margin 0.0055..0.023 on [16384,262144]; heuristic limit ~0.023 (Buchstab densities 1, ln3, ~0.151) [d]"},
- "r":[
- {"round":2,"op":"ingest V1","in":["x/rev/gen/V1/frontier.json","x/rev/gen/V1/leaves.jsonl"],
-  "do":["merge G1_* under GEN","rank sign-class leaves by tolerance delta*","replace hand costs by cost=-log(delta*) where available",
-        "mine arXiv:2306.17769 sufficient-condition list and gp gaps.json (1406 frozen statements, programs correlation/grh/exceptions) into nodes by script: each gap whose statement has Goldbach conclusion -> node, feeds -> parents"],
-  "out":["tree.jsonl r2","cuts r2"]},
- {"round":3,"op":"template generation T-LIN","do":["statistic vector s(N) in R^k per world: layer counts C_j(u) on rough supports u=3..8, damped sums S(t), lambda-twisted Type-I sums at levels theta2, tau mod 4 layers, rho-convolutions (sigma1 family)",
-        "enumerate all linear inequalities a.s(N)>0 valid as pointwise implications (vertex enumeration of the minorant cone, exact rational LP)","auto world-kill; keep vertices alive in 4 fake worlds and true in real on [2^14,2^18]"],
-  "out":["x/rev/gen/V2/vertices.jsonl"]},
- {"round":4,"op":"template generation T-SDP","do":["quadratic/semidefinite conditions: Gram matrices of (1_P, lambda, rough layers) under reflection n->N-n and dilation; find PSD certificates whose positivity forces a prime pair (generalises E: sum chi(-1)|A_chi|^2>0)",
-        "search weights by LLL/PSLQ for exact integer identities among convolution tables (sigma1-type), classes mod 2^k and mod 3*2^k, to grow CLS beyond N=14 mod 16"],
-  "out":["x/rev/gen/V3/"]},
- {"round":5,"op":"condition-of-condition recursion","do":["for each surviving open leaf: run the same generators with the leaf as root (its own minorants/majorants, its own worlds: fake sequences in which the leaf fails)","stop a branch when all leaves are k/c or one o"],
-  "out":["depth>=3 subtrees","cuts r5"]},
- {"round":6,"op":"adversarial worlds","do":["evolve new fake worlds: selectors c_W maximising the number of open leaves that hold while root_W fails (integer programming on window; seeds: parity twin, hole, tau-mod-4 flips from bus 27)","every new world re-kills the tree; worlds are stored as programs in x/rev/pred/worlds/"],
-  "out":["worlds list grows 5->k","kill matrix leaves x worlds"]},
- {"round":7,"op":"kill-matrix algebra","do":["matrix K[leaf,world] in {0,1}; minimal hitting sets = which world-families each cut must break; rank / null space over GF(2) gives 'laws': which leaf-combinations are world-indistinguishable","compress: merge leaves with identical rows into one object"],
-  "out":["x/rev/laws.jsonl","cuts r7 with tolerance costs"]},
- {"round":8,"op":"final inventory","do":["cheapest cut with all leaves single statements, each with pred, tolerance, deepest known partial result","hand the cheapest 1-2 leaves to forward program as targets"],
-  "out":["x/rev/final.json","notes/log.md entry"]}],
- "rules":["known facts cited not re-derived","every generated leaf carries pred + worlds","heavy runs via tools/run-limited.sh, one at a time","Codex task ids V1.."]}
+{
+"schema": "P1",
+"rounds": 8,
+"done": [
+1,
+2
+],
+"state_r1": {
+"nodes": 65,
+"leaves": 45,
+"open": 21,
+"dead": 8,
+"equiv": 5,
+"near": 5,
+"cuts": 19,
+"cut_classes": {
+"asym": 9,
+"prop": 6,
+"sign": 3,
+"exact": 1
+},
+"fact": "19 cuts, 17 singletons: the cited literature is a bouquet, not a tree; depth comes only from machine generation",
+"kills": [
+"GCH:world-blind",
+"TY1:liouville,random,hole",
+"NEG:real 91/96",
+"S14n:real 96/96"
+],
+"thin": "OL real margin 0.0055..0.023 on [16384,262144]; heuristic limit ~0.023 (Buchstab densities 1, ln3, ~0.151) [d]"
+},
+"r": [
+{
+"round": 2,
+"op": "ingest V1",
+"in": [
+"x/rev/gen/V1/frontier.json",
+"x/rev/gen/V1/leaves.jsonl"
+],
+"do": [
+"merge G1_* under GEN",
+"rank sign-class leaves by tolerance delta*",
+"replace hand costs by cost=-log(delta*) where available",
+"mine arXiv:2306.17769 sufficient-condition list and gp gaps.json (1406 frozen statements, programs correlation/grh/exceptions) into nodes by script: each gap whose statement has Goldbach conclusion -> node, feeds -> parents"
+],
+"out": [
+"tree.jsonl r2",
+"cuts r2"
+]
+},
+{
+"round": 3,
+"op": "template generation T-LIN",
+"do": [
+"merge V1 (G1_* leaves, delta*) if receipt present; do not re-dispatch",
+"read [B] job results (bus 40-42): B*(theta2,N) at N=2^20,2^22; dense OL/RLd/LAY to 2^24; 8-world kill at 2000 rows",
+"T-LIN on the capacity object: dual certificates of lp_cap (Farkas vectors) = minorants in features {1_{d|m}, lambda(m/d)1_{d|m}}; extract their d-profile at theta2 just above the divergence point; compare with Vaughan/hyperbola weights",
+"add constraint families to lp_cap one at a time and record the shift of B*: C3<=bM (RC3), layer t=1/2 (LAY), tau mod 4 (bus 26), central window; each shift = marginal value of that leaf",
+"statistic vector s(N) as planned, restricted to what moved B*"
+],
+"out": [
+"x/rev/gen/R3/",
+"tree r3",
+"cuts r3 with cost=-log(delta*) from V1 + capacity shifts"
+]
+},
+{
+"round": 4,
+"op": "template generation T-SDP",
+"do": [
+"quadratic/semidefinite conditions: Gram matrices of (1_P, lambda, rough layers) under reflection n->N-n and dilation; find PSD certificates whose positivity forces a prime pair (generalises E: sum chi(-1)|A_chi|^2>0)",
+"search weights by LLL/PSLQ for exact integer identities among convolution tables (sigma1-type), classes mod 2^k and mod 3*2^k, to grow CLS beyond N=14 mod 16"
+],
+"out": [
+"x/rev/gen/V3/"
+]
+},
+{
+"round": 5,
+"op": "condition-of-condition recursion",
+"do": [
+"for each surviving open leaf: run the same generators with the leaf as root (its own minorants/majorants, its own worlds: fake sequences in which the leaf fails)",
+"stop a branch when all leaves are k/c or one o"
+],
+"out": [
+"depth>=3 subtrees",
+"cuts r5"
+]
+},
+{
+"round": 6,
+"op": "adversarial worlds",
+"do": [
+"evolve new fake worlds: selectors c_W maximising the number of open leaves that hold while root_W fails (integer programming on window; seeds: parity twin, hole, tau-mod-4 flips from bus 27)",
+"every new world re-kills the tree; worlds are stored as programs in x/rev/pred/worlds/"
+],
+"out": [
+"worlds list grows 5->k",
+"kill matrix leaves x worlds"
+]
+},
+{
+"round": 7,
+"op": "kill-matrix algebra",
+"do": [
+"matrix K[leaf,world] in {0,1}; minimal hitting sets = which world-families each cut must break; rank / null space over GF(2) gives 'laws': which leaf-combinations are world-indistinguishable",
+"compress: merge leaves with identical rows into one object"
+],
+"out": [
+"x/rev/laws.jsonl",
+"cuts r7 with tolerance costs"
+]
+},
+{
+"round": 8,
+"op": "final inventory",
+"do": [
+"cheapest cut with all leaves single statements, each with pred, tolerance, deepest known partial result",
+"hand the cheapest 1-2 leaves to forward program as targets"
+],
+"out": [
+"x/rev/final.json",
+"notes/log.md entry"
+]
+}
+],
+"rules": [
+"known facts cited not re-derived",
+"every generated leaf carries pred + worlds",
+"heavy runs via tools/run-limited.sh, one at a time",
+"Codex task ids V1..",
+"heavy runs (>3G or >20 min) go to [B] as bus job records; local keeps self-check size"
+],
+"state_r2": {
+"nodes": 115,
+"leaves": 84,
+"open": 43,
+"depth": 8,
+"cuts": 28,
+"cut_sizes": {
+"1": 22,
+"2": 3,
+"5": 1,
+"6": 2
+},
+"worlds": 8,
+"fact": "upstream gaps.json: 1406 statements, 634 depends_on edges, depth<=11, but only 7 have a Goldbach conclusion; depth edges into the tree come from 3 proved bridges (T2M 10 cells, M34, SINC), the rough-fifth track and the sec.4 table (Na=>Hua, Huang-Li=>Pan, Zhang 2 hyps)",
+"object": "fake-world capacity B*(theta2,N): minimal weight cap of a prime-free world matching Type-I(1/2) and lambda-twisted Type-I(theta2) within sqrt tolerances; N=65536: 0.50,1.29,2.99,5.0,16.5,inf at theta2=0,.2,.3,.35,.4,.45 [n]",
+"limits": "alladi.json [d]: L/M -> m(u)/omega(u): -0.0216 (u=4), -0.0018 (u=5), first zero of m at u=8.965; parity-limited twisted level theta2*=0.4953 at u=5.6",
+"V1": "running at round-2 close; frontier.json present, leaves.jsonl and receipt absent"
+}
+}

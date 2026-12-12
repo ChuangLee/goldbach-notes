@@ -1,25 +1,137 @@
 {
-"round": 1,
-"nodes": 65,
-"leaves": 45,
-"leaf_st": {
-"k": 4,
-"o": 21,
-"x": 8,
-"e": 5,
-"c": 2,
-"n": 5
+"round": 2,
+"depth": 8,
+"multi_parent": {
+"GRH": [
+"LL",
+"RAT",
+"DEEP"
+],
+"HLp": [
+"R0",
+"PI"
+],
+"HuLi": [
+"HLp",
+"PAN"
+],
+"Bq": [
+"B",
+"TWBV"
+],
+"Oq": [
+"PI",
+"LIO"
+],
+"LAY": [
+"LIO",
+"GEN"
+],
+"NEG": [
+"LIO",
+"GEN"
+],
+"PAN": [
+"R0",
+"HLp"
+]
 },
-"kills": [
+"cut_sizes": {
+"1": 22,
+"5": 1,
+"2": 3,
+"6": 2
+},
+"cut_kills": [
+[
 [
 "GCH",
-"liouville",
+"RC3a",
+"RC3b",
+"RC3c",
+"RC3d"
+],
 [
-96,
-0,
-0.88141
+"liouville",
+"random",
+"rough",
+"hole",
+"rough100",
+"rough300"
 ]
 ],
+[
+[
+"TY1"
+],
+[
+"liouville",
+"random",
+"hole"
+]
+]
+],
+"cheapest": [
+[
+[
+"LAY"
+],
+2.294
+],
+[
+[
+"OLa"
+],
+3.833
+],
+[
+[
+"OLd"
+],
+3.833
+],
+[
+[
+"LLC"
+],
+7
+],
+[
+[
+"RATc"
+],
+7
+],
+[
+[
+"Bq"
+],
+8
+]
+],
+"tol": {
+"OLd": 0.02164,
+"OLa": 0.02164,
+"RLd": 0.18175,
+"RC3": 0.25534,
+"LAY": 0.1009,
+"MGCr": 0.5,
+"RC3a": 0.15533999999999998,
+"RC3b": 0.15533999999999998,
+"RC3c": 0.15533999999999998,
+"RC3d": 0.15533999999999998
+},
+"nodes": 115,
+"leaves": 84,
+"leaf_st": {
+"k": 16,
+"o": 43,
+"x": 7,
+"e": 6,
+"c": 2,
+"n": 10
+},
+"kills": [
 [
 "NEG",
 "real",
@@ -48,14 +160,34 @@
 ]
 ]
 ],
-"cuts": 19,
+"cuts": 28,
 "leaf_freq": [
 [
-"OL",
-1
+"RC3a",
+2
+],
+[
+"RC3d",
+2
+],
+[
+"RC3c",
+2
+],
+[
+"RC3b",
+2
 ],
 [
 "LAY",
+1
+],
+[
+"OLa",
+1
+],
+[
+"OLd",
 1
 ],
 [
@@ -83,11 +215,23 @@
 1
 ],
 [
+"HUAd",
+1
+],
+[
 "L0",
 1
 ],
 [
-"M34",
+"M34a",
+1
+],
+[
+"MB41",
+1
+],
+[
+"NA46",
 1
 ],
 [
@@ -95,11 +239,11 @@
 1
 ],
 [
-"SINC",
+"PANd",
 1
 ],
 [
-"T2M",
+"SNc",
 1
 ],
 [
@@ -111,7 +255,15 @@
 1
 ],
 [
+"BM44",
+1
+],
+[
 "EHs",
+1
+],
+[
+"THETA",
 1
 ],
 [
@@ -119,55 +271,125 @@
 1
 ],
 [
-"RC3",
-1
-],
-[
-"THETA",
-1
-],
-[
 "S14p",
 1
 ],
 [
 "SOTH",
+1
+],
+[
+"ZHb",
+1
+],
+[
+"ZHa",
+1
+],
+[
+"MGCr",
+1
+],
+[
+"TWd",
+1
+],
+[
+"FIB",
+1
+],
+[
+"FIR",
+1
+],
+[
+"T2c33",
+1
+],
+[
+"T2c13",
+1
+],
+[
+"T2c12",
+1
+],
+[
+"T2c11",
+1
+],
+[
+"T2c22",
+1
+],
+[
+"T2c23",
 1
 ]
 ],
 "pred_classes": {
-"O": [
-"OL"
-],
 "layer": [
 "LAY"
 ],
+"O": [
+"OLa",
+"OLd"
+],
 "none": [
-"Bq",
-"DM",
+"BM44",
 "Dg",
-"EHs",
+"FIB",
+"FIR",
 "HSs",
+"HUAd",
 "LLC",
-"M34",
+"MB41",
+"NA46",
 "OCI",
+"PANd",
 "RATc",
 "S14p",
-"SINC",
+"SNc",
 "SOTH",
-"T2M",
+"T2c11",
+"T2c12",
+"T2c13",
+"T2c22",
+"T2c23",
+"T2c33",
 "THETA",
 "Wd",
-"Z"
+"Z",
+"ZHb"
+],
+"tw55": [
+"Bq",
+"EHs"
+],
+"t2": [
+"DM",
+"M34a"
 ],
 "PI": [
 "L0"
 ],
+"rfb_c3": [
+"RC3a",
+"RC3b",
+"RC3c",
+"RC3d"
+],
 "rfb_L": [
 "RLd"
 ],
-"rfb_c3": [
-"RC3"
+"zhang": [
+"ZHa"
+],
+"t1": [
+"MGCr"
+],
+"tw": [
+"TWd"
 ]
 },
 "window": [
@@ -179,13 +401,17 @@
 "liouville",
 "random",
 "rough",
-"hole"
+"hole",
+"odd",
+"rough100",
+"rough300"
 ],
 "cut_classes": {
-"sign": 3,
-"asym": 9,
+"sign": 5,
+"asym": 15,
 "prop": 6,
-"exact": 1
+"exact": 1,
+"comb": 1
 },
 "class_def": {
 "asym": "implies full HL asymptotic (strictly more than root)",
