@@ -1,0 +1,30 @@
+{
+"TW3": {
+"parents": [
+"G3_4",
+"G3_6",
+"S7"
+]
+},
+"L6x1": {
+"st": "n",
+"stmt": "dominated: {ODDc,T1s} follows from {ODDc,T1P} since T1s => T1P (K7h); kept as record of the enumeration"
+},
+"L6x2": {
+"st": "n",
+"stmt": "dominated: {ODDc,T5q} follows from {ODDc,T1P} since T5q => T1s => T1P (K7h)"
+},
+"L6x3": {
+"st": "n",
+"stmt": "dominated: {T5q,W635} follows from {T1s,W635} since T5q => T1s (K7h)"
+},
+"MLB": {
+"stmt": "M_S >= 2 kappa J(u) X on S_u (u=4): budget form rho0(th1,N) - sl*eps >= 2 kappa J(4) P/M with sl = .353 log N (N=2^14..2^20), rho0 = .938,.942,.907,.852; eps*(K/2) = 16384:0.1119, 65536:0.1104, 262144:0.0934, 1048576:0.0702 against 1/log N = .103,.090,.080,.072: crossed between 2^18 and 2^20; asymptotic form: lower-bound linear sieve for a=N at level th1>=.585 (kappa=K/2), .60 (kappa=4), .505 (kappa=2)"
+},
+"MLBv": {
+"st": "n",
+"g": "d",
+"src": "x/rev/gen/V3/logs/V3-lower-sieve-level.md, x/rev/gen/V3/regions.json",
+"stmt": "near: V3 outcome B: inside BV + triply well-factorable (Lichtman Thm 1.7) + (6.3), the full lower-bound weight is covered up to th^-(u)=max(57/112, 57/64-3/(2u)) <= 33/64 (u=4); failing region t_1>25/128 (first prime too large for three factors); m(4) = .6017 (strict .565/.5), .8426 (local level at 153/256), cap .9317 if the t_1<=25/128 loss is waived, against KJ(4)=.9986: kappa reached 2.04 [d, rational certificate m>=.5928>4J(4)], 2.86 [n], needed K/2=3.39"
+}
+}

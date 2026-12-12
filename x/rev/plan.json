@@ -7,7 +7,8 @@
 3,
 4,
 5,
-6
+6,
+7
 ],
 "state_r1": {
 "nodes": 65,
@@ -128,7 +129,7 @@
 ],
 "out": [
 "x/rev/laws.jsonl",
-"x/rev/gen/R7/",
+"x/rev/gen/R7/ (alg, ii, iidiag, energy, axis, pbit, mlb, c3growth, table)",
 "cuts r7"
 ]
 },
@@ -136,8 +137,12 @@
 "round": 8,
 "op": "final inventory",
 "do": [
-"cheapest cut with all leaves single statements, each with pred, tolerance, deepest known partial result, the world that breaks it (program id) and its coordinates (l, parity)",
-"hand the cheapest 1-2 leaves to forward program as targets; state for each the one statistic that separates its nearest world"
+"merge V4 receipt (kappa* exchange rate of {OL4,MLB(kappa),WZ3(kappa)}) and [B] jobs 58, 78, 79, 81, 82 if present",
+"final.json: the reduced cut list (6 ledger cuts + {TW3,SPEC} + the non-ledger priced cuts), each leaf as a single statement with pred, tolerance (eps, c, kappa), deepest known partial result (cited), nearest world (program id in x/rev/pred/worlds) and its coordinates (l, parity, E2)",
+"rank the cuts by distance: for each leaf the gap between the deepest theorem and the required statement in the leaf's own unit (th2, eps log N, kappa, c); candidates: {T1P,ODDc} (l=1, both at rate one log), {OL4,WZ3,MLB} (kappa gap 2.86/3.16 vs 3.39 after V3; OL4 is the parity leaf), {T5q,CN3s}",
+"for the cheapest 1-2 cuts: the one statistic separating the nearest world (from led_*/cheap_* programs and E2), handed to the forward program as target",
+"inventory of the reverse run: objects (capacity B*, ledger law, world lattice (l,parity), staircase, L2 capacity E2*, budget leaf eps*), each with grade, files, what it compresses; graveyard: ladder law 1/(2j+3) (hidden mass is not rough), R5 window-budget values, {I3,CNT3,T.0}",
+"degree-2 remark for the forward program: the selector polytope is the degree-1 relaxation; its Boolean lift is empty for a trivial reason (support fixed); the two-sided universe (TWO/K1) is where w^2=w has content"
 ],
 "out": [
 "x/rev/final.json",
@@ -277,5 +282,29 @@
 "V2": "merged (K1 window price log^2 N)",
 "V3": "running at round-6 close",
 "B_jobs": "60, 61, 71 merged; 67, 59 answered at close (bus 74-76, M13), merge in r7; 58, 78, 79 open"
+},
+"state_r7": {
+"nodes": 187,
+"leaves": 131,
+"open": 73,
+"depth": 8,
+"cuts": 45,
+"cut_sizes": {
+"2": 13,
+"3": 3,
+"5": 1,
+"1": 26,
+"6": 2
+},
+"priced_cuts": 32,
+"blind_cuts": 13,
+"led_reduced": "4 thresholds x parity triple: {TSF}={HLmu} (l=4), {T1P,ODDc}, {T1s,W635}, {T5q,CN3s}, {OL4,WZ3,MLB}; 11 leaves -> GF(2) rank 4/5 at eps=.1; L6x1-3 dominated",
+"II": "{TW3,SPEC}: degree 2 (energy), class asym; E2*(th2) table; E2r root-equivalent; SPEC alone at c=1 has worlds",
+"axis": "hidden layer Omega=2 -> Omega=3 (non-rough from th2>=.2) ; +CN3s: Omega=2 -> Omega=5 -> dead .35 ; +W635|ODDc dead from .1",
+"mlb": "rho = rho0(N) - .353 eps log N; eps*(K/2) log N = 1.09,1.22,1.17,.97 at 2^14..2^20",
+"V3": "outcome B [d]: th^-<=33/64; kappa reached 2.04 [d] / 2.86 [n] / cap 3.16, need 3.39",
+"c3": "{CNT3,T.3} kept at eps<=.03 (all N to 2^20), lost at eps>=1/log N from 2^18 (cap exponent .05-.16)",
+"V4": "running at round-7 close (x/rev/gen/V4/receipt.md)",
+"B_jobs": "74-76 merged; 58, 78, 79, 81, 82 open"
 }
 }
