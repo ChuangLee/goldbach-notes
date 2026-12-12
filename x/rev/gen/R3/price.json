@@ -1,0 +1,109 @@
+{
+"unit": "pi(X)=1-B*(I(1/2))/B*(I(1/2)+X), B*=min cap of a prime-free selector world, data tolerance sqrt(sum f^2) (tau=1); pi=1: X alone leaves no prime-free world; shift_log2=log2(B*(th2,+X)/B*(th2)), None=+inf",
+"leaf": {
+"OLd": {
+"pi": 0.9319,
+"pm": "hard:OL",
+"d": 0.6331
+},
+"OLa": {
+"pi": 0.9319,
+"pm": "hard:OL",
+"d": 0.6331
+},
+"RLd": {
+"pi": 0.3728,
+"pm": "hard:RLd",
+"d": 0.0349
+},
+"LAY": {
+"pi": 1.0,
+"pm": "root:strict P-bound",
+"d": 0.2153
+},
+"MGCr": {
+"pi": -0.0,
+"pm": "fam:T.0"
+},
+"TWd": {
+"pi": 1.0,
+"pm": "fam:T.5"
+},
+"FIR": {
+"pi": 0.0,
+"pm": "fam:I.7"
+},
+"FIB": {
+"pi": 0.0,
+"pm": "fib:C=1,3 scales,kappa>=.5 (log-power saving has no finite shadow at N=2^14)"
+},
+"TW0": {
+"pi": -0.0,
+"pm": "fam:T.0"
+},
+"TW2": {
+"pi": 0.6097,
+"pm": "fam:T.2"
+},
+"TW3": {
+"pi": 0.832,
+"pm": "fam:T.3"
+},
+"TW4": {
+"pi": 0.9696,
+"pm": "fam:T.4"
+},
+"I3w": {
+"pi": 0.0,
+"pm": "fam:I3"
+},
+"CN3": {
+"pi": 0.0,
+"pm": "fam:CNT3"
+},
+"CN2": {
+"pi": 0.2925,
+"pm": "fam:CNT2"
+},
+"I6": {
+"pi": 0.0,
+"pm": "fam:I.6"
+},
+"I7": {
+"pi": 0.0,
+"pm": "fam:I.7"
+},
+"TAUc": {
+"pi": 0.7924,
+"pm": "fam:TAU4"
+},
+"RC3a": {
+"pi": -0.0,
+"pm": "hard:RC3",
+"d": -0.0767
+},
+"RC3b": {
+"pi": -0.0,
+"pm": "hard:RC3",
+"d": -0.0767
+},
+"RC3c": {
+"pi": -0.0,
+"pm": "hard:RC3",
+"d": -0.0767
+},
+"RC3d": {
+"pi": -0.0,
+"pm": "hard:RC3",
+"d": -0.0767
+},
+"Bq": {
+"pi": null,
+"pm": "blind:max over shift = prime tape, edge uses both ends"
+},
+"EHs": {
+"pi": null,
+"pm": "blind:max over shift = prime tape, edge uses both ends"
+}
+}
+}

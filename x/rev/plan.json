@@ -3,7 +3,8 @@
 "rounds": 8,
 "done": [
 1,
-2
+2,
+3
 ],
 "state_r1": {
 "nodes": 65,
@@ -65,13 +66,17 @@
 },
 {
 "round": 4,
-"op": "template generation T-SDP",
+"op": "two-sided worlds + SDP",
 "do": [
-"quadratic/semidefinite conditions: Gram matrices of (1_P, lambda, rough layers) under reflection n->N-n and dilation; find PSD certificates whose positivity forces a prime pair (generalises E: sum chi(-1)|A_chi|^2>0)",
-"search weights by LLL/PSLQ for exact integer identities among convolution tables (sigma1-type), classes mod 2^k and mod 3*2^k, to grow CLS beyond N=14 mod 16"
+"blind cuts (19 of 37) have no selector shadow: build the two-sided universe: weights f on both ends, root_f(N)=sum f(a)f(N-a)=0, data = Type-I of f; single N is trivial (f=2*1_P*[p<N/2]); so worlds must be N-uniform on a window of N: quadratic feasibility -> SDP relaxation (Lovasz-theta of the reflection graphs) ; capacity B2*(window)",
+"II-type with the universal quantifier = spectral norm of the matrix M[k,l]=w(kl)-expected: add as PSD constraint; compare with pi(II random)=0",
+"1/3 wall: explicit world (prime mass moved to p1p2p3, p_i>N^th2) as a program in pred/worlds; closed form c3(th2); check B*<=1/c3; same with Omega=5 after CNT3",
+"price G3_1={I3w,CN3,TW0} and G3_2={I7,CN2,CN3} leaves by their own sub-conditions (what implies CN3 to sqrt accuracy: Type-II range needed)",
+"exact integer identities among convolution tables (sigma1-type) mod 2^k, 3*2^k (moved from old r4, lower priority: RHO family has pi=0)"
 ],
 "out": [
-"x/rev/gen/V3/"
+"x/rev/gen/R4/",
+"x/rev/pred/worlds/"
 ]
 },
 {
@@ -147,5 +152,31 @@
 "object": "fake-world capacity B*(theta2,N): minimal weight cap of a prime-free world matching Type-I(1/2) and lambda-twisted Type-I(theta2) within sqrt tolerances; N=65536: 0.50,1.29,2.99,5.0,16.5,inf at theta2=0,.2,.3,.35,.4,.45 [n]",
 "limits": "alladi.json [d]: L/M -> m(u)/omega(u): -0.0216 (u=4), -0.0018 (u=5), first zero of m at u=8.965; parity-limited twisted level theta2*=0.4953 at u=5.6",
 "V1": "running at round-2 close; frontier.json present, leaves.jsonl and receipt absent"
+},
+"state_r3": {
+"nodes": 141,
+"leaves": 100,
+"open": 56,
+"depth": 8,
+"cuts": 37,
+"cut_sizes": {
+"3": 4,
+"2": 7,
+"5": 1,
+"1": 23,
+"6": 2
+},
+"priced_cuts": 18,
+"blind_cuts": 19,
+"unit": "pi = exclusion power on the prime-free selector polytope; cut key (blind, max pi, sum pi)",
+"table": "x/rev/gen/R3/table.json",
+"laws": [
+"phase line [d+n]: B*(th1,th2)=inf iff th1+th2>=1 (N=16384 first dead th2: .5,.45,.35,.25 at th1=.5,.6,.7,.8)",
+"odd-layer hiding [d+n]: fake world carries the prime mass on Omega=3 numbers with all prime factors >N^th2 (needs th2<1/3); with CNT3 pinned it needs Omega=5 (th2<1/5); [B] job 40: B*(th2) grows like N^.14,.33,.44 at th2=.3,.35,.4",
+"dual certificate [n]: I-part ~ -mu(d)log(sqrt N/d) (corr -.86..-.91), T-part lam(d)z_d ~ mu(d)log(N^th2/d) (corr .94): lam(m)*Lambda_R2(m) - Lambda_R1(m)",
+"zero-price families [n]: RHO (r_{-4}, r_{-8} in classes mod 16), random-coefficient II (<=256 samples), I3 alone, CNT3 alone, FI (B) at C=1 with kappa>=.5, shared selector across <=8 translates / 3 dilates"
+],
+"V1": "alive at round-3 close (leaves.jsonl rewritten 01:45, audit.json, dense.py appear; receipt empty); G1_* merged from current leaves.jsonl",
+"B_jobs": "40-42 answered (bus 45-47): first dead th2 at tau=1 = .5,.45,.45,.425,.45 for N=2^14..2^22 (no downward drift; .425 feasible again at 2^22 with B*=215.5)"
 }
 }

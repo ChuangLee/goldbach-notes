@@ -3,6 +3,9 @@
 import json, sys, itertools, os, collections
 D = os.path.dirname(os.path.abspath(__file__)); rnd = int(sys.argv[1]) if len(sys.argv) > 1 else 1
 W = json.load(open(D + "/pred/worlds.json")); res = W["res"]; WN = W["worlds"]
+if rnd >= 3 and os.path.exists(D + "/gen/R2/scan_big.worlds.262144-16777216.json"):          # r3: [B] job 42, 2000 rows per predicate on [2^18,2^24) overrides the 96-row window
+    for k, v in json.load(open(D + "/gen/R2/scan_big.worlds.262144-16777216.json"))["res"].items():
+        if k in res: res[k] = {w: (r if r[0] > 0 else res[k][w]) for w, r in v.items()}
 GP = "gp@94eb6c4:"   # CGandGameEngineLearner/goldbach-proofs, x/goldbach-proofs.json
 # id, kind, parents, stmt, pred, src, st, g, cost(open leaves; 1..9, grade i)
 T = [
@@ -84,14 +87,15 @@ T = [
 ("MGCr","L",["LSV"],"T_1(N)=sum_p lambda(N-p) << pi(N)/(log N)^(1+delta) at each large even N (upstream MGC is o(pi(N)): rate missing by one log)","t1","gen:2; gp@b4cb6fc:moebius-goldbach-complement","o","n",0),
 ("TWBV","O",["LSV"],"sum_{1<d<=N^th2} |T_d(N)| << pi(N)/(log N)^A, T_d=sum_{p=N mod d} lambda((N-p)/d)","tw","gen:2","o","n",0),
 ("TWd","L",["TWBV"],"TWBV(th2) directly, th2 in (0.5,0.6]","tw","gen:2","o","n",7),
-("FI","A",["HLp"],"asymptotic sieve for primes on A={N-p}: (R) Type-I level > X^(2/3) & (B) bilinear => asymptotic","hl","Friedlander-Iwaniec 1998 Ann.Math.148","c","p",0),
-("FIR","L",["FI"],"Type-I level > 2/3 for {N-p}: sum_{d<=N^(2/3+eps)} |pi(N;d,N)-pi(N)/phi(d)| << N/log^A",None,"FI1998 (R)","o","i",9),
-("FIB","L",["FI"],"bilinear (B): sum_m |sum_{n~Nn, mn in A, (n,m Pi)=1} beta(n)| small for D^(1/2)/Delta < Nn < X^(1/2)/delta",None,"FI1998 (B)","o","i",8),
+("FI","A",["HLp"],"asymptotic sieve: a_n>=0 on squarefree n<=x, density g with (1.9); (R)&(B) => sum_{p<=x} a_p log p = H A(x)(1+O(log delta/log Delta)); here a_n=[n=N-p], x=N","hl","Friedlander-Iwaniec 1998 Ann.Math.148:1041-1065 Thm 1 (arXiv:math/9811186; text checked r3)","c","p",0),
+("FIR","L",["FI"],"(R): sum_{d<=D} mu^2(d)|r_d(t)| <= A(x)(log x)^(-2^22) for all t<=x, some D with x^(2/3)<D<x (R1); for a_n=[n=N-p]: Type-I level D>N^(2/3) on {N-p}",None,"FI1998 (R),(R1)","o","i",9),
+("FIB","L",["FI"],"(B): sum_m |sum_{N'<n<=2N', mn<=x} gamma(n,C) mu(mn) a_mn| <= A(x)(log x)^(-2^22) for every N' in (Delta^-1 sqrt(D), delta^-1 sqrt(x)) (B1), gamma(n,C)=sum_{d|n,d<=C} mu(d) (B2), every 1<=C<=x/D (B3); Delta>=delta>=2; D=x^(1-eps) leaves N' in (x^(1/2-eps'),x^(1/2-eps))",None,"FI1998 (B),(B1)-(B3); Selberg example a_n=(1+lambda(n))/2 satisfies (R) at D=x^(1-eps), fails (B)","o","i",8),
 ("ABCr","L",["R0"],"ABC: constrains only high-power/small-radical configurations [uses ABC]",None,"notes/07-abc-leverage.md","x","p",0),
 ]
 # --- round 2: generated nodes (upstream gaps.json + arXiv:2306.17769 table via gen/R2/ingest.py; V1 leaves when present)
-EX = [json.loads(l) for f in ("/gen/R2/nodes.jsonl", "/gen/V1/leaves.jsonl") if os.path.exists(D + f) for l in open(D + f)]
-T += [(n["id"], n["kind"], n["parents"], n["stmt"], n.get("pred"), n["src"], n["st"], n["g"], n.get("c", 6)) for n in EX]
+EX = [json.loads(l) for f in ("/gen/R2/nodes.jsonl", "/gen/V1/leaves.jsonl", "/gen/R3/nodes.jsonl") if os.path.exists(D + f) for l in open(D + f)]
+XW = {n["id"]: (n["pred"], n["worlds"]) for n in EX if n.get("pred") and "/" in n["pred"]}     # r3: nodes carrying their own predicate file and world row (V1, R3)
+T += [(n["id"], n["kind"], n["parents"], n["stmt"], None if n["id"] in XW else n.get("pred"), n["src"], n["st"], n["g"], n.get("c", 6)) for n in EX]
 RK = dict(T2M="A", M34="A", SINC="A", RC3="A")                       # anchors re-kinded: bridge proved upstream (T2M, M34, SINC) / case split (RC3, edge grade i)
 AP = dict(HuLi=["PAN"], Bq=["TWBV"], Oq=["LIO"])                                             # added parents: Huang-Li => Pan's condition; (8) => TWBV (class-0 slice)
 NP = dict(DM="t2", M34a="t2", Bq="tw55", EHs="tw55", RC3a="rfb_c3", RC3b="rfb_c3", RC3c="rfb_c3", RC3d="rfb_c3")
@@ -118,6 +122,17 @@ for i, d in TOL.items():
     if i in cost: cost[i] = round(-math.log(d), 3)
 for i, n in N.items():
     if pn[i]: n["worlds"] = [int(res[pn[i]][w][1] == 0) for w in WN]
+for i, (pf, ww) in XW.items(): N[i]["pred"] = pf; N[i]["worlds"] = (list(ww) + [None] * NW)[:NW]
+# --- r3 unified price: pi = exclusion power on the prime-free selector polytope (gen/R3/price.json), same unit for every leaf; None = world-blind
+PR = json.load(open(D + "/gen/R3/price.json")) if rnd >= 3 and os.path.exists(D + "/gen/R3/price.json") else None
+def price(i):
+    n = N[i]
+    if PR is None: return None
+    if i in PR["leaf"]: return PR["leaf"][i]
+    w = n["worlds"]
+    fk = [v for v in w[1:] if v is not None]
+    if w[0] is not None and fk and (pn[i] or i in XW) and pn[i] not in NEC: return dict(pi=round(1 - sum(1 for v in fk if v == 1) / len(fk), 3), pm="w%d" % len(fk))
+    return dict(pi=None, pm="blind")
 ch = collections.defaultdict(list)
 for i, n in N.items():
     for p in n["parents"]: ch[p].append(i)
@@ -156,20 +171,27 @@ alive = set(x for c in C for x in c)
 for c, kw in ckill:
     for x in c:
         if x not in alive and N[x]["st"] == "o" and len(c) == 1: N[x]["st"] = "x"; kills.append([x, kw[0], res[pn[x]][kw[0]]])
-C = sorted(C, key=lambda c: (sum(cost[x] for x in c), sorted(c)))
+PL = {i: price(i) for i, n in N.items() if n["kind"] == "L" and n["st"] == "o"} if PR else {}
+def ckey(c):
+    if not PR: return (sum(cost[x] for x in c),)
+    ps = [PL[x]["pi"] for x in c]; nb = sum(v is None for v in ps); pv = [v for v in ps if v is not None]
+    return (nb > 0, max(pv, default=1.0), round(sum(pv), 3), nb)
+C = sorted(C, key=lambda c: (ckey(c), sorted(c)))
 freq = collections.Counter(x for c in C for x in c)
 sig = collections.Counter(); obj = {}
 for c in C:
     for x in c: obj.setdefault(pn[x] or "none", set()).add(x)
 with open(D + "/tree.jsonl", "w") as f:
-    for i in ids: f.write(json.dumps(dict(N[i], pk="nec" if pn[i] in NEC else None, c=cost[i] if N[i]["kind"] == "L" and N[i]["st"] == "o" else None), ensure_ascii=False) + "\n")
+    for i in ids: f.write(json.dumps(dict(N[i], pk="nec" if pn[i] in NEC else None, c=cost[i] if N[i]["kind"] == "L" and N[i]["st"] == "o" else None, **({"pi": PL[i]["pi"], "pm": PL[i]["pm"], **({"d": PL[i]["d"]} if PL[i].get("d") is not None else {})} if i in PL else {})), ensure_ascii=False) + "\n")
 old = [l for l in open(D + "/cuts.jsonl")] if os.path.exists(D + "/cuts.jsonl") else []
 old = [l for l in old if json.loads(l)[0] != rnd]
 with open(D + "/cuts.jsonl", "w") as f:
     f.writelines(old)
-    for c in C: f.write(json.dumps([rnd, sorted(c), round(sum(cost[x] for x in c), 3), "auto; cost=-log(delta*) on " + ",".join(sorted(set(c) & set(TOL))) if set(c) & set(TOL) else "auto; hand cost"]) + "\n")
+    for c in (C if PR else []): f.write(json.dumps([rnd, sorted(c), dict(zip(("blind", "bottleneck", "sum_pi", "n_blind"), ckey(c))), "auto; pi=exclusion power (gen/R3/price.json)"]) + "\n")
+    for c in ([] if PR else C): f.write(json.dumps([rnd, sorted(c), round(sum(cost[x] for x in c), 3), "auto; cost=-log(delta*) on " + ",".join(sorted(set(c) & set(TOL))) if set(c) & set(TOL) else "auto; hand cost"]) + "\n")
 CLSMAP = dict(asym="HSs LLC Bq EHs RATc T2M M34 SINC DM T2c11 T2c12 T2c13 T2c22 T2c23 T2c33 M34a SNc MB41 BM44 HUAd NA46 PANd FIR FIB", prop="Z Dg OCI THETA L0 Wd",
-              sign="OL OLd OLa LAY RC3 RC3a RC3b RC3c RC3d RLd MGCr TWd", exact="S14p SOTH", comb="ZHa ZHb")
+              sign="OL OLd OLa LAY RC3 RC3a RC3b RC3c RC3d RLd MGCr TWd", exact="S14p SOTH", comb="ZHa ZHb",
+              cap="TW0 TW2 TW3 TW4 CN3 CN2 I6 I7 TAUc", minor="G1_03 G1_04 G1_07 G1_08 G1_11")
 cls = {x: k for k, v in CLSMAP.items() for x in v.split()}
 cut_cls = collections.Counter("+".join(sorted({cls.get(x, "?") for x in c})) for c in C)
 scan = json.load(open(D + "/pred/scan-real.json")) if os.path.exists(D + "/pred/scan-real.json") else None
@@ -177,6 +199,6 @@ st = collections.Counter(n["st"] for n in N.values() if n["kind"] == "L")
 def dep(i, seen=()):
     return 0 if i in seen else 1 + max([dep(c, seen + (i,)) for c in ch[i]], default=0)
 multi = {i: n["parents"] for i, n in N.items() if len(n["parents"]) > 1}
-summ = dict(round=rnd, depth=dep("R0"), multi_parent=multi, cut_sizes=dict(collections.Counter(len(c) for c in C)), cut_kills=ckill, cheapest=[[sorted(c), round(sum(cost[x] for x in c), 3)] for c in C[:6]], tol=TOL, nodes=len(N), leaves=sum(n["kind"] == "L" for n in N.values()), leaf_st=dict(st), kills=kills, cuts=len(C),
+summ = dict(round=rnd, depth=dep("R0"), multi_parent=multi, cut_sizes=dict(collections.Counter(len(c) for c in C)), cut_kills=ckill, cheapest=[[sorted(c), list(ckey(c)) if PR else round(sum(cost[x] for x in c), 3)] for c in C[:8]], price=(dict(unit=PR["unit"], classes=dict(collections.Counter(v["pm"] for v in PL.values())), priced_cuts=sum(1 for c in C if not ckey(c)[0]), blind_cuts=sum(1 for c in C if ckey(c)[0])) if PR else None), tol=TOL, nodes=len(N), leaves=sum(n["kind"] == "L" for n in N.values()), leaf_st=dict(st), kills=kills, cuts=len(C),
             leaf_freq=freq.most_common(), pred_classes={k: sorted(v) for k, v in obj.items()}, window=W["window"], worlds=WN, cut_classes=dict(cut_cls), class_def=dict(asym="implies full HL asymptotic (strictly more than root)", prop="implies central positive proportion", sign="one-sided Liouville sign on rough reflected support", exact="exact quadratic-form identity + sign"), scan_real=scan)
 json.dump(summ, open(D + "/summary.json", "w"), ensure_ascii=False, indent=0); print(json.dumps(summ, ensure_ascii=False))
