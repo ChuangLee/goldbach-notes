@@ -1,0 +1,11 @@
+{"schema":"V1","file":"x/rev/tree.jsonl",
+ "node":["id","kind","parents","stmt","pred","src","st","worlds","g"],
+ "kind":{"R":"root","A":"and: all children needed","O":"or: any child suffices","L":"leaf"},
+ "stmt":"shortest machine form; text allowed only when no program exists",
+ "pred":"path:function of executable finite check pred(N_lo,N_hi,world)->[rows,violations,margin]; null if none yet",
+ "src":"cite tag for known implication (paper/repo@commit/proofs file); 'gen:<round>' if machine-generated",
+ "st":{"k":"known theorem","c":"conditional known (cited)","o":"open","x":"dead","e":"equivalent to root (no gain)"},
+ "worlds":"[real,liouville,random,rough] each: 1 holds on window, 0 fails, null untested; a node that holds in a world where root fails is dead as a sufficient condition unless a sibling breaks that world",
+ "g":"i|n|d|p",
+ "edge_rule":"children => parent must be cited or carry grade; never re-derive cited implications",
+ "cut":"x/rev/cuts.jsonl: [round,[leaf ids],total_cost,note] minimal open-leaf sets implying root"}
