@@ -815,3 +815,107 @@
 {"mode": "combo", "N": 262144, "cut": ["I.7", "CNT2", "CNT3"], "bottleneck": 0.2944, "sum": 0.3054}
 {"mode": "combo", "N": 262144, "cut": ["I.7", "CNT3", "T.2"], "bottleneck": 0.5357, "sum": 0.5467}
 {"mode": "combo", "N": 262144, "cut": ["I.7", "RLd", "RC3"], "bottleneck": 0.3836, "sum": 0.3946}
+{"mode": "fam", "N": 262144, "fam": "base", "rows": 0, "Bstar": {"0.0": 0.5131, "0.2": 1.1052, "0.3": 3.7325, "0.4": 24.2781}, "taustar": 0.0, "rel_sqrt": null, "delta": null}
+{"mode": "fam", "N": 262144, "fam": "I3", "rows": 768, "Bstar": {"0.0": 0.5131, "0.2": 1.1354, "0.3": 6.0224, "0.4": null}, "taustar": 0.1757, "rel_sqrt": 0.0618, "delta": 0.0109}
+{"mode": "fam", "N": 262144, "fam": "I.6", "rows": 635, "Bstar": {"0.0": 0.5179, "0.2": 1.447, "0.3": 22.2618, "0.4": null}, "taustar": 0.0, "rel_sqrt": 0.1811, "delta": 0.0}
+{"mode": "fam", "N": 262144, "fam": "I.7", "rows": 2847, "Bstar": {"0.0": 0.5188, "0.2": 1.887, "0.3": null, "0.4": null}, "taustar": 0.0, "rel_sqrt": 0.2583, "delta": 0.0}
+{"mode": "fam", "N": 262144, "fam": "TAU4", "rows": 1, "Bstar": {"0.0": 2.2049, "0.2": 5.9844, "0.3": 8.5732, "0.4": 24.3119}, "taustar": 15.4485, "rel_sqrt": 0.0153, "delta": 0.237}
+{"mode": "fam", "N": 262144, "fam": "TAU4d.2", "rows": 6, "Bstar": {"0.0": 37.0077, "0.2": 37.0077, "0.3": 37.0077, "0.4": null}, "taustar": 21.258, "rel_sqrt": 0.0246, "delta": 0.5226}
+{"mode": "fam", "N": 262144, "fam": "CNT2", "rows": 1, "Bstar": {"0.0": 0.7272, "0.2": 1.1358, "0.3": 3.954, "0.4": 24.2781}, "taustar": 0.0, "rel_sqrt": 0.0121, "delta": 0.0}
+{"mode": "fam", "N": 262144, "fam": "CNT3", "rows": 1, "Bstar": {"0.0": 0.5131, "0.2": 15.6284, "0.3": null, "0.4": null}, "taustar": 0.0, "rel_sqrt": 0.012, "delta": 0.0}
+{"mode": "fam", "N": 262144, "fam": "CNT23", "rows": 2, "Bstar": {"0.0": 3.0974, "0.2": 41.9166, "0.3": null, "0.4": null}, "taustar": 10.6314, "rel_sqrt": 0.012, "delta": 0.1281}
+{"mode": "fam", "N": 262144, "fam": "CNT2d.2", "rows": 5, "Bstar": {"0.0": 2.9598, "0.2": 3.0833, "0.3": 4.4933, "0.4": 24.4662}, "taustar": 7.568, "rel_sqrt": 0.0189, "delta": 0.1427}
+{"mode": "fam", "N": 262144, "fam": "RHO", "rows": 8, "Bstar": {"0.0": 0.5131, "0.2": 1.1052, "0.3": 3.7325, "0.4": 24.2781}, "taustar": 0.0, "rel_sqrt": 0.0051, "delta": 0.0}
+{"mode": "fam", "N": 262144, "fam": "IIl", "rows": 6, "Bstar": {"0.0": 0.5131, "0.2": 1.1399, "0.3": 3.939, "0.4": 24.9886}, "taustar": 0.0, "rel_sqrt": 0.0075, "delta": 0.0}
+{"mode": "fam", "N": 262144, "fam": "II4", "rows": 16, "Bstar": {"0.0": 0.5131, "0.2": 1.1052, "0.3": 3.7325, "0.4": 24.2781}, "taustar": 0.0, "rel_sqrt": 0.0099, "delta": 0.0}
+{"mode": "fam", "N": 262144, "fam": "II16", "rows": 64, "Bstar": {"0.0": 0.5131, "0.2": 1.1052, "0.3": 3.7325, "0.4": 24.2781}, "taustar": 0.0, "rel_sqrt": 0.0099, "delta": 0.0}
+{"mode": "fam", "N": 262144, "fam": "II64", "rows": 256, "Bstar": {"0.0": 0.5131, "0.2": 1.1052, "0.3": 3.734, "0.4": 24.2781}, "taustar": 0.0, "rel_sqrt": 0.0099, "delta": 0.0}
+{"mode": "fam", "N": 262144, "fam": "II16lo", "rows": 64, "Bstar": {"0.0": 0.5131, "0.2": 1.1052, "0.3": 3.7325, "0.4": 24.2781}, "taustar": 0.0, "rel_sqrt": 0.0104, "delta": 0.0}
+{"mode": "fam", "N": 262144, "fam": "T.2", "rows": 6, "Bstar": {"0.0": 1.1052, "0.2": 1.1052, "0.3": 3.7325, "0.4": 24.2781}, "taustar": 2.1158, "rel_sqrt": 0.0101, "delta": 0.0214}
+{"mode": "fam", "N": 262144, "fam": "T.3", "rows": 21, "Bstar": {"0.0": 3.7325, "0.2": 3.7325, "0.3": 3.7325, "0.4": 24.2781}, "taustar": 5.8918, "rel_sqrt": 0.0149, "delta": 0.0876}
+{"mode": "fam", "N": 262144, "fam": "T.4", "rows": 74, "Bstar": {"0.0": 24.2781, "0.2": 24.2781, "0.3": 24.2781, "0.4": 24.2781}, "taustar": 5.9258, "rel_sqrt": 0.0228, "delta": 0.1352}
+{"mode": "fam", "N": 262144, "fam": "T.5", "rows": 256, "Bstar": {"0.0": null, "0.2": null, "0.3": null, "0.4": null}, "taustar": 5.9258, "rel_sqrt": 0.0357, "delta": 0.2116}
+{"mode": "fam", "N": 1048576, "fam": "base", "rows": 0, "Bstar": {"0.0": 0.555, "0.2": 1.7535, "0.3": 4.5736, "0.4": 57.0712}, "taustar": 0.0, "rel_sqrt": null, "delta": null}
+{"mode": "fam", "N": 1048576, "fam": "I3", "rows": 1536, "Bstar": {"0.0": 0.5552, "0.2": 1.7696, "0.3": 9.2081, "0.4": null}, "taustar": 0.0713, "rel_sqrt": 0.0425, "delta": 0.003}
+{"mode": "fam", "N": 1048576, "fam": "I.6", "rows": 1536, "Bstar": {"0.0": 0.5869, "0.2": 4.8244, "0.3": 122.5193, "0.4": null}, "taustar": 0.0, "rel_sqrt": 0.1408, "delta": 0.0}
+{"mode": "fam", "N": 1048576, "fam": "I.7", "rows": 7679, "Bstar": {"0.0": 0.5904, "0.2": null, "0.3": null, "0.4": null}, "taustar": 0.0, "rel_sqrt": 0.2105, "delta": 0.0}
+{"mode": "fam", "N": 1048576, "fam": "TAU4", "rows": 1, "Bstar": {"0.0": 3.3603, "0.2": 8.3347, "0.3": 15.6621, "0.4": 58.7935}, "taustar": 31.4355, "rel_sqrt": 0.0087, "delta": 0.2723}
+{"mode": "fam", "N": 1048576, "fam": "TAU4d.2", "rows": 8, "Bstar": {"0.0": 65.3333, "0.2": 65.3333, "0.3": 65.3333, "0.4": 240.9363}, "taustar": 39.9533, "rel_sqrt": 0.0149, "delta": 0.5965}
+{"mode": "fam", "N": 1048576, "fam": "CNT2", "rows": 1, "Bstar": {"0.0": 0.7701, "0.2": 1.7535, "0.3": 4.8256, "0.4": 57.3302}, "taustar": 0.0, "rel_sqrt": 0.0067, "delta": 0.0}
+{"mode": "fam", "N": 1048576, "fam": "CNT3", "rows": 1, "Bstar": {"0.0": 0.555, "0.2": 17.7427, "0.3": null, "0.4": null}, "taustar": 0.0, "rel_sqrt": 0.0064, "delta": 0.0}
+{"mode": "fam", "N": 1048576, "fam": "CNT23", "rows": 2, "Bstar": {"0.0": 3.0859, "0.2": 56.4269, "0.3": null, "0.4": null}, "taustar": 19.4706, "rel_sqrt": 0.0065, "delta": 0.1265}
+{"mode": "fam", "N": 1048576, "fam": "CNT2d.2", "rows": 6, "Bstar": {"0.0": 4.5218, "0.2": 5.3168, "0.3": 8.5903, "0.4": 58.7622}, "taustar": 15.3579, "rel_sqrt": 0.0109, "delta": 0.1681}
+{"mode": "fam", "N": 1048576, "fam": "RHO", "rows": 8, "Bstar": {"0.0": 0.555, "0.2": 1.7535, "0.3": 4.5736, "0.4": 57.0712}, "taustar": 0.0, "rel_sqrt": 0.0026, "delta": 0.0}
+{"mode": "fam", "N": 1048576, "fam": "IIl", "rows": 6, "Bstar": {"0.0": 0.555, "0.2": 1.7535, "0.3": 4.7421, "0.4": 59.4641}, "taustar": 0.0, "rel_sqrt": 0.0039, "delta": 0.0}
+{"mode": "fam", "N": 1048576, "fam": "II4", "rows": 20, "Bstar": {"0.0": 0.555, "0.2": 1.7535, "0.3": 4.5736, "0.4": 57.0712}, "taustar": 0.0, "rel_sqrt": 0.0052, "delta": 0.0}
+{"mode": "fam", "N": 1048576, "fam": "II16", "rows": 80, "Bstar": {"0.0": 0.555, "0.2": 1.7535, "0.3": 4.5736, "0.4": 57.0712}, "taustar": 0.0, "rel_sqrt": 0.0052, "delta": 0.0}
+{"mode": "fam", "N": 1048576, "fam": "II64", "rows": 320, "Bstar": {"0.0": 0.555, "0.2": 1.7535, "0.3": 4.5738, "0.4": 57.076}, "taustar": 0.0, "rel_sqrt": 0.0052, "delta": 0.0}
+{"mode": "fam", "N": 1048576, "fam": "II16lo", "rows": 64, "Bstar": {"0.0": 0.555, "0.2": 1.7535, "0.3": 4.5736, "0.4": 57.0712}, "taustar": 0.0, "rel_sqrt": 0.0052, "delta": 0.0}
+{"mode": "fam", "N": 1048576, "fam": "T.2", "rows": 8, "Bstar": {"0.0": 1.7535, "0.2": 1.7535, "0.3": 4.5736, "0.4": 57.0712}, "taustar": 7.9447, "rel_sqrt": 0.0058, "delta": 0.0462}
+{"mode": "fam", "N": 1048576, "fam": "T.3", "rows": 32, "Bstar": {"0.0": 4.5736, "0.2": 4.5736, "0.3": 4.5736, "0.4": 57.0712}, "taustar": 9.7205, "rel_sqrt": 0.009, "delta": 0.0879}
+{"mode": "fam", "N": 1048576, "fam": "T.4", "rows": 128, "Bstar": {"0.0": 57.0712, "0.2": 57.0712, "0.3": 57.0712, "0.4": 57.0712}, "taustar": 9.7384, "rel_sqrt": 0.0147, "delta": 0.1429}
+{"mode": "fam", "N": 1048576, "fam": "T.5", "rows": 512, "Bstar": {"0.0": null, "0.2": null, "0.3": null, "0.4": null}, "taustar": 9.7384, "rel_sqrt": 0.0245, "delta": 0.2389}
+{"mode": "phase", "N": 262144, "th1": 0.5, "th2": 0.1, "Bstar": 1.0785}
+{"mode": "phase", "N": 262144, "th1": 0.5, "th2": 0.2, "Bstar": 1.1052}
+{"mode": "phase", "N": 262144, "th1": 0.5, "th2": 0.25, "Bstar": 2.4034}
+{"mode": "phase", "N": 262144, "th1": 0.5, "th2": 0.3, "Bstar": 3.7325}
+{"mode": "phase", "N": 262144, "th1": 0.5, "th2": 0.35, "Bstar": 8.9633}
+{"mode": "phase", "N": 262144, "th1": 0.5, "th2": 0.4, "Bstar": 24.2781}
+{"mode": "phase", "N": 262144, "th1": 0.5, "th2": 0.45, "Bstar": null}
+{"mode": "phase", "N": 262144, "th1": 0.5, "th2": 0.5, "Bstar": null}
+{"mode": "phase", "N": 262144, "th1": 0.6, "th2": 0.1, "Bstar": 1.3246}
+{"mode": "phase", "N": 262144, "th1": 0.6, "th2": 0.2, "Bstar": 1.447}
+{"mode": "phase", "N": 262144, "th1": 0.6, "th2": 0.25, "Bstar": 8.0455}
+{"mode": "phase", "N": 262144, "th1": 0.6, "th2": 0.3, "Bstar": 22.2618}
+{"mode": "phase", "N": 262144, "th1": 0.6, "th2": 0.35, "Bstar": 112.8526}
+{"mode": "phase", "N": 262144, "th1": 0.6, "th2": 0.4, "Bstar": null}
+{"mode": "phase", "N": 262144, "th1": 0.6, "th2": 0.45, "Bstar": null}
+{"mode": "phase", "N": 262144, "th1": 0.6, "th2": 0.5, "Bstar": null}
+{"mode": "phase", "N": 262144, "th1": 0.7, "th2": 0.1, "Bstar": 1.4751}
+{"mode": "phase", "N": 262144, "th1": 0.7, "th2": 0.2, "Bstar": 1.887}
+{"mode": "phase", "N": 262144, "th1": 0.7, "th2": 0.25, "Bstar": null}
+{"mode": "phase", "N": 262144, "th1": 0.7, "th2": 0.3, "Bstar": null}
+{"mode": "phase", "N": 262144, "th1": 0.7, "th2": 0.35, "Bstar": null}
+{"mode": "phase", "N": 262144, "th1": 0.7, "th2": 0.4, "Bstar": null}
+{"mode": "phase", "N": 262144, "th1": 0.7, "th2": 0.45, "Bstar": null}
+{"mode": "phase", "N": 262144, "th1": 0.7, "th2": 0.5, "Bstar": null}
+{"mode": "phase", "N": 262144, "th1": 0.8, "th2": 0.1, "Bstar": 1.7002}
+{"mode": "phase", "N": 262144, "th1": 0.8, "th2": 0.2, "Bstar": 3.0511}
+{"mode": "phase", "N": 262144, "th1": 0.8, "th2": 0.25, "Bstar": null}
+{"mode": "phase", "N": 262144, "th1": 0.8, "th2": 0.3, "Bstar": null}
+{"mode": "phase", "N": 262144, "th1": 0.8, "th2": 0.35, "Bstar": null}
+{"mode": "phase", "N": 262144, "th1": 0.8, "th2": 0.4, "Bstar": null}
+{"mode": "phase", "N": 262144, "th1": 0.8, "th2": 0.45, "Bstar": null}
+{"mode": "phase", "N": 262144, "th1": 0.8, "th2": 0.5, "Bstar": null}
+{"mode": "phase", "N": 1048576, "th1": 0.5, "th2": 0.1, "Bstar": 0.9758}
+{"mode": "phase", "N": 1048576, "th1": 0.5, "th2": 0.2, "Bstar": 1.7535}
+{"mode": "phase", "N": 1048576, "th1": 0.5, "th2": 0.25, "Bstar": 2.1863}
+{"mode": "phase", "N": 1048576, "th1": 0.5, "th2": 0.3, "Bstar": 4.5736}
+{"mode": "phase", "N": 1048576, "th1": 0.5, "th2": 0.35, "Bstar": 16.0793}
+{"mode": "phase", "N": 1048576, "th1": 0.5, "th2": 0.4, "Bstar": 57.0712}
+{"mode": "phase", "N": 1048576, "th1": 0.5, "th2": 0.45, "Bstar": null}
+{"mode": "phase", "N": 1048576, "th1": 0.5, "th2": 0.5, "Bstar": null}
+{"mode": "phase", "N": 1048576, "th1": 0.6, "th2": 0.1, "Bstar": 1.212}
+{"mode": "phase", "N": 1048576, "th1": 0.6, "th2": 0.2, "Bstar": 4.8244}
+{"mode": "phase", "N": 1048576, "th1": 0.6, "th2": 0.25, "Bstar": 11.9728}
+{"mode": "phase", "N": 1048576, "th1": 0.6, "th2": 0.3, "Bstar": 122.5193}
+{"mode": "phase", "N": 1048576, "th1": 0.6, "th2": 0.35, "Bstar": null}
+{"mode": "phase", "N": 1048576, "th1": 0.6, "th2": 0.4, "Bstar": null}
+{"mode": "phase", "N": 1048576, "th1": 0.6, "th2": 0.45, "Bstar": null}
+{"mode": "phase", "N": 1048576, "th1": 0.6, "th2": 0.5, "Bstar": null}
+{"mode": "phase", "N": 1048576, "th1": 0.7, "th2": 0.1, "Bstar": 1.4523}
+{"mode": "phase", "N": 1048576, "th1": 0.7, "th2": 0.2, "Bstar": null}
+{"mode": "phase", "N": 1048576, "th1": 0.7, "th2": 0.25, "Bstar": null}
+{"mode": "phase", "N": 1048576, "th1": 0.7, "th2": 0.3, "Bstar": null}
+{"mode": "phase", "N": 1048576, "th1": 0.7, "th2": 0.35, "Bstar": null}
+{"mode": "phase", "N": 1048576, "th1": 0.7, "th2": 0.4, "Bstar": null}
+{"mode": "phase", "N": 1048576, "th1": 0.7, "th2": 0.45, "Bstar": null}
+{"mode": "phase", "N": 1048576, "th1": 0.7, "th2": 0.5, "Bstar": null}
+{"mode": "phase", "N": 1048576, "th1": 0.8, "th2": 0.1, "Bstar": 1.6529}
+{"mode": "phase", "N": 1048576, "th1": 0.8, "th2": 0.2, "Bstar": null}
+{"mode": "phase", "N": 1048576, "th1": 0.8, "th2": 0.25, "Bstar": null}
+{"mode": "phase", "N": 1048576, "th1": 0.8, "th2": 0.3, "Bstar": null}
+{"mode": "phase", "N": 1048576, "th1": 0.8, "th2": 0.35, "Bstar": null}
+{"mode": "phase", "N": 1048576, "th1": 0.8, "th2": 0.4, "Bstar": null}
+{"mode": "phase", "N": 1048576, "th1": 0.8, "th2": 0.45, "Bstar": null}
+{"mode": "phase", "N": 1048576, "th1": 0.8, "th2": 0.5, "Bstar": null}

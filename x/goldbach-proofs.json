@@ -1,8 +1,8 @@
 {
   "repo": "CGandGameEngineLearner/goldbach-proofs",
   "branch": "main",
-  "last_checked_sha": "3bc78794b3f70409464444be4bfd0b6457d24cdb",
-  "commit_utc": "2026-12-12T10:02:56Z",
+  "last_checked_sha": "b407742ccdd5f0f4ea0764259069d756c6a34f66",
+  "commit_utc": "2026-12-12T10:31:10Z",
   "initial_snapshot": "5e4ba051a2c84b5170d8bc807e45a832722a23be",
   "priority_paths": [
     "research/ROADMAP.md",
@@ -185,28 +185,38 @@
       "path": "lean/Conjectures/Goldbach/FixedDiameterClusterPowerExceptions.lean",
       "commit": "3bc78794b3f70409464444be4bfd0b6457d24cdb",
       "blob": "27e06694771da9d020886fb6fd43f02e16ba38ce"
+    },
+    {
+      "id": "Conjectures.Goldbach.LogarithmicReflectedThreeTermProgression",
+      "path": "lean/Conjectures/Goldbach/LogarithmicReflectedThreeTermProgression.lean",
+      "commit": "b407742ccdd5f0f4ea0764259069d756c6a34f66",
+      "blob": "0eac728da5edbc4be92f81fc4cba65f049e8063a"
+    },
+    {
+      "id": "Conjectures.Goldbach.AlgfMatrixNonnegTriangularObstruction",
+      "path": "lean/Conjectures/Goldbach/AlgfMatrixNonnegTriangularObstruction.lean",
+      "commit": "b407742ccdd5f0f4ea0764259069d756c6a34f66",
+      "blob": "31cee9cbc929ae020491d1bd8ca3d891e8f85668"
     }
   ],
   "last_scan": {
-    "notes": "experiments/M10/UPSTREAM.md",
+    "notes": "experiments/M11/UPSTREAM.md",
     "segments": [
       {
-        "base": "ce284ab518d44f29745f0dc209aa01b1562d8581",
-        "head": "e038c2a56a22d75872a2058f4d60d3cad2c90c18",
-        "commits": 30,
-        "files": 275
-      },
-      {
-        "base": "e038c2a56a22d75872a2058f4d60d3cad2c90c18",
-        "head": "3bc78794b3f70409464444be4bfd0b6457d24cdb",
-        "commits": 25,
-        "files": 97
+        "base": "3bc78794b3f70409464444be4bfd0b6457d24cdb",
+        "head": "b407742ccdd5f0f4ea0764259069d756c6a34f66",
+        "commits": 18,
+        "files": 251
       }
     ],
     "related_branches": [
       {
-        "branch": "codex/goldbach-reflected-major-asymptotic",
-        "commit": "aa5cabffb7d3a373e21624f97c8d6b0c61142c7a"
+        "branch": "research/goldbach-chowla-minor-arc-split",
+        "commit": "98a8685248cf0afde6ed424da0c238e1dba6aca8"
+      },
+      {
+        "branch": "research/goldbach-chowla-split",
+        "commit": "aafd955510eaf69380f0db78cefdcca5bec08d4f"
       }
     ]
   }

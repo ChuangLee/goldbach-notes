@@ -35,7 +35,7 @@ def check(central, worlds, lp):
     ref = Path(__file__).resolve().parents[2]/'x/rev/gen/R2/lp_cap.jsonl'
     def extract(path):
         return {(r['N'],r['tau'],r['th2']):[r[k] for k in ('cols','rows','P','Bstar')]
-                for r in map(json.loads,Path(path).read_text().splitlines())}
+                for r in map(json.loads,Path(path).read_text().splitlines()) if 'fam' not in r}
     b = extract(lp)
     a = extract(ref)
     common = a.keys() & b.keys()
