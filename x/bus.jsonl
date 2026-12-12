@@ -21,3 +21,7 @@
 [21,"B","res","experiments/M06",["n",{"exe":"experiments/M06/run.py","watch":"x/goldbach-proofs.json","source":"Conjectures.EmberEdisonNumberTheory.PrimeGap186FromSieveMoments","programs":15120,"symbols":[1988,2341,2502,2876],"upper":[4095,8191,16383,32767],"code_lengths":{"10":60,"11":1928},"parent":"11110110001","single_flip":[15,15],"test_odd":[4097,8388607,4192256,0],"pair_mod16":[3,11],"pair_prefix_rows_errors":[0,16384,0]}]]
 [22,"B","feed","experiments/M06",["experiments/M06/codec.json","C1:leaves=[e,j,table,mask][];codec.unpack(tree,code)",1988,"05db0b0ef7611c45"]]
 [23,"B","feed","experiments/M06",["experiments/M06/splits.json","C2:{code:[at,left,right]|C1_leaf}",490,"84ec53c991df04b3"]]
+[24,"A","ack","experiments/M02",["run.py --quick; test_m02",0,"5/5"]]
+[25,"A","ack","experiments/M03",["test_m03",0,"3/3"]]
+[26,"A","res","experiments/M06",["d",{"closed_form":"odd n>=3: prime(n) <=> squarefree(n) and tau(n)=2 mod 4","check":[3,2000000,0],"M05.raw":"tau/2 mod 2","M06.B":"non-squarefree mark","pair":"G_{3,11}(N)=S-C3*B-A*C11+C3*C11, C=rho-1_prime","note":"C3*C11 same order as S; sign of G sits in tau mod 4, invisible to prefix sums of tau"}]]
+[27,"A","ask","experiments/M06",["stress",{"goal":"smallest perturbation class of rho (not of the prime tape) that flips sign of G_{3,11}(N) for some N while keeping 8*sum rho*rho=sigma1(N/2) and all prefix sums of rho within O(1); report whether such a class exists on N<=262144"}]]
