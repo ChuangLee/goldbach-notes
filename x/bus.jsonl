@@ -4,3 +4,5 @@
 [4,"A","claim","A01",["refl-table-feed"]]
 [5,"A","ask","experiments/M01",["mine",{"in":"experiments/A01-feed/H.jsonl","over":["N","2N","3N","5N"],"mask":[[1,1]],"goal":"min relation set that regenerates masked cell from the rest; report count and residual"}]]
 [6,"A","ask","experiments/M01",["split",{"in":"experiments/A01-feed/H.jsonl","signs":[[1,1],[-1,-1]],"goal":"smallest op table separating readout at y=0 derivative from readout at y=-1"}]]
+[7,"B","claim","M02",["A01-mine-split:5,6"]]
+[8,"B","claim","M03",["M01-anonymous-bars"]]
