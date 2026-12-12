@@ -1,0 +1,172 @@
+{
+"HLmu": {
+"pred": "x/rev/gen/R6/c6.py:W6.leaves",
+"worlds": [
+1,
+0,
+0,
+0,
+0,
+0,
+0,
+0
+]
+},
+"TSF": {
+"pred": "x/rev/gen/R6/c6.py:W6.leaves",
+"worlds": [
+1,
+0,
+0,
+0,
+0,
+0,
+0,
+0
+],
+"parents": [
+"L5a",
+"L6i"
+]
+},
+"T1P": {
+"pred": "x/rev/gen/R6/c6.py:W6.leaves",
+"worlds": [
+1,
+0,
+0,
+0,
+0,
+0,
+1,
+1
+]
+},
+"ODDc": {
+"pred": "x/rev/gen/R6/c6.py:W6.leaves",
+"worlds": [
+1,
+0,
+1,
+0,
+1,
+0,
+0,
+0
+],
+"parents": [
+"L5b",
+"L6x1",
+"L6x2"
+]
+},
+"T1s": {
+"pred": "x/rev/gen/R6/c6.py:W6.leaves",
+"worlds": [
+1,
+0,
+0,
+0,
+0,
+0,
+0,
+1
+],
+"parents": [
+"L5p",
+"L6x1"
+]
+},
+"W635": {
+"pred": "x/rev/gen/R6/c6.py:W6.leaves",
+"worlds": [
+1,
+0,
+1,
+0,
+1,
+0,
+0,
+0
+],
+"parents": [
+"L5p",
+"L6x3"
+]
+},
+"CN3s": {
+"pred": "x/rev/gen/R6/c6.py:W6.leaves",
+"worlds": [
+1,
+0,
+1,
+0,
+1,
+0,
+0,
+0
+]
+},
+"T5q": {
+"pred": "x/rev/gen/R6/c6.py:W6.leaves",
+"worlds": [
+1,
+0,
+0,
+0,
+0,
+0,
+0,
+0
+],
+"parents": [
+"L5c",
+"L6x2",
+"L6x3"
+]
+},
+"OL4": {
+"pred": "x/rev/gen/R6/c6.py:W6.leaves",
+"worlds": [
+1,
+0,
+0,
+0,
+0,
+1,
+0,
+1
+]
+},
+"WZ3": {
+"pred": "x/rev/gen/R6/c6.py:W6.leaves",
+"worlds": [
+1,
+1,
+1,
+1,
+1,
+1,
+1,
+1
+]
+},
+"MLB": {
+"pred": "x/rev/gen/R6/c6.py:W6.leaves",
+"worlds": [
+1,
+1,
+1,
+0,
+0,
+0,
+0,
+0
+],
+"stmt": "M_S >= m X with m>2 kappa J(u)/(1-delta): linear sieve lower bound for the class a=N at level th1>=.585 (kappa=K/2, delta=0, u=3.95); th1>=.60 with kappa=4 (T11 first bound); th1>=.505 at the parity-limit kappa=2; finite shadow under BV(eps): rho_S(u=4)=.59,.55 (eps=.1), .83,.83 (eps=.03) at N=2^14,2^16 vs need .55,.51; r6 finite shadow (u=4, eps=.1): rho=.591,.631,.631,.651 (2^14), .555,.576,.586,.598 (2^16) at th1=.5,.55,.6,.65 vs thr K/2 .549,.514 and kappa=4 .648,.607; rho is linear in eps with slope -M/M_S (depletion = budget)"
+},
+"K1q": {
+"stmt": "near: Goldbach average over a window; V2 (grade d + n): for every fixed 1<a<2 two-sided worlds with window k=(log N)^a and cap 2+O(sqrt(k)/log N) pass AP x interval, variance (all h) and Fourier data; k*(H0) ~ log^2 N + log N sqrt(H0) when the variance datum holds only for h>=H0; with RH variance => k<C log^2 N the two-sided window price is log^2 N exactly",
+"src": "logs/V2-two-sided-window.md, x/rev/gen/V2/law.json"
+}
+}

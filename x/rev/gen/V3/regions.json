@@ -1,0 +1,1008 @@
+{
+  "id": "V3-lower-sieve-level",
+  "owner": "[B]",
+  "g": "d",
+  "outcome": "B",
+  "domain": {
+    "u": "17/5<u<=4",
+    "theta": "1/2<=theta<=153/256",
+    "z": "1/u",
+    "B": "1/2",
+    "C": "153/256",
+    "eta": "7/32",
+    "alpha": 1
+  },
+  "scope": "全部片的水平是 BV、Lichtman (1.7) 与 (6.3) 在 Goldbach 类上的支撑覆盖上确界。单个失败证书排除这两种因子分配。素数在该片的实际分布另有可能。",
+  "sources": {
+    "L": "https://arxiv.org/html/2309.08522v1#S6",
+    "L6.6": "https://arxiv.org/html/2309.08522v1#S6.SS1",
+    "Goldbach": "https://arxiv.org/html/2309.08522v1#S7.SS3",
+    "triple": "https://arxiv.org/html/2309.08522v1#S1.SS2",
+    "boxes": "https://arxiv.org/html/2109.02851#S5",
+    "fF": "https://arxiv.org/html/2109.02851#S2.SS2",
+    "inputs": [
+      "R5/chen.py",
+      "R5/chen.json",
+      "R5/over.json",
+      "R6/rough6.py",
+      "R6/rough6.jsonl"
+    ]
+  },
+  "conventions": {
+    "coordinates": "t_i=log(p_i)/log(N), s_j=sum(t_i,i=1..j), s_0=0, sigma=s_r",
+    "Dminus": [
+      "0<t_r<...<t_1<=z if r>0",
+      "2*t_1<theta if r>0",
+      "s_(j-1)+3*t_j<theta for every even j<=r"
+    ],
+    "coefficient": "(-1)^r on Dminus, also +1 at r=0. L §6.1 fixes the even-index cube independently of the parity of r.",
+    "small_s": "u*theta<=2 gives f=0. The p_1^2<D limit is part of the L §6.1 support even here. Buchstab subtracts actual primes up to N^z when z>theta/2.",
+    "epsilon": "All stated levels are suprema. Work on interior boxes with fixed slack, then take the slack to zero. At BV use N^(1/2)/log^B(N). Hyperplanes carry zero integral. At C the numerical values are left limits.",
+    "weights": "The sharp support determines the polyhedra. Remainder applications use Iwaniec's modified weights on separated boxes. In L's earlier paper (5.14)-(5.18) the coefficient is a signed sum of prime-box convolutions with the small-prime beta factor of size N^O(epsilon). Assign the boxes to the three groups, absorb this factor and box width into slack, and sum over boxes for fixed epsilon. The multiplicity normalization (5.11) supplies the convolution coefficients for repeated intervals.",
+    "residue": "Use (d,N)=1. Primes dividing N give lower-order exceptions. Use x=N, alpha=1 as L §7.3 does, with the uniform dispersion bounds behind Prop. 6.6.",
+    "units": "m_X, Delta_X and the two prices multiply X. Delta_f=exp(gamma)*Delta_X/u."
+  },
+  "predicates": {
+    "T": "max over j<=r of s_(j-1)+3*t_j, with T=0 for r=0",
+    "triple_test": "T<=Q is the exact three-bin support test at exponent Q. Descending greedy placement works since free capacity before j is at least 3*t_j. Choosing two bin capacities just below t_j forces the third to hold the entire prefix through j. If 3*t_1>Q, the equal split already fails.",
+    "color": "Partition {1,...,r} into labeled I,J,K, allowing empty parts. Their respective sums are a,b,c.",
+    "H": [
+      "H1=(1-b-2*c)/2",
+      "H2=2-eta-a-5*b-2*c",
+      "H3=(2-a-(5-2*eta)*b-(2+2*eta)*c)/(1+2*eta)"
+    ],
+    "cover": "[0,1/3] is contained in the union, over all colorings, of [a,min(H1,H2,H3)]. Empty intervals contribute nothing. This is (6.3) at limiting slack.",
+    "bad_polyhedra": {
+      "anchors": "h in {1/3} union {sum(t_i,i in I): I subset {1,...,r}}",
+      "quantifiers": [
+        "OR: anchor h",
+        "AND: all colorings I,J,K",
+        "OR: one of the four rows"
+      ],
+      "linear_columns": [
+        "h",
+        "sum_I(t)",
+        "sum_J(t)",
+        "sum_K(t)"
+      ],
+      "failure_rows": [
+        [
+          [
+            -1,
+            1,
+            0,
+            0
+          ],
+          ">=",
+          0
+        ],
+        [
+          [
+            2,
+            0,
+            1,
+            2
+          ],
+          ">",
+          1
+        ],
+        [
+          [
+            32,
+            32,
+            160,
+            64
+          ],
+          ">",
+          57
+        ],
+        [
+          [
+            46,
+            32,
+            146,
+            78
+          ],
+          ">",
+          64
+        ]
+      ],
+      "export": "--facets U THETA R streams coefficient rows after substitution of I,J,K, with all possible anchors in t. No free real variable remains.",
+      "union_over": "choose one anchor h and one index k in {0,1,2,3} per coloring",
+      "intersect": [
+        "Dminus",
+        "sigma>B",
+        "T>C",
+        "0<h<=1/3",
+        "for each coloring impose a>=h if k=0, Hk<h if k=1,2,3"
+      ],
+      "elimination": "Each choice is one explicit polyhedron in t only. T>C is the union over j of s_(j-1)+3*t_j>C. A gap in the interval union reaches the left side of the next start or of 1/3. Conversely the selected faces leave h-0 uncovered. run.py --box tests the same union by sweeping its intervals with rational arithmetic."
+    }
+  },
+  "regions": [
+    {
+      "id": "R0",
+      "g": "d",
+      "r": "0..3",
+      "polytope": [
+        "Dminus"
+      ],
+      "processable": true,
+      "theorem": "Bombieri-Vinogradov",
+      "level": "B since sigma<=5*theta/6<B for r<=3"
+    },
+    {
+      "id": "BV",
+      "g": "d",
+      "r": ">=4",
+      "polytope": [
+        "Dminus",
+        "sigma<=B"
+      ],
+      "processable": true,
+      "theorem": "Bombieri-Vinogradov",
+      "level": "B"
+    },
+    {
+      "id": "T-D",
+      "g": "d",
+      "r": ">=4",
+      "polytope": [
+        "Dminus",
+        "sigma>B",
+        "s_(j-1)+3*t_j<=theta for every j"
+      ],
+      "processable": true,
+      "theorem": "L Def. 1.4, Thm. 1.7 (1.7), Iwaniec boxes",
+      "level": "theta"
+    },
+    {
+      "id": "T-C",
+      "g": "d",
+      "r": ">=4",
+      "polytope": [
+        "Dminus",
+        "sigma>B",
+        "theta<T<=C"
+      ],
+      "processable": true,
+      "theorem": "L Thm. 1.7 (1.7) with larger nominal level, Iwaniec boxes",
+      "level": "C"
+    },
+    {
+      "id": "P",
+      "g": "d",
+      "r": ">=4",
+      "polytope": [
+        "Dminus",
+        "sigma>B",
+        "T>C",
+        "cover"
+      ],
+      "processable": true,
+      "theorem": "L Prop. 5.2 on the three convolutions using (6.3), Prop. 3.2 and the prime decomposition in §3, Iwaniec box argument of §6.1",
+      "level": "theta for this box, with slack"
+    },
+    {
+      "id": "F",
+      "g": "d",
+      "r": ">=4",
+      "polytope": [
+        "bad_polyhedra"
+      ],
+      "processable": false,
+      "theorem": "gap in (6.3) and failure of Thm. 1.7 support",
+      "level": "BV on the replacement branch"
+    },
+    {
+      "id": "F1",
+      "g": "d",
+      "r": ">=4, subregion of F",
+      "polytope": [
+        "Dminus",
+        "sigma>B",
+        "t_1>C/3",
+        "sigma+2*t_1>1",
+        "2*sigma+3*t_1+eta>2"
+      ],
+      "processable": false,
+      "theorem": "choose max(0,1-sigma-t_1)<h<t_1",
+      "level": "BV on the replacement branch"
+    }
+  ],
+  "uniform": {
+    "g": "d",
+    "theta_minus": "max(57/112,57/64-3/(2*u))",
+    "break_u": "224/57",
+    "maximum": "33/64 at u=4",
+    "symbols": {
+      "v": "2*theta-1",
+      "U": "(57/32-2*theta)/3",
+      "mu": "25/128",
+      "y": "min(v,U-v)"
+    },
+    "attainment": [
+      "For theta through theta_minus, t_1<min(z,theta/2)<=U. On v<=t_1<=U use L Prop. 6.6 (6.2) with alpha=1. The Goldbach specialization gives min((1+t_1)/2,57/64-3*t_1/2).",
+      "For t_1<v, the bound v<=1/32<=U-v throughout this uniform range gives t_3<=U-v and 2*t_2<=1-theta. Use Prop. 6.5(iv) / Lemma 6.4 and Iwaniec's box passage as in Prop. 6.6. Fewer than three factors are in BV.",
+      "min(z,theta/2)<=U has endpoint max(57/112,57/64-3*z/2)."
+    ],
+    "sharpness": [
+      "For every theta>theta_minus choose T1 in (max(U,(1-theta)/2,C/3),min(z,theta/2)). This interval is nonempty since z>=1/4, theta>1/2 and U<min(z,theta/2).",
+      "Use r=2k+1, t_1=T1, t_2,...,t_r near b=(theta-T1)/(2k+2), made strictly decreasing. Before perturbation sigma=theta-2*b, and the largest even cube exponent is theta-b. For large finite k all F1 inequalities are strict, so small independent perturbations give an open cell.",
+      "At the selected h the first prime cannot go into a. If it goes into c, 2h+b+2c>=h+sigma+t_1>1. If into b, eta+h+a+5b+2c>=eta+2*sigma+3*t_1>2. The equal triple split also excludes the prime. Every decomposition into the named coefficient classes vanishes on this cell."
+    ],
+    "witness_at_585": {
+      "u": "4",
+      "theta": "117/200",
+      "t": [
+        ".249",
+        ".090",
+        ".085",
+        ".050",
+        ".049"
+      ],
+      "sigma": ".523",
+      "h": ".24",
+      "even_cube_exponents": [
+        ".519",
+        ".574"
+      ],
+      "g": "d"
+    }
+  },
+  "mix": {
+    "g": "d",
+    "high_low": "m_X uses the strict two-level branch rule (theta,B). m_with_core_X retains one more polyhedral part of a first-prime branch at the local Prop. 6.6 level. Both are lower bounds for M_S/X up to o(1).",
+    "branch_regions": [
+      {
+        "r": "prefix length 0..2",
+        "polytope": [
+          "t_1<v when present",
+          "at most two t_i>y",
+          "Dwell: s_(j-1)+2*t_j<=theta"
+        ],
+        "processable": true,
+        "theorem": "L Prop. 6.5(iv), §6.1 box argument, BV for short moduli",
+        "level": "theta"
+      },
+      {
+        "r": "prefix length 1",
+        "polytope": [
+          "v<=p=t_1<=min(U,theta/2,z)"
+        ],
+        "processable": true,
+        "theorem": "L Prop. 6.6 (6.2), Goldbach §7.3",
+        "level": "theta"
+      },
+      {
+        "r": "prefix length 1",
+        "polytope": [
+          "min(U,theta/2)<p=t_1<=z"
+        ],
+        "processable": false,
+        "theorem": "BV on the whole p branch. F describes pointwise failure inside Dminus and contains F1.",
+        "level": "B"
+      },
+      {
+        "r": "prefix length 3",
+        "polytope": [
+          "y<=w=t_3<=q=t_2<=p=t_1<v",
+          "p+3*q<theta",
+          "good3"
+        ],
+        "processable": true,
+        "theorem": "L Prop. 6.5(i)-(iii), (6.3), §6.1 box argument",
+        "level": "theta"
+      },
+      {
+        "r": "prefix length 3",
+        "polytope": [
+          "y<=w<=q<=p<v",
+          "p+3*q<theta",
+          "complement(good3)"
+        ],
+        "processable": false,
+        "theorem": "BV on the remaining upper sieve or a BV lower sieve at its positive pq parent",
+        "level": "B"
+      },
+      {
+        "r": "any, nested first-prime core",
+        "polytope": [
+          "Dminus",
+          "2*t_1<=ell",
+          "s_(j-1)+3*t_j<ell for every even j",
+          "ell=min(theta,(1+t_1)/2,57/64-3*t_1/2)",
+          "ell>=B"
+        ],
+        "processable": true,
+        "theorem": "L Prop. 6.6 (6.2), applied at ell-epsilon in each first-prime box",
+        "level": "ell"
+      }
+    ],
+    "good3": [
+      "v<=p+q<=U",
+      "OR v<=p+q+w<=U",
+      "OR v<=p+w<=U and p+2*q+w<=theta",
+      "OR v<=q+w<=U and 2*p+q+w<=theta"
+    ],
+    "signed_construction": [
+      "Use S(A,Z)=S(A,Y)-sum_{Y<=p<Z} S(A_p,p). Use an upper sieve on negative branches and a lower sieve on positive branches. When t>L/3 an upper branch of residual level L can be sifted at N^(L/3), giving the constant 2/L also for t>L.",
+      "Below v expand first at y. Terms of order 0,1,2 with the remaining primes <=N^y have consecutive signs +,-,+. Their modified remainders satisfy 6.5(iv): t_3<=y<=U-v and 2*t_2<=2*v<=1-theta. Cases with at most two rough factors have modulus <=N^(2*v+o(1)) and use BV.",
+      "At a negative p, expand only to q<=min(p,(theta-p)/3), using the upper sieve cutoff at (theta-p)/3 if needed. At each resulting positive pq use its lower sieve at y minus sum of S(A_pqw,w) for y<=w<q. All these terminal signs are negative. The high prefix is Dwell since p+3*q<=theta. Also p+q+w<=(2*theta+p)/3<B, so a BV upper sieve on A_pqw always has positive residual level.",
+      "Use the high upper estimate for good3 or w<=y and BV for the other terminal branches. At each positive pq take the better of this expansion and its BV lower bound (zero when p+3*q>=B). This preserves the direction of every bound.",
+      "The integral uses the Goldbach local factor g(p)=1/(p-1) for (p,N)=1. Buchstab prime sums integrate dt/t. At terminal sieve exponent t, V(N^t) contributes exp(-gamma)/t in X units. Subtract the charges below from the cited all-high linear sieve main term."
+    ],
+    "price": {
+      "fF": "Jurkat-Richert, L 2109.02851 (2.5). barF(s)=exp(-gamma)*F(s), continued by 2/s for 0<s<1 via the smaller upper sieve cutoff.",
+      "H_L(t)": "exp(-gamma)*f(L/t)/t for L/t>=2, with elementary form 2*log(L/t-1)/L continued down to 1<L/t<=4. At the end take the positive part.",
+      "G_AB(t)": "H_A(t)-H_B(t) for A>=B, G_AB(0)=0. Its increment on [l,h] is the integral of [barF((B-t)/t)-barF((A-t)/t)]dt/t^2.",
+      "large_price_X": "G_theta,B(z)-G_theta,B(min(z,U,theta/2))",
+      "small_price_X": "integral dp/p dq/q on y<=q<=p<=v, p+3*q<theta of min(I, H_(theta-p-q)(q)-max(0,H_(B-p-q)(q))).",
+      "I": "Sum of G_(theta-p-q),(B-p-q)(right)-G_(theta-p-q),(B-p-q)(left) over disjoint intervals of w in [y,q] failing good3. For p+3*q<=B the min is I. If y=v the integral is zero.",
+      "m_X": "max(0,H_theta(z)-large_price_X-small_price_X)",
+      "Delta_X": "max(0,H_theta(z))-m_X is the exact loss of this sign-preserving mix and an upper bound on the loss required by the failed support. Each charge covers a whole Buchstab branch.",
+      "apex": "As theta tends up to C, the strip shrinks to U=v=25/128 and y tends to zero. Subset equalities have measure zero. The first three y-sieved main terms become level independent. Each pq chooses its BV lower value, giving small_price_X=G_theta,B(v) and m_X=max(0,H_B(z)).",
+      "core": "In the extra core choose ell=min(theta,vartheta_1(t)). On Dminus(ell) the sharp coefficients agree, so regroup with the modified weights at ell. Beyond this core use B. For t<v the whole-core price integrates [barF(((1+t)/2-t)/t)-barF((theta-t)/t)]dt/t^2. Use the smaller of this small-sector price and small_price_X. For the outer fallback subtract integral 2*(1/(B-t)-1/(57/64-5*t/2))*dt/t from a=min(z,U,theta/2) to b=min(z,theta/2,57/224) when b>a. The condition 2*t<=ell ends at 57/224.",
+      "J": "integral from z to 1/3 of log((1-2*t)/t) dt/(t*(1-t)), giving thresholds K*J and 4*J."
+    },
+    "integration": "Analytic primitive in the third variable, projected affine breakpoints for the outer variables, Gauss-Legendre on each open strip. Sieve tables use (2.5) on unit panels. Numerical labels give quadrature values, with the exact constants defined by the integrals.",
+    "binary_crossing_check": {
+      "g": "d",
+      "at": [
+        "u=4",
+        "theta=113/200"
+      ],
+      "bad3": "Here 2*y>v, 3*y>U, 4*v<theta, 2*p+q+w<=4*v. The failed triples reduce to U/2<q<v, U-q<w<q, q<p<v.",
+      "integrand": "Both upper arguments are <=1+(theta-2*U)/y<3. The loss density before the BV-parent improvement is 2*(theta-B)/(p*q*w*(B-p-q-w)*(theta-p-q-w)). Since q<=v<2*U/3, p*q*w>=q^2*(U-q)>=(U/2)^3.",
+      "bounds": "The volume is (v-U/2)^3/3. In the last two denominators use B-3*v and theta-3*v. Subtract this price bound from G_theta,B(U) to get m_lower. Compare with four times the decreasing J(4) integrand's left Riemann sum. Eight rational atanh-series terms and its geometric tail enclose each log. Outward-rounded integers are in numerics.crossing_certificate."
+    },
+    "outer_rule_ceiling": {
+      "g": "d",
+      "scope": "Both computed mixes, every B<=theta<=C and 17/5<u<=4, retaining their stated outer first-prime rule.",
+      "z_quarter": "Give all t<=mu ideal level C for free. From mu to 1/4 the outer branches have level at most L(t)=57/64-3*t/2. At u=4 the resulting ceiling is H_C(mu)-integral_{mu}^{1/4} 2*dt/[t*(L(t)-t)] = (512/153)*log(103/50)-(128/57)*log(824/425) < 0.93169 < K*J(4).",
+      "z_larger": "For z>=1/4 the outer level is at most 33/64. Until clipping at zero the upper envelope decreases at speed at least 8/(33/64)^2. The speed of K*J(1/z) is at most (16/3)*K*log(2), which is smaller. After clipping K*J(1/z)>0. Thus K/2 stays open throughout this u interval for these branch rules."
+    }
+  },
+  "checks": [
+    {
+      "u": "4",
+      "theta": ".585",
+      "t": [],
+      "route": "BV"
+    },
+    {
+      "u": "4",
+      "theta": ".585",
+      "t": [
+        ".22",
+        ".13"
+      ],
+      "route": "outside"
+    },
+    {
+      "u": "4",
+      "theta": ".585",
+      "t": [
+        ".249",
+        ".090",
+        ".085"
+      ],
+      "route": "BV"
+    },
+    {
+      "u": "4",
+      "theta": ".585",
+      "t": [
+        ".125",
+        ".111",
+        ".105",
+        ".066",
+        ".059",
+        ".025",
+        ".024"
+      ],
+      "route": "1.7(1.7)"
+    },
+    {
+      "u": "4",
+      "theta": ".585",
+      "t": [
+        ".190",
+        ".130",
+        ".110",
+        ".049",
+        ".046"
+      ],
+      "route": "6.3"
+    },
+    {
+      "u": "4",
+      "theta": ".585",
+      "t": [
+        ".249",
+        ".090",
+        ".085",
+        ".045",
+        ".038"
+      ],
+      "route": "fail"
+    },
+    {
+      "u": "4",
+      "theta": ".585",
+      "t": [
+        ".249",
+        ".090",
+        ".085",
+        ".050",
+        ".049"
+      ],
+      "route": "fail"
+    }
+  ],
+  "next": {
+    "g": "i",
+    "mutation": "Split the remaining large-first-prime shell by the second and third prime, then price its positive Buchstab restorations using the exact (6.3) interval test."
+  },
+  "numerics": {
+    "g": "n",
+    "quadrature_order": 32,
+    "mesh_per_unit": 1024,
+    "crossing_certificate": {
+      "g": "d",
+      "u": "4",
+      "theta": "113/200",
+      "scale": 1000000000,
+      "small_price_upper": "568218040/32668195791",
+      "m_lower_numerator": 592791715,
+      "four_J_upper_numerator": 590087224,
+      "J_left_panels": 512
+    },
+    "rows": [
+      {
+        "u": 3.5,
+        "theta": 0.555803571429,
+        "theta_minus": 0.508928571429,
+        "m_X": 0.0,
+        "full_X": 0.0,
+        "Delta_X": 0.0,
+        "Delta_f": 0.0,
+        "small_price_X": 0.0,
+        "large_price_X": 0.373847739604,
+        "m_with_core_X": 0.0,
+        "Delta_with_core_X": 0.0,
+        "small_core_price_X": 0.001041099192,
+        "large_core_gain_X": 0.107820597042,
+        "threshold_K_over_2": 0.31614515722,
+        "threshold_2": 0.186441174826
+      },
+      {
+        "u": 3.75,
+        "theta": 0.555803571429,
+        "theta_minus": 0.508928571429,
+        "m_X": 0.040382338672,
+        "full_X": 0.291113119819,
+        "Delta_X": 0.250730781147,
+        "Delta_f": 0.119085247638,
+        "small_price_X": 0.0,
+        "large_price_X": 0.250730781147,
+        "m_with_core_X": 0.148202935714,
+        "Delta_with_core_X": 0.142910184105,
+        "small_core_price_X": 0.001041099192,
+        "large_core_gain_X": 0.107820597042,
+        "threshold_K_over_2": 0.628578412406,
+        "threshold_2": 0.370693319201
+      },
+      {
+        "u": 3.95,
+        "theta": 0.555803571429,
+        "theta_minus": 0.510878164557,
+        "m_X": 0.473236677233,
+        "full_X": 0.642316937032,
+        "Delta_X": 0.169080259799,
+        "Delta_f": 0.076239034723,
+        "small_price_X": 0.0,
+        "large_price_X": 0.169080259799,
+        "m_with_core_X": 0.579448810664,
+        "Delta_with_core_X": 0.062868126368,
+        "small_core_price_X": 0.001041099192,
+        "large_core_gain_X": 0.106212133431,
+        "threshold_K_over_2": 0.920982002618,
+        "threshold_2": 0.543133312784
+      },
+      {
+        "u": 4.0,
+        "theta": 0.555803571429,
+        "theta_minus": 0.515625,
+        "m_X": 0.57450790917,
+        "full_X": 0.725011730368,
+        "Delta_X": 0.150503821198,
+        "Delta_f": 0.067014551184,
+        "small_price_X": 0.0,
+        "large_price_X": 0.150503821198,
+        "m_with_core_X": 0.675595677427,
+        "Delta_with_core_X": 0.049416052941,
+        "small_core_price_X": 0.001041099192,
+        "large_core_gain_X": 0.101087768257,
+        "threshold_K_over_2": 0.998558480589,
+        "threshold_2": 0.588882707837
+      },
+      {
+        "u": 3.5,
+        "theta": 0.565,
+        "theta_minus": 0.508928571429,
+        "m_X": 0.0,
+        "full_X": 0.0,
+        "Delta_X": 0.0,
+        "Delta_f": 0.0,
+        "small_price_X": 0.00852675427,
+        "large_price_X": 0.459987251718,
+        "m_with_core_X": 0.0,
+        "Delta_with_core_X": 0.0,
+        "small_core_price_X": 0.005235988225,
+        "large_core_gain_X": 0.143141665972,
+        "threshold_K_over_2": 0.31614515722,
+        "threshold_2": 0.186441174826
+      },
+      {
+        "u": 3.75,
+        "theta": 0.565,
+        "theta_minus": 0.508928571429,
+        "m_X": 0.067533006692,
+        "full_X": 0.397210586219,
+        "Delta_X": 0.329677579527,
+        "Delta_f": 0.156581238327,
+        "small_price_X": 0.00852675427,
+        "large_price_X": 0.321150825257,
+        "m_with_core_X": 0.213965438709,
+        "Delta_with_core_X": 0.18324514751,
+        "small_core_price_X": 0.005235988225,
+        "large_core_gain_X": 0.143141665972,
+        "threshold_K_over_2": 0.628578412406,
+        "threshold_2": 0.370693319201
+      },
+      {
+        "u": 3.95,
+        "theta": 0.565,
+        "theta_minus": 0.510878164557,
+        "m_X": 0.500387345253,
+        "full_X": 0.737826274131,
+        "Delta_X": 0.237438928878,
+        "Delta_f": 0.107062260046,
+        "small_price_X": 0.00852675427,
+        "large_price_X": 0.228912174608,
+        "m_with_core_X": 0.645211313659,
+        "Delta_with_core_X": 0.092614960472,
+        "small_core_price_X": 0.005235988225,
+        "large_core_gain_X": 0.141533202361,
+        "threshold_K_over_2": 0.920982002618,
+        "threshold_2": 0.543133312784
+      },
+      {
+        "u": 4.0,
+        "theta": 0.565,
+        "theta_minus": 0.515625,
+        "m_X": 0.60165857719,
+        "full_X": 0.818094587481,
+        "Delta_X": 0.216436010291,
+        "Delta_f": 0.096372052047,
+        "small_price_X": 0.00852675427,
+        "large_price_X": 0.207909256021,
+        "m_with_core_X": 0.741358180421,
+        "Delta_with_core_X": 0.07673640706,
+        "small_core_price_X": 0.005235988225,
+        "large_core_gain_X": 0.136408837187,
+        "threshold_K_over_2": 0.998558480589,
+        "threshold_2": 0.588882707837
+      },
+      {
+        "u": 3.5,
+        "theta": 0.57,
+        "theta_minus": 0.508928571429,
+        "m_X": 0.0,
+        "full_X": 0.0,
+        "Delta_X": 0.0,
+        "Delta_f": 0.0,
+        "small_price_X": 0.030308714237,
+        "large_price_X": 0.509003602261,
+        "m_with_core_X": 0.0,
+        "Delta_with_core_X": 0.0,
+        "small_core_price_X": 0.010226730981,
+        "large_core_gain_X": 0.163988928403,
+        "threshold_K_over_2": 0.31614515722,
+        "threshold_2": 0.186441174826
+      },
+      {
+        "u": 3.75,
+        "theta": 0.57,
+        "theta_minus": 0.508928571429,
+        "m_X": 0.059702536764,
+        "full_X": 0.452045164361,
+        "Delta_X": 0.392342627598,
+        "Delta_f": 0.186344168644,
+        "small_price_X": 0.030308714237,
+        "large_price_X": 0.36203391336,
+        "m_with_core_X": 0.243773448423,
+        "Delta_with_core_X": 0.208271715938,
+        "small_core_price_X": 0.010226730981,
+        "large_core_gain_X": 0.163988928403,
+        "threshold_K_over_2": 0.628578412406,
+        "threshold_2": 0.370693319201
+      },
+      {
+        "u": 3.95,
+        "theta": 0.57,
+        "theta_minus": 0.510878164557,
+        "m_X": 0.492556875325,
+        "full_X": 0.787167831192,
+        "Delta_X": 0.294610955867,
+        "Delta_f": 0.132841379122,
+        "small_price_X": 0.030308714237,
+        "large_price_X": 0.26430224163,
+        "m_with_core_X": 0.675019323373,
+        "Delta_with_core_X": 0.112148507819,
+        "small_core_price_X": 0.010226730981,
+        "large_core_gain_X": 0.162380464792,
+        "threshold_K_over_2": 0.920982002618,
+        "threshold_2": 0.543133312784
+      },
+      {
+        "u": 4.0,
+        "theta": 0.57,
+        "theta_minus": 0.515625,
+        "m_X": 0.593828107262,
+        "full_X": 0.86617571204,
+        "Delta_X": 0.272347604779,
+        "Delta_f": 0.121267701744,
+        "small_price_X": 0.030308714237,
+        "large_price_X": 0.242038890542,
+        "m_with_core_X": 0.771166190136,
+        "Delta_with_core_X": 0.095009521905,
+        "small_core_price_X": 0.010226730981,
+        "large_core_gain_X": 0.157256099618,
+        "threshold_K_over_2": 0.998558480589,
+        "threshold_2": 0.588882707837
+      },
+      {
+        "u": 3.5,
+        "theta": 0.575,
+        "theta_minus": 0.508928571429,
+        "m_X": 0.0,
+        "full_X": 0.043208765212,
+        "Delta_X": 0.043208765212,
+        "Delta_f": 0.021987982839,
+        "small_price_X": 0.062400225596,
+        "large_price_X": 0.559470869456,
+        "m_with_core_X": 0.0,
+        "Delta_with_core_X": 0.043208765212,
+        "small_core_price_X": 0.018092244526,
+        "large_core_gain_X": 0.185949530539,
+        "threshold_K_over_2": 0.31614515722,
+        "threshold_2": 0.186441174826
+      },
+      {
+        "u": 3.75,
+        "theta": 0.575,
+        "theta_minus": 0.508928571429,
+        "m_X": 0.037940389469,
+        "full_X": 0.504980903807,
+        "Delta_X": 0.467040514338,
+        "Delta_f": 0.221822127513,
+        "small_price_X": 0.062400225596,
+        "large_price_X": 0.404640288742,
+        "m_with_core_X": 0.268197901078,
+        "Delta_with_core_X": 0.236783002729,
+        "small_core_price_X": 0.018092244526,
+        "large_core_gain_X": 0.185949530539,
+        "threshold_K_over_2": 0.628578412406,
+        "threshold_2": 0.370693319201
+      },
+      {
+        "u": 3.95,
+        "theta": 0.575,
+        "theta_minus": 0.510878164557,
+        "m_X": 0.47079472803,
+        "full_X": 0.834784933498,
+        "Delta_X": 0.363990205468,
+        "Delta_f": 0.164124788703,
+        "small_price_X": 0.062400225596,
+        "large_price_X": 0.301589979872,
+        "m_with_core_X": 0.699443776028,
+        "Delta_with_core_X": 0.13534115747,
+        "small_core_price_X": 0.018092244526,
+        "large_core_gain_X": 0.184341066928,
+        "threshold_K_over_2": 0.920982002618,
+        "threshold_2": 0.543133312784
+      },
+      {
+        "u": 4.0,
+        "theta": 0.575,
+        "theta_minus": 0.515625,
+        "m_X": 0.572065959967,
+        "full_X": 0.91257135467,
+        "Delta_X": 0.340505394703,
+        "Delta_f": 0.151616191671,
+        "small_price_X": 0.062400225596,
+        "large_price_X": 0.278105169106,
+        "m_with_core_X": 0.795590642791,
+        "Delta_with_core_X": 0.116980711879,
+        "small_core_price_X": 0.018092244526,
+        "large_core_gain_X": 0.179216701754,
+        "threshold_K_over_2": 0.998558480589,
+        "threshold_2": 0.588882707837
+      },
+      {
+        "u": 3.5,
+        "theta": 0.58,
+        "theta_minus": 0.508928571429,
+        "m_X": 0.0,
+        "full_X": 0.101926904281,
+        "Delta_X": 0.101926904281,
+        "Delta_f": 0.051868342248,
+        "small_price_X": 0.114293053658,
+        "large_price_X": 0.611330614951,
+        "m_with_core_X": 0.0,
+        "Delta_with_core_X": 0.101926904281,
+        "small_core_price_X": 0.029001058164,
+        "large_core_gain_X": 0.208993958198,
+        "threshold_K_over_2": 0.31614515722,
+        "threshold_2": 0.186441174826
+      },
+      {
+        "u": 3.75,
+        "theta": 0.58,
+        "theta_minus": 0.508928571429,
+        "m_X": 0.0,
+        "full_X": 0.556097060676,
+        "Delta_X": 0.556097060676,
+        "Delta_f": 0.264119769732,
+        "small_price_X": 0.114293053658,
+        "large_price_X": 0.448898052037,
+        "m_with_core_X": 0.287191908674,
+        "Delta_with_core_X": 0.268905152003,
+        "small_core_price_X": 0.029001058164,
+        "large_core_gain_X": 0.208993958198,
+        "threshold_K_over_2": 0.628578412406,
+        "threshold_2": 0.370693319201
+      },
+      {
+        "u": 3.95,
+        "theta": 0.58,
+        "theta_minus": 0.510878164557,
+        "m_X": 0.425760293543,
+        "full_X": 0.880748661602,
+        "Delta_X": 0.454988368059,
+        "Delta_f": 0.205156261483,
+        "small_price_X": 0.114293053658,
+        "large_price_X": 0.340695314401,
+        "m_with_core_X": 0.718437783624,
+        "Delta_with_core_X": 0.162310877978,
+        "small_core_price_X": 0.029001058164,
+        "large_core_gain_X": 0.207385494587,
+        "threshold_K_over_2": 0.920982002618,
+        "threshold_2": 0.543133312784
+      },
+      {
+        "u": 4.0,
+        "theta": 0.58,
+        "theta_minus": 0.515625,
+        "m_X": 0.52703152548,
+        "full_X": 0.957350815856,
+        "Delta_X": 0.430319290376,
+        "Delta_f": 0.191607454755,
+        "small_price_X": 0.114293053658,
+        "large_price_X": 0.316026236718,
+        "m_with_core_X": 0.814584650386,
+        "Delta_with_core_X": 0.14276616547,
+        "small_core_price_X": 0.029001058164,
+        "large_core_gain_X": 0.202261129412,
+        "threshold_K_over_2": 0.998558480589,
+        "threshold_2": 0.588882707837
+      },
+      {
+        "u": 3.5,
+        "theta": 0.585,
+        "theta_minus": 0.508928571429,
+        "m_X": 0.0,
+        "full_X": 0.158654266031,
+        "Delta_X": 0.158654266031,
+        "Delta_f": 0.080735639207,
+        "small_price_X": 0.201558431767,
+        "large_price_X": 0.664531459714,
+        "m_with_core_X": 0.0,
+        "Delta_with_core_X": 0.158654266031,
+        "small_core_price_X": 0.042753110436,
+        "large_core_gain_X": 0.233096623257,
+        "threshold_K_over_2": 0.31614515722,
+        "threshold_2": 0.186441174826
+      },
+      {
+        "u": 3.75,
+        "theta": 0.585,
+        "theta_minus": 0.508928571429,
+        "m_X": 0.0,
+        "full_X": 0.605468761753,
+        "Delta_X": 0.605468761753,
+        "Delta_f": 0.287568989737,
+        "small_price_X": 0.201558431767,
+        "large_price_X": 0.494743236127,
+        "m_with_core_X": 0.301069038447,
+        "Delta_with_core_X": 0.304399723306,
+        "small_core_price_X": 0.042753110436,
+        "large_core_gain_X": 0.233096623257,
+        "threshold_K_over_2": 0.628578412406,
+        "threshold_2": 0.370693319201
+      },
+      {
+        "u": 3.95,
+        "theta": 0.585,
+        "theta_minus": 0.510878164557,
+        "m_X": 0.342021432421,
+        "full_X": 0.925126469985,
+        "Delta_X": 0.583105037564,
+        "Delta_f": 0.262924632708,
+        "small_price_X": 0.201558431767,
+        "large_price_X": 0.381546605797,
+        "m_with_core_X": 0.732314913397,
+        "Delta_with_core_X": 0.192811556587,
+        "small_core_price_X": 0.042753110436,
+        "large_core_gain_X": 0.231488159646,
+        "threshold_K_over_2": 0.920982002618,
+        "threshold_2": 0.543133312784
+      },
+      {
+        "u": 4.0,
+        "theta": 0.585,
+        "theta_minus": 0.515625,
+        "m_X": 0.443292664358,
+        "full_X": 1.000579876796,
+        "Delta_X": 0.557287212438,
+        "Delta_f": 0.248142220743,
+        "small_price_X": 0.201558431767,
+        "large_price_X": 0.355728780671,
+        "m_with_core_X": 0.82846178016,
+        "Delta_with_core_X": 0.172118096636,
+        "small_core_price_X": 0.042753110436,
+        "large_core_gain_X": 0.226363794472,
+        "threshold_K_over_2": 0.998558480589,
+        "threshold_2": 0.588882707837
+      },
+      {
+        "u": 3.5,
+        "theta": 0.59,
+        "theta_minus": 0.508928571429,
+        "m_X": 0.0,
+        "full_X": 0.213473895462,
+        "Delta_X": 0.213473895462,
+        "Delta_f": 0.108632133477,
+        "small_price_X": 0.338070009233,
+        "large_price_X": 0.719028504602,
+        "m_with_core_X": 0.0,
+        "Delta_with_core_X": 0.213473895462,
+        "small_core_price_X": 0.059167769718,
+        "large_core_gain_X": 0.258235607617,
+        "threshold_K_over_2": 0.31614515722,
+        "threshold_2": 0.186441174826
+      },
+      {
+        "u": 3.75,
+        "theta": 0.59,
+        "theta_minus": 0.508928571429,
+        "m_X": 0.0,
+        "full_X": 0.653167267219,
+        "Delta_X": 0.653167267219,
+        "Delta_f": 0.310223521061,
+        "small_price_X": 0.338070009233,
+        "large_price_X": 0.542119157049,
+        "m_with_core_X": 0.310115948068,
+        "Delta_with_core_X": 0.343051319151,
+        "small_core_price_X": 0.059167769718,
+        "large_core_gain_X": 0.258235607617,
+        "threshold_K_over_2": 0.628578412406,
+        "threshold_2": 0.370693319201
+      },
+      {
+        "u": 3.95,
+        "theta": 0.59,
+        "theta_minus": 0.510878164557,
+        "m_X": 0.205832439498,
+        "full_X": 0.967982411646,
+        "Delta_X": 0.762149972148,
+        "Delta_f": 0.343656783232,
+        "small_price_X": 0.338070009233,
+        "large_price_X": 0.424079962916,
+        "m_with_core_X": 0.741361823018,
+        "Delta_with_core_X": 0.226620588628,
+        "small_core_price_X": 0.059167769718,
+        "large_core_gain_X": 0.256627144006,
+        "threshold_K_over_2": 0.920982002618,
+        "threshold_2": 0.543133312784
+      },
+      {
+        "u": 4.0,
+        "theta": 0.59,
+        "theta_minus": 0.515625,
+        "m_X": 0.307103671435,
+        "full_X": 1.042321016095,
+        "Delta_X": 0.73521734466,
+        "Delta_f": 0.32736883345,
+        "small_price_X": 0.338070009233,
+        "large_price_X": 0.397147335427,
+        "m_with_core_X": 0.837508689781,
+        "Delta_with_core_X": 0.204812326314,
+        "small_core_price_X": 0.059167769718,
+        "large_core_gain_X": 0.251502778831,
+        "threshold_K_over_2": 0.998558480589,
+        "threshold_2": 0.588882707837
+      },
+      {
+        "u": 3.5,
+        "theta": 0.59765625,
+        "theta_minus": 0.508928571429,
+        "m_X": 0.0,
+        "full_X": 0.293897530949,
+        "Delta_X": 0.293897530949,
+        "Delta_f": 0.149557938882,
+        "small_price_X": 0.639723794656,
+        "large_price_X": 0.8049020261,
+        "m_with_core_X": 0.0,
+        "Delta_with_core_X": 0.293897530949,
+        "small_core_price_X": 0.089102632063,
+        "large_core_gain_X": 0.298696917233,
+        "threshold_K_over_2": 0.31614515722,
+        "threshold_2": 0.186441174826
+      },
+      {
+        "u": 3.75,
+        "theta": 0.59765625,
+        "theta_minus": 0.508928571429,
+        "m_X": 0.0,
+        "full_X": 0.723116224719,
+        "Delta_X": 0.723116224719,
+        "Delta_f": 0.343445963426,
+        "small_price_X": 0.639723794656,
+        "large_price_X": 0.617518000562,
+        "m_with_core_X": 0.315192509328,
+        "Delta_with_core_X": 0.407923715391,
+        "small_core_price_X": 0.089102632063,
+        "large_core_gain_X": 0.298696917233,
+        "threshold_K_over_2": 0.628578412406,
+        "threshold_2": 0.370693319201
+      },
+      {
+        "u": 3.95,
+        "theta": 0.59765625,
+        "theta_minus": 0.510878164557,
+        "m_X": 0.0,
+        "full_X": 1.030794129557,
+        "Delta_X": 1.030794129557,
+        "Delta_f": 0.464789618425,
+        "small_price_X": 0.639723794656,
+        "large_price_X": 0.492341566838,
+        "m_with_core_X": 0.746438384278,
+        "Delta_with_core_X": 0.284355745279,
+        "small_core_price_X": 0.089102632063,
+        "large_core_gain_X": 0.297088453622,
+        "threshold_K_over_2": 0.920982002618,
+        "threshold_2": 0.543133312784
+      },
+      {
+        "u": 4.0,
+        "theta": 0.59765625,
+        "theta_minus": 0.515625,
+        "m_X": 0.0,
+        "full_X": 1.103488121717,
+        "Delta_X": 1.103488121717,
+        "Delta_f": 0.491348064292,
+        "small_price_X": 0.639723794656,
+        "large_price_X": 0.463764327061,
+        "m_with_core_X": 0.842585251041,
+        "Delta_with_core_X": 0.260902870676,
+        "small_core_price_X": 0.089102632063,
+        "large_core_gain_X": 0.291964088448,
+        "threshold_K_over_2": 0.998558480589,
+        "threshold_2": 0.588882707837
+      }
+    ]
+  }
+}

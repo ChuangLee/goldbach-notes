@@ -8,8 +8,8 @@
       "I": 0.0,
       "V": 0.09036861845162907,
       "F": [
-        0.020090298581823162,
-        0.020139287644889037
+        0.015647811749909684,
+        0.08000001
       ]
     },
     "linear_first_excluded": 60,
@@ -30,17 +30,20 @@
         "lower": {
           "linear_F": 23,
           "V": 40,
-          "all": 23
+          "all": 23,
+          "all_sliced": 23
         },
         "upper": {
           "linear_F": 59,
           "V": 149,
-          "all": 59
+          "all": 59,
+          "all_sliced": 59
         },
         "worlds": {
           "linear_F": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n4096-k23-b4-h1.npz",
           "V": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n4096-k40-b4-h1.npz",
-          "all": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n4096-k23-b4-h1.npz"
+          "all": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n4096-k23-b4-h1.npz",
+          "all_sliced": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n4096-k23-b4-h1.npz"
         },
         "variance_first_excluded": 150,
         "variance_certificate": {
@@ -57,17 +60,20 @@
         "lower": {
           "linear_F": 23,
           "V": 57,
-          "all": 23
+          "all": 23,
+          "all_sliced": 23
         },
         "upper": {
           "linear_F": 59,
           "V": 149,
-          "all": 59
+          "all": 59,
+          "all_sliced": 59
         },
         "worlds": {
           "linear_F": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n4096-k23-b4-h1.npz",
           "V": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n4096-k57-b4-h1.npz",
-          "all": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n4096-k23-b4-h1.npz"
+          "all": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n4096-k23-b4-h1.npz",
+          "all_sliced": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n4096-k23-b4-h1.npz"
         },
         "variance_first_excluded": 150,
         "variance_certificate": {
@@ -84,17 +90,20 @@
         "lower": {
           "linear_F": 23,
           "V": 166,
-          "all": 23
+          "all": 23,
+          "all_sliced": 23
         },
         "upper": {
           "linear_F": 59,
           "V": 511,
-          "all": 59
+          "all": 59,
+          "all_sliced": 59
         },
         "worlds": {
           "linear_F": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n4096-k23-b4-h1.npz",
           "V": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n4096-k166-b4-h1.npz",
-          "all": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n4096-k23-b4-h1.npz"
+          "all": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n4096-k23-b4-h1.npz",
+          "all_sliced": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n4096-k23-b4-h1.npz"
         },
         "variance_first_excluded": 512,
         "variance_certificate": {
@@ -111,17 +120,20 @@
         "lower": {
           "linear_F": 23,
           "V": 166,
-          "all": 23
+          "all": 23,
+          "all_sliced": 23
         },
         "upper": {
           "linear_F": 59,
           "V": 2048,
-          "all": 59
+          "all": 59,
+          "all_sliced": 59
         },
         "worlds": {
           "linear_F": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n4096-k23-b4-h1.npz",
           "V": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n4096-k166-b4-h1.npz",
-          "all": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n4096-k23-b4-h1.npz"
+          "all": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n4096-k23-b4-h1.npz",
+          "all_sliced": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n4096-k23-b4-h1.npz"
         },
         "variance_first_excluded": null,
         "variance_certificate": null
@@ -131,17 +143,20 @@
         "lower": {
           "linear_F": 23,
           "V": 166,
-          "all": 23
+          "all": 23,
+          "all_sliced": 23
         },
         "upper": {
           "linear_F": 59,
           "V": 2048,
-          "all": 59
+          "all": 59,
+          "all_sliced": 59
         },
         "worlds": {
           "linear_F": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n4096-k23-b4-h1.npz",
           "V": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n4096-k166-b4-h1.npz",
-          "all": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n4096-k23-b4-h1.npz"
+          "all": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n4096-k23-b4-h1.npz",
+          "all_sliced": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n4096-k23-b4-h1.npz"
         },
         "variance_first_excluded": null,
         "variance_certificate": null
@@ -157,8 +172,8 @@
       "I": 0.0,
       "V": 0.08137671560464856,
       "F": [
-        0.014898150775656437,
-        0.01493423053257514
+        0.010752396031353698,
+        0.08000001
       ]
     },
     "linear_first_excluded": 161,
@@ -179,17 +194,20 @@
         "lower": {
           "linear_F": 94,
           "V": 60,
-          "all": 60
+          "all": 60,
+          "all_sliced": 30
         },
         "upper": {
           "linear_F": 160,
           "V": 192,
-          "all": 160
+          "all": 160,
+          "all_sliced": 160
         },
         "worlds": {
           "linear_F": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n16384-k94-b4-h754.npz",
           "V": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n16384-k60-b4-h1.npz",
-          "all": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n16384-k60-b4-h1.npz"
+          "all": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n16384-k60-b4-h1.npz",
+          "all_sliced": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n16384-k30-b3-h1.npz"
         },
         "variance_first_excluded": 193,
         "variance_certificate": {
@@ -206,17 +224,20 @@
         "lower": {
           "linear_F": 94,
           "V": 60,
-          "all": 60
+          "all": 60,
+          "all_sliced": 30
         },
         "upper": {
           "linear_F": 160,
           "V": 192,
-          "all": 160
+          "all": 160,
+          "all_sliced": 160
         },
         "worlds": {
           "linear_F": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n16384-k94-b4-h754.npz",
           "V": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n16384-k60-b4-h1.npz",
-          "all": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n16384-k60-b4-h1.npz"
+          "all": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n16384-k60-b4-h1.npz",
+          "all_sliced": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n16384-k30-b3-h1.npz"
         },
         "variance_first_excluded": 193,
         "variance_certificate": {
@@ -233,17 +254,20 @@
         "lower": {
           "linear_F": 94,
           "V": 160,
-          "all": 94
+          "all": 94,
+          "all_sliced": 30
         },
         "upper": {
           "linear_F": 160,
           "V": 511,
-          "all": 160
+          "all": 160,
+          "all_sliced": 160
         },
         "worlds": {
           "linear_F": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n16384-k94-b4-h754.npz",
           "V": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n16384-k160-b4-h1.npz",
-          "all": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n16384-k94-b4-h754.npz"
+          "all": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n16384-k94-b4-h754.npz",
+          "all_sliced": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n16384-k30-b3-h1.npz"
         },
         "variance_first_excluded": 512,
         "variance_certificate": {
@@ -260,17 +284,20 @@
         "lower": {
           "linear_F": 94,
           "V": 226,
-          "all": 94
+          "all": 94,
+          "all_sliced": 30
         },
         "upper": {
           "linear_F": 160,
           "V": 2047,
-          "all": 160
+          "all": 160,
+          "all_sliced": 160
         },
         "worlds": {
           "linear_F": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n16384-k94-b4-h754.npz",
           "V": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n16384-k226-b4-h1.npz",
-          "all": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n16384-k94-b4-h754.npz"
+          "all": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n16384-k94-b4-h754.npz",
+          "all_sliced": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n16384-k30-b3-h1.npz"
         },
         "variance_first_excluded": 2048,
         "variance_certificate": {
@@ -287,17 +314,20 @@
         "lower": {
           "linear_F": 94,
           "V": 226,
-          "all": 94
+          "all": 94,
+          "all_sliced": 30
         },
         "upper": {
           "linear_F": 160,
           "V": 8192,
-          "all": 160
+          "all": 160,
+          "all_sliced": 160
         },
         "worlds": {
           "linear_F": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n16384-k94-b4-h754.npz",
           "V": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n16384-k226-b4-h1.npz",
-          "all": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n16384-k94-b4-h754.npz"
+          "all": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n16384-k94-b4-h754.npz",
+          "all_sliced": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n16384-k30-b3-h1.npz"
         },
         "variance_first_excluded": null,
         "variance_certificate": null
@@ -307,17 +337,20 @@
         "lower": {
           "linear_F": 94,
           "V": 226,
-          "all": 94
+          "all": 94,
+          "all_sliced": 30
         },
         "upper": {
           "linear_F": 160,
           "V": 8192,
-          "all": 160
+          "all": 160,
+          "all_sliced": 160
         },
         "worlds": {
           "linear_F": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n16384-k94-b4-h754.npz",
           "V": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n16384-k226-b4-h1.npz",
-          "all": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n16384-k94-b4-h754.npz"
+          "all": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n16384-k94-b4-h754.npz",
+          "all_sliced": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n16384-k30-b3-h1.npz"
         },
         "variance_first_excluded": null,
         "variance_certificate": null
@@ -334,7 +367,7 @@
       "V": 0.07357724275959902,
       "F": [
         0.01151051164025399,
-        0.016511861082893663
+        0.08000001
       ]
     },
     "linear_first_excluded": 423,
@@ -355,17 +388,20 @@
         "lower": {
           "linear_F": 209,
           "V": 79,
-          "all": 79
+          "all": 79,
+          "all_sliced": 58
         },
         "upper": {
           "linear_F": 422,
           "V": 247,
-          "all": 247
+          "all": 247,
+          "all_sliced": 247
         },
         "worlds": {
           "linear_F": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n65536-k209-b4-h984.npz",
           "V": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n65536-k79-b4-h1.npz",
-          "all": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n65536-k79-b4-h1.npz"
+          "all": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n65536-k79-b4-h1.npz",
+          "all_sliced": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n65536-k58-b4-h1.npz"
         },
         "variance_first_excluded": 248,
         "variance_certificate": {
@@ -382,17 +418,20 @@
         "lower": {
           "linear_F": 209,
           "V": 79,
-          "all": 79
+          "all": 79,
+          "all_sliced": 58
         },
         "upper": {
           "linear_F": 422,
           "V": 247,
-          "all": 247
+          "all": 247,
+          "all_sliced": 247
         },
         "worlds": {
           "linear_F": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n65536-k209-b4-h984.npz",
           "V": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n65536-k79-b4-h1.npz",
-          "all": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n65536-k79-b4-h1.npz"
+          "all": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n65536-k79-b4-h1.npz",
+          "all_sliced": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n65536-k58-b4-h1.npz"
         },
         "variance_first_excluded": 248,
         "variance_certificate": {
@@ -409,17 +448,20 @@
         "lower": {
           "linear_F": 209,
           "V": 160,
-          "all": 160
+          "all": 160,
+          "all_sliced": 160
         },
         "upper": {
           "linear_F": 422,
           "V": 511,
-          "all": 422
+          "all": 422,
+          "all_sliced": 422
         },
         "worlds": {
           "linear_F": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n65536-k209-b4-h984.npz",
           "V": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n65536-k160-b4-h1.npz",
-          "all": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n65536-k160-b4-h984.npz"
+          "all": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n65536-k160-b4-h984.npz",
+          "all_sliced": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n65536-k160-b4-h984.npz"
         },
         "variance_first_excluded": 512,
         "variance_certificate": {
@@ -436,17 +478,20 @@
         "lower": {
           "linear_F": 209,
           "V": 295,
-          "all": 209
+          "all": 209,
+          "all_sliced": 160
         },
         "upper": {
           "linear_F": 422,
           "V": 2047,
-          "all": 422
+          "all": 422,
+          "all_sliced": 422
         },
         "worlds": {
           "linear_F": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n65536-k209-b4-h984.npz",
           "V": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n65536-k295-b4-h1.npz",
-          "all": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n65536-k209-b4-h984.npz"
+          "all": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n65536-k209-b4-h984.npz",
+          "all_sliced": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n65536-k160-b4-h984.npz"
         },
         "variance_first_excluded": 2048,
         "variance_certificate": {
@@ -463,17 +508,20 @@
         "lower": {
           "linear_F": 209,
           "V": 295,
-          "all": 209
+          "all": 209,
+          "all_sliced": 160
         },
         "upper": {
           "linear_F": 422,
           "V": 32768,
-          "all": 422
+          "all": 422,
+          "all_sliced": 422
         },
         "worlds": {
           "linear_F": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n65536-k209-b4-h984.npz",
           "V": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n65536-k295-b4-h1.npz",
-          "all": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n65536-k209-b4-h984.npz"
+          "all": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n65536-k209-b4-h984.npz",
+          "all_sliced": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n65536-k160-b4-h984.npz"
         },
         "variance_first_excluded": null,
         "variance_certificate": null
@@ -483,17 +531,20 @@
         "lower": {
           "linear_F": 209,
           "V": 295,
-          "all": 209
+          "all": 209,
+          "all_sliced": 160
         },
         "upper": {
           "linear_F": 422,
           "V": 32768,
-          "all": 422
+          "all": 422,
+          "all_sliced": 422
         },
         "worlds": {
           "linear_F": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n65536-k209-b4-h984.npz",
           "V": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n65536-k295-b4-h1.npz",
-          "all": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n65536-k209-b4-h984.npz"
+          "all": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n65536-k209-b4-h984.npz",
+          "all_sliced": "/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/n65536-k160-b4-h984.npz"
         },
         "variance_first_excluded": null,
         "variance_certificate": null

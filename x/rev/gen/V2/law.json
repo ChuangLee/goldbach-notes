@@ -5,6 +5,7 @@
     "W": "[N-2k+2,N] intersect 2Z; 1<=k<=N/2",
     "A": "max over q<=floor(sqrt(N)*ell), all residues, of |sum_{p=a mod q}(f(p)-1)| / G; G=sqrt(N)*ell/(8*pi)",
     "I": "max over all contained integer intervals of |sum_{p in I}(f(p)-1)| / G",
+    "APxI": "Additional maximum on every residue restricted to every contained interval, divided by G. The all_sliced price includes this strengthening.",
     "V": "J_h=sum_{y=0}^{N-h}(sum_{y<p<=y+h} f(p)log(p)-h)^2; V(H)=max_{H<=h<=N} J_h/(Nh*ell^2)",
     "F": "T_f(alpha)=sum_p f(p)log(p)e(alpha*p); reduced a/q, q>=1, real beta. Main=(mu(q)/phi(q))*V_N(beta), V_N=sum_{n=1}^N e(beta*n) or integral_0^N e(beta*t)dt. Divide the modulus by sqrt(q*N*(1+N*abs(beta)))*ell^2. The finite oracle takes the larger of the two suprema.",
     "F_count": "Additional unweighted check with the true prime transform or the main (mu/phi)*sum_{m=2}^N e(beta*m)/log(m) or its integral from 2 to N. Finite upper enclosure by total masses.",
@@ -14,7 +15,7 @@
   "results": [
     {"id":"A","grade":"d","quantifier":"each fixed a in (1,2), each fixed B>2, N sufficiently large","k":"floor(ell^a)","sup_f":"<=2+2/r<=B; r may be any sufficiently large 2^j-1","bound":"A,I=o(1); F(f)<=F(real)+o(1); sqrt(V(f,1))<=sqrt(V(real,1))+O_B(sqrt(k+ell)/ell). Any fixed positive slack above the true-tape constants suffices.","cap_curve":"For fixed slack and ell<k=o(ell^2), B2*(k)<=2+O_slack(sqrt(k)/ell).","uses":["mask","small","vary_cap"]},
     {"id":"H","grade":"d","quantifier":"fixed B>2, positive fixed linear tolerance, sufficiently large fixed theorem-shape constants C_V,C_F (depending on B and the real-tape constants), all 1<=H<=N","k_star_order":"min(sqrt(N)*ell^2, ell^2+ell*sqrt(N*H/(N-H+1)))","short_interval_regime":"H<=N/2: ell^2+ell*sqrt(H); H=ell^b: ell^max(2,1+b/2)","uses":["empty","long_difference","I_cap","moderate","terminal"]},
-    {"id":"finite","grade":"n","entry":"run.py:build,verify","surface":"surface.jsonl","price":"price.json","unit":"1","objects":"worlds/*.npz: N0,k,B,fit_H0,seed,cycle,p,f,J_units[1..N]. Hmin=1+last h with J_units[h]>1, or 1 for an empty violation set."}
+    {"id":"finite","grade":"n","entry":"/root/ai-workspace/article/goldbach/x/rev/gen/V2/run.py","commands":["build","verify"],"surface":"/root/ai-workspace/article/goldbach/x/rev/gen/V2/surface.jsonl","price":"/root/ai-workspace/article/goldbach/x/rev/gen/V2/price.json","unit":"1","archive_pattern":"/root/ai-workspace/article/goldbach/x/rev/gen/V2/worlds/*.npz","fields":["N0","k","B","fit_H0","seed","cycle","p","f","J_units[1..N]"],"Hmin":"1+last h with J_units[h]>1, or 1 for an empty violation set."}
   ],
   "inputs": [
     {"id":"Selberg","source":"GRH Selberg integral, including the classical Dirichlet-character form","use":"For each chi mod q<=N, the sum over starting sites of |sum_{I_s} Lambda(n)chi(n)-1_{chi principal}s|^2 is O(N*s*log^2(2qN)) on the tape. Ordinary prime theta has the same bound. Prime powers have total weight O(sqrt(N)); their squared sliding norm is at most s times the square of that mass."},

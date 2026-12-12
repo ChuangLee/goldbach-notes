@@ -6,7 +6,8 @@
 2,
 3,
 4,
-5
+5,
+6
 ],
 "state_r1": {
 "nodes": 65,
@@ -115,22 +116,28 @@
 },
 {
 "round": 7,
-"op": "kill-matrix algebra",
+"op": "kill-matrix algebra on the (l, parity) lattice",
 "do": [
-"matrix K[leaf,world] in {0,1}; minimal hitting sets = which world-families each cut must break; rank / null space over GF(2) gives 'laws': which leaf-combinations are world-indistinguishable",
-"compress: merge leaves with identical rows into one object"
+"merge V3 receipt (theta^-(u), failing regions, m(u)); merge [B] M13: bus 74 (job 67: rho_u4 at 1/log N = .5565, .4973 vs thr .4984, .5068 at 2^18, 2^20 -> {OL4,WZ3} alive at 2^20, MLB active), bus 75 (job 59: T(.3)+spectral II c=1 dead at 2^14..2^18 -> new cut), bus 76 (pressure vector); jobs 58, 78, 79 if present",
+"K from gen/R6/table.json (16384|.1, 16384|.3, 65536|.1) + named columns: identical rows -> one object (HLmu=TSF; T1P~T1s; ODDc~W635), complements (OL4 xor WZ3; CN3s = not T5q), rank over GF(2), minimal hitting sets = cuts; write x/rev/laws.jsonl",
+"refine the L-pin axis: leaves T(th2) for th2 in 0,.1,.15,.2,.25,.3,.35,.4,.45 as separate rows; for each depth the hidden layer (Omega=2,5,3,...) and cap; ladder law depth <-> odd layer 1/(2j+3)",
+"rough parity bit: is it one bit for every u in 3.5..5 (OL_u xor WZ3_u), and does MLB become a third state when eps>eps*(kappa,th1)",
+"{CNT3,T.3}: cap growth exponent from 2^14..2^20 (alive at 1/log N for N>=2^18); decide lost/kept",
+"restate MLB as a mean-budget leaf: eps*(kappa,th1,N) table; translate V3's m(u) into the same unit",
+"cuts r7 with tolerance costs = (depth sealed below, depth sealed above, parity bit sealed)"
 ],
 "out": [
 "x/rev/laws.jsonl",
-"cuts r7 with tolerance costs"
+"x/rev/gen/R7/",
+"cuts r7"
 ]
 },
 {
 "round": 8,
 "op": "final inventory",
 "do": [
-"cheapest cut with all leaves single statements, each with pred, tolerance, deepest known partial result",
-"hand the cheapest 1-2 leaves to forward program as targets"
+"cheapest cut with all leaves single statements, each with pred, tolerance, deepest known partial result, the world that breaks it (program id) and its coordinates (l, parity)",
+"hand the cheapest 1-2 leaves to forward program as targets; state for each the one statistic that separates its nearest world"
 ],
 "out": [
 "x/rev/final.json",
@@ -246,5 +253,29 @@
 "survival": "local 2^14 -> 2^16 only; job 60 and 67 open for 2^18, 2^20",
 "V2": "running; partial law.json grade d",
 "B_jobs": "50, 52 answered (bus 63, 64), pulse cut bus 65; 58-61, 67 open"
+},
+"state_r6": {
+"nodes": 181,
+"leaves": 126,
+"open": 72,
+"depth": 8,
+"cuts": 47,
+"cut_sizes": {
+"2": 15,
+"3": 3,
+"5": 1,
+"1": 26,
+"6": 2
+},
+"priced_cuts": 34,
+"blind_cuts": 13,
+"kill": "11 ledger leaves enumerated: 6 / 8 worlds and 10 / 9 minimal dead sets at 2^14 / 2^16 (eps=.1); 20 worlds at 2^14 eps=.3",
+"lattice": "world = (L-pin depth l in 0..3) x (rough parity bit); l=4 empty; hidden layer Omega=2,2,5,3",
+"cheapest": "base min-cap world breaks only the L-pin of each ledger cut (cap .50, .38); portable cell program",
+"mlb": "rho=rho0(th1)-eps*M/M_S; kappa=K/2 threshold passed at th1=.5 for eps<.112 (2^14); kappa=4 needs th1~.65",
+"skeleton": "ledger family is the only sparse exact skeleton in the dictionary (X<=4096); two-sided null space = Besge, Jacobi, partial sums",
+"V2": "merged (K1 window price log^2 N)",
+"V3": "running at round-6 close",
+"B_jobs": "60, 61, 71 merged; 67, 59 answered at close (bus 74-76, M13), merge in r7; 58, 78, 79 open"
 }
 }

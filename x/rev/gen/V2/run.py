@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
-"""V2 reproduction. N=65536: the 32N real FFT holds <100 MiB of arrays
-including work space. Cuts use at most 180 by pi(N) doubles (<10 MiB).
+"""V2 reproduction. At N=65536 the 32N real FFT holds <100 MiB of arrays
+including work space. The main fit holds at most 144 by pi(N) doubles (<8 MiB).
+The supplementary L1 fit batches sparse residue cuts on the small tape.
 Peak estimate including SciPy/HiGHS <550 MiB. One process, one BLAS thread.
 Run through the project's tools/run-limited.sh -m 2. `verify` reads only.
 """
@@ -84,6 +85,8 @@ def smooth_world(n, p, k, run_length, anchors):
     Raw guard width 3k, box average over k consecutive integer translates.
     Return f on the supplied prime chunk.
     """
+    if not len(p):
+        return np.empty(0)
     d = 2*run_length + 2
     middle = (n - k + 1) // 2
     t = np.abs(p - middle)
@@ -102,15 +105,23 @@ def smooth_world(n, p, k, run_length, anchors):
     return (d/run_length/k) * (2*t > k) * (first*selected(cell) + (k-first)*selected(cell+1))
 
 
-def first_smooth(n, k, cap, accept):
+def first_smooth(n, k, cap, accept=None, *, h0=1, cv=1., cf=1.):
     """Deterministic selector for the analytic family, in lexicographic anchor order.
 
-    accept(values) tests a tape, with values taking chunks of odd primes.
-    No dense length-N grid is needed to evaluate a chunk. For a finite unit test
-    pass lambda values: unit_test(n, p, values(p), H, C_V, C_F).
+    accept(values) can override the default convex data. values takes prime chunks.
+    Above the three benchmark sizes, the default reference oracle streams all rows.
+    Its finite exhaustive search prioritizes memory over runtime.
     """
     if not (n >= 6 and n % 2 == 0 and 1 <= k <= n//2 and cap > 2):
         raise ValueError("even N, 1 <= k <= N/2, cap > 2")
+    if not 1 <= h0 <= n or min(cv,cf) <= 0:
+        raise ValueError("positive theorem constants and 1 <= H0 <= N")
+    if accept is None:
+        if n <= max(SIZES):
+            p = primes(n)
+            accept = lambda values: unit_test(n,p,values(p),h0,cv,cf)
+        else:
+            accept = lambda values: streamed_test(n,values,h0,cv,cf)
     r = 1
     while 2 + 2/r > cap:
         r = 2*r + 1
@@ -127,12 +138,100 @@ def first_smooth(n, k, cap, accept):
 
 
 def unit_test(n, p, w, h0, cv, cf):
-    g = linear_units(n)
-    if intervals(p,w,g)[0] > 1 or progressions(n,p,w,g)[0] > 1:
+    if progression_intervals(n,p,w)[0] > 1:
         return False
     if variance(prefix_error(n,p,w))[h0-1:].max() > cv:
         return False
     return fourier(n,p,w)[1] <= cf
+
+
+def streamed_test(n, values, h0, cv, cf):
+    """Finite reference predicate for the analytic selector. Two 32768-site slabs
+    and the sieving primes up to sqrt(N) suffice. The Fourier enclosure loses
+    O(1/log N) relative tolerance. All positive fixed slack is resolved eventually.
+    """
+    block_size = 32768
+    base_primes = primes(math.isqrt(n))
+    ell = math.log(n)
+
+    def segments(left,right):
+        for a in range(left,right+1,block_size):
+            yield a,min(right,a+block_size-1)
+
+    def segment(left,right):
+        first = max(3,left|1)
+        odd = np.arange(first,right+1,2,dtype=np.int64)
+        take = np.ones(len(odd),bool)
+        for pp in base_primes:
+            q = int(pp)
+            if q*q > right:
+                break
+            start = max(q*q,((first+q-1)//q)*q)
+            if start % 2 == 0:
+                start += q
+            take[(start-first)//2::q] = False
+        p = odd[take]
+        return p,values(p)
+
+    def masses(left,right):
+        p,f = segment(left,right)
+        tape = np.zeros(right-left+1)
+        tape[p-left] = f*np.log(p)
+        return tape
+
+    unit = linear_units(n)
+    for q in range(1,math.floor(math.sqrt(n)*ell)+1):
+        for a in range(q):
+            last = lo = hi = 0.
+            for left,right in segments(1,n):
+                p,f = segment(left,right)
+                part = last+np.cumsum((f-1)[p%q == a])
+                if part.size:
+                    last = float(part[-1])
+                    lo,hi = min(lo,float(part.min())),max(hi,float(part.max()))
+                    if hi-lo > unit:
+                        return False
+    mass = sum(masses(a,b).sum() for a,b in segments(1,n))
+    for h in range(h0,n+1):
+        gap = sum(masses(a,b).sum() for a,b in segments(1,h))-h
+        energy = gap*gap
+        bound = cv*n*h*ell**2
+        for a,b in segments(1,n-h):
+            sample = gap+np.cumsum(masses(a+h,b+h)-masses(a,b))
+            energy += sample@sample
+            gap = sample[-1]
+            if energy > bound:
+                return False
+        if energy > bound:
+            return False
+    unit = cf*math.sqrt(n)*ell**2
+    for q in range(1,math.ceil(((mass+n)/unit)**2)+1):
+        c = arith(q)
+        total = mass+n*abs(c)
+        reach = (total/unit)**2/q-1
+        if reach <= 0:
+            continue
+        step = min(1.,unit*math.sqrt(q)/(2*math.pi*total))/ell
+        bins = max(1,math.ceil(2*reach/step))
+        width = 2*reach/bins
+        for a in range(q//2+1):
+            if math.gcd(a,q) != 1:
+                continue
+            for j in range(bins):
+                t = (j+.5)*width-reach
+                beta = t/n
+                value = 0j
+                for left,right in segments(1,n):
+                    p,f = segment(left,right)
+                    value += np.dot(f*np.log(p),np.exp(2j*np.pi*(a/q+beta)*p))
+                b = beta-round(beta)
+                discrete = n*np.sinc(n*b)/np.sinc(b)*np.exp(1j*np.pi*(n+1)*b)
+                integral = n*np.sinc(t)*np.exp(1j*np.pi*t)
+                error = max(abs(value-c*discrete),abs(value-c*integral))
+                near = max(0.,abs(t)-width/2)
+                if error+math.pi*total*width > unit*math.sqrt(q*(1+near)):
+                    return False
+    return True
 
 
 def balanced_weights(chosen, cap):
@@ -214,6 +313,9 @@ def progression_intervals(n, p, w, goal=None):
 
 def sliced_fit(n,p,chosen,cap,h0,goal=.992):
     """L1 projection onto separated progression intervals and variance tangents."""
+    lack = np.r_[0.,np.cumsum(1.-cap*chosen)]
+    if np.max(lack-np.minimum.accumulate(lack)) > goal*linear_units(n):
+        return None
     w = balanced_weights(chosen,cap)
     start = w[chosen]
     ns = len(start)
@@ -494,7 +596,8 @@ def pick(n, p, k, cap, targets):
                 best = (score, seed, cycle, w)
             if score <= .985:
                 break
-        if cap == 3 and progression_intervals(n,p,best[3])[0] > 1:
+        refine = (cap == 3 or n == 4096) and linear_floor(n,k,cap) <= 1
+        if refine and max(best[0],progression_intervals(n,p,best[3])[0]) > 1:
             for _, seed, cycle in choices:
                 S = support(n,p,k,seed,cycle=cycle)
                 w = sliced_fit(n,p,S,cap,h)
@@ -703,6 +806,11 @@ def verify_templates():
                     total += f
                 keep = 2*np.abs(odd-(n-k+1)//2) > k
                 assert np.allclose(total,d*keep,atol=2e-12)
+    ones = lambda p: np.ones(len(p))
+    assert streamed_test(64,ones,1,4.,4.)
+    assert not streamed_test(64,ones,1,1e-4,4.)
+    assert not streamed_test(64,lambda p: np.zeros(len(p)),1,4.,4.)
+    assert first_smooth(64,8,3.,lambda value: edge_count(64,primes(64)[value(primes(64))>0],8)==0)
 
 
 def same_numbers(a, b):

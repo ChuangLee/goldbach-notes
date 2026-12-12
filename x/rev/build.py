@@ -93,11 +93,13 @@ T = [
 ("ABCr","L",["R0"],"ABC: constrains only high-power/small-radical configurations [uses ABC]",None,"notes/07-abc-leverage.md","x","p",0),
 ]
 # --- round 2: generated nodes (upstream gaps.json + arXiv:2306.17769 table via gen/R2/ingest.py; V1 leaves when present)
-EX = [json.loads(l) for f in ("/gen/R2/nodes.jsonl", "/gen/V1/leaves.jsonl", "/gen/R3/nodes.jsonl") + (("/gen/R4/nodes.jsonl",) if rnd >= 4 else ()) + (("/gen/R5/nodes.jsonl",) if rnd >= 5 else ()) if os.path.exists(D + f) for l in open(D + f)]
+EX = [json.loads(l) for f in ("/gen/R2/nodes.jsonl", "/gen/V1/leaves.jsonl", "/gen/R3/nodes.jsonl") + (("/gen/R4/nodes.jsonl",) if rnd >= 4 else ()) + (("/gen/R5/nodes.jsonl",) if rnd >= 5 else ()) + (("/gen/R6/nodes.jsonl",) if rnd >= 6 else ()) if os.path.exists(D + f) for l in open(D + f)]
 ST4 = {"G3_1": "x", "G3_3": "x"} if rnd >= 4 else {}     # r4: LP cuts found at N=16384 that have a prime-free world at N=65536 / 262144 ([B] job 51, gen/R4/relax.jsonl)
 for n in EX: n["st"] = ST4.get(n["id"], n["st"])
 OV5 = json.load(open(D + "/gen/R5/over.json")) if rnd >= 5 and os.path.exists(D + "/gen/R5/over.json") else {}     # r5: corrected statements / sources of earlier nodes (citations checked against the sources)
 for n in EX: n.update({k: v for k, v in OV5.get(n["id"], {}).items()})
+OV6 = json.load(open(D + "/gen/R6/over.json")) if rnd >= 6 and os.path.exists(D + "/gen/R6/over.json") else {}     # r6: added parents (cross cuts of the LED enumeration), pred + named-world rows of the ledger leaves, V2 merge
+for n in EX: n.update({k: v for k, v in OV6.get(n["id"], {}).items()})
 T = [(t[0], t[1], t[2], OV5.get(t[0], {}).get("stmt", t[3]), t[4], OV5.get(t[0], {}).get("src", t[5])) + tuple(t[6:]) for t in T]
 XW = {n["id"]: (n["pred"], n["worlds"]) for n in EX if n.get("pred") and "/" in n["pred"]}     # r3: nodes carrying their own predicate file and world row (V1, R3)
 T += [(n["id"], n["kind"], n["parents"], n["stmt"], None if n["id"] in XW else n.get("pred"), n["src"], n["st"], n["g"], n.get("c", 6)) for n in EX]

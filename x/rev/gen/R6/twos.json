@@ -1,0 +1,114 @@
+{
+"X": 1200,
+"columns": 63,
+"rank": 52,
+"nullity": 11,
+"relations": [
+{
+"rel": {
+"C(1,1)": "-1",
+"one": "-1",
+"N": "1"
+},
+"verified_all_rows": true,
+"prime_columns": []
+},
+{
+"rel": {
+"C(sig,sig)": "-12/5",
+"sig(N)": "1/5",
+"N*sig(N)": "-6/5",
+"sig3(N)": "1"
+},
+"verified_all_rows": true,
+"prime_columns": []
+},
+{
+"rel": {
+"C(r2,r2)": "-1/8",
+"r2(N)": "-1/4",
+"sig*(N)": "1"
+},
+"verified_all_rows": true,
+"prime_columns": []
+},
+{
+"rel": {
+"C(1,P)": "-1",
+"S_P(N-1)": "1"
+},
+"verified_all_rows": true,
+"prime_columns": [
+"S_P(N-1)"
+]
+},
+{
+"rel": {
+"C(1,lam)": "-1",
+"S_lam(N-1)": "1"
+},
+"verified_all_rows": true,
+"prime_columns": []
+},
+{
+"rel": {
+"C(1,mu)": "-1",
+"S_mu(N-1)": "1"
+},
+"verified_all_rows": true,
+"prime_columns": []
+},
+{
+"rel": {
+"C(1,musq)": "-1",
+"S_musq(N-1)": "1"
+},
+"verified_all_rows": true,
+"prime_columns": []
+},
+{
+"rel": {
+"C(1,tau)": "-1",
+"S_tau(N-1)": "1"
+},
+"verified_all_rows": true,
+"prime_columns": []
+},
+{
+"rel": {
+"C(1,sig)": "-1",
+"S_sig(N-1)": "1"
+},
+"verified_all_rows": true,
+"prime_columns": []
+},
+{
+"rel": {
+"C(1,r2)": "-1",
+"S_r2(N-1)": "1"
+},
+"verified_all_rows": true,
+"prime_columns": []
+},
+{
+"rel": {
+"C(1,chi4)": "-1",
+"S_chi4(N-1)": "1"
+},
+"verified_all_rows": true,
+"prime_columns": []
+}
+],
+"with_prime": [
+{
+"rel": {
+"C(1,P)": "-1",
+"S_P(N-1)": "1"
+},
+"verified_all_rows": true,
+"prime_columns": [
+"S_P(N-1)"
+]
+}
+]
+}
