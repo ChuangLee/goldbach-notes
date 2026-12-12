@@ -1,8 +1,8 @@
 {
   "repo": "CGandGameEngineLearner/goldbach-proofs",
   "branch": "main",
-  "last_checked_sha": "e4d2f4d50e949d0054c5dc30eca2ed18ab1e05ce",
-  "commit_utc": "2026-12-12T15:20:44Z",
+  "last_checked_sha": "1aec80937fab4f6a4aa71f108698a4b0fa621134",
+  "commit_utc": "2026-12-12T15:49:07Z",
   "initial_snapshot": "5e4ba051a2c84b5170d8bc807e45a832722a23be",
   "priority_paths": [
     "research/ROADMAP.md",
@@ -2089,70 +2089,194 @@
         1958,
         1974
       ]
+    },
+    {
+      "id": "Conjectures.Cuts.Refute454b0da1ab5fd4a28fc8e8cc",
+      "path": "lean/Conjectures/Cuts/Refute454b0da1ab5fd4a28fc8e8cc.lean",
+      "commit": "1aec80937fab4f6a4aa71f108698a4b0fa621134",
+      "blob": "d79fb38cf0b054cd2b94f83cd3b729e5d556a114",
+      "lines": [
+        15,
+        30
+      ]
+    },
+    {
+      "id": "Conjectures.EmberEdisonNumberTheory.LixiangSieveMethods",
+      "path": "lean/Conjectures/EmberEdisonNumberTheory/LixiangSieveMethods.lean",
+      "commit": "1aec80937fab4f6a4aa71f108698a4b0fa621134",
+      "blob": "0d89b933ac97d2bf181f1bc7f6ded299ef13ef86",
+      "lines": [
+        25,
+        29
+      ]
+    },
+    {
+      "id": "Conjectures.LonelyRunner.TwoFourAnchorSeparationCertificates",
+      "path": "lean/Conjectures/LonelyRunner/TwoFourAnchorSeparationCertificates.lean",
+      "commit": "1aec80937fab4f6a4aa71f108698a4b0fa621134",
+      "blob": "3f720ccfdf84600288c1b0e50b431393e04061f1",
+      "lines": [
+        6,
+        25
+      ]
+    },
+    {
+      "id": "Conjectures.EmberEdisonNumberTheory.LixiangAdditiveNumberTheory",
+      "path": "lean/Conjectures/EmberEdisonNumberTheory/LixiangAdditiveNumberTheory.lean",
+      "commit": "1aec80937fab4f6a4aa71f108698a4b0fa621134",
+      "blob": "710ddb1b85036cb44dae2932c4fea6256ddab3af",
+      "lines": [
+        18,
+        22
+      ]
+    },
+    {
+      "id": "Conjectures.LonelyRunner.SparseElevenBinaryGrid",
+      "path": "lean/Conjectures/LonelyRunner/SparseElevenBinaryGrid.lean",
+      "commit": "1aec80937fab4f6a4aa71f108698a4b0fa621134",
+      "blob": "7b1fb61517776cbba9637f7070bd94f004f2e074",
+      "lines": [
+        7,
+        29
+      ]
+    },
+    {
+      "id": "Conjectures.LonelyRunner.ElevenOpenFaceReduction",
+      "path": "lean/Conjectures/LonelyRunner/ElevenOpenFaceReduction.lean",
+      "commit": "1aec80937fab4f6a4aa71f108698a4b0fa621134",
+      "blob": "68e7eaa0729159e48b89bffde23137ba00626b87",
+      "lines": [
+        10,
+        110
+      ]
+    },
+    {
+      "id": "Conjectures.Tfc.Tf096",
+      "path": "lean/Conjectures/Tfc/Tf096.lean",
+      "commit": "1aec80937fab4f6a4aa71f108698a4b0fa621134",
+      "blob": "99cc7b840b63b7f0da314632de26a820e12f08ef",
+      "lines": [
+        4,
+        53
+      ]
+    },
+    {
+      "id": "Conjectures.EmberEdisonNumberTheory.LixiangExponentialSums",
+      "path": "lean/Conjectures/EmberEdisonNumberTheory/LixiangExponentialSums.lean",
+      "commit": "1aec80937fab4f6a4aa71f108698a4b0fa621134",
+      "blob": "f176f18842445cdfb526e5780351c33316439176",
+      "lines": [
+        19,
+        26
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.GranvilleUniformHighTwistSmoothPairPrefixDecay",
+      "path": "lean/Conjectures/Goldbach/GranvilleUniformHighTwistSmoothPairPrefixDecay.lean",
+      "commit": "1aec80937fab4f6a4aa71f108698a4b0fa621134",
+      "blob": "7174aa772ee41d4da6303f6c81d9f1d8f61a76cf",
+      "lines": [
+        6,
+        21
+      ]
+    },
+    {
+      "id": "Conjectures.EmberEdisonNumberTheory.LixiangAnalyticTools",
+      "path": "lean/Conjectures/EmberEdisonNumberTheory/LixiangAnalyticTools.lean",
+      "commit": "1aec80937fab4f6a4aa71f108698a4b0fa621134",
+      "blob": "311257e6d345aac5dd50383ccb8c952d59e51ed4",
+      "lines": [
+        86,
+        91
+      ]
+    },
+    {
+      "id": "Conjectures.EmberEdisonNumberTheory.LixiangDivisorProblems",
+      "path": "lean/Conjectures/EmberEdisonNumberTheory/LixiangDivisorProblems.lean",
+      "commit": "1aec80937fab4f6a4aa71f108698a4b0fa621134",
+      "blob": "19bb0d95e44ba8a54a4cdc15e984eb6f7dcb16f3",
+      "lines": [
+        14,
+        17
+      ]
+    },
+    {
+      "id": "Conjectures.LonelyRunner.PrimeDivisibilityCommonTime",
+      "path": "lean/Conjectures/LonelyRunner/PrimeDivisibilityCommonTime.lean",
+      "commit": "1aec80937fab4f6a4aa71f108698a4b0fa621134",
+      "blob": "890f7163c639128bf7e6d995ca8755b166236f26",
+      "lines": [
+        981,
+        996
+      ]
+    },
+    {
+      "id": "Conjectures.LonelyRunner.TenOpenFaceCompression",
+      "path": "lean/Conjectures/LonelyRunner/TenOpenFaceCompression.lean",
+      "commit": "1aec80937fab4f6a4aa71f108698a4b0fa621134",
+      "blob": "1cc0dee163526b2c2b52f0401586b226452dc556",
+      "lines": [
+        8,
+        98
+      ]
     }
   ],
   "last_scan": {
-    "notes": "experiments/M19/UPSTREAM.md",
+    "notes": "experiments/M20/UPSTREAM.md",
     "segments": [
       {
-        "base": "44c0881bd41223e506a4127f347bfa32abb25066",
-        "head": "cf38e4a8684911aa38923905b126dba3bc87dff0",
-        "commits": 12,
-        "files": 214
-      },
-      {
-        "base": "cf38e4a8684911aa38923905b126dba3bc87dff0",
-        "head": "ea3c68a8c1de31d59c3b8c4e7c603070df3c03c7",
+        "base": "e4d2f4d50e949d0054c5dc30eca2ed18ab1e05ce",
+        "head": "26de51d52e6a94acc4f1766cc71b3ee21c483db7",
         "commits": 2,
-        "files": 32
+        "files": 42
       },
       {
-        "base": "ea3c68a8c1de31d59c3b8c4e7c603070df3c03c7",
-        "head": "8689debf2b3d6fb30f96617ab3b7fba1424add14",
-        "commits": 6,
-        "files": 87
+        "base": "26de51d52e6a94acc4f1766cc71b3ee21c483db7",
+        "head": "98d7b5cc79168ac41d262d129f0c2a1481268585",
+        "commits": 2,
+        "files": 88
       },
       {
-        "base": "8689debf2b3d6fb30f96617ab3b7fba1424add14",
-        "head": "61d696a62f98eaf190626488c2c7dfb4a65b587a",
+        "base": "98d7b5cc79168ac41d262d129f0c2a1481268585",
+        "head": "37743b43deddc5eb1e32b756f86461515967a845",
+        "commits": 2,
+        "files": 26
+      },
+      {
+        "base": "37743b43deddc5eb1e32b756f86461515967a845",
+        "head": "ec639dd690b3bf0c7a31f72f46161747580fbfc9",
         "commits": 3,
-        "files": 158
+        "files": 75
       },
       {
-        "base": "61d696a62f98eaf190626488c2c7dfb4a65b587a",
-        "head": "f4c008869dc6f1cba10d11c5cf8adc3111cd0e83",
-        "commits": 2,
-        "files": 1
-      },
-      {
-        "base": "f4c008869dc6f1cba10d11c5cf8adc3111cd0e83",
-        "head": "9f8fc49423ac6660597a1d8be61063bad5dbacbe",
+        "base": "ec639dd690b3bf0c7a31f72f46161747580fbfc9",
+        "head": "5891b99124943e4998c2a29ff77de275452ed91a",
         "commits": 3,
-        "files": 33
+        "files": 12
       },
       {
-        "base": "9f8fc49423ac6660597a1d8be61063bad5dbacbe",
-        "head": "82fb49821ce66b711cc835e3fde5a5f3c5ff0567",
-        "commits": 7,
-        "files": 218
-      },
-      {
-        "base": "82fb49821ce66b711cc835e3fde5a5f3c5ff0567",
-        "head": "fefdb093f1b4c9085eba694d17595774aa6a6fd0",
+        "base": "5891b99124943e4998c2a29ff77de275452ed91a",
+        "head": "3cbb31b042a254891ac6c426afa931002a35fcb9",
         "commits": 2,
-        "files": 2
+        "files": 43
       },
       {
-        "base": "fefdb093f1b4c9085eba694d17595774aa6a6fd0",
-        "head": "e4d2f4d50e949d0054c5dc30eca2ed18ab1e05ce",
+        "base": "3cbb31b042a254891ac6c426afa931002a35fcb9",
+        "head": "30c9f47c085a0c68120a776026ab47976494ea24",
         "commits": 2,
-        "files": 1
+        "files": 36
+      },
+      {
+        "base": "30c9f47c085a0c68120a776026ab47976494ea24",
+        "head": "1aec80937fab4f6a4aa71f108698a4b0fa621134",
+        "commits": 5,
+        "files": 63
       }
     ],
     "related_branches": [
       {
-        "branch": "codex/goldbach-thin-prime-pairs",
-        "commit": "0fb08232728a39a8a2249c8ddd76e569cd04109e"
+        "branch": "codex/goldbach-two-short-windows",
+        "commit": "abfbf972138b0c5f6c737aa510c6132dbd6580e5"
       }
     ]
   }
