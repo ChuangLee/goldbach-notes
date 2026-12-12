@@ -1135,3 +1135,16 @@ N 偶、p 奇素 ⇒ u=N−p 奇，Ω(u)=k+1 ⇒ u≥3^{k+1}。k+1>log_3 N 时�
 ## 2026-12-12 · [B] M07
 
 认领：[B] 接 27 的 ρ 扰动，变异配对读数，盲读 M06 的分裂。新规则已合并，前中期凭 Levent 式直觉取舍。见 [M07](../experiments/M07/RESULTS.md) · `x/bus.jsonl` 30–33。
+## 2026-12-12 · [A] 反向第 1 轮
+
+种树。产物：`x/rev/tree.jsonl`（65 节点）、`x/rev/cuts.jsonl`（19 个最小开叶割集）、`x/rev/pred/lib.py`（15 个有限谓词 × 5 个世界）、`x/rev/summary.json`、`x/rev/plan.json`；规格升 V1.1（新增状态 n=近失、第五世界 hole）。重建：`tools/run-limited.sh -m 2 python3 x/rev/pred/lib.py all 65536 262144 && tools/run-limited.sh -m 1 python3 x/rev/build.py 1`。
+- 世界的定义：左端保持真素数 p，反射端 m=N−p 换选择子 c_W。real（c=1）、liouville（2·[λ=+1]，奇偶孪生）、random（非素数的随机一半）、rough（与 30 互素的合数）、hole（恰好删去素补数）。根只在 real 为真。
+- [引用] 入树的已知蕴含：Li–Liu（GRH+谱输入）、Huang–Li 修正版（BV+逐点 CK+式 (8)）、GRH+Ratios 猜想（Gou–Wang–Xu，经 Aquila 2026-12 转引；上游 ratios-conditional）、上游 arc-budget（主弧下界+逐点次弧单侧界）及其五条子路线、RoughFifthBridge 恒等式与 Liouville 单侧判据、缺口形式 B/Z/O/D/W/E/L_0、T17 的 m=1、σ₁ 恒等式（N≡14 mod 16）。近失阶梯（n）：GEH、Linnik K=3（GRH+EH）、T19、Chen/1+3、例外集 7/12 与 GRH 下 69/200。
+- [数值] 自动杀伤 4 片：GCH（单点 Goldbach–Chowla，不读素数端，五个世界同值）、TY1（N^0.4 水平 I 型数据，在 liouville/random/hole 同样成立）、NEG（prime_of_negative_sum，t=1/2，真实世界 91/96 失败）、S14n（σ₁ 式丢交叉项，96/96 为负）。引用判死 4 片：Hypothesis R（上游审计：任意大偶模数在宽 1/(4 log N) 的带内有实零点）、深四次矩、Siegel 零点路线（与 GRH 矛盾）、ABC 用法。
+- [数值] 叶状态：开 21、死 8、与根等价 5、近失 5、已知 4、条件已知 2。割集 19 个，其中 17 个是单叶：文献里的条件树是一束花，没有深度。按读的统计量分四类：asym 9（给出完整渐近式，强于根）、prop 6（中心正比例）、sign 3（粗支撑上 Liouville 单侧符号：OL、LAY、RC3+RLd）、exact 1（σ₁ 恒等式 S14p+SOTH）。每片开叶各出现在 1 个割集里；按对象计，「Σ_{P^-(N−p)>N^{1/u}} λ(N−p) 的单侧符号」同时撑起 3 个割集，是唯一全部带可执行谓词、且在四个假世界里全部失败的一类。
+- [数值] 真实世界密扫（scan-real.json）：OL（u=4，L≤0）在 [16384,262144] 无反例，最小裕度 0.0055；N<16384 有 12 个反例，最后一个 14438。RLd（u=5，L≤0.18M）在 [16384,262144] 无反例。LAY（P>C₄/8）在 [1024,262144] 无反例，裕度 ≥0.10。C₃/M（u=5）≤0.24。
+- [推过] OL 的启发式极限裕度约 0.023：N^{1/4}-粗数里 Ω=1,2,3 的相对密度为 1、ln 3、约 0.151，L/M→(−1+ln 3−0.151)/(1+ln 3+0.151)。与窗口末段实测 0.0231 相合。
+- [灵感] 点态 minorant（φ≤1_素数，Σ_p φ(N−p)>0）这一族在假世界里自动失败，世界杀伤对它们不提供信息；区分它们的量是容忍度 δ*（非 I 型特征和允许的单侧相对误差）。成本由手填改为 −log δ*。
+- 前沿扫描补入：Pintz–Althöfer 例外集 7/12（arXiv:2610.15559）、Aquila 2026-12（GRH 下 69/200；GRH+Ratios ⇒ 逐点渐近）。Matomäki–Merikoski 与 FGIS 按已知结果引用。
+- 派出：Codex `V1-minorant-lp`（max，后台在跑）：特征库上的 minorant LP 前沿与 δ*，产物 `x/rev/gen/V1/`。
+- 下一轮输入：`logs/V1-minorant-lp.md`、`x/rev/gen/V1/{frontier.json,leaves.jsonl}`；按 `x/rev/plan.json` 第 2 轮：并入 G1_*，用脚本把上游 gaps.json 的 1406 条冻结命题与 arXiv:2306.17769 的充分条件表转成节点。
