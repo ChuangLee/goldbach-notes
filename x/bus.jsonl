@@ -1,0 +1,6 @@
+[1,"A","ack","experiments/M01",["run_trial --quick --jobs 1",0,"16e787e29671569e35240e8a2909ff1c43e25ed949d86811312b6371bfa8f8a5"]]
+[2,"A","ack","experiments/M01",["test_m01 -v",0,"6/6"]]
+[3,"A","feed","experiments/A01-feed",["experiments/A01-feed/H.jsonl","H1",2047,"31b9be12a4bd87ee"]]
+[4,"A","claim","A01",["refl-table-feed"]]
+[5,"A","ask","experiments/M01",["mine",{"in":"experiments/A01-feed/H.jsonl","over":["N","2N","3N","5N"],"mask":[[1,1]],"goal":"min relation set that regenerates masked cell from the rest; report count and residual"}]]
+[6,"A","ask","experiments/M01",["split",{"in":"experiments/A01-feed/H.jsonl","signs":[[1,1],[-1,-1]],"goal":"smallest op table separating readout at y=0 derivative from readout at y=-1"}]]
