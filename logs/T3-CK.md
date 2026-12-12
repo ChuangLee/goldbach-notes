@@ -1,0 +1,9 @@
+已写入 [逐点 Corrádi–Kátai 如何避开二元障碍，哥德巴赫还差哪一步](/root/ai-workspace/article/goldbach/notes/06-corradi-katai-transfer.md)。
+
+**逐点 CK 已形式化。** 对 \(\lambda\) 和 \(\mu\)，`AllN` 都覆盖每个充分大的整数，证明体给出 \(O(N/\sqrt{\log N})\)。偶数版正式定理给出 \(O_\varepsilon(N/(\log N)^{1-\varepsilon})\)。笔记 §2 说明怎样从已形式化的中间引理把后一速率推广到奇数，并将这一推论与 Lean 的正式声明区分开来。解析输入来自 `New.grh`。本次核对了固定提交及独立构建记录，未在本机重跑 Lean。[定理与证明](https://github.com/Goldbach-Proofs/binary-goldbach-chowla/blob/1ebcaf9077dd99c473017f87f9d7f3e6be8d13e3/Conjectures/Goldbach/KcTargetThm15TwoLiouvilleAllN.lean#L1526-L1606) · [独立构建记录](https://github.com/Goldbach-Proofs/binary-goldbach-chowla/discussions/3)
+
+**越过 B1 的机制，也精确定位了换成 \(\Lambda\) 的断点。** 固定目标 \(H\) 后，证明从一个加数抽出多个不同素因子，再对余因子做 Cauchy–Schwarz。由此出现行列式方程 \(bmn-ars=H(b-a)\)，可以在模 \(H\) 的格中估计高阶矩。两边都缺少可抽素因子的部分只按基数估计。每个素数幂都只有一种素因子，故 \(\Lambda(a)\Lambda(H-a)\) 的**全部非零项**都在这部分。减去 Ramanujan 模型后，大素数上的残差仍为 \(\asymp\log H\)。[典型项与例外项的分拆](https://github.com/Goldbach-Proofs/binary-goldbach-chowla/blob/1ebcaf9077dd99c473017f87f9d7f3e6be8d13e3/Conjectures/Goldbach/BinaryChowlaLiouville.lean#L156-L218)
+
+**最短的条件路线经过混合权 \(\Lambda(n)\mu(N-n)\)。** 已形式化的 \(\sum_{p<N}\mu(N-p)=o(\pi(N))\) 给出了每个大偶数的无同余限制估计。若进一步证明该混合权具有 Huang–Li 意义下任一固定 \(\beta>1/2\) 的分布水平，结合 Bombieri–Vinogradov 即可推出大偶数的哥德巴赫渐近式。这个水平仍然开放。题设的 \(\lambda\lambda\) 除数和没有已知的充分阈值：对任意固定 \(\vartheta<1\)，把所有真实素数对位置擦去，每个 \(d\le N^\vartheta\) 的测试值仍只改变 \(o(N/d)\)。[混合相关的 Lean 定理](https://github.com/Goldbach-Proofs/binary-goldbach-chowla/blob/1ebcaf9077dd99c473017f87f9d7f3e6be8d13e3/Conjectures/Goldbach/MoebiusGoldbachComplement.lean#L17614-L17626) · [Huang–Li 定理 1 与推论 1](https://arxiv.org/pdf/2005.03811)
+
+在 M4 方向，CK 确实推出了完整区间、模 \(N\) 单位类上的 Liouville 能量由奇偶特征各分得 \(1/2+o(1)\)。它尚未给出 \(1/L\) 的非对角零点对界，也不能移除留数中的逆导数权来控制 \(L'/L\) 的 \(Z_{\rm off}\)。笔记给出的下一项具体任务，是先把一个指定剩余类及可变前缀带过混合相关证明，找出模数损失首次发生的位置。

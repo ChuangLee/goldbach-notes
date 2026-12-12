@@ -1,0 +1,73 @@
+== variance, new windows: obs vs (L-5.1)^2+1
+  [70000,100000) L=11.35 obs=40.34 pred=40.07  ratio=1.007
+  [300000,400000) L=12.77 obs=60.21 pred=59.76  ratio=1.007
+  [1200000,1600000) L=14.15 obs=83.45 pred=82.94  ratio=1.006
+  [5000000,6400000) L=15.56 obs=111.84 pred=110.33  ratio=1.014
+  [9000000,12000000) L=16.17 obs=123.83 pred=123.48  ratio=1.003
+  [12800000,16000000) L=16.48 obs=130.66 pred=130.57  ratio=1.001
+== variance by stratum, [4e6,8e6): should not depend on arithmetic of N
+  3|N        var=104.54   pred=111.40
+  3!|N       var=115.76   pred=111.40
+  4|N        var=112.15   pred=111.40
+  N=2 mod 4  var=111.89   pred=111.40
+  15|N       var=97.90   pred=111.40
+  (N,105)=1  var=118.42   pred=111.40
+  210|N      var=92.30   pred=111.40
+== covariance, new windows / unused k: obs(se) vs pred ; corr obs vs pred
+  k=  2 all   [6400000,8000000) L=15.79 cov=-10.770(0.141) pred=-10.479  (obs-pred)/se= -2.1  obs/pred=1.028 | corr=-0.0875 pred=-0.0854 | var(kN)=130.7 pred=130.6
+  k=  3 p|N   [3200000,5333000) L=15.27 cov=-12.753(0.203) pred=-12.897  (obs-pred)/se= +0.7  obs/pred=0.989 | corr=-0.1178 pred=-0.1116 | var(kN)=120.0 pred=127.9
+  k=  3 p!|N  [3200000,5333000) L=15.27 cov= -9.050(0.147) pred= -9.119  (obs-pred)/se= +0.5  obs/pred=0.992 | corr=-0.0791 pred=-0.0789 | var(kN)=120.2 pred=127.9
+  k=  4 all   [3200000,4000000) L=15.10 cov= -6.324(0.237) pred= -6.929  (obs-pred)/se= +2.5  obs/pred=0.913 | corr=-0.0547 pred=-0.0604 | var(kN)=130.8 pred=130.6
+  k=  5 p|N   [2000000,3200000) L=14.77 cov=-13.243(0.256) pred=-13.922  (obs-pred)/se= +2.7  obs/pred=0.951 | corr=-0.1283 pred=-0.1264 | var(kN)=120.6 pred=128.2
+  k=  5 p!|N  [2000000,3200000) L=14.77 cov=-11.406(0.161) pred=-12.057  (obs-pred)/se= +4.0  obs/pred=0.946 | corr=-0.1057 pred=-0.1095 | var(kN)=120.7 pred=128.2
+  k=  7 p|N   [1600000,2285000) L=14.48 cov=-14.271(0.561) pred=-13.797  (obs-pred)/se= -0.8  obs/pred=1.034 | corr=-0.1399 pred=-0.1286 | var(kN)=122.2 pred=129.3
+  k=  7 p!|N  [1600000,2285000) L=14.48 cov=-12.751(0.227) pred=-12.595  (obs-pred)/se= -0.7  obs/pred=1.012 | corr=-0.1213 pred=-0.1174 | var(kN)=122.2 pred=129.3
+  k= 11 p|N   [800000,1454000) L=13.94 cov=-12.355(0.448) pred=-12.775  (obs-pred)/se= +0.9  obs/pred=0.967 | corr=-0.1301 pred=-0.1274 | var(kN)=121.6 pred=127.2
+  k= 11 p!|N  [800000,1454000) L=13.94 cov=-11.795(0.207) pred=-12.120  (obs-pred)/se= +1.6  obs/pred=0.973 | corr=-0.1194 pred=-0.1209 | var(kN)=121.8 pred=127.2
+  k= 13 p|N   [800000,1230000) L=13.83 cov=-11.432(0.775) pred=-12.421  (obs-pred)/se= +1.3  obs/pred=0.920 | corr=-0.1227 pred=-0.1247 | var(kN)=120.6 pred=128.6
+  k= 13 p!|N  [800000,1230000) L=13.83 cov=-11.426(0.230) pred=-11.893  (obs-pred)/se= +2.0  obs/pred=0.961 | corr=-0.1163 pred=-0.1193 | var(kN)=123.7 pred=128.6
+  k= 17 p|N   [600000,941000) L=13.55 cov=-11.929(0.926) pred=-11.620  (obs-pred)/se= -0.3  obs/pred=1.027 | corr=-0.1266 pred=-0.1204 | var(kN)=125.4 pred=128.4
+  k= 17 p!|N  [600000,941000) L=13.55 cov=-10.334(0.229) pred=-11.251  (obs-pred)/se= +4.0  obs/pred=0.918 | corr=-0.1079 pred=-0.1166 | var(kN)=124.5 pred=128.4
+  k= 19 p|N   [600000,842000) L=13.49 cov= -9.081(1.240) pred=-11.333  (obs-pred)/se= +1.8  obs/pred=0.801 | corr=-0.0979 pred=-0.1179 | var(kN)=123.1 pred=129.4
+  k= 19 p!|N  [600000,842000) L=13.49 cov=-10.155(0.281) pred=-11.013  (obs-pred)/se= +3.1  obs/pred=0.922 | corr=-0.1062 pred=-0.1146 | var(kN)=125.5 pred=129.4
+  k= 23 p|N   [400000,695000) L=13.21 cov=-10.409(0.995) pred=-10.609  (obs-pred)/se= +0.2  obs/pred=0.981 | corr=-0.1154 pred=-0.1149 | var(kN)=122.6 pred=127.5
+  k= 23 p!|N  [400000,695000) L=13.21 cov= -9.779(0.267) pred=-10.365  (obs-pred)/se= +2.2  obs/pred=0.943 | corr=-0.1068 pred=-0.1123 | var(kN)=124.2 pred=127.5
+  k= 29 p|N   [400000,551000) L=13.07 cov= -8.009(1.715) pred= -9.970  (obs-pred)/se= +1.1  obs/pred=0.803 | corr=-0.0874 pred=-0.1090 | var(kN)=131.1 pred=129.6
+  k= 29 p!|N  [400000,551000) L=13.07 cov= -9.002(0.306) pred= -9.790  (obs-pred)/se= +2.6  obs/pred=0.920 | corr=-0.0983 pred=-0.1070 | var(kN)=126.8 pred=129.6
+  k= 31 p|N   [300000,516000) L=12.92 cov= -9.818(1.262) pred= -9.645  (obs-pred)/se= -0.1  obs/pred=1.018 | corr=-0.1139 pred=-0.1083 | var(kN)=122.3 pred=127.6
+  k= 31 p!|N  [300000,516000) L=12.92 cov= -8.327(0.396) pred= -9.483  (obs-pred)/se= +2.9  obs/pred=0.878 | corr=-0.0942 pred=-0.1065 | var(kN)=124.3 pred=127.6
+  k= 53 p|N   [150000,301000) L=12.33 cov= -5.366(2.099) pred= -7.882  (obs-pred)/se= +1.2  obs/pred=0.681 | corr=-0.0679 pred=-0.0961 | var(kN)=120.5 pred=126.4
+  k= 53 p!|N  [150000,301000) L=12.33 cov= -6.388(0.303) pred= -7.805  (obs-pred)/se= +4.7  obs/pred=0.818 | corr=-0.0788 pred=-0.0952 | var(kN)=123.4 pred=126.4
+  k= 59 p|N   [150000,271000) L=12.26 cov= -5.071(2.050) pred= -7.599  (obs-pred)/se= +1.2  obs/pred=0.667 | corr=-0.0662 pred=-0.0932 | var(kN)=121.4 pred=127.2
+  k= 59 p!|N  [150000,271000) L=12.26 cov= -5.638(0.419) pred= -7.533  (obs-pred)/se= +4.5  obs/pred=0.748 | corr=-0.0697 pred=-0.0924 | var(kN)=125.7 pred=127.2
+  k= 61 p|N   [150000,262000) L=12.24 cov= -8.761(2.613) pred= -7.512  (obs-pred)/se= -0.5  obs/pred=1.166 | corr=-0.1115 pred=-0.0923 | var(kN)=119.9 pred=127.5
+  k= 61 p!|N  [150000,262000) L=12.24 cov= -6.720(0.355) pred= -7.449  (obs-pred)/se= +2.0  obs/pred=0.902 | corr=-0.0834 pred=-0.0916 | var(kN)=125.4 pred=127.5
+  k= 67 p|N   [120000,238000) L=12.10 cov= -2.228(2.676) pred= -7.187  (obs-pred)/se= +1.9  obs/pred=0.310 | corr=-0.0274 pred=-0.0904 | var(kN)=133.7 pred=126.4
+  k= 67 p!|N  [120000,238000) L=12.10 cov= -5.862(0.396) pred= -7.132  (obs-pred)/se= +3.2  obs/pred=0.822 | corr=-0.0741 pred=-0.0898 | var(kN)=124.7 pred=126.4
+  k= 71 p|N   [120000,225000) L=12.06 cov= -5.410(2.404) pred= -7.040  (obs-pred)/se= +0.7  obs/pred=0.768 | corr=-0.0697 pred=-0.0889 | var(kN)=124.3 pred=126.9
+  k= 71 p!|N  [120000,225000) L=12.06 cov= -5.638(0.440) pred= -6.990  (obs-pred)/se= +3.1  obs/pred=0.807 | corr=-0.0714 pred=-0.0883 | var(kN)=125.3 pred=126.9
+  k= 73 p|N   [120000,219000) L=12.04 cov= -6.344(2.844) pred= -6.971  (obs-pred)/se= +0.2  obs/pred=0.910 | corr=-0.0784 pred=-0.0882 | var(kN)=131.3 pred=127.1
+  k= 73 p!|N  [120000,219000) L=12.04 cov= -5.333(0.388) pred= -6.922  (obs-pred)/se= +4.1  obs/pred=0.770 | corr=-0.0676 pred=-0.0875 | var(kN)=125.5 pred=127.1
+  k= 79 p|N   [100000,202000) L=11.93 cov= -4.034(3.016) pred= -6.710  (obs-pred)/se= +0.9  obs/pred=0.601 | corr=-0.0505 pred=-0.0866 | var(kN)=129.1 pred=126.3
+  k= 79 p!|N  [100000,202000) L=11.93 cov= -5.405(0.374) pred= -6.667  (obs-pred)/se= +3.4  obs/pred=0.811 | corr=-0.0700 pred=-0.0860 | var(kN)=123.9 pred=126.3
+  k= 83 p|N   [100000,192000) L=11.89 cov= -6.966(2.527) pred= -6.588  (obs-pred)/se= -0.1  obs/pred=1.057 | corr=-0.0922 pred=-0.0853 | var(kN)=124.8 pred=126.7
+  k= 83 p!|N  [100000,192000) L=11.89 cov= -4.593(0.397) pred= -6.548  (obs-pred)/se= +4.9  obs/pred=0.702 | corr=-0.0595 pred=-0.0848 | var(kN)=125.1 pred=126.7
+  k= 89 p|N   [100000,179000) L=11.85 cov= -5.709(3.812) pred= -6.419  (obs-pred)/se= +0.2  obs/pred=0.889 | corr=-0.0784 pred=-0.0835 | var(kN)=124.2 pred=127.2
+  k= 89 p!|N  [100000,179000) L=11.85 cov= -4.569(0.323) pred= -6.383  (obs-pred)/se= +5.6  obs/pred=0.716 | corr=-0.0593 pred=-0.0830 | var(kN)=125.5 pred=127.2
+  k= 97 p|N   [80000,164000) L=11.71 cov= +1.756(3.530) pred= -6.142  (obs-pred)/se= +2.2  obs/pred=-0.286 | corr=+0.0241 pred=-0.0818 | var(kN)=114.9 pred=126.1
+  k= 97 p!|N  [80000,164000) L=11.71 cov= -4.653(0.458) pred= -6.110  (obs-pred)/se= +3.2  obs/pred=0.761 | corr=-0.0626 pred=-0.0814 | var(kN)=122.8 pred=126.1
+  k=101 p|N   [80000,158000) L=11.69 cov= -1.738(4.962) pred= -6.050  (obs-pred)/se= +0.9  obs/pred=0.287 | corr=-0.0246 pred=-0.0807 | var(kN)=105.7 pred=126.5
+  k=101 p!|N  [80000,158000) L=11.69 cov= -4.797(0.405) pred= -6.019  (obs-pred)/se= +3.0  obs/pred=0.797 | corr=-0.0645 pred=-0.0803 | var(kN)=123.5 pred=126.5
+  k=127 p|N   [60000,125000) L=11.43 cov=-11.626(4.341) pred= -5.446  (obs-pred)/se= -1.4  obs/pred=2.135 | corr=-0.1668 pred=-0.0757 | var(kN)=137.8 pred=126.0
+  k=127 p!|N  [60000,125000) L=11.43 cov= -4.372(0.366) pred= -5.425  (obs-pred)/se= +2.9  obs/pred=0.806 | corr=-0.0614 pred=-0.0754 | var(kN)=122.8 pred=126.0
+  k=  8 all   [1600000,2000000) L=14.40 cov= -4.053(0.351) pred= -4.560  (obs-pred)/se= +1.4  obs/pred=0.889 | corr=-0.0376 pred=-0.0426 | var(kN)=130.5 pred=130.6
+  k=  9 p|N   [1200000,1777000) L=14.21 cov= -5.601(0.338) pred= -6.675  (obs-pred)/se= +3.2  obs/pred=0.839 | corr=-0.0574 pred=-0.0641 | var(kN)=121.1 pred=128.9
+  k=  9 p!|N  [1200000,1777000) L=14.21 cov= -3.665(0.256) pred= -4.720  (obs-pred)/se= +4.1  obs/pred=0.777 | corr=-0.0356 pred=-0.0453 | var(kN)=120.9 pred=128.9
+  k= 25 p|N   [400000,640000) L=13.16 cov= -4.252(0.570) pred= -5.190  (obs-pred)/se= +1.6  obs/pred=0.819 | corr=-0.0494 pred=-0.0564 | var(kN)=120.7 pred=128.2
+  k= 25 p!|N  [400000,640000) L=13.16 cov= -3.489(0.323) pred= -4.495  (obs-pred)/se= +3.1  obs/pred=0.776 | corr=-0.0385 pred=-0.0489 | var(kN)=120.6 pred=128.2
+  k= 27 p|N   [300000,592000) L=13.01 cov= -2.057(0.252) pred= -3.344  (obs-pred)/se= +5.1  obs/pred=0.615 | corr=-0.0247 pred=-0.0373 | var(kN)=118.6 pred=126.5
+  k= 27 p!|N  [300000,592000) L=13.01 cov= -2.077(0.290) pred= -2.365  (obs-pred)/se= +1.0  obs/pred=0.878 | corr=-0.0233 pred=-0.0264 | var(kN)=118.9 pred=126.5
+  k= 49 p|N   [200000,326000) L=12.48 cov= -3.529(0.781) pred= -4.103  (obs-pred)/se= +0.7  obs/pred=0.860 | corr=-0.0447 pred=-0.0487 | var(kN)=121.3 pred=128.1
+  k= 49 p!|N  [200000,326000) L=12.48 cov= -2.207(0.324) pred= -3.746  (obs-pred)/se= +4.8  obs/pred=0.589 | corr=-0.0268 pred=-0.0444 | var(kN)=121.4 pred=128.1
+  k=121 p|N   [60000,132000) L=11.47 cov= -0.728(1.020) pred= -2.778  (obs-pred)/se= +2.0  obs/pred=0.262 | corr=-0.0107 pred=-0.0384 | var(kN)=120.4 pred=125.7
+  k=121 p!|N  [60000,132000) L=11.47 cov= -0.659(0.415) pred= -2.636  (obs-pred)/se= +4.8  obs/pred=0.250 | corr=-0.0093 pred=-0.0364 | var(kN)=119.1 pred=125.7

@@ -1,0 +1,9 @@
+p=7 k=2: pairs(normalized 0,1 in R,S)=1  valuation!=C(k,2): 0  n=1: 1  AP pairs: 1  n=1 but not AP: 0  AP but n!=1: 0
+p=7 k=3: pairs(normalized 0,1 in R,S)=25  valuation!=C(k,2): 0  n=1: 21  AP pairs: 21  n=1 but not AP: 0  AP but n!=1: 0
+p=7 k=4: pairs(normalized 0,1 in R,S)=100  valuation!=C(k,2): 0  n=1: 84  AP pairs: 84  n=1 but not AP: 0  AP but n!=1: 0
+p=7 k=5: pairs(normalized 0,1 in R,S)=100  valuation!=C(k,2): 0  n=1: 100  AP pairs: 100  n=1 but not AP: 0  AP but n!=1: 0
+p=11 k=2: pairs(normalized 0,1 in R,S)=1  valuation!=C(k,2): 0  n=1: 1  AP pairs: 1  n=1 but not AP: 0  AP but n!=1: 0
+p=11 k=3: pairs(normalized 0,1 in R,S)=81  valuation!=C(k,2): 0  n=1: 45  AP pairs: 45  n=1 but not AP: 0  AP but n!=1: 0
+p=11 k=4: pairs(normalized 0,1 in R,S)=1296  valuation!=C(k,2): 0  n=1: 684  AP pairs: 396  n=1 but not AP: 288  AP but n!=1: 0  first non-AP unit example: [[0, 1, 2, 4], [0, 1, 3, 4]]
+p=13 k=2: pairs(normalized 0,1 in R,S)=1  valuation!=C(k,2): 0  n=1: 1  AP pairs: 1  n=1 but not AP: 0  AP but n!=1: 0
+p=13 k=3: pairs(normalized 0,1 in R,S)=121  valuation!=C(k,2): 0  n=1: 57  AP pairs: 57  n=1 but not AP: 0  AP but n!=1: 0

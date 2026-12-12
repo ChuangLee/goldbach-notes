@@ -1,0 +1,655 @@
+{
+  "direct_targets": 1033,
+  "all_R_vs_E1": true,
+  "R_total": 3343718028,
+  "g_total": 1671879783,
+  "g_by_parity": [
+    250274,
+    249725
+  ],
+  "one_unordered": [
+    4,
+    6,
+    8,
+    12
+  ],
+  "one_ordered": [
+    4,
+    6
+  ],
+  "last": {
+    "N": 1000000,
+    "R": 10804,
+    "g": 5402,
+    "least_positive": 10,
+    "second_ordered": 0,
+    "second_unordered": 0,
+    "odd_energy": 3384,
+    "all_M1": 644928190244,
+    "all_M2": 673605882543447104,
+    "all_gap1": 644456286534,
+    "all_gap2": 673605632072353086,
+    "all_triangle_domain": 1,
+    "all_triangle_lower": 60968702512251080,
+    "all_triangle_upper": 123641988030720468,
+    "odd_M1": 116848034102,
+    "odd_M2": 44213499945245670,
+    "odd_gap1": 116612082248,
+    "odd_gap2": 44213374709699016,
+    "odd_triangle_domain": 1,
+    "odd_triangle_lower": 5793546230106042,
+    "odd_triangle_upper": 23942771337001054,
+    "all_floor1": 644918190274,
+    "all_floor2": 673599433261544664
+  },
+  "coupling_last": {
+    "N": 1000000,
+    "all_D": 140034103315057664,
+    "all_T": 1294789002306,
+    "odd_D": 14657704659703763,
+    "odd_T": 1588670129233,
+    "odd_maxsq_bound": 1941212439076
+  },
+  "least_positive_freq": {
+    "-1": 1,
+    "2": 1,
+    "3": 78497,
+    "4": 1,
+    "5": 70285,
+    "6": 2,
+    "7": 53297,
+    "8": 48621,
+    "10": 38820,
+    "11": 34426,
+    "12": 56031,
+    "13": 19183,
+    "14": 16392,
+    "16": 22462,
+    "17": 8755,
+    "18": 18794,
+    "19": 5635,
+    "20": 7625,
+    "22": 5705,
+    "23": 2073,
+    "24": 6772,
+    "26": 1855,
+    "28": 1083,
+    "29": 400,
+    "30": 1926,
+    "31": 133,
+    "32": 544,
+    "34": 227,
+    "36": 262,
+    "37": 22,
+    "38": 18,
+    "39": 32,
+    "40": 58,
+    "41": 5,
+    "42": 35,
+    "43": 2,
+    "44": 5,
+    "46": 2,
+    "47": 1,
+    "48": 6,
+    "50": 3,
+    "56": 1,
+    "60": 1
+  },
+  "least_positive_quantiles": [
+    2.0,
+    3.0,
+    8.0,
+    18.0,
+    26.0,
+    60.0
+  ],
+  "max_least_positive_targets": [
+    854818
+  ],
+  "low_tail_quantiles": {
+    "0": [
+      1.0,
+      1595.0,
+      6000.0,
+      13380.0,
+      20176.0,
+      31188.0
+    ],
+    "3": [
+      1.0,
+      1596.0,
+      6000.0,
+      13380.0,
+      20176.0,
+      31188.0
+    ],
+    "8": [
+      1.0,
+      1596.0,
+      6002.0,
+      13382.0,
+      20176.0,
+      31188.0
+    ],
+    "16": [
+      1.0,
+      1600.0,
+      6004.0,
+      13384.0,
+      20178.0,
+      31188.0
+    ],
+    "32": [
+      1.0,
+      1608.0,
+      6012.0,
+      13394.0,
+      20184.0,
+      31188.0
+    ],
+    "64": [
+      1.0,
+      1630.0,
+      6032.0,
+      13418.0,
+      20212.0,
+      31212.0
+    ]
+  },
+  "positive_tail_total": {
+    "3": 156996,
+    "8": 627978,
+    "16": 1883922,
+    "32": 5808477,
+    "64": 16795672
+  },
+  "all": {
+    "triangle_failures": 44,
+    "triangle_last_failure": 174,
+    "linear_excludes": [
+      4,
+      6
+    ],
+    "square_excludes": [
+      4,
+      6
+    ],
+    "coupling_domain_fails": 4,
+    "coupling_negative": 0,
+    "coupling_last_failure": 10,
+    "triangle_lower_quantiles_recent": [
+      0.038215546283508275,
+      0.038407064674324705,
+      0.05325623679537962,
+      0.08831839976202237,
+      0.09714135754086198,
+      0.10182168956673568
+    ],
+    "triangle_upper_quantiles_recent": [
+      0.08287109422403799,
+      0.09636372139190712,
+      0.1314137876904829,
+      0.14621114127563833,
+      0.14628194113317686,
+      0.14633711228205115
+    ],
+    "gap1_over_bound_recent": [
+      964.9421472590063,
+      1012.1580696297548,
+      1182.35905177143,
+      1331.0126466082238,
+      1362.2296154690703,
+      1365.6538030052466
+    ],
+    "coupling_margin_over_N3_recent": [
+      0.1195790756911873,
+      0.1263461777213514,
+      0.1438873644121463,
+      0.1513114106819594,
+      0.15131496720606732,
+      0.1513194858865106
+    ]
+  },
+  "odd": {
+    "triangle_failures": 680,
+    "triangle_last_failure": 10404,
+    "linear_excludes": [
+      6,
+      8,
+      10,
+      12,
+      14,
+      16,
+      22
+    ],
+    "square_excludes": [
+      6,
+      8,
+      10,
+      12,
+      14,
+      16
+    ],
+    "coupling_domain_fails": 47,
+    "coupling_negative": 16,
+    "coupling_last_failure": 162,
+    "triangle_lower_quantiles_recent": [
+      0.00748924806495171,
+      0.007505722735776733,
+      0.009000945700600066,
+      0.02752664489512567,
+      0.03130248820233734,
+      0.033045044898473
+    ],
+    "triangle_upper_quantiles_recent": [
+      0.026582147009468142,
+      0.032117035895330395,
+      0.0505521394111216,
+      0.05211162222356187,
+      0.05215291996410969,
+      0.05217201742144822
+    ],
+    "gap1_over_bound_recent": [
+      349.01845084704917,
+      366.1269093740337,
+      427.8041432675051,
+      481.6706120792053,
+      492.98188323990155,
+      494.2216029566543
+    ],
+    "coupling_margin_over_N3_recent": [
+      0.009274839412900604,
+      0.010654614552916693,
+      0.01529580092342823,
+      0.01566201985087033,
+      0.0156627954909189,
+      0.01566341762250129
+    ]
+  },
+  "all_floor1_excludes": [
+    6,
+    8,
+    10
+  ],
+  "all_floor2_excludes": [],
+  "zero_mod_m_classes_mod_120": {
+    "2": {
+      "residues_seen": 2,
+      "coverage": 60,
+      "first": 10,
+      "count": 250274
+    },
+    "3": {
+      "residues_seen": 3,
+      "coverage": 60,
+      "first": 22,
+      "count": 166661
+    },
+    "4": {
+      "residues_seen": 4,
+      "coverage": 60,
+      "first": 34,
+      "count": 124890
+    },
+    "5": {
+      "residues_seen": 5,
+      "coverage": 60,
+      "first": 48,
+      "count": 100098
+    },
+    "6": {
+      "residues_seen": 6,
+      "coverage": 60,
+      "first": 60,
+      "count": 83388
+    },
+    "7": {
+      "residues_seen": 7,
+      "coverage": 60,
+      "first": 78,
+      "count": 71535
+    },
+    "8": {
+      "residues_seen": 8,
+      "coverage": 60,
+      "first": 84,
+      "count": 62719
+    },
+    "9": {
+      "residues_seen": 9,
+      "coverage": 60,
+      "first": 90,
+      "count": 55778
+    },
+    "10": {
+      "residues_seen": 10,
+      "coverage": 60,
+      "first": 114,
+      "count": 50124
+    },
+    "11": {
+      "residues_seen": 11,
+      "coverage": 60,
+      "first": 144,
+      "count": 45181
+    },
+    "12": {
+      "residues_seen": 12,
+      "coverage": 60,
+      "first": 120,
+      "count": 41619
+    },
+    "13": {
+      "residues_seen": 13,
+      "coverage": 60,
+      "first": 168,
+      "count": 38362
+    },
+    "14": {
+      "residues_seen": 14,
+      "coverage": 60,
+      "first": 180,
+      "count": 35777
+    },
+    "15": {
+      "residues_seen": 15,
+      "coverage": 60,
+      "first": 234,
+      "count": 33223
+    },
+    "16": {
+      "residues_seen": 16,
+      "coverage": 60,
+      "first": 246,
+      "count": 31350
+    },
+    "17": {
+      "residues_seen": 17,
+      "coverage": 60,
+      "first": 288,
+      "count": 29134
+    },
+    "18": {
+      "residues_seen": 18,
+      "coverage": 60,
+      "first": 240,
+      "count": 27987
+    },
+    "19": {
+      "residues_seen": 19,
+      "coverage": 60,
+      "first": 210,
+      "count": 26162
+    },
+    "20": {
+      "residues_seen": 20,
+      "coverage": 60,
+      "first": 324,
+      "count": 25042
+    },
+    "21": {
+      "residues_seen": 21,
+      "coverage": 60,
+      "first": 300,
+      "count": 23712
+    },
+    "22": {
+      "residues_seen": 22,
+      "coverage": 60,
+      "first": 360,
+      "count": 22518
+    },
+    "23": {
+      "residues_seen": 23,
+      "coverage": 60,
+      "first": 474,
+      "count": 21922
+    },
+    "24": {
+      "residues_seen": 24,
+      "coverage": 60,
+      "first": 330,
+      "count": 20882
+    },
+    "25": {
+      "residues_seen": 25,
+      "coverage": 60,
+      "first": 528,
+      "count": 19876
+    },
+    "26": {
+      "residues_seen": 26,
+      "coverage": 60,
+      "first": 576,
+      "count": 19152
+    },
+    "27": {
+      "residues_seen": 27,
+      "coverage": 60,
+      "first": 390,
+      "count": 18702
+    },
+    "28": {
+      "residues_seen": 28,
+      "coverage": 60,
+      "first": 462,
+      "count": 17937
+    },
+    "29": {
+      "residues_seen": 29,
+      "coverage": 60,
+      "first": 480,
+      "count": 17251
+    },
+    "30": {
+      "residues_seen": 30,
+      "coverage": 60,
+      "first": 420,
+      "count": 16516
+    },
+    "31": {
+      "residues_seen": 31,
+      "coverage": 60,
+      "first": 570,
+      "count": 16024
+    },
+    "32": {
+      "residues_seen": 32,
+      "coverage": 60,
+      "first": 510,
+      "count": 15609
+    },
+    "33": {
+      "residues_seen": 33,
+      "coverage": 60,
+      "first": 672,
+      "count": 15118
+    },
+    "34": {
+      "residues_seen": 34,
+      "coverage": 60,
+      "first": 792,
+      "count": 14490
+    },
+    "35": {
+      "residues_seen": 35,
+      "coverage": 60,
+      "first": 756,
+      "count": 14504
+    },
+    "36": {
+      "residues_seen": 36,
+      "coverage": 60,
+      "first": 876,
+      "count": 13985
+    },
+    "37": {
+      "residues_seen": 37,
+      "coverage": 60,
+      "first": 714,
+      "count": 13456
+    },
+    "38": {
+      "residues_seen": 38,
+      "coverage": 60,
+      "first": 798,
+      "count": 13091
+    },
+    "39": {
+      "residues_seen": 39,
+      "coverage": 60,
+      "first": 690,
+      "count": 12753
+    },
+    "40": {
+      "residues_seen": 40,
+      "coverage": 60,
+      "first": 1038,
+      "count": 12659
+    },
+    "41": {
+      "residues_seen": 41,
+      "coverage": 60,
+      "first": 630,
+      "count": 12397
+    },
+    "42": {
+      "residues_seen": 42,
+      "coverage": 60,
+      "first": 1008,
+      "count": 11844
+    },
+    "43": {
+      "residues_seen": 43,
+      "coverage": 60,
+      "first": 930,
+      "count": 11618
+    },
+    "44": {
+      "residues_seen": 44,
+      "coverage": 60,
+      "first": 780,
+      "count": 11304
+    },
+    "45": {
+      "residues_seen": 45,
+      "coverage": 60,
+      "first": 960,
+      "count": 11228
+    },
+    "46": {
+      "residues_seen": 46,
+      "coverage": 60,
+      "first": 870,
+      "count": 10898
+    },
+    "47": {
+      "residues_seen": 47,
+      "coverage": 60,
+      "first": 924,
+      "count": 10874
+    },
+    "48": {
+      "residues_seen": 48,
+      "coverage": 60,
+      "first": 900,
+      "count": 10490
+    },
+    "49": {
+      "residues_seen": 49,
+      "coverage": 60,
+      "first": 1134,
+      "count": 10194
+    },
+    "50": {
+      "residues_seen": 50,
+      "coverage": 60,
+      "first": 1434,
+      "count": 9906
+    },
+    "51": {
+      "residues_seen": 51,
+      "coverage": 60,
+      "first": 840,
+      "count": 9575
+    },
+    "52": {
+      "residues_seen": 52,
+      "coverage": 60,
+      "first": 990,
+      "count": 9584
+    },
+    "53": {
+      "residues_seen": 53,
+      "coverage": 60,
+      "first": 1302,
+      "count": 9365
+    },
+    "54": {
+      "residues_seen": 54,
+      "coverage": 60,
+      "first": 1080,
+      "count": 9395
+    },
+    "55": {
+      "residues_seen": 55,
+      "coverage": 60,
+      "first": 1230,
+      "count": 9182
+    },
+    "56": {
+      "residues_seen": 56,
+      "coverage": 60,
+      "first": 1518,
+      "count": 8921
+    },
+    "57": {
+      "residues_seen": 57,
+      "coverage": 60,
+      "first": 1050,
+      "count": 8621
+    },
+    "58": {
+      "residues_seen": 58,
+      "coverage": 60,
+      "first": 1140,
+      "count": 8613
+    },
+    "59": {
+      "residues_seen": 59,
+      "coverage": 60,
+      "first": 1386,
+      "count": 8369
+    },
+    "60": {
+      "residues_seen": 60,
+      "coverage": 60,
+      "first": 1290,
+      "count": 8266
+    },
+    "61": {
+      "residues_seen": 61,
+      "coverage": 60,
+      "first": 1380,
+      "count": 8174
+    },
+    "62": {
+      "residues_seen": 62,
+      "coverage": 60,
+      "first": 1554,
+      "count": 8040
+    },
+    "63": {
+      "residues_seen": 63,
+      "coverage": 60,
+      "first": 1896,
+      "count": 7867
+    },
+    "64": {
+      "residues_seen": 64,
+      "coverage": 60,
+      "first": 1596,
+      "count": 7868
+    }
+  }
+}

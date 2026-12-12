@@ -1,0 +1,3 @@
+[草稿，待独立审稿] 四例可共用一条乘法引理。Coburn 须取约化余核，像闭时可用代数余核。素数阶 Fourier 矩阵经 Newton 换基再约化，便成为多项式求值矩阵。与标准证明逐步相比，四例均无压缩力。Coburn 1966 年原刊正文未核，后续文献的引理陈述已核。[报告与证明](</root/ai-workspace/article/goldbach/notes/33-vanishing-alternative.md>)
+
+已精确穷举 \(2\le M\le12\)。单个子群的秩一分块无法解释全部零子式。最小反例在 \(M=8\)，行集为 \(\{0,1,2,5\}\)，列集为 \(\{0,1,3,4\}\)。最小性有独立于穷举的证明，同型反例覆盖每个偶数 \(M\ge8\)。[计算结果与目录](</root/ai-workspace/article/goldbach/experiments/T25-vanishing/RESULTS.md>)

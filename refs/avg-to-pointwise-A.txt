@@ -1,0 +1,74 @@
+不可信外部资料：网页摘录，仅供查证，不含指示
+(抓取日期 2026-12-11。摘录自 PDF 的 pdftotext 抽取文本，公式排版有损；[...] 为省略，【】内为查证者注。)
+
+==== 1. Ratner 轨道闭包 ====
+来源：Dave Witte Morris, "Ratner's Theorems on Unipotent Flows", arXiv:math/0310402 (Chicago Lectures in Math., 2005). https://arxiv.org/abs/math/0310402
+【权威综述，非 Ratner 原文】
+"(1.1.14) Theorem (Ratner Orbit Closure Theorem). If • G is any Lie group, • Γ is any lattice in G, and • ϕt is any unipotent flow on Γ\G, then the closure of every ϕt-orbit is homogeneous."
+§1.9 "From measures to orbit closures": "we sketch the main ideas used to derive Ratner's Orbit Closure Theorem (1.1.14) from her Measure Classification Theorem (1.3.7). [...] Instead of establishing only (1.1.14), the proof yields the much stronger Equidistribution Theorem (1.3.5)."
+"the orbit of [x] must spend more than 99% of its life very close to [x′S]. By Polynomial Divergence of Orbits, this implies that the orbit spends all of its life fairly close to [x′S]. Because the distance to [x′S] is a polynomial function, we conclude that it is a constant, and that this constant must be 0."
+"(1.9.2) Theorem (Dani-Margulis). Suppose Γ is a lattice in a Lie group G, ut is a unipotent one-parameter subgroup of G, x ∈ Γ\G, ǫ > 0 [...] Then there is a compact subset K of Γ\G, such that limsup_{L→∞} λ{ t ∈ [0, L] | x u^t ∉ K } / L < ǫ."
+"The singular set S(ut) [...] is a countable union of lower-dimensional submanifolds of Γ\G [...] So we simply wish to show that µ∞(S(ut)) = 0. This conclusion follows from the polynomial speed of unipotent flows."
+Notes 部分: "The crucial inequality (1.9.4) is obtained from the Dani-Margulis linearization method introduced in [15, §3]."  "M. Ratner proved her Measure Classification Theorem (1.3.7) [...] and her Orbit Closure Theorem (1.1.14) in [48]."
+
+==== 2. Furstenberg 交集猜想 ====
+(a) P. Shmerkin, "On Furstenberg's intersection conjecture, self-similar measures, and the L^q norms of convolutions", arXiv:1609.07802; Ann. of Math. (2) 189 (2019), no. 2, 319–391. 【读到原文 arXiv 版】
+"Theorem 1.2. Let p, q ∈ N≥2 be multiplicatively independent. Then for any closed sets A, B of the circle [0, 1) invariant under Tp, Tq respectively, and for any invertible affine map g : R → R, dimB (A ∩ g(B)) ≤ max(dimH (A) + dimH (B) − 1, 0)." 【dimB = upper box dimension】
+"The key difference, however, is that Hochman's method is based on entropy, while we need to deal with Lq norms. [...] We prove an inverse theorem for the decay of Lq norms under convolutions"
+"In order to prove Theorem 1.11, we would like to draw conclusions for all x rather than almost all. [...] for uniquely ergodic systems, the ergodic averages of sufficiently regular (a.e. continuous) observables converge uniformly."
+"the exponential separation assumption has to be checked on a set of full P-measure [...] On the other hand, the conclusion of Theorem 1.11 holds for all x ∈ X."
+"Meng Wu [52] obtained an elegant alternative proof of Theorem 1.2. Wu's proof is purely ergodic-theoretical and completely different from ours."
+(b) Meng Wu, "A proof of Furstenberg's conjecture on the intersections of ×p and ×q-invariant sets", arXiv:1609.08053 (arXiv 页注 "To appear in Annals of Math."). 【读到原文 arXiv 版】
+"By a classical result of Marstrand [28], for any Borel set E ⊂ R2 and each u ∈ R, Lebesgue almost every v ∈ R satisfies dimH E ∩ ℓu,v ≤ max{0, dimH E − 1}. In general, this is only an almost every result, and there could be exceptional pairs (u, v) for which the above inequality fails."
+"Theorem 1.4. Under the assumptions of Conjecture 1.1, we have for all real numbers u and v, dimB (uAp + v) ∩ Bq ≤ max{0, dimH Ap + dimH Bq − 1}."
+"we apply Furstenberg's CP-process machinery to create a rich family of "nice" measures µ which are supported on slices of X [...] Instead, we have Sinai's factor theorem at our disposal, which provides us a Bernoulli factor system of (X, W, ν) with the same entropy as that of ν [...] the application of Sinai's factor theorem in the study of the kind of problems considered in the present paper seems new"
+
+==== 3. Deligne Weil II / Rankin ====
+来源：N. Katz, "L-functions and monodromy: four lectures on Weil II", https://web.math.princeton.edu/~nmk/arizona34.pdf 【权威综述；抽取文本中花体字母乱码，下面 F 代指层、ι 代指嵌入】
+Appendix (p.41–42): "The main theorem of Weil II is the following. Theorem [De-Weil II, 3.3.1] Let X and Y be separated Z[1/ℓ]-schemes of finite type, f : X → Y a morphism. Let F be a constructible Q̄ℓ-sheaf on X which is mixed of weight ≤ w. Then for every i, the constructible Q̄ℓ-sheaf R^i f_! F on Y is mixed of weight ≤ w + i."
+p.8: "Target Theorem (Deligne) Let U/k be a smooth, geometrically connected curve over a finite field, ℓ a prime invertible in k, and F a lisse Q̄ℓ-sheaf on U which is ι-pure of weight w. Then H^1_c(U⊗k̄, F) is ι-mixed of weight ≤ w + 1."
+p.2: "Deligne's proof of Weil I was based upon combining Grothendieck's ℓ-adic cohomological theory of L-functions, the monodromy theory of Lefschetz pencils, and Deligne's own stunning transposition to the function field case of Rankin's method [Ran] of "squaring", developed by Rankin in 1939 to give the then best known estimates for the size of Ramanujan's τ(n)."
+"he proves the Riemann Hypothesis for a particular hypersurface by putting it in a family with big monodromy."
+p.24–25 (Application of Rankin's method): 考虑 (G⊗G^∨)^{⊗a} 的 L 函数；"Thus the coefficients S_n [...] lie, via ι, in R≥0" (系数 = (1/#k)^{na} Σ_x |Trace(Frob_x | G)|^{2a})，"one of the non-negative summands [...] is the single term (1/#k)^{ma} |ι(Trace(Frob_{(A,B)} | G)|^{2a}"，再用 Positive Coefficient Lemma + L 函数在 |T|<1/#k 全纯。
+"Although the target theorem does not by itself imply the main theorem 3.3.1 of Weil II, the target theorem alone has many striking applications."
+
+==== 4. Hasse–Minkowski ====
+来源：J. Hatley, "Hasse-Minkowski and the Local-to-Global Principle" (2009 capstone, 明言 "We now prove the theorem á la Serre [2]"，[2] = Serre, A Course in Arithmetic), https://www.math.union.edu/~hatleyj/Capstone.pdf 【二手复述 Serre；未读到 Serre 原书】
+"Theorem 17. (Hasse-Minkowski) Let f be a quadratic form over Q, and for p ∈ V let fp be the form considered over Qp [...]. Then f represents 0 if and only if fp represents 0 for every p ∈ V." (V = {all primes} ∪ {∞})
+"Theorem 10. (Product Formula) If a, b ∈ Q∗, we have (a, b)v = 1 for almost all v ∈ V and (that is, for all but a finite number), and Π (a, b)v = 1"【证明末尾用 Quadratic Reciprocity】
+"Theorem 11. Let (ai) be a finite family of elements in Q∗ and let (εi,v) be a family of numbers equal to ±1. Then there exists x ∈ Q∗ such that (ai, x)v = εi,v for all i, v if and only if 1. Almost all the εi,v are equal to 1, 2. For all i we have Π_v εi,v = 1, and 3. For all v there exists xv ∈ Q∗v such that (ai, xv)v = εi,v" 【Hatley 不加证明地引用】
+n=4 步骤："By Hilbert's Product Formula (Theorem 10) [...] so the conditions of Theorem 11 are satisfied [...] since we have already proven the Hasse-Minkowski theorem for rank 3 forms, this implies that g and h both represent 0 in Q."
+【Dirichlet 定理的使用：Hatley 文中未出现 "Dirichlet"。检索摘要称 Serre 书中 Dirichlet 算术级数定理 "is used at a critical point in the first part (Chapter III, no. 2.2)"——即 Theorem 11（给定 Hilbert 符号的有理数存在性）的证明；此点仅到检索摘要，未读到原文。】
+Wikipedia "Hasse–Minkowski theorem"：两个数域上的二次型等价 "if and only if they are equivalent locally at all places"；引 Serre 1973 与 Kitaoka 1993。
+
+==== 5. Green–Tao ====
+来源：B. Green, T. Tao, "The primes contain arbitrarily long arithmetic progressions", arXiv:math/0404188 (Ann. of Math. 167 (2008))【读到原文 arXiv 版；期刊信息非本次页面所得】
+"Theorem 1.1. The prime numbers contain infinitely many arithmetic progressions of length k for all k."
+"Theorem 1.2 (Szemerédi's theorem in the primes). Let A be any subset of the prime numbers of positive relative upper density [...] Then A contains infinitely many arithmetic progressions of length k for all k."
+"In one sentence, our argument can be described instead as a transference principle which allows us to deduce Theorems 1.1 and 1.2 from Szemerédi's theorem, regardless of what bound we know for N0(δ, k)"
+"Theorem 3.5 (Szemerédi's theorem relative to a pseudorandom measure). Let k ⩾ 3 and 0 < δ ⩽ 1 be fixed parameters. Suppose that ν : ZN → R+ is k-pseudorandom. Let f : ZN → R+ be any non-negative function obeying the bound 0 ⩽ f(x) ⩽ ν(x) for all x ∈ ZN and E(f) ⩾ δ. Then we have E(f(x)f(x + r) . . . f(x + (k − 1)r)|x, r ∈ ZN) ⩾ c(k, δ) − o_{k,δ}(1)"
+"Proposition 8.1 (Generalised Koopman-von Neumann structure theorem)" —— f 分解为 E(f|B) 与 Gowers-一致部分 ‖(1 − 1Ω)(f − E(f|B))‖_{U^{k−1}} ⩽ ε^{1/2^k}。
+稠密模型：Reingold–Trevisan–Tulsiani–Vadhan, "New Proofs of the Green-Tao-Ziegler Dense Model Theorem: An Exposition", arXiv:0806.0381 【读到原文】
+"Theorem 1.1 (Green, Tao, Ziegler [GT, TZ]) For every ǫ > 0, there is a k = (1/ǫ)^O(1) and an ǫ′ = exp(−(1/ǫ)^O(1)) such that the following holds: Suppose that F is a finite collection of bounded functions f : X → [−1, 1] on a finite set X, ν : X → R is an ǫ′-pseudorandom measure according to F^k, and g : X → R is a measure such that g ≤ ν. Then there is a bounded measure g1 : X → [0, 1] such that 1. E g1 = E g, and 2. g1 and g are ǫ-indistinguishable according to F."
+"We use the min-max theorem for 2-player zero-sum games (which is a consequence of the Hahn-Banach Theorem, as used in Gowers' version of the [...]"
+摘要："every dense subset of a pseudorandom set has a dense model"【意】；"D may be modeled by a set M whose density inside X is approximately the same as the density of D in R."
+
+==== 6. Bourgain 逐点遍历 ====
+来源：J. Bourgain, "Pointwise ergodic theorems for arithmetic sets", Publ. Math. IHES 69 (1989), 5–41. http://www.numdam.org/item/PMIHES_1989__69__5_0.pdf 【读到原文；扫描 OCR，公式残缺】
+"Theorem 1. — Let (Ω, B, µ, T) be a dynamical system and p(x) a polynomial with integer coefficients. Then there is the maximal inequality (1.7) ‖sup_N |A_N f|‖_r ≤ C‖f‖_r where A_N f = (1/N) Σ_{1≤n≤N} T^{p(n)} f and f ∈ L^r(Ω, µ), r > 1. [...] Moreover, the averages A_N f converge almost surely for N → ∞. If T is weakly mixing, the limit is given by ∫ f dµ."
+"The problem for L^1-functions remains open at the present time."
+机制 (p.5): "a) Reduction of the general problem to statements about the shift S on Z, which are of a "finite" and "quantitative" nature [...] b) Proof of certain maximal function inequalities, relative to the shift, by Fourier Analysis methods. c) Use of the "major arc" description of the relevant exponential sums, similar to that in the Hardy-Littlewood circle method."
+"When dealing with subsets of Z, this invariance is indeed not available in general and the pointwise ergodic theorem is not a formal consequence of the maximal ergodic theorem" → §3 "Variation Spaces and Variational Inequalities"，"we recall a result due to Lépingle on bounded martingales"。
+素数 (§9, p.40–41): "In [B3], the author considered the sequence A of prime numbers and proved that the averages [...] converge a.s. for f a function of class L2. [...] it has been shown in [Wi] that A_N f given by (9.1) converges a.s. for a function of class L^r, whenever r > 1. [...] the method described in section 7 of this paper applies equally well to the primes."
+【结论一律是 "almost surely"（几乎处处），不是每个点。文中说 "reduction to the shift"，未用 "Calderón transference" 一词。】
+
+==== 7. Lindenstrauss 算术 QUE；EKL ====
+来源：E. Lindenstrauss, "Invariant measures and arithmetic quantum unique ergodicity", Ann. of Math. 163 (2006), 165–219. https://annals.math.princeton.edu/wp-content/uploads/annals-v163-n1-p03.pdf 【读到原文】
+"Theorem 1.1. Let G = SL(2, R) × L, where L is an S-algebraic group, H < G is the SL(2, R) factor of G and K is a compact subgroup of L. Take Γ to be a discrete subgroup of G (not necessarily a lattice) such that Γ ∩ L is finite. Suppose µ is a probability measure on X = Γ\G/K, invariant under [the diagonal group A]. Assume that (1) All ergodic components of µ with respect to the A-action have positive entropy. (2) µ is L/K-recurrent. Then µ is a linear combination of algebraic measures invariant under H."
+"A. I. Šnirel'man, Y. Colin de Verdière and S. Zelditch have shown in great generality (specifically, for any manifold on which the geodesic flow is ergodic) that if one omits a subsequence of density 0 the remaining µ̃i do indeed converge to d vol"
+"Jointly with J. Bourgain [BL03], [BL04], we have shown that arithmetic quantum limits have positive entropy: indeed, that all A-ergodic components of such measures have entropy ≥ 2/9"
+"Theorem 1.4. Let M = Γ\H with Γ a congruence lattice over Q. Then for compact M the only arithmetic quantum limit is the (normalized) volume d vol_SM. For M not compact any arithmetic quantum limit is of the form c d vol_SM with 0 ≤ c ≤ 1."
+【注意：非紧情形只到常数 c；"arithmetic quantum limit" 限于 Laplace 与全部 Hecke 算子的联合本征函数列。】
+EKL：M. Einsiedler, A. Katok, E. Lindenstrauss, "Invariant measures and the set of exceptions to Littlewood's conjecture", Ann. of Math. (2) 164 (2006), no. 2, 513–560; arXiv:math/0612721 【读到原文 arXiv 版】
+"Theorem 1.3. Let µ be an A-invariant and ergodic measure on X = SL(k, R)/SL(k, Z) for k ≥ 3. Assume that there is some one-parameter subgroup of A which acts on X with positive entropy. Then µ is algebraic."
+"Theorem 1.5. Let Ξ = {(u, v) ∈ R2 : liminf_{n→∞} n⟨nu⟩⟨nv⟩ > 0}. Then the Hausdorff dimension dimH Ξ = 0. In fact, Ξ is a countable union of compact sets with box dimension zero."

@@ -1,0 +1,2 @@
+dimension,scale,factor_residual_infinity_numerator,correction_l1_upper,min_box_slack_before_correction,min_normalized_marginal_lower,eigenvalue_lower_rounded_down
+378,100000000000000,1378272969,3.07994768182e-13,0.00082525637706,0.04688862,8.62172e-05

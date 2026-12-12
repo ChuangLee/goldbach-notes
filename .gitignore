@@ -1,0 +1,44 @@
+# 原始 Codex 运行日志（体积大，含本机路径与账户标识）；各任务的回执 logs/*.md 保留
+*.log
+logs/*.retry.prompt.md
+# 会话运行时文件
+.claude/scheduled_tasks.lock
+# 实验的大数据产物（由 experiments/ 下的脚本可重算）；代码、RESULTS.md 与小表格保留
+*.npz
+*.npy
+*.f64
+*.f32
+*.u32
+*.u16
+*.zip
+*.gz
+*.pyc
+__pycache__/
+experiments/L17-units/dump200000.txt
+experiments/T26-valuated/orbits-27.tsv
+experiments/T11-long/counts.csv
+# 第三方论文与仓库的全文抽取不公开分发；来源清单见 refs/README.md，节选与查证笔记保留
+refs/*.txt
+!refs/goldbach-variance-L21.txt
+!refs/dilation-isomorphs-L19.txt
+!refs/propagation-sources.txt
+!refs/osgood-siripuram-wu-1204.0992.txt
+!refs/tao-uncertainty-math0308286.txt
+!refs/coburn-via-karlovich-1708.01475.txt
+!refs/avg-to-pointwise-A.txt
+!refs/avg-to-pointwise-B.txt
+!refs/dilation-spectrum-L22.txt
+!refs/dilation-literature-L20.txt
+!refs/goldbach-number-fields.txt
+!refs/katz-mazur-hodge-newton-excerpt.txt
+!refs/knot-iwasawa-formula-excerpt.txt
+!refs/akian-bapat-gaubert-excerpt.txt
+# 编译产物
+experiments/E1-structure-residual/count
+experiments/E2-second-layer/powers
+experiments/L16-propagators/recheck
+experiments/L17-units/descent
+experiments/L17-units/orbits
+experiments/L17-units/orbits_odd
+experiments/L22-spectrum/lattice
+experiments/L22-spectrum/r2

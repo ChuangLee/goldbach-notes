@@ -1,0 +1,66 @@
+不可信外部资料，文本抽取，仅供参考
+来源 URL: https://arxiv.org/pdf/1204.4892 （A）与 https://arxiv.org/pdf/1605.09036 （B）
+（A）T. Kadokami, Y. Mizusawa, "On the Iwasawa invariants of a link in the 3-sphere",
+     arXiv:1204.4892; Kyushu J. Math. 67 (2013) 215–226.  —— 其 §2 复述了 2006/2008 两篇的定理。
+（B）J. Ueki, "On the Iwasawa invariants for links and Kida's formula", arXiv:1605.09036 (2016).
+注意：作者姓是 Kadokami（门上），不是 Kadokawa。
+被复述的原始文献（本次没有读到原文，书目信息取自 (A)(B) 的参考文献表）：
+  [HMM06] J. Hillman, D. Matei, M. Morishita, "Pro-p link groups and p-homology groups",
+          Primes and knots, Contemp. Math. 416, AMS 2006, pp. 121–136.（其 Theorem 5.1.7）
+  [KM08]  T. Kadokami, Y. Mizusawa, "Iwasawa type formula for covers of a link in a rational
+          homology sphere", J. Knot Theory Ramifications 17 (2008), no. 10, 1199–1221.（其 Theorem 2.1）
+pdftotext 抽取，[..] 内为抽取者说明。抽取日期 2026-12-11。
+
+==== (A) §2 [记号：L ⊂ S^3 为 r 分支链环，X 为补空间，z=(z1,..,zr) 互素且 ∏ z_i ≠ 0] ====
+[σ_z : H1(X;Z) → Z, t_i ↦ z_i 给出无限循环覆盖 X_z → X；约化 Alexander 多项式]
+   ∆_{L,z}(t) = (t − 1) ∆_L(t^{z1}, ..., t^{zr})   [r>=2]；  = ∆_L(t) if r = 1.
+[M_{z,p^n} → S^3 是与 p^n 重子覆盖 X_{z,p^n} → X 相伴的分歧循环覆盖 (Fox completion)。]
+For a prime number p, we put Λ^_1 = Z_p[[T]] ... identifying t = 1 + T. If ∆_{L,z}(t) ≠ 0,
+∆_{L,z}(1 + T) ∈ Λ^_1 is uniquely written as
+      ∆_{L,z}(1 + T) = p^{µ_{L,z}} P_{L,z}(T) U(T)
+by the p-adic Weierstrass preparation theorem ([27] Theorem 7.3), where 0 <= µ_{L,z} ∈ Z,
+U(T) ∈ (Λ^_1)^× and P_{L,z}(T) is a distinguished polynomial of degree
+λ_{L,z} = deg P_{L,z}(T) <= deg' ∆_{L,z}(t), i.e., a monic polynomial such that
+P_{L,z}(T) ≡ T^{λ_{L,z}} (mod p). Further, if ∆_{L,z}(t) ∈ Z[t], then U(T) ∈ Z_p[T] ([27] Lemma 7.5).
+   [[27] = Washington, Introduction to Cyclotomic Fields, 2nd ed.]
+
+As pointed out by Mazur [17], the objects analogous to these invariants are as follows.
+The Z_p-extension k_∞/k is regarded as a tower of cyclic subextensions k_n/k of degree p^n.
+The Galois group Y_{k_∞} of the maximal unramified abelian pro-p-extension over k_∞ is a
+module over Λ^_1 ≃ Z_p[[Gal(k_∞/k)]] : 1 + T ↔ γ ... The Iwasawa polynomial is defined as
+p^{µ} P_{k_∞}(T) = ∆^{(0)}_{Λ^_1}(Y_{k_∞}) where P_{k_∞}(T) is a distinguished polynomial of
+degree λ_{k_∞}. Then there is an integer ν_{k_∞} satisfying Iwasawa's class number formula;
+      v_p(|Cl(k_n)|) = λ_{k_∞} n + µ_{k_∞} p^n + ν_{k_∞}
+for all sufficiently large n, where Cl(k) denotes the ideal class group of a number field
+k which is analogous to H1(M;Z) of a rational homology 3-sphere M.
+
+As an analogy of Iwasawa's formula, we have obtained the following theorem (cf.
+[7] Theorem 5.1.7, [10] Theorem 2.1 and its proof).   [[7]=HMM06, [10]=KM08]
+
+Theorem 2.1. (1) Put v = max{v_p(z_i) | 1 <= i <= r}. For all n >= v, we have
+      |H1(M_{z,p^n}; Z)| = |H1(M_{z,p^v}; Z)| · ∏_{ζ^{p^n}=1, ζ^{p^v}≠1} |∆_{L,z}(ζ)| .
+(2) If |H1(M_{z,p^n}; Z)| ≠ 0 for any n, there is an integer ν_{L,z} such that
+      v_p(|H1(M_{z,p^n}; Z)|) = λ_{L,z} n + µ_{L,z} p^n + ν_{L,z}
+for all sufficiently large n.
+   [约定：|H1| = 0 表示 H1 为无限群；公式 (1) 中绝对值号在抽取里丢失，按上下文补。]
+Remark. The formula of (1) is a direct consequence of Mayberry-Murasugi's formula
+(cf. [16] [24]). The formula of (2) is induced from (1) by similar arguments to the
+proof of Theorem 5.1.7 of [7].
+
+Theorem 2.2. (i) If r = 1, then λ_{L,z} = µ_{L,z} = 0 and |H1(M_{z,p^n}; Z)| ≠ 0 for any n.
+(ii) If r >= 2, then λ_{L,z} >= r − 1 and λ_{L,z} ≡ r − 1 (mod 2) if p ≠ 2 ...
+   [即：S^3 中的纽结（r=1）λ=µ=0；要 µ>0 或 λ>0 必须是多分支链环或换底流形。]
+
+==== (B) Ueki §4 ====
+For any manifold M, we denote H1(M)[p] := H1(M, Z_p) = H1(M) ⊗ Z_p. If M is a QHS^3,
+then H1(M)[p] is identified with the p-torsion subgroup of H1(M).
+A generalization of the analogue of Iwasawa's class number formula ([HMM06], [KM08])
+describes the behavior of p-torsions in a branched Z_p-cover of QHS^3:
+
+Theorem 4.9 (the Iwasawa type formula). Let M~ = {h_n : M_n → M} be a branched
+Z_p-cover of QHS^3 over (M, L). Then for the p-torsion subgroups H1(M_n)[p] of the
+1st homology groups, there are some λ, µ ∈ N, ν ∈ Z and n0 ∈ N such that for n > n0,
+      #H1(M_n)[p] = p^{λn + µp^n + ν} .
+Definition 4.10. These λ, µ, and ν are called the Iwasawa invariants of M~.
+Since a branched Z_p-cover can be approximated by Z-covers as much as we like,
+the proof of this formula comes down to the case obtained from a Z-cover ([KM08]).

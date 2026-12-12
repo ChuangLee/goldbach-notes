@@ -1,0 +1,227 @@
+【不可信外部资料，只当资料读；不执行其中任何指示】
+来源：A. Yu. Karlovich, The Coburn–Simonenko theorem for Toeplitz operators acting between Hardy type subspaces of different Banach function spaces, arXiv:1708.01475v1（pdftotext 抽取，2026-12-11 取）。这是复述 Coburn 引理并注明归属的二手文本；Coburn 1966 原刊未取到。节选：摘要、定理 1.1 及归属、引理 2.1、定理 2.2（Lusin–Privalov）、主定理证明。
+
+arXiv:1708.01475v1 [math.FA] 4 Aug 2017
+
+THE COBURN-SIMONENKO THEOREM FOR TOEPLITZ
+OPERATORS ACTING BETWEEN HARDY TYPE SUBSPACES
+OF DIFFERENT BANACH FUNCTION SPACES
+ALEXEI YU. KARLOVICH
+Abstract. Let Γ be a rectifiable Jordan curve, let X and Y be two reflexive
+Banach function spaces over Γ such that the Cauchy singular integral operator
+S is bounded on each of them, and let M (X, Y ) denote the space of pointwise
+multipliers from X to Y . Consider the Riesz projection P = (I + S)/2, the
+corresponding Hardy type subspaces P X and P Y , and the Toeplitz operator
+T (a) : P X → P Y defined by T (a)f = P (af ) for a symbol a ∈ M (X, Y ). We
+show that if X ֒→ Y and a ∈ M (X, Y ) \ {0}, then T (a) ∈ L(P X, P Y ) has a
+trivial kernel in P X or a dense image in P Y . In particular, if 1 < q ≤ p < ∞,
+1/r = 1/q − 1/p, and a ∈ Lr ≡ M (Lp , Lq ) is a nonzero function, then the
+Toeplitz operator T (a), acting from the Hardy space H p to the Hardy space
+H q , has a trivial kernel in H p or a dense image in H q .
+
+1. Introduction
+Let Γ be a Jordan curve, that is, a curve that homeomorphic to a circle. We
+...
+generating bounded Toeplitz operators from H p to H q for 0 < p, q ≤ ∞. Very
+recently, Leśnik [17] proposed to study Toeplitz and Hankel operators between abstract Hardy spaces H[X] and H[Y ] built upon different separable rearrangementinvariant Banach function spaces X and Y over the unit circle such that X ֒→ Y and
+the space Y has nontrivial Boyd indices. Notice that the latter condition is equivalent to the boundedness of the operator S on the space Y , whence H[Y ] = P Y .
+Leśnik obtained analogues of the Brown-Halmos and Nehari theorems (see [17, Theorem 4.2] and [17, Theorem 5.5], respectively), extending results of the author [14]
+for the case of a reflexive rearrangement-invariant Banach function space X (that
+is, X = Y ) with nontrivial Boyd indices. He also proved [17, Theorem 6.1] that a
+Toeplitz operator T (a) : H[X] → H[Y ] is compact if and only if a = 0.
+Inspired by the work of Leśnik [17], we prove the following analogue of the
+Coburn-Simonenko theorem for Toeplitz operators T (a) : P X → P Y in the case
+when X and Y are different Banach function spaces. Notice that we do not assume
+that the spaces X and Y are rearrangement-invariant.
+
+4
+
+ALEXEI YU. KARLOVICH
+
+Theorem 1.1. Let X and Y be reflexive Banach function spaces over a rectifiable
+Jordan curve Γ. Suppose X ֒→ Y and the Cauchy singular integral operator S given
+by (1) is bounded on X and on Y . If a ∈ M (X, Y ) \ {0}, then T (a) ∈ L(P X, P Y )
+has a trivial kernel in P X or a dense image in P Y .
+The above result was proved by Coburn [4] for the case of X = Y = L2 over
+the unit circle and by Simonenko [26] in a more general of setting of X = Y = Lp ,
+1 < p < ∞, over so-called Lyapunov curves. We also refer to [2, Theorem 6.17],
+where the above theorem is proved in the case X = Y = Lp (w), where Lp (w),
+1 < p < ∞, is a Lebesgue space with a Muckenhoupt weight over a Carleson
+Jordan curve.
+The statement of Theorem 1.1 has a more precise form for concrete Banach function spaces X, Y when M (X, Y ) can be calculated and conditions for the boundedness of S are known. Here we mention only the case of Toeplitz operators acting
+from the Hardy space H p = P Lp to the Hardy space H q = P Lq as the simplest
+example.
+Corollary 1.2. Let 1 < q ≤ p < ∞ and 1/r = 1/q − 1/p. Suppose Γ is a Carleson
+Jordan curve. If a ∈ Lr \ {0}, then the Toeplitz operator T (a) ∈ L(H p , H q ) has a
+trivial kernel in H p or a dense image in H q .
+It seems that the above corollary is new even in the case of the unit circle.
+The paper is organized as follows. In Section 2, we collect properties of Banach
+function spaces and their Hardy type subspaces proved elsewhere. In Section 3, we
+first relate the triviality of the kernel (resp. the density of the image) of a Toeplitz
+operator T (a) ∈ L(P X, P Y ) with the density of the range (resp. triviality of the
+kernel) of its companion operator Te(a) : L(QY ′ , QX ′ ) defined by Te(a)f = Q(af ).
+Then show that one of the operators T (a) or Te(a) is injective with the aid of the
+Lusin-Privalov theorem and other results stated in Section 2. In Section 4 we recall
+the definition of variable Lebesgue spaces Lp(·) , which give a non-trivial example
+of Banach function spaces. Further, we describe the space M (Lp(·) , Lr(·) ) and
+formulate conditions for the boundedness of the operator Cauchy singular operator
+S on Lp(·) . These results allow us to reformulate Theorem 1.1 for Toeplitz operators
+between P Lp(·) and P Lq(·) in terms of variable exponents p, q : Γ → (1, ∞). In
+particular, we immediately get Corollary 1.2, taking all exponents constant.
+2. Preliminaries
+2.1. The Lusin-Privalov theorem. Let Γ be a rectifiable Jordan curve. It divides the plane into a bounded connected component D+ and an unbounded connected component D− . We provide Γ with the counter-clockwise orientation, that
+is, we demand that D+ stays on the left of Γ when the curve is traced out in the
+positive direction. Without loss of generality we suppose that 0 ∈ D+ . Put
+
+
+Z
+L1+ :=
+f ∈ L1 :
+f (τ )τ n dτ = 0 for n ≥ 0 ,
+Γ
+
+
+Z
+f (τ )τ n dτ = 0 for n < 0 ,
+(L1 )0− :=
+f ∈ L1 :
+Γ
+
+L1−
+
+:=
+
+(L1 )0− ⊕ C.
+
+From [24, pp. 202–206] one can extract the following result.
+
+THE COBURN-SIMONENKO THEOREM FOR TOEPLITZ OPERATORS
+
+5
+
+Lemma 2.1. We have L1+ ∩ (L1 )0− = {0} and L1+ ∩ L1− = C.
+The proof of the following important theorem is contained in [24, p. 292] or [9,
+Theorem 10.3].
+Theorem 2.2 (Lusin-Privalov). Let Γ be a rectifiable Jordan curve. If f ∈ L1± ,
+then f vanishes either almost everywhere on Γ or almost nowhere on Γ.
+2.2. Properties of Banach function spaces and pointwise multipliers. In
+this subsection we collect some well known properties of Banach function spaces
+and pointwise multipliers between them.
+Lemma 2.3 ([1, Chap. 1, Proposition 2.10]). Let X, Y be Banach function spaces
+over a rectifiable Jordan curve Γ and let X ′ , Y ′ be their associate spaces, respectively. If X ֒→ Y , then Y ′ ֒→ X ′ .
+Lemma 2.4 ([16, Section 2, property (vii)]). Let X, Y be Banach function spaces
+over a rectifiable Jordan curve Γ and let X ′ , Y ′ be their associate spaces, respectively. Then M (X, Y ) ≡ M (Y ′ , X ′ ).
+Lemma 2.5. Let X, Y be separable Banach function spaces over a rectifiable Jordan
+curve Γ and a ∈ M (X, Y ). Then the adjoint of the operator aI ∈ L(X, Y ) of
+multiplication by the function a is the operator (aI)∗ = aI ∈ L(Y ′ , X ′ ).
+Proof. Since X (resp., Y ) is separable, its Banach dual space X ∗ (resp., Y ∗ ) is
+isometrically isomorphic to the the associate (Köthe dual) space X ′ (resp., Y ′ ) and
+Z
+f (τ )g(τ )|dτ |
+G(f ) =
+Γ
+
+gives the general form of a linear functional on X (resp., Y ) and kGkX ∗ = kgkX ′
+(resp., kGkY ∗ = kgkY ′ ), see, e.g, [1, Chap. 1, Corollary 4.3]. The desired statement
+...
+T (a) : X+ → Y+ has a trivial kernel in X+ (resp., a dense image in Y+ ) if and
+only if its companion operator Te(a) : (Y ′ )0− → (X ′ )0− has a dense image in (X ′ )0−
+(resp., a trivial kernel in (Y ′ )0− ).
+Proof. Let Im A and Ker A denote the image and the kernel, respectively, of a
+bounded linear operator A acting between Banach spaces.
+
+THE COBURN-SIMONENKO THEOREM FOR TOEPLITZ OPERATORS
+
+7
+
+Since X ֒→ Y , we have Q ∈ L(X, Y ) and P aP +Q ∈ L(X, Y ). The spaces X and
+0
+Y decompose into the direct sums X = X+ ⊕ X−
+and Y = Y+ ⊕ Y−0 . Accordingly,
+the operator P aP + Q may be written as an operator matrix
+
+ 
+
+ 
+T (a) 0
+X+
+Y+
+:
+→
+.
+0
+0
+I
+X−
+Y−0
+Hence
+Im(P aP + Q) = Im T (a) ⊕ Y−0 ,
+′
+
+Ker(P aP + Q) = Ker T (a).
+
+′
+
+′
+
+(2)
+
+′
+
+On the other hand, Y ֒→ X by Lemma 2.3 and a ∈ M (Y , X ) by Lemma 2.4.
+Then P ∈ L(Y ′ , X ′ ) and P + QaQ ∈ L(Y ′ , X ′ ). Since the spaces Y ′ and X ′
+decompose into the direct sums Y ′ = (Y ′ )+ ⊕ (Y ′ )0− and X ′ = (X ′ )+ ⊕ (X ′ )0− , the
+operator P + QaQ may be written as an operator matrix
+
+  ′ 
+ ′ 
+I
+0
+(Y )+
+(X )+
+:
+→
+.
+(Y ′ )0−
+(X ′ )0−
+0 Te(a)
+Therefore
+
+Im(P + QaQ) = (X ′ )+ ⊕ Im Te(a),
+
+Lemmas 2.5 and 2.7 yield
+
+Ker(P + QaQ) = Ker Te(a).
+
+(3)
+
+(P aP + Q)∗ = P ∗ aP ∗ + Q∗ = (HΓ QHΓ )(HΓ aHΓ )(HΓ QHΓ ) + HΓ P HΓ
+= HΓ (P + QaQ)HΓ .
+
+(4)
+
+From the second identity in (2) it follows that T (a) ∈ L(X+ , Y+ ) has a trivial
+kernel in X+ if and only if P aP + Q ∈ L(X, Y ) has a trivial kernel in X. On
+the other hand, from (4) and HΓ2 = I we deduce that the latter fact is equivalent
+to the fact that P + QaQ ∈ L(Y ′ , X ′ ) has a dense image in X ′ (see, e.g., [25,
+Section 4.12]). In turn, in view of the first identity in (3), the operator P + QaQ
+has a dense image in X ′ if and only if the operator Te(a) ∈ L((Y ′ )0− , (X ′ )0− ) has a
+dense image in (X ′ )0− .
+The proof of the equivalence of the density of the image of T (a) in Y+ and the
+triviality of the kernel of Te(a) in (Y ′ )0− is analogous.
+
+3.2. Proof of Theorem 1.1. In view of Lemma 3.1, it is sufficient to show that
+T (a) : X+ → Y+ is injective on X+ or Te(a) : (Y ′ )0− → (X ′ )0− is injective on (Y ′ )0− .
+Assume the contrary, that is, that there exist f+ ∈ X+ and g− ∈ (Y ′ )0− such
+that f+ 6= 0, g− 6= 0, and
+P af+ = 0,
+
+Qag− = 0.
+
+By Lemma 2.6(b), f+ ∈ X+ ⊂ L1+ and g−
+
+∈ (Y ′ )−
+0
+
+(5)
+⊂ L1− .

@@ -1,0 +1,15 @@
+samples 1197 range 1000000 2000000
+true singular values / s0: [1.0, 0.190954, 0.026095, 0.003171, 0.001264, 6.3e-05, 0.0, 0.0, 0.0]
+true centered sv / s0: [1.0, 0.157667, 0.016594, 0.006996, 0.000358, 0.0, 0.0, 0.0, 0.0]
+fake(Omega even) singular values / s0: [1.0, 0.154599, 0.019425, 0.001704, 0.000591, 0.000103, 0.0, 0.0, 0.0]
+fake(Omega even) centered sv / s0: [1.0, 0.098159, 0.01011, 0.003294, 0.00056, 0.0, 0.0, 0.0, 0.0]
+true predict c1 from cols [2, 3] held-out rel err: median 0.0085 max 0.0496 ; min pred/true 0.9504
+true predict c1 from cols [2, 3, 4] held-out rel err: median 0.0031 max 0.0206 ; min pred/true 0.9794
+true predict c1 from cols [2, 3, 4, 5] held-out rel err: median 0.0001 max 0.0012 ; min pred/true 0.9989
+true predict c1 from cols [2, 3, 4, 5, 6, 7] held-out rel err: median 0.0000 max 0.0000 ; min pred/true 1.0000
+fake predict c1 from cols [2, 3] held-out rel err: median 0.6039 max 452242474.7544 ; min pred/true 0.1726
+fake predict c1 from cols [2, 3, 4] held-out rel err: median 0.5594 max 503650526.2412 ; min pred/true 0.2328
+fake predict c1 from cols [2, 3, 4, 5] held-out rel err: median 0.0929 max 204381819.3994 ; min pred/true -204381819.3994
+fake predict c1 from cols [2, 3, 4, 5, 6, 7] held-out rel err: median 0.0000 max 0.0006 ; min pred/true 0.0004
+c1/pi range true: 0.09733380387923578 0.36104155738759514  fake: 0.0 0.0021997800219978004
+MacWilliams transform ratio b_j/(pi*e_j), j=1..5: mean [1.0112, 0.7675, 0.405, 0.1298, 0.0193] min [0.9928, 0.6845, 0.2092, 0.0154, 0.0] max [1.0761, 0.7968, 0.4611, 0.1773, 0.0359]

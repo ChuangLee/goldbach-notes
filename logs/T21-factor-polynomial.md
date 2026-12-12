@@ -1,0 +1,8 @@
+**固定 \(u>4\) 时，GRH 下可证 \([0,1]\) 有宽度 \(c_u/\log\log N\) 的无根邻域。固定宽度的圆盘，目前只证到随 \(N\) 增长的 \(u\)。** 四份证明均为草稿，待独立审稿。[总报告](/root/ai-workspace/article/goldbach/notes/25-factor-polynomial.md) · [10 行回执](/root/ai-workspace/article/goldbach/logs/T21-factor-polynomial.md)
+
+1. **引理 A｜草稿。** 已给出显式保形换元和误差 \(C(\delta)d e^{-c(\delta)m}\)。即使多项式在整条实线段上为正，缺少一致复邻域时，最坏仍需 \(d\) 阶数据。[证明](/root/ai-workspace/article/goldbach/proofs/T21-interpolation.md)
+2. **引理 B｜草稿。** 记 \(H=\log\log N\)。当 \(u\ge(6+\epsilon)H/\log H\)，圆盘 \(|y-1|\le3/2\) 无根。把 6 换成 10 后，若 \(3\nmid N,\ z\ge3\)，还可定位唯一靠近 \(-1\) 的实单根。固定圆盘的正幂指数 \(\eta\) 仍未证。[证明](/root/ai-workspace/article/goldbach/proofs/T21-small-z.md)
+3. **试运行｜原式已证伪，校正式重证为草稿。** 题面漏掉 \(\prod_{2<q\le N^\eta,\ q\mid N}(q-1)/(q-2)\)，它沿素数连乘的偶数无界。A+B 重证了校正式，仍须使用完整线性筛。**无压缩力。** [试运行与反例](/root/ai-workspace/article/goldbach/proofs/T21-rough-trial.md)
+4. **整数对照｜草稿及数值。** \(u=2\) 的最近极限根约为 \(-0.552403\)，右侧轨迹有分数次幂尖点。归一化矩首次偏离欧拉模型恰在 \(\lfloor u\rfloor+1\) 阶，该阶的缺损值可反推出 \(u\)。[极限公式与证明](/root/ai-workspace/article/goldbach/proofs/T21-integer-control.md)
+5. **真假轨迹｜数值。** 11 个目标在首个采样点 \(u=8\) 已可区分；到 \(u=4\)，所有假/真 \(\rho\) 比值都在 0.381–0.618。原点重数在 \(u=2\) 首次分开。真样本的 \(\rho(N,N)\) 为 0.62159–1.08569，范围不足以外推。[全部零点](/root/ai-workspace/article/goldbach/experiments/T21-factor-polynomial/zeros.json) · [轨迹图与复算](/root/ai-workspace/article/goldbach/experiments/T21-factor-polynomial/RESULTS.md)
+6. **断点｜草稿。** \(u=4\) 时，平方根分布水平使线性筛下函数降为零。固定圆盘的逐项绝对值估计断得更早：对每个固定 \(u\)，仅 \(d>N\) 的模型尾就足以使该检验在真假两世界同时失败。由此能定位证明失效的输入，真实零点何时逼近仍未确定。[量化断点](/root/ai-workspace/article/goldbach/notes/25-factor-polynomial.md#6断点的量词及假世界检查)

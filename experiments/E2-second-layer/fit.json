@@ -1,0 +1,11 @@
+{
+  "c": 1.059796482895747,
+  "input_sha256": "c29d4b0992e494b314e33c81c7e475a931cc3c083f210be0de4dad87b3ead21c",
+  "quadrature": {
+    "samples": 256,
+    "nodes": 13627,
+    "order": 64,
+    "max_rel": 5.637712519046545e-13,
+    "worst_N": 6
+  }
+}

@@ -1,0 +1,7 @@
+Jacobi 5: direct sum and square-divisor identity both give 11560
+Jacobi 5: conditional hypergeometric p=4.3750684e-05, omitted mass<=1.5e-23, 320*p=0.014000219
+q=3, N=10000000: local Delta/N=-0.416564153, full Delta/N=0.000679385; pointwise complementary-cofactor identity agrees on 9999999 inputs
+n=1..10000000; all 160 paired half-tables and 320 r/Holm entries agree
+independent sieve: primes=664579, sum(lambda)=-842, sum(mu)=1037, squarefree=6079291
+norm counts from quadratic forms: [1985459, 2271653, 1659711]
+389 inputs x 7 primes: direct integer Fermat/Legendre/three delta iterates agree

@@ -1,0 +1,722 @@
+UNTRUSTED EXTERNAL MATERIAL - reference excerpts only
+Topic: binary Goldbach in rings of integers of number fields (esp. real quadratic). Collected 2026-12-11 by a literature-check agent.
+Excerpts are raw (pdftotext / OCR / zbMATH Open API); formulas in OCR'd scans are often garbled. Nothing here is verified mathematics of this project.
+
+====================================================================================================
+SUMMARY OF WHAT WAS FOUND (agent's notes; verification level in brackets)
+
+1. Rademacher I (real quadratic, Abh. Math. Sem. Hamburg 3 (1924) 109-163), II (imaginary quadratic, ibid. 331-378),
+   III (arbitrary number field, Math. Z. 27 (1928) 321-426).  [read JFM reviews 50.0102.01 and 53.0154.03 via zbMATH Open API; originals not read]
+   Conditional on: sup of real parts of zeros of ALL Hecke zeta(s,lambda) (Groessencharakter) functions of the field is < 3/4.
+   Result: asymptotic formula for number of representations of totally positive nu as a sum of m >= 3 totally positive primes
+   (with congruence conditions; with Groessencharakter weights when K totally real). r = 2 only gets an upper bound O(N^{r-1}/log^r N) in the JFM review of part I.
+   Singular series positive iff parity of r and lambda agree ("even" = divisible by all prime ideals of norm 2).
+   Separate sieve result (Rademacher 1923, Sitzungsber. Preuss. Akad.): every totally positive even xi of large norm = Pi_7 + Pi_7 [secondary: zbMATH review of Hinz 1991].
+2. Whiteman, Duke Math. J. 7 (1940) 208-232 [read JFM review 66.0117.04; original not read]:
+   under the same hypothesis theta < 3/4, in a REAL QUADRATIC field, "almost all" even totally positive integers are sums of two totally positive primes,
+   counted in the rectangle 0<mu<=V, 0<mu'<=V': exceptional count P(V,V') = o((VV')^{2 theta - 1/2 + eps})  (exponent garbled in the API text: "2\theta \tfrac 12 + \varepsilon").
+3. Mitsui 1960 I, II [read original, J-STAGE scan]: unconditional.
+   Thm 10.1: asymptotic for s >= 3 primes in the box 0<omega^(q)<lambda^(q) (real places), |omega^(p)|<=|lambda^(p)| (complex), error O(N(lambda)^{s-1} loglog/ log^{s+1}).
+   Thm 11.1: "Almost all totally positive even integers of K are represented as the sums of two totally positive odd prime numbers of K."
+   "Almost all" = in the box A(N) = {mu : conjugates bounded by N} (P(N) >= c N^n even integers), exceptional count Q(N) << N^n/(log N)^c  (eq. 11.40). Not ordered by norm.
+   Binary singular series (S 11): prod_{p | mu}(1 + 1/(N p - 1)) * prod_{p not| mu}(1 - 1/(N p - 1)^2); ">= c > 0 if mu even, = 0 if mu odd". So the only local obstruction is at primes of norm 2.
+   Unit action is used explicitly (II, S 4): "for any totally positive unit eta we have [I_s(eta mu; eta lambda) = I_s(mu; lambda)]" (formula lost in OCR), then lambda is normalised by a unit so all conjugates ~ N(lambda)^{1/n}.
+   No conjecture ("every even totally positive integer of large norm is a sum of two primes") is stated in the parts read (intro of I, S 10-11 of II).
+4. Koerner: Math. Ann. 141 (1960) 343-366 (real quadratic, unconditional ternary, formula with strict class number H and log eps of totally positive fundamental unit) [zbMATH review read];
+   Math. Ann. 143 (1961) 344-378 and 144 (1961) 97-109 (arbitrary fields) [titles only].
+   Tatuzawa, J. Math. Soc. Japan 7 (1955) 409-423 [title only + secondary mention: upper-bound sieve for binary representation].
+5. Sieve side [zbMATH reviews]: A.I. Vinogradov 1964 xi = Pi_2+Pi_3; Hinz 1988 xi = Pi_1 + Pi_r; Hinz, Acta Arith. 58 (1991) 335-361 and Amalfi proc. 1992:
+   K totally real, every totally positive even xi of sufficiently large norm is xi = prime + Pi_2 (Chen analogue), with explicit lower bound for the count in the box 0<omega^(k)<xi^(k).
+6. Gaussian integers: Holben-Jordan 1968 Conjectures D, E, F (numerical check on a small figure only) [read original];
+   Knill 2016 conjectures + experiments [read original]; Giannitsi-Krause-Lacey-Mousavi-Rahimi 2023 (arXiv 2309.14249): exceptional set << N/log^B N for even Gaussian integers in sectors [read original];
+   arXiv 2406.16311 Chen-type theorem for Gaussian integers [read intro].
+7. Hardy-Littlewood type conjecture in number fields: Gross-Smith 2000 (twin-prime type, singular series prod (1 - nu_eta(p)/Np)/(1-1/Np)^2) [secondary: quoted in arXiv 2001.09513].
+   No source found stating a Hardy-Littlewood asymptotic CONJECTURE specifically for binary Goldbach in a number field; the predicted main term is implicit in Mitsui S 11 (his B_0 B(mu) S(mu)).
+8. NOT FOUND: any statement "all totally positive even elements of Z[sqrt2] with norm > 18 are sums of two totally positive primes" or equivalent;
+   any explicit Goldbach conjecture or numerical verification for Z[sqrt2] / real quadratic fields; any power-saving UNCONDITIONAL exceptional-set bound (Montgomery-Vaughan analogue) in number fields;
+   any source identifying the representation numbers with Fourier coefficients of a Hilbert-modular-type object indexed by ideals.
+
+====================================================================================================
+[A] Mitsui I — https://www.jstage.jst.go.jp/article/jmath1948/12/3/12_3_290/_pdf/-char/en  (intro, pdftotext of scan)
+
+  Journal of the Mathematical Society of Japan                     Vol. 12, No. 3, July, 1960
+
+
+      ~On the   Goldbach     problem           in an algebraic        number     field   I.
+
+
+                                By Takayoshi          MITSUI
+
+                                 (Received Aug. 18, 1959)
+
+
+                                       1. Introduction.
+     The famous but yet unsolved problem of Goldbach is to decide whether
+the following conjecture is true: every even positive rational integer except
+2 and 4 will be represented as the sum of two odd prime numbers.
+     Concerning this problem, Vinogradov [7] proved in 1937 that every large
+odd integer is represented as the sum of three prime numbers, and obtained
+also an asymptotic formula for the number of representations.                      Estermann
+[1] proved then, in 1938, using the result of [7], that almost all even rational
+integers are represented as the sum of two prime numbers.
+     The purpose of this paper is to generalize these results to the case of
+algebraic number fields. Our final results will be stated as Theorem 10.1
+and Theorem 11.1 in § 10 and § 11 respectively, but we shall give here an
+outline of our results.
+     Let K be an algebraic number field of degree n. This and the following
+notations will be used throughout this paper.
+     Kcl', Kcz', •••, Kcrl' are the real conjugates of K;              .•. ,         Kcrl+rs+0
+   K(r3+1),... , Kcn>=           are the complex conjugates of K.
+     We denote by a the ideal consisting of all integers of K, by b the differ-
+ente of K and by D = N(b) (norm of b) the absolute value of the discriminant
+...
+    We denote             by x(e) the n-dimensional                        real vector :
+                                                x(5) = (X1(5), X2(5), ... , X~( ))
+        We call an integer                      w of K a prime number, if the principal                              ideal      (w) is
+    a prime ideal.
+            We     call     a number             r     of K totally positive number, if rcl>, 1(2),-. - , 1(T1)are
+    positive. When r1= 0, totally positive number means                                           non-vanishing               number.
+         Now let 81, o2, --- , bn be a basis of b-1 and put
+...
+                                                               = {x(z) ; z          E} .
+
+       Let 2 be a totally                  positive           integer        of K and 9(,1) be the                set     of prime
+    numbers @ such that
+                                                              0<       ()<()                    (q=1,2,       --- ,r1)
+                                                               ~cp>           ,icp~             (p = r1 + 1, ... , r1 + r2) -
+
+    We define a trigonometrical                         sum as follows :
+    (1.1)                                            S(z ; 2) =               e2niS(~z?-
+                                                                   wES'(U)
+    Then     the     integral
+                                           1/2
+                               I,(2)- f -1/2
+                                         ... j S(z; 2)ce-2~tisc~z~dxldx2
+                                                                 ... dx~
+    (1.2)
+                                       =2ra~/D
+                                            J ...SS(z;2)se-2niscaz~dXl(z)
+                                                                 ..-dX,z(z)
+    with rational integer                 s >_ 3 is equal to the number                       of the s-tuples            (w     02, --- ,
+    cvS) of prime numbers                  such that
+
+
+                                                               w;EQ(2)                                 (j=1,2,...,s).
+           Assuming            that     N(2)         is sufficiently           large,      we shall      obtain         in § 10 an
+    asymptotic            formula         for        I,(A), which            is a     generalization         of Vinogradov's
+    theorem.
+
+
+
+
+n
+ 292                                              T. MITSUI
+
+         An integer of K will be called even, if it is divisible by every prime
+
+====================================================================================================
+[B] Mitsui II — https://www.jstage.jst.go.jp/article/jmath1948/12/4/12_4_325/_pdf/-char/en
+-- S4 (unit action):
+
+                                              (Received Aug. 18, 1959)
+
+
+                                      § 4. Treatment of I,Cu ; 2) (I).
+       Let 2 be a totally positive integer with sufficiently large norm N(2) and
+    Q(2) be the set of all prime numbers w such that
+                                                      0<            2'-             (q=1,2,...,r~)
+    (4.1)
+                                                      wcp>
+                                                         I < 12° I                  (p = r1-F1,... , r1+r2).
+            We shall define a trigonometrical                   sum
+    (4.2)                                     S(z ; d) _ con 2(A) e2~czsc~z)
+
+    where z = (z1i z2, , zn) is a point of E.
+        We know by (2.1) that z1i z2, , z,a are written                             in the form
+
+                                                      zj                             (j=1,2,...,n)
+                                                             k=1
+
+
+
+    with     real   numbers     x1, x2,      , xn .   Taking       x1, x2,    x, as variables,            we   consider
+    an integral
+                                                1/2
+    (4.3)                     IS(,u : 2) _     ... S(z ; 2)Se-2'~sc"z)dxldx2... dxn
+                                              -1/2
+    where s is a positive          rational integer, u is a totally                  positive        integer   and    the
+    domain of integration           is given by the conditions
+
+                                                        Ix,l~       1            (j=1,2,...,n). 2
+
+        We see that IS(a ; 2) is equal to the number of the s-tuples                                    (w1, w2,      w,)
+    of prime numbers which satisfy the following conditions :
+
+
+                                                           w5ESl(2)                 (j=1,2,...,5).
+    Therefore,       for any totally         positive       unit   y we have
+
+
+            On the other hand, by suitable                 choice of a totally        positive       unit ~a we have
+                                      c1N(2)1m < 12c~>j ' I < c2N(2)1/n                       (j =1, 2, ... , n).
+
+
+
+
+n
+326                                                  T. MITSUI
+
+Taking        2~° instead of 2, we shall assume that 2 in (4.2) satisfies                        the inequalities
+
+                                       c1N(2)l'n < 12c~)I < c2N(2)lin                     (j =1, 2, ... , n).
+        If we put
+
+-- S10 singular series and Theorem 10.1:
+
+               Now we define the singular                    series :
+
+
+                                                                Li ~(a)
+
+    a   where     a runs      through      all   integral      ideals.     This     series      is convergent          and
+
+                                                              h(a)G(a
+                                                                          , 2) <<          N
+                                                                                           cp(a)
+                                                                                             (a)s s
+                                                    Na <Tn                        Na>Tn
+
+
+                                                             T -n12<<(log N)_1
+        on account of Lemma 7.1.
+            Therefore we have
+
+
+
+
+-
+    360                                             T. MITSUI
+
+                          wsa(s)7BDL2                   N(2)s-1               Ar(d)s-1log log N(2)
+      ~s(~ ~~) -    ((s_1) 1 )(r12r,+r9~crhR)
+                                          :   s ~sC~) (log N(~))                  (og
+                                                                                   1 N~O)
+
+         The following properties of the singular                   series    C~s(A) has    already       been
+    studied. (See Rademacher [4]).
+         C~s(2)is written in the form of an infinite                product    as follows :
+
+                                             cNc~)                 CNc~)
+                                  11
+                                  PIA
+                                                         1(1+)3F)      _1 S
+                                                          -II PA(1+)1)),
+    where first product is taken over all prime divisors of 2 and second product
+    is taken over all other prime ideals.
+         Let £1be the product of all prime ideals .p with N(p) =2. (If no such ideal
+    exists, we put £ = n). We #shall call an integer , z of K even, if ,u 3, and odd,
+    if (,u,£1)=1. Then we see that, if both s and d are even or odd, then
+                                       ~sC/~)? C> O
+    and in other case, C~s(2)= 0.
+         Now collecting all our results, we have
+         THEOREM10.1. Let 2 be a totally positive integer of K and s be a rational
+    integer >_3. We denote by Is(2) the number of the s-tuples (cot,a2, , a) of prime
+    numbers of K which satisfy the following conditions
+
+
+                                0 < a°'<          2(q)      (q=1, 2, ... , r~)
+                                                                                           Cj=1,2,•..,s          .
+                                I a/2        I              (p = r1+1, ... , r1-{-r,,)
+           Then we have
+          ~              wsc(s)r8DIi2             N(2)s-1                     N(2)s-~log log N(2)
+           s('1)   ((s_1) / )rr(2r1+,,hR)s ~sC~)(log N(2))S +~                   (log N(2))s+1
+
+    where D is the absolute value of the diseriminant of K, w is the number of the
+    roots of unity in K, h is the class number and R is the regulator of K, 6(s) is
+    a 2(s-1)-fold integral:
+
+
+
+B   with the domain of integration
+                                        0<u,<l,            0<_SP,<27c             (j=1,2,.",s-1),
+                      B:
+                                                     +v us-1 ei''s-1_1 I <_ 1.
+    C~s(2) is the singular    series which is written in the form of an infinite product :
+
+                                    l~-       N (_1)s1 s1
+                                                        -         1+-( CN-1)s+~
+                                                                         c~)-1 )s
+                                 PEA
+                On the Goldbachproblem in an algebraic numberfield II.                         361
+
+If both s and     are even or odd, then
+
+and otherwise    s(A)= 0.
+
+
+                    11. Generalization of Estermann's                  theorem.
+    In this paragraph, we assume that N is a sufficiently large rational integer
+and we take positive constants a, a1 and a2 as in (4.5), (4.6) and (4.7). We put
+
+                             (log N)
+and consider the division of E into B2 and Br (r c F) which are defined by (4.9).
+    LEMMA11.1. Let z = (z1,z2, , zn) be a point of Br with r--~a. Then we have
+
+           Stz ;1~T)_ -w~lD     (a)~a)      e2nis(Py)          Nn (11
+
+-- S11 binary singular series, exceptional set, Theorem 11.1:
+
+          product
+                  series
+                    and
+                    :
+                      wecan
+                         write
+                           C~(u)
+                             inthe
+                                 form
+                                   ofanin-
+                                          (1+-Nf)
+                                              (~) II(i_ (N(p)1)
+In the first product,        p runs through             all prime divisors             of ,u and in the second
+product, p runs through other prime ideals.                           We shall define even or odd in-
+teger of K as in § 10. Then we see that
+                                 ~()     > c> 0            (if    u is even),
+                                 CCa) = 0                  (if    ,u is odd).
+         Now we see that
+(11.36)                          J(N) =           {A(,u)-BoB(,u)~(,u)}2                .
+                                           pE4 (2N)
+From the definition         of BCu) follows
+
+                                        B()   ?     2 1      2                 1
+                                                   n (log N)
+                                                                   /1= Vi+v9
+                                                                  viEdo (N)
+
+and, since the number             of the        units    E such     that           I   I <_N (j =1, 2, ... n) is
+0((log Ny ), we have
+                  On the Goldbach problem in an algebraic number field II.            71
+
+
+                         B(l~) > --1       -2 (     L       1-C(lOg N)r).
+                                                  i EA(N)
+
+
+        Now we put     = (2a-4)/(2n-F1)     and take an integer u such that
+                                     N
+                                 (logN)e</i          <N             (q=1,2,...,x1),
+    (11.37)
+                                  lOT
+                              (log N) ~
+    Then we see that for such u
+                                     N(,~)              _(logcNn (11
+      .38)              B(,u) ? c (log  N)2                   N)2+ n~
+    Let Q1 be the number of even integers u which satisfy the condition (11.3')
+    and for which A(,u) =0. Then we have from (11.36) and (11.38)
+
+                              J(N) > (loCQ1N2n
+                                             4+2nc
+                                        b N)
+        On the other hand, Lemma 11.6 shows that
+                                          1V3n
+                               J(N) « (log N)2
+    Therefore, we have
+n   (11.39)                            Q1 «(logN)s
+
+        Now let Q(N) be the number of even integers ,u such that
+                                   u    A(N),        A(p.) = 0 ,
+    then we have from (11.36) and (11.39)
+
+    (11.40)                 Q(N)       (Iog N}~              (log N}~
+        Thus we can prove
+        THEOREM11.1. Almost all totally positive even integers of K are represented
+    as the sums of two totally positive odd prime numbers of K.
+        PROOF. Let P(N) be the number of even integers a such that p c- A(N).
+    Then we have
+                                       P(N) >_cNn .
+    Hence (11.40) shows that almost all even integers in A(N) are represented as
+    the sums of two totally positive prime numbers.
+        Now assume that ,u = tt 1+w2i where p. is an even integer in A(N) and a
+    and a 2 are prime numbers in 2(N) at least one of which is not odd. Suppose
+    wl is not odd, then (au) = p is a prime ideal with N(p) = 2. Since ,u is even,
+    p E p, which implies (w~)= p. Therefore we see that the number of even in-
+372                                T.   MITSUI
+
+
+
+tegers ,a A(N) which are represented  as the sums of two prime numbers in
+2(N), but not of two odd prime numbers, does not exceed the numbers of the
+pairs (co, a2) of prime numbers such that cot, @2E 2(N) and    N(@1)= N(@2)=2.
+Applying Lemma 3.4, we see that the latter is O((log N)2r).
+     Hence we obtain the proof.
+
+====================================================================================================
+[C] zbMATH Open API (https://api.zbmath.org/v1/document/_search?search_string=...) reviews
+
+--- Rademacher, Hans | Zur additiven Primzahltheorie algebraischer Zahlkörper. III: Über die Darstellung totalpositiver Zahlen als Summen von totalpositiven Primzahlen in einem beliebigen Zahlkörper. | Math. Z. 27, 321-426 (1928). | 1928 | Zbl/JFM 53.0154.03 | id 2581337
+   [review by Kloosterman, H. D., Dr. (Leiden)] Verf. betrachtet eine sehr weitgehende Verallgemeinerung des Goldbachschen Problems, und zwar wird in einem beliebigen algebraischen Zahlkörper \(K\) vom Grade \(n\) eine asymptotische Formel gesucht für den folgenden Ausdruck: 
+\[
+ \begin{matrix} A_m(\nu)= \sum \varLambda_1 (\tilde{\omega}_1) \dots \varLambda_m (\tilde{\omega}_m) & \\ & \exp \left\{-\sum_{p=1}^n \dfrac {|\tilde{\omega}_1^{(p)}| + |\tilde{\omega}_2^{(p)}| + \cdots + |\tilde{\omega}_m^{(p)}|}{|\nu^{(p)}|}\right\}. \end{matrix} \tag{1} 
+\]
+ Hier ist \(\nu\) eine total-positive Körperzahl, und \(\varLambda_1, \dots, \varLambda_m\) sind Heckesche Größencharaktere. Die Summe muß erstreckt werden über sämtliche Darstellungen 
+\[
+ \gamma = \tilde{\omega}_1 + \tilde{\omega}_2 + \cdots + \tilde{\omega}_m 
+\]
+ der Zahl \(\nu\) als Summe von \(m\) total-positiven Primzahlen \(\tilde{\omega}_j\) (Primzahlen sind solche Zahlen, deren Hauptideal ein Primideal ist), welche überdies noch gewissen Kongruenzbedingungen 
+\[
+ \tilde{\omega}_j \equiv \alpha_j\pmod {\mathfrak A} \qquad (j = 1, 2,... m) \tag{2} 
+\]
+ genügen müssen. Ist der Körper \(K\) total-reell, so reduziert sich der Exponentialfaktor in (1) auf die Konstante \(e^{-n}\). Sind überdies noch sämtliche \(\varLambda (\tilde{\omega})\) identisch gleich 1, so ist \(e^n A_m (\nu)\) einfach die Anzahl der Darstellungen der Zahl \(\nu\) als Summe von \(m\) totalpositiven Primzahlen mit den Nebenbedingungen (2). Der Exponentialfaktor in (1) ist notwendig, weil sonst die Größe \(A_m (\nu)\) (in nicht total-reellen Zahlkörpern) unendlich groß sein könnte.
+
+In zwei früheren Arbeiten (Teile I und II) [Abh. Hamb. 3, 109--163 (1924), 3, 331--378 (1924; JFM 50.0102.01)] hat Verf. die Spezialfälle des reellquadratischen und imaginärquadratischen Zahlkörpers behandelt; doch standen damals der Übertragung auf beliebige algebraische Zahlkörper noch Schwierigkeiten im Wege, welche er jetzt überwunden hat, und dadurch haben die Untersuchungen des Verf. über die additive Primzahltheorie algebraischer Zahlkörper jetzt einen gewissen Abschluß gefunden.
+
+Zur Übertragung der Hardy-Littlewoodschen Methode (in der vereinfachten Landauschen Darstellung) auf das vorliegende Problem mußte sich der Verf. eine Reihe von Hilfsmitteln schaffen, welche er in Form von Hilfssätzen dem Beweise seiner Hauptresultate vorangeschickt hat. Der wesentlichste Hilfssatz ist wohl der Hilfssatz 14, der eine Verallgemeinerung auf beliebige algebraische Zahlkörper einer Transformationsformel, welche zuerst Hecke für den reell-quadratischen Zahlkörper bewiesen hat, darstellt. Mit Hilfe dieser Formel gelingt es, für die Fundamentalfunktion eine Integraldarstellung zu finden, bei der im Integranden Dirichletsche Reihen auftreten; dadurch werden die Heckeschen \(\zeta (s, \lambda)\)-Funktionen, welche in der ganzen Arbeit die Hauptrolle spielen, in die Betrachtungen eingeführt. Im rationalen Falle ist die analoge Integraldarstellung der Fundamentalfunktion nichts anderes als eine einfache Anwendung des Mellinschen Integrals.
+
+Genau so wie im rationalen Falle können auch hier natürlich keine Resultate erhalten werden, ohne daß man über die Nullstellen der auftretenden \(\zeta\)-Funktionen eine unbewiesene Annahme macht und zwar wird vorausgesetzt:
+
+Die obere Grenze der Realteile aller Nullstellen aller \(\zeta (s, \lambda)\)-Funktionen des Körpers ist kleiner als \(\dfrac 34\).
+
+Auf Grund dieser Annahme gelingt es dann, im Falle \(m \geqq 3\) für \(A_m (\nu)\) eine asymptotische Formel (bei wachsendem \(N (\nu)\)) abzuleiten in den beiden folgenden wichtigen Spezialfällen:
+
+I. Der zugrunde gelegte Zahlkörper sei totalreell und die \(\varLambda\) seien ganz beliebige Größencharaktere mod \(\mathfrak A\).
+
+II. Bei beliebigem Zahlkörper seien die \(\varLambda\) identisch gleich 1.
+
+Bei beliebigen Zahlkörpern und beliebigen \(\varLambda\) gelingt es dem Verfasser nicht, das Nichtverschwinden einer gewissen Größe \(T_m\) nachzuweisen. Dadurch kommt man in diesem allgemeinsten Falle nicht zu Resultaten.
+
+--- Rademacher, Hans | Zur additiven Primzahltheorie algebraischer Zahlkörper. I: Über die Darstellung totalpositiver Zahlen als Summe von totalpositivon Primzahlen im reell-quadratischen Zahlkörper. II: Über die Darstellung von Körperzahlen als Summe von Primzahlen im imaginär-quadratischen Zahlkörper. | Hamb. Math. Abh. 3, 109-163 (1924); 3, 331-378 (1924). | 1924 | Zbl/JFM 50.0102.01 | id 2595406
+   [review by Müntz, Prof. (Leningrad)] Die fundamentalen Untersuchungen von Hardy-Littlewood über die Darstellung der (natürlichen) Zahlen als Summen von (natürlichen) Primzahlen [\textit{G. H. Hrdy} and \textit{J. E. Littlewood}, Acta Math. 44, 1--70 (1922; JFM 48.0143.04)] haben rasch befruchtend auch auf die algebraische Zahlentheorie gewirkt. Insbesondere unternimmt es hier Verf. mit durchschlagendem Erfolge, das überraschenste Ergebnis der rationalen Theorie auf die quadratischen Zahlkörper zu übertragen. Die Trennung für reelle und imaginäre Körper ergibt sich hier als notwendig; nur im ersten Falle läßt sich von der eigentlichen Anzahl der fraglichen Darstellungen sprechen, während im zweiten jene Anzahl auch unendlich werden kann; die letztere Schwierigkeit wird in der Weise behoben, daß\ jeder Darstellung ein passendes ``Gewicht'' beigelegt wird, wodurch erst geschlossene Resultate erzielen lassen. Es gelten die folgenden Sätze:
+
+I. Gilt für die obere Grenze \(\theta\) der Realteile der Nullstellen aller Heckeschen Funktionen \(\zeta(s,\lambda)\) des reell-quadratischen Zahlkörpers mit der Diskriminante \(d\) (>0) die Ungleichung \(\theta<\frac 34\), so gilt für die Anzahl \(A_r(\lambda)\) der Darstellungen der totalpositiven Körperzahl \(\lambda\) als Summe von \(r\) totalpositiven Primzahlen des Körpers bei \(r \geqq 3\) die Abschätzung 
+\[
+ (\text{Ia})\quad A_r(\lambda)=0 \left\{ \frac{N(\lambda)^{r-1}}{ \log N(\lambda)^{r+1}} \right\}, 
+\]
+ wenn \(r\) und \(\lambda\) nicht von gleicher Parität sind, und in allen Fällen bei \(r \geqq 2\) 
+\[
+ (\text{Ib}) \quad A_r(\lambda)=O \left\{ \frac{N(\lambda)^{r1}}{\log N(\lambda)^r} \right\}. 
+\]
+ \(N(\lambda)\) bedeutet hierbei die Norm von \(\lambda\); es sei noch bemerkt, daß\ der Originaltext auf der rechten Seite von (Ia) den offenbaren lapsus calami \(o\{N(\lambda)^{r-1} \log N(\lambda)^r\}\) aufweist, was ja auch Null bedeuten könnte und im obigen nach (481) und Hilfssatz 14, Bd. beseitigt ist.
+
+II. Gilt das gleiche wie in 1. für alle Heckeschen \(\zeta(s,\lambda)\) des imaginärquadratischen Körpers mit der Diskriminante \(d(<0)\), so hat man für 
+\[
+ A_r(\mu)=\sum_{\widetilde{\omega}_1+\cdots+\widetilde{\omega}_r=\mu} \prod_1^r \log | N(\tilde{\omega}_\nu)| e^{-2 \left| \frac{\widetilde{\omega}_\nu}{\mu} \right| }, 
+\]
+ (\(\widetilde{\omega}\) Primzahl, d. h. Körperzahl, deren Hauptideal Primideal ist), wenn \(r(\geqq 3)\) und \(\mu\) von ungleicher Parität sind, 
+\[
+ (\text{II a})\quad A_r(\mu)=O\{| N(\mu)^{r-2} \log | N(\mu)|\}; 
+\]
+ sind \(r(\geqq 3)\) und \(\mu\) von gleicher Parität, so hat man 
+\[
+ (\text{II b})\quad A_r(\mu)=O\{| N(\mu)| ^{r-1}\}. 
+\]
+ Es sei jedoch hervorgehoben, daß\ (I b) und (II b) nur rohere Abschätzungen genauer, allerdings etwas komplizierter Äquivalenzen sind, die hier nicht angeschrieben werden sollen, die aber auch Aufschluß\ über die unteren Abschätzungen von \(A_r\) geben. Danach kann in beiden Fällen das \(O\) des Wortlauts auch durch \(\Omega\) ersetzt werden, und die angegebene Größenordnung gilt demnach genau.
+
+Freilich: it is a long way. Nahezu das ganze Register der modernen analytischen Zahlentheorie muß\ herangezogen werden, bis die durchsichtigen Endresultate herauskommen, und auch genaue Kenner der Materie werden dabei kaum ein nil admirari aufbringen.
+
+Es möge hier nur noch erwähnt werden, daß\ die Gesamtbehandlung, trotz ihres Umfangs, bereits gewissermaßen einen kürzesten Ausdruck der Beweisführung darstellt; wegen der Einzelheiten muß\ daher auf das Original selbst verwiesen werden. Naturgemäß\ wird in (I.), nach der entsprechenden Landauschen Vereinfachung der Hardy-Littlewoodschen Methode für den rationalen Fall, von 
+\[
+ f(t,t')=\sum_{\widetilde{\omega}>0} e^{\widetilde{\omega}t- \widetilde{\omega}'t'} 
+\]
+ ausgegangen, wo \(\widetilde{\omega}'\) die Konjugierte zu \(\widetilde{\omega}\) ist; die letztere Reihe konvergiert absolut für \(\mathfrak R(t)>0,\mathfrak R(t')>0\); dies folgt aus der Tatsache, daß\ die Anzahl ganzer Körperzahlen \(\mu\) mit \(n \leqq | \mu| +| \mu'| \leqq n+1\) gleich \(O(n+1)\) ist, wie aus der Darstellung durch eine Basis sofort zu sehen; nun wird 
+\[
+ f^r(t,t')=\sum_{\nu >0} A_r(\nu)e^{-\nu t -\nu' t'} 
+\]
+ gebildet, und daraus umgekehrt \(A_r(\nu)\) durch ein Doppelintegral mit Hilfe von \(f^r\) dargestellt, worauf nach Einführung der idealen Zahlen des Körpers und der damit verbundenen Heckeschen \(\zeta(s,\lambda)\)-Funktionen die Transformationstheorie der letzten die wichtigste Handhabe zu den weiteren Schlüssen liefert.
+
+Im Falle II. erweist sich eine nähere Anlehnung an die ursprüngliche rationale Theorie, in der Hardy-Littlewood zuerst mit den Gewichten log \(p\) operieren, insofern geboten, als hier ohnehin Gewichte notwendig werden; demgemäß\ definiert Verf. hier: 
+\[
+ f(w,t,t')=\sum_{\widetilde{\omega}} \log| N(\widetilde{\omega})| e^{- 2w| \widetilde{\omega}| +2\pi(\widetilde{\omega}t+\widetilde{\omega}'t')}, 
+\]
+ \(w>w_0\) = Anzahl der Einheitswurzeln; 
+\[
+ f^r(w,t,t')=\sum_\mu A_r(\mu,w) e^{2\pi i(\mu t+\mu' t')}; 
+\]
+ man kann alsdann zu \(w \to + 0\) übergehen, und das Integral für \(A_r(\mu,w)\) bei nunmehr \textit{festem} \(\mu\) zu einem passenden Wert \(w=w(\mu)\) spezialisieren, und zwar wird \(w=| N(\mu)| ^{-\frac 12}\) gewählt. Wieder liefern nach Einführung der Idealzahlen des Körpers die zugehörenden Heckeschen \(\zeta(s,\lambda)\)-Funktionen den Schlüssel zur weiteren Durchführung. Wichtige Dienste leistet ferner, in I. wie in II., die von Siegel [Math. Ann. 87, 1--35 (1922; JFM 48.0179.02); Math. Ann. 88, 184--210 (1923; JFM 49.0128.01)] durchgeführte Verallgemeinerung der linearen Fareyzerschneidung für zwei Dimensionen unter Zugrundelegung eines quadratischen Zahlkörpers.
+
+Daß\ auch die Mellinsche Umkehrtheorie vielfach verwendet wird, ist ebenso verständlich, wie es weniger verständlich erscheint, daß\ jene Bezeichnung immer nach dem zwar sehr verdienten finnischen Mathematiker erfolgt, obzwar z. B. bereits Riemann in der doch klassischen Arbeit ``Über die Anzahl der Primzahlen usf.'', Werke 1876, S. 140 die fragliche Umkehrformel angibt, und dieselbe bereits dort keineswegs als ganz neu auftritt (wegen Murphy, Fourier, Abel, Laplace).
+
+--- Whiteman, A. L. | Additive prime number theory in real quadratic fields. | Duke Math. J. 7, 208-232 (1940). | 1940 | Zbl/JFM 66.0117.04 | id 2505720
+   [review by Bergström, H., Dr. (Uppsala)] Verf. gibt einen Beitrag zur Lösung des allgemeinen Goldbachschen Problems, d. h. des Problems der Darstellung von Zahlen eines algebraischen Körpers als Summe von Primzahlen dieses Körpers. Früher hat bekanntlich Rademacher gezeigt, daß ``fast alle'' genügend ``großen'' ``ungeraden'' (d. h. Zahlen, die durch kein Primideal der Norm 2 teilbar sind) ganzen Zahlen eines beliebigen Körpers sich als Summe von drei Primzahlen dieses Körpers darstellen lassen, wenn die folgende Hypothese über die Nullstellen aller Heckeschen \(\zeta (s, \lambda)\)-Funktionen gemacht wird: Wenn \(\theta\) die obere Grenze der Realteile aller Nullstellen aller \(\zeta (s, \lambda)\) des Körpers ist, so sei \(\theta < \frac 34\). (Siehe \textit{W. E. Rademacher}, Abh. math. Sem. Hamburg. Univ. 3 (1924); 109-163, 331-378; Math. Z. 27 (1927), 321-426; F. d. M. 50, 102 (JFM 50.0102.*); 53, 154). Verf. vervollständigt nun die Untersuchungen von Rademacher und zeigt unter Annahme derselben Hypothese, daß ``fast alle'' ``geraden'' (d. h. Zahlen, die durch Primideale der Norm 2 teilbar sind) totalpositiven ganzen Zahlen eines reellen quadratischen Körpers sich als Summe von zwei totalpositiven Primzahlen des Körpers darstellen lassen, oder genau: Wenn \(P (V, V^\prime)\) die Anzahl derjenigen totalpositiven geraden ganzen Zahlen \(\mu\) im Rechteck \(0 < \mu \leqq V\), \(0 < \mu^\prime \leqq V^\prime\) ist, die als Summe von zwei totalpositiven Primzahlen nicht dargestellt werden können, so ist 
+\[
+ \lim_{_{\substack{ V \to \infty \\ V^\prime \to \infty }}} \frac {P (V, V^\prime)}{(VV^\prime )^{2\theta \tfrac 12 + \varepsilon}} = 0. 
+\]
+
+
+Verf. benutzt teilweise dasselbe Verfahren wie Rademacher in den genannten Arbeiten, d. h. die Übertragung der Hardy-Littlewoodschen Methode vom speziellen zum allgemeinen Goldbachschen Problem, macht aber auch von anderen Hilfsmitteln Gebrauch, was in diesem Falle zum Erfolg führt.
+#### QUERY: Mitsui Tatuzawa problème théorie additive
+
+--- Körner, Otto | Übertragung des Goldbach-Vinogradovschen Satzes auf reell-quadratische Zahlkörper | Math. Ann. 141, 343-366 (1960). | 1960 | Zbl/JFM 0099.03602 | id 3161286
+   [review by M. Cugiani] Let \(K\) be a real quadratic field and \(D\) its discriminant. Denote by \(H\) the class number of \(K\) in strict sense [two ideals \(A,B\) can be considered equivalent if \(A/B=(\kappa)\), where \(\kappa\) is totally positive and by \(\varepsilon\) \((>1)\) the generator of the group of totally positive units of \(K\). Let \(\lambda\) be a totally positive integer of \(K\), and denote by \(A_r(\lambda)\) the number of representations of \(\lambda\) as sum of \(r\) totally positive primes of \(K\). The author proves the following formula: 
+\[
+A_r(\lambda)=\left(\sqrt D/[(r-1)!]^2 (H\log \varepsilon)^r\right)\left((N\lambda)^{r-1}/(\log N\lambda)^r\right) \mathfrak S_r(\lambda)+O\left((N\lambda)^{r-1}/(\log N\lambda)^{r+1}\right).
+\]
+ [\(N\alpha\) denotes the norm of \(\alpha\in K\).] Let \(\mathfrak L\) be the product of all prime ideals \(\mathfrak p\in K\) such that \(N\mathfrak p=2\); in the case that such ideals do not exist in \(K\) assume \(\mathfrak L=1\). An integer \(\alpha\in K\) is called an ``even number'' if \(\mathfrak L\mid \alpha\), an ``odd number'' if \((\mathfrak L,\alpha)=1\). It is a result of \textit{H. Rademacher} [Math. Z. 27, 321--426 (1927; JFM 53.0154.03)] that the ``singular series'' \(\mathfrak S_r(\lambda)\) is positive if \(r\) and \(\lambda\) are odd and \(r\geq 3\). In the particular case \(r=3\), \(\lambda\) odd, we can deduce the analog of the Goldbach-Vinogradov theorem: for every real quadratic field there exists a constant \(A_0>0\) such that every totally positive odd integer \(\lambda\in K\), with \(N\lambda>A_0\), can be represented as sum of three positive prime integers of \(K\). In the proof the Vinogradov method of trigonometric sums and a Siegel method, analogous to the Farey dissection, are used.
+#### QUERY: Hinz Goldbach algebraic number fields
+
+--- Körner, Otto | Extended Goldbach-Vinogradov theorem in arbitrary algebraic number fields | Math. Ann. 143, 344-378 (1961). | 1961 | Zbl/JFM 0103.02901 | id 3167872
+#### QUERY: Tatuzawa additive prime number theory algebraic number field
+
+--- Körner, Otto | To the additive prime number theory of algebraic number fields | Math. Ann. 144, 97-109 (1961). | 1961 | Zbl/JFM 0103.02902 | id 3167873
+#### QUERY: Hinz Chen's theorem totally real
+
+--- Tatuzawa, Tikao | Additive prime number theory in an algebraic number field | J. Math. Soc. Japan 7, 409-423 (1955). | 1955 | Zbl/JFM 0067.27403 | id 3114468
+
+--- Hinz, Jürgen G. | Chen's theorem in totally real algebraic number fields | Acta Arith. 58, No. 4, 335-361 (1991). | 1991 | Zbl/JFM 0744.11046 | id 14112
+   [review by Kan Jiahai (Nanjing)] 250 years ago (in 1742) Christian Goldbach conjectured that every even integer grater than 4 can be expressed as the sum of two odd primes. In 1948 A. Rényi proved that there exists a fixed positive integer \(r\) such that \(N=P_ 1+P_ r\) for all sufficiently large even \(N\), where \(P_ r\) denotes an almost prime with at most \(r\) prime factors counted with multiplicity. The best approximation up to date is due to \textit{J. Chen} [Sci. Sin. 16, 157-176 (1973; Zbl 0319.10056)] and enables us to take \(r=2\) in Rényi's result.
+
+
+For the Goldbach problem in algebraic number fields, H. Rademacher first obtained that every totally positive even algebraic integer \(\xi\) with sufficiently large norm can be represented in the form \(\xi=\Pi_ 7+\Pi_ 7\), where \(\Pi_ r\) denotes a totally positive algebraic integer with at most \(r\) prime ideal divisors counted with multiplicity. His result has been improved to \(\xi=\Pi_ 2+\Pi_ 3\) by \textit{A. I. Vinogradov} [Mat. Sb., Nov. Ser. 64(106), 52-78 (1964; Zbl 0281.12003)] and to \(\xi=\Pi_ 1+\Pi_ r\) with a fixed \(r\) by the author [Acta Arith. 51, No.\ 2, 173-193 (1988; Zbl 0605.10023)].
+
+
+In the special case of a totally real algebraic number field \(K\) of degree \(n\) over the rationals, the author proves in this paper that \(\xi=\Pi_ 1+\Pi_ 2\) --- a wonderful result!
+
+
+--- Hinz, Jürgen G. | On the binary Goldbach problem in algebraic number fields | Bombieri, E. (ed.) et al., Proceedings of the Amalfi conference on analytic number theory, held at Maiori, Amalfi, Italy, from 25 to 29 September, 1989. Salerno: Universitá di Salerno, 211-216 (1992). | 1992 | Zbl/JFM 0798.11041 | id 421689
+   [review by J.Hinz (Marburg)] Let \(K\) be a fixed totally real algebraic number field of degree \(n\) over the rationals. For a given totally positive even algebraic integer \(\xi\) with sufficiently large norm we derive an explicit lower bound for the number of algebraic primes \(\omega\) in \(K\) satisfying \(0<\omega^{(k)} < \xi^{(k)}\), \(k=1,\dots,n\), for which \(\xi - \omega\) has at most two prime ideal divisors. The proof is based on a version of Selberg's weighted sieve procedure for use in algebraic number fields. One of the main difficulties is to generalize to \(K\) in an appropriate way the important Bombieri theorem on the average distribution of primes in arithmetic progressions [see Acta Arith. 51, 173-193 (1988; Zbl 0649.10039)]. The principle underlying the treatment of Bombieri's theorem is that of the large sieve. Here, the basic inequality of the large sieve method in \(K\) is required in a new multidimensional form which permits us to give a proof of the stated result on the binary Goldbach problem in \(K\) by essentially elementary means.
+
+For the entire collection see [Zbl 0772.00021].
+
+--- Noda, Takumi | On the Goldbach problem in algebraic number fields and the positivity of the singular integral | Kodai Math. J. 20, No. 1, 8-21 (1997). | 1997 | Zbl/JFM 0879.11055 | id 1057146
+   [review by J.Hinz (Marburg)] The main purpose of this paper is to show the positivity of a generalized Dirichlet integral (a so-called singular integral) which arises in asymptotic formulae in connection with Waring's problem and the Goldbach-Vinogradov problem in the setting of an algebraic number field. Following the generalized Vinogradov-Vaughan method introduced by \textit{T. Mitsui} in [J. Math. Soc. Japan 12, 290-324, 325-372 (1960; Zbl 0152.03303)] the author gives an application to the Goldbach-Vinogradov theorem in number fields. He obtains in particular that the leading term in this formula has a positive coefficient.
+
+====================================================================================================
+[D] Giannitsi, Krause, Lacey, Mousavi, Rahimi, arXiv:2309.14249 — https://arxiv.org/pdf/2309.14249
+
+   As in the case of Z, the Goldbach conjecture over Zris requires a notion of evenness:
+a Gaussian integer x “ a ` ib is even if and only if Npxq “ a2 ` b2 is even. Evenness is
+equivalent to either condition below.
+    (1) The integer a ` b is even.
+    (2) The Gaussian integer 1 ` i divides x.
+An integer which is not even is odd.
+   The main result concerns Goldbach type results. We show that there are very few
+even integers which are not a sum of two primes. And, we do so even with significant
+restrictions on the arguments of the integers involved. Similarly, all sufficiently large odd
+integers are a sum of three primes. The only prior results in this direction we could find in
+the literature correspond to the entire complex plane. Below, we allow arbitrary sectors.
+
+Theorem 1.1. Fix an integer B ą 10 and interval ω Ă T. There exists an Nω,B ą 0,
+such that for all integers N ą Nω,B , the following holds.
+    (1) Every odd integer n with Npnq ą Nω,B and distpargpnq, Tzωq ą plog Npnqq´B , is
+        a sum of three Gaussian primes n “ p1 ` p2 ` p3 , with argppj q P ω for j “ 1, 2, 3.
+                                 N
+    (2) We have |E2 pω, Nq| ! logpN qB
+                                       , where E2 pω, Nq is the set of even Gaussian integers
+        with Npnq ă N and argpnq P ω, which cannot be represented as sum of two
+        Gaussian primes n “ p1 ` p2 , with argppj q P ω for j “ 1, 2.
+
+   In the ternary case, note that we require that the odd integer be sufficiently far from
+...
+   Our motivations come from number theory and analysis. In this setting, the binary
+(and higher order) Goldbach conjectures has been addressed in the number field setting.
+Mitsui [16, §11,12] addresses the binary and higher order cases of Goldbach’s Conjecture
+in an arbitrary number field. Mitsui finds that all sufficiently large totally positive odd
+4                    GIANNITSI, KRAUSE, LACEY, MOUSAVI, AND RAHIMI
+
+integers are the sum of odd totally positive primes. He does not address the sector case.
+Much earlier work of Rademacher [18, 19]. Rademacher [18] studied representations of
+totally positive integers in a class of quadratic extensions of Z. These papers assume the
+Generalized Riemann Hypothesis.
+   Holben and Jordan [7] raised conjectures in the spirit of our Theorem. Their Conjecture
+F states
+
+Conjecture 1.4. Each even Gaussian integer n with Npnq ą 10 is the sum of two primes
+n “ p1 ` p2 , with argpnq ´ argppj q ď π{6, for j “ 1, 2.
+
+   As far as we know, there is no prior result in this direction, for neither the binary nor
+the ternary version of the Goldbach conjecture. But, we also note that our Theorem
+1.1 provides a density version of a much stronger result. For all δ ą 0, most even
+Gaussian integers n with Npnq ą Nδ , are the sum of two primes n “ p1 ` p2 , with
+|argpnq ´ argppj q| ď δ, for j “ 1, 2. Indeed, partition the unit circle into intervals of
+length δ, and apply our Theorem to each interval. The ternary form of their conjecture
+holds for large odd integers n, seen by covering the unit circle by overlapping intervals of
+diameter π{6.
+
+(Agent note: their summary of Mitsui/Rademacher is loose; compare with [B],[C].)
+
+====================================================================================================
+[E] Knill, arXiv:1606.05958 — https://arxiv.org/pdf/1606.05958
+
+    Conjecture: Every even Gaussian integer a + ib with a >
+    1, b > 1 in Q is the sum of two Gaussian primes in Q.
+                                                  2
+OLIVER KNILL
+
+This can again be reformulated using Taylor or Fourier series. In the
+Taylor case, the conjecture is equivalent with
+                                     X xa y b
+                        f (x, y) =
+                                   p=a+ib∈Q
+                                            a! b!
+
+having the property that g = f 2 has all even derivatives g (k,l) posi-
+tive if k + l is even and k > 1, l > 1. The Fourier case appear with
+x = exp(iα), y = exp(iβ). Such algebraic reformulations make the
+statement natural. The conjecture looks toughest at the boundary of
+Q, where less possibilities for summation appear. The extremest case
+is z = 2n + 2i, where z = (a + i) + (b + i) forces 2n = a + b with
+a2 + 1, b2 + 1 both being prime. We see:
+    Remark: Gaussian Goldbach implies the Landau conjecture
+    on the infinitude of primes of the form n2 + 1.
+Since Landau appears currently out of reach, proving the Gaussian
+Goldbach will not be easy. There is still the possibility although of
+a counter example. It looks unlikely, given the amazing statistical
+regularity predicted by Hardy and Littlewood. But a surprise is always
+possible. Here is the ternary version which like in the real case does
+not require an evenness condition:
+    Conjecture: Every Gaussian integer a + ib in Q satisfying
+    a > 2, b > 2 is the sum of three Gaussian primes in Q.
+Lets compare with what has been asked before:
+Holben and Jordan [22] formulate as ‘conjecture D” the statement that
+every even Gaussian integer is the sum of two Gaussian primes, and
+then “conjecture E”: if n is a Gaussian integer with N (n) > 2, then it
+can be written as a sum n = p + q of two primes for which the angles
+between n and p as well as n and q are both ≤ π/4. Their conjecture
+F claims that for N (n) > 10, one can write n as a sum of two primes
+p, q for which the angles between n and p and n and q are both ≤ π/6.
+Mitsui [35] formulates a conjecture for number fields which of course
+include Gaussian and Eisenstein cases. In the Gaussian case, it states
+that every even Gaussian integer is the sum of two Gaussian primes.
+This is conjecture D in [22]. Even when using the full set of primes, the
+evenness condition is necessary. The smallest Gaussian integer which
+is not the sum of two Gaussian primes is 4 + 13i. The smallest real one
+is 29. The Holben-Jordan conjecture implies the Mitsui statement. In
+the Eisenstein case, we see that every Eisenstein integer is the sum of
+
+(Agent note: Knill says 'Mitsui formulates a conjecture'; in the parts of Mitsui read, only theorems are stated.)
+
+====================================================================================================
+[F] Holben & Jordan, Fibonacci Quart. 6 (1968) — https://www.mathstat.dal.ca/FQ/Scanned/6-5/holben-a.pdf
+
+
+        There are several possibilities for generalizing Goldbach f s conjecture.
+One possibility would be
+        Conjecture D: If a is an even Gaussian Integer, then there are Gaussian
+Primes p± and p 2 such that a = p1 + p 2 .
+        This seems to us to be a poor generalization of Goldbach ? s conjecture.
+It is more the generalization of the statement, "Every even integer is either
+the sum or difference of two positive primes. "
+        Since positive is meaningless in the Gaussian Integers, we would like to
+somehow purge the possibility of allowing differences to creep in.          These two
+possibilities occur: 1) Insist the I pi and p 2 lie in that same half plane, or 2)
+insist that \pA and p 2      be < m.     We however prefer this one.
+        Conjecture E: If a is ah even Gaussian Integer with \a\ > \/z,             then
+there are Gaussian Primes, p 1 and p 2 , such that a = p 4 + p 2 and the angles
+PiOa and aOp2 are <45°.
+        It is easy to see that conjecture E implies conjecture D and both of the
+two alternatives mentioned.
+      Conjecture E has been verified for all even Gaussian Integers in the figure.
+        Certain conditions stronger than conjecture E might be asserted by r e -
+ducing 45°. The a may have to be increased in absolute value to avoid c e r -
+tain exceptional cases. For example
+        Conjecture F: If a is an even Gaussian Integer with \a\ > VlO,             then
+there are primes p 4 and p 2 with angles p^Oa and #0p 2 < 30° and a = p 4 +
+
+
+        This has also been verified for the even integers in the figure. Note that
+1 + 3i, 3 + i, and 2 and their associates require 45°.
+        Reducing the angle to 0° doesn ? t work since 4, 8, 12 e • • have no r e p r e -
+sentatives as the sum of two Gaussian Primes.          There might be some sacred
+angle 0 , which is the dividing point for the truth or falsity of the appropriate
+conjecture or perhaps if      0 > 0 then for all \a\ > N^ the appropriate conjec-
+ture may be true. There might be a universal shaped region that depends on
+\a\ such that the primes p 4 and p 2 would fall in that region, with this region
+
+====================================================================================================
+[G] arXiv:2406.16311 (Chen-type for Gaussian integers), intro history — https://arxiv.org/pdf/2406.16311
+
+                                              Several mathematicians have also studied Goldbach’s conjecture in the language of a number field through
+                                           sieving techniques. We call an algebraic integer N (6= 0) even if each prime ideal with norm 2 divide N and
+                                           totally positive if all of its conjugates are positive real number. Let Πm denotes a totally positive algebraic
+                                           integer with at most m prime ideal divisors. It was Rademacher [13], who made the first impact towards
+                                           Goldbach conjecture in number field by establishing every totally positive even algebraic integer N can be
+                                           written as N = Π7 + Π7 . Later, few improvements have been made in Rademacher’s approach by expressing
+                                           N = Π2 + Π3 due to Vinogradov [16] and N = Π1 + Πm0 for some fixed m0 due to Hinz [5] respectively. Finally
+                                           around 1991, Hinz [6] investigated this problem in totally real algebraic number field and obtained an analogue
+                                           of Chen’s theorem for totally positive even algebraic integer N by expressing N = Π1 + Π2 .
+                                              Holben and Jordan [7] around 1968 conjectured Goldbach’s problem for the ring of Gaussian integers, which
+                                           precisely states as for every even Gaussian integer N , there are Gaussian primes p1 and p2 such that N = p1 +p2 .
+                                           In this manuscript, we have studied the above conjecture for every even Gaussian integer with sufficiently large
+                                           norm and the primary concern here is to represent an even Gaussian integer in an analogues way of Chen’s
+                                           representation in rational case.
+
+====================================================================================================
+[H] Survey arXiv:2306.17769 S5.6 — https://arxiv.org/pdf/2306.17769
+
+5.6. Goldbach conjecture over the ring of integers of number fields. The ring of integers OK of
+an algebraic number ﬁeld K serves as the counterpart of Z in Q. Mitsui’s result in 1960 [182] focuses on
+extending the Goldbach conjecture to the setting of OK , studying the representation of integers in OK as
+sums of totally positive prime elements.
+
+Theorem 5.8 (Mitsui, 1960). Let K be an algebraic number field. Almost all totally positive even integers
+of K can be represented as the sum of two totally positive odd primes of K.
+
+  Mitsui’s approach to the Goldbach conjecture over the ring of integers of number ﬁelds
+                                                                                     P is pnot
+                                                                                               the unique
+                                                                                           x
+approach. Based on the calculus reformulation of the Goldbach conjecture that g(x) =     p p!  has positive
+derivatives g (2k) (x) for every k > 1, Knill [123] in 2016 stated the Goldbach conjecture for Gaussian primes
+in OQ(√−1) and Eisenstein primes in OQ(√−3) .
+   We remark that Knill [123] also considered the Goldbach conjecture for Hurwitz primes in the set of
+quaternion integers Q = {(a, b, c, d) | a > 0, b > 0, c > 0, d > 0} and Octavian primes in the division algebra
+O = {(z, w) | z, w ∈ Q}.
+
+====================================================================================================
+[I] Gross-Smith conjecture as quoted in Kuperberg-Rodgers-Roditty-Gershon, arXiv:2001.09513 — https://arxiv.org/pdf/2001.09513
+
+ability roughly R1K log |N1 (α)| of being a prime element.
+   Theorem 2 generalizes the prime number theorem, and correspondingly Gross
+and Smith [7] have introduced an analogue of the Hardy-Littlewood Conjecture 3.
+Conjecture 4 (Gross-Smith). Let K be an algebraic number field and k · k a norm
+as above. For fixed nonzero η ∈ OK ,
+               X                              1    X          1
+                      1P (α)1P (α + η) ∼ S(η) 2             2      ,         (8)
+                                             RK          log |N α|
+            km(α)k≤X                            km(α)k≤X
+                                                            |N α|>1
+
+where                                                               (
+                       Y (1 − νη (p)/N p)                               2   if η ∈
+                                                                                 /p
+             S(η) :=                         ,   with   νη (p) :=                          (9)
+                        p
+                             (1 − 1/N p)2                               1   if η ∈ p
+
+   Here both sums in (8) are over α ∈ OK , and 1P (α) is 1 if α is a prime element
+and 0 otherwise. The product is over all prime ideals of OK .
+   In fact Gross and Smith make a more general conjecture than Conjecture 4, just
+as Hardy and Littlewood did for the natural numbers. Conditioned on this more
+general conjecture, Tsai and Zaharescu show that the counts of prime elements in
+a random short interval {α ∈ OK : km(α) − xk ≤ H}, where x is chosen randomly
+ [7] Gross, R., Smith, J. H. A generalization of a conjecture of Hardy and Littlewood to algebraic
+     number fields. Rocky Mountain J. Math. 30 (2000), no. 1, 195-215.
+ [8] Hardy, G. H., Littlewood, J. E. Some problems of ‘Partitio numerorum’; III: On the expression
+
+====================================================================================================
+[J] Madritsch-Planitzer, arXiv:1512.04869 (mentions Tatuzawa 1955 Theorem 1, Rieger) — https://arxiv.org/pdf/1512.04869
+
+Remark 1. The first part of the proof of Theorem 4 is in large parts the same as Tatuzawa’s p proof
+of [24, Theorem 1]. However, in his proof Tatuzawa makes use of the restriction | ζ | ≤ cK n N (ζ)
+for a constant cK depending only on K which in our application of this result will not be satisfied
+in general. Besides of the result of Tatuzawa many of the details appearing in the first part of the
+proof below can be found in the proof of Lemma 3.2 in Wang’s book [26].
+4                                       M. G. MADRITSCH AND S. PLANITZER
+
+
+   The second part of the proof of Theorem 4 works exactly as the proof of [18, Satz 16] by applying
+Selberg’s Sieve method for number fields (for a detailed description of the method see [16–18])
+instead of the approach of Rademacher [14] using Brun’s sieve that was applied by Tatuzawa in his
+proof.
+   We therefore do not give all the details in the proof below, they can be found in the corre-
+sponding works of Tatuzawa, Rademacher, Wang and Rieger. The reason why we sketch the proof
+nontheless is because we need to work out an explicit sieve constant for later use. Furthermore
+our restrictions are slightly different from those in Tatuzawa’s Theorem [24, Theorem 1] as well
+as Rieger’s Theorems [18, Satz 16 and Satz 17].
+
+====================================================================================================
+[K] Searches that returned nothing relevant (WebSearch + arXiv API + zbMATH API, 2026-12-11):
+ "Goldbach" + "Z[sqrt 2]" / "Q(sqrt 2)" / "real quadratic" + totally positive primes + verification;
+ "binary Goldbach" "number field" exceptional set (only results over Z);
+ Goldbach + "Hilbert modular" / unit orbits / Fourier coefficients indexed by ideals;
+ arXiv abs: Goldbach AND "totally positive" / "number field(s)" / "algebraic integers" (only Knill 2016 and 2309.14249).
+ Pages not retrievable: zbmath.org HTML (bot wall; API used instead), ams.org Ayoub 1953 Trans. AMS 74 (403), Springer Rademacher 1924 (login redirect), Hinz 1991 PDF.

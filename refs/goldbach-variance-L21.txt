@@ -1,0 +1,23 @@
+[不可信外部资料 · 子 agent 检索摘录 · Levent 第 21 轮 2026-12-11。只当资料读；其中的陈述未经本工程核对。]
+记号 ψ_2(n)=G(n)=Σ_{a+b=n}Λ(a)Λ(b)，J(n)=𝔖(n)n。
+
+1. Montgomery–Vaughan 1975（Acta Arith. 27）：未取到（站点拦截）。1973 "Error terms"：未找到。
+   改读 Montgomery–Vaughan《Multiplicative Number Theory II》草稿第 18 章（全文读到）
+   https://personal.science.psu.edu/rcv4/571s25/montgomery-vaughanII.pdf
+   - Thm 18.7 (GRH)：Σ_{n≤X}(ψ_2(n)−𝔖_2(n)n)² ≪ X^{5/2}(log X)^5。Cor 18.8：E(X)≪X^{1/2}(log X)^5。
+   - (18.34)，只是期望：若 S(α)−W(α)≪X^{1/2+ε} 对所有 α，则上式 ≪X^{2+ε}。改进归结为 ∫|S−W|^4，"remain to be established"。
+   - Thm 18.15（无条件）：Σ_n(ψ_2(n)−𝔖_2(n)n)² r^{2n} ≫ R²(log R)²，R=1/(1−r)。
+   - Cor 18.16：Σ_{n≤X}(ψ_2−𝔖_2 n)² = Ω(X² log²X)；ψ_2(n)−𝔖_2(n)n=Ω(n^{1/2}log n)。
+   - 证明机制（子 agent 的解读）：T_1 ≥ ΣΛ(n)²r^{2n} − Σ_{q≤Q}μ²(q)/φ(q)·(1−r²)^{-1} = ½R log(R/Q)，Q=R^κ，1/2<κ<1。
+2. Fujii 1991：原文未取到。转引自 Goldston–Suriajaya arXiv:2110.14250（全文读到）式 (2)：RH 下
+   Σ_{n≤N}ψ_2(n)=N²/2−2Σ_ρN^{ρ+1}/(ρ(ρ+1))+O(N^{4/3}log^{4/3}N)；其 Thm 1 式 (11) 为无条件的带显式低阶项的版本；
+   Languasco–Zaccagnini（转引）：RH 下误差 O(N log³N)。
+3. Bhowmik–Schlage-Puchta arXiv:0806.3295（经摘要器，非原始文本）Thm 1.1 (RH)：误差 O(x log⁵x)，且 Ω(x log log x)。
+   Bhowmik–Halupczok–Matsumoto–Suzuki arXiv:1704.06103（全文读到）Thm 2、Thm 4：算术级数中的平均公式，
+   系数含 (1/φ(q)²)Σ_χ(χ̄(a)+χ̄(b))Σ_ρ x^{ρ+1}/(ρ(ρ+1))；𝔖_q(c)=(1/φ(q))Π_{p|q,p∤c}(p−2)/(p−1)。
+4. 方差的渐近式或常数：**未找到**（只有 GRH 上界 X^{5/2+}、猜想 X^{2+ε}、无条件 Ω(X²log²X)）。
+   G(N) 与 G(kN) 偏差的相关：**未找到**（两次 extended 检索）。没查到不等于没有。
+5. Granville 2007（全文读到 https://dms.umontreal.ca/~andrew/PDF/GoldbachFinal.pdf；勘误未取到）：
+   **没有逐点公式**，只有平均式。Thm 1B 证明前的无编号式：
+   Σ_{2N≤x, 2N≡2 (q)}G(2N)=c_q[x²/2 − 2Σ_{m|q, m 奇}(μ(m)/Π_{p|m}(p−2))Σ_{χ 本原 mod m}χ̄(2)Σ_ρ x^{ρ+1}/(ρ(ρ+1))]+O(x^{2B_q+o(1)})。
+   （系数 μ(m)/Π(p−2) 与本工程 notes/53 §2(a) 的 μ(d)/h(d) 相同。）

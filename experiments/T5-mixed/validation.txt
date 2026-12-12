@@ -1,0 +1,8 @@
+small targets: 276 columns, all prefixes checked by direct summation
+N=1000000: all 3981 endpoints checked by an independent progression sieve
+N=1000000: 5 sieve forms checked via the squared divisor sum itself
+Rosser: upper/lower bounds verified for all 4376 prime-factor patterns across 30 parameter settings
+N=1000000: 10 Rosser forms, masses, centers, and envelopes checked by direct divisor sums
+all six raw tables: invariants checked on every column; 39 columns checked by trial division
+target 9699690, q=14629: all 56 signs equal +1; N-q is divisible by 41
+all checks passed

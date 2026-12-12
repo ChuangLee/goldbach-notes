@@ -1,0 +1,2 @@
+integer checks per construction=10000000 nonzero genus terms=6079291 maximum ambiguous class count on them=64
+theta^3 mod 16: squarefree branch=1013214 prime hits=166160 nonsquarefree hits=53459

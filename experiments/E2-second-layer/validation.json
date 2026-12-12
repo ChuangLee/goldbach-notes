@@ -1,0 +1,12 @@
+{
+  "primes": 5761455,
+  "bases": 1229,
+  "powers": 1404,
+  "check_points": 6026,
+  "max_weighted_error": 2.842170943040401e-14,
+  "sum_T": 4986539690,
+  "max_T": 608,
+  "sum_Tprime": 2683905541.018103,
+  "mod3_checked": 16666667,
+  "mod3_1_max": 2
+}

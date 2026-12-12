@@ -1,0 +1,241 @@
+UNTRUSTED EXTERNAL MATERIAL - excerpts gathered by web search 2026-12-11; reference only
+(Excerpts are from arXiv HTML/PDF text extraction; formulas transcribed from LaTeX alttext or pdftotext, so
+check against the source before quoting. "READ" = how far the source was actually read.)
+
+==========================================================================================
+A. GOLDBACH: EXPLICIT FORMULAE / AVERAGES / SECOND MOMENT
+==========================================================================================
+
+[A1] A. Granville, "Refinements of Goldbach's conjecture, and the generalized Riemann hypothesis",
+     Funct. Approx. Comment. Math. 37(1) (2007) 159-173; corrigendum 38(2) (2008) 235-237.
+     URL: https://dms.umontreal.ca/~andrew/PDF/GoldbachFinal.pdf
+          https://projecteuclid.org/euclid.facm/1229618748
+     READ: full text of the author's PDF (corrigendum NOT read).
+  G(2N) = sum_{p+q=2N} log p log q,  J(2N) = C_2 prod_{p|N,p>2} (p-1)/(p-2) * 2N.
+  "(In fact we believe that G(2N) = J(2N) + O(N^{1/2+o(1)}).)"
+  "Theorem 1A. The Riemann Hypothesis is equivalent to the estimate
+       sum_{2N<=x} (G(2N) - J(2N)) << x^{3/2+o(1)}."
+  "Theorem 1B. The Riemann Hypothesis for Dirichlet L-functions L(s,chi), over all characters chi mod m
+   which are odd squarefree divisors of q, is equivalent to the estimate
+       sum_{2N<=x, 2N==2 (mod q)} (G(2N) - J(2N)) << x^{3/2+o(1)}."
+  "Theorem 1C. The Riemann Hypothesis for Dirichlet L-functions L(s,chi), chi mod q is equivalent to the
+   conjectured estimate   sum_{2N<=x, q|2N} G(2N) = (1/phi(q)) sum_{2N<=x} G(2N) + O(x^{1+o(1)}).   (1.2)"
+  (5.1): "sum_{2N<=x} G(2N) = x^2/2 - 2 sum_{rho,|Im rho|<=x} x^{1+rho}/(rho(1+rho)) + O(x^{2B+o(1)})"
+  Explicit formula attributed to an email of R.C. Vaughan (Section 5):
+   "sum_{2N<=x, q|2N} G(2N) - (1/phi(q)) sum_{2N<=x} G(2N)
+      = (1/phi(q)) sum_{chi mod q, chi != chi_0} chi(-1) sum_{rho: L(rho,chi)=0; sigma: L(sigma,chi)=0;
+        |Im rho|,|Im sigma|<=x} c_{rho,sigma} x^{rho+sigma} + O(x log^2(qx))"
+   "where c_{rho,sigma} = int_0^1 (1/rho)(1-t)^rho t^{sigma-1} dt"
+   [as extracted by pdftotext: both zero conditions read L(.,chi)=0; one may be chi-bar in the original,
+    and the 2008 corrigendum was not read; check before use]
+  (5.6): "Hardy and Littlewood showed that Generalized Riemann Hypothesis implies that
+          sum_{2n<=x} (G(2n) - J(2n))^2 << x^{5/2+o(1)}."
+  (5.7): "We expect ... G(2n) - J(2n) << n^{1/2+o(1)} and so we believe that
+          sum_{2n<=x} (G(2n)-J(2n))^2 << x^{2+delta+o(1)} for delta = 0."
+  Section 2 (distribution of normalized error; refined main term I*(2N) includes a p+q^2 correction
+   with factor prod_{p>=3} (1 - (2N/p)/(p-2)) -- a Legendre-symbol/quadratic-character secondary term):
+   "One might guess that the distribution of (g(2N) - I*(2N))/sqrt(I*(2N)) looks Normal; though computer
+    experiments with small 2N by me, and for larger 2N by Richstein, do not seem to justify this guess.
+    It would be good to understand why not."
+  VERDICT: averages over ALL multiples of q (sum over N with q|N), linear in G. No variance value, no
+  covariance of the error at N and kN, no Lambda(k)/sqrt(k).
+
+[A2] K. Ikeda, A. I. Suriajaya, "The average number of Goldbach representations over multiples of q",
+     arXiv:2405.04315v4 (7 Feb 2025).  https://arxiv.org/abs/2405.04315
+     READ: introduction + theorem statements.
+  psi_2(n) = sum_{m+m'=n} Lambda(m)Lambda(m'), G(N) = sum_{n<=N} psi_2(n), G_q(N) = sum_{n<=N, q|n} psi_2(n).
+  "Theorem 1.1. [Fuj91] Assuming the Riemann hypothesis, we have
+     G(N) = N^2/2 - 2 sum_rho N^{rho+1}/(rho(rho+1)) + O((N log N)^{4/3})"
+  "Theorem 1.2. [LZ12a] Assuming the Riemann hypothesis, ... + O(N log^3 N)"
+  "Theorem 1.3. Assume the generalized Riemann hypothesis for Dirichlet L-functions L(s,chi) associated with
+   characters chi (mod q). For 2 <= q <= N, we have  G_q(N) = G(N)/phi(q) + O(N log^3 N)."
+  "Corollary 1.4 ... G_q(N) = (1/phi(q)) ( N^2/2 - 2 sum_rho N^{rho+1}/(rho(rho+1)) ) + O(N log^3 N)"
+  VERDICT: first moment restricted to multiples of q; not a correlation between N and kN.
+
+[A3] A. Languasco, A. Zaccagnini, "The number of Goldbach representations of an integer",
+     Proc. AMS 140 (2012); arXiv:1011.3198.  https://arxiv.org/abs/1011.3198
+     READ: Theorem 1 statement.
+  "Theorem 1. Let N >= 2 and assume the Riemann Hypothesis (RH) holds. Then
+     sum_{n=1}^N R(n) = N^2/2 - 2 sum_rho N^{rho+1}/(rho(rho+1)) + O(N log^3 N)"
+  VERDICT: average only.
+
+[A4] G. Bhowmik, K. Halupczok, K. Matsumoto, Y. Suzuki, "Goldbach representations in arithmetic progressions
+     and zeros of Dirichlet L-functions", Mathematika 65 (2019); arXiv:1704.06103v2.
+     https://arxiv.org/abs/1704.06103      READ: Theorems 1-2 statements.
+  S(x;q,a,b) = sum over n<=x of representations n = m1+m2 with m1==a, m2==b (mod q), Lambda-weighted.
+  "Theorem 1 ... (1) For x >= 2, S(x;q,a,b) = x^2/(2 phi(q)^2) + O(x^{1+B_q})"
+  "Theorem 2. Let a, b be integers with (ab,q)=1. Then, for x >= 2 and for any eps>0,
+     S(x;q,a,b) = x^2/(2phi(q)^2) - (1/phi(q)^2) sum_{chi mod q} (chi-bar(a)+chi-bar(b)) sum_{rho_chi}
+                  x^{rho_chi+1}/(rho_chi(rho_chi+1)) + O(x^{2B_q^*} (log qx)^5)"
+   [conjugation bars lost in extraction; check PDF]
+  VERDICT: averages in residue classes; contains the chi-bar(a) N^rho/rho structure in averaged form; no
+  variance/covariance, no dilation correlation.
+
+[A5] G. Bhowmik, K. Halupczok, "Asymptotics of Goldbach representations", Adv. Stud. Pure Math. 84 (2020);
+     arXiv:1809.06920v2.  https://arxiv.org/abs/1809.06920      READ: Section 2 (survey).
+  "Our interest is largely in the error term F(n) := G(n) - J(n) ... it is natural to consider the average
+   sum_{n<=x} F(n) or the second moment sum_{n<=x} F(n)^2. Motivated by Conjecture 1, we should expect o(x^3)
+   for the second moment and o(x^2) for the average."
+  "assuming the GRH, Hardy and Littlewood proved [18] the estimate sum_{n<=x} F(n)^2 << x^{5/2+eps}"
+  VERDICT: only upper bounds for the second moment are discussed (used for exceptional sets); no asymptotic
+  for the variance, no cross-correlation.
+
+[A6] G. Bhowmik, L. Grimmelt, "The exceptional set of the Goldbach problem", arXiv:2607.27282.
+     https://arxiv.org/abs/2607.27282     READ: grep only ("mean square" passages).
+  "It is, however, possible to obtain a mean-square estimate." (upper bounds, Montgomery-Vaughan line.)
+  VERDICT: upper bounds only.
+
+[A7] D. A. Goldston, A. I. Suriajaya, "On an average Goldbach representation formula of Fujii",
+     arXiv:2110.14250v2.  https://arxiv.org/abs/2110.14250   READ: abstract + grep.
+  Error term of the AVERAGE related to "the variance of primes in short intervals" and pair correlation of
+  zeta zeros. Not a variance of G(n) itself.
+
+[A8] J. Bruedern, J. Kaczorowski, A. Perelli, "Explicit formulae for averages of Goldbach representations",
+     Trans. AMS 372 (2019) 6981-6999; arXiv:1712.00737.  https://arxiv.org/abs/1712.00737
+     READ: abstract only (via search summary). Explicit formula for Cesaro-Riesz means of order k>0.
+  VERDICT (abstract level): averages only.
+
+[A9] H. Li, "Some discussions on the Goldbach conjecture", arXiv:2306.17769v2 (survey). grep for
+     variance/correlation: nothing relevant.
+     G. Bhowmik, A.-M. Ernvall-Hytonen, N. Palojarvi, "Explicit estimates for the Goldbach summatory
+     functions", arXiv:2411.00323v2: averages only (title/abstract).
+
+[A10] NOT RETRIEVED / NOT READ: Montgomery-Vaughan "The exceptional set in Goldbach's problem" (Acta Arith.
+     1975); Fujii "An additive problem of prime numbers I-III"; Bhowmik-Schlage-Puchta "Mean representation
+     number of integers as the sum of primes" (Nagoya 2010); Bhowmik-Ruzsa; Goldston-Yang; Pintz's
+     individual-N explicit formula. Known only through the citing papers above (all: averages / upper
+     bounds on second moment).
+
+==========================================================================================
+B. VARIANCE OF r(N) BELOW THE CRAMER/POISSON VALUE
+==========================================================================================
+
+[B1] Granville 2007 (A1 above): observes the normalized error does not look Normal; no variance value.
+
+[B2] UNREFEREED, GitHub repository "Kuberwastaken/goldbach", files ANALYSIS.md and work/VARIANCE-NOTE.md
+     https://github.com/Kuberwastaken/goldbach/blob/main/ANALYSIS.md
+     https://raw.githubusercontent.com/Kuberwastaken/goldbach/main/work/VARIANCE-NOTE.md
+     READ: VARIANCE-NOTE.md sections 1-3 (first 60 lines), ANALYSIS.md section 7 excerpt.
+  "z(n) = (g-J)/sqrt(J) on windows [X-10^6, X]"
+  "Goldbach variance constant. Var(z) = 0.5822 at X = 3x10^7; 0.5936 at X = 6x10^7. Naive independent-model
+   value: 2 (verified by a 5-realization density-matched Cramer control ...). The deficit is arithmetic."
+  "Twin rigidity profile. Var(zh) by h/X band: ~0.245-0.260 (small h) rising to ~0.325-0.336 (h ~ X) ...;
+   Poisson value 1."
+  "Var g(n) = J(n)(1 - c loglog n/log n + O(1/log n)), c ~ 2.5 +- 0.1 ... The asymptote is 1, not the Cramer
+   value 2 -- but per the independent audit ... this is NOT independently established by the fits ... the
+   asymptotic law itself is CONJECTURAL"
+  "Class-mean gradient tracks the QR profile of n (corr(z, P_2) = -0.18 -> -0.16 across scales ...)"
+  "every independent-given-residues model, i.e. the entire k-tuple heuristic hierarchy, predicts Var = 2J
+   exactly. The measured 0.58 is beyond-k-tuple information"
+  The note itself says the findings are "all new to the literature, per the cycle-1 sweep".
+  VERDICT: independent amateur numerics agreeing with "var z ~ 0.5-0.6 vs 2"; no N-vs-kN correlation.
+
+[B3] Montgomery-Soundararajan, "Primes in short intervals" (CMP 2004): via search summaries only -- variance
+     of psi(n+H)-psi(n) ~ H log(N/H) (< Cramer H log N) from Hardy-Littlewood k-tuples. Short-interval
+     counts, not Goldbach counts. No published Goldbach analogue found.
+
+==========================================================================================
+C. LIOUVILLE / RANDOM MULTIPLICATIVE GOLDBACH-TYPE SUMS
+==========================================================================================
+
+[C1] Tian Cao Lin, "A Goldbach-Type Problem for Random Multiplicative Functions", arXiv:2611.29521v1
+     (22 Nov 2026).  https://arxiv.org/abs/2611.29521     READ: statements of Thm 2.3, Lemma 4.3, Section 4.2.
+  C_f(N) = sum_{a=1}^{N-1} f(a) f(N-a).
+  "Theorem 2.3 (Optimal error in the completely multiplicative model). Let f be completely multiplicative.
+   Suppose that the prime signs xi_q = f(q) are independent and that sum_q (P(xi_q=-1)-1/2)^2 < infinity.
+   s_N = sqrt(N log N) ... The corresponding reflection sum satisfies
+   limsup_{N->oo} C_f(N)/s_N = 2,  liminf_{N->oo} C_f(N)/s_N = -2."
+  Intro: "Theorem 2.3 controls distinct targets on the same infinite realization"
+  Section 4.2, candidate targets T = [X, X + X^{1-h}):
+  "Lemma 4.3. ... For distinct i,k in [X,2X), the number of pairs of retained positions with the same label
+   is at most 2 gcd(i,k) + X^{1/5+o(1)}."
+  "2(1-delta-o_h(1)) i <= sigma_i^2 <= 2i."
+  "For distinct targets Lemma 4.3 bounds the mean by 2gcd(i,k) + X^{1/5+o(1)} << X^{1-h}, since
+   gcd(i,k) <= |i-k|."
+  [Reader's remark, not in the paper: covariance <= ~2gcd(i,k) against variances ~2i, 2k gives
+   corr <~ gcd(i,k)/sqrt(ik), which for i=aN, k=bN, (a,b)=1 is 1/sqrt(ab). The paper only uses it as an
+   UPPER bound to show near-independence of nearby targets; it never states a dilation correlation.]
+
+[C2] Ihor Pylaiev, "Random Chowla and Goldbach conjectures", arXiv:2611.14579v1 (10 Nov 2026).
+     https://arxiv.org/abs/2611.14579     READ: abstract, Cor 1.12, Thm 1.13, Cor 1.14.
+  "Corollary 1.12. Let f be a Steinhaus random multiplicative function. Then, as N->oo,
+   sum_{n<N} f(n)f(N-n) / sqrt(2N) -> N_C(0,1)"
+  "Theorem 1.13. Let f be a Rademacher random multiplicative function. Let S(N) be the number of positive
+   integers n<N such that n and N-n are both square-free. Then, as N->oo,
+   sum_{n<N} f(n)f(N-n) / sqrt(2 S(N)) -> N(0,1)."
+  VERDICT: single-N variance (2N resp. 2S(N)) and CLT; no joint law at two targets.
+
+[C3] A. P. Mangerel, "On a Goldbach-type problem for the Liouville function", arXiv:2404.12117.
+     https://arxiv.org/abs/2404.12117     READ: abstract. |sum_{n<N} lambda(n)lambda(N-n)| < N-1 for large N.
+[C4] M. Cantarini, A. Gambini, A. Zaccagnini, "On the discrete convolution of the Liouville and Moebius
+     functions", arXiv:2603.10241v2 (8 Dec 2026).  https://arxiv.org/abs/2603.10241
+     READ: abstract + list of theorems. Explicit formulae (under RH + simple zeros) for weighted AVERAGES of
+     S(n) = sum_{m1+m2=n} lambda(m1)lambda(m2). No variance/covariance statement found by grep.
+[C5] Mentioned by C1, not read: de la Breteche-Wang-Xu (Gaussian limits for f(P(n)) sums, fair completely
+     multiplicative model); "On a conjecture of Corradi and Katai" arXiv:2608.13266 (k>=3 Liouville sums).
+
+==========================================================================================
+D. FRANTZIKINAKIS
+==========================================================================================
+
+[D1] Nikos Frantzikinakis, "Decomposition results for multiplicative actions and applications",
+     arXiv:2503.15175v3 [math.DS] (v1 19 Mar 2025, v3 16 Jul 2025), 47 pp.  https://arxiv.org/abs/2503.15175
+     READ: Section 1 (intro), Theorems 2.3-2.4, Section 4.4.
+  Multiplicative action: (X, X, mu, T_n), T_n invertible measure preserving, "T_1 = id and T_{mn} = T_m o T_n".
+  Intro (1.4): "a function F in L^infty(mu) can be decomposed as F = F_p + F_a, where the spectral measures
+   of F_p and F_a are supported on pretentious and aperiodic multiplicative functions, respectively."
+  "4.4. Spectral theory of multiplicative actions. Recall that M denotes the set of completely multiplicative
+   functions with values on the unit circle. Since completely multiplicative functions on the positive
+   rationals are uniquely determined by their values on the positive integers, we can identify M with the
+   Pontryagin dual of the (discrete) group of positive rational numbers under multiplication.
+   Let (X,X,mu,T_n) be a multiplicative action and F in L^2(mu). Note that the map
+   r/s -> int T_r F . T_s F-bar d mu, r,s in N, from (Q^*_+, x) to C is well defined and positive definite.
+   Using a theorem of Bochner-Herglotz, we get that there exists a finite Borel measure sigma_F on M such that
+     int T_r F . T_s F-bar d mu = int_M f(r) f(s)-bar d sigma_F(f)   for all r,s in Q^*_+."
+  "(4.23)  || sum_{k=1}^l c_k T_{r_k} F ||_{L^2(mu)} = || sum_{k=1}^l c_k f(r_k) ||_{L^2(sigma_F(f))}"
+  "(4.24)  || T_n F - F ||_{L^2(mu)} = || f(n) - 1 ||_{L^2(sigma_F(f))}, n in N."
+  Lemma 4.6(i): "sigma_{T_r F} = sigma_F, sigma_{cF} = |c|^2 sigma_F"; (iii) "sigma_{F+G} << sigma_F + sigma_G".
+  "Theorem 2.3. Let (X,X,mu,T_n) be a finitely generated multiplicative action and F in L^infty(mu). Then we
+   have the decomposition F = F_p + F_a, where F_p = E(F|X_p) and F_a perp X_p, and F_p, F_a in L^infty(mu)
+   satisfy: (i) For every b in N,
+     lim_{K->oo} limsup_{N->oo} max_{Q in Phi_K} E_{n in [N]} || T_{Qn+b} F_p - T_b F_p ||_{L^2(mu)} = 0;
+   (ii) |||F_a|||_{U^s} = 0 for every s in N;
+   (iii) lim_{N->oo} || E_{m,n in [N]} T_{R(m,n)} F_a ||_{L^2(mu)} = 0 whenever R(m,n) is a rational polynomial
+   that factors linearly, and is not of the form c R'^r for any c in Q_+, rational polynomial R', r >= 2."
+  "Theorem 2.4" (general actions): same decomposition; (i) with averaging restricted to
+   S_delta = {n: |n^i - 1| <= delta} and A_{Q,N,b} := E_{n in [N]} T_{Qn+b} F_p in place of T_b F_p;
+   (ii) = 2.3(iii). "we cannot claim that |||F_a|||_{U^s} = 0, even for s = 2."
+  Proof of decomposition: "sigma_F = sigma_p + sigma_a, where sigma_p and sigma_a are the restrictions of
+   sigma_F on the Borel subsets M_p and M_a".
+  VERDICT: the abstract framework in which a "dilation correlation" r -> <T_r F, F> is the Fourier transform
+  of a measure on completely multiplicative functions. Nothing about Goldbach/primes error terms.
+  Follow-up using the same framework: Frantzikinakis-Mountakis, arXiv:2508.09778 (not read).
+
+==========================================================================================
+E. DIVISOR PROBLEM AT DILATED ARGUMENTS
+==========================================================================================
+
+[E1] M. Aymone, G. Maiti, O. Ramare, P. Srivastav, "Convolution of periodic multiplicative functions and the
+     divisor problem", arXiv:2305.06260v3 (9 Jul 2024); Canad. J. Math. (2024, per search result; journal
+     data not verified on the publisher page).  https://arxiv.org/abs/2305.06260
+     READ: Section 1 in full (theorem statements).
+  "Theorem 1.1. Let f_1 and f_2 be periodic multiplicative functions satisfying i-ii-iii above. Then
+   sum_{n<=x} (f_1*f_2)(n) = Omega(x^{1/4})."
+  "The first ingredient is a generalization of a result of Tong [18] ..."
+  "Theorem 1.2. When a and b are non negative integers, lambda = gcd(a,b), c = a/lambda and d = b/lambda,
+   we have
+     lim_{X->oo} X^{-3/2} int_1^X Delta(x/a) Delta(x/b) dx
+       = tau(cd)/(6 pi^2 sqrt(lambda) cd) * zeta(3/2)^4/zeta(3)
+         * prod_{p^k || cd} (1 - (k-1)/((k+1)p^{3/2})) / (1 + 1/p^{3/2}).
+   Furthermore, when theta>0 is irrational, we have lim_{X->oo} X^{-3/2} int_1^X Delta(x)Delta(theta x)dx = 0."
+  "Proposition 1.1. Let theta>0 be an irrational number with irrationality measure eta+1 ... Then, for every
+   positive eps, int_1^X Delta(x)Delta(theta x)dx = O(X^{3/2-1/(18 eta)+eps}). In the other cases of
+   irrationals theta, the integral above is o(X^{3/2})."
+  "the function I(theta) is continuous at the irrational numbers and discontinuous at the rationals"
+  "Corollary 1.1. For almost all irrational numbers theta ..., int_1^X Delta(x)Delta(theta x)dx
+   = O(X^{3/2-1/18+eps})."
+  [Reader's remark: for coprime a,b the normalized correlation is tau(ab)/(ab)^{3/4}-type times a local
+   factor -- a positive multiplicative function of the dilation ratio, i.e. the same "diagonal" mechanism
+   as the 1/sqrt(ab) Liouville heuristic, in the Voronoi setting.]
+  Follow-up: A. Dieguez, "On certain correlations into the divisor problem", arXiv:2411.18136 (abstract level
+  only): same integral for irrational theta with prescribed irrationality measure.

@@ -1,0 +1,8 @@
+**可以统一。** 从长窗口的观测分布取极限，可以选出一个平稳分量，同时保有指定的边缘分布和达到门槛的平均值。新引理的量词、完整证明及原文逐行对照已写入报告，按章程标为 `[猜想]`，待独立审稿。[报告](</root/ai-workspace/article/goldbach/notes/45-propagation-lemma.md>) · [传播引理及证明](</root/ai-workspace/article/goldbach/proofs/T31-lemma.md>)
+
+- **Morris 的剪切。** 在 \(SL(2,\mathbb R)\) 中，换时间后，两条轨道的极限分布支在 \(w=vD\) 上，其中 \(D\notin U\)。两个坐标的边缘都等于原测度 \(\mu\)，因此 \((R_D)_*\mu=\mu\)。[代入证明](</root/ai-workspace/article/goldbach/proofs/T31-horocycle.md>) · [Morris §1.6](https://arxiv.org/pdf/math/0310402#page=57)
+- **Wu 的放大。** 对两组同比分离自相似集的乘积，有限树的熵求和保住初始切片的上盒维数 \(\gamma\)。所得分量的对数斜率边缘均匀，在一个斜率区间内，几乎每个方向都有一条 Hausdorff 维数至少为 \(\gamma\) 的实际切片。这一步对应 Wu 定理 4.4。[代入证明](</root/ai-workspace/article/goldbach/proofs/T31-slices.md>) · [Wu 定理 4.4](https://arxiv.org/pdf/1609.08053#page=16)
+
+**旧稿核对。** PR 和 P5 成立。PR 的平凡因子版本是 Alon–Chung 诱导边数估计的一侧，一般形式未查到独立专名。P6 的周期传播成立，离散窗口比例已证伪。取 \(P=6,N=8\)，两个有序见证中只有一个存活，实际比例为 \(1/2\)，原式给 \(1/4\)。[逐步核对与精确公式](</root/ai-workspace/article/goldbach/proofs/T31-trial-and-audit.md:36>) · [Alon–Chung 引理 2.3](https://web.math.princeton.edu/~nalon/PDFS/Publications/Explicit%20construction%20of%20linear%20sized%20tolerant%20networks.pdf#page=2)
+
+**压缩力检验。** Furstenberg 引理 IV.2 的原证按同一口径为 **4 步**，代入传播引理为 **6 步**，更长。分次见证半环的候选增长条件也已写明：在任意长的一列窗口中，正比例的张量幂能凭显式合并证书降回某个固定分次上界。这个算术条件仍未证明。[试运行对照](</root/ai-workspace/article/goldbach/proofs/T31-trial-and-audit.md:23>) · [分次增长条件](</root/ai-workspace/article/goldbach/notes/45-propagation-lemma.md:49>)

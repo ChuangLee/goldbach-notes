@@ -1,0 +1,239 @@
+UNTRUSTED EXTERNAL MATERIAL - literature notes gathered by a sub-agent, 2026-12-11; not verified
+
+Status codes used below
+  [READ]      statement read by the sub-agent in the primary source (arXiv PDF text / arXiv HTML)
+  [SECONDARY] seen only as cited/paraphrased in another paper or a web page
+  [NOT FOUND] searched, nothing located (this is not evidence of non-existence)
+  [DERIVED]   sub-agent's own arithmetic from a READ statement; not in the source in that form
+
+======================================================================
+Q1. Mean value of Delta(x) Delta(kx)  (and Delta(ax) Delta(bx))
+======================================================================
+
+ANSWER: YES, it is in the literature, with exactly the Euler-product constant you computed.
+
+[READ] M. Aymone, G. Maiti, O. Ramare, P. Srivastav,
+  "Convolution of periodic multiplicative functions and the divisor problem",
+  arXiv:2305.06260 (v3, 9 Jul 2024); Canad. J. Math. 77 (2025) 1966-1984,
+  DOI 10.4153/S0008414X2400066X (journal data from the arXiv abstract page).
+
+  Theorem 1.2 (text as extracted from the arXiv PDF):
+    "When a and b are non negative integers, lambda = gcd(a,b), c = a/lambda and d = b/lambda, we have
+       lim_{X->oo} X^{-3/2} int_1^X Delta(x/a) Delta(x/b) dx
+         = tau(cd) / (6 pi^2 sqrt(lambda) cd) * zeta(3/2)^4 / zeta(3)
+           * prod_{p^k || cd} (1 - (k-1)/((k+1) p^{3/2})) / (1 + 1/p^{3/2}).
+     Furthermore, when theta > 0 is irrational, we have
+       lim_{X->oo} X^{-3/2} int_1^X Delta(x) Delta(theta x) dx = 0."
+  ("non negative" is their wording; a,b must be positive.)
+
+  Lemma 4.2: for positive integers a,b (same lambda, c, d),
+       lim X^{-3/2} int_1^X Delta(x/a)Delta(x/b) dx = 1/(6 pi^2 sqrt(lambda) cd) * sum_{n>=1} tau(cn) tau(dn) / n^{3/2}.
+  Lemma 3.2: for gcd(c,d)=1,
+       sum_n tau(cn)tau(dn) n^{-s} = tau(cd) zeta(s)^4/zeta(2s) * prod_{p^k||cd} (1+p^{-s})^{-1} (1 - (k-1)/(k+1) p^{-s}).
+  Proposition 1.1: theta irrational with irrationality measure eta+1  =>
+       int_1^X Delta(x)Delta(theta x) dx = O(X^{3/2 - 1/(18 eta) + eps}); otherwise o(X^{3/2}).
+  Corollary 1.1: for a.e. theta, O(X^{3/2 - 1/18 + eps}).
+  They remark I(theta) := lim X^{-3/2} int Delta(x)Delta(theta x) is continuous at irrationals and
+  discontinuous at rationals.
+  Proof method: Voronoi formula in the Lau-Tsang form, generalising Tong's mean-square formula.
+  Typographic caution: in the PDF the denominator prints as "6 pi^2 sqrt(lambda) cd"; the extent of the
+  square root is not visible in text extraction. The reading "sqrt(lambda) times cd" (cd outside the
+  root) is the one consistent with Tong/Lau-Tsang at a=b (c=d=1 gives A_2/sqrt(a)) - checked by the
+  sub-agent, see next item.
+
+[DERIVED] Comparison with your formula. Take a=1, b=k (lambda=1, c=1, d=k):
+     lim X^{-3/2} int_1^X Delta(x)Delta(x/k) dx = A_2 * k^{-1} * S_k/S_1,
+     A_2 = (6 pi^2)^{-1} sum d(n)^2 n^{-3/2},  S_k = sum d(n)d(kn) n^{-3/2}.
+  Since int_1^X Delta(x/k)^2 dx ~ A_2 k^{-1/2} X^{3/2}, the correlation coefficient is
+     rho(k) = k^{-3/4} S_k/S_1 = k^{-3/4} tau(k) prod_{p^j || k} (1 - (j-1)/((j+1)p^{3/2})) / (1 + p^{-3/2}).
+  For k = p prime: rho(p) = 2 p^{-3/4} / (1 + p^{-3/2}).   This is exactly your value.
+  Equivalent form: int_1^X Delta(x)Delta(kx) dx ~ A_2 k^{-1/2} (S_k/S_1) X^{3/2}.
+  So your Voronoi computation agrees with AMRS Theorem 1.2; it is NOT new.
+
+[READ] A. Dieguez, "On certain correlations into the divisor problem", arXiv:2411.18136 (v5).
+  (Read via arXiv HTML summary, not line by line.) Follow-up to AMRS for irrational theta:
+  Thm 1.1: bound in terms of a general irrationality-measure function psi;
+  Thm 1.2: finite irrationality measure eta+1 < 5/2  =>  int Delta(x)Delta(theta x) = O(X^{3/2-1/8+eps}).
+  Its introduction restates the AMRS rational case as "positive constant * 1/sqrt(gcd(a,b)) * phi(lcm(a,b)/gcd(a,b))",
+  phi a positive multiplicative function.
+
+[READ] A. Ivic, W. Zhai, "On certain integrals involving the Dirichlet divisor problem",
+  arXiv:1711.09589; Funct. Approx. Comment. Math. 62 (2020) 247-267.
+  This paper does NOT contain Delta(x)Delta(kx). Its theorems are:
+    Thm 1: int_1^X Delta(x) Delta_3(x) dx << X^{13/9} (log X)^{10/3};
+    Thm 2: int_1^X Delta(x) Delta_4(x) dx <<_eps X^{25/16+eps};
+    Thm 3: int E(x)Delta_3(x) << X^{3/2} log^{3/2} X,  int E(x)Delta_4(x) << X^{25/16+eps}.
+  It quotes (1.4) int_1^X Delta^2 = A_2 X^{3/2} + O(X log^3 X log log X), A_2=(6 pi^2)^{-1} sum d(n)^2 n^{-3/2},
+  attributed to Lau-Tsang; and Jutila's Delta*(x) = -Delta(x)+2Delta(2x)-(1/2)Delta(4x)
+  = (1/2) sum_{n<=4x} (-1)^n d(n) - x(log x + 2 gamma - 1)   (eq. (5.2)).
+  No mean value of Delta(x)Delta(2x) is stated there.
+
+Background refs seen in bibliographies (not opened): [SECONDARY]
+  K.-C. Tong, "On divisor problems II, III", Acta Math. Sinica 6 (1956) 139-152, 515-541.
+  Y.-K. Lau, K.-M. Tsang, "Mean square of the remainder term in the Dirichlet divisor problem",
+    J. Theor. Nombres Bordeaux 7 (1995) 75-92.
+  Analogue that motivated AMRS (fractional-part autocorrelation A(theta) = int_0^oo {x}{theta x} dx/x^2,
+  Nyman/Beurling context):
+    L. Baez-Duarte, M. Balazard, B. Landreau, E. Saias, "Etude de l'autocorrelation multiplicative de la
+      fonction 'partie fractionnaire'", Ramanujan J. 9 (2005) 215-240.
+    M. Balazard, B. Martin, "Sur l'autocorrelation multiplicative de la fonction partie fractionnaire et
+      une fonction definie par J. R. Wilton", hal-00823899 (2013);
+      "Sur une equation fonctionnelle approchee due a J. R. Wilton", Mosc. Math. J. 15 (2015) 629-652.
+  This A(theta) literature is the closest existing "dilation autocorrelation of a remainder term" theory.
+
+Heath-Brown 1992, Bleher, Jutila original papers: not opened. [NOT FOUND] any Delta(x)Delta(kx)
+  statement attributed to them in the sources read.
+
+Gauss circle problem, P(x)P(kx) or P(ax)P(bx):  [NOT FOUND].
+  Two extended searches found no explicit statement. AMRS and Dieguez do not treat it (Dieguez's
+  introduction has no circle analogue). Nearest hits were about different objects: Lester-Wigman,
+  "Around the Gauss circle problem: Hardy's conjecture and the distribution of lattice points near
+  circles", J. London Math. Soc. 2024 (arXiv:2305.03549), and arXiv:2607.13659 "Area correlations related
+  to lattice points in discs" (abstract-level only). The AMRS method (Voronoi/Hardy formula + matching
+  sqrt(an)=sqrt(bm)) would obviously transfer, but no one was found stating it.
+
+======================================================================
+Q2. sum_{n<=x} r_2(n)^2 and sum r_2(n) r_2(kn)
+======================================================================
+
+[READ] M. Kuhleitner, W. G. Nowak, "The average number of solutions of the Diophantine equation
+  U^2+V^2=W^3 and related arithmetic functions", arXiv:math/0307221 (Acta Math. Hungar. 104 (2004) -
+  journal data from memory, not checked).
+  Eq. (4.2):  sum_{n<=x} r(n)^2 = 4 x log x + 16 B_1 x + O(x^{1/2} (log x)^3 log log x).
+  (A later paper, arXiv:0707.1756, quotes the constant as C = 8.0665... [SECONDARY].)
+  History as given in its introduction (READ):
+    - Sierpinski, Prace Mat. Fiz. 18 (1908) 1-59: error O(x^{3/4} log x);
+    - S. Ramanujan, "Some formulae in the analytic theory of numbers", Mess. Math. 45 (1916) 81-84:
+      error O(x^{3/5+eps});
+    - B. M. Wilson, "Proofs of some formulae enunciated by Ramanujan", Proc. London Math. Soc. 21 (1922)
+      235-255: shape 4x log x + Cx + O(x^{1/2+eps});
+    - W. Recknagel, Abh. Math. Sem. Univ. Hamburg 59 (1989) 183-189: O(x^{1/2} log^6 x);
+    - M. Kuhleitner, Grazer Math. Ber. 318 (1993) 63-67: O(x^{1/2} (log x)^{11/3} (log log x)^{1/3});
+    - A. Schinzel (Palanga 1991 proceedings, 1992): remainder is Omega(x^{3/8}).
+  So the standard citation chain "Sierpinski 1908 / Ramanujan 1916 / Wilson 1922 / Kuhleitner-Nowak"
+  is confirmed.
+
+k-dilated version sum_{n<=x} r(n) r(kn):  [NOT FOUND] as a stated theorem.
+  (It is an immediate Euler-product exercise since r/4 is multiplicative, but no citation located.
+  Only additive shifts r(n)r(n+h) turned up, e.g. Connors-Keating, cited in arXiv:1701.04092.)
+
+======================================================================
+Q3. Name for "spectral measure on T^infinity of a function under dilations"
+======================================================================
+
+[READ] N. Frantzikinakis, A. Mountakis, "Recurrence for pretentious systems along generalized
+  Pythagorean triples", arXiv:2508.09778 (v3).
+  Def. 1.3: "A multiplicative action is a quadruple (X, X, mu, T_n)" with T_n invertible measure
+    preserving, T_1 = id, T_m T_n = T_{mn} (so it extends to an action of (Q_{>0}, x)).
+  Sec. 2.3 "Spectral measures": "S^1-valued completely multiplicative functions on Q_{>0} are uniquely
+    determined by their values on N, so we may identify M with the Pontryagin dual of the discrete group
+    (Q_{>0}, x)."  For F in L^2(mu): "The map (Q_{>0}, x) -> C, r/s -> int T_r F . conj(T_s F) dmu is
+    well-defined and positive definite. By the Bochner-Herglotz theorem, there exists a finite Borel
+    measure sigma_F on M (called the spectral measure of F) such that
+    int T_r F . conj(T_s F) dmu = int_M f(r) conj(f(s)) dsigma_F(f) for all r,s in Q_{>0}."
+  Def. 1.4: a multiplicative action is "pretentious" if the spectral measure of every F in L^2(mu) is
+    supported on pretentious multiplicative functions (f ~ chi . n^{it}, Def. 2.1); "aperiodic" is the
+    complementary support.
+  So: the NAME in use is simply "the spectral measure sigma_F of F (for the multiplicative action)",
+  living on M = the compact group of completely multiplicative S^1-valued functions = dual of (Q_{>0},x).
+  They do NOT write "infinite torus" or T^infinity / T^P (M is of course (S^1)^{primes}); no Bohr,
+  no Dirichlet-series language.
+
+[READ, partial] N. Frantzikinakis, "Decomposition results for multiplicative actions and applications",
+  arXiv:2503.15175 (v3). Only the first ~100k characters were read. Theorems 2.3/2.4: F = F_p + F_a with
+  F_p = E(F | X_p), spectral measures supported on pretentious / aperiodic multiplicative functions.
+  No error terms (Delta, psi(x)-x, Goldbach), no Bohr/infinite torus/Dirichlet series in the part read.
+
+[SECONDARY] Related: Charamaras (finitely generated multiplicative actions; cited as [7] in
+  Frantzikinakis-Mountakis); Frantzikinakis-Lemanczyk-de la Rue, "Furstenberg systems of pretentious and
+  MRT multiplicative functions" (arXiv:2304.03121; Ergodic Theory Dynam. Systems 2025) - these are
+  ADDITIVE Furstenberg systems (shift n->n+1) with dilation maps tau_r satisfying T tau_r = tau_r T^r;
+  not a spectral measure under dilations.
+
+[SECONDARY] Bohr side: Hedenmalm-Lindqvist-Seip 1997 (Duke Math. J. 86; arXiv math/9512211) identify the
+  Hilbert space of Dirichlet series with square-summable coefficients with H^2 of the infinite polydisc
+  via the Bohr lift p^{-s} <-> z_p (function theory on Re s > 1/2); "Bohr-Hedenmalm-Lindqvist-Seip
+  theorem" for H^infty (name used in Defant-Schoolmann survey arXiv:1902.02073). Not opened by the
+  sub-agent; no "spectral measure of an error term" there as far as the search summaries show.
+
+Spectral measure on T^infinity computed for an ERROR TERM (Delta(x), psi(x)-x, Goldbach numbers):
+  [NOT FOUND] under that name. BUT in substance AMRS Theorem 1.2 is exactly the Fourier transform of
+  such a measure for Delta: the positive-definite function on Q_{>0}
+      a/b -> lim X^{-3/2} int Delta(x/a)Delta(x/b) dx
+  is given in closed multiplicative (Euler-product) form, so the measure is a product measure over
+  primes. AMRS do not phrase it as a spectral measure / positive-definite function on Q_{>0} / torus;
+  they say "positive multiplicative function" and motivate it by the Nyman autocorrelation A(theta).
+  The Baez-Duarte-Balazard-Landreau-Saias / Balazard-Martin A(theta) papers play the same role for {x}.
+  Nobody was found connecting these to the Frantzikinakis "spectral measure" language. Wintner /
+  Jessen-Wintner / Bohr 1913 originals were not opened.
+
+======================================================================
+Q4. Kakutani dichotomy for products of Poisson kernels over primes
+======================================================================
+
+Closest explicit statement in the refereed literature:
+[SECONDARY] B. J. Cole, T. W. Gamelin, "Representing measures and Hardy spaces for the infinite polydisk
+  algebra", Proc. London Math. Soc. (3) 53 (1986) 112-142, DOI 10.1112/plms/s3-53.1.112.
+  As reported in O. Sovik, "Bounded Jensen measures on the infinite polydisc and extension of Nevanlinna
+  functions to l^2", arXiv:2612.09249 (5 Dec 2026) [READ via arXiv HTML summary, Section 1]:
+    - the product Poisson measure P_zeta . m at a point zeta of the open infinite polydisc is absolutely
+      continuous w.r.t. Haar measure m on T^infinity iff zeta in l^2  (Cole-Gamelin Thms 3.1 and 4.1);
+    - it has bounded density iff zeta in l^1, with norm prod (1+|zeta_j|)/(1-|zeta_j|);
+    - for 1<p<oo a point has a representing measure in L^p(m) iff zeta in l^2;
+    - Jensen measures singular at slowly decaying points of c_0 \ l^2 (Thms 5.3, 5.4).
+  With zeta_p = p^{-s} (or X(p)p^{-s}) this IS your statement: a.c. iff sum_p p^{-2 sigma} < oo iff
+  sigma > 1/2. Cole-Gamelin itself (paywalled) was not opened; whether they invoke Kakutani by name is
+  unknown. Sovik's paper does not cite Kakutani.
+
+[READ, web page only; unrefereed] GitHub repository idolum-ai/riemann-venue (2026; "December afterword"
+  dated 2026-12-01). README states: "the family of product Poisson measures over the primes, at ratios
+  a_p = p^{-sigma}, is mutually singular with product Haar iff sigma <= 1/2 and equivalent to it iff
+  sigma > 1/2", credited to "Kakutani's dichotomy (1948)", claimed machine-checked in Lean 4
+  (RiemannVenue/Kakutani/PoissonDichotomy.lean, name poissonProduct_dichotomy). Self-described claim;
+  code not inspected. This is the only place found that states the prime/sigma=1/2 form verbatim.
+
+[NOT FOUND] the statement in Saksman-Webb (arXiv:1604.08378, arXiv:1609.00027 / Ann. Probab. 48 (2020)
+  2680-2754), Harper (low moments, Forum Math. Pi 2020), or HLS 1997 - searches returned these papers but
+  no absolute-continuity/Kakutani formulation (they were not read in full).
+  General tools that turned up: S. Kakutani, "On equivalence of infinite product measures", Ann. of Math.
+  49 (1948) [citation from memory]; G. Ritter, "On Kakutani's dichotomy theorem", Math. Ann. 239 (1979)
+  35-53; Peyriere / Brown-Moran type results on Riesz products ("On Riesz product measures; mutual
+  absolute continuity and singularity", Ann. Inst. Fourier) [SECONDARY, titles only].
+
+======================================================================
+Recent items (extended search, Dec 2026) on G(N) vs G(kN) / dilation correlations
+======================================================================
+
+No arXiv paper found. Two non-refereed / adjacent items:
+
+1. [READ, web page only; unrefereed] GitHub xlpoistop-prog/goldbach-error-field (Zenodo DOI
+   10.5281/zenodo.24314688, 2026; "Unrefereed. Written by a non-specialist with heavy AI assistance";
+   "No theorem is proved here", "No mechanism claimed").
+   Defines eps(N) = 1 - G(N)/(c_phi S(N)) for a smooth weighted balanced Goldbach count, and
+   c(k) = corr(eps(N), eps(kN)). Reports: c(k) negative at every prime ratio tested (-0.14 at 10^4,
+   -0.047(6) at 10^9), ~0 at k with two distinct prime factors, sign law (-1)^{omega(k)}; field "white
+   in N", Gaussian, sd(eps) ~ log N / sqrt N; test c(3/2)=c(2)c(3)=c(6) shows "3-4 sigma spread".
+   Purely empirical; directly on the G(N)/G(kN) topic. Treat as data to reproduce, not as a result.
+
+2. [READ, abstract only] Tian Caolin, "A Goldbach-Type Problem for Random Multiplicative Functions",
+   arXiv:2611.29521 (22 Nov 2026): sign patterns of a random multiplicative function over pairs a+b=N;
+   main terms N/4, errors a.s. O(N^{1/2+eps}); in the completely multiplicative model the normalised error
+   C_f(N)/sqrt(N log N) has limsup 2 and liminf -2 a.s. Not about dilation correlations, but a fake-prime
+   -model Goldbach statement.
+
+Nothing else found for "dilation correlations of error terms" in the last days.
+
+======================================================================
+URLs consulted
+======================================================================
+https://arxiv.org/abs/2305.06260   https://arxiv.org/pdf/2305.06260
+https://arxiv.org/html/2411.18136
+https://arxiv.org/pdf/1711.09589
+https://arxiv.org/pdf/math/0307221
+https://arxiv.org/html/2508.09778v3   https://arxiv.org/pdf/2508.09778
+https://arxiv.org/html/2503.15175v3
+https://arxiv.org/html/2612.09249
+https://arxiv.org/abs/1512.01509
+https://arxiv.org/abs/2611.29521
+https://github.com/xlpoistop-prog/goldbach-error-field
+https://github.com/idolum-ai/riemann-venue

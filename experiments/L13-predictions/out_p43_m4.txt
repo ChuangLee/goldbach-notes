@@ -1,0 +1,82 @@
+xy p=43 mode=4 k=2: T_k=1 min v=1 eq=40/40 below=0 (v>=p-1 or zero)=0 of which equal rows/cols=0
+xy p=43 mode=4 k=3: T_k=3 min v=3 eq=40/40 below=0 (v>=p-1 or zero)=0 of which equal rows/cols=0
+xy p=43 mode=4 k=4: T_k=6 min v=6 eq=40/40 below=0 (v>=p-1 or zero)=0 of which equal rows/cols=0
+xy p=43 mode=4 k=5: T_k=10 min v=10 eq=40/40 below=0 (v>=p-1 or zero)=0 of which equal rows/cols=0
+xy p=43 mode=4 k=6: T_k=15 min v=15 eq=40/40 below=0 (v>=p-1 or zero)=0 of which equal rows/cols=0
+xy p=43 mode=4 k=7: T_k=21 min v=21 eq=40/40 below=0 (v>=p-1 or zero)=0 of which equal rows/cols=0
+xy p=43 mode=4 k=8: T_k=28 min v=28 eq=40/40 below=0 (v>=p-1 or zero)=0 of which equal rows/cols=0
+xy(x+y) p=43 mode=4 k=2: T_k=1 min v=1 eq=40/40 below=0 (v>=p-1 or zero)=0 of which equal rows/cols=0
+xy(x+y) p=43 mode=4 k=3: T_k=2 min v=2 eq=40/40 below=0 (v>=p-1 or zero)=0 of which equal rows/cols=0
+xy(x+y) p=43 mode=4 k=4: T_k=4 min v=4 eq=40/40 below=0 (v>=p-1 or zero)=0 of which equal rows/cols=0
+xy(x+y) p=43 mode=4 k=5: T_k=7 min v=7 eq=38/40 below=0 (v>=p-1 or zero)=0 of which equal rows/cols=0
+xy(x+y) p=43 mode=4 k=6: T_k=10 min v=10 eq=40/40 below=0 (v>=p-1 or zero)=0 of which equal rows/cols=0
+xy(x+y) p=43 mode=4 k=7: T_k=14 min v=14 eq=40/40 below=0 (v>=p-1 or zero)=0 of which equal rows/cols=0
+xy(x+y) p=43 mode=4 k=8: T_k=19 min v=19 eq=38/40 below=0 (v>=p-1 or zero)=0 of which equal rows/cols=0
+x^2y^2+xy p=43 mode=4 k=2: T_k=1 min v=1 eq=39/40 below=0 (v>=p-1 or zero)=1 of which equal rows/cols=1
+x^2y^2+xy p=43 mode=4 k=3: T_k=2 min v=2 eq=40/40 below=0 (v>=p-1 or zero)=0 of which equal rows/cols=0
+x^2y^2+xy p=43 mode=4 k=4: T_k=4 min v=4 eq=38/40 below=0 (v>=p-1 or zero)=0 of which equal rows/cols=0
+x^2y^2+xy p=43 mode=4 k=5: T_k=6 min v=6 eq=40/40 below=0 (v>=p-1 or zero)=0 of which equal rows/cols=0
+x^2y^2+xy p=43 mode=4 k=6: T_k=9 min v=9 eq=39/40 below=0 (v>=p-1 or zero)=0 of which equal rows/cols=0
+x^2y^2+xy p=43 mode=4 k=7: T_k=12 min v=12 eq=40/40 below=0 (v>=p-1 or zero)=0 of which equal rows/cols=0
+x^2y^2+xy p=43 mode=4 k=8: T_k=16 min v=16 eq=39/40 below=0 (v>=p-1 or zero)=0 of which equal rows/cols=0
+x^3y+xy^3 p=43 mode=4 k=2: T_k=1 min v=1 eq=40/40 below=0 (v>=p-1 or zero)=0 of which equal rows/cols=0
+x^3y+xy^3 p=43 mode=4 k=3: T_k=2 min v=2 eq=38/40 below=0 (v>=p-1 or zero)=0 of which equal rows/cols=0
+x^3y+xy^3 p=43 mode=4 k=4: T_k=4 min v=4 eq=38/40 below=0 (v>=p-1 or zero)=0 of which equal rows/cols=0
+x^3y+xy^3 p=43 mode=4 k=5: T_k=6 min v=6 eq=39/40 below=0 (v>=p-1 or zero)=0 of which equal rows/cols=0
+x^3y+xy^3 p=43 mode=4 k=6: T_k=8 min v=8 eq=38/40 below=0 (v>=p-1 or zero)=0 of which equal rows/cols=0
+x^3y+xy^3 p=43 mode=4 k=7: T_k=11 min v=11 eq=40/40 below=0 (v>=p-1 or zero)=0 of which equal rows/cols=0
+x^3y+xy^3 p=43 mode=4 k=8: T_k=14 min v=14 eq=40/40 below=0 (v>=p-1 or zero)=0 of which equal rows/cols=0
+x^2y p=43 mode=4 k=2: T_k=1 min v=1 eq=40/40 below=0 (v>=p-1 or zero)=0 of which equal rows/cols=0
+x^2y p=43 mode=4 k=3: T_k=3 min v=3 eq=39/40 below=0 (v>=p-1 or zero)=1 of which equal rows/cols=1
+x^2y p=43 mode=4 k=4: T_k=6 min v=6 eq=36/40 below=0 (v>=p-1 or zero)=4 of which equal rows/cols=4
+x^2y p=43 mode=4 k=5: T_k=10 min v=10 eq=31/40 below=0 (v>=p-1 or zero)=9 of which equal rows/cols=9
+x^2y p=43 mode=4 k=6: T_k=15 min v=15 eq=31/40 below=0 (v>=p-1 or zero)=9 of which equal rows/cols=9
+x^2y p=43 mode=4 k=7: T_k=21 min v=21 eq=28/40 below=0 (v>=p-1 or zero)=12 of which equal rows/cols=12
+x^2y p=43 mode=4 k=8: T_k=28 min v=28 eq=20/40 below=0 (v>=p-1 or zero)=20 of which equal rows/cols=20
+x^2y+xy^2+xy p=43 mode=4 k=2: T_k=1 min v=1 eq=40/40 below=0 (v>=p-1 or zero)=0 of which equal rows/cols=0
+x^2y+xy^2+xy p=43 mode=4 k=3: T_k=2 min v=2 eq=40/40 below=0 (v>=p-1 or zero)=0 of which equal rows/cols=0
+x^2y+xy^2+xy p=43 mode=4 k=4: T_k=4 min v=4 eq=40/40 below=0 (v>=p-1 or zero)=0 of which equal rows/cols=0
+x^2y+xy^2+xy p=43 mode=4 k=5: T_k=7 min v=7 eq=38/40 below=0 (v>=p-1 or zero)=0 of which equal rows/cols=0
+x^2y+xy^2+xy p=43 mode=4 k=6: T_k=10 min v=10 eq=40/40 below=0 (v>=p-1 or zero)=0 of which equal rows/cols=0
+x^2y+xy^2+xy p=43 mode=4 k=7: T_k=14 min v=14 eq=40/40 below=0 (v>=p-1 or zero)=0 of which equal rows/cols=0
+x^2y+xy^2+xy p=43 mode=4 k=8: T_k=19 min v=19 eq=40/40 below=0 (v>=p-1 or zero)=0 of which equal rows/cols=0
+x^3y^2+x^2y^3 p=43 mode=4 k=2: T_k=1 min v=1 eq=39/40 below=0 (v>=p-1 or zero)=1 of which equal rows/cols=1
+x^3y^2+x^2y^3 p=43 mode=4 k=3: T_k=2 min v=2 eq=40/40 below=0 (v>=p-1 or zero)=0 of which equal rows/cols=0
+x^3y^2+x^2y^3 p=43 mode=4 k=4: T_k=4 min v=4 eq=40/40 below=0 (v>=p-1 or zero)=0 of which equal rows/cols=0
+x^3y^2+x^2y^3 p=43 mode=4 k=5: T_k=6 min v=6 eq=39/40 below=0 (v>=p-1 or zero)=0 of which equal rows/cols=0
+x^3y^2+x^2y^3 p=43 mode=4 k=6: T_k=8 min v=8 eq=40/40 below=0 (v>=p-1 or zero)=0 of which equal rows/cols=0
+x^3y^2+x^2y^3 p=43 mode=4 k=7: T_k=11 min v=11 eq=38/40 below=0 (v>=p-1 or zero)=0 of which equal rows/cols=0
+x^3y^2+x^2y^3 p=43 mode=4 k=8: T_k=14 min v=14 eq=40/40 below=0 (v>=p-1 or zero)=0 of which equal rows/cols=0
+x^2y^2+x^2y+xy^2 p=43 mode=4 k=2: T_k=1 min v=1 eq=39/40 below=0 (v>=p-1 or zero)=1 of which equal rows/cols=1
+x^2y^2+x^2y+xy^2 p=43 mode=4 k=3: T_k=2 min v=2 eq=40/40 below=0 (v>=p-1 or zero)=0 of which equal rows/cols=0
+x^2y^2+x^2y+xy^2 p=43 mode=4 k=4: T_k=4 min v=4 eq=39/40 below=0 (v>=p-1 or zero)=0 of which equal rows/cols=0
+x^2y^2+x^2y+xy^2 p=43 mode=4 k=5: T_k=6 min v=6 eq=40/40 below=0 (v>=p-1 or zero)=0 of which equal rows/cols=0
+x^2y^2+x^2y+xy^2 p=43 mode=4 k=6: T_k=9 min v=9 eq=40/40 below=0 (v>=p-1 or zero)=0 of which equal rows/cols=0
+x^2y^2+x^2y+xy^2 p=43 mode=4 k=7: T_k=12 min v=12 eq=40/40 below=0 (v>=p-1 or zero)=0 of which equal rows/cols=0
+x^2y^2+x^2y+xy^2 p=43 mode=4 k=8: T_k=16 min v=16 eq=39/40 below=0 (v>=p-1 or zero)=0 of which equal rows/cols=0
+x^2y+y^2 p=43 mode=4 k=2: T_k=1 min v=1 eq=40/40 below=0 (v>=p-1 or zero)=0 of which equal rows/cols=0
+x^2y+y^2 p=43 mode=4 k=3: T_k=3 min v=3 eq=39/40 below=0 (v>=p-1 or zero)=1 of which equal rows/cols=1
+x^2y+y^2 p=43 mode=4 k=4: T_k=6 min v=6 eq=36/40 below=0 (v>=p-1 or zero)=4 of which equal rows/cols=4
+x^2y+y^2 p=43 mode=4 k=5: T_k=10 min v=10 eq=33/40 below=0 (v>=p-1 or zero)=7 of which equal rows/cols=7
+x^2y+y^2 p=43 mode=4 k=6: T_k=15 min v=15 eq=34/40 below=0 (v>=p-1 or zero)=6 of which equal rows/cols=6
+x^2y+y^2 p=43 mode=4 k=7: T_k=21 min v=21 eq=24/40 below=0 (v>=p-1 or zero)=16 of which equal rows/cols=16
+x^2y+y^2 p=43 mode=4 k=8: T_k=28 min v=28 eq=30/40 below=0 (v>=p-1 or zero)=10 of which equal rows/cols=10
+x^3+y^3+xy [designed: pure terms] p=43 mode=4 k=2: T_k=1 min v=1 eq=40/40 below=0 (v>=p-1 or zero)=0 of which equal rows/cols=0
+x^3+y^3+xy [designed: pure terms] p=43 mode=4 k=3: T_k=3 min v=3 eq=40/40 below=0 (v>=p-1 or zero)=0 of which equal rows/cols=0
+x^3+y^3+xy [designed: pure terms] p=43 mode=4 k=4: T_k=5 min v=6 eq=0/40 below=0 (v>=p-1 or zero)=0 of which equal rows/cols=0
+x^3+y^3+xy [designed: pure terms] p=43 mode=4 k=5: T_k=8 min v=10 eq=0/40 below=0 (v>=p-1 or zero)=0 of which equal rows/cols=0
+x^3+y^3+xy [designed: pure terms] p=43 mode=4 k=6: T_k=12 min v=15 eq=0/40 below=0 (v>=p-1 or zero)=0 of which equal rows/cols=0
+x^3+y^3+xy [designed: pure terms] p=43 mode=4 k=7: T_k=16 min v=21 eq=0/40 below=0 (v>=p-1 or zero)=0 of which equal rows/cols=0
+x^3+y^3+xy [designed: pure terms] p=43 mode=4 k=8: T_k=21 min v=28 eq=0/40 below=0 (v>=p-1 or zero)=0 of which equal rows/cols=0
+x^2+y^2 [designed: rank one] p=43 mode=4 k=2: T_k=2 min v=1000000000 eq=0/40 below=0 (v>=p-1 or zero)=40 of which equal rows/cols=0
+x^2+y^2 [designed: rank one] p=43 mode=4 k=3: T_k=6 min v=1000000000 eq=0/40 below=0 (v>=p-1 or zero)=40 of which equal rows/cols=2
+x^2+y^2 [designed: rank one] p=43 mode=4 k=4: T_k=12 min v=1000000000 eq=0/40 below=0 (v>=p-1 or zero)=40 of which equal rows/cols=3
+x^2+y^2 [designed: rank one] p=43 mode=4 k=5: T_k=20 min v=1000000000 eq=0/40 below=0 (v>=p-1 or zero)=40 of which equal rows/cols=8
+x^2+y^2 [designed: rank one] p=43 mode=4 k=6: T_k=30 min v=1000000000 eq=0/40 below=0 (v>=p-1 or zero)=40 of which equal rows/cols=20
+x^2y^2+2x^2y+2xy^2+4xy [designed: translate of x^2y^2] p=43 mode=4 k=2: T_k=1 min v=1 eq=38/40 below=0 (v>=p-1 or zero)=2 of which equal rows/cols=2
+x^2y^2+2x^2y+2xy^2+4xy [designed: translate of x^2y^2] p=43 mode=4 k=3: T_k=2 min v=3 eq=0/40 below=0 (v>=p-1 or zero)=8 of which equal rows/cols=8
+x^2y^2+2x^2y+2xy^2+4xy [designed: translate of x^2y^2] p=43 mode=4 k=4: T_k=4 min v=6 eq=0/40 below=0 (v>=p-1 or zero)=11 of which equal rows/cols=11
+x^2y^2+2x^2y+2xy^2+4xy [designed: translate of x^2y^2] p=43 mode=4 k=5: T_k=6 min v=10 eq=0/40 below=0 (v>=p-1 or zero)=15 of which equal rows/cols=15
+x^2y^2+2x^2y+2xy^2+4xy [designed: translate of x^2y^2] p=43 mode=4 k=6: T_k=9 min v=15 eq=0/40 below=0 (v>=p-1 or zero)=21 of which equal rows/cols=21
+x^2y^2+2x^2y+2xy^2+4xy [designed: translate of x^2y^2] p=43 mode=4 k=7: T_k=12 min v=21 eq=0/40 below=0 (v>=p-1 or zero)=28 of which equal rows/cols=28
+x^2y^2+2x^2y+2xy^2+4xy [designed: translate of x^2y^2] p=43 mode=4 k=8: T_k=16 min v=28 eq=0/40 below=0 (v>=p-1 or zero)=33 of which equal rows/cols=33

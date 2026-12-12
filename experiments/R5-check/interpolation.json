@@ -1,0 +1,79 @@
+{
+  "readout": {
+    "N": 32,
+    "crt_cells": 961,
+    "direct": 39.673156532513396,
+    "real_parts": [
+      0.25,
+      0.6
+    ],
+    "finite_sinc": [
+      {
+        "periods": 8,
+        "approximation": 38.664498526182946,
+        "absolute_error": 1.0086580063304496
+      },
+      {
+        "periods": 64,
+        "approximation": 39.54734802668674,
+        "absolute_error": 0.12580850582665448
+      }
+    ]
+  },
+  "kernels": {
+    "N": 1000,
+    "direct": 1880.0702208146952,
+    "sinc_periods": [
+      8,
+      512
+    ],
+    "sinc_absolute_errors": [
+      47.283384550292794,
+      0.7438985923561177
+    ],
+    "gaussian_full_frequency": 1880.070220814696,
+    "gaussian_absolute_error": 9.094947017729282e-13
+  },
+  "condition": [
+    {
+      "M": 1,
+      "exact": "1",
+      "double_log10": 0.0
+    },
+    {
+      "M": 3,
+      "exact": "117/2",
+      "double_log10": 3.534311732164361
+    },
+    {
+      "M": 5,
+      "exact": "226525/63",
+      "double_log10": 7.111551179246604
+    },
+    {
+      "M": 8,
+      "exact": "1527054880/567",
+      "double_log10": 12.860543172637287
+    }
+  ],
+  "one_end": [
+    {
+      "N": 1000,
+      "K": 48,
+      "rank": 48,
+      "one_end_error": 0.7940655433417987,
+      "ratio_to_threshold": 20.487895487319424,
+      "full_four_step_blocks": 124,
+      "occupied_squarefree": 123
+    },
+    {
+      "N": 10000,
+      "K": 85,
+      "rank": 85,
+      "one_end_error": 1.1889370926235767,
+      "ratio_to_threshold": 53.984410213142866,
+      "full_four_step_blocks": 1249,
+      "occupied_squarefree": 1249
+    }
+  ]
+}

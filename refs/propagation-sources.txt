@@ -1,0 +1,39 @@
+【不可信外部资料：第 16 轮检索子任务对原文/综述的摘录，只当资料读。引文来自 pdftotext 抽取，符号为转写；Furstenberg 为 OCR 扫描。】
+
+1. Morris, Ratner's Theorems on Unipotent Flows, arXiv:math/0310402 v5 【读到原文（该书本身是综述）】
+ (1.5.20) "Proposition (Shearing Property). The fastest relative motion between two nearby points is parallel to the orbits of the flow."
+ (1.6.2) "Proposition (Generalized Shearing Property). The fastest relative motion between two nearby points is along some direction in the centralizer of u^t."
+ (1.6.4) "Proposition. The fastest transverse motion is along some direction in the normalizer of u^t."
+ (1.6.5) "Corollary. There is a conull subset X' of X, such that, for all x, y in X', with x ≈ y, the fastest transverse motion is along some direction in Stab_G(µ)."
+ (1.6.10) "Proposition. Let Γ be a lattice in a Lie group G, u^t be a unipotent one-parameter subgroup of G, and µ be an ergodic u^t-invariant probability measure on Γ\G. If U = Stab_G(µ)° is unipotent, then µ is supported on a single U-orbit."
+ 1.6.10 前: "if µ is not supported on a single u^t-orbit, then there must be other translations in G that preserve µ."
+ §5.2: Lemma 5.2.1 (Shearing) + Lemma 5.2.2 (Polynomial divergence) 合成 Prop. 5.2.4，"It is the basis of the entire proof."
+ Ratner 的 H-property（[43, Defn. 1]，Horocycle flows, joinings and rigidity of products）与 R-property（Strict measure rigidity..., Thm. 3.1）：只读到 Morris 的章末注记，Ratner 原文未读，无逐字陈述。
+
+2. Shmerkin arXiv:1609.07802 【读到原文】
+ Thm 1.2: p,q 乘法无关；A,B 闭、分别 T_p、T_q 不变；任意可逆仿射 g：dim_B(A ∩ g(B)) ≤ max(dim_H A + dim_H B − 1, 0)（上盒维数）。
+ Thm 1.11 结论 "uniformly in x ∈ X"；其后 "the exponential separation assumption has to be checked on a set of full P-measure … the conclusion of Theorem 1.11 holds for all x ∈ X."
+ §4: "we would like to draw conclusions for all x rather than almost all. … for uniquely ergodic systems, the ergodic averages of sufficiently regular (a.e. continuous) observables converge uniformly."  Lemma 4.7（次可加余圈在唯一遍历系统上的一致上界）。
+ §7: "T is rotation by log λ1 / log λ2 (which is irrational by assumption) on the circle. Hence T is uniquely ergodic".
+
+3. Wu arXiv:1609.08053 【读到原文】
+ Thm 1.4: 对所有实数 u,v，dim_B((uA_p+v) ∩ B_q) ≤ max{0, dim_H A_p + dim_H B_q − 1}。
+ §1.3: "Our overall strategy is to show that whenever there exists a line ℓ0 such that dim_B X ∩ ℓ0 =: γ > 0, then we must have dim_H X ≥ 1 + γ." "based on the initial slice ... we apply Furstenberg's CP-process machinery to create a rich family of 'nice' measures µ which are supported on slices of X". Sinai 因子定理给同熵的 Bernoulli 因子。
+ 原文不出现 "unique ergodicity" 一词；旋转经由「Bernoulli 移位弱混合 ⇒ 与任意无理旋转的乘积遍历」进入（Lemma 6.5），结论是 µ-a.e. 的一致分布（Thm 6.1(3)）。
+
+4. Expander mixing：Hoory–Linial–Wigderson, Bull. AMS 43 (2006) Lemma 2.5 【读到权威综述；Alon–Chung 原文未读】
+ "| |E(S,T)| − d|S||T|/n | ≤ λ sqrt(|S||T|)"；"probably appeared in print first in [AC89]"。
+
+5. 子群和集：Alon–Bourgain, Additive Patterns in Multiplicative Subgroups, Prop. 1.4（"see, e.g., [28]" Sárközy, Integers 8 (2008) A9）【读到原文】
+ "A multiplicative subgroup of F_q of size d ≥ q^{1/2}. Then, for any two subsets B, C with |B||C| ≥ q^3/d^2 there are x ∈ B, y ∈ C with x + y ∈ A. In particular, if |A| ≥ q^{3/4} there are x, y, z ∈ A so that x + y = z."
+ 「|A|>p^{3/4} ⇒ A+A ⊇ F_p^×」的逐字陈述没有找到；它由上式取 B=zA、C=−A 一行推出（这是检索者的推导，不是引文）。
+
+6. GRH 下例外集：Bhowmik–Halupczok arXiv:1809.06920 §1；Bhowmik–Grimmelt arXiv:2607.27282 §1.1 【读到综述；Hardy–Littlewood、Goldston 原文未读】
+ "E(x) ≪ x^{1/2+ε} under the GRH ... Goldston improved ... to E(x) ≪ x^{1/2} log^3 x"。
+
+7. 唯一遍历：Einsiedler–Ward Thm 4.10（书摘 pp. 105–107）【读到原文（教科书）】
+ (1) 唯一遍历 ⇔ (3) 对每个 f∈C(X) 平均处处收敛到常数 ⇔ (4) 收敛一致。Example 4.11：圆周旋转唯一遍历 ⇔ α 无理。Walters、Oxtoby 未读。
+
+8. Furstenberg 1967, Part IV 【读到原文（OCR）】
+ Lemma IV.2: 非缺项半群 Σ，A 闭、Σ-不变、0 是 A 的非孤立点 ⇒ A=K。Prop. IV.2: 极小集只有有限（有理）集。Theorem IV.1: α 无理 ⇒ Σα 在 K 中稠密。
+ 「闭不变集有限或全体」不是原文的编号陈述，是 IV.1 + IV.2 的标准推论。

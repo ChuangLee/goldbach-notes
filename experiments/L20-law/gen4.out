@@ -1,0 +1,16 @@
+window 200000 400000 std z 0.3862
+  k= 2  +0.2841(5) | pred +0.0000 (k!|N value)
+  k= 3  +0.2680(5) | pred +0.0000 (k!|N value)
+  k= 5  +0.2254(5) | pred +0.0000 (k!|N value)
+  k= 7  +0.2028(5) | pred +0.0000 (k!|N value)
+  k= 4  +0.2511(5) | pred +0.0000 (k!|N value)
+  k= 6  +0.2494(5) | pred +0.0000 (k!|N value)
+  k=31  +0.3046(4) | pred +0.1684 (k!|N value)
+  k=37  +0.2886(5) | pred +0.1557 (k!|N value)
+window 400000 800000 std z 0.3627
+  k= 2  +0.2229(5) | pred +0.0000 (k!|N value)
+  k= 3  +0.2046(5) | pred +0.0000 (k!|N value)
+  k= 5  +0.1708(5) | pred +0.0000 (k!|N value)
+  k= 7  +0.1491(4) | pred +0.0000 (k!|N value)
+  k= 4  +0.1849(4) | pred +0.0000 (k!|N value)
+  k= 6  +0.1874(5) | pred +0.0000 (k!|N value)

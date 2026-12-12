@@ -1,0 +1,30 @@
+{
+  "all": {
+    "even_candidates": 49999998,
+    "m": 49999,
+    "min_ratio": 0.2124052852233068,
+    "cutoff_ratio": 0.9807382277959205,
+    "next_N": 1412822,
+    "next_ratio": 0.9807382848764601,
+    "cutoff_gap": 5.708053962827364e-08,
+    "min_N": 6,
+    "median_N": 147812.0,
+    "max_N": 6051632,
+    "zero_count": 0,
+    "max_HL_check_error": 5.637712519046545e-13
+  },
+  "upper_half": {
+    "even_candidates": 25000001,
+    "m": 25000,
+    "min_ratio": 0.9914071916218495,
+    "cutoff_ratio": 0.995676614101498,
+    "next_N": 54990590,
+    "next_ratio": 0.9956766900041198,
+    "cutoff_gap": 7.590262185441787e-08,
+    "min_N": 50000338,
+    "median_N": 61626202.0,
+    "max_N": 99980288,
+    "zero_count": 0,
+    "max_HL_check_error": 1.021405182655144e-14
+  }
+}

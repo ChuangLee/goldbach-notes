@@ -1,0 +1,141 @@
+{
+  "actions": {
+    "chain_permutations": 2000,
+    "zolotarev": 2657,
+    "unit_inversion_and_square_kernel": 999,
+    "buium_updates": 40080
+  },
+  "classes": {
+    "counts": {
+      "pari_genus_and_redei": 5697,
+      "prime_h_mod4_mod8": 2234,
+      "r3_fundamental": 4859,
+      "class_number_jacobi": 164,
+      "theta_prime_branch": 1214,
+      "redei_minus1_2_p": 1128,
+      "gauss_all_indices": 4096,
+      "hurwitz_hecke": 698,
+      "mock_coefficients": 400,
+      "near_limit_hurwitz_parity": 125
+    },
+    "near_limit": 53,
+    "four_mod16_cases": {
+      "c=2,abs(a)=5": 204,
+      "c=2,abs(a)=3": 214,
+      "c=0,abs(a)=1": 213,
+      "c=0,abs(a)=7": 186
+    },
+    "mod16_examples": [
+      [
+        41,
+        8,
+        2,
+        5
+      ],
+      [
+        857,
+        32,
+        2,
+        3
+      ],
+      [
+        257,
+        16,
+        0,
+        1
+      ],
+      [
+        337,
+        8,
+        0,
+        7
+      ]
+    ],
+    "first_collision": [
+      65,
+      137,
+      [
+        65,
+        8
+      ],
+      8,
+      8
+    ],
+    "mock_false_primes": 37,
+    "first_coprime6_mock_impostor": 175
+  },
+  "clock": {
+    "rotations": 41666,
+    "prefix_AP_swaps": 996
+  },
+  "geometry": {
+    "boundary_forms": 1645,
+    "evolved_terms": 506,
+    "max_fourier_error": 1.141229231623928e-14,
+    "cyclotomic_orders": 512,
+    "max_cyclotomic_error": 9.099386826154683e-14
+  },
+  "model_rows": 9,
+  "hankel_a_size_rank_stablerank": [
+    [
+      1,
+      16,
+      16,
+      8.199
+    ],
+    [
+      1,
+      32,
+      32,
+      11.572
+    ],
+    [
+      1,
+      64,
+      64,
+      13.42
+    ],
+    [
+      1,
+      128,
+      128,
+      33.954
+    ],
+    [
+      1,
+      256,
+      256,
+      66.809
+    ],
+    [
+      5,
+      16,
+      16,
+      4.967
+    ],
+    [
+      5,
+      32,
+      32,
+      9.579
+    ],
+    [
+      5,
+      64,
+      64,
+      15.677
+    ],
+    [
+      5,
+      128,
+      128,
+      36.943
+    ],
+    [
+      5,
+      256,
+      256,
+      56.855
+    ]
+  ]
+}

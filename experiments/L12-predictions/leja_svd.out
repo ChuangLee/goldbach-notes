@@ -1,0 +1,4 @@
+k=3 trials=200:  min rho=0.2892941358504080641  max rho=2.999759560214549963   (rho_j = sigma_j*H_{j-1}/H_j),  largest log10 cond = 6.142347153594496283
+k=4 trials=200:  min rho=0.12765560580636939367  max rho=3.999349993816872079   (rho_j = sigma_j*H_{j-1}/H_j),  largest log10 cond = 7.921332799787719395
+k=5 trials=100:  min rho=0.08426879263284084625  max rho=4.988700103176897569   (rho_j = sigma_j*H_{j-1}/H_j),  largest log10 cond = 8.963688934254020463
+k=6 trials=40:  min rho=0.04198725199123788785  max rho=5.980462600977129068   (rho_j = sigma_j*H_{j-1}/H_j),  largest log10 cond = 10.440767631286198511

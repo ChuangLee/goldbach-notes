@@ -1,0 +1,91 @@
+不可信外部资料，文本抽取，仅供参考
+来源 URL: https://arxiv.org/pdf/1601.00438 （A）与 https://arxiv.org/pdf/math/0402090 （B）
+（A）M. Akian, R. Bapat, S. Gaubert, "Non-archimedean valuations of eigenvalues of matrix
+     polynomials", arXiv:1601.00438v1 (2016-01-04); Linear Algebra Appl. 498 (2016) 592–627.
+（B）同作者, "Min-plus methods in eigenvalue perturbation theory and generalised
+     Lidskii-Vishik-Ljusternik theorem", arXiv:math/0402090 (v1 2004-02-05, v3 2006-02-16), INRIA RR-5104.
+pdftotext 抽取，花体/粗体字母丢失；[..] 内为抽取者说明。抽取日期 2026-12-11。
+约定：R_min = (R ∪ {+∞}, min, +)，所以下面的「乘积」u(1)···u(k) 是普通加法的和。
+
+==== (A) Abstract ====
+We establish general weak majorization inequalities, relating the leading exponents of
+the eigenvalues of matrices or matrix polynomials over the field of Puiseux series with
+the tropical analogues of eigenvalues. We also show that these inequalities become
+equalities under genericity conditions, and that the leading coefficients of the
+eigenvalues are determined as the eigenvalues of auxiliary matrix polynomials.
+
+==== (A) §4 ====
+Definition 4.1. Let u, v ∈ R_min^n. Let u(1) <= ... <= u(n) (resp. v(1) <= ... <= v(n))
+denote the components of u (resp. v) in increasing order. We say that u is weakly
+(super) majorized by v, and we write u ≺w v, if the following conditions hold:
+      u(1) ··· u(k) >= v(1) ··· v(k)   ∀k = 1, ..., n .      [min-plus 乘积 = 普通和]
+
+Lemma 4.2. Let P, Q ∈ R_min[X] be two formal polynomials of degree n. Then,
+(10)      P >= Q and P_n = Q_n  ==>  R(P) ≺w R(Q) .      [R(P) = P 的热带根序列]
+
+Proposition 4.3 (See [EKL06, Th. 2.1.1]). Let K be an algebraically closed field with a
+(non-archimedean) valuation ν and let P = Σ_{k=0}^n P_k Y^k ∈ K[Y], with P_n = 1.
+Then, the valuations of the roots of P (counted with multiplicities) coincide with
+the roots of the min-plus polynomial ν(P) := ⊕_{k=0}^n ν(P_k) Y^k .
+
+Theorem 4.4. Let K be an algebraically closed field with a (non-archimedean)
+valuation ν. Let A = (A_ij) ∈ K^{n×n}. Then, the sequence of valuations of the
+eigenvalues of A (counted with multiplicities) is weakly majorized by the sequence
+of (algebraic) eigenvalues of the matrix [ν(A)] := (ν(A_ij)) ∈ R_min^{n×n}.
+[「algebraic eigenvalues」= min-plus 特征多项式 per(Y I ⊕ ν(A)) 的热带根]
+
+[证明后的一段] If the minimum in every expression (7) is attained by only one product,
+we have ν(Q) = P in the previous proof, and so, the majorization inequality becomes an
+equality. However, this condition is quite restrictive (it requires each of a family of
+a combinatorial optimization problem to have a unique solution). We shall see in
+the next section that the same conclusion holds under milder assumptions.
+
+==== (A) §7 Genericity for asymptotics of eigenvalues ====
+We consider a matrix A_ε ∈ C^{n×n} and we shall assume that the entries (A_ε)_ij have
+asymptotics of the form:
+(24)   (A_ε)_ij ≃ a_ij ε^{A_ij}, for some matrices a = (a_ij) ∈ C^{n×n}, A = (A_ij) ∈ R_min^{n×n}.
+
+Theorem 7.1. Let A_ε satisfy (24) and let Γ = (γ1 <= ... <= γn) be the sequence of
+min-plus algebraic eigenvalues of A. Assume that the eigenvalues L_ε^1, ..., L_ε^n of A_ε
+(counted with multiplicities) have first order asymptotics, L_ε^i ∼ λ_i ε^{Λ_i},
+and let Λ = (Λ1 <= ... <= Λn). Then, Λ ≺w Γ.
+
+Theorem 7.4. Let A_ε satisfy (24) and let Γ = (γ1 <= ... <= γn) be the sequence of
+min-plus algebraic eigenvalues of A. For generic values of a = (a_ij) ∈ C^{n×n}, the
+eigenvalues L_ε^1, ..., L_ε^n of A_ε (counted with multiplicities) have first order
+asymptotics, L_ε^i ∼ λ_i ε^{Λ_i}, and Λ = (Λ1 <= ... <= Λn) satisfies Λ = Γ.
+
+[引言里的说明] Theorems 7.1 and 7.4 appeared as Theorem 3.8 of the authors' preprint [ABG04a].
+
+==== (A) §8 矩阵多项式 ====
+Theorem 8.1. Let A be as in (28) and (29) and denote by A the min-plus matrix polynomial
+(30) with coefficients A_k as in (29). Assume also that A_d = I ... Then, A has nd min-plus
+algebraic eigenvalues (belonging to R_min). Let Γ = (γ1 <= ... <= γ_nd) be the sequence of
+these eigenvalues. Assume that the eigenvalues L_ε^1, ..., L_ε^nd of A_ε (counted with
+multiplicities) have first order asymptotics, L_ε^i ∼ λ_i ε^{Λ_i}, and let Λ = (Λ1 <= ...).
+Then, Λ ≺w Γ.
+
+==== (B) Theorem 3.8 ====
+Theorem 3.8. Let A ∈ C^{n×n} satisfy (20). Assume that the eigenvalues L_ε^1, ..., L_ε^n
+of A_ε (counted with multiplicities) have first order asymptotics, L_ε^i ∼ λ_i ε^{Λ_i}, and
+denote by Λ = (Λ1 <= ... <= Λn) the sequence of their exponents (counted with
+multiplicities). Let Γ = (γ1 <= ... <= γn) be the sequence of roots of the min-plus
+characteristic polynomial of A. Then,
+(26)      Λ ≺w Γ ,
+and for generic values of a = (a_ij) ∈ C^{n×n}, Λ = Γ.
+
+==== (B) Corollary 7.1（Lidskii 定理作为特例）====
+[设定] Lidskii [Lid65] considers a matrix of the form A_ε = A_0 + ε b, where b ∈ C^{n×n} and
+A_0 is a nilpotent matrix [Jordan 形：大小 q1 > q2 > ... > qk 的块各 m1,...,mk 个]. ...
+Φ_ℓ [是 b 的 (m1+...+mℓ) 阶子阵] obtained by considering only the bottom rows and first
+columns of the Jordan cells of sizes q_i × q_j, i, j = 1, ..., ℓ. ... Φ_0 is the empty matrix.
+
+Corollary 7.1 ([Lid65, Th. 1]). Assume that both Φ_{ℓ−1} and Φ_ℓ are invertible, for
+some 1 <= ℓ <= k, and let λ_1, ..., λ_{m_ℓ} denote the eigenvalues of Schur(Φ_{ℓ−1}, Φ_ℓ).
+Then, A_ε has m_ℓ q_ℓ eigenvalues with asymptotics
+      L_ε ∼ ξ ε^{1/q_ℓ}, where ξ^{q_ℓ} = λ_i and i = 1, ..., m_ℓ
+(for each λ_i, all the q_ℓ-th roots ξ of λ_i are taken).
+... Moro, Burke, and Overton observed that we need not require Φ_ℓ to be invertible in
+Corollary 7.1: when Φ_ℓ is singular, [MBO97, Th. 2.1] shows that to each eigenvalue λ_i of
+Schur(Φ_{ℓ−1}, Φ_ℓ) corresponds q_ℓ eigenvalues of A_ε with asymptotics
+L_ε = ξ ε^{1/q_ℓ} + o(ε^{1/q_ℓ}) where ξ^{q_ℓ} = λ_i.
