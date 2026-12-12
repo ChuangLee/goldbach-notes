@@ -1,8 +1,8 @@
 {
   "repo": "CGandGameEngineLearner/goldbach-proofs",
   "branch": "main",
-  "last_checked_sha": "b4cb6fc85814abdd352422fe0dab33fa0f165bfb",
-  "commit_utc": "2026-12-12T08:28:33Z",
+  "last_checked_sha": "4b97d51d5d16957f1c5fd4cea13d4da123b6bbf3",
+  "commit_utc": "2026-12-12T09:01:09Z",
   "initial_snapshot": "5e4ba051a2c84b5170d8bc807e45a832722a23be",
   "priority_paths": [
     "research/ROADMAP.md",
@@ -95,30 +95,62 @@
       "path": "lean/Conjectures/Erdos/P609.lean",
       "commit": "b4cb6fc85814abdd352422fe0dab33fa0f165bfb",
       "blob": "229ba2bd74cf6f17982abf5eda404b92bc7806bc"
+    },
+    {
+      "id": "Conjectures.Cuts.Assembly4ac23b54d9d098475bd3364c",
+      "path": "lean/Conjectures/Cuts/Assembly4ac23b54d9d098475bd3364c.lean",
+      "commit": "4b97d51d5d16957f1c5fd4cea13d4da123b6bbf3",
+      "blob": "159db8b8d5404ba71d56c3aa6495202517e08ae1"
+    },
+    {
+      "id": "Conjectures.EmberEdisonNumberTheory.FrontierMangoldtRealCutoff",
+      "path": "lean/Conjectures/EmberEdisonNumberTheory/FrontierMangoldtRealCutoff.lean",
+      "commit": "4b97d51d5d16957f1c5fd4cea13d4da123b6bbf3",
+      "blob": "d2b8cd5acd9266df80c6e6affe8c4e50facac5db"
+    },
+    {
+      "id": "Conjectures.EmberEdisonNumberTheory.PrimeGap186PhysicalIntegralInterface",
+      "path": "lean/Conjectures/EmberEdisonNumberTheory/PrimeGap186PhysicalIntegralInterface.lean",
+      "commit": "4b97d51d5d16957f1c5fd4cea13d4da123b6bbf3",
+      "blob": "12a5c91ff1d3bdb3d950bf100838179131d69604"
+    },
+    {
+      "id": "Conjectures.EmberEdisonNumberTheory.PrimeGap186WeightedCandidateCount",
+      "path": "lean/Conjectures/EmberEdisonNumberTheory/PrimeGap186WeightedCandidateCount.lean",
+      "commit": "4b97d51d5d16957f1c5fd4cea13d4da123b6bbf3",
+      "blob": "0f6037b01fd75029a63dcc4a38795d26dd006852"
+    },
+    {
+      "id": "Conjectures.EmberEdisonNumberTheory.SuzukiLowerRosserDensity",
+      "path": "lean/Conjectures/EmberEdisonNumberTheory/SuzukiLowerRosserDensity.lean",
+      "commit": "4b97d51d5d16957f1c5fd4cea13d4da123b6bbf3",
+      "blob": "60b79a45f0e75a70fbbcd728bd831b9ff903cf13"
+    },
+    {
+      "id": "Conjectures.Goldbach.PortAllEvenQuadraticExponentialTail",
+      "path": "lean/Conjectures/Goldbach/PortAllEvenQuadraticExponentialTail.lean",
+      "commit": "4b97d51d5d16957f1c5fd4cea13d4da123b6bbf3",
+      "blob": "d5be9f17dfc5fb49aba4d9e961a97d8acb7514b2"
     }
   ],
   "last_scan": {
-    "notes": "experiments/M07/UPSTREAM.md",
+    "notes": "experiments/M08/UPSTREAM.md",
     "segments": [
       {
-        "base": "94eb6c44fbf2927bc82e57f0ad9a6873693f34b9",
-        "head": "b4cb6fc85814abdd352422fe0dab33fa0f165bfb",
-        "commits": 4,
-        "files": 2
+        "base": "b4cb6fc85814abdd352422fe0dab33fa0f165bfb",
+        "head": "4b97d51d5d16957f1c5fd4cea13d4da123b6bbf3",
+        "commits": 13,
+        "files": 22
       }
     ],
     "related_branches": [
       {
-        "branch": "codex/shifted-prime-square-layers",
-        "commit": "ad2eb173be514a19528d079b59eb5d4628f45f4c"
+        "branch": "research/theta-reflection",
+        "commit": "d1e78d0737e14ba878fdc51e90205f7dccf228a0"
       },
       {
-        "branch": "codex/goldbach-thin-prime-pairs",
-        "commit": "0fb08232728a39a8a2249c8ddd76e569cd04109e"
-      },
-      {
-        "branch": "codex/dyadic-prime-blocks",
-        "commit": "5054190a0d5a7cec50b1a4fbee80f19b0c5084cc"
+        "branch": "goldbach/L-goldbach-log-correlation-iff/348a7270",
+        "commit": "34a70c41483298436f3b094ca1bb40ed4657c4aa"
       }
     ]
   }

@@ -1,0 +1,1 @@
+{"triples":9566,"pair_ties":342186,"tri_basis":1473,"quad_basis":414,"dimensions":[514,100,92],"target":1222,"target_inputs":[1,5,9,15,16,17,22,23,26,27,30,37,40,45,48,49,52,60],"calibration_errors":{"triple":[274,113913,65],"quad":[579,190285,102],"direct":[657,195368,105]}}

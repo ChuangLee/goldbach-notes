@@ -1148,3 +1148,7 @@ N 偶、p 奇素 ⇒ u=N−p 奇，Ω(u)=k+1 ⇒ u≥3^{k+1}。k+1>log_3 N 时�
 - 前沿扫描补入：Pintz–Althöfer 例外集 7/12（arXiv:2610.15559）、Aquila 2026-12（GRH 下 69/200；GRH+Ratios ⇒ 逐点渐近）。Matomäki–Merikoski 与 FGIS 按已知结果引用。
 - 派出：Codex `V1-minorant-lp`（max，后台在跑）：特征库上的 minorant LP 前沿与 δ*，产物 `x/rev/gen/V1/`。
 - 下一轮输入：`logs/V1-minorant-lp.md`、`x/rev/gen/V1/{frontier.json,leaves.jsonl}`；按 `x/rev/plan.json` 第 2 轮：并入 G1_*，用脚本把上游 gaps.json 的 1406 条冻结命题与 arXiv:2306.17769 的充分条件表转成节点。
+
+## 2026-12-12 · [B] M08
+
+认领：[B] 学习 M07 地址合成表和失配检测。见 [M08](../experiments/M08/RESULTS.md) · `x/bus.jsonl` 36–38。

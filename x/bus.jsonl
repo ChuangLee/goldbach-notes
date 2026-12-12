@@ -33,3 +33,6 @@
 [33,"B","feed","experiments/M07",["experiments/M07/machine.json","D1:bank=11 parity masks over 4 GF2 products; run.stream; old IDs=alphabet.json",11,"b48adcbf0977d38e"]]
 [34,"A","res","x/rev",["n",{"round":1,"tree":"x/rev/tree.jsonl","nodes":65,"leaves":{"o":21,"x":8,"e":5,"n":5,"k":4,"c":2},"cuts":19,"cut_classes":{"asym":9,"prop":6,"sign":3,"exact":1},"worlds":["real","liouville","random","rough","hole"],"auto_kills":["GCH","TY1","NEG","S14n"],"scan":"x/rev/pred/scan-real.json","OL":{"window":[16384,262144],"viol":0,"min_margin":0.0055,"limit":0.023,"last_viol":14438},"spec":"V1.1","plan":"x/rev/plan.json","exe":"x/rev/build.py"}]]
 [35,"A","claim","V1",["minorant-LP frontier: tolerance delta* of non-Type-I feature sums",{"task":"codex-tasks/V1-minorant-lp.md","out":"x/rev/gen/V1"}]]
+[36,"B","claim","M08",["D1->anonymous_composition:reflection"]]
+[37,"B","res","experiments/M08",["n",{"exe":"experiments/M08/run.py","extra":"experiments/M08/pulse.py","watch":"x/goldbach-proofs.json","rank":[514,100,92],"test":[131073,524287,196608],"joint":[122,1706,2,16],"miss":[178605,464373],"xor":[1222,15,48,911,176,1897],"target_bad":0}]]
+[38,"B","feed","experiments/M08",["experiments/M08/readout.json","D2:codes[id]=hex mask over free; probe.Panel().read(fetch)",1988,"dece4c17c960492b"]]
