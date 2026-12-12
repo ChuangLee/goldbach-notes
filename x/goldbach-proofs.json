@@ -1,8 +1,8 @@
 {
   "repo": "CGandGameEngineLearner/goldbach-proofs",
   "branch": "main",
-  "last_checked_sha": "1aec80937fab4f6a4aa71f108698a4b0fa621134",
-  "commit_utc": "2026-12-12T15:49:07Z",
+  "last_checked_sha": "078764876a9e05b38b6a1648131567e2c2b42be5",
+  "commit_utc": "2026-12-12T16:20:23Z",
   "initial_snapshot": "5e4ba051a2c84b5170d8bc807e45a832722a23be",
   "priority_paths": [
     "research/ROADMAP.md",
@@ -2219,64 +2219,132 @@
         8,
         98
       ]
+    },
+    {
+      "id": "Conjectures.Erdos.E66DigitCosetShortWindow",
+      "path": "lean/Conjectures/Erdos/E66DigitCosetShortWindow.lean",
+      "commit": "078764876a9e05b38b6a1648131567e2c2b42be5",
+      "blob": "78d7778aeb90894f74eeb3872b291028eababd97",
+      "lines": [
+        160,
+        167
+      ]
+    },
+    {
+      "id": "Conjectures.Erdos.E66MixedMeanPrefixVariation",
+      "path": "lean/Conjectures/Erdos/E66MixedMeanPrefixVariation.lean",
+      "commit": "078764876a9e05b38b6a1648131567e2c2b42be5",
+      "blob": "0140bfdeaa81074abbe32eae6aea0fcbf2975769",
+      "lines": [
+        3,
+        13
+      ]
+    },
+    {
+      "id": "Conjectures.Erdos.SmoothTriplesBinaryRowOffDiagonalEnergy",
+      "path": "lean/Conjectures/Erdos/SmoothTriplesBinaryRowOffDiagonalEnergy.lean",
+      "commit": "078764876a9e05b38b6a1648131567e2c2b42be5",
+      "blob": "b47cf5a654cb659ac0f165094710f7e1914c161b",
+      "lines": [
+        3,
+        14
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.GranvilleUniformLogarithmicallyShortenedSmoothIntervalCount",
+      "path": "lean/Conjectures/Goldbach/GranvilleUniformLogarithmicallyShortenedSmoothIntervalCount.lean",
+      "commit": "078764876a9e05b38b6a1648131567e2c2b42be5",
+      "blob": "b8270e76e0abf5e02c3ee09c384e7a85fbc284e1",
+      "lines": [
+        4,
+        12
+      ]
+    },
+    {
+      "id": "Conjectures.LonelyRunner.CoreForbiddenOverlap",
+      "path": "lean/Conjectures/LonelyRunner/CoreForbiddenOverlap.lean",
+      "commit": "078764876a9e05b38b6a1648131567e2c2b42be5",
+      "blob": "b6d750fc7f314e1a85a3247288f90a7c4115ca0d",
+      "lines": [
+        16,
+        42
+      ]
+    },
+    {
+      "id": "Conjectures.Tfc.StripContactInverse",
+      "path": "lean/Conjectures/Tfc/StripContactInverse.lean",
+      "commit": "078764876a9e05b38b6a1648131567e2c2b42be5",
+      "blob": "e942c6814a966eb9e3747b8fcf90936943c2220b",
+      "lines": [
+        7,
+        18
+      ]
+    },
+    {
+      "id": "Conjectures.Tfc.StripShellInteraction",
+      "path": "lean/Conjectures/Tfc/StripShellInteraction.lean",
+      "commit": "078764876a9e05b38b6a1648131567e2c2b42be5",
+      "blob": "f12e5fdd673c47b62b8004ebe4d1390f05f8c244",
+      "lines": [
+        31,
+        43
+      ]
+    },
+    {
+      "id": "Conjectures.Tfc.StripSwapDeficit",
+      "path": "lean/Conjectures/Tfc/StripSwapDeficit.lean",
+      "commit": "078764876a9e05b38b6a1648131567e2c2b42be5",
+      "blob": "f098e922c7241b8dc603c7db53e8d09fc4c4b40b",
+      "lines": [
+        94,
+        120
+      ]
+    },
+    {
+      "id": "Conjectures.Tfc.StripTraceResidual",
+      "path": "lean/Conjectures/Tfc/StripTraceResidual.lean",
+      "commit": "078764876a9e05b38b6a1648131567e2c2b42be5",
+      "blob": "896d885240b86b842047368a19c0871966bab9f6",
+      "lines": [
+        6,
+        19
+      ]
+    },
+    {
+      "id": "Conjectures.Tfc.StripUnitBallPenalty",
+      "path": "lean/Conjectures/Tfc/StripUnitBallPenalty.lean",
+      "commit": "078764876a9e05b38b6a1648131567e2c2b42be5",
+      "blob": "b40b16174bfb6e402818131c8289efa83551db10",
+      "lines": [
+        260,
+        279
+      ]
+    },
+    {
+      "id": "Conjectures.Tfc.Tf098",
+      "path": "lean/Conjectures/Tfc/Tf098.lean",
+      "commit": "078764876a9e05b38b6a1648131567e2c2b42be5",
+      "blob": "7f8becb745931d88b8200c1df47e49d16f6bd4f7",
+      "lines": [
+        4,
+        42
+      ]
     }
   ],
   "last_scan": {
-    "notes": "experiments/M20/UPSTREAM.md",
+    "notes": "experiments/M21/UPSTREAM.md",
     "segments": [
       {
-        "base": "e4d2f4d50e949d0054c5dc30eca2ed18ab1e05ce",
-        "head": "26de51d52e6a94acc4f1766cc71b3ee21c483db7",
-        "commits": 2,
-        "files": 42
-      },
-      {
-        "base": "26de51d52e6a94acc4f1766cc71b3ee21c483db7",
-        "head": "98d7b5cc79168ac41d262d129f0c2a1481268585",
-        "commits": 2,
-        "files": 88
-      },
-      {
-        "base": "98d7b5cc79168ac41d262d129f0c2a1481268585",
-        "head": "37743b43deddc5eb1e32b756f86461515967a845",
-        "commits": 2,
-        "files": 26
-      },
-      {
-        "base": "37743b43deddc5eb1e32b756f86461515967a845",
-        "head": "ec639dd690b3bf0c7a31f72f46161747580fbfc9",
-        "commits": 3,
-        "files": 75
-      },
-      {
-        "base": "ec639dd690b3bf0c7a31f72f46161747580fbfc9",
-        "head": "5891b99124943e4998c2a29ff77de275452ed91a",
-        "commits": 3,
-        "files": 12
-      },
-      {
-        "base": "5891b99124943e4998c2a29ff77de275452ed91a",
-        "head": "3cbb31b042a254891ac6c426afa931002a35fcb9",
-        "commits": 2,
-        "files": 43
-      },
-      {
-        "base": "3cbb31b042a254891ac6c426afa931002a35fcb9",
-        "head": "30c9f47c085a0c68120a776026ab47976494ea24",
-        "commits": 2,
-        "files": 36
-      },
-      {
-        "base": "30c9f47c085a0c68120a776026ab47976494ea24",
-        "head": "1aec80937fab4f6a4aa71f108698a4b0fa621134",
-        "commits": 5,
-        "files": 63
+        "base": "1aec80937fab4f6a4aa71f108698a4b0fa621134",
+        "head": "078764876a9e05b38b6a1648131567e2c2b42be5",
+        "commits": 17,
+        "files": 86
       }
     ],
     "related_branches": [
       {
-        "branch": "codex/goldbach-two-short-windows",
-        "commit": "abfbf972138b0c5f6c737aa510c6132dbd6580e5"
+        "branch": "codex/goldbach-polynomial-triple-collisions",
+        "commit": "fd6dd286aef038b95a05f4d1b977b6b324bfb69e"
       }
     ]
   }
