@@ -1,8 +1,8 @@
 {
   "repo": "CGandGameEngineLearner/goldbach-proofs",
   "branch": "main",
-  "last_checked_sha": "ce284ab518d44f29745f0dc209aa01b1562d8581",
-  "commit_utc": "2026-12-12T09:31:41Z",
+  "last_checked_sha": "3bc78794b3f70409464444be4bfd0b6457d24cdb",
+  "commit_utc": "2026-12-12T10:02:56Z",
   "initial_snapshot": "5e4ba051a2c84b5170d8bc807e45a832722a23be",
   "priority_paths": [
     "research/ROADMAP.md",
@@ -149,26 +149,64 @@
       "path": "lean/Conjectures/Goldbach/PortSection4IntegerCertificateMarginCast.lean",
       "commit": "ce284ab518d44f29745f0dc209aa01b1562d8581",
       "blob": "4ea8f552c103cbfd9a4c29c532ae36c9683d2368"
+    },
+    {
+      "id": "Conjectures.Goldbach.PortCorradiReflectedLiouvilleAllTargets",
+      "path": "lean/Conjectures/Goldbach/PortCorradiReflectedLiouvilleAllTargets.lean",
+      "commit": "3bc78794b3f70409464444be4bfd0b6457d24cdb",
+      "blob": "e678158004148938900518a1ad591d4d65ce7b66"
+    },
+    {
+      "id": "Conjectures.Goldbach.PortCorradiReflectedMoebiusAllTargets",
+      "path": "lean/Conjectures/Goldbach/PortCorradiReflectedMoebiusAllTargets.lean",
+      "commit": "3bc78794b3f70409464444be4bfd0b6457d24cdb",
+      "blob": "3c4c8fd448831ec636b2aed52c95f3c4566c16b2"
+    },
+    {
+      "id": "Conjectures.Goldbach.PortWangCorrectionGridOccupationEnumeration",
+      "path": "lean/Conjectures/Goldbach/PortWangCorrectionGridOccupationEnumeration.lean",
+      "commit": "3bc78794b3f70409464444be4bfd0b6457d24cdb",
+      "blob": "757189803eeb371d5793811f02f85def0f908bf3"
+    },
+    {
+      "id": "Conjectures.Goldbach.PortWangSquarefreeOccupationFactorialCount",
+      "path": "lean/Conjectures/Goldbach/PortWangSquarefreeOccupationFactorialCount.lean",
+      "commit": "3bc78794b3f70409464444be4bfd0b6457d24cdb",
+      "blob": "1717245bb749f39f8dfc1809dfca6ffca309c5b2"
+    },
+    {
+      "id": "Conjectures.Goldbach.RedSparsePrimeBasisMod357",
+      "path": "lean/Conjectures/Goldbach/RedSparsePrimeBasisMod357.lean",
+      "commit": "3bc78794b3f70409464444be4bfd0b6457d24cdb",
+      "blob": "9d9195cbf88d9a3af47a589b3f74bee1d85f4cf1"
+    },
+    {
+      "id": "Conjectures.Goldbach.FixedDiameterClusterPowerExceptions",
+      "path": "lean/Conjectures/Goldbach/FixedDiameterClusterPowerExceptions.lean",
+      "commit": "3bc78794b3f70409464444be4bfd0b6457d24cdb",
+      "blob": "27e06694771da9d020886fb6fd43f02e16ba38ce"
     }
   ],
   "last_scan": {
-    "notes": "experiments/M09/UPSTREAM.md",
+    "notes": "experiments/M10/UPSTREAM.md",
     "segments": [
       {
-        "base": "4b97d51d5d16957f1c5fd4cea13d4da123b6bbf3",
-        "head": "ce284ab518d44f29745f0dc209aa01b1562d8581",
+        "base": "ce284ab518d44f29745f0dc209aa01b1562d8581",
+        "head": "e038c2a56a22d75872a2058f4d60d3cad2c90c18",
+        "commits": 30,
+        "files": 275
+      },
+      {
+        "base": "e038c2a56a22d75872a2058f4d60d3cad2c90c18",
+        "head": "3bc78794b3f70409464444be4bfd0b6457d24cdb",
         "commits": 25,
-        "files": 80
+        "files": 97
       }
     ],
     "related_branches": [
       {
-        "branch": "codex/local-parity-blind-sieve",
-        "commit": "c92ea0cb1f2558903f60e65ceb90e3c0a0beb761"
-      },
-      {
-        "branch": "research/polish-neg-moments-sieve-parity-copy",
-        "commit": "2e0e277d9b9dd2765996d97f0dcc4cce140577c3"
+        "branch": "codex/goldbach-reflected-major-asymptotic",
+        "commit": "aa5cabffb7d3a373e21624f97c8d6b0c61142c7a"
       }
     ]
   }

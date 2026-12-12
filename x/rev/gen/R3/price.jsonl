@@ -648,3 +648,170 @@
 {"mode": "share", "N": 16384, "set": "u8", "Ns": [16384, 16382, 16378, 16376, 16372, 16364, 16358, 16354], "th2": 0.0, "cols": 5718, "rows": 504, "Bstar_joint": 0.7357, "Bstar_each": [0.4726, 0.4069, 0.544, 0.5474, 0.4278, 0.4003, 0.4039, 0.7357]}
 {"mode": "share", "N": 16384, "set": "u8", "Ns": [16384, 16382, 16378, 16376, 16372, 16364, 16358, 16354], "th2": 0.3, "cols": 5718, "rows": 576, "Bstar_joint": 18.6345, "Bstar_each": [2.496, 2.109, 3.922, 3.9591, 2.2937, 2.2713, 1.8999, 18.571]}
 {"mode": "share", "N": 16384, "set": "u16", "Ns": [16384, 16382, 16378, 16376, 16372, 16364, 16358, 16354, 16348, 16346, 16342, 16336, 16334, 16328, 16322, 16318], "th2": 0.0, "cols": 6223, "rows": 1011, "Bstar_joint": 0.7357, "Bstar_each": [0.4726, 0.4069, 0.544, 0.5474, 0.4278, 0.4003, 0.4039, 0.7357, 0.4902, 0.6612, 0.4626, 0.5121, 0.4529, 0.4757, 0.3922, 0.453]}
+{"mode": "combo", "N": 65536, "pi": {"I3": 0.0, "I.6": -0.0, "I.7": 0.0, "CNT2": 0.2926, "CNT3": -0.0, "CNT4": -0.0, "T.0": 0.0, "T.2": 0.6097, "T.3": 0.832, "RLd": 0.3987, "RC3": -0.0, "WZS": -0.0, "OL": 0.935}, "B0": 0.5021}
+{"mode": "combo", "N": 65536, "pair": ["I3", "I.6"], "Bstar": 0.5021, "pi_joint": 0.0, "pi_max": 0.0}
+{"mode": "combo", "N": 65536, "pair": ["I3", "I.7"], "Bstar": 0.5021, "pi_joint": -0.0, "pi_max": 0.0}
+{"mode": "combo", "N": 65536, "pair": ["I3", "CNT2"], "Bstar": 0.7164, "pi_joint": 0.2992, "pi_max": 0.2926}
+{"mode": "combo", "N": 65536, "pair": ["I3", "CNT3"], "Bstar": 0.5021, "pi_joint": 0.0, "pi_max": 0.0}
+{"mode": "combo", "N": 65536, "pair": ["I3", "CNT4"], "Bstar": 0.5021, "pi_joint": -0.0, "pi_max": 0.0}
+{"mode": "combo", "N": 65536, "pair": ["I3", "T.0"], "Bstar": 0.5021, "pi_joint": 0.0, "pi_max": 0.0}
+{"mode": "combo", "N": 65536, "pair": ["I3", "T.2"], "Bstar": 1.353, "pi_joint": 0.6289, "pi_max": 0.6097}
+{"mode": "combo", "N": 65536, "pair": ["I3", "T.3"], "Bstar": 4.2473, "pi_joint": 0.8818, "pi_max": 0.832}
+{"mode": "combo", "N": 65536, "pair": ["I3", "RLd"], "Bstar": 1.9273, "pi_joint": 0.7395, "pi_max": 0.3987}
+{"mode": "combo", "N": 65536, "pair": ["I3", "RC3"], "Bstar": 0.5021, "pi_joint": 0.0, "pi_max": 0.0}
+{"mode": "combo", "N": 65536, "pair": ["I3", "WZS"], "Bstar": 0.5021, "pi_joint": 0.0, "pi_max": 0.0}
+{"mode": "combo", "N": 65536, "pair": ["I3", "OL"], "Bstar": 11.9905, "pi_joint": 0.9581, "pi_max": 0.935}
+{"mode": "combo", "N": 65536, "pair": ["I.6", "CNT2"], "Bstar": 0.8269, "pi_joint": 0.3928, "pi_max": 0.2926}
+{"mode": "combo", "N": 65536, "pair": ["I.6", "CNT3"], "Bstar": 0.5021, "pi_joint": -0.0, "pi_max": -0.0}
+{"mode": "combo", "N": 65536, "pair": ["I.6", "CNT4"], "Bstar": 0.5021, "pi_joint": 0.0, "pi_max": -0.0}
+{"mode": "combo", "N": 65536, "pair": ["I.6", "T.0"], "Bstar": 0.5021, "pi_joint": -0.0, "pi_max": -0.0}
+{"mode": "combo", "N": 65536, "pair": ["I.6", "T.2"], "Bstar": 1.6461, "pi_joint": 0.695, "pi_max": 0.6097}
+{"mode": "combo", "N": 65536, "pair": ["I.6", "T.3"], "Bstar": 7.4745, "pi_joint": 0.9328, "pi_max": 0.832}
+{"mode": "combo", "N": 65536, "pair": ["I.6", "RLd"], "Bstar": 0.835, "pi_joint": 0.3987, "pi_max": 0.3987}
+{"mode": "combo", "N": 65536, "pair": ["I.6", "RC3"], "Bstar": 0.5021, "pi_joint": -0.0, "pi_max": -0.0}
+{"mode": "combo", "N": 65536, "pair": ["I.6", "WZS"], "Bstar": 0.5021, "pi_joint": -0.0, "pi_max": -0.0}
+{"mode": "combo", "N": 65536, "pair": ["I.6", "OL"], "Bstar": 15.7621, "pi_joint": 0.9681, "pi_max": 0.935}
+{"mode": "combo", "N": 65536, "pair": ["I.7", "CNT2"], "Bstar": 0.9942, "pi_joint": 0.495, "pi_max": 0.2926}
+{"mode": "combo", "N": 65536, "pair": ["I.7", "CNT3"], "Bstar": 0.5021, "pi_joint": 0.0, "pi_max": 0.0}
+{"mode": "combo", "N": 65536, "pair": ["I.7", "CNT4"], "Bstar": 0.5021, "pi_joint": -0.0, "pi_max": 0.0}
+{"mode": "combo", "N": 65536, "pair": ["I.7", "T.0"], "Bstar": 0.5021, "pi_joint": 0.0, "pi_max": 0.0}
+{"mode": "combo", "N": 65536, "pair": ["I.7", "T.2"], "Bstar": 2.038, "pi_joint": 0.7536, "pi_max": 0.6097}
+{"mode": "combo", "N": 65536, "cut": ["I.7", "T.3"], "bottleneck": 0.832, "sum": 0.832}
+{"mode": "combo", "N": 65536, "pair": ["I.7", "RLd"], "Bstar": 0.8411, "pi_joint": 0.4031, "pi_max": 0.3987}
+{"mode": "combo", "N": 65536, "pair": ["I.7", "RC3"], "Bstar": 0.5021, "pi_joint": -0.0, "pi_max": 0.0}
+{"mode": "combo", "N": 65536, "pair": ["I.7", "WZS"], "Bstar": 0.5021, "pi_joint": -0.0, "pi_max": 0.0}
+{"mode": "combo", "N": 65536, "cut": ["I.7", "OL"], "bottleneck": 0.935, "sum": 0.935}
+{"mode": "combo", "N": 65536, "pair": ["CNT2", "CNT3"], "Bstar": 3.4339, "pi_joint": 0.8538, "pi_max": 0.2926}
+{"mode": "combo", "N": 65536, "pair": ["CNT2", "CNT4"], "Bstar": 0.7799, "pi_joint": 0.3562, "pi_max": 0.2926}
+{"mode": "combo", "N": 65536, "pair": ["CNT2", "T.0"], "Bstar": 0.7439, "pi_joint": 0.3251, "pi_max": 0.2926}
+{"mode": "combo", "N": 65536, "pair": ["CNT2", "T.2"], "Bstar": 1.3156, "pi_joint": 0.6184, "pi_max": 0.6097}
+{"mode": "combo", "N": 65536, "pair": ["CNT2", "T.3"], "Bstar": 3.0577, "pi_joint": 0.8358, "pi_max": 0.832}
+{"mode": "combo", "N": 65536, "pair": ["CNT2", "RLd"], "Bstar": 0.8643, "pi_joint": 0.4191, "pi_max": 0.3987}
+{"mode": "combo", "N": 65536, "pair": ["CNT2", "RC3"], "Bstar": 0.7097, "pi_joint": 0.2926, "pi_max": 0.2926}
+{"mode": "combo", "N": 65536, "pair": ["CNT2", "WZS"], "Bstar": 0.7097, "pi_joint": 0.2926, "pi_max": 0.2926}
+{"mode": "combo", "N": 65536, "pair": ["CNT2", "OL"], "Bstar": 7.7283, "pi_joint": 0.935, "pi_max": 0.935}
+{"mode": "combo", "N": 65536, "pair": ["CNT3", "CNT4"], "Bstar": 0.5021, "pi_joint": -0.0, "pi_max": -0.0}
+{"mode": "combo", "N": 65536, "pair": ["CNT3", "T.0"], "Bstar": 3.6165, "pi_joint": 0.8612, "pi_max": -0.0}
+{"mode": "combo", "N": 65536, "pair": ["CNT3", "T.2"], "Bstar": 17.2186, "pi_joint": 0.9708, "pi_max": 0.6097}
+{"mode": "combo", "N": 65536, "cut": ["CNT3", "T.3"], "bottleneck": 0.832, "sum": 0.832}
+{"mode": "combo", "N": 65536, "pair": ["CNT3", "RLd"], "Bstar": 0.835, "pi_joint": 0.3987, "pi_max": 0.3987}
+{"mode": "combo", "N": 65536, "pair": ["CNT3", "RC3"], "Bstar": 0.5021, "pi_joint": -0.0, "pi_max": -0.0}
+{"mode": "combo", "N": 65536, "pair": ["CNT3", "WZS"], "Bstar": 0.5021, "pi_joint": -0.0, "pi_max": -0.0}
+{"mode": "combo", "N": 65536, "pair": ["CNT3", "OL"], "Bstar": 7.7283, "pi_joint": 0.935, "pi_max": 0.935}
+{"mode": "combo", "N": 65536, "pair": ["CNT4", "T.0"], "Bstar": 0.7341, "pi_joint": 0.3161, "pi_max": -0.0}
+{"mode": "combo", "N": 65536, "pair": ["CNT4", "T.2"], "Bstar": 1.3446, "pi_joint": 0.6266, "pi_max": 0.6097}
+{"mode": "combo", "N": 65536, "pair": ["CNT4", "T.3"], "Bstar": 3.115, "pi_joint": 0.8388, "pi_max": 0.832}
+{"mode": "combo", "N": 65536, "pair": ["CNT4", "RLd"], "Bstar": 0.835, "pi_joint": 0.3987, "pi_max": 0.3987}
+{"mode": "combo", "N": 65536, "pair": ["CNT4", "RC3"], "Bstar": 0.5021, "pi_joint": 0.0, "pi_max": -0.0}
+{"mode": "combo", "N": 65536, "pair": ["CNT4", "WZS"], "Bstar": 0.5021, "pi_joint": -0.0, "pi_max": -0.0}
+{"mode": "combo", "N": 65536, "pair": ["CNT4", "OL"], "Bstar": 7.7283, "pi_joint": 0.935, "pi_max": 0.935}
+{"mode": "combo", "N": 65536, "pair": ["T.0", "RLd"], "Bstar": 0.835, "pi_joint": 0.3987, "pi_max": 0.3987}
+{"mode": "combo", "N": 65536, "pair": ["T.0", "RC3"], "Bstar": 0.5021, "pi_joint": 0.0, "pi_max": 0.0}
+{"mode": "combo", "N": 65536, "pair": ["T.0", "WZS"], "Bstar": 0.5021, "pi_joint": -0.0, "pi_max": 0.0}
+{"mode": "combo", "N": 65536, "pair": ["T.0", "OL"], "Bstar": 7.7283, "pi_joint": 0.935, "pi_max": 0.935}
+{"mode": "combo", "N": 65536, "pair": ["T.2", "RLd"], "Bstar": 1.3228, "pi_joint": 0.6204, "pi_max": 0.6097}
+{"mode": "combo", "N": 65536, "pair": ["T.2", "RC3"], "Bstar": 1.2865, "pi_joint": 0.6097, "pi_max": 0.6097}
+{"mode": "combo", "N": 65536, "pair": ["T.2", "WZS"], "Bstar": 1.2865, "pi_joint": 0.6097, "pi_max": 0.6097}
+{"mode": "combo", "N": 65536, "pair": ["T.2", "OL"], "Bstar": 7.7283, "pi_joint": 0.935, "pi_max": 0.935}
+{"mode": "combo", "N": 65536, "pair": ["T.3", "RLd"], "Bstar": 2.9886, "pi_joint": 0.832, "pi_max": 0.832}
+{"mode": "combo", "N": 65536, "pair": ["T.3", "RC3"], "Bstar": 2.9886, "pi_joint": 0.832, "pi_max": 0.832}
+{"mode": "combo", "N": 65536, "pair": ["T.3", "WZS"], "Bstar": 2.9886, "pi_joint": 0.832, "pi_max": 0.832}
+{"mode": "combo", "N": 65536, "pair": ["T.3", "OL"], "Bstar": 8.2231, "pi_joint": 0.9389, "pi_max": 0.935}
+{"mode": "combo", "N": 65536, "pair": ["RLd", "RC3"], "Bstar": 1.2283, "pi_joint": 0.5912, "pi_max": 0.3987}
+{"mode": "combo", "N": 65536, "pair": ["RLd", "WZS"], "Bstar": 0.835, "pi_joint": 0.3987, "pi_max": 0.3987}
+{"mode": "combo", "N": 65536, "pair": ["RLd", "OL"], "Bstar": 7.7283, "pi_joint": 0.935, "pi_max": 0.935}
+{"mode": "combo", "N": 65536, "pair": ["RC3", "WZS"], "Bstar": 0.5021, "pi_joint": -0.0, "pi_max": -0.0}
+{"mode": "combo", "N": 65536, "pair": ["RC3", "OL"], "Bstar": 7.7283, "pi_joint": 0.935, "pi_max": 0.935}
+{"mode": "combo", "N": 65536, "cut": ["WZS", "OL"], "bottleneck": 0.935, "sum": 0.935}
+{"mode": "combo", "N": 65536, "cut": ["I3", "I.6", "OL"], "bottleneck": 0.935, "sum": 0.935}
+{"mode": "combo", "N": 65536, "cut": ["I3", "CNT3", "T.2"], "bottleneck": 0.6097, "sum": 0.6097}
+{"mode": "combo", "N": 65536, "cut": ["I3", "RLd", "RC3"], "bottleneck": 0.3987, "sum": 0.3987}
+{"mode": "combo", "N": 65536, "cut": ["I.6", "CNT2", "CNT3"], "bottleneck": 0.2926, "sum": 0.2926}
+{"mode": "combo", "N": 65536, "cut": ["I.6", "CNT3", "T.2"], "bottleneck": 0.6097, "sum": 0.6097}
+{"mode": "combo", "N": 65536, "cut": ["I.7", "CNT2", "CNT3"], "bottleneck": 0.2926, "sum": 0.2926}
+{"mode": "combo", "N": 65536, "cut": ["I.7", "CNT3", "T.0"], "bottleneck": 0.0, "sum": 0.0}
+{"mode": "combo", "N": 65536, "cut": ["I.7", "CNT3", "T.2"], "bottleneck": 0.6097, "sum": 0.6097}
+{"mode": "combo", "N": 262144, "pi": {"I3": -0.0, "I.6": 0.0093, "I.7": 0.011, "CNT2": 0.2944, "CNT3": -0.0, "CNT4": 0.0, "T.0": -0.0, "T.2": 0.5357, "T.3": 0.8625, "RLd": 0.3836, "RC3": 0.0, "WZS": 0.0, "OL": 0.9519}, "B0": 0.5131}
+{"mode": "combo", "N": 262144, "pair": ["I3", "I.6"], "Bstar": 0.5179, "pi_joint": 0.0093, "pi_max": 0.0093}
+{"mode": "combo", "N": 262144, "pair": ["I3", "I.7"], "Bstar": 0.5188, "pi_joint": 0.011, "pi_max": 0.011}
+{"mode": "combo", "N": 262144, "pair": ["I3", "CNT2"], "Bstar": 0.7339, "pi_joint": 0.3009, "pi_max": 0.2944}
+{"mode": "combo", "N": 262144, "pair": ["I3", "CNT3"], "Bstar": 0.5131, "pi_joint": -0.0, "pi_max": -0.0}
+{"mode": "combo", "N": 262144, "pair": ["I3", "CNT4"], "Bstar": 0.5131, "pi_joint": 0.0, "pi_max": -0.0}
+{"mode": "combo", "N": 262144, "pair": ["I3", "T.0"], "Bstar": 0.5131, "pi_joint": -0.0, "pi_max": -0.0}
+{"mode": "combo", "N": 262144, "pair": ["I3", "T.2"], "Bstar": 1.1354, "pi_joint": 0.5481, "pi_max": 0.5357}
+{"mode": "combo", "N": 262144, "pair": ["I3", "T.3"], "Bstar": 6.0224, "pi_joint": 0.9148, "pi_max": 0.8625}
+{"mode": "combo", "N": 262144, "pair": ["I3", "RLd"], "Bstar": 1.9533, "pi_joint": 0.7373, "pi_max": 0.3836}
+{"mode": "combo", "N": 262144, "pair": ["I3", "RC3"], "Bstar": 0.5131, "pi_joint": 0.0, "pi_max": -0.0}
+{"mode": "combo", "N": 262144, "pair": ["I3", "WZS"], "Bstar": 0.5131, "pi_joint": 0.0, "pi_max": -0.0}
+{"mode": "combo", "N": 262144, "pair": ["I3", "OL"], "Bstar": 12.7385, "pi_joint": 0.9597, "pi_max": 0.9519}
+{"mode": "combo", "N": 262144, "pair": ["I.6", "CNT2"], "Bstar": 0.8533, "pi_joint": 0.3987, "pi_max": 0.2944}
+{"mode": "combo", "N": 262144, "pair": ["I.6", "CNT3"], "Bstar": 0.5179, "pi_joint": 0.0093, "pi_max": 0.0093}
+{"mode": "combo", "N": 262144, "pair": ["I.6", "CNT4"], "Bstar": 0.5179, "pi_joint": 0.0093, "pi_max": 0.0093}
+{"mode": "combo", "N": 262144, "pair": ["I.6", "T.0"], "Bstar": 0.5179, "pi_joint": 0.0093, "pi_max": 0.0093}
+{"mode": "combo", "N": 262144, "pair": ["I.6", "T.2"], "Bstar": 1.447, "pi_joint": 0.6454, "pi_max": 0.5357}
+{"mode": "combo", "N": 262144, "pair": ["I.6", "T.3"], "Bstar": 22.2618, "pi_joint": 0.977, "pi_max": 0.8625}
+{"mode": "combo", "N": 262144, "pair": ["I.6", "RLd"], "Bstar": 0.8474, "pi_joint": 0.3945, "pi_max": 0.3836}
+{"mode": "combo", "N": 262144, "pair": ["I.6", "RC3"], "Bstar": 0.5179, "pi_joint": 0.0093, "pi_max": 0.0093}
+{"mode": "combo", "N": 262144, "pair": ["I.6", "WZS"], "Bstar": 0.5179, "pi_joint": 0.0093, "pi_max": 0.0093}
+{"mode": "combo", "N": 262144, "pair": ["I.6", "OL"], "Bstar": 27.0265, "pi_joint": 0.981, "pi_max": 0.9519}
+{"mode": "combo", "N": 262144, "pair": ["I.7", "CNT2"], "Bstar": 1.0967, "pi_joint": 0.5321, "pi_max": 0.2944}
+{"mode": "combo", "N": 262144, "pair": ["I.7", "CNT3"], "Bstar": 0.5188, "pi_joint": 0.011, "pi_max": 0.011}
+{"mode": "combo", "N": 262144, "pair": ["I.7", "CNT4"], "Bstar": 0.5188, "pi_joint": 0.011, "pi_max": 0.011}
+{"mode": "combo", "N": 262144, "pair": ["I.7", "T.0"], "Bstar": 0.5188, "pi_joint": 0.011, "pi_max": 0.011}
+{"mode": "combo", "N": 262144, "pair": ["I.7", "T.2"], "Bstar": 1.887, "pi_joint": 0.7281, "pi_max": 0.5357}
+{"mode": "combo", "N": 262144, "cut": ["I.7", "T.3"], "bottleneck": 0.8625, "sum": 0.8735}
+{"mode": "combo", "N": 262144, "pair": ["I.7", "RLd"], "Bstar": 0.8507, "pi_joint": 0.3969, "pi_max": 0.3836}
+{"mode": "combo", "N": 262144, "pair": ["I.7", "RC3"], "Bstar": 0.5188, "pi_joint": 0.011, "pi_max": 0.011}
+{"mode": "combo", "N": 262144, "pair": ["I.7", "WZS"], "Bstar": 0.5188, "pi_joint": 0.011, "pi_max": 0.011}
+{"mode": "combo", "N": 262144, "cut": ["I.7", "OL"], "bottleneck": 0.9519, "sum": 0.9629}
+{"mode": "combo", "N": 262144, "pair": ["CNT2", "CNT3"], "Bstar": 3.0974, "pi_joint": 0.8343, "pi_max": 0.2944}
+{"mode": "combo", "N": 262144, "pair": ["CNT2", "CNT4"], "Bstar": 0.8064, "pi_joint": 0.3637, "pi_max": 0.2944}
+{"mode": "combo", "N": 262144, "pair": ["CNT2", "T.0"], "Bstar": 0.7833, "pi_joint": 0.3449, "pi_max": 0.2944}
+{"mode": "combo", "N": 262144, "pair": ["CNT2", "T.2"], "Bstar": 1.1358, "pi_joint": 0.5482, "pi_max": 0.5357}
+{"mode": "combo", "N": 262144, "pair": ["CNT2", "T.3"], "Bstar": 3.954, "pi_joint": 0.8702, "pi_max": 0.8625}
+{"mode": "combo", "N": 262144, "pair": ["CNT2", "RLd"], "Bstar": 0.8885, "pi_joint": 0.4225, "pi_max": 0.3836}
+{"mode": "combo", "N": 262144, "pair": ["CNT2", "RC3"], "Bstar": 0.7272, "pi_joint": 0.2944, "pi_max": 0.2944}
+{"mode": "combo", "N": 262144, "pair": ["CNT2", "WZS"], "Bstar": 0.7272, "pi_joint": 0.2944, "pi_max": 0.2944}
+{"mode": "combo", "N": 262144, "pair": ["CNT2", "OL"], "Bstar": 10.6596, "pi_joint": 0.9519, "pi_max": 0.9519}
+{"mode": "combo", "N": 262144, "pair": ["CNT3", "CNT4"], "Bstar": 0.5131, "pi_joint": 0.0, "pi_max": -0.0}
+{"mode": "combo", "N": 262144, "pair": ["CNT3", "T.0"], "Bstar": 1.5261, "pi_joint": 0.6638, "pi_max": -0.0}
+{"mode": "combo", "N": 262144, "pair": ["CNT3", "T.2"], "Bstar": 15.6284, "pi_joint": 0.9672, "pi_max": 0.5357}
+{"mode": "combo", "N": 262144, "cut": ["CNT3", "T.3"], "bottleneck": 0.8625, "sum": 0.8625}
+{"mode": "combo", "N": 262144, "pair": ["CNT3", "RLd"], "Bstar": 0.8325, "pi_joint": 0.3836, "pi_max": 0.3836}
+{"mode": "combo", "N": 262144, "pair": ["CNT3", "RC3"], "Bstar": 0.5131, "pi_joint": 0.0, "pi_max": -0.0}
+{"mode": "combo", "N": 262144, "pair": ["CNT3", "WZS"], "Bstar": 0.5131, "pi_joint": 0.0, "pi_max": -0.0}
+{"mode": "combo", "N": 262144, "pair": ["CNT3", "OL"], "Bstar": 10.6596, "pi_joint": 0.9519, "pi_max": 0.9519}
+{"mode": "combo", "N": 262144, "pair": ["CNT4", "T.0"], "Bstar": 0.768, "pi_joint": 0.3319, "pi_max": 0.0}
+{"mode": "combo", "N": 262144, "pair": ["CNT4", "T.2"], "Bstar": 1.1616, "pi_joint": 0.5583, "pi_max": 0.5357}
+{"mode": "combo", "N": 262144, "pair": ["CNT4", "T.3"], "Bstar": 3.9595, "pi_joint": 0.8704, "pi_max": 0.8625}
+{"mode": "combo", "N": 262144, "pair": ["CNT4", "RLd"], "Bstar": 0.8325, "pi_joint": 0.3836, "pi_max": 0.3836}
+{"mode": "combo", "N": 262144, "pair": ["CNT4", "RC3"], "Bstar": 0.5131, "pi_joint": -0.0, "pi_max": 0.0}
+{"mode": "combo", "N": 262144, "pair": ["CNT4", "WZS"], "Bstar": 0.5131, "pi_joint": 0.0, "pi_max": 0.0}
+{"mode": "combo", "N": 262144, "pair": ["CNT4", "OL"], "Bstar": 10.6596, "pi_joint": 0.9519, "pi_max": 0.9519}
+{"mode": "combo", "N": 262144, "pair": ["T.0", "RLd"], "Bstar": 0.8325, "pi_joint": 0.3836, "pi_max": 0.3836}
+{"mode": "combo", "N": 262144, "pair": ["T.0", "RC3"], "Bstar": 0.5131, "pi_joint": -0.0, "pi_max": -0.0}
+{"mode": "combo", "N": 262144, "pair": ["T.0", "WZS"], "Bstar": 0.5131, "pi_joint": 0.0, "pi_max": -0.0}
+{"mode": "combo", "N": 262144, "pair": ["T.0", "OL"], "Bstar": 10.6596, "pi_joint": 0.9519, "pi_max": 0.9519}
+{"mode": "combo", "N": 262144, "pair": ["T.2", "RLd"], "Bstar": 1.1529, "pi_joint": 0.5549, "pi_max": 0.5357}
+{"mode": "combo", "N": 262144, "pair": ["T.2", "RC3"], "Bstar": 1.1052, "pi_joint": 0.5357, "pi_max": 0.5357}
+{"mode": "combo", "N": 262144, "pair": ["T.2", "WZS"], "Bstar": 1.1052, "pi_joint": 0.5357, "pi_max": 0.5357}
+{"mode": "combo", "N": 262144, "pair": ["T.2", "OL"], "Bstar": 10.6596, "pi_joint": 0.9519, "pi_max": 0.9519}
+{"mode": "combo", "N": 262144, "pair": ["T.3", "RLd"], "Bstar": 3.7325, "pi_joint": 0.8625, "pi_max": 0.8625}
+{"mode": "combo", "N": 262144, "pair": ["T.3", "RC3"], "Bstar": 3.7325, "pi_joint": 0.8625, "pi_max": 0.8625}
+{"mode": "combo", "N": 262144, "pair": ["T.3", "WZS"], "Bstar": 3.7325, "pi_joint": 0.8625, "pi_max": 0.8625}
+{"mode": "combo", "N": 262144, "pair": ["T.3", "OL"], "Bstar": 10.9145, "pi_joint": 0.953, "pi_max": 0.9519}
+{"mode": "combo", "N": 262144, "pair": ["RLd", "RC3"], "Bstar": 1.2223, "pi_joint": 0.5802, "pi_max": 0.3836}
+{"mode": "combo", "N": 262144, "pair": ["RLd", "WZS"], "Bstar": 0.8325, "pi_joint": 0.3836, "pi_max": 0.3836}
+{"mode": "combo", "N": 262144, "pair": ["RLd", "OL"], "Bstar": 10.6596, "pi_joint": 0.9519, "pi_max": 0.9519}
+{"mode": "combo", "N": 262144, "pair": ["RC3", "WZS"], "Bstar": 0.5131, "pi_joint": -0.0, "pi_max": 0.0}
+{"mode": "combo", "N": 262144, "pair": ["RC3", "OL"], "Bstar": 10.6596, "pi_joint": 0.9519, "pi_max": 0.9519}
+{"mode": "combo", "N": 262144, "cut": ["WZS", "OL"], "bottleneck": 0.9519, "sum": 0.9519}
+{"mode": "combo", "N": 262144, "cut": ["I3", "I.6", "T.3"], "bottleneck": 0.8625, "sum": 0.8718}
+{"mode": "combo", "N": 262144, "cut": ["I3", "I.6", "OL"], "bottleneck": 0.9519, "sum": 0.9612}
+{"mode": "combo", "N": 262144, "cut": ["I3", "RLd", "RC3"], "bottleneck": 0.3836, "sum": 0.3836}
+{"mode": "combo", "N": 262144, "cut": ["I.6", "CNT2", "CNT3"], "bottleneck": 0.2944, "sum": 0.3037}
+{"mode": "combo", "N": 262144, "cut": ["I.6", "CNT3", "T.2"], "bottleneck": 0.5357, "sum": 0.545}
+{"mode": "combo", "N": 262144, "cut": ["I.6", "T.3", "OL"], "bottleneck": 0.9519, "sum": 1.8237}
+{"mode": "combo", "N": 262144, "cut": ["I.7", "CNT2", "CNT3"], "bottleneck": 0.2944, "sum": 0.3054}
+{"mode": "combo", "N": 262144, "cut": ["I.7", "CNT3", "T.2"], "bottleneck": 0.5357, "sum": 0.5467}
+{"mode": "combo", "N": 262144, "cut": ["I.7", "RLd", "RC3"], "bottleneck": 0.3836, "sum": 0.3946}

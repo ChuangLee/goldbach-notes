@@ -104,14 +104,8 @@ struct Decoder {
     }
 };
 
-int main(int argc,char **argv) {
-    if (argc!=4) return 1;
-    int n=atoi(argv[1]), workers=atoi(argv[2]);
+static vector<uint8_t> colors(int n, unsigned mode) {
     assert(n%2==1 && n<(1<<28));
-    unsigned mode=atoi(argv[3]);
-    bool rev=mode&1;
-    auto machine=make_unique<Decoder>();
-    machine->read();
     vector<uint8_t> raw(n+1);
     for (int k=0;k<4;++k) {
         int a=array<int,4>{-2,1,2,4}[k], r=array<int,4>{2,1,0,0}[k];
@@ -132,6 +126,18 @@ int main(int argc,char **argv) {
             x=vocab[seed%vocab.size()];
         }
     }
+    return raw;
+}
+
+#ifndef M09_TAPE_LIBRARY
+int main(int argc,char **argv) {
+    if (argc!=4) return 1;
+    int n=atoi(argv[1]), workers=atoi(argv[2]);
+    unsigned mode=atoi(argv[3]);
+    bool rev=mode&1;
+    auto machine=make_unique<Decoder>();
+    machine->read();
+    auto raw=colors(n,mode);
     parallel(machine->jobs.size(),workers,[&](int i,int) {
         machine->jobs[i].fold(raw,rev);
     });
@@ -147,3 +153,4 @@ int main(int argc,char **argv) {
     for (auto &v:out) if (!v.empty())
         if (fwrite(v.data(),sizeof(Record),v.size(),stdout)!=v.size()) return 2;
 }
+#endif
