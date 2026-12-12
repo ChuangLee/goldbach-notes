@@ -1,0 +1,14 @@
+{
+  "height": 384,
+  "reference": 521,
+  "fit_fields": [2, 3, 5],
+  "fit_height": 64,
+  "transfer_fields": [7, 11, 13, 17, 19, 23, 29, 31, 37],
+  "forecast": {
+    "mask": ["and", ["jump", "reference", "n"], ["eq", ["mod", "n", ["mul", 2, "q"]], 1]],
+    "jump_delta": -1,
+    "open_delta": 1,
+    "closed_delta": 0,
+    "generated_rank_delta": 0
+  }
+}
