@@ -1,6 +1,6 @@
 # refs · 外部资料
 
-本目录公开收录的是**节选与查证笔记**（文件开头都标了「不可信外部资料」）。项目期间还取回过下列文献的全文抽取，出于版权考虑不在此分发，只列来源。文件名是项目内部笔记引用它们时用的名字。
+本目录收录文献节选与查证笔记。下表是项目用到的其余文献的来源；文件名是笔记里引用它们时用的名字。
 
 | 项目内文件名 | 来源 |
 |---|---|
@@ -23,5 +23,3 @@
 | tate-residues-1968 | J. Tate, Ann. Sci. ENS (4) 1 (1968) 149–159 |
 | galerne-covariogram | B. Galerne, Image Anal. Stereol. 30 (2011) 39–51 |
 | landau-widom-1980、widom-szego-commutator、spitzer-identity、curto-fialkow-flat-extension、avron-seiler-simon-1994、adk-reciprocity | 相应经典文献的定理陈述抽取（出处见引用它们的笔记） |
-
-各条文献实际读到什么程度（原文、综述、仅摘要），以引用它的那份笔记里的说明为准。
