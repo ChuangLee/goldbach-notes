@@ -1,0 +1,110 @@
+{
+  "limit": 2097151,
+  "odd_test_cells": 1046528,
+  "errors_fp_first": {
+    "0,0": [
+      51515,
+      51515,
+      [
+        4107,
+        4113,
+        4149,
+        4167,
+        4175,
+        4203
+      ]
+    ],
+    "2,0": [
+      261,
+      261,
+      [
+        4489,
+        4913,
+        5041,
+        5329,
+        6241,
+        6561
+      ]
+    ],
+    "0,1": [
+      51270,
+      51270,
+      [
+        4107,
+        4113,
+        4149,
+        4167,
+        4175,
+        4203
+      ]
+    ],
+    "2,1": [
+      0,
+      0,
+      []
+    ]
+  },
+  "sha256_u8_0_to_limit": "53c2c758abee890ad63cde59fd6804ae9cca66ac0667e2c6996027d53b4900f3",
+  "fit_errors": 0,
+  "solution_disagreements": [
+    0
+  ],
+  "raw_vs_xy": 0,
+  "shift_pairs": {
+    "1": {
+      "moves": 13082,
+      "divisor_prefix_max": 2,
+      "changed_input_cells": 26164,
+      "errors_fp_first": [
+        30662,
+        28250,
+        [
+          4099,
+          4115,
+          4259,
+          4275,
+          4419,
+          4435
+        ]
+      ]
+    },
+    "2": {
+      "moves": 13082,
+      "divisor_prefix_max": 4,
+      "changed_input_cells": 0,
+      "errors_fp_first": [
+        0,
+        0,
+        []
+      ]
+    }
+  },
+  "pair_limit": 262144,
+  "prefix_limit": 29127,
+  "twice_prime": {
+    "0": {
+      "rows": 13323,
+      "positive": 13323,
+      "errors": {
+        "base": 13323,
+        "low": 13321,
+        "mixed": 13320,
+        "short": 5869,
+        "full": 0
+      },
+      "negative_mixed": 13317
+    },
+    "1": {
+      "rows": 3061,
+      "positive": 3061,
+      "errors": {
+        "base": 3060,
+        "low": 3058,
+        "mixed": 3052,
+        "short": 1836,
+        "full": 0
+      },
+      "negative_mixed": 3050
+    }
+  }
+}

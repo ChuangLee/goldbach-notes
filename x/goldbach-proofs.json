@@ -1,8 +1,8 @@
 {
   "repo": "CGandGameEngineLearner/goldbach-proofs",
   "branch": "main",
-  "last_checked_sha": "33c6594bd881b2ad23e4715a60c2704ca05d8f8f",
-  "commit_utc": "2026-12-12T07:12:33Z",
+  "last_checked_sha": "abad0cad3a0a595d4593b047a99828181c84f15e",
+  "commit_utc": "2026-12-12T07:41:50Z",
   "initial_snapshot": "5e4ba051a2c84b5170d8bc807e45a832722a23be",
   "priority_paths": [
     "research/ROADMAP.md",
@@ -39,6 +39,51 @@
       "path": "research/checkpoint/2026-12-07-linnik-k3-grh-eh/README.md",
       "commit": "5e4ba051a2c84b5170d8bc807e45a832722a23be",
       "blob": "de4eada475ba56b390e59a68c1b003e1bab78497"
+    },
+    {
+      "id": "Conjectures.EmberEdisonNumberTheory.BinaryQuadraticPairCount",
+      "path": "lean/Conjectures/EmberEdisonNumberTheory/BinaryQuadraticPairCount.lean",
+      "commit": "c16c29f203ba9d5a180c4123798984e37e107f93",
+      "blob": "f6369a21a33f5d201a31a6e6c12119e26801f41a"
+    },
+    {
+      "id": "Conjectures.Goldbach.Huxley2003GaussCircleAndDirichletDivisor131over416",
+      "path": "lean/Conjectures/Goldbach/Huxley2003GaussCircleAndDirichletDivisor131over416.lean",
+      "commit": "abad0cad3a0a595d4593b047a99828181c84f15e",
+      "blob": "baa86c514b1754e033a94d0d2452931011eb5400"
     }
-  ]
+  ],
+  "last_scan": {
+    "notes": "experiments/M05/UPSTREAM.md",
+    "segments": [
+      {
+        "base": "33c6594bd881b2ad23e4715a60c2704ca05d8f8f",
+        "head": "c16c29f203ba9d5a180c4123798984e37e107f93",
+        "commits": 27,
+        "files": 40
+      },
+      {
+        "base": "c16c29f203ba9d5a180c4123798984e37e107f93",
+        "head": "4ed9165816c9c3f3b3d1db64b3cc5cd5cb04d086",
+        "commits": 8,
+        "files": 272
+      },
+      {
+        "base": "4ed9165816c9c3f3b3d1db64b3cc5cd5cb04d086",
+        "head": "abad0cad3a0a595d4593b047a99828181c84f15e",
+        "commits": 3,
+        "files": 49
+      }
+    ],
+    "related_branches": [
+      {
+        "branch": "codex/local-parity-blind-sieve",
+        "commit": "c92ea0cb1f2558903f60e65ceb90e3c0a0beb761"
+      },
+      {
+        "branch": "codex/b22-prime-interior-kernel-fix",
+        "commit": "cc7d9dc8b33458a4a545ef79d11cc100ad9032f7"
+      }
+    ]
+  }
 }

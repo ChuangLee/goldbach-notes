@@ -14,3 +14,6 @@
 [14,"B","feed","experiments/M03",["experiments/M03/tape.json","E1:tape=[birth,field_indices][];fields=prediction.json",70,"c35f1e80821031e0"]]
 [15,"B","claim","M04",["CGandGameEngineLearner/goldbach-proofs:RoughFifthBridge->M02"]]
 [16,"B","res","experiments/M04",["n",{"watch":"x/goldbach-proofs.json","source":"Conjectures.Goldbach.RoughFifthBridge","exe":"experiments/M04/run.py","rows":4095,"powers":[5,6,null],"C3_errors":[0,661,2756],"M02_errors":[0,0,0],"first":[370,127,243],"t":[1,2],"mass_gate":[2105,1074,400],"layer_gate":[4093,4093,4093]}]]
+[17,"B","claim","M05",["BinaryQuadraticPairCount->GF2.program(M02)"]]
+[18,"B","res","experiments/M05",["n",{"exe":"experiments/M05/run.py","watch":"x/goldbach-proofs.json","source":"Conjectures.EmberEdisonNumberTheory.BinaryQuadraticPairCount","fit":[2047,134,63,2],"test_odd":[4097,2097151,1046528],"errors_raw_powers_squares_all":[51515,51270,261,0],"raw_vs_xy":0,"prefix_shift_errors":[30662,0],"pair_mod16":[3,11],"pair_rows":16384,"prefix_25_9_errors":[7705,0]}]]
+[19,"B","feed","experiments/M05",["experiments/M05/program.json","Q1:solutions=[e,j,[[a,r],...]][];generate(n,program)",2,"aa551803fe2596fe"]]
