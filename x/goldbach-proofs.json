@@ -1,8 +1,8 @@
 {
   "repo": "CGandGameEngineLearner/goldbach-proofs",
   "branch": "main",
-  "last_checked_sha": "94eb6c44fbf2927bc82e57f0ad9a6873693f34b9",
-  "commit_utc": "2026-12-12T08:12:53Z",
+  "last_checked_sha": "b4cb6fc85814abdd352422fe0dab33fa0f165bfb",
+  "commit_utc": "2026-12-12T08:28:33Z",
   "initial_snapshot": "5e4ba051a2c84b5170d8bc807e45a832722a23be",
   "priority_paths": [
     "research/ROADMAP.md",
@@ -13,7 +13,9 @@
   "policy": {
     "methods": "critical_transfer",
     "claimed_theorems": "use_as_stated_with_hypotheses_and_version",
-    "revisions": "refresh_dependencies"
+    "revisions": "refresh_dependencies",
+    "prior_results": "cite_directly_including_uncertain_and_reported_proofs",
+    "rederive_only": "induce_patterns_across_patterns_or_methods"
   },
   "inputs": [
     {
@@ -81,36 +83,42 @@
       "path": "lean/Conjectures/EmberEdisonNumberTheory/FrontierGrhBaselineInterface.lean",
       "commit": "94eb6c44fbf2927bc82e57f0ad9a6873693f34b9",
       "blob": "4b0733277d7ede7acf4f3f496c35d5ab019c5164"
+    },
+    {
+      "id": "Conjectures.EmberEdisonNumberTheory.FrontierPairCountValuation",
+      "path": "lean/Conjectures/EmberEdisonNumberTheory/FrontierPairCountValuation.lean",
+      "commit": "b4cb6fc85814abdd352422fe0dab33fa0f165bfb",
+      "blob": "f7845cfdc4d798d0cb8f61a1649385bdf3c8511a"
+    },
+    {
+      "id": "Conjectures.Erdos.P609",
+      "path": "lean/Conjectures/Erdos/P609.lean",
+      "commit": "b4cb6fc85814abdd352422fe0dab33fa0f165bfb",
+      "blob": "229ba2bd74cf6f17982abf5eda404b92bc7806bc"
     }
   ],
   "last_scan": {
-    "notes": "experiments/M06/UPSTREAM.md",
+    "notes": "experiments/M07/UPSTREAM.md",
     "segments": [
       {
-        "base": "abad0cad3a0a595d4593b047a99828181c84f15e",
-        "head": "297cc7b3c5ccb9223e3d42ff30f07115c84ecb2e",
-        "commits": 19,
-        "files": 65
-      },
-      {
-        "base": "297cc7b3c5ccb9223e3d42ff30f07115c84ecb2e",
-        "head": "94eb6c44fbf2927bc82e57f0ad9a6873693f34b9",
-        "commits": 8,
-        "files": 5
+        "base": "94eb6c44fbf2927bc82e57f0ad9a6873693f34b9",
+        "head": "b4cb6fc85814abdd352422fe0dab33fa0f165bfb",
+        "commits": 4,
+        "files": 2
       }
     ],
     "related_branches": [
       {
-        "branch": "research/quadratic-primes-levent-methods",
-        "commit": "a6582fa80e9c63b8f0c21a25d92f2208b890c21d"
+        "branch": "codex/shifted-prime-square-layers",
+        "commit": "ad2eb173be514a19528d079b59eb5d4628f45f4c"
       },
       {
-        "branch": "codex/goldbach-farey-buchstab-moments",
-        "commit": "6288e45a97dcc2c147d023ed045953a169590e9e"
+        "branch": "codex/goldbach-thin-prime-pairs",
+        "commit": "0fb08232728a39a8a2249c8ddd76e569cd04109e"
       },
       {
-        "branch": "codex/goldbach-sieved-gaps",
-        "commit": "ebb47a265080770c2b0356d746e75c9efb5d2eb1"
+        "branch": "codex/dyadic-prime-blocks",
+        "commit": "5054190a0d5a7cec50b1a4fbee80f19b0c5084cc"
       }
     ]
   }
