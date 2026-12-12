@@ -1,0 +1,86 @@
+{"mode": "grh", "N": 16384, "G1": 49.42, "sqrt_pi": 43.58, "info": {"rows_I": 64, "rows_with_A_d_below_G1": 41, "d_eff": 46, "th1_eff": 0.3945, "G2_over_pi": 6.3473}}
+{"mode": "grh", "N": 16384, "G1": 49.42, "sqrt_pi": 43.58, "fam": "base", "Bstar": {"0.0": 0.3068, "0.1": 0.3763, "0.2": 1.0262, "0.3": 1.611, "0.4": 1.611, "0.45": 1.611, "0.5": 1.7303}}
+{"mode": "grh", "N": 16384, "G1": 49.42, "sqrt_pi": 43.58, "fam": "base", "kappa": 0.5, "Bstar": {"0.0": 0.479, "0.3": 2.1541, "0.4": 3.608, "0.45": 4.1809, "0.5": 4.2627}}
+{"mode": "grh", "N": 16384, "G1": 49.42, "sqrt_pi": 43.58, "fam": "base", "kappa": 2.0, "Bstar": {"0.0": 0.1568, "0.3": 0.7897, "0.4": 0.7897, "0.45": 0.8045, "0.5": 0.9213}}
+{"mode": "grh", "N": 16384, "G1": 49.42, "sqrt_pi": 43.58, "fam": "I.7g", "rows": 380, "Bstar": {"0.0": 0.3068, "0.2": 1.0262, "0.3": 1.611, "0.4": 1.611}, "shift_log2": {"0.0": 0.0, "0.2": 0.0, "0.3": -0.0, "0.4": 0.0}, "pi": 0.0}
+{"mode": "grh", "N": 16384, "G1": 49.42, "sqrt_pi": 43.58, "fam": "I3g", "rows": 192, "Bstar": {"0.0": 0.3068, "0.2": 1.0262, "0.3": 1.611, "0.4": 1.611}, "shift_log2": {"0.0": 0.0, "0.2": 0.0, "0.3": 0.0, "0.4": -0.0}, "pi": 0.0}
+{"mode": "grh", "N": 16384, "G1": 49.42, "sqrt_pi": 43.58, "fam": "CNT2", "rows": 1, "Bstar": {"0.0": 0.3315, "0.2": 1.0262, "0.3": 1.611, "0.4": 1.611}, "shift_log2": {"0.0": 0.1117, "0.2": 0.0, "0.3": 0.0, "0.4": 0.0}, "pi": 0.0745}
+{"mode": "grh", "N": 16384, "G1": 49.42, "sqrt_pi": 43.58, "fam": "CNT3", "rows": 1, "Bstar": {"0.0": 0.3068, "0.2": 2.3603, "0.3": 5.7968, "0.4": 12.6274}, "shift_log2": {"0.0": 0.0, "0.2": 1.2017, "0.3": 1.8473, "0.4": 2.9705}, "pi": 0.0}
+{"mode": "grh", "N": 16384, "G1": 49.42, "sqrt_pi": 43.58, "fam": "CNT23", "rows": 2, "Bstar": {"0.0": 0.6182, "0.2": 2.3603, "0.3": 5.7968, "0.4": 12.6274}, "shift_log2": {"0.0": 1.011, "0.2": 1.2017, "0.3": 1.8473, "0.4": 2.9705}, "pi": 0.5038}
+{"mode": "grh", "N": 16384, "G1": 49.42, "sqrt_pi": 43.58, "fam": "CNT234", "rows": 3, "Bstar": {"0.0": 1.9081, "0.2": 2.3603, "0.3": 5.7968, "0.4": 12.6274}, "shift_log2": {"0.0": 2.637, "0.2": 1.2017, "0.3": 1.8473, "0.4": 2.9705}, "pi": 0.8392}
+{"mode": "grh", "N": 16384, "G1": 49.42, "sqrt_pi": 43.58, "fam": "TAU4", "rows": 1, "Bstar": {"0.0": 1.4967, "0.2": 1.4967, "0.3": 2.9309, "0.4": 4.1332}, "shift_log2": {"0.0": 2.2866, "0.2": 0.5445, "0.3": 0.8634, "0.4": 1.3593}, "pi": 0.795}
+{"mode": "grh", "N": 16384, "G1": 49.42, "sqrt_pi": 43.58, "fam": "T.0", "rows": 1, "Bstar": {"0.0": 0.3763, "0.2": 1.0262, "0.3": 1.611, "0.4": 1.611}, "shift_log2": {"0.0": 0.2947, "0.2": 0.0, "0.3": 0.0, "0.4": 0.0}, "pi": 0.1848}
+{"mode": "grh", "N": 16384, "G1": 49.42, "sqrt_pi": 43.58, "cut": "I3,CNT3,T.0", "Bstar": 2.3603, "dead": false}
+{"mode": "grh", "N": 16384, "G1": 49.42, "sqrt_pi": 43.58, "cut": "I.7,CNT2,CNT3", "Bstar": 0.6182, "dead": false}
+{"mode": "grh", "N": 16384, "G1": 49.42, "sqrt_pi": 43.58, "cut": "CNT3,T.3", "Bstar": 5.7968, "dead": false}
+{"mode": "grh", "N": 16384, "G1": 49.42, "sqrt_pi": 43.58, "cut": "I.7,T.4", "Bstar": 1.611, "dead": false}
+{"mode": "grh", "N": 16384, "G1": 49.42, "sqrt_pi": 43.58, "cut": "I3,I.7,T.3", "Bstar": 1.611, "dead": false}
+{"mode": "grh", "N": 16384, "G1": 49.42, "sqrt_pi": 43.58, "cut": "I3,CNT3,T.2", "Bstar": 2.3603, "dead": false}
+{"mode": "grh", "N": 16384, "G1": 49.42, "sqrt_pi": 43.58, "cut": "CNT23,T.2", "Bstar": 2.3603, "dead": false}
+{"mode": "grh", "N": 16384, "G1": 49.42, "sqrt_pi": 43.58, "cut": "CNT23,T.3", "Bstar": 5.7968, "dead": false}
+{"mode": "grh", "N": 16384, "G1": 49.42, "sqrt_pi": 43.58, "cut": "CNT234,T.3", "Bstar": 5.7968, "dead": false}
+{"mode": "grh", "N": 16384, "G1": 49.42, "sqrt_pi": 43.58, "cut": "CNT23,T.4", "Bstar": 12.6274, "dead": false}
+{"mode": "grh", "N": 16384, "G1": 49.42, "sqrt_pi": 43.58, "cut": "CNT3,T.4", "Bstar": 12.6274, "dead": false}
+{"mode": "grh", "N": 16384, "G1": 49.42, "sqrt_pi": 43.58, "cut": "T.5", "Bstar": 1.7303, "dead": false}
+{"mode": "grh", "N": 16384, "G1": 49.42, "sqrt_pi": 43.58, "cut": "CNT3,T.45", "Bstar": null, "dead": true}
+{"mode": "grh", "N": 16384, "G1": 49.42, "sqrt_pi": 43.58, "cut": "CNT23,T.45", "Bstar": null, "dead": true}
+{"mode": "grh", "N": 16384, "G1": 49.42, "sqrt_pi": 43.58, "hard": "OL", "Bstar": 1.6222, "dead": false, "pi": 0.8109}
+{"mode": "grh", "N": 16384, "G1": 49.42, "sqrt_pi": 43.58, "hard": "OL+I3g", "Bstar": 1.6222, "dead": false, "pi": 0.8109}
+{"mode": "grh", "N": 16384, "G1": 49.42, "sqrt_pi": 43.58, "hard": "OL+T.3", "Bstar": 1.6222, "dead": false, "pi": 0.8109}
+{"mode": "grh", "N": 16384, "G1": 49.42, "sqrt_pi": 43.58, "hard": "RLd", "Bstar": 0.484, "dead": false, "pi": 0.3662}
+{"mode": "grh", "N": 16384, "G1": 49.42, "sqrt_pi": 43.58, "hard": "RLd+I3g", "Bstar": 0.4904, "dead": false, "pi": 0.3745}
+{"mode": "grh", "N": 16384, "G1": 49.42, "sqrt_pi": 43.58, "hard": "RLd+T.3", "Bstar": 1.611, "dead": false, "pi": 0.8096}
+{"mode": "grh", "N": 16384, "G1": 49.42, "sqrt_pi": 43.58, "hard": "RC3", "Bstar": 0.3068, "dead": false, "pi": 0.0}
+{"mode": "grh", "N": 16384, "G1": 49.42, "sqrt_pi": 43.58, "hard": "RC3+I3g", "Bstar": 0.3068, "dead": false, "pi": 0.0}
+{"mode": "grh", "N": 16384, "G1": 49.42, "sqrt_pi": 43.58, "hard": "RC3+T.3", "Bstar": 1.611, "dead": false, "pi": 0.8096}
+{"mode": "grh", "N": 16384, "G1": 49.42, "sqrt_pi": 43.58, "hard": "WZS", "Bstar": 0.3068, "dead": false, "pi": 0.0}
+{"mode": "grh", "N": 16384, "G1": 49.42, "sqrt_pi": 43.58, "hard": "WZS+I3g", "Bstar": 0.3068, "dead": false, "pi": 0.0}
+{"mode": "grh", "N": 16384, "G1": 49.42, "sqrt_pi": 43.58, "hard": "WZS+T.3", "Bstar": 1.611, "dead": false, "pi": 0.8096}
+{"mode": "grh", "N": 16384, "G1": 49.42, "sqrt_pi": 43.58, "hard": "LAY", "Bstar": 0.3107, "dead": false, "pi": 0.0128}
+{"mode": "grh", "N": 16384, "G1": 49.42, "sqrt_pi": 43.58, "hard": "LAY+I3g", "Bstar": 0.3107, "dead": false, "pi": 0.0128}
+{"mode": "grh", "N": 16384, "G1": 49.42, "sqrt_pi": 43.58, "hard": "LAY+T.3", "Bstar": 1.611, "dead": false, "pi": 0.8096}
+{"mode": "grh", "N": 16384, "G1": 49.42, "sqrt_pi": 43.58, "hard": "RC3&RLd", "Bstar": 0.7929, "dead": false, "pi": 0.6131}
+{"mode": "grh", "N": 16384, "G1": 49.42, "sqrt_pi": 43.58, "hard": "RC3&RLd+I3g", "Bstar": null, "dead": true, "pi": 1.0}
+{"mode": "grh", "N": 16384, "G1": 49.42, "sqrt_pi": 43.58, "hard": "RC3&RLd+T.3", "Bstar": 2.6, "dead": false, "pi": 0.882}
+{"mode": "grh", "N": 16384, "G1": 49.42, "sqrt_pi": 43.58, "hard": "OL&WZS", "Bstar": null, "dead": true, "pi": 1.0}
+{"mode": "grh", "N": 16384, "G1": 49.42, "sqrt_pi": 43.58, "hard": "OL&WZS+I3g", "Bstar": null, "dead": true, "pi": 1.0}
+{"mode": "grh", "N": 16384, "G1": 49.42, "sqrt_pi": 43.58, "hard": "OL&WZS+T.3", "Bstar": null, "dead": true, "pi": 1.0}
+{"mode": "grh", "N": 16384, "G1": 49.42, "sqrt_pi": 43.58, "hard": "OL&RLd", "Bstar": 1.6222, "dead": false, "pi": 0.8109}
+{"mode": "grh", "N": 16384, "G1": 49.42, "sqrt_pi": 43.58, "hard": "OL&RLd+I3g", "Bstar": 1.6222, "dead": false, "pi": 0.8109}
+{"mode": "grh", "N": 16384, "G1": 49.42, "sqrt_pi": 43.58, "hard": "OL&RLd+T.3", "Bstar": 1.6222, "dead": false, "pi": 0.8109}
+{"mode": "grh", "N": 16384, "G1": 49.42, "sqrt_pi": 43.58, "hard": "OL&RC3", "Bstar": 1.6222, "dead": false, "pi": 0.8109}
+{"mode": "grh", "N": 16384, "G1": 49.42, "sqrt_pi": 43.58, "hard": "OL&RC3+I3g", "Bstar": 1.6222, "dead": false, "pi": 0.8109}
+{"mode": "grh", "N": 16384, "G1": 49.42, "sqrt_pi": 43.58, "hard": "OL&RC3+T.3", "Bstar": 1.6222, "dead": false, "pi": 0.8109}
+{"mode": "grh", "N": 65536, "G1": 112.97, "sqrt_pi": 80.88, "info": {"rows_I": 128, "rows_with_A_d_below_G1": 90, "d_eff": 76, "th1_eff": 0.3905, "G2_over_pi": 4.8138}}
+{"mode": "grh", "N": 65536, "G1": 112.97, "sqrt_pi": 80.88, "fam": "base", "Bstar": {"0.0": 0.267, "0.1": 0.8569, "0.2": 0.8569, "0.3": 1.6165, "0.4": 1.6165, "0.45": 1.6165, "0.5": 1.7337}}
+{"mode": "grh", "N": 65536, "G1": 112.97, "sqrt_pi": 80.88, "fam": "base", "kappa": 0.5, "Bstar": {"0.0": 0.4036, "0.4": 2.852}}
+{"mode": "grh", "N": 65536, "G1": 112.97, "sqrt_pi": 80.88, "fam": "base", "kappa": 2.0, "Bstar": {"0.0": 0.1734, "0.4": 0.7659}}
+{"mode": "grh", "N": 65536, "G1": 112.97, "sqrt_pi": 80.88, "fam": "I3g", "rows": 384, "Bstar": {"0.0": 0.267, "0.2": 0.8569, "0.3": 1.6165, "0.4": 1.6165}, "shift_log2": {"0.0": -0.0, "0.2": -0.0, "0.3": -0.0, "0.4": -0.0}, "pi": -0.0}
+{"mode": "grh", "N": 65536, "G1": 112.97, "sqrt_pi": 80.88, "fam": "CNT2", "rows": 1, "Bstar": {"0.0": 0.2938, "0.2": 0.8569, "0.3": 1.6165, "0.4": 1.6165}, "shift_log2": {"0.0": 0.1378, "0.2": -0.0, "0.3": -0.0, "0.4": 0.0}, "pi": 0.0911}
+{"mode": "grh", "N": 65536, "G1": 112.97, "sqrt_pi": 80.88, "fam": "CNT3", "rows": 1, "Bstar": {"0.0": 0.267, "0.2": 3.6682, "0.3": 7.4741, "0.4": 11.0905}, "shift_log2": {"0.0": 0.0, "0.2": 2.0979, "0.3": 2.209, "0.4": 2.7784}, "pi": 0.0}
+{"mode": "grh", "N": 65536, "G1": 112.97, "sqrt_pi": 80.88, "fam": "CNT23", "rows": 2, "Bstar": {"0.0": 0.5283, "0.2": 3.6682, "0.3": 7.4741, "0.4": 11.0905}, "shift_log2": {"0.0": 0.9843, "0.2": 2.0979, "0.3": 2.209, "0.4": 2.7784}, "pi": 0.4945}
+{"mode": "grh", "N": 65536, "G1": 112.97, "sqrt_pi": 80.88, "fam": "T.0", "rows": 1, "Bstar": {"0.0": 0.3185, "0.2": 0.8569, "0.3": 1.6165, "0.4": 1.6165}, "shift_log2": {"0.0": 0.2545, "0.2": 0.0, "0.3": 0.0, "0.4": 0.0}, "pi": 0.1617}
+{"mode": "grh", "N": 65536, "G1": 112.97, "sqrt_pi": 80.88, "cut": "I3,CNT3,T.0", "Bstar": 1.7275, "dead": false}
+{"mode": "grh", "N": 65536, "G1": 112.97, "sqrt_pi": 80.88, "cut": "I.7,CNT2,CNT3", "Bstar": 0.5283, "dead": false}
+{"mode": "grh", "N": 65536, "G1": 112.97, "sqrt_pi": 80.88, "cut": "CNT3,T.3", "Bstar": 7.4741, "dead": false}
+{"mode": "grh", "N": 65536, "G1": 112.97, "sqrt_pi": 80.88, "cut": "I.7,T.4", "Bstar": 1.6165, "dead": false}
+{"mode": "grh", "N": 65536, "G1": 112.97, "sqrt_pi": 80.88, "cut": "I3,I.7,T.3", "Bstar": 1.6165, "dead": false}
+{"mode": "grh", "N": 65536, "G1": 112.97, "sqrt_pi": 80.88, "cut": "I3,CNT3,T.2", "Bstar": 3.6682, "dead": false}
+{"mode": "grh", "N": 65536, "G1": 112.97, "sqrt_pi": 80.88, "cut": "CNT23,T.2", "Bstar": 3.6682, "dead": false}
+{"mode": "grh", "N": 65536, "G1": 112.97, "sqrt_pi": 80.88, "cut": "CNT23,T.3", "Bstar": 7.4741, "dead": false}
+{"mode": "grh", "N": 65536, "G1": 112.97, "sqrt_pi": 80.88, "cut": "CNT234,T.3", "Bstar": 7.4741, "dead": false}
+{"mode": "grh", "N": 65536, "G1": 112.97, "sqrt_pi": 80.88, "cut": "CNT23,T.4", "Bstar": 11.0905, "dead": false}
+{"mode": "grh", "N": 65536, "G1": 112.97, "sqrt_pi": 80.88, "cut": "CNT3,T.4", "Bstar": 11.0905, "dead": false}
+{"mode": "grh", "N": 65536, "G1": 112.97, "sqrt_pi": 80.88, "cut": "T.5", "Bstar": 1.7337, "dead": false}
+{"mode": "grh", "N": 65536, "G1": 112.97, "sqrt_pi": 80.88, "cut": "CNT3,T.45", "Bstar": 17.2979, "dead": false}
+{"mode": "grh", "N": 65536, "G1": 112.97, "sqrt_pi": 80.88, "cut": "CNT23,T.45", "Bstar": 17.2979, "dead": false}
+{"mode": "grh", "N": 65536, "G1": 112.97, "sqrt_pi": 80.88, "hard": "OL", "Bstar": 1.4239, "dead": false, "pi": 0.8125}
+{"mode": "grh", "N": 65536, "G1": 112.97, "sqrt_pi": 80.88, "hard": "RLd", "Bstar": 0.4587, "dead": false, "pi": 0.4179}
+{"mode": "grh", "N": 65536, "G1": 112.97, "sqrt_pi": 80.88, "hard": "RC3", "Bstar": 0.267, "dead": false, "pi": -0.0}
+{"mode": "grh", "N": 65536, "G1": 112.97, "sqrt_pi": 80.88, "hard": "WZS", "Bstar": 0.267, "dead": false, "pi": 0.0}
+{"mode": "grh", "N": 65536, "G1": 112.97, "sqrt_pi": 80.88, "hard": "LAY", "Bstar": 0.267, "dead": false, "pi": 0.0}
+{"mode": "grh", "N": 65536, "G1": 112.97, "sqrt_pi": 80.88, "hard": "RC3&RLd", "Bstar": 0.6646, "dead": false, "pi": 0.5982}
+{"mode": "grh", "N": 65536, "G1": 112.97, "sqrt_pi": 80.88, "hard": "OL&WZS", "Bstar": null, "dead": true, "pi": 1.0}
+{"mode": "grh", "N": 65536, "G1": 112.97, "sqrt_pi": 80.88, "hard": "OL&RLd", "Bstar": 1.4239, "dead": false, "pi": 0.8125}
+{"mode": "grh", "N": 65536, "G1": 112.97, "sqrt_pi": 80.88, "hard": "OL&RC3", "Bstar": 1.4239, "dead": false, "pi": 0.8125}
+{"mode": "grh", "N": 65536, "G1": 112.97, "hard": "RC3&RLd+I3g", "Bstar": 1.6318, "dead": false}

@@ -1,0 +1,462 @@
+{
+"unit": "pi(X)=1-B*(I(1/2))/B*(I(1/2)+X), B*=min cap of a prime-free selector world, data tolerance sqrt(sum f^2) (tau=1); pi=1: X alone leaves no prime-free world; shift_log2=log2(B*(th2,+X)/B*(th2)), None=+inf | r4: tol = tolerance class of the leaf's rows, piG = price with Type-I rows at G1; two-sided unit for tape statements: (cap B2*, window k)",
+"leaf": {
+"OLd": {
+"pi": 0.9319,
+"pm": "hard:OL",
+"d": 0.6331,
+"tol": "hard",
+"piG": 0.8125
+},
+"OLa": {
+"pi": 0.9319,
+"pm": "hard:OL",
+"d": 0.6331,
+"tol": "hard",
+"piG": 0.8125
+},
+"RLd": {
+"pi": 0.3728,
+"pm": "hard:RLd",
+"d": 0.0349,
+"tol": "hard",
+"piG": 0.4179
+},
+"LAY": {
+"pi": 1.0,
+"pm": "root:strict P-bound",
+"d": 0.2153,
+"tol": "leaf+R(I rows)",
+"piG": 0.0
+},
+"MGCr": {
+"pi": -0.0,
+"pm": "fam:T.0",
+"tol": "leaf+R(I rows)",
+"piG": 0.1617
+},
+"TWd": {
+"pi": 1.0,
+"pm": "fam:T.5",
+"tol": "leaf+R(I rows)",
+"piG": null
+},
+"FIR": {
+"pi": 0.0,
+"pm": "fam:I.7",
+"tol": "R",
+"piG": null
+},
+"FIB": {
+"pi": 0.0,
+"pm": "fib:C=1,3 scales,kappa>=.5 (log-power saving has no finite shadow at N=2^14)",
+"tol": "leaf+R(I rows)",
+"piG": null
+},
+"TW0": {
+"pi": -0.0,
+"pm": "fam:T.0",
+"tol": "leaf+R(I rows)",
+"piG": 0.1617
+},
+"TW2": {
+"pi": 0.6097,
+"pm": "fam:T.2",
+"tol": "leaf+R(I rows)",
+"piG": null
+},
+"TW3": {
+"pi": 0.832,
+"pm": "fam:T.3",
+"tol": "leaf+R(I rows)",
+"piG": null
+},
+"TW4": {
+"pi": 0.9696,
+"pm": "fam:T.4",
+"tol": "leaf+R(I rows)",
+"piG": null
+},
+"I3w": {
+"pi": 0.0,
+"pm": "fam:I3",
+"tol": "R",
+"piG": 0.0,
+"note": "at tolerance G1 this row family is a GRH theorem with pi=0 (rows with A_d<G1 vacuous: effective level N^.39 at 65536)"
+},
+"CN3": {
+"pi": 0.0,
+"pm": "fam:CNT3",
+"tol": "leaf+R(I rows)",
+"piG": 0.0
+},
+"CN2": {
+"pi": 0.2925,
+"pm": "fam:CNT2",
+"tol": "leaf+R(I rows)",
+"piG": 0.0911
+},
+"I6": {
+"pi": 0.0,
+"pm": "fam:I.6",
+"tol": "R",
+"piG": null,
+"note": "at tolerance G1 this row family is a GRH theorem with pi=0 (rows with A_d<G1 vacuous: effective level N^.39 at 65536)"
+},
+"I7": {
+"pi": 0.0,
+"pm": "fam:I.7",
+"tol": "R",
+"piG": null,
+"note": "at tolerance G1 this row family is a GRH theorem with pi=0 (rows with A_d<G1 vacuous: effective level N^.39 at 65536)"
+},
+"TAUc": {
+"pi": 0.7924,
+"pm": "fam:TAU4",
+"tol": "leaf+R(I rows)",
+"piG": null
+},
+"RC3a": {
+"pi": -0.0,
+"pm": "hard:RC3",
+"d": -0.0767,
+"tol": "hard",
+"piG": 0.0
+},
+"RC3b": {
+"pi": -0.0,
+"pm": "hard:RC3",
+"d": -0.0767,
+"tol": "hard",
+"piG": 0.0
+},
+"RC3c": {
+"pi": -0.0,
+"pm": "hard:RC3",
+"d": -0.0767,
+"tol": "hard",
+"piG": 0.0
+},
+"RC3d": {
+"pi": -0.0,
+"pm": "hard:RC3",
+"d": -0.0767,
+"tol": "hard",
+"piG": 0.0
+},
+"Bq": {
+"pi": null,
+"pm": "blind2:tape-linear AP data of any level; stripe worlds of cap 2/(1-4k/L) pass it for L<N/log^2: the edge to root uses f in {0,1}",
+"tol": "two",
+"B2": 2.0
+},
+"EHs": {
+"pi": null,
+"pm": "blind2:tape-linear AP data of any level; stripe worlds of cap 2/(1-4k/L) pass it for L<N/log^2: the edge to root uses f in {0,1}",
+"tol": "two",
+"B2": 2.0
+},
+"BM44": {
+"pi": 1.0,
+"pm": "two:F per-N Fourier statement; with matched major arcs it is root-equivalent in every two-sided world",
+"tol": "two",
+"kav": "averaged over N in windows: X^(8/33+eps) asymptotic (MRT 2019), X^(7/108+eps) existence (Jia); GRH: log^(6+eps) asymptotic (KPP 1993), C log^2 existence"
+},
+"MB41": {
+"pi": 1.0,
+"pm": "two:F per-N Fourier statement; with matched major arcs it is root-equivalent in every two-sided world",
+"tol": "two",
+"kav": "averaged over N in windows: X^(8/33+eps) asymptotic (MRT 2019), X^(7/108+eps) existence (Jia); GRH: log^(6+eps) asymptotic (KPP 1993), C log^2 existence"
+},
+"HUAd": {
+"pi": 1.0,
+"pm": "two:F per-N Fourier statement; with matched major arcs it is root-equivalent in every two-sided world",
+"tol": "two",
+"kav": "averaged over N in windows: X^(8/33+eps) asymptotic (MRT 2019), X^(7/108+eps) existence (Jia); GRH: log^(6+eps) asymptotic (KPP 1993), C log^2 existence"
+},
+"PANd": {
+"pi": 1.0,
+"pm": "two:F per-N Fourier statement; with matched major arcs it is root-equivalent in every two-sided world",
+"tol": "two",
+"kav": "averaged over N in windows: X^(8/33+eps) asymptotic (MRT 2019), X^(7/108+eps) existence (Jia); GRH: log^(6+eps) asymptotic (KPP 1993), C log^2 existence"
+},
+"NA46": {
+"pi": 1.0,
+"pm": "two:F per-N Fourier statement; with matched major arcs it is root-equivalent in every two-sided world",
+"tol": "two",
+"kav": "averaged over N in windows: X^(8/33+eps) asymptotic (MRT 2019), X^(7/108+eps) existence (Jia); GRH: log^(6+eps) asymptotic (KPP 1993), C log^2 existence"
+},
+"SNc": {
+"pi": 1.0,
+"pm": "two:F per-N Fourier statement; with matched major arcs it is root-equivalent in every two-sided world",
+"tol": "two",
+"kav": "averaged over N in windows: X^(8/33+eps) asymptotic (MRT 2019), X^(7/108+eps) existence (Jia); GRH: log^(6+eps) asymptotic (KPP 1993), C log^2 existence"
+},
+"T2c11": {
+"pi": 1.0,
+"pm": "two:F per-N Fourier statement; with matched major arcs it is root-equivalent in every two-sided world",
+"tol": "two",
+"kav": "averaged over N in windows: X^(8/33+eps) asymptotic (MRT 2019), X^(7/108+eps) existence (Jia); GRH: log^(6+eps) asymptotic (KPP 1993), C log^2 existence"
+},
+"T2c12": {
+"pi": 1.0,
+"pm": "two:F per-N Fourier statement; with matched major arcs it is root-equivalent in every two-sided world",
+"tol": "two",
+"kav": "averaged over N in windows: X^(8/33+eps) asymptotic (MRT 2019), X^(7/108+eps) existence (Jia); GRH: log^(6+eps) asymptotic (KPP 1993), C log^2 existence"
+},
+"T2c13": {
+"pi": 1.0,
+"pm": "two:F per-N Fourier statement; with matched major arcs it is root-equivalent in every two-sided world",
+"tol": "two",
+"kav": "averaged over N in windows: X^(8/33+eps) asymptotic (MRT 2019), X^(7/108+eps) existence (Jia); GRH: log^(6+eps) asymptotic (KPP 1993), C log^2 existence"
+},
+"T2c22": {
+"pi": 1.0,
+"pm": "two:F per-N Fourier statement; with matched major arcs it is root-equivalent in every two-sided world",
+"tol": "two",
+"kav": "averaged over N in windows: X^(8/33+eps) asymptotic (MRT 2019), X^(7/108+eps) existence (Jia); GRH: log^(6+eps) asymptotic (KPP 1993), C log^2 existence"
+},
+"T2c23": {
+"pi": 1.0,
+"pm": "two:F per-N Fourier statement; with matched major arcs it is root-equivalent in every two-sided world",
+"tol": "two",
+"kav": "averaged over N in windows: X^(8/33+eps) asymptotic (MRT 2019), X^(7/108+eps) existence (Jia); GRH: log^(6+eps) asymptotic (KPP 1993), C log^2 existence"
+},
+"T2c33": {
+"pi": 1.0,
+"pm": "two:F per-N Fourier statement; with matched major arcs it is root-equivalent in every two-sided world",
+"tol": "two",
+"kav": "averaged over N in windows: X^(8/33+eps) asymptotic (MRT 2019), X^(7/108+eps) existence (Jia); GRH: log^(6+eps) asymptotic (KPP 1993), C log^2 existence"
+},
+"OLw": {
+"pi": 0.9319,
+"pm": "r4:hard:OL",
+"tol": "hard",
+"piG": 0.8125
+},
+"WZSw": {
+"pi": 0.0,
+"pm": "r4:hard:WZS",
+"tol": "hard",
+"piG": 0.0
+},
+"CN2r": {
+"pi": 0.2925,
+"pm": "r4:fam:CNT2",
+"tol": "leaf:10% relative",
+"piG": 0.0911
+},
+"CN3r": {
+"pi": 0.0,
+"pm": "r4:fam:CNT3",
+"tol": "leaf:10% relative",
+"piG": 0.0
+},
+"EH7": {
+"pi": 0.0,
+"pm": "r4:fam:I.7",
+"tol": "BV-mean eps<=.1 + G1 per row",
+"piG": null
+},
+"K1": {
+"pi": null,
+"pm": "blind2:two-sided only; window price k in [1, C log^2 N)",
+"tol": "two"
+}
+},
+"cutsG": {
+"I3,CNT3,T.0": {
+"Bstar": 1.7275,
+"dead": false
+},
+"I.7,CNT2,CNT3": {
+"Bstar": 0.5283,
+"dead": false
+},
+"CNT3,T.3": {
+"Bstar": 7.4741,
+"dead": false
+},
+"I.7,T.4": {
+"Bstar": 1.6165,
+"dead": false
+},
+"I3,I.7,T.3": {
+"Bstar": 1.6165,
+"dead": false
+},
+"I3,CNT3,T.2": {
+"Bstar": 3.6682,
+"dead": false
+},
+"CNT23,T.2": {
+"Bstar": 3.6682,
+"dead": false
+},
+"CNT23,T.3": {
+"Bstar": 7.4741,
+"dead": false
+},
+"CNT234,T.3": {
+"Bstar": 7.4741,
+"dead": false
+},
+"CNT23,T.4": {
+"Bstar": 11.0905,
+"dead": false
+},
+"CNT3,T.4": {
+"Bstar": 11.0905,
+"dead": false
+},
+"T.5": {
+"Bstar": 1.7337,
+"dead": false
+},
+"CNT3,T.45": {
+"Bstar": 17.2979,
+"dead": false
+},
+"CNT23,T.45": {
+"Bstar": 17.2979,
+"dead": false
+},
+":OL": {
+"Bstar": 1.4239,
+"pi": 0.8125,
+"dead": false
+},
+":RLd": {
+"Bstar": 0.4587,
+"pi": 0.4179,
+"dead": false
+},
+":RC3": {
+"Bstar": 0.267,
+"pi": -0.0,
+"dead": false
+},
+":WZS": {
+"Bstar": 0.267,
+"pi": 0.0,
+"dead": false
+},
+":LAY": {
+"Bstar": 0.267,
+"pi": 0.0,
+"dead": false
+},
+":RC3&RLd": {
+"Bstar": 0.6646,
+"pi": 0.5982,
+"dead": false
+},
+":OL&WZS": {
+"Bstar": null,
+"pi": 1.0,
+"dead": true
+},
+":OL&RLd": {
+"Bstar": 1.4239,
+"pi": 0.8125,
+"dead": false
+},
+":OL&RC3": {
+"Bstar": 1.4239,
+"pi": 0.8125,
+"dead": false
+},
+":RC3&RLd+I3g": {
+"Bstar": 1.6318,
+"dead": false
+}
+},
+"persist_R": {
+"I.7,T.4": [
+16384
+],
+"I.7,OL": [
+16384,
+65536,
+262144
+],
+"CNT3,T.3": [
+16384,
+65536,
+262144
+],
+"CNT3,T.4": [
+16384
+],
+"OL,WZS": [
+16384,
+65536,
+262144
+],
+"I.6,I3,OL": [
+16384,
+65536,
+262144
+],
+"I.7,I3,T.3": [
+16384
+],
+"CNT3,I3,T.0": [
+16384
+],
+"CNT3,I3,T.2": [
+16384,
+65536
+],
+"I3,RC3,RLd": [
+16384,
+65536,
+262144
+],
+"CNT3,I.6,T.0": [
+16384
+],
+"CNT3,I.6,T.2": [
+16384,
+65536,
+262144
+],
+"CNT2,CNT3,I.7": [
+16384,
+65536,
+262144
+],
+"CNT2,I.7,T.3": [
+16384
+],
+"CNT3,I.7,T.0": [
+16384,
+65536
+],
+"CNT3,I.7,T.2": [
+16384,
+65536,
+262144
+],
+"CNT4,I.7,T.3": [
+16384
+],
+"I.7,T.3": [
+65536,
+262144
+],
+"CNT2,CNT3,I.6": [
+65536,
+262144
+],
+"I.6,I3,T.3": [
+262144
+],
+"I.6,OL,T.3": [
+262144
+],
+"I.7,RC3,RLd": [
+262144
+]
+}
+}

@@ -4,7 +4,8 @@
 "done": [
 1,
 2,
-3
+3,
+4
 ],
 "state_r1": {
 "nodes": 65,
@@ -81,14 +82,19 @@
 },
 {
 "round": 5,
-"op": "condition-of-condition recursion",
+"op": "recursion on the theorem-tolerance cuts + K1",
 "do": [
-"for each surviving open leaf: run the same generators with the leaf as root (its own minorants/majorants, its own worlds: fake sequences in which the leaf fails)",
-"stop a branch when all leaves are k/c or one o"
+"merge V2 receipt (two-sided worlds under RH variance data, k=(log N)^a) and [B] jobs 50,52,58-61 if present",
+"each theorem cut as root: {T.5}: the fake sequences in which T(.5) fails but T(th2<.5) holds = worlds of the base LP at th2=.45 under BV; extract them as programs (cell tables), read their lambda-twisted profile by d in (N^.45,N^.5]",
+"{CNT3,T.3}: sub-conditions of T(.3) at sqrt tolerance: relax to relative eps (relax.py pattern), find eps*; near-miss Lu-Wang-Wu o(1)",
+"{OL,WZS} and {RC3,RLd}: their own worlds = selectors with OL true and WZS false etc; price each under BV; link V1 radii 1423/665, 521/144",
+"K1: enumerate tape data that see a 1/log N relative perturbation tied to N: pair statistics sum_p f(p) g(N-p) with g a sieve weight (this is the selector universe: equate B2*(1) with B*/2), variance of f in residue classes N mod d",
+"bv.py: T(th2) alone under BV, first dead th2 by N; table of (eps, th2*)"
 ],
 "out": [
-"depth>=3 subtrees",
-"cuts r5"
+"x/rev/gen/R5/",
+"depth>=3 subtrees under G4_*, TWO",
+"cuts r5 keyed by tolerance class"
 ]
 },
 {
@@ -178,5 +184,37 @@
 ],
 "V1": "alive at round-3 close (leaves.jsonl rewritten 01:45, audit.json, dense.py appear; receipt empty); G1_* merged from current leaves.jsonl",
 "B_jobs": "40-42 answered (bus 45-47): first dead th2 at tau=1 = .5,.45,.45,.425,.45 for N=2^14..2^22 (no downward drift; .425 feasible again at 2^22 with B*=215.5)"
+},
+"state_r4": {
+"nodes": 155,
+"leaves": 110,
+"open": 62,
+"depth": 8,
+"cuts": 38,
+"cut_sizes": {
+"2": 8,
+"3": 3,
+"5": 1,
+"1": 24,
+"6": 2
+},
+"priced_cuts": 25,
+"blind_cuts": 13,
+"tol": "three classes R | G1 | BV on every table cell (x/rev/gen/R4/table.json tol)",
+"theorem_cuts": [
+"T.5",
+"CNT3,T.3",
+"OL,WZS",
+"RC3,RLd(+I3 rows)"
+],
+"laws": [
+"two-sided: linear GRH data window exponent 1/2 (stripes) [d+n]; + RH variance: k<C log^2 N [known]; vertex-cover worlds live for k<~log N [d+n]; open gap 1<=k<C log^2 N = leaf K1",
+"G1 alone leaves effective Type-I level N^.39 at 65536; T(.5) alive; BV mean restores {T.5} [n]",
+"{I3,CNT3,T.0} lost at N>=65536; {I.7,CNT2,CNT3} persists and tolerates 10% relative on both counts [n]",
+"prime mass under I(1/2)+T(th2) sits on Omega=3 with a factor <=N^th2, not on rough P3 [n]",
+"operator-norm II at c=1: shift_log2>=1.53 at th2=.3 (lower bound) [n]"
+],
+"V2": "running at round-4 close",
+"B_jobs": "51 answered (bus 54); 50, 52 open; 58-61 sent"
 }
 }

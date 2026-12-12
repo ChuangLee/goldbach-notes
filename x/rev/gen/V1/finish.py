@@ -141,6 +141,32 @@ def verify_probes():
     print('remeasured',len(probes),'independent composite LPs',flush=True)
 
 
+def cardinality_front(witnesses,groups,whole_window):
+    """At the same N cover each possible single primitive by a tested sub-bank.
+    A composite measure may depend on the sub-bank. Only one measured
+    coordinate is available to the competing minorant at this N."""
+    one=next(g for g in groups.values() if len(g['open'])==1)
+    n=one['reference_N']; radius=Q(one['radius'])
+    subbanks=[('twist',('I','T'),0,()),('global',('I','rawD','tau'),0,TS)]
+    for u in US:
+        layers=tuple(['I']+[f'C{k}' for k in (2,3,4) if k<u])
+        subbanks.extend([(f'damp_{u}',('I','D'),u,TS),(f'layers_{u}',layers,u,())])
+    cover={}
+    for label,classes,u,ts in subbanks:
+        key='one_'+label
+        args=(n,classes,5,3,u,ts)
+        candidate=unrestricted_upper(*args)
+        if candidate is None: raise ArithmeticError(('missing one-coordinate upper',label))
+        proof=exact_transport(*args,candidate)
+        assert Q(proof['delta'])<=radius,(label,proof['delta'],radius)
+        witnesses[key]=proof
+        cover[key]=proof['delta']
+    assert max(map(Q,cover.values()))==radius
+    return {'at_most_0':'0','at_most_1':str(radius),'at_most_2':whole_window[0],
+            'any_number':whole_window[1],'one_upper_N':n,'cover':cover,
+            'metric':'original coordinates, independent signed relative errors, theta<=.5, theta2<=.3, a single rough exponent at a time'}
+
+
 def legacy(data):
     M,L,C2,C3,S=data.central.T
     C=data.layers[4]; L4=C@(-1.)**np.arange(4); M4=C.sum(axis=1)
@@ -199,6 +225,8 @@ def complete(front,rec,data):
     global_window=[max(Q(v['delta']) for v in dense['certificates'].values()),
                    max(Q(full_witnesses[f'full_{u}']['delta']) for u in US)]
     assert global_window[0]<=global_window[1]
+    cardinality=cardinality_front(full_witnesses,groups,list(map(str,global_window)))
+    save('dual-witnesses.json',full_witnesses)
     for row in front:
         rid=row[7]['id']
         row[7].update(full_span_upper=outer_bounds[rid][0],upper_at=outer_bounds[rid][1])
@@ -218,6 +246,7 @@ def complete(front,rec,data):
            'infinite_rough_LP':profiles,'limit_policy':'H-scale rough moments and C2/3/4, linear sieve f,F and parity packets (twisted absolute divisor sums o(H)); no tau/global damped main in this reoptimization',
            'split_policy':'rank distinct (u, active non-I primitive set) by radius; ties prefer sparsity then larger theta. Reference H=S(N)N/log^2(N), each component fitted at the indicated common bottleneck. Quantum gives a closed estimate at the open radius.',
            'DENSE_EXTREMA':DENSE_EXTREMA,'dense_real':dense,'whole_window_peak':[str(v) for v in global_window],
+           'cardinality':cardinality,
            'dictionary':{'one':'support constant','D(u,t)':'rough signed moment, u=0 means global','C(u,k)':'rough Omega=k indicator',
                'tau(0)':'squarefree','tau(j),1<=j<=4':'tau(m) mod 4 == j-1','BL/BU':'prefix-pruned lower / negative upper',
                'L/U':'Rosser lower / negative upper','P*':'multiply by (1 + parity*lambda)/2','wheel':'exact initial odd primorial coprimality'},
@@ -248,7 +277,8 @@ def receipt(front,groups,audit):
            '[p] 对偶测度各非 I 坐标偏移 ≤δ|Sⱼ|，且只支撑于 m=N−p 为合数的点。误差盒包含该测度时，一切点态 minorant 的最坏和 ≤0。每个 u 的全库上证书均作有理数复核。',
            f'[n] {match}/{len(front)} 个格子的独立上沿与可达值相差 <10⁻⁶。其余格的两端在 frontier.json、audit.json.outer 中按 id 关联。',
            f'[n] 峰值 u={u}, θ=.5，φ=(B−λR−2C₃)/2，δ*={top["radius"]}。N={ref} 时 I 部分={b}，两笔有符号贡献 '+', '.join(o['gain0'] for o in g)+'。',
-           '[p] u=3,4,5 的这条分枝统一满足 δ*=min_N (ΣB−L−2C₃)/(|L|+2C₃)，L=ΣλR，u=3 取 C₃=0。δ∞ 代入 ΣB/H=u·exp(−γ)f(θu)、L/H=Σₖ(−1)ᵏbₖ、C₃/H=b₃，再取正部。',
+           '[p] u=3,4,5 的这条分枝统一满足 δ*=min_N (ΣB−L−2C₃)/(|L|+2C₃)，L=ΣλR，u=3 取 C₃=0。',
+           f'[p] 全窗允许 0/1/≥2 笔原始非 I 型估计，最优半径依次为 0、{audit["cardinality"]["at_most_1"]}、{audit["cardinality"]["any_number"]}。N={audit["cardinality"]["one_upper_N"]} 的十二个有理对偶覆盖所有单坐标，含该 N 自选坐标的情况。',
            '[n] 最小非 I 型项数为 1，三次根支撑的 −(−t)^Ω/t 在 Ω=1,2 上取 1,−t。加入 .5 水平的 B 后，t=1 的单项前沿为 '+f'{pick(["I","D"],.5,None,3,["1"])[6]:.6f}。',
            f'[n] 五次根、θ=.5，C₂/C₃/C₄ 三笔分别收费的层指标程序达 {pick(["I","C2","C3","C4"],.5,None,5,None)[6]:.4f}。τ 单类（平方自由与四个余类分别收费）半径 {pick(["tau"],0.,None,None,None)[6]:.4f}。',
            '[n] θ₂=0/.1/.2/.3，单独 λ-扭 I 型均由 N=111466 的全水平匹配挡住。本组筛权在 θ=.5、t=.5 时的 I+T+D 在 u=4/5/6 的 θ₂=.3 才打开，依次 '+fmt(pick(['I','T','D'],.5,.3,j,['1/2'])[6] for j in (4,5,6))+'。',

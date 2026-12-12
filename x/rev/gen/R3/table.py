@@ -29,12 +29,13 @@ for r in phase: ph[str(r["th1"])][str(r["th2"])] = r["Bstar"]
 line = {t1: min([float(t2) for t2, b in v.items() if b is None], default=None) for t1, v in ph.items()}
 for N in T:                      # coarse points of the same line from the family table (I.6, I.7 against T grid)
     for f, t1 in (("base", "0.5"), ("I.6", "0.6"), ("I.7", "0.7")): T[N][f]["first_dead_th2"] = T[N][f]["div"][1]
-share = last([r for r in R if r["mode"] == "share"], lambda r: (r["set"], r["th2"]))
+share = last([r for r in R if r["mode"] == "share"], lambda r: (r["N"], r["set"], len(r["Ns"]), r["th2"]))      # r4 fix: key carried neither N nor the size of the set
 dual = last([r for r in R if r["mode"] == "dual"], lambda r: (r["N"], r["th2"])); fib = [r for r in R if r["mode"] in ("fib", "fib2")]
 out = dict(unit="pi(X)=1-B*(I(1/2))/B*(I(1/2)+X), B*=min cap of a prime-free selector world, data tolerance sqrt(sum f^2) (tau=1); pi=1: X alone leaves no prime-free world; shift_log2=log2(B*(th2,+X)/B*(th2)), None=+inf",
            fam=T, pi_16384=PI, lp_cuts=cuts, synergy=syn, phase_16384=ph, phase_first_dead_th2=line,
            leaf=[{k: r[k] for k in ("N", "base", "leaf", "th2", "cap", "fake_min", "real", "gap")} for r in leaf], hard=[{k: r[k] for k in ("N", "base", "hard", "th2", "Bstar")} for r in hard],
-           share=[dict(set=r["set"], th2=r["th2"], n=len(r["Ns"]), joint=r["Bstar_joint"], each_max=(None if (not r["Bstar_each"] or any(v is None for v in r["Bstar_each"])) else max(r["Bstar_each"]))) for r in share],
+           share=[dict(N=r["N"], set=r["set"], th2=r["th2"], n=len(r["Ns"]), Ns=r["Ns"], joint=r["Bstar_joint"], each=r["Bstar_each"], each_max=(None if (not r["Bstar_each"] or any(v is None for v in r["Bstar_each"])) else max(r["Bstar_each"])), member_dead=[n_ for n_, v in zip(r["Ns"], r["Bstar_each"]) if v is None],
+                      shift_log2=(None if (r["Bstar_joint"] is None or not r["Bstar_each"] or any(v is None for v in r["Bstar_each"])) else round(math.log2(r["Bstar_joint"] / max(r["Bstar_each"])), 4))) for r in share],
            dual=[{k: r.get(k) for k in ("N", "th2", "Bstar", "nI", "nT", "corr_I_mulog", "corr_lamT_mu", "corr_lamT_mulog", "T_mass_above_half", "top_T", "top_I")} for r in dual], fib=fib)
 json.dump(out, open(H + "/table.json", "w"), indent=0)
 # ---- leaf prices: pm = which LP shadow; pi None = world-blind (statement about the prime tape on both ends, or an edge using two-sidedness: no selector shadow)

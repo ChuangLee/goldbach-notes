@@ -93,7 +93,9 @@ T = [
 ("ABCr","L",["R0"],"ABC: constrains only high-power/small-radical configurations [uses ABC]",None,"notes/07-abc-leverage.md","x","p",0),
 ]
 # --- round 2: generated nodes (upstream gaps.json + arXiv:2306.17769 table via gen/R2/ingest.py; V1 leaves when present)
-EX = [json.loads(l) for f in ("/gen/R2/nodes.jsonl", "/gen/V1/leaves.jsonl", "/gen/R3/nodes.jsonl") if os.path.exists(D + f) for l in open(D + f)]
+EX = [json.loads(l) for f in ("/gen/R2/nodes.jsonl", "/gen/V1/leaves.jsonl", "/gen/R3/nodes.jsonl") + (("/gen/R4/nodes.jsonl",) if rnd >= 4 else ()) if os.path.exists(D + f) for l in open(D + f)]
+ST4 = {"G3_1": "x", "G3_3": "x"} if rnd >= 4 else {}     # r4: LP cuts found at N=16384 that have a prime-free world at N=65536 / 262144 ([B] job 51, gen/R4/relax.jsonl)
+for n in EX: n["st"] = ST4.get(n["id"], n["st"])
 XW = {n["id"]: (n["pred"], n["worlds"]) for n in EX if n.get("pred") and "/" in n["pred"]}     # r3: nodes carrying their own predicate file and world row (V1, R3)
 T += [(n["id"], n["kind"], n["parents"], n["stmt"], None if n["id"] in XW else n.get("pred"), n["src"], n["st"], n["g"], n.get("c", 6)) for n in EX]
 RK = dict(T2M="A", M34="A", SINC="A", RC3="A")                       # anchors re-kinded: bridge proved upstream (T2M, M34, SINC) / case split (RC3, edge grade i)
@@ -124,7 +126,8 @@ for i, n in N.items():
     if pn[i]: n["worlds"] = [int(res[pn[i]][w][1] == 0) for w in WN]
 for i, (pf, ww) in XW.items(): N[i]["pred"] = pf; N[i]["worlds"] = (list(ww) + [None] * NW)[:NW]
 # --- r3 unified price: pi = exclusion power on the prime-free selector polytope (gen/R3/price.json), same unit for every leaf; None = world-blind
-PR = json.load(open(D + "/gen/R3/price.json")) if rnd >= 3 and os.path.exists(D + "/gen/R3/price.json") else None
+PRF = "/gen/R4/price.json" if rnd >= 4 and os.path.exists(D + "/gen/R4/price.json") else "/gen/R3/price.json"
+PR = json.load(open(D + PRF)) if rnd >= 3 and os.path.exists(D + PRF) else None
 def price(i):
     n = N[i]
     if PR is None: return None
@@ -182,12 +185,12 @@ sig = collections.Counter(); obj = {}
 for c in C:
     for x in c: obj.setdefault(pn[x] or "none", set()).add(x)
 with open(D + "/tree.jsonl", "w") as f:
-    for i in ids: f.write(json.dumps(dict(N[i], pk="nec" if pn[i] in NEC else None, c=cost[i] if N[i]["kind"] == "L" and N[i]["st"] == "o" else None, **({"pi": PL[i]["pi"], "pm": PL[i]["pm"], **({"d": PL[i]["d"]} if PL[i].get("d") is not None else {})} if i in PL else {})), ensure_ascii=False) + "\n")
+    for i in ids: f.write(json.dumps(dict(N[i], pk="nec" if pn[i] in NEC else None, c=cost[i] if N[i]["kind"] == "L" and N[i]["st"] == "o" else None, **({"pi": PL[i]["pi"], "pm": PL[i]["pm"], **({"d": PL[i]["d"]} if PL[i].get("d") is not None else {}), **({k_: PL[i][k_] for k_ in ("tol", "piG", "kav", "B2") if PL[i].get(k_) is not None})} if i in PL else {})), ensure_ascii=False) + "\n")
 old = [l for l in open(D + "/cuts.jsonl")] if os.path.exists(D + "/cuts.jsonl") else []
 old = [l for l in old if json.loads(l)[0] != rnd]
 with open(D + "/cuts.jsonl", "w") as f:
     f.writelines(old)
-    for c in (C if PR else []): f.write(json.dumps([rnd, sorted(c), dict(zip(("blind", "bottleneck", "sum_pi", "n_blind"), ckey(c))), "auto; pi=exclusion power (gen/R3/price.json)"]) + "\n")
+    for c in (C if PR else []): f.write(json.dumps([rnd, sorted(c), dict(zip(("blind", "bottleneck", "sum_pi", "n_blind"), ckey(c))), "auto; pi=exclusion power (%s); tol=%s; piG=%s" % (PRF[1:], sorted({str(PL[x].get("tol")) for x in c}), [PL[x].get("piG") for x in sorted(c)])]) + "\n")
     for c in ([] if PR else C): f.write(json.dumps([rnd, sorted(c), round(sum(cost[x] for x in c), 3), "auto; cost=-log(delta*) on " + ",".join(sorted(set(c) & set(TOL))) if set(c) & set(TOL) else "auto; hand cost"]) + "\n")
 CLSMAP = dict(asym="HSs LLC Bq EHs RATc T2M M34 SINC DM T2c11 T2c12 T2c13 T2c22 T2c23 T2c33 M34a SNc MB41 BM44 HUAd NA46 PANd FIR FIB", prop="Z Dg OCI THETA L0 Wd",
               sign="OL OLd OLa LAY RC3 RC3a RC3b RC3c RC3d RLd MGCr TWd", exact="S14p SOTH", comb="ZHa ZHb",
