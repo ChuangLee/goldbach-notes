@@ -1,8 +1,8 @@
 {
   "repo": "CGandGameEngineLearner/goldbach-proofs",
   "branch": "main",
-  "last_checked_sha": "4b97d51d5d16957f1c5fd4cea13d4da123b6bbf3",
-  "commit_utc": "2026-12-12T09:01:09Z",
+  "last_checked_sha": "ce284ab518d44f29745f0dc209aa01b1562d8581",
+  "commit_utc": "2026-12-12T09:31:41Z",
   "initial_snapshot": "5e4ba051a2c84b5170d8bc807e45a832722a23be",
   "priority_paths": [
     "research/ROADMAP.md",
@@ -131,26 +131,44 @@
       "path": "lean/Conjectures/Goldbach/PortAllEvenQuadraticExponentialTail.lean",
       "commit": "4b97d51d5d16957f1c5fd4cea13d4da123b6bbf3",
       "blob": "d5be9f17dfc5fb49aba4d9e961a97d8acb7514b2"
+    },
+    {
+      "id": "Conjectures.Goldbach.PortAllEvenWeightedCutoffConversion",
+      "path": "lean/Conjectures/Goldbach/PortAllEvenWeightedCutoffConversion.lean",
+      "commit": "ce284ab518d44f29745f0dc209aa01b1562d8581",
+      "blob": "0e15c46218333e0bfb1becb63e1156f5f7a24e23"
+    },
+    {
+      "id": "Conjectures.Goldbach.PortMarkedNestedCharacterErrorBudget",
+      "path": "lean/Conjectures/Goldbach/PortMarkedNestedCharacterErrorBudget.lean",
+      "commit": "ce284ab518d44f29745f0dc209aa01b1562d8581",
+      "blob": "0fde24393fa6b76b3404c7f602dc306901c8f83b"
+    },
+    {
+      "id": "Conjectures.Goldbach.PortSection4IntegerCertificateMarginCast",
+      "path": "lean/Conjectures/Goldbach/PortSection4IntegerCertificateMarginCast.lean",
+      "commit": "ce284ab518d44f29745f0dc209aa01b1562d8581",
+      "blob": "4ea8f552c103cbfd9a4c29c532ae36c9683d2368"
     }
   ],
   "last_scan": {
-    "notes": "experiments/M08/UPSTREAM.md",
+    "notes": "experiments/M09/UPSTREAM.md",
     "segments": [
       {
-        "base": "b4cb6fc85814abdd352422fe0dab33fa0f165bfb",
-        "head": "4b97d51d5d16957f1c5fd4cea13d4da123b6bbf3",
-        "commits": 13,
-        "files": 22
+        "base": "4b97d51d5d16957f1c5fd4cea13d4da123b6bbf3",
+        "head": "ce284ab518d44f29745f0dc209aa01b1562d8581",
+        "commits": 25,
+        "files": 80
       }
     ],
     "related_branches": [
       {
-        "branch": "research/theta-reflection",
-        "commit": "d1e78d0737e14ba878fdc51e90205f7dccf228a0"
+        "branch": "codex/local-parity-blind-sieve",
+        "commit": "c92ea0cb1f2558903f60e65ceb90e3c0a0beb761"
       },
       {
-        "branch": "goldbach/L-goldbach-log-correlation-iff/348a7270",
-        "commit": "34a70c41483298436f3b094ca1bb40ed4657c4aa"
+        "branch": "research/polish-neg-moments-sieve-parity-copy",
+        "commit": "2e0e277d9b9dd2765996d97f0dcc4cce140577c3"
       }
     ]
   }

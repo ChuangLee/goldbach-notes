@@ -1,0 +1,52 @@
+{
+  "columns": 8126464,
+  "active": 66837,
+  "old": 262,
+  "rank": 151,
+  "novel": 637,
+  "reversed": 683,
+  "reused": 4,
+  "multiples": 23,
+  "missed": 95,
+  "pulse_bad": 0,
+  "original": {
+    "gate": 22,
+    "fires": 66742,
+    "second": 0,
+    "full": 66742,
+    "wrong": 95,
+    "bits": 1975,
+    "hidden": 0,
+    "reads": 1115969180
+  },
+  "base": {
+    "gate": 23,
+    "fires": 66780,
+    "second": 140,
+    "full": 534,
+    "wrong": 299,
+    "bits": 12122,
+    "hidden": 0,
+    "reads": 1009825422
+  },
+  "reverse": {
+    "gate": 29,
+    "fires": 66816,
+    "second": 140,
+    "full": 540,
+    "wrong": 257,
+    "bits": 11641,
+    "hidden": 0,
+    "reads": 1058596356
+  },
+  "mixed": {
+    "gate": 32,
+    "fires": 66821,
+    "second": 146,
+    "full": 739,
+    "wrong": 53,
+    "bits": 1528,
+    "hidden": 0,
+    "reads": 1083712804
+  }
+}
