@@ -1,8 +1,8 @@
 {
   "repo": "CGandGameEngineLearner/goldbach-proofs",
   "branch": "main",
-  "last_checked_sha": "680ebf45ebb457afe32867228463c8252986ad54",
-  "commit_utc": "2026-12-12T17:50:05Z",
+  "last_checked_sha": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+  "commit_utc": "2026-12-12T18:21:03Z",
   "initial_snapshot": "5e4ba051a2c84b5170d8bc807e45a832722a23be",
   "priority_paths": [
     "research/ROADMAP.md",
@@ -3689,34 +3689,742 @@
         715,
         766
       ]
+    },
+    {
+      "id": "Conjectures.Cuts.Refute20ef04c3be7558f05db04452",
+      "path": "lean/Conjectures/Cuts/Refute20ef04c3be7558f05db04452.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "5c6d1475af2cc542993db8e90eb1f1d7d8b2f4e3",
+      "lines": [
+        3,
+        10
+      ]
+    },
+    {
+      "id": "Conjectures.EmberEdisonNumberTheory.AxiommathMaynardCoordinateCutoff",
+      "path": "lean/Conjectures/EmberEdisonNumberTheory/AxiommathMaynardCoordinateCutoff.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "1b0b0ee2b5edb16e5e92d71edf908a4779d16488",
+      "lines": [
+        55,
+        62
+      ]
+    },
+    {
+      "id": "Conjectures.EmberEdisonNumberTheory.AxiommathMaynardCoordinateSupportBound",
+      "path": "lean/Conjectures/EmberEdisonNumberTheory/AxiommathMaynardCoordinateSupportBound.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "c58e55c2e685636acbbfb247d3be2be9fa61d10e",
+      "lines": [
+        10,
+        14
+      ]
+    },
+    {
+      "id": "Conjectures.EmberEdisonNumberTheory.AxiommathMaynardSecondMoment",
+      "path": "lean/Conjectures/EmberEdisonNumberTheory/AxiommathMaynardSecondMoment.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "86fabc3c8d4546e4ae2be00e2307bfd654450664",
+      "lines": [
+        11,
+        34
+      ]
+    },
+    {
+      "id": "Conjectures.Erdos.SmoothTriplesCenteredSmoothUniformPrefixFourier",
+      "path": "lean/Conjectures/Erdos/SmoothTriplesCenteredSmoothUniformPrefixFourier.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "7010d3d74bb4bfc534a2f170729fffefe24590f3",
+      "lines": [
+        869,
+        881
+      ]
+    },
+    {
+      "id": "Conjectures.Erdos.SmoothTriplesDilationPairDecayWeakShortWindow",
+      "path": "lean/Conjectures/Erdos/SmoothTriplesDilationPairDecayWeakShortWindow.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "9fe5858db645d39905a71f791258e75b11877397",
+      "lines": [
+        740,
+        754
+      ]
+    },
+    {
+      "id": "Conjectures.Erdos.SmoothTriplesNonprincipalSmoothShortMeanPrimeBand",
+      "path": "lean/Conjectures/Erdos/SmoothTriplesNonprincipalSmoothShortMeanPrimeBand.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "cbcb5192d58bb5ce17bdc0e55f6e12a159c7bab3",
+      "lines": [
+        752,
+        764
+      ]
+    },
+    {
+      "id": "Conjectures.Erdos.SmoothTriplesPrincipalSmoothShortMeanPositivePart",
+      "path": "lean/Conjectures/Erdos/SmoothTriplesPrincipalSmoothShortMeanPositivePart.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "a151852844986f32ad4be0fd7b3089f879be3f4e",
+      "lines": [
+        1236,
+        1247
+      ]
+    },
+    {
+      "id": "Conjectures.Erdos.SmoothTriplesShortMinorArcsTwoLengths",
+      "path": "lean/Conjectures/Erdos/SmoothTriplesShortMinorArcsTwoLengths.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "0abf8bf33b0ff6ecd0c80803349d592e5b24b5d0",
+      "lines": [
+        340,
+        351
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.LiuPcAcollapse",
+      "path": "lean/Conjectures/Goldbach/LiuPcAcollapse.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "deb14475bb7873d024e59b007979aa36c1d604e8",
+      "lines": [
+        3,
+        14
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.LiuPcAconvolution",
+      "path": "lean/Conjectures/Goldbach/LiuPcAconvolution.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "4b53f77c431c8ba72a98f78b4f84aed1efb4bd44",
+      "lines": [
+        3,
+        10
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.LiuPcAeven",
+      "path": "lean/Conjectures/Goldbach/LiuPcAeven.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "6ddde74dae04dc0e6877012b10558417bc0422f2",
+      "lines": [
+        3,
+        8
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.LiuPcAextract",
+      "path": "lean/Conjectures/Goldbach/LiuPcAextract.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "959ddf68d564473e4d195b0f5eec931013b70215",
+      "lines": [
+        3,
+        9
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.LiuPcAlinear",
+      "path": "lean/Conjectures/Goldbach/LiuPcAlinear.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "bc4405265f4a09066c4a3e0c14da6aaaec7520bc",
+      "lines": [
+        3,
+        16
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.LiuPcApowers",
+      "path": "lean/Conjectures/Goldbach/LiuPcApowers.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "b26a09b347b7543dcde15b32637392e469e01d1c",
+      "lines": [
+        3,
+        9
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.LiuPcAreal",
+      "path": "lean/Conjectures/Goldbach/LiuPcAreal.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "9b9082ba14b47f6630084c1acc93545504e9beec",
+      "lines": [
+        3,
+        10
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.LiuPcArecover",
+      "path": "lean/Conjectures/Goldbach/LiuPcArecover.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "e0093f28a173824f2755e44256bc9c6d79d03265",
+      "lines": [
+        3,
+        18
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.LiuPcAshift",
+      "path": "lean/Conjectures/Goldbach/LiuPcAshift.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "6e2fc3fe2cb67ec24a58c19cfa15d2b956110f03",
+      "lines": [
+        3,
+        10
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.LiuPcAspecialize",
+      "path": "lean/Conjectures/Goldbach/LiuPcAspecialize.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "cb1f89b214969ffbd9a7e7596cb6b4d8e56f335c",
+      "lines": [
+        3,
+        18
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.LiuPcAsymmetry",
+      "path": "lean/Conjectures/Goldbach/LiuPcAsymmetry.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "4ec33cb93697434e7209f68d368aed7475073343",
+      "lines": [
+        3,
+        8
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.LiuPcAtail",
+      "path": "lean/Conjectures/Goldbach/LiuPcAtail.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "e20258c61c53efd9ff0e025c388b51c24816276d",
+      "lines": [
+        3,
+        14
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.LiuPcAtwin",
+      "path": "lean/Conjectures/Goldbach/LiuPcAtwin.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "8b6a57f8344f3a3bd810ec8ec7c3865a1770973a",
+      "lines": [
+        3,
+        8
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.LiuPcBpair",
+      "path": "lean/Conjectures/Goldbach/LiuPcBpair.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "909ae212520c596c8278e68f6fa8dd4df8de7b35",
+      "lines": [
+        3,
+        19
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.LiuPcCtruncate",
+      "path": "lean/Conjectures/Goldbach/LiuPcCtruncate.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "7b2dc9d7ac2255029a1ecdc70e3c024b04f4f81d",
+      "lines": [
+        3,
+        16
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.LiuSmoothAcollapse",
+      "path": "lean/Conjectures/Goldbach/LiuSmoothAcollapse.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "06e1749b5d7a3778e02401335c060efb8a9b5e4b",
+      "lines": [
+        3,
+        14
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.LiuSmoothAconvolution",
+      "path": "lean/Conjectures/Goldbach/LiuSmoothAconvolution.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "682e5ce53479deefe96fb3b5782701e520ace784",
+      "lines": [
+        3,
+        10
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.LiuSmoothAreal",
+      "path": "lean/Conjectures/Goldbach/LiuSmoothAreal.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "b23f8658a186b486977a967b8be502808329d1be",
+      "lines": [
+        3,
+        10
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.LiuSmoothAshift",
+      "path": "lean/Conjectures/Goldbach/LiuSmoothAshift.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "63e5c5083c5bce5cb5c3b190ead40cd7701d66df",
+      "lines": [
+        3,
+        10
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.LiuSmoothAtail",
+      "path": "lean/Conjectures/Goldbach/LiuSmoothAtail.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "5c9925108b7e71ffb0d8bbf1e499f9c642cd64b5",
+      "lines": [
+        3,
+        14
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.LiuSmoothBrestrict",
+      "path": "lean/Conjectures/Goldbach/LiuSmoothBrestrict.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "3b6e6e10fe92f7f0a7740826e10244c290fe023f",
+      "lines": [
+        3,
+        29
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.LiuSmoothCfinite",
+      "path": "lean/Conjectures/Goldbach/LiuSmoothCfinite.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "5a69a97699cb381f24e356c2a54dd0e260a6e277",
+      "lines": [
+        3,
+        12
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.OaiDec12A01CongrDvd",
+      "path": "lean/Conjectures/Goldbach/OaiDec12A01CongrDvd.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "833af6b393c4f9c9044127faa8a40151149a9ea6",
+      "lines": [
+        3,
+        7
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.OaiDec12A02CongrProbe",
+      "path": "lean/Conjectures/Goldbach/OaiDec12A02CongrProbe.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "d74a1da2323b8e7cb6d45f1f8f20e44b0b62c5f0",
+      "lines": [
+        3,
+        7
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.OaiDec12A03RadicalPos",
+      "path": "lean/Conjectures/Goldbach/OaiDec12A03RadicalPos.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "d37ce79048f2604069b76c05874d27c238de2177",
+      "lines": [
+        3,
+        7
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.OaiDec12A04LogRadicalMul",
+      "path": "lean/Conjectures/Goldbach/OaiDec12A04LogRadicalMul.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "4465b9163cbc84f7fe563efa1a49b1ecf9b4cfd4",
+      "lines": [
+        3,
+        7
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.OaiDec12A06NontrivialZeroInStrip",
+      "path": "lean/Conjectures/Goldbach/OaiDec12A06NontrivialZeroInStrip.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "87bfafb819800d5be1f233cc15554c452ea545dc",
+      "lines": [
+        3,
+        7
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.OaiDec12A07MeroEqOn",
+      "path": "lean/Conjectures/Goldbach/OaiDec12A07MeroEqOn.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "47bc51f2e765b31f9568fc1604e7b0ff24bbd4bf",
+      "lines": [
+        3,
+        8
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.OaiDec12A08MeroEq",
+      "path": "lean/Conjectures/Goldbach/OaiDec12A08MeroEq.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "947d0847f7cc389e55bc7403127b94f4ddf2286b",
+      "lines": [
+        3,
+        7
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.OaiDec12A09MeroAnalytic",
+      "path": "lean/Conjectures/Goldbach/OaiDec12A09MeroAnalytic.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "1df71dd97763078086c0e1efcd166f9d51a92a75",
+      "lines": [
+        3,
+        7
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.OaiDec12A10MeroExtend",
+      "path": "lean/Conjectures/Goldbach/OaiDec12A10MeroExtend.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "3ce4c780de2465913afdf23d55756938f4f4e9c2",
+      "lines": [
+        3,
+        7
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.OaiDec12A11MeroAt",
+      "path": "lean/Conjectures/Goldbach/OaiDec12A11MeroAt.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "61efed31920e724613eebab96c73624ff617a281",
+      "lines": [
+        3,
+        6
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.OaiDec12A12MeroNonzero",
+      "path": "lean/Conjectures/Goldbach/OaiDec12A12MeroNonzero.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "0470e6d7d8c2f8a74de888cb8f38213cada55823",
+      "lines": [
+        13,
+        16
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.OaiDec12C01Absorb",
+      "path": "lean/Conjectures/Goldbach/OaiDec12C01Absorb.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "a23c246f7a821fccdfe010d8a1efe688a9c267dc",
+      "lines": [
+        3,
+        9
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.OaiDec12C02NaIff",
+      "path": "lean/Conjectures/Goldbach/OaiDec12C02NaIff.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "d97cb75be0af69675c12c6dd494e26c453c7e146",
+      "lines": [
+        3,
+        6
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.OaiDec12C03CombineHeightcostLe",
+      "path": "lean/Conjectures/Goldbach/OaiDec12C03CombineHeightcostLe.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "e871e3df8eac54b743ff2d43489121262cb2c9fc",
+      "lines": [
+        3,
+        9
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.OaiDec12C05Jump",
+      "path": "lean/Conjectures/Goldbach/OaiDec12C05Jump.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "5581137c1078ed8180860e49a97a443b474dc400",
+      "lines": [
+        3,
+        6
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.OaiDec12C07HalfSubset",
+      "path": "lean/Conjectures/Goldbach/OaiDec12C07HalfSubset.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "90054a9161a969953d299d919e5b12479e2c7df1",
+      "lines": [
+        3,
+        8
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.OaiDec12C08TwoRpowLeExp",
+      "path": "lean/Conjectures/Goldbach/OaiDec12C08TwoRpowLeExp.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "31dacb9609442d8845998939b152824e0a1ea763",
+      "lines": [
+        3,
+        6
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.OaiDec12C09SelfSmulDlog",
+      "path": "lean/Conjectures/Goldbach/OaiDec12C09SelfSmulDlog.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "806e6ef1d35cb4746d4cd269a5958ceb708a592c",
+      "lines": [
+        3,
+        8
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.OaiDec12C10DlogMul",
+      "path": "lean/Conjectures/Goldbach/OaiDec12C10DlogMul.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "5e19dd779e19c4f2d3f537e84ea4ea0420b5018b",
+      "lines": [
+        3,
+        8
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.OaiDec12C11DlogInv",
+      "path": "lean/Conjectures/Goldbach/OaiDec12C11DlogInv.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "7464987eaf334a6c41b07f4344a158371d74cdc5",
+      "lines": [
+        9,
+        14
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.OaiDec12C12DlogDiv",
+      "path": "lean/Conjectures/Goldbach/OaiDec12C12DlogDiv.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "954fc91c6df7d518d9eb2761dd0dc5cc699835df",
+      "lines": [
+        11,
+        16
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.OaiDec12C13MapDlog",
+      "path": "lean/Conjectures/Goldbach/OaiDec12C13MapDlog.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "0b1c78cd72e97ba81ec95ce98f5f808b840ef83d",
+      "lines": [
+        3,
+        9
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.OaiDec12C14SpanDlog",
+      "path": "lean/Conjectures/Goldbach/OaiDec12C14SpanDlog.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "8edf1ed868b0c45c0d1a0e9b824b975e74632413",
+      "lines": [
+        3,
+        8
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.OaiDec12C16MinimumMono",
+      "path": "lean/Conjectures/Goldbach/OaiDec12C16MinimumMono.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "8f1552155dfaa2f8a2f0c8dc3cd0f32a1c27bab8",
+      "lines": [
+        3,
+        11
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.OaiDec12C17MinimumLeOfLi",
+      "path": "lean/Conjectures/Goldbach/OaiDec12C17MinimumLeOfLi.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "2bf4fc319a2c4eaaddd8a5502e18db31f24de9c2",
+      "lines": [
+        3,
+        14
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.OaiDec12C18RangeFilter",
+      "path": "lean/Conjectures/Goldbach/OaiDec12C18RangeFilter.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "f1bf2e5ac8b931ebc3db1fef0dfe1279f6187052",
+      "lines": [
+        3,
+        12
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.OaiDec12C19MinimumAbsSubLe",
+      "path": "lean/Conjectures/Goldbach/OaiDec12C19MinimumAbsSubLe.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "28c1ec1842a8ee1ce3c1f87e92f31e0e4653731d",
+      "lines": [
+        9,
+        19
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.OaiDec12C20ExistsEq",
+      "path": "lean/Conjectures/Goldbach/OaiDec12C20ExistsEq.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "eb8b5364dad2048d556c34a4871c16d0687b7b3c",
+      "lines": [
+        3,
+        11
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.OaiDec12D01RevMul",
+      "path": "lean/Conjectures/Goldbach/OaiDec12D01RevMul.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "f7372472b1bea643414dff5817b3e5f83d435843",
+      "lines": [
+        3,
+        6
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.OaiDec12D02InterpolateSpan",
+      "path": "lean/Conjectures/Goldbach/OaiDec12D02InterpolateSpan.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "fe00c2db86fcfab83e9787ea8de8fd5d52e5e4dd",
+      "lines": [
+        12,
+        18
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.OaiDec12D03BlocksExp",
+      "path": "lean/Conjectures/Goldbach/OaiDec12D03BlocksExp.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "05ddab109ec667246664371d814571c387c9e2c6",
+      "lines": [
+        3,
+        6
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.OaiDec12D04MatrixHasderivat",
+      "path": "lean/Conjectures/Goldbach/OaiDec12D04MatrixHasderivat.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "e5b6e3d19a39770e54daacf5c23a0be36d84b7af",
+      "lines": [
+        7,
+        10
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.OaiDec12D05DerivGlInv",
+      "path": "lean/Conjectures/Goldbach/OaiDec12D05DerivGlInv.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "7eea1188da9d7750b41420b849462342a75eb975",
+      "lines": [
+        12,
+        16
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.OaiDec12D06IsopposedWBotOfTop",
+      "path": "lean/Conjectures/Goldbach/OaiDec12D06IsopposedWBotOfTop.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "ab3be4ca8eb25dc03fc2892c2ccf9dbc319abd05",
+      "lines": [
+        3,
+        12
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.OaiDec12D07IsopposedWTopOfBot",
+      "path": "lean/Conjectures/Goldbach/OaiDec12D07IsopposedWTopOfBot.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "3a45391ade3835e7606a32bca5da00b95e50c0d1",
+      "lines": [
+        3,
+        12
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.OaiDec12D08MapEqOfAgree",
+      "path": "lean/Conjectures/Goldbach/OaiDec12D08MapEqOfAgree.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "0879d947b501f03c3fdec86b8e735291d9c777b1",
+      "lines": [
+        3,
+        8
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.OaiDec12E01Cost",
+      "path": "lean/Conjectures/Goldbach/OaiDec12E01Cost.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "f86ba956bceeb4a9002896c4865c1262bd6be738",
+      "lines": [
+        14,
+        19
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.OrigB54CuberootRoughPurePrimeOnesidedReduction",
+      "path": "lean/Conjectures/Goldbach/OrigB54CuberootRoughPurePrimeOnesidedReduction.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "5620149f1bbad9d9c0f51b3be704dfd6996e3502",
+      "lines": [
+        5,
+        19
+      ]
+    },
+    {
+      "id": "Conjectures.LonelyRunner.FiniteOverlapCandidateEnumeration",
+      "path": "lean/Conjectures/LonelyRunner/FiniteOverlapCandidateEnumeration.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "847f3bb5ff33700fc27ff0a20c4c1ce5c54a0cee",
+      "lines": [
+        1038,
+        1084
+      ]
+    },
+    {
+      "id": "Conjectures.LonelyRunner.RelaxedSpeedFamiliesAndSavingCertificates",
+      "path": "lean/Conjectures/LonelyRunner/RelaxedSpeedFamiliesAndSavingCertificates.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "fedfcd3374a259f5ecd79f8c86b88a560383fd42",
+      "lines": [
+        616,
+        671
+      ]
+    },
+    {
+      "id": "Conjectures.Vizing.StrictProductDominationBound",
+      "path": "lean/Conjectures/Vizing/StrictProductDominationBound.lean",
+      "commit": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+      "blob": "0a6e368b6088d6b8077cb2c287a33ebf5f8fa5da",
+      "lines": [
+        910,
+        918
+      ]
     }
   ],
   "last_scan": {
-    "notes": "experiments/M24/UPSTREAM.md",
+    "notes": "experiments/M25/UPSTREAM.md",
     "segments": [
       {
-        "base": "f642611fa698d901ad43be2548945f13b8fe9715",
-        "head": "e286648d708174406ab150faf573eb2448c00ab6",
-        "commits": 21,
-        "files": 156
-      },
-      {
-        "base": "e286648d708174406ab150faf573eb2448c00ab6",
-        "head": "9b47fee61001d1b48cc5d12780abaddb057a1cc4",
-        "commits": 5,
-        "files": 125
-      },
-      {
-        "base": "9b47fee61001d1b48cc5d12780abaddb057a1cc4",
-        "head": "680ebf45ebb457afe32867228463c8252986ad54",
-        "commits": 11,
-        "files": 54
+        "base": "680ebf45ebb457afe32867228463c8252986ad54",
+        "head": "ade9e24b0e488c7f013110afd9c06d465dd0ac69",
+        "commits": 79,
+        "files": 132
       }
     ],
     "related_branches": [
       {
-        "branch": "codex/goldbach-polynomial-triple-collisions",
-        "commit": "fd6dd286aef038b95a05f4d1b977b6b324bfb69e"
+        "branch": "codex/goldbach-zero-shift-certificate",
+        "commit": "7c2be8999393f4072a74fa81c1c8a7139f1a88e5"
       }
     ]
   }
