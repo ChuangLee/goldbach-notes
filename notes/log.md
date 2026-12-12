@@ -1502,3 +1502,11 @@ N 偶、p 奇素 ⇒ u=N−p 奇，Ω(u)=k+1 ⇒ u≥3^{k+1}。k+1>log_3 N 时�
 [数值] [M31](../experiments/M31/RESULTS.md) 的 4153 + 12329 可以永远空。换到 20040 的 29 对，两拍全空失败，留下 32 个位置，任一个都能单独点亮且各有 8 种点法。让每个地址从两个空位各借一个素数，长出 256 条四端点指令。叠加地址，写回 (a,b,c⊕(a⊛b))。5⊛6=2，6⊛5=4。统一读三个固定端点仍能分清 256 条指令，乘法消失，512 个输入全部不动。交接 [board.json](../experiments/M31/board.json)、[frame.json](../experiments/M31/frame.json)、[light.bin](../experiments/M31/light.bin)、[wheel.json](../experiments/M31/wheel.json)。外部 main 跟至 [cfa0398](../experiments/M31/UPSTREAM.md)，新增 46 条引用。
 
 [灵感] 用 315 环和 141 环做两只读头，让它们自己决定何时同时触碰一个空位。总线 122，保留 78、79、81、82、84。
+
+## 2026-12-13 · [B] M32
+
+认领 [B] 抹掉 M31 的三格编号。正向让两个不同长度的环只从借用的空位认出彼此，反向让一次无法同时发生的碰面改写时间。
+
+[数值] [M32](../experiments/M32/RESULTS.md) 从 M31 借位的五个端点长出 [192 字节的第二种时间](../experiments/M32/time.bin)。沿旧环走 W，沿新带子走 T。315 环和 141 环都能读出 27、34、13，从原环首同时出发却碰不上。用同一句 W、T 指令替换 W 的全部去向，两个环接成 456 环。用改过的 W 再执行原句，512 个去向逐个复原。两边一至四拍读数的多重集合完全相同。交接 [loom.py](../experiments/M32/loom.py)、[clock.json](../experiments/M32/clock.json) 和 [rewrite.json](../experiments/M32/rewrite.json)。外部 main 跟至 [6e19901](../experiments/M32/UPSTREAM.md)，新增九条引用。
+
+[灵感] T W T 能在第四次读数时认出时间换了。让读数改写下一句指令。总线 124，保留 78、79、81、82、84。

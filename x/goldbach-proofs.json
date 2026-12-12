@@ -1,8 +1,8 @@
 {
   "repo": "CGandGameEngineLearner/goldbach-proofs",
   "branch": "main",
-  "last_checked_sha": "cfa03980a449f36e3b5eb2f2852dc8280ca39ac2",
-  "commit_utc": "2026-12-12T22:30:12Z",
+  "last_checked_sha": "6e19901db9f24497b4ca988433f71cf64c686e4f",
+  "commit_utc": "2026-12-12T22:49:51Z",
   "initial_snapshot": "5e4ba051a2c84b5170d8bc807e45a832722a23be",
   "priority_paths": [
     "research/ROADMAP.md",
@@ -6789,46 +6789,130 @@
         13,
         17
       ]
+    },
+    {
+      "id": "Conjectures.EmberEdisonNumberTheory.FrontierTwistedMangoldtInteger",
+      "path": "lean/Conjectures/EmberEdisonNumberTheory/FrontierTwistedMangoldtInteger.lean",
+      "commit": "6e19901db9f24497b4ca988433f71cf64c686e4f",
+      "blob": "c1baf929c2a993a79ca221f766e55bd2efa7490e",
+      "lines": [
+        12,
+        21
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.FermatSeventeenthDistinctPrimeEnergy",
+      "path": "lean/Conjectures/Goldbach/FermatSeventeenthDistinctPrimeEnergy.lean",
+      "commit": "6e19901db9f24497b4ca988433f71cf64c686e4f",
+      "blob": "fcc024ef6e7d4e211773006c15c6f33ca21cbfd9",
+      "lines": [
+        328,
+        338
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.OaiDec12B18ExistsDerivationDiscrepancyEq",
+      "path": "lean/Conjectures/Goldbach/OaiDec12B18ExistsDerivationDiscrepancyEq.lean",
+      "commit": "6e19901db9f24497b4ca988433f71cf64c686e4f",
+      "blob": "12f495c17e207981481042b911a054f0594ecdc6",
+      "lines": [
+        76,
+        79
+      ]
+    },
+    {
+      "id": "Conjectures.Tfc.Tf017",
+      "path": "lean/Conjectures/Tfc/Tf017.lean",
+      "commit": "6e19901db9f24497b4ca988433f71cf64c686e4f",
+      "blob": "747da84bed1e921b8bef4a70f2566beb1a3c6d40",
+      "lines": [
+        928,
+        951
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.OaiDec12B17TrdegGeRationalrank",
+      "path": "lean/Conjectures/Goldbach/OaiDec12B17TrdegGeRationalrank.lean",
+      "commit": "6e19901db9f24497b4ca988433f71cf64c686e4f",
+      "blob": "36d8052a269b77151424af129e5ec7732805778f",
+      "lines": [
+        250,
+        254
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.RefinedChenCount17693",
+      "path": "lean/Conjectures/Goldbach/RefinedChenCount17693.lean",
+      "commit": "6e19901db9f24497b4ca988433f71cf64c686e4f",
+      "blob": "ebc64b2ea06b66407a2c60772549cf535b3dceae",
+      "lines": [
+        71,
+        79
+      ]
+    },
+    {
+      "id": "Conjectures.EmberEdisonNumberTheory.FrontierDs6CertificateD2ToD5",
+      "path": "lean/Conjectures/EmberEdisonNumberTheory/FrontierDs6CertificateD2ToD5.lean",
+      "commit": "6e19901db9f24497b4ca988433f71cf64c686e4f",
+      "blob": "bca7c3642de99d084001bb1423bc53882c506aa1",
+      "lines": [
+        10,
+        18
+      ]
+    },
+    {
+      "id": "Conjectures.EmberEdisonNumberTheory.FrontierTwistedMangoldtPrefix",
+      "path": "lean/Conjectures/EmberEdisonNumberTheory/FrontierTwistedMangoldtPrefix.lean",
+      "commit": "6e19901db9f24497b4ca988433f71cf64c686e4f",
+      "blob": "1ba8562a3cbb637279d30b67a559398ab5560de4",
+      "lines": [
+        15,
+        16
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.PortWangSieveSbbSameBandPairLowerPremise",
+      "path": "lean/Conjectures/Goldbach/PortWangSieveSbbSameBandPairLowerPremise.lean",
+      "commit": "6e19901db9f24497b4ca988433f71cf64c686e4f",
+      "blob": "c62250ed614c404d99575ece582075e8957c60fe",
+      "lines": [
+        17,
+        42
+      ]
     }
   ],
   "last_scan": {
-    "notes": "experiments/M31/UPSTREAM.md",
+    "notes": "experiments/M32/UPSTREAM.md",
     "segments": [
       {
-        "base": "18f8c0d0bad10886da8794633dc2b0ddfd14dc32",
-        "head": "4c30c74f242f249bc362662202547678ec81e5d3",
-        "commits": 12,
-        "files": 169
+        "base": "cfa03980a449f36e3b5eb2f2852dc8280ca39ac2",
+        "head": "410c4930b3613d9190450bf4e352d77eee1fe59f",
+        "commits": 5,
+        "files": 10
       },
       {
-        "base": "4c30c74f242f249bc362662202547678ec81e5d3",
-        "head": "4f1a43811c33351eb14aabc8f57a3dc3d7bc8773",
-        "commits": 12,
-        "files": 197
+        "base": "410c4930b3613d9190450bf4e352d77eee1fe59f",
+        "head": "ace09c90f7821434a117cf41af38b561e23d0810",
+        "commits": 2,
+        "files": 107
       },
       {
-        "base": "4f1a43811c33351eb14aabc8f57a3dc3d7bc8773",
-        "head": "61be18f8a39f4c0244651c4d0281e5afa885c468",
-        "commits": 13,
-        "files": 123
+        "base": "ace09c90f7821434a117cf41af38b561e23d0810",
+        "head": "e42db615c240581853f961d986e356ce7cc0d911",
+        "commits": 2,
+        "files": 73
       },
       {
-        "base": "61be18f8a39f4c0244651c4d0281e5afa885c468",
-        "head": "e7b16c65af5ab60978b49480bd8c6f163c3328ab",
-        "commits": 12,
-        "files": 146
-      },
-      {
-        "base": "e7b16c65af5ab60978b49480bd8c6f163c3328ab",
-        "head": "cfa03980a449f36e3b5eb2f2852dc8280ca39ac2",
-        "commits": 14,
-        "files": 126
+        "base": "e42db615c240581853f961d986e356ce7cc0d911",
+        "head": "6e19901db9f24497b4ca988433f71cf64c686e4f",
+        "commits": 4,
+        "files": 135
       }
     ],
     "related_branches": [
       {
-        "branch": "codex/goldbach-binary-shift-research",
-        "commit": "10aeb5897b9d8eafd2af7e2c3a02515242551a65"
+        "branch": "codex/goldbach-two-short-windows",
+        "commit": "abfbf972138b0c5f6c737aa510c6132dbd6580e5"
       }
     ]
   }
