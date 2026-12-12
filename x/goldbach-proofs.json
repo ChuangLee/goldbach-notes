@@ -1,8 +1,8 @@
 {
   "repo": "CGandGameEngineLearner/goldbach-proofs",
   "branch": "main",
-  "last_checked_sha": "12a4b803d240c203e0448f25489dd019ebc263a5",
-  "commit_utc": "2026-12-12T11:38:34Z",
+  "last_checked_sha": "232c7273b0a737b0f353cc5e3df70687fed1cc41",
+  "commit_utc": "2026-12-12T12:15:17Z",
   "initial_snapshot": "5e4ba051a2c84b5170d8bc807e45a832722a23be",
   "priority_paths": [
     "research/ROADMAP.md",
@@ -257,22 +257,52 @@
       "path": "lean/Conjectures/Goldbach/GranvilleWindowRounding.lean",
       "commit": "12a4b803d240c203e0448f25489dd019ebc263a5",
       "blob": "0f3df5f3a57ef5b69b12991855994da50bf0e8c4"
+    },
+    {
+      "id": "Conjectures.Goldbach.GranvillePrimeBandDistance",
+      "path": "lean/Conjectures/Goldbach/GranvillePrimeBandDistance.lean",
+      "commit": "232c7273b0a737b0f353cc5e3df70687fed1cc41",
+      "blob": "a1c6c372536d985a9b57ff6c356529f931863362"
+    },
+    {
+      "id": "Conjectures.Goldbach.GranvillePrimeBandParameters",
+      "path": "lean/Conjectures/Goldbach/GranvillePrimeBandParameters.lean",
+      "commit": "232c7273b0a737b0f353cc5e3df70687fed1cc41",
+      "blob": "1fb5a2079a563ba2a042e6af8420c0a78888c3b5"
     }
   ],
   "last_scan": {
-    "notes": "experiments/M13/UPSTREAM.md",
+    "notes": "experiments/M14/UPSTREAM.md",
     "segments": [
       {
-        "base": "109c910b65f547c4857c590b465e10323573bd64",
-        "head": "12a4b803d240c203e0448f25489dd019ebc263a5",
-        "commits": 24,
-        "files": 35
+        "base": "12a4b803d240c203e0448f25489dd019ebc263a5",
+        "head": "c624773ac7d10f0c004a4628f4828609ca0558ff",
+        "commits": 5,
+        "files": 34
+      },
+      {
+        "base": "c624773ac7d10f0c004a4628f4828609ca0558ff",
+        "head": "16f2755bbd502c8c2915c2627dc9d87788c2728c",
+        "commits": 6,
+        "files": 12
+      },
+      {
+        "base": "16f2755bbd502c8c2915c2627dc9d87788c2728c",
+        "head": "eb2c4c0037347281886c04856fecfc28a9cb0b6a",
+        "commits": 12,
+        "files": 12
+      },
+      {
+        "base": "eb2c4c0037347281886c04856fecfc28a9cb0b6a",
+        "head": "232c7273b0a737b0f353cc5e3df70687fed1cc41",
+        "commits": 13,
+        "files": 25
       }
     ],
     "related_branches": [
       {
-        "branch": "codex/goldbach-farey-central-rough-pairs",
-        "commit": "45005c7d26def02651d5ddcafc1933dde395a103"
+        "branch": "codex/goldbach-transference-thresholds",
+        "commit": "8211aaedb8fd22cca0fdb1b02938b4d8fd94a31b"
       }
     ]
   }
