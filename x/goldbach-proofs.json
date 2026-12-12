@@ -1,8 +1,8 @@
 {
   "repo": "CGandGameEngineLearner/goldbach-proofs",
   "branch": "main",
-  "last_checked_sha": "18f8c0d0bad10886da8794633dc2b0ddfd14dc32",
-  "commit_utc": "2026-12-12T21:28:25Z",
+  "last_checked_sha": "cfa03980a449f36e3b5eb2f2852dc8280ca39ac2",
+  "commit_utc": "2026-12-12T22:30:12Z",
   "initial_snapshot": "5e4ba051a2c84b5170d8bc807e45a832722a23be",
   "priority_paths": [
     "research/ROADMAP.md",
@@ -6329,40 +6329,506 @@
         4,
         4
       ]
+    },
+    {
+      "id": "Conjectures.EmberEdisonNumberTheory.FrontierTwoPrimesFixedPower",
+      "path": "lean/Conjectures/EmberEdisonNumberTheory/FrontierTwoPrimesFixedPower.lean",
+      "commit": "cfa03980a449f36e3b5eb2f2852dc8280ca39ac2",
+      "blob": "d71b8d37f3989eb5bc5bdb2aafcd26e8d2c2cf6b",
+      "lines": [
+        68,
+        70
+      ]
+    },
+    {
+      "id": "Conjectures.EmberEdisonNumberTheory.FrontierWeakGoldbachEveryA",
+      "path": "lean/Conjectures/EmberEdisonNumberTheory/FrontierWeakGoldbachEveryA.lean",
+      "commit": "cfa03980a449f36e3b5eb2f2852dc8280ca39ac2",
+      "blob": "bc25ca53107bead08da7db3ec432458daa000ee2",
+      "lines": [
+        10,
+        17
+      ]
+    },
+    {
+      "id": "Conjectures.EmberEdisonNumberTheory.FrontierWeakGoldbachSemiprimeWindow",
+      "path": "lean/Conjectures/EmberEdisonNumberTheory/FrontierWeakGoldbachSemiprimeWindow.lean",
+      "commit": "cfa03980a449f36e3b5eb2f2852dc8280ca39ac2",
+      "blob": "2d4293302decc5b258c03ecedfc9bf0b05fbd7ee",
+      "lines": [
+        12,
+        20
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.FixedEvenMovingSquareRootGlobalCrossingCost",
+      "path": "lean/Conjectures/Goldbach/FixedEvenMovingSquareRootGlobalCrossingCost.lean",
+      "commit": "cfa03980a449f36e3b5eb2f2852dc8280ca39ac2",
+      "blob": "a71334536091e1c1a3c20f70da3ff3c7e2ee00cd",
+      "lines": [
+        4,
+        15
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.FixedEvenRoughSmoothUnitDivisorCoefficients",
+      "path": "lean/Conjectures/Goldbach/FixedEvenRoughSmoothUnitDivisorCoefficients.lean",
+      "commit": "cfa03980a449f36e3b5eb2f2852dc8280ca39ac2",
+      "blob": "6495e4f58a6b51706a4c4140d62a4f76ef9fb221",
+      "lines": [
+        4,
+        20
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.PortWangSieveS2SecondCutoffBaseLower",
+      "path": "lean/Conjectures/Goldbach/PortWangSieveS2SecondCutoffBaseLower.lean",
+      "commit": "cfa03980a449f36e3b5eb2f2852dc8280ca39ac2",
+      "blob": "d8120e200a99002844729f48783f45e7f6ce7abc",
+      "lines": [
+        8,
+        40
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.PortWangSieveS3SingleMarkUpperPremise",
+      "path": "lean/Conjectures/Goldbach/PortWangSieveS3SingleMarkUpperPremise.lean",
+      "commit": "cfa03980a449f36e3b5eb2f2852dc8280ca39ac2",
+      "blob": "6f49e4a854abf07f61d102538e1b26884d985532",
+      "lines": [
+        7,
+        32
+      ]
+    },
+    {
+      "id": "Conjectures.Tfc.Tf050",
+      "path": "lean/Conjectures/Tfc/Tf050.lean",
+      "commit": "cfa03980a449f36e3b5eb2f2852dc8280ca39ac2",
+      "blob": "c68f049488ff64d30256aee1c5a80c483b578c78",
+      "lines": [
+        175,
+        198
+      ]
+    },
+    {
+      "id": "Conjectures.EmberEdisonNumberTheory.PrimeGap186FromPhysicalIntegrals",
+      "path": "lean/Conjectures/EmberEdisonNumberTheory/PrimeGap186FromPhysicalIntegrals.lean",
+      "commit": "cfa03980a449f36e3b5eb2f2852dc8280ca39ac2",
+      "blob": "de67d027988d48a9266491cf8dc5da41f3db48ee",
+      "lines": [
+        12,
+        20
+      ]
+    },
+    {
+      "id": "Conjectures.Erdos.P1087",
+      "path": "lean/Conjectures/Erdos/P1087.lean",
+      "commit": "cfa03980a449f36e3b5eb2f2852dc8280ca39ac2",
+      "blob": "23b3bcea84536a092e2c223e38e6efa7d51c5064",
+      "lines": [
+        151,
+        162
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.AlpogeResearchOcticThreeSum",
+      "path": "lean/Conjectures/Goldbach/AlpogeResearchOcticThreeSum.lean",
+      "commit": "cfa03980a449f36e3b5eb2f2852dc8280ca39ac2",
+      "blob": "9e57a698ee1c3a49aec697d410501c1c4d534824",
+      "lines": [
+        29,
+        33
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.FixedEvenFirstCrossingDivisorExactTail",
+      "path": "lean/Conjectures/Goldbach/FixedEvenFirstCrossingDivisorExactTail.lean",
+      "commit": "cfa03980a449f36e3b5eb2f2852dc8280ca39ac2",
+      "blob": "8009f7e54d2c700b72722cfbb2e3fc319cc01af6",
+      "lines": [
+        4,
+        19
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.FixedEvenOddHalfSieveFiveHistograms",
+      "path": "lean/Conjectures/Goldbach/FixedEvenOddHalfSieveFiveHistograms.lean",
+      "commit": "cfa03980a449f36e3b5eb2f2852dc8280ca39ac2",
+      "blob": "4875595f332e1397bdb18fb4378c8ff1e6a7f559",
+      "lines": [
+        292,
+        315
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.FixedEvenPrimeRectangleSubproductConvolution",
+      "path": "lean/Conjectures/Goldbach/FixedEvenPrimeRectangleSubproductConvolution.lean",
+      "commit": "cfa03980a449f36e3b5eb2f2852dc8280ca39ac2",
+      "blob": "7f53ea98c4aacb04b20620be055b87f5da1443ad",
+      "lines": [
+        3,
+        22
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.FixedEvenSquarefreeHalfMoebiusCancellation",
+      "path": "lean/Conjectures/Goldbach/FixedEvenSquarefreeHalfMoebiusCancellation.lean",
+      "commit": "cfa03980a449f36e3b5eb2f2852dc8280ca39ac2",
+      "blob": "5daffd8246cce3a9cb297a5900e2e53b401ecd83",
+      "lines": [
+        72,
+        80
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.FixedEvenTargetDependentIntervalLargeSieveTransfer",
+      "path": "lean/Conjectures/Goldbach/FixedEvenTargetDependentIntervalLargeSieveTransfer.lean",
+      "commit": "cfa03980a449f36e3b5eb2f2852dc8280ca39ac2",
+      "blob": "ad63868237ca59f7f8f36049a67e0c57d83439a6",
+      "lines": [
+        267,
+        289
+      ]
+    },
+    {
+      "id": "Conjectures.Tfc.Tf012",
+      "path": "lean/Conjectures/Tfc/Tf012.lean",
+      "commit": "cfa03980a449f36e3b5eb2f2852dc8280ca39ac2",
+      "blob": "549110628b8a32960bd22170ced6ef23744331f3",
+      "lines": [
+        2948,
+        2971
+      ]
+    },
+    {
+      "id": "Conjectures.Vizing.TwelveVertexRankFourAllPartners",
+      "path": "lean/Conjectures/Vizing/TwelveVertexRankFourAllPartners.lean",
+      "commit": "cfa03980a449f36e3b5eb2f2852dc8280ca39ac2",
+      "blob": "316da88a004e9e44e899944e730546addd58d9ef",
+      "lines": [
+        4,
+        15
+      ]
+    },
+    {
+      "id": "Conjectures.EmberEdisonNumberTheory.FrontierKloostermanInterface",
+      "path": "lean/Conjectures/EmberEdisonNumberTheory/FrontierKloostermanInterface.lean",
+      "commit": "cfa03980a449f36e3b5eb2f2852dc8280ca39ac2",
+      "blob": "90a66894505b5d87c32edb1e408684b1193377b9",
+      "lines": [
+        11,
+        16
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.FixedEvenClippedSimplexQuadraticIntegralBound",
+      "path": "lean/Conjectures/Goldbach/FixedEvenClippedSimplexQuadraticIntegralBound.lean",
+      "commit": "cfa03980a449f36e3b5eb2f2852dc8280ca39ac2",
+      "blob": "41ceeeea578d7838f4b886aad79afb7c7a964038",
+      "lines": [
+        173,
+        187
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.FixedEvenDownwardClosedOptimalSelbergSquare",
+      "path": "lean/Conjectures/Goldbach/FixedEvenDownwardClosedOptimalSelbergSquare.lean",
+      "commit": "cfa03980a449f36e3b5eb2f2852dc8280ca39ac2",
+      "blob": "1723109308a6d9522f48dc0bb501a08faf670844",
+      "lines": [
+        53,
+        72
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.FixedEvenIncompatibleSieveMarksJointMainTerm",
+      "path": "lean/Conjectures/Goldbach/FixedEvenIncompatibleSieveMarksJointMainTerm.lean",
+      "commit": "cfa03980a449f36e3b5eb2f2852dc8280ca39ac2",
+      "blob": "42e764e0b0244e045b0866949bc15b94dd2e7af2",
+      "lines": [
+        107,
+        127
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.FixedEvenMovingSingletonCutoffCompositeAnnihilation",
+      "path": "lean/Conjectures/Goldbach/FixedEvenMovingSingletonCutoffCompositeAnnihilation.lean",
+      "commit": "cfa03980a449f36e3b5eb2f2852dc8280ca39ac2",
+      "blob": "59fadcc1d208319fff691d7086d2965e3b66e755",
+      "lines": [
+        236,
+        265
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.FixedEvenRosserFirstFailureSubsetMonotonicity",
+      "path": "lean/Conjectures/Goldbach/FixedEvenRosserFirstFailureSubsetMonotonicity.lean",
+      "commit": "cfa03980a449f36e3b5eb2f2852dc8280ca39ac2",
+      "blob": "5d8ab96e59afe0fabf789b1cc9ad7ce4c76872f9",
+      "lines": [
+        3,
+        22
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.FixedEvenSharedThreeLabelCoverClippedCorners",
+      "path": "lean/Conjectures/Goldbach/FixedEvenSharedThreeLabelCoverClippedCorners.lean",
+      "commit": "cfa03980a449f36e3b5eb2f2852dc8280ca39ac2",
+      "blob": "57b77bda0490643f8356d64f33522ccb79905d03",
+      "lines": [
+        4,
+        26
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.WeakChenLi2026S2SieveLower",
+      "path": "lean/Conjectures/Goldbach/WeakChenLi2026S2SieveLower.lean",
+      "commit": "cfa03980a449f36e3b5eb2f2852dc8280ca39ac2",
+      "blob": "a99515cf5b3c08b45344b70ba4ccad6e3ea975a6",
+      "lines": [
+        26,
+        40
+      ]
+    },
+    {
+      "id": "Conjectures.Tfc.Tf013",
+      "path": "lean/Conjectures/Tfc/Tf013.lean",
+      "commit": "cfa03980a449f36e3b5eb2f2852dc8280ca39ac2",
+      "blob": "3d399a65b4dbf1081ab193b53a034be7e26a9b32",
+      "lines": [
+        8,
+        31
+      ]
+    },
+    {
+      "id": "Conjectures.Tfc.Tf054",
+      "path": "lean/Conjectures/Tfc/Tf054.lean",
+      "commit": "cfa03980a449f36e3b5eb2f2852dc8280ca39ac2",
+      "blob": "3aecb173f47564ad14e81ae560f811e73d5ef914",
+      "lines": [
+        212,
+        235
+      ]
+    },
+    {
+      "id": "Conjectures.EmberEdisonNumberTheory.FrontierDs6CertificateGeometry",
+      "path": "lean/Conjectures/EmberEdisonNumberTheory/FrontierDs6CertificateGeometry.lean",
+      "commit": "cfa03980a449f36e3b5eb2f2852dc8280ca39ac2",
+      "blob": "d54bc43f3bb8223b4fa430660ecc8e510b947565",
+      "lines": [
+        11,
+        16
+      ]
+    },
+    {
+      "id": "Conjectures.EmberEdisonNumberTheory.FrontierWeakGoldbachSemiprimeCount",
+      "path": "lean/Conjectures/EmberEdisonNumberTheory/FrontierWeakGoldbachSemiprimeCount.lean",
+      "commit": "cfa03980a449f36e3b5eb2f2852dc8280ca39ac2",
+      "blob": "081efb4056831aaf2a1f829a6c879a82d53427b2",
+      "lines": [
+        12,
+        21
+      ]
+    },
+    {
+      "id": "Conjectures.Erdos.P66",
+      "path": "lean/Conjectures/Erdos/P66.lean",
+      "commit": "cfa03980a449f36e3b5eb2f2852dc8280ca39ac2",
+      "blob": "c3ed4b636b67ec0bd97d2497178d42fe32f8de40",
+      "lines": [
+        37,
+        42
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.FixedEvenAsymmetricSignedSubsetCoefficientPolynomial",
+      "path": "lean/Conjectures/Goldbach/FixedEvenAsymmetricSignedSubsetCoefficientPolynomial.lean",
+      "commit": "cfa03980a449f36e3b5eb2f2852dc8280ca39ac2",
+      "blob": "1f9f94a9cf41de1e8ef66dfd492633525c743ca3",
+      "lines": [
+        161,
+        185
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.FixedEvenCofactorSimplexAndOverlapLogEnvelopes",
+      "path": "lean/Conjectures/Goldbach/FixedEvenCofactorSimplexAndOverlapLogEnvelopes.lean",
+      "commit": "cfa03980a449f36e3b5eb2f2852dc8280ca39ac2",
+      "blob": "8b1af15c9f6d250e1b74b1bc29083b2551a71696",
+      "lines": [
+        89,
+        102
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.FixedEvenSignedThresholdLayerCofactorCredit",
+      "path": "lean/Conjectures/Goldbach/FixedEvenSignedThresholdLayerCofactorCredit.lean",
+      "commit": "cfa03980a449f36e3b5eb2f2852dc8280ca39ac2",
+      "blob": "e4945e13156685886cf37a21dbfe395327d159a2",
+      "lines": [
+        14,
+        40
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.WeakChenUnrestrictedComplementMass",
+      "path": "lean/Conjectures/Goldbach/WeakChenUnrestrictedComplementMass.lean",
+      "commit": "cfa03980a449f36e3b5eb2f2852dc8280ca39ac2",
+      "blob": "dd236920a841bafa58064744db5590e72fafdc62",
+      "lines": [
+        56,
+        67
+      ]
+    },
+    {
+      "id": "Conjectures.Tfc.Tf014",
+      "path": "lean/Conjectures/Tfc/Tf014.lean",
+      "commit": "cfa03980a449f36e3b5eb2f2852dc8280ca39ac2",
+      "blob": "9e061ae20a02bfae03d0ac80b3d6d953c0ad1b58",
+      "lines": [
+        8,
+        31
+      ]
+    },
+    {
+      "id": "Conjectures.Erdos.P840",
+      "path": "lean/Conjectures/Erdos/P840.lean",
+      "commit": "cfa03980a449f36e3b5eb2f2852dc8280ca39ac2",
+      "blob": "ee9a9614cc755b39d0425fce462abafada5cfa58",
+      "lines": [
+        39,
+        49
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.FixedEvenAsymmetricDivisorKernelLargePrimeCancellation",
+      "path": "lean/Conjectures/Goldbach/FixedEvenAsymmetricDivisorKernelLargePrimeCancellation.lean",
+      "commit": "cfa03980a449f36e3b5eb2f2852dc8280ca39ac2",
+      "blob": "68f769b0c4d8e2ad172bb4a5de607bc3ec9f00a8",
+      "lines": [
+        222,
+        238
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.FixedEvenAsymmetricTwoBandAllSubsetDegree",
+      "path": "lean/Conjectures/Goldbach/FixedEvenAsymmetricTwoBandAllSubsetDegree.lean",
+      "commit": "cfa03980a449f36e3b5eb2f2852dc8280ca39ac2",
+      "blob": "b51098a0e0308663cf1b6a2384341355774a7ef1",
+      "lines": [
+        32,
+        53
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.FixedEvenFiveFactorHeavyPairTripleOverlapDebit",
+      "path": "lean/Conjectures/Goldbach/FixedEvenFiveFactorHeavyPairTripleOverlapDebit.lean",
+      "commit": "cfa03980a449f36e3b5eb2f2852dc8280ca39ac2",
+      "blob": "68f9031af4160a285f670b1763d4ab0778f8f080",
+      "lines": [
+        299,
+        319
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.FixedEvenHeckeContractionReciprocalDivisorEnergy",
+      "path": "lean/Conjectures/Goldbach/FixedEvenHeckeContractionReciprocalDivisorEnergy.lean",
+      "commit": "cfa03980a449f36e3b5eb2f2852dc8280ca39ac2",
+      "blob": "8e8aeaa3b09b7ac1605f2f056a3eed1bbad0625e",
+      "lines": [
+        149,
+        161
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.FixedEvenHeckeUnramifiedIndexTwoStageContraction",
+      "path": "lean/Conjectures/Goldbach/FixedEvenHeckeUnramifiedIndexTwoStageContraction.lean",
+      "commit": "cfa03980a449f36e3b5eb2f2852dc8280ca39ac2",
+      "blob": "acd8b58b238ef6f1aa4ed26e47d278e797571b98",
+      "lines": [
+        168,
+        184
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.FixedEvenMovingDoubleCenterCompleteTransform",
+      "path": "lean/Conjectures/Goldbach/FixedEvenMovingDoubleCenterCompleteTransform.lean",
+      "commit": "cfa03980a449f36e3b5eb2f2852dc8280ca39ac2",
+      "blob": "093ad6b20fa1adbcbc11c53d0b0465af7a7040c2",
+      "lines": [
+        175,
+        195
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.FixedEvenMovingDoubleInverseKloostermanTransform",
+      "path": "lean/Conjectures/Goldbach/FixedEvenMovingDoubleInverseKloostermanTransform.lean",
+      "commit": "cfa03980a449f36e3b5eb2f2852dc8280ca39ac2",
+      "blob": "4235800cb6cd77ae91ebd6f828b0b83f90d693e7",
+      "lines": [
+        138,
+        154
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.FixedEvenSignedDeterminantCollisionBlockEnergy",
+      "path": "lean/Conjectures/Goldbach/FixedEvenSignedDeterminantCollisionBlockEnergy.lean",
+      "commit": "cfa03980a449f36e3b5eb2f2852dc8280ca39ac2",
+      "blob": "b47d1e406e923522fa6368ac0044bad41bc87b42",
+      "lines": [
+        4,
+        20
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.OaiDec12B19Schanuel",
+      "path": "lean/Conjectures/Goldbach/OaiDec12B19Schanuel.lean",
+      "commit": "cfa03980a449f36e3b5eb2f2852dc8280ca39ac2",
+      "blob": "0df4830f0e732d60178801532dc21fac38132fce",
+      "lines": [
+        13,
+        17
+      ]
     }
   ],
   "last_scan": {
-    "notes": "experiments/M30/UPSTREAM.md",
+    "notes": "experiments/M31/UPSTREAM.md",
     "segments": [
       {
-        "base": "5d809f04929b2d45d65bd23c8c3e95396b362b22",
-        "head": "f07d32299594d4613d9a3267f02073617a329386",
-        "commits": 8,
-        "files": 7
+        "base": "18f8c0d0bad10886da8794633dc2b0ddfd14dc32",
+        "head": "4c30c74f242f249bc362662202547678ec81e5d3",
+        "commits": 12,
+        "files": 169
       },
       {
-        "base": "f07d32299594d4613d9a3267f02073617a329386",
-        "head": "8227d024d156251e74594ac4a53f1c1c9b05d19c",
-        "commits": 10,
-        "files": 273
+        "base": "4c30c74f242f249bc362662202547678ec81e5d3",
+        "head": "4f1a43811c33351eb14aabc8f57a3dc3d7bc8773",
+        "commits": 12,
+        "files": 197
       },
       {
-        "base": "8227d024d156251e74594ac4a53f1c1c9b05d19c",
-        "head": "b2c1f43953ac5b77155e5510b3a3072526cae67d",
-        "commits": 9,
-        "files": 19
+        "base": "4f1a43811c33351eb14aabc8f57a3dc3d7bc8773",
+        "head": "61be18f8a39f4c0244651c4d0281e5afa885c468",
+        "commits": 13,
+        "files": 123
       },
       {
-        "base": "b2c1f43953ac5b77155e5510b3a3072526cae67d",
-        "head": "18f8c0d0bad10886da8794633dc2b0ddfd14dc32",
-        "commits": 10,
-        "files": 101
+        "base": "61be18f8a39f4c0244651c4d0281e5afa885c468",
+        "head": "e7b16c65af5ab60978b49480bd8c6f163c3328ab",
+        "commits": 12,
+        "files": 146
+      },
+      {
+        "base": "e7b16c65af5ab60978b49480bd8c6f163c3328ab",
+        "head": "cfa03980a449f36e3b5eb2f2852dc8280ca39ac2",
+        "commits": 14,
+        "files": 126
       }
     ],
     "related_branches": [
       {
-        "branch": "codex/goldbach-height-ordered-partners",
-        "commit": "523b8f46130fe42b3ef8d23f5e5bda27c1d56670"
+        "branch": "codex/goldbach-binary-shift-research",
+        "commit": "10aeb5897b9d8eafd2af7e2c3a02515242551a65"
       }
     ]
   }
