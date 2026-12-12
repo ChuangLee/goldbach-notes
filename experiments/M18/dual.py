@@ -81,6 +81,11 @@ def dualize(g, initial):
 def compile_graph(edges):
     pair, g, initial = bare(edges)
     rows, history = dualize(g, initial)
+    return pack(pair, g, initial, rows, history)
+
+
+def pack(pair, g, initial, rows, history):
+    """Encode a response table, also usable for externally selected inputs."""
     index, reps = {}, []
     ports = [-1]*len(g)
     for i, c in enumerate(initial):

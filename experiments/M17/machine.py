@@ -50,11 +50,15 @@ def wave(g, limits, state, seeds):
     return paint, plus, minus
 
 
-def ignite(g, limits):
+def ignite(g, limits, seeds=()):
     # Probe one site at a time in both directions. Only retain the opposite
     # of a failed pulse. Every site in a round sees the same blank spaces.
     n = len(g)
     base = (['.']*n, [0]*n, [0]*n)
+    if seeds:
+        base = wave(g, limits, base, seeds)
+        if base is None:
+            return dict(field=None, rounds=[])
     rounds = []
     while True:
         forced = []
