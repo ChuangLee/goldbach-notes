@@ -98,6 +98,10 @@
 "UPT2": [
 "II17",
 "SPEC"
+],
+"DCH": [
+"HLmu",
+"CH2"
 ]
 },
 "cut_sizes": {
@@ -242,7 +246,7 @@ false,
 "price": {
 "unit": "pi(X)=1-B*(I(1/2))/B*(I(1/2)+X), B*=min cap of a prime-free selector world, data tolerance sqrt(sum f^2) (tau=1); pi=1: X alone leaves no prime-free world; shift_log2=log2(B*(th2,+X)/B*(th2)), None=+inf | r4: tol = tolerance class of the leaf's rows, piG = price with Type-I rows at G1; two-sided unit for tape statements: (cap B2*, window k) | r5: ledger leaves priced by their R3/R4 family | r7: SPEC priced by [B] job 59 (spectral bundle)",
 "classes": {
-"blind": 27,
+"blind": 29,
 "blind2:tape-linear AP data of any level; stripe worlds of cap 2/(1-4k/L) pass it for L<N/log^2: the edge to root uses f in {0,1}": 2,
 "w7": 5,
 "hard:RLd": 1,
@@ -291,11 +295,11 @@ false,
 "RC3c": 0.15533999999999998,
 "RC3d": 0.15533999999999998
 },
-"nodes": 236,
-"leaves": 178,
+"nodes": 238,
+"leaves": 180,
 "leaf_st": {
 "k": 21,
-"o": 88,
+"o": 90,
 "x": 10,
 "e": 8,
 "c": 7,
