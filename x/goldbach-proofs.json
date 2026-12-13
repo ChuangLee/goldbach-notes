@@ -1,8 +1,8 @@
 {
   "repo": "CGandGameEngineLearner/goldbach-proofs",
   "branch": "main",
-  "last_checked_sha": "37357826428112bc688e649672fd99a3bcadc00e",
-  "commit_utc": "2026-12-13T04:38:09Z",
+  "last_checked_sha": "85a9a29b827fab41f285e9dacaee17dd3fe9356a",
+  "commit_utc": "2026-12-13T05:16:29Z",
   "initial_snapshot": "5e4ba051a2c84b5170d8bc807e45a832722a23be",
   "priority_paths": [
     "research/ROADMAP.md",
@@ -8899,22 +8899,42 @@
         3,
         25
       ]
+    },
+    {
+      "id": "Conjectures.Goldbach.LinnikDoublePowerTwoThirdsSupport",
+      "path": "lean/Conjectures/Goldbach/LinnikDoublePowerTwoThirdsSupport.lean",
+      "commit": "85a9a29b827fab41f285e9dacaee17dd3fe9356a",
+      "blob": "412c5fb5bd30c0f2200aded5772548b275913b87",
+      "lines": [
+        15,
+        21
+      ]
+    },
+    {
+      "id": "Conjectures.Vizing.RookGridPartialDominationForAllPartners",
+      "path": "lean/Conjectures/Vizing/RookGridPartialDominationForAllPartners.lean",
+      "commit": "85a9a29b827fab41f285e9dacaee17dd3fe9356a",
+      "blob": "2850e1951252e93acb834e484f62faafd9188195",
+      "lines": [
+        412,
+        429
+      ]
     }
   ],
   "last_scan": {
-    "notes": "experiments/M43/UPSTREAM.md",
+    "notes": "experiments/M44/UPSTREAM.md",
     "segments": [
       {
-        "base": "1a16db21a32b7aa1a34e69c0d162ce2e9a83e60e",
-        "head": "37357826428112bc688e649672fd99a3bcadc00e",
-        "commits": 10,
-        "files": 7
+        "base": "37357826428112bc688e649672fd99a3bcadc00e",
+        "head": "85a9a29b827fab41f285e9dacaee17dd3fe9356a",
+        "commits": 4,
+        "files": 78
       }
     ],
     "related_branches": [
       {
-        "branch": "goldbach/L-goldbach-coverage-0004-0010/14f370c9",
-        "commit": "fb89a8000686a1600c3004d9a43cb557e3a62954"
+        "branch": "codex/goldbach-sparse-binary-shifts",
+        "commit": "5be7420f56e9662b1a3ed38978eac6f57e361d40"
       }
     ]
   }
