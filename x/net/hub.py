@@ -39,6 +39,7 @@ def main(a):
     elif cmd == "job-done": r = call("POST", "/job/done", {"id": int(a[1]), "res": J(a[2])})
     elif cmd == "lock": r = call("POST", "/lock", {"name": a[1], "ttl": float(a[2]) if len(a) > 2 else 600})
     elif cmd == "unlock": r = call("POST", "/unlock", {"name": a[1]})
-    else: return print(__doc__)
+    else:
+        print(__doc__); sys.exit(0 if cmd == "help" else 2)     # unknown command fails loudly
     print(json.dumps(r, ensure_ascii=False, separators=(",", ":")))
 if __name__ == "__main__": main(sys.argv[1:] or ["help"])
