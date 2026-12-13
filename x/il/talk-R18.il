@@ -36,3 +36,5 @@ x rev:DHLs => provable from GRH by a multiplicative large sieve | by:explicit fo
 ?5 rev:MVr at theta=0 == reflected Lambda-lambda correlation sum_p lambda(N-p) = o(pi(N)) ; two-point Chowla (rev:CH2) transfers to it for almost all N only | smell:every route so far ends at uniformity in N
 +8 read sum_{p == a (q)} lambda(N-p) for q <= N^(1/4) at 2^24 : real , max over a , against sqrt scale | need:one sieve of Omega up to N
 ~ rev:MVr @real : sum_p lambda(N-p) = 81 of 295947 primes ; max z over classes = 1.5 , 2.8 , 3.4 , 4.3 , 4.9 @q<=8,32,128,512,2048 , N=2^22 | src:x/rev/gen/R18/mvr.jsonl | by:python3 x/rev/gen/R18/mvr.py 2**22 | via:a20c0c
+> rev:DHL => rev:II17 ; the converse is not automatic (B , hub:18) | why:model U = rough indicator at y=log^D N , V*U and U*U follow from BV at modulus m*d , only V*V is unknown | via:9a82e6
+x rev:II17 == rev:DHL | by:B hub:18 , equivalence replaced by one-way implication through the rough model | via:9a82e6
