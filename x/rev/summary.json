@@ -1,5 +1,5 @@
 {
-"round": 8,
+"round": 9,
 "depth": 8,
 "multi_parent": {
 "GRH": [
@@ -100,10 +100,20 @@
 "2": 13,
 "3": 3,
 "5": 1,
-"1": 26,
+"1": 27,
 "6": 2
 },
 "cut_kills": [
+[
+[
+"TY1"
+],
+[
+"liouville",
+"random",
+"hole"
+]
+],
 [
 [
 "GCH",
@@ -119,16 +129,6 @@
 "hole",
 "rough100",
 "rough300"
-]
-],
-[
-[
-"TY1"
-],
-[
-"liouville",
-"random",
-"hole"
 ]
 ]
 ],
@@ -238,7 +238,7 @@ false,
 "price": {
 "unit": "pi(X)=1-B*(I(1/2))/B*(I(1/2)+X), B*=min cap of a prime-free selector world, data tolerance sqrt(sum f^2) (tau=1); pi=1: X alone leaves no prime-free world; shift_log2=log2(B*(th2,+X)/B*(th2)), None=+inf | r4: tol = tolerance class of the leaf's rows, piG = price with Type-I rows at G1; two-sided unit for tape statements: (cap B2*, window k) | r5: ledger leaves priced by their R3/R4 family | r7: SPEC priced by [B] job 59 (spectral bundle)",
 "classes": {
-"blind": 12,
+"blind": 13,
 "blind2:tape-linear AP data of any level; stripe worlds of cap 2/(1-4k/L) pass it for L<N/log^2: the edge to root uses f in {0,1}": 2,
 "w7": 5,
 "hard:RLd": 1,
@@ -273,7 +273,7 @@ false,
 "r7:II op-norm (degree 2)": 1
 },
 "priced_cuts": 32,
-"blind_cuts": 13
+"blind_cuts": 14
 },
 "tol": {
 "OLd": 0.02164,
@@ -287,15 +287,15 @@ false,
 "RC3c": 0.15533999999999998,
 "RC3d": 0.15533999999999998
 },
-"nodes": 190,
-"leaves": 134,
+"nodes": 194,
+"leaves": 138,
 "leaf_st": {
 "k": 20,
-"o": 73,
-"x": 7,
+"o": 74,
+"x": 8,
 "e": 7,
 "c": 3,
-"n": 24
+"n": 26
 },
 "kills": [
 [
@@ -326,7 +326,7 @@ false,
 ]
 ]
 ],
-"cuts": 45,
+"cuts": 46,
 "leaf_freq": [
 [
 "I7",
@@ -341,7 +341,7 @@ false,
 2
 ],
 [
-"RC3a",
+"RC3c",
 2
 ],
 [
@@ -349,7 +349,7 @@ false,
 2
 ],
 [
-"RC3c",
+"RC3a",
 2
 ],
 [
@@ -357,11 +357,11 @@ false,
 2
 ],
 [
-"FIR",
+"FIB",
 1
 ],
 [
-"FIB",
+"FIR",
 1
 ],
 [
@@ -373,11 +373,11 @@ false,
 1
 ],
 [
-"T1s",
+"W635",
 1
 ],
 [
-"W635",
+"T1s",
 1
 ],
 [
@@ -385,7 +385,7 @@ false,
 1
 ],
 [
-"CN3r",
+"CN2r",
 1
 ],
 [
@@ -393,7 +393,7 @@ false,
 1
 ],
 [
-"CN2r",
+"CN3r",
 1
 ],
 [
@@ -433,11 +433,11 @@ false,
 1
 ],
 [
-"WZSw",
+"OLw",
 1
 ],
 [
-"OLw",
+"WZSw",
 1
 ],
 [
@@ -453,11 +453,11 @@ false,
 1
 ],
 [
-"G1_07",
+"G1_08",
 1
 ],
 [
-"G1_08",
+"G1_07",
 1
 ],
 [
@@ -489,11 +489,11 @@ false,
 1
 ],
 [
-"TWd",
+"MGCr",
 1
 ],
 [
-"MGCr",
+"TWd",
 1
 ],
 [
@@ -513,19 +513,15 @@ false,
 1
 ],
 [
-"G1_04",
-1
-],
-[
 "G1_03",
 1
 ],
 [
-"T2c23",
+"G1_04",
 1
 ],
 [
-"T2c12",
+"T2c13",
 1
 ],
 [
@@ -533,7 +529,7 @@ false,
 1
 ],
 [
-"T2c11",
+"T2c23",
 1
 ],
 [
@@ -541,7 +537,11 @@ false,
 1
 ],
 [
-"T2c13",
+"T2c12",
+1
+],
+[
+"T2c11",
 1
 ],
 [
@@ -558,6 +558,10 @@ false,
 ],
 [
 "HSs",
+1
+],
+[
+"II17",
 1
 ],
 [
@@ -597,11 +601,11 @@ false,
 1
 ],
 [
-"ZHb",
+"ZHa",
 1
 ],
 [
-"ZHa",
+"ZHb",
 1
 ]
 ],
@@ -627,6 +631,7 @@ false,
 "HUAd",
 "I3w",
 "I7",
+"II17",
 "K1",
 "LLC",
 "MB41",
@@ -684,11 +689,11 @@ false,
 "layer": [
 "LAY"
 ],
-"tw": [
-"TWd"
-],
 "t1": [
 "MGCr"
+],
+"tw": [
+"TWd"
 ],
 "tw55": [
 "Bq",
@@ -716,7 +721,7 @@ false,
 "asym": 15,
 "ledger": 6,
 "cap": 3,
-"?": 3,
+"?": 4,
 "sign": 5,
 "?+cap": 1,
 "cap+deg2": 1,
