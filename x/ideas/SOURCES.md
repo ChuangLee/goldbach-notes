@@ -188,3 +188,52 @@
 ### T4　三次型与展平
 
 **原文**　[Dobes，定理 1](https://arxiv.org/pdf/2512.03093#page=4) 用于识别三次型。结合 [T3](#t3) 的展平和 [O6](#o6) 的比较思路。分母格、局部递推基、共同短周期和模二障碍见[本库的具体推演](notes/tool2.md)。
+
+## 双世界构造的文献对照
+
+**复用规则**　从先例中直接借命题。若只确认摘要，明确记摘要。对传闻、猜测已有或未经复核的路线，可以先沿其结论构造，留检索词、所需精确版本和一旦撤去时受影响的分支。此轮的具体例子是 C2 分支借 abc，C3、C4 不依赖它。各组编号同时登记在 [条件树](forks.json)。
+
+<a id="m8"></a>
+### M8　缺项矩阵的恢复
+
+[M39 双支撑](https://github.com/ChuangLee/goldbach-notes/tree/b85235a583dc2c8c0a50cb4b0fba87100fe8fdb8/experiments/M39) 给出原始数值和挖空支撑。[Király、Theran、Tomioka](https://jmlr.org/papers/v16/kiraly15a.html) 研究从低秩条件恢复指定条目。[Hamm 与 Huang](https://arxiv.org/abs/1903.09698) 给出 CUR 分解等价条件。此处使用已知精确秩及可逆子块。[Marsaglia 与 Styan](https://geodesic.mathdoc.fr/articles/10.4153/CMB-1972-082-8/) 给出秩可加背景。校准位置的一致筛上界取 [Green–Tao 定理 1.1](https://arxiv.org/pdf/math/0405581#page=4)。这里更换了 M39 的输入粒度，回读未使用原先 21 个平移和的总数。
+
+<a id="t5"></a>
+### T5　两个域的秩与自相关
+
+[Stanley，Smith 标准形综述](https://arxiv.org/abs/1602.00166)、[Stacks，Fitting 理想](https://stacks.math.columbia.edu/download/book.pdf#page=1203) 给出整数与多元环两种比较语言。[中心对称集的自相关重构，摘要](https://www.sciencedirect.com/science/article/pii/S0893965909001505) 表明该重构方向已存在。本文直接利用反射配对模二消去。检索词为 hollow matrix、missing diagonal、rank additivity、symmetric autocorrelation、Goldbach matrix Smith form。没有核到同一套双位置读数的优先权结论。
+
+<a id="m9"></a>
+### M9　整除矩阵与封闭类
+
+[Farkas 2013，摘要](https://cris.huji.ac.il/en/publications/a-matrix-related-to-the-theorem-of-fermat-and-the-goldbach-conjec/) 直接将整除矩阵、Lambert 级数、Möbius 函数与哥德巴赫联系起来。[Vaughan 关于 Redheffer 矩阵的工作](https://personal.science.psu.edu/rcv4/personal/Publications/REDCONF.pdf#page=1) 给出行列式和反演前例。[有限马氏链的封闭类及特征空间](https://bpb-us-e1.wpmucdn.com/wp.nyu.edu/dist/e/20482/files/2025/05/Advanced-Probability-Fall-2022.pdf#page=106) 是调和维数的依据。这里并列使用三种边权，区分有序端点、无序对和全体闭类。检索词为 divisibility matrix、Goldbach graph、Redheffer、closed communicating class。
+
+<a id="m10"></a>
+### M10　非交换寄存器与公共不动空间
+
+[M40](https://github.com/ChuangLee/goldbach-notes/tree/bcfb1e0f09f632ce1c6ab6629ec0c1b031ba2489/experiments/M40) 用寄存器读指定圈。向全部出口推广时借 [Gross 与 Tucker 的置换覆盖，摘要](https://www.sciencedirect.com/science/article/pii/0012365X77901315) 和 [Bandeira、Singer、Spielman 的连接拉普拉斯方法](https://arxiv.org/abs/1204.3873)。有向分叉处直接取最大范数并用严格凸性，此处没有调用无向图上的 Cheeger 不等式。检索词为 permutation voltage、holonomy、gain graph、balanced component、connection Laplacian。
+
+<a id="n3"></a>
+### N3　同余路由和收缩
+
+[Gaubert 与 Qu 的 Dobrushin 收缩系数](https://arxiv.org/abs/1307.4649) 给出振幅收缩的背景。[Davenport 常数与群代数](https://math.smertnig.at/paper/davenport_const.pdf) 用于循环群中非空子积为 1 的界。对照 [Bożek](#n2) 的素数图时须保留顶点差异。这里允许走向每一个大于 1 的约数。检索了 Goldbach factorization graph modulo 3、divisor graph hitting time。三步法则、负圈和六步估计在笔记中单独推演。
+
+<a id="n4"></a>
+### N4　跨目标失衡
+
+[Landau 固定素因子数计数](https://uwaterloo.ca/pure-mathematics/sites/default/files/uploads/documents/pmath440notes_0.pdf#page=28)、[定量陈氏定理](https://arxiv.org/pdf/2207.09452#page=2)、[Plücker 关系](https://math.mit.edu/~apost/courses/18.318/lectures.pdf#page=3) 分别用于单侧质量、低层供给和四点相容性。与 [Henriot 的多项式乘性函数界](https://arxiv.org/abs/1102.1643) 对照。[Li–Liu 的条件例外集](https://arxiv.org/abs/2610.26756) 从四次矩得到稀疏性，本文说的是单个例外指向多少个有解伙伴。两个计数的集合、权重和量词不同。[Tao 的奇偶障碍](https://terrytao.wordpress.com/2014/11/21/a-general-parity-problem-obstruction/) 用来检查何时把联合估计误当单侧筛。仍缺带符号的逐目标输入。
+
+<a id="n5"></a>
+### N5　圈的刚性与合法重写
+
+[Bożek 定理 3.7](https://arxiv.org/pdf/1909.09900#page=9) 已分类双点非单位固定圈。三点以上借 [OpenAI 整数 abc 手稿](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-abc-conjecture-December-11-2026/build/main.tex#L117-L136) 与 [Siegel 整点定理](https://ricerca.mat.uniroma3.it/users/aturchet/files/PhD_Thesis-Turchet.pdf#page=29) 形成一支条件推演。合法交换借 [结构零的列联表](https://www.keisu.t.u-tokyo.ac.jp/data/2002/METR02-08.pdf)、[完美匹配重构](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.MFCS.2019.80) 与 [Linnik 的最小素数界](https://www.impan.pl/shop/publication/transaction/download/product/83078#page=1)。借行之后又归还的动作在扩充后的固定边际上进行，不更改原匹配问题的连通结论。
+
+<a id="m11"></a>
+### M11　有向根森林与路径子式
+
+[Pitman–Tang 定理 1.2](https://arxiv.org/pdf/1603.09017#page=3)、[Fomin 的命中矩阵](https://arxiv.org/pdf/math/0004083#page=4) 和 [Talaska 定理 2.5](https://arxiv.org/pdf/1202.3128#page=4) 分别支撑森林概率、首次到达和路径子式。本文在 M38 上增加参考端口，换取对指定非主子式的访问。搜索方向包括 loop-erased walk、cycle cuts、directed matrix forest、signal flow feedback。
+
+<a id="p6"></a>
+### P6　平行复核与改向
+
+[项目 R10 复核入口](https://github.com/ChuangLee/goldbach-notes/tree/60044ab4b665aaf1582115a34b7496fee9f65b19/x/rev/gen/R10) 和[原始交接](https://github.com/ChuangLee/goldbach-notes/blob/60044ab4b665aaf1582115a34b7496fee9f65b19/notes/log.md) 给出分素数预算、标量极值与传播核的反查。采用其中关于 G15 的主要判断。对于固定起始分布，存在某个步数让旧判据通过，当且仅当它可到达单位行。增加步数无法提供独立的算术来源。固定一步通过则仅为充分。

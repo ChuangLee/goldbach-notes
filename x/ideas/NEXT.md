@@ -2,9 +2,19 @@
 
 [入口](README.md) · [来源](SOURCES.md) · [机器索引](index.jsonl)
 
-## 最小阅读顺序
+## 双世界的下一步
 
-**先读一个阻碍，再读两种构造。** [N02 非空模型](cards/N02.md) → [F19 余因子路径](cards/F19.md) → [G15 开放路径](cards/G15.md)。其中第一条是假模型，第二条给出固定和必须满足的约束，第三条给出仍缺下界的充分条件。
+先运行 `python3 branches.py C4`。每个分支都给出共用操作、两种世界的条件、边界、下一步和文献编号。[双世界 JSON](forks.json) 的 C 编号只在此目录中表示研究分支，与 x/rev 的割集编号分别使用。
+
+1. **有符号寄存器**　读[模三](notes/modthree.md)和[全部出口](notes/rotations.md)。最想赌的输入是预先写下的低复杂度向量，能在六步收缩下保持足够的质量。尝试用两个小模数覆盖 $N\equiv0,2\pmod3$。先用 $49+49=98$ 检查失败范围。
+2. **共同子式**　从[整除图](notes/divisor.md)的调和核入手，寻找让多个有限位同时降秩的除数恒等式。若仅能靠重复找素数对取得核，退回模素数后的额外解。
+3. **反例向其他偶数支付多少差额**　沿[共享素数交换](notes/partners.md)保留整个整数表。控制有符号的三条直线，先问重叠最小素因子占用哪些目标差。
+4. **远处编码**　先限定输入的聚合程度。用[两域秩差](notes/veil.md)试三阶压缩。能否不靠逐位置恢复，在比线性询问更少的观测中排除空中心？
+5. **来源随每轮更新**　每轮先定位可借的原命题，再查构造本身的近邻、等价版本与反例。只有传闻时将它记录为待定位的工作假设，附所需的陈述和撤去后仍成立的分支。在 [SOURCES](SOURCES.md) 登记来源编号，卡片与树共同引用。用 `python3 vault.py build` 和 `python3 branches.py check` 复核关联。
+
+## 旧树如何接入
+
+**先看复核。** [G15](cards/G15.md) 的存在某个成功步数已等价于单位行可达。只加步数暂停。[两类预算失败与新参考分布](notes/response.md) 同时交接 G10–G14。
 
 **从反面继续。** 假定没有互素素数对。分别问 [N01](cards/N01.md) 的哪一支失守，和 [N04](cards/N04.md) 在没有停机点时哪些闭路仍可辨认。若把所有单位边删掉后正常偶数也满足同一性质，注明还需要哪种全局读数。
 
@@ -43,6 +53,8 @@ python3 vault.py find Goldbach
 python3 vault.py find F04
 python3 vault.py check
 python3 loops.py
+python3 veil.py
+python3 branches.py check
 python3 certify.py
 python3 vault.py build
 ```
@@ -50,3 +62,5 @@ python3 vault.py build
 `find` 查标题、编号、正反向、状态和检索词。`check` 只读，检查内部链接、来源编号、索引一致性和几组手算例。`certify.py` 另行检查 F04 四份和六份的有限域行列式。`build` 在编辑后重建索引。脚本不联网，不检查外部网址是否存活，也不验证论文证明或对偶数做扫描。
 
 新增节点时复制 [F04](cards/F04.md) 的八行字段，编号沿用 F、G、R、N 加两位数字，可在字段后接任意正文。先在 [来源表](SOURCES.md) 为新材料建立小写锚点，再补节点关联、更新入口和运行 `build`。只给满足完整充分性前提的边写“足以”。撤销的路线要保留能重新开启的条件。
+
+在 goldbach-notes 工作树根目录，用 `python3 x/ideas/veil.py --repo .` 读取 M39 原支撑。在独立副本可用 `python3 veil.py --repo /path/to/goldbach-notes`。省略 `--repo` 时只对两份小支撑直接消元。
