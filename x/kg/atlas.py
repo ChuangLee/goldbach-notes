@@ -1,0 +1,315 @@
+"""Reproducible local graph. No imports or execution of indexed source code."""
+import hashlib
+import json
+import os
+import re
+import sqlite3
+import tempfile
+from collections import Counter, defaultdict
+from pathlib import Path
+
+from logic import program
+
+HOME = Path(__file__).resolve().parent
+ROOT = HOME.parents[1]
+PATTERNS = (
+    'x/kg/*.py', 'x/kg/*.json*', 'x/kg/*.md', 'x/bus.jsonl', 'x/goldbach-proofs.json',
+    'x/ideas/index.jsonl', 'x/ideas/forks.json', 'x/ideas/SOURCES.md', 'x/ideas/notes/*.md',
+    'x/rev/tree.jsonl', 'x/rev/laws.jsonl', 'x/rev/cuts.jsonl', 'x/rev/final.json',
+    'x/rev/gen/R6/table.json','x/rev/kill.json', 'x/rev/meta.json', 'x/rev/worlds.json', 'x/rev/pred/worlds/cheap_*.json',
+    'notes/*.md', 'proofs/*.md', 'experiments/M*/RESULTS.md',
+)
+
+
+def read(path):
+    return (ROOT / path).read_text(encoding='utf-8')
+
+
+def obj(path):
+    return json.loads(read(path))
+
+
+def records(path):
+    return [json.loads(s) for s in read(path).splitlines() if s.strip()]
+
+
+def dump(value):
+    return json.dumps(value, ensure_ascii=False, separators=(',', ':'))
+
+
+def digest():
+    h = hashlib.sha256()
+    for pat in PATTERNS:
+        for p in sorted(ROOT.glob(pat)):
+            if p.name == 'log.md':
+                continue
+            h.update(str(p.relative_to(ROOT)).encode() + b'\0')
+            h.update(hashlib.sha256(p.read_bytes()).digest())
+    return h.hexdigest()
+
+
+def tokenize(text):
+    out = []
+    for token in re.findall(r'[\u3400-\u9fff]+|[a-z0-9]+|[α-ω]', text.lower()):
+        if '\u3400' <= token[0] <= '\u9fff':
+            out.extend(token[i:i+2] for i in range(max(len(token)-1, 1)))
+        else:
+            out.append(token)
+    return ' '.join(out)
+
+
+def dataset():
+    rev = {n['id']: n for n in records('x/rev/tree.jsonl')}
+    return obj('x/kg/model.json'), rev, records('x/rev/cuts.jsonl')
+
+
+def populate(db, fingerprint):
+    db.executescript("""
+        create table meta(hash text);
+        create table node(id text primary key,kind text,title text,body text,path text);
+        create table edge(a text,rel text,b text,primary key(a,rel,b));
+        create index incoming on edge(b);
+        create virtual table ft using fts5(id unindexed,title,body);
+    """)
+    db.execute("insert into meta values(?)", (fingerprint,))
+    ids = set()
+    edges = set()
+
+    def node(key, kind, title, content, path):
+        body = content if isinstance(content, str) else dump(content)
+        db.execute("insert into node values(?,?,?,?,?)", (key, kind, title, body, path))
+        db.execute("insert into ft values(?,?,?)", (key, tokenize(key+' '+title), tokenize(body)))
+        ids.add(key)
+
+    def link(src, rel, *dst):
+        edges.update((src, rel, k) for k in dst if k != src)
+
+    cards = records('x/ideas/index.jsonl')
+    for c in cards:
+        key = c['id']
+        node(key, 'card', c['title'], {k: c[k] for k in ('claim','boundary','next','terms','grade')},
+             'x/ideas/'+c['path'])
+        for e in c['edges']:
+            link(key, 'card:'+e['relation'], e['to'])
+        link(key, 'cites', *('src:'+x for x in c['sources']))
+        link(key, 'detail', *('memo:'+Path(p).stem for p in c['notes']))
+    src = 'x/ideas/SOURCES.md'
+    for block in re.split(r'<a id="[^"]+"></a>', read(src))[1:]:
+        title, body = block.strip().split('\n', 1)
+        key = title.split()[1]
+        node('src:'+key, 'source', title, body.strip(), src+'#'+key.lower())
+    for fork in obj('x/ideas/forks.json'):
+        key = fork['id']
+        node(key, 'fork', fork['title'], fork, 'x/ideas/forks.json')
+        link(key, 'branch', *fork['cards'])
+        link(key, 'from', *fork['parents'])
+        link(key, 'cites', *('src:'+x for x in fork['sources']))
+
+    for pat, prefix in [('x/ideas/notes/*.md','memo:'),('proofs/*.md','proof:'),
+                        ('notes/*.md','note:'),('experiments/M*/RESULTS.md',''),
+                        ('x/kg/research*.md','kg:')]:
+        for path in sorted(ROOT.glob(pat)):
+            if path.name == 'log.md':
+                continue
+            text = path.read_text(encoding='utf-8').strip()
+            key = prefix + (path.stem if prefix else path.parent.name)
+            node(key, prefix.rstrip(':') or 'experiment', text.split('\n')[0][:130], text,
+                 str(path.relative_to(ROOT)))
+
+    upstream = 'x/goldbach-proofs.json'
+    info = obj(upstream)
+    for row in info['inputs']:
+        unit = 'updir:'+str(Path(row['path']).parent)
+        if unit not in ids:
+            node(unit,'upstream-folder',unit[6:],info['repo'],upstream)
+        link('up:'+row['id'],'in-folder',unit)
+        node('up:'+row['id'], 'upstream', row['id'], row,
+             'https://github.com/'+info['repo']+'/blob/'+row['commit']+'/'+row['path'])
+
+    model, rev, cuts = dataset()
+    for key, row in rev.items():
+        name = 'rev:'+key
+        node(name, 'reverse', row['stmt'][:112], row, 'x/rev/tree.jsonl')
+        link(name,'parent', *('rev:'+p for p in row['parents']))
+        if '.lean' in row['src']:
+            for item in info['inputs']:
+                filename = Path(item['path']).name
+                if filename in row['src']:
+                    link(name,'same-filename','up:'+item['id'])
+        for m in re.findall(r'[\w.]+\.[\w.]+', row['src']):
+            if 'up:'+m in ids:
+                link(name,'cites','up:'+m)
+    for row in records('x/rev/laws.jsonl'):
+        node('law:'+row['id'], 'law', row['kind'], row, 'x/rev/laws.jsonl')
+    final = obj('x/rev/final.json')
+    for row in final['cuts']:
+        key = 'cut:'+row['id']
+        node(key, 'selected', row['cls'], row, 'x/rev/final.json')
+        link(key,'open', *('rev:'+p for p in row['leaves']))
+        link(key,'conditional', *('rev:'+p.split()[0] for p in row.get('conditional_known', [])))
+        near = (row.get('nearest') or {}).get('program', '')
+        if near.startswith('cheap_'):
+            link(key,'challenge','world:'+near)
+    for w in obj('x/rev/worlds.json')['led']:
+        key = 'world:'+w['id']
+        node(key,'world',w['id'],w,w['file'])
+        for rel in ('holds','breaks','cut'):
+            link(key,rel,*('rev:'+x for x in w.get(rel) or []))
+    for row in final['handoff']:
+        key = 'handoff:'+row['id']
+        node(key,'handoff',row['leaf'],row,'x/rev/final.json')
+        link(key,'target','rev:'+row['leaf'])
+    latest = max(row[0] for row in cuts)
+    for i, (round_id, leaves, cost, note) in enumerate(cuts,1):
+        if round_id == latest:
+            name = 'candidate:'+str(i)
+            node(name,'candidate',' + '.join(leaves),[cost,note],'x/rev/cuts.jsonl')
+            link(name,'open',*('rev:'+x for x in leaves))
+    meta = obj('x/rev/meta.json')
+    for i, row in enumerate(meta['yield_table'],1):
+        node('method:'+str(i),'method',row['op'],row,'x/rev/meta.json')
+    for seq, host, kind, ref, body in records('x/bus.jsonl'):
+        name = 'bus:'+str(seq)
+        node(name,'bus',host+' '+kind+' '+ref,body,'x/bus.jsonl#L'+str(seq))
+        if ref in ids:
+            link(name,kind,ref)
+        if kind == 'res' and isinstance(body,list) and isinstance(body[-1],dict):
+            prev = body[-1].get('from', [])
+            for num in prev if isinstance(prev,list) else [prev]:
+                if isinstance(num,int) and 'bus:'+str(num) in ids:
+                    link(name,'responds','bus:'+str(num))
+
+    for key in ('X03','X05','X06'):
+        node(key,'construction',key,read('x/kg/research.md').split('## '+key,1)[1].split('## ',1)[0],
+             'x/kg/research.md')
+        link(key,'detail','kg:research')
+        link(key,'refines',{'X03':'X02','X05':'X04','X06':'X05'}[key])
+    for code in ('X01','X02','X04'):
+        node(code,'hypothesis',code,model['notes'][code],'x/kg/research.md')
+        link(code,'detail','kg:research')
+    for i, (head, tail) in enumerate(program(model, rev)):
+        name = 'rule:'+str(i)
+        loc = 'x/rev/tree.jsonl' if head.startswith('rev:') else 'x/kg/model.json'
+        node(name,'rule',head,[head,tail],loc)
+        for atom in [head]+tail:
+            if atom not in ids:
+                node(atom,'atom',atom,model['notes'].get(atom,''),loc)
+            if atom.startswith(('o:','c:','k:')):
+                link(atom,'premise-of','rev:'+atom[2:])
+        link(name,'requires',*tail)
+        link(name,'concludes',head)
+
+    for group in obj('x/kg/equations.json'):
+        node('eq:'+group['scope'],'equality',group['scope'],group,'x/kg/equations.json')
+        link('eq:'+group['scope'],'based-on',*group['refs'])
+    for row in records('x/kg/projects.jsonl'):
+        key = 'task:'+row['id']
+        node(key,'project',row['question'],row,'x/kg/projects.jsonl')
+        link(key,'uses',*row['uses'])
+        link(key,'target',row['target'])
+    for i, row in enumerate(records('x/kg/events.jsonl'),1):
+        key = 'event:'+str(i)
+        node(key,'event',row['event'],row,'x/kg/events.jsonl')
+        link(key,'updates','task:'+row['id'])
+        link(key,'evidence',row['evidence'])
+    for row in records('x/kg/ports.jsonl'):
+        for rel in ['offers','needs']:
+            for tag in row.get(rel,[]):
+                tag_id = 'type:'+tag
+                if tag_id not in ids:
+                    node(tag_id,'interface',tag,tag,'x/kg/ports.jsonl')
+                link(row['id'],rel,tag_id)
+    for key, kind, body in db.execute("select id,kind,body from node"):
+        if kind in ('memo','note','experiment','source','bus','kg','law','proof'):
+            for label in set(re.findall(r'(?<!\w)(?:[FGN]\d{2}|M\d{2,3})(?!\w)',body)):
+                if label in ids:
+                    link(key,'mentions',label)
+            if kind in ('law','kg','memo','note'):
+                for label in set(re.findall(r'\b[A-Za-z][A-Za-z0-9_]{2,}\b',body)) & rev.keys():
+                    link(key,'mentions','rev:'+label)
+    invalid = {x for a,_,b in edges for x in (a,b) if x not in ids}
+    if invalid:
+        raise ValueError('图中缺少节点 '+str(sorted(invalid)))
+    db.executemany('insert into edge values(?,?,?)',sorted(edges))
+    db.commit()
+
+
+def connect(force=False, cache=None):
+    cache = Path(cache or HOME / '.cache')
+    cache.mkdir(exist_ok=True,parents=True)
+    path = cache / 'atlas.db'
+    key = digest()
+    if not force and path.is_file():
+        db = sqlite3.connect(path)
+        if db.execute('select hash from meta').fetchone()[0] == key:
+            return db
+        db.close()
+    fd, tmp = tempfile.mkstemp(dir=cache)
+    os.close(fd)
+    try:
+        db = sqlite3.connect(tmp)
+        try:
+            populate(db,key)
+        finally:
+            db.close()
+        if key != digest():
+            raise ValueError('索引输入在构建期间变化，请重试')
+        os.replace(tmp,path)
+    finally:
+        Path(tmp).unlink(missing_ok=True)
+    return sqlite3.connect(path)
+
+
+def stats(db):
+    return dict(hash=db.execute('select hash from meta').fetchone()[0],
+                nodes=db.execute('select count(*) from node').fetchone()[0],
+                edges=db.execute('select count(*) from edge').fetchone()[0],
+                kinds=dict(db.execute('select kind,count(*) from node group by kind')))
+
+
+def retrieve(db, query, limit, hops):
+    exact = db.execute('select id from node where id=?',(query,)).fetchone()
+    if not exact:
+        exact = db.execute('select id from node where id=?',('rev:'+query,)).fetchone()
+    terms = sorted(set(tokenize(query).split()))
+    if exact:
+        seeds = [exact[0]]
+    elif terms:
+        sql = 'select id from ft where ft match ? order by bm25(ft,0,4,1),id limit 16'
+        seeds = [v[0] for v in db.execute(sql, (' OR '.join('"'+t+'"' for t in terms),))]
+    else:
+        return []
+    adj = defaultdict(list)
+    for a,rel,b in db.execute('select a,rel,b from edge order by a,rel,b'):
+        adj[a].append((b,rel))
+        adj[b].append((a,'^'+rel))
+    scores = Counter({k:1/(i+1) for i,k in enumerate(seeds)})
+    paths = {k:[k] for k in seeds}
+    strength = dict(scores)
+    wave = dict(scores)
+    for _ in range(hops):
+        future = Counter()
+        for k,v in wave.items():
+            for z,rel in adj[k]:
+                if z in paths[k][::2]:
+                    continue
+                w = {'mentions':.28,'parent':.65,'cites':.8,'detail':1.35,
+                     'target':1.3,'uses':1.2}.get(rel.lstrip('^'),1)
+                score = v*.60*w / max(1,len(adj[k]))**.55
+                future[z] += score
+                if score > strength.get(z,0):
+                    paths[z] = paths[k]+[rel,z]
+                    strength[z] = score
+        scores.update(future)
+        wave = future
+    results = []
+    for k,score in scores.most_common(limit):
+        kind,title,body,path = db.execute('select kind,title,body,path from node where id=?',(k,)).fetchone()
+        if kind in ('card','fork','project'):
+            brief = json.loads(body)
+        else:
+            pos = max(0,body.lower().find(query.lower())-90)
+            brief = body[pos:pos+560]
+        results.append(dict(id=k,kind=kind,title=title,via=paths[k],score=round(score,5),
+                            path=path,context=brief))
+    return results

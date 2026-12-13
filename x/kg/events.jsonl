@@ -1,0 +1,5 @@
+{"id":"walk","event":"park","evidence":"bus:150","reason":"R10 对固定支撑的复核，增加步数等价于已知可达性。"}
+{"id":"fixed","event":"park","evidence":"bus:157","reason":"上一轮自检已经停止扩写指定圈目录。"}
+{"id":"pair","event":"open","evidence":"kg:research","reason":"由 M42 最小补集得到有序二因子窗口。跨过平方根的估计仍缺。"}
+{"id":"slice","event":"finish","evidence":"X04","reason":"抽象三列与两列嵌套，独立时宽表可改一条斜线，共享后由两列锁定。剩余问题接到 pair。"}
+{"id":"unequal","event":"finish","evidence":"X06","reason":"基本圈与列系数判定，response 输出有理系数或非零改写。"}

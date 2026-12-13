@@ -1,0 +1,21 @@
+{"id":"F13","offers":["height-bound"],"needs":["minor","integer-matrix"],"guard":"同一整数子式、同一高度预算。模各地事后另选行列会失效。"}
+{"id":"F25","offers":["integer-matrix","weighted-transition","divisor-index"],"needs":["height-bound","absorption"],"guard":"Z、X、R 全整数图含对角。折扣 B 的失质量另设墓地。"}
+{"id":"F29","offers":["absorption","minor"],"needs":["weighted-transition","exit-intervention"],"guard":"先让断点覆盖每个原圈。参考接线恢复指定非主子式的可行性另验。"}
+{"id":"G16","offers":[],"needs":["minor","height-bound"],"guard":"要的是同一真实奇素数双位移矩阵的非零三阶子式，禁止借已知见证挑块。"}
+{"id":"G17","offers":[],"needs":["absorption","weighted-transition"],"guard":"DR−Z 与 XDR−ZX 的核不同，保留每条折扣。"}
+{"id":"F20","offers":["integer-matrix","minor"],"needs":["height-bound"],"guard":"无解秩至多二。两域精确计数另需参考行列。"}
+{"id":"F27","offers":["weighted-transition"],"needs":["exit-intervention"],"guard":"带符号时保留每条边的标记。"}
+{"id":"F17","offers":["exit-intervention"],"needs":["minor"],"guard":"主子式与有向子式要分开。"}
+{"id":"F28","offers":["shared-prime","signed-ledger"],"needs":["divisor-index"],"guard":"整张表成立的因式分解不能直接裁窗。"}
+{"id":"F01","offers":["marked-factor"],"needs":["divisor-index"],"guard":"保留重数。"}
+{"id":"F30","offers":["tag-histogram"],"needs":["shared-prime"],"guard":"交换标签的母体和真实奇数表分开。"}
+{"id":"G12","offers":[],"needs":["marked-factor","signed-ledger"],"guard":"三项中只接同一路第一和第三项。"}
+{"id":"G19","offers":[],"needs":["shared-prime","signed-ledger"],"guard":"伙伴 T 的覆盖与平方总预算同时保留。"}
+{"id":"N10","offers":["tag-histogram"],"needs":["divisor-index"],"guard":"模类伪置换能否保持真整除与乘积。"}
+{"id":"N11","offers":["exit-intervention"],"needs":["absorption"],"guard":"人工退出打标，漏圈会混淆。"}
+{"id":"rev:OL4","offers":[],"needs":["marked-factor","signed-ledger","shared-prime"],"guard":"S4 严格粗糙阈值，m>1，区分二因子与三因子。"}
+{"id":"rev:MLB","offers":[],"needs":["signed-ledger"],"guard":"共享同一尺度、容差及 κ。"}
+{"id":"M42","offers":["minimal-repair"],"needs":["exit-intervention"],"guard":"定义域相等不保证扩张后相等。"}
+{"id":"C5","offers":[],"needs":["minimal-repair","divisor-index"],"guard":"能否把单目标的改动延伸到共享伙伴。"}
+{"id":"M38","offers":["exit-intervention"],"needs":["minimal-repair"],"guard":"当前归宿相同仍可由一次后续操作分开。"}
+{"id":"M43","offers":["exit-intervention"],"needs":["minimal-repair"],"guard":"必须只差一个要求，同时记录外部读数。匹配旧表两列不等于已经给出两列间的操作。"}

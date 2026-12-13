@@ -1,0 +1,48 @@
+{
+ "presets": {
+  "project":["abc","siegel","grh"], "W0":[], "W1":["abc","siegel"],
+  "W2":["grh"], "W3":["gb"], "W4":["no-gb"], "W5":["normal"], "W6":["no-mass-flow"]
+ },
+ "conflicts":[["gb","no-gb"],["G00","no-gb"],["N09","no-mass-flow"],["normal","synthetic-hole"]],
+ "rules":[
+  ["F22",[]], ["F24",[]], ["F25",[]], ["N06",["abc","siegel"]],
+  ["N07",["no-gb"]], ["N08",["no-gb","mod3"]], ["N05",["no-gb","odd-prime-window"]],
+  ["N09",["large-window","no-gb"]], ["N01",["no-gb","large-coprime","a3"]],
+  ["G02",["ratios-02"]], ["G03",["mean-03","move-03"]], ["G04",["ratios-04","mass-04"]],
+  ["G06",["truncation","lower-06","parity-06"]],
+  ["G10",["large-coprime","a1","a2","a3"]], ["G11",["large-coprime","b1","b2","b3"]],
+  ["G12",["large-coprime","a1","a3"]], ["G12",["large-coprime","b1","b3"]],
+  ["G13",["large-coprime","delta-mean","delta-scale","same-admissible-delta"]],
+  ["G14",["large-coprime","excess","gap-14","joint-tau-delta"]],
+  ["G15",["path-15"]], ["G16",["odd-prime-window","minor3"]],
+  ["G17",["big-kernel"]], ["G17",["small-loss"]], ["G18",["mod3","near-fixed"]],
+  ["G19",["large-window","all-partners","positive-part"]],
+  ["G19",["large-window","all-partners","square-part"]],
+  ["X04",["rough-N","shared-reference","nested-margins","locked-budget"]], ["X01",["X04"]],
+  ["X02",["rough-N","fixed-reference","positive-b","moment-budget"]],
+  ["X01",["rough-N","signed-pair-positive"]], ["X01",["X02"]],
+  ["gb",["X01"]],
+  ["G00",["rev:R0","matching-finite-range"]]
+ ],
+ "instance_routes":["G02","G03","G04","G06","G10","G11","G12","G13","G14","G15","G16","G17","G18","G19"],
+ "notes":{
+  "X01":"research.md 的 M−D+2Tθ>0，依赖同一个 N 和指定样本。",
+  "X04":"共享嵌套边际且 b₀>2R_wide，L 是独立下界。",
+  "X02":"research.md 的三套共同边际、正 b 和对整张冻结表的严格平方误差预算。",
+  "rough-N":"R8 取样，m>1 且最小素因子严格大于 N 的四次根，1/2≤θ≤2/3。",
+  "gb":"单个偶数 N 的结论。W3 也允许直接假定它。", "G00":"全体偶数，从 4 开始。",
+  "near-fixed":"G18 指定的三转移 T，非零 u 的相对无穷范数残差严格小于 1/2187。",
+  "mod3":"N 为偶数，N≥10 且 N≡1 (mod 3)。由 --n 判定。",
+  "odd-prime-window":"F20 的奇素数支撑、双偏移和清零对角，固定同一个 N。",
+  "large-coprime":"G10–14 原文的充分大偶数、互素样本与指定权。a1..3、b1..3 分别表示 G10、G11 三项。",
+  "large-window":"N09 的大 X，X/2≤N≤X 及指定权和窗口。",
+  "all-partners":"G19 的 T 覆盖全部有解伙伴，使用同一式 (1) 的 m 与 Z_N。",
+  "path-15":"G15 原判据。自由选支撑和步数只复述可达性，见 bus:150。",
+  "matching-finite-range":"覆盖同一个 N0 以下、从 4 起全部偶数，须与 rev:R0 的截止点衔接。",
+  "N01":"只取第一项超额 ≥30/67 的子结论。", "N06":"只取长度至少三的非单位固定圈的高度有限性。",
+  "N07":"只取 B 的两步收缩。", "N08":"指定确定性规则下的负圈结论。",
+  "F24":"补数加权公因子的恒等式可用，漏对角。", "F25":"核维数恒等式可用，未声明正性。",
+  "normal":"仅作模型标签，无推论。", "synthetic-hole":"N10 同一张表使用伪标签。",
+  "no-mass-flow":"排除 N09 的大批同向伙伴。"
+ }
+}

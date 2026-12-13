@@ -1,0 +1,8 @@
+[
+ {"scope":"V=2..N-2,even N>=4,unordered,diagonal included","refs":["F25","memo:divisor"],
+  "eq":[[["nullity-Q","XDR-ZX"],"g"],[["nullity-Q","I-B"],"g"],[["positive","g"],"gb"],[["positive",["nullity-Q","XDR-ZX"]],"kernel-nonzero"]]},
+ {"scope":"G15 fixed start measure and factor graph","refs":["G15","memo:response","bus:150"],
+  "eq":[[["exists-k","G15-test"],["reachable","unit-row"]]]},
+ {"scope":"S4, m=N-p>1, least factor>N^(1/4), weighted consistently","refs":["rev:OL4","handoff:H1"],
+  "eq":[["M",["sum","C1","C2","C3"]],["L",["sub",["twice","C2"],"M"]],[["nonpositive","L"],["le",["twice","C2"],"M"]],[["le",["twice","C2"],"M"],["le","C2",["sum","C1","C3"]]]]}
+]

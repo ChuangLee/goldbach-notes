@@ -77,3 +77,7 @@
 ## 启发式探索主线
 
 从 [x/ideas](x/ideas/README.md) 进入正向工具、反向充分条件和假设存在反例的三组树。沿 [下一轮入口](x/ideas/NEXT.md) 接续，或从 [JSONL 索引](x/ideas/index.jsonl) 读取相邻卡片。保留 [FormalDerivative 复盘](x/ideas/archive/FormalDerivative-review.md)、[文献对应](x/ideas/SOURCES.md) 和从 [R9](x/rev/gen/R9/greedy.py)、[M38](experiments/M38/RESULTS.md) 接出的[闭路读数](x/ideas/notes/loops.md)。
+
+## 研究知识图谱与下一轮选题
+
+运行 `python3 x/kg start` 取得一个可接手的研究问题、输入、文献和停止条件。[x/kg](x/kg/README.md) 支持撤回前提、比较最小缺口、查找结构联系、按联合条件挑选反例模型。第一条接出的数学路线是[双标记、共享窗口和逐目标响应](x/kg/research.md)。

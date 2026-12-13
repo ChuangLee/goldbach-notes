@@ -1,0 +1,133 @@
+"""Run from a checkout with python3 x/kg <command>. Emits JSON, never runs a math job."""
+import argparse
+import json
+import sqlite3
+import sys
+
+from atlas import connect, dataset, obj, records, retrieve, stats
+from logic import Context, EGraph
+from research import response, transfer, audit, band, bridges, panel, plan, portfolio, record
+
+
+def arguments():
+    p = argparse.ArgumentParser(description=__doc__)
+    cmds = p.add_subparsers(dest='cmd', required=True)
+    for command in ('build','stats','audit','equiv'):
+        cmds.add_parser(command)
+    for command in ('find','bridges','next','start'):
+        sub = cmds.add_parser(command)
+        sub.add_argument('-k','--limit',type=int,default=3 if command=='next' else 8)
+        if command=='find':
+            sub.add_argument('query')
+            sub.add_argument('--hops',type=int,default=2,choices=range(4))
+        if command=='bridges':
+            sub.add_argument('key',nargs='?')
+            sub.add_argument('--linked',action='store_true')
+        if command=='next':
+            sub.add_argument('--history',action='store_true')
+        if command=='start':
+            sub.add_argument('task',nargs='?')
+    sub = cmds.add_parser('transfer')
+    sub.add_argument('leaves',nargs='*',default=['OL4','WZ3','MLB'])
+    sub = cmds.add_parser('response')
+    for name in ('r','target'):
+        sub.add_argument('--'+name,type=int,required=True)
+    for name in ('rows','columns','q'):
+        sub.add_argument('--'+name,nargs='+',type=int,required=True)
+    sub = cmds.add_parser('band')
+    for name in ('r','q','s','h','target'):
+        sub.add_argument('--'+name, type=int,required=True)
+    sub.add_argument('--rows',nargs='+',type=int,required=True)
+    sub = cmds.add_parser('panel')
+    sub.add_argument('degree',type=int,choices=(1,2,3))
+    for command in ('why','impact','gap','world'):
+        sub = cmds.add_parser(command)
+        if command!='world':
+            sub.add_argument('key')
+        if command=='gap':
+            sub.add_argument('right')
+        sub.add_argument('--n',type=int)
+        for flag in ('world','assume','drop'):
+            sub.add_argument('--'+flag,action='append',default=[])
+    sub = cmds.add_parser('record')
+    sub.add_argument('id')
+    sub.add_argument('event',choices=['claim','release','finish','park','reopen'])
+    sub.add_argument('evidence')
+    sub.add_argument('reason')
+    args = p.parse_args()
+    if getattr(args,'limit',1)<1:
+        p.error('limit must be positive')
+    return args
+
+
+def run(a):
+    if a.cmd=='transfer':
+        return transfer(a.leaves)
+    if a.cmd=='response':
+        return response(a.rows,a.columns,a.r,a.q,a.target)
+    if a.cmd=='band':
+        return band(a.rows,a.r,a.q,a.s,a.h,a.target)
+    if a.cmd=='audit':
+        return audit()
+    if a.cmd=='panel':
+        return panel(obj('x/rev/kill.json'),a.degree)
+    if a.cmd=='equiv':
+        return [dict(scope=g['scope'],refs=g['refs'],classes=EGraph(g['eq']).classes())
+                for g in obj('x/kg/equations.json')]
+    if a.cmd=='next':
+        return plan(a.limit,a.history)
+    if a.cmd in ('why','gap','impact','world'):
+        data = dataset()
+        def context(drop):
+            return Context(*data,worlds=a.world,assume=a.assume,drop=drop,n=a.n)
+        ctx = context(a.drop)
+        out = dict(N=a.n,worlds=a.world or ['project'],conflicts=ctx.conflicts)
+        if ctx.conflicts:
+            return dict(out,status='inconsistent')
+        if a.cmd=='why':
+            out.update(ctx.why(a.key))
+        if a.cmd=='gap':
+            out.update(ctx.compare(a.key,a.right))
+        if a.cmd=='world':
+            out.update(assumed=sorted(ctx.env),available=sorted(ctx.active()-ctx.env))
+        if a.cmd=='impact':
+            after = context(a.drop+[a.key])
+            before, now = ctx.active(), after.active()
+            out.update(drop=a.key,withdrawn=sorted(before-now),gained=sorted(now-before),
+                       still_active=sorted((before & now)-after.env),
+                       support_changed=sorted(x for x in ctx.labels if ctx.missing(x)!=after.missing(x)))
+        return out
+    db = connect(a.cmd=='build')
+    try:
+        if a.cmd in ('build','stats'):
+            return stats(db)
+        if a.cmd=='find':
+            return retrieve(db,a.query,a.limit,a.hops)
+        if a.cmd=='bridges':
+            return bridges(db,a.key,a.linked)[:a.limit]
+        if a.cmd=='record':
+            return record(db,dict(id=a.id,event=a.event,evidence=a.evidence,reason=a.reason))
+        if a.cmd=='start':
+            board = plan(1)
+            task = portfolio()[a.task] if a.task else next(iter(board['next']),None)
+            if not task:
+                return board
+            seeds = task['uses']+[task['target']]
+            paths = {k:db.execute('select path from node where id=?',(k,)).fetchone()[0]
+                     for k in seeds}
+            interfaces = [b for b in bridges(db) if b['dst']==task['target'] or
+                          (b['src'] in seeds and b['dst'] in seeds)]
+            cites = sorted({v[0] for k in seeds for v in db.execute(
+                "select b from edge where a=? and rel='cites'",(k,))})
+            return dict(task=task,inputs=paths,citations=cites,transfers=interfaces[:a.limit],
+                        nearby=retrieve(db,task['target'],a.limit,2),
+                        review=board['review'],recent_claims=board['recent_claims'])
+    finally:
+        db.close()
+
+
+if __name__=='__main__':
+    try:
+        print(json.dumps(run(arguments()),ensure_ascii=False,indent=2))
+    except (ValueError,KeyError,sqlite3.Error) as error:
+        sys.exit(str(error))
