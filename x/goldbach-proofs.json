@@ -1,8 +1,8 @@
 {
   "repo": "CGandGameEngineLearner/goldbach-proofs",
   "branch": "main",
-  "last_checked_sha": "f25da54f02efce605c5fbd9f317fc94a02b57108",
-  "commit_utc": "2026-12-13T06:59:25Z",
+  "last_checked_sha": "ef86c8cf0973cda7d79612cc4c2e2555dd69f720",
+  "commit_utc": "2026-12-13T07:23:11Z",
   "initial_snapshot": "5e4ba051a2c84b5170d8bc807e45a832722a23be",
   "priority_paths": [
     "research/ROADMAP.md",
@@ -9169,22 +9169,62 @@
         489,
         504
       ]
+    },
+    {
+      "id": "Conjectures.Cuts.Refute1ca849535674179b8548eab1",
+      "path": "lean/Conjectures/Cuts/Refute1ca849535674179b8548eab1.lean",
+      "commit": "ef86c8cf0973cda7d79612cc4c2e2555dd69f720",
+      "blob": "0191464c969519b1be71541414ad66e73a3b2ba4",
+      "lines": [
+        369,
+        384
+      ]
+    },
+    {
+      "id": "Conjectures.Erdos.P517",
+      "path": "lean/Conjectures/Erdos/P517.lean",
+      "commit": "ef86c8cf0973cda7d79612cc4c2e2555dd69f720",
+      "blob": "db52c7c3ac942491672e3949bd80363d206708d7",
+      "lines": [
+        567,
+        578
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.SierksmaTenPlanarLabelsFourParts",
+      "path": "lean/Conjectures/Goldbach/SierksmaTenPlanarLabelsFourParts.lean",
+      "commit": "ef86c8cf0973cda7d79612cc4c2e2555dd69f720",
+      "blob": "fb9d7d1bea79028a3afbfed488d7a3dc5962bb99",
+      "lines": [
+        1959,
+        1966
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.SierksmaWeightedCrossingsInConvexPosition",
+      "path": "lean/Conjectures/Goldbach/SierksmaWeightedCrossingsInConvexPosition.lean",
+      "commit": "ef86c8cf0973cda7d79612cc4c2e2555dd69f720",
+      "blob": "7baf2d7564c63b9bbe0439190f4f382efd3d0345",
+      "lines": [
+        2125,
+        2143
+      ]
     }
   ],
   "last_scan": {
-    "notes": "experiments/M47/UPSTREAM.md",
+    "notes": "experiments/M48/UPSTREAM.md",
     "segments": [
       {
-        "base": "2af586ccdbc3ec220e91ebb2d52a1f83cb6bbe0f",
-        "head": "f25da54f02efce605c5fbd9f317fc94a02b57108",
-        "commits": 4,
-        "files": 2
+        "base": "f25da54f02efce605c5fbd9f317fc94a02b57108",
+        "head": "ef86c8cf0973cda7d79612cc4c2e2555dd69f720",
+        "commits": 7,
+        "files": 7
       }
     ],
     "related_branches": [
       {
-        "branch": "codex/goldbach-two-short-windows",
-        "commit": "abfbf972138b0c5f6c737aa510c6132dbd6580e5"
+        "branch": "codex/goldbach-periodic-error",
+        "commit": "04f1bb9362dc6aeef559f3424805566bc311cd18"
       }
     ]
   }
