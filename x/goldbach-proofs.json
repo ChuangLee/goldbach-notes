@@ -1,8 +1,8 @@
 {
   "repo": "CGandGameEngineLearner/goldbach-proofs",
   "branch": "main",
-  "last_checked_sha": "85a9a29b827fab41f285e9dacaee17dd3fe9356a",
-  "commit_utc": "2026-12-13T05:16:29Z",
+  "last_checked_sha": "e10fadac02f6852b052000d5c13b105d372491de",
+  "commit_utc": "2026-12-13T05:47:34Z",
   "initial_snapshot": "5e4ba051a2c84b5170d8bc807e45a832722a23be",
   "priority_paths": [
     "research/ROADMAP.md",
@@ -8919,19 +8919,93 @@
         412,
         429
       ]
+    },
+    {
+      "id": "Conjectures.Erdos.P20",
+      "path": "lean/Conjectures/Erdos/P20.lean",
+      "commit": "e10fadac02f6852b052000d5c13b105d372491de",
+      "blob": "d191c3708bf8d5782c2971d6bdffc48391fb63f1",
+      "lines": [
+        12,
+        20
+      ]
+    },
+    {
+      "id": "Conjectures.Erdos.P535",
+      "path": "lean/Conjectures/Erdos/P535.lean",
+      "commit": "e10fadac02f6852b052000d5c13b105d372491de",
+      "blob": "3748134b44ba5f24c01b68349b3461c7e3da26bb",
+      "lines": [
+        5,
+        16
+      ]
+    },
+    {
+      "id": "Conjectures.Erdos.SmoothTriplesOverlapOrdinaryBound",
+      "path": "lean/Conjectures/Erdos/SmoothTriplesOverlapOrdinaryBound.lean",
+      "commit": "e10fadac02f6852b052000d5c13b105d372491de",
+      "blob": "7deac0b0b7998593d44212460944309fb3d212bf",
+      "lines": [
+        6,
+        14
+      ]
+    },
+    {
+      "id": "Conjectures.Erdos.SmoothTriplesOverlapPairInputs",
+      "path": "lean/Conjectures/Erdos/SmoothTriplesOverlapPairInputs.lean",
+      "commit": "e10fadac02f6852b052000d5c13b105d372491de",
+      "blob": "ddc0bb068999f6aebaf3df6d04c54321282f049a",
+      "lines": [
+        7,
+        16
+      ]
+    },
+    {
+      "id": "Conjectures.Erdos.SmoothTriplesTrianglePrimeTail",
+      "path": "lean/Conjectures/Erdos/SmoothTriplesTrianglePrimeTail.lean",
+      "commit": "e10fadac02f6852b052000d5c13b105d372491de",
+      "blob": "8bb32f5108c7688ad1655f61bb5f996860ce1708",
+      "lines": [
+        6,
+        14
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.AlpogeResearchMixedPowerRarity",
+      "path": "lean/Conjectures/Goldbach/AlpogeResearchMixedPowerRarity.lean",
+      "commit": "e10fadac02f6852b052000d5c13b105d372491de",
+      "blob": "1711f7356ed74fa00d688564f8660cfa5e7b8bf3",
+      "lines": [
+        4,
+        10
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.FixedEvenShortBilinearThreePrimeModuli",
+      "path": "lean/Conjectures/Goldbach/FixedEvenShortBilinearThreePrimeModuli.lean",
+      "commit": "e10fadac02f6852b052000d5c13b105d372491de",
+      "blob": "980965f057ca9b331cde1baad4672dd0b9f5c168",
+      "lines": [
+        12,
+        40
+      ]
     }
   ],
   "last_scan": {
-    "notes": "experiments/M44/UPSTREAM.md",
+    "notes": "experiments/M45/UPSTREAM.md",
     "segments": [
       {
-        "base": "37357826428112bc688e649672fd99a3bcadc00e",
-        "head": "85a9a29b827fab41f285e9dacaee17dd3fe9356a",
-        "commits": 4,
-        "files": 78
+        "base": "85a9a29b827fab41f285e9dacaee17dd3fe9356a",
+        "head": "e10fadac02f6852b052000d5c13b105d372491de",
+        "commits": 12,
+        "files": 195
       }
     ],
     "related_branches": [
+      {
+        "branch": "codex/goldbach-polynomial-triple-collisions",
+        "commit": "fd6dd286aef038b95a05f4d1b977b6b324bfb69e"
+      },
       {
         "branch": "codex/goldbach-sparse-binary-shifts",
         "commit": "5be7420f56e9662b1a3ed38978eac6f57e361d40"
