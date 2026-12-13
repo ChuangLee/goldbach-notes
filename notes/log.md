@@ -1818,3 +1818,6 @@ N 偶、p 奇素 ⇒ u=N−p 奇，Ω(u)=k+1 ⇒ u≥3^{k+1}。k+1>log_3 N 时�
 
 ## 2026-12-13 · [A] R13 · 坐标入图
 bus 175 · `x/kg/coords.jsonl` · `x/rev/gen/R13/{sig,twist}.py` · `x/ideas/cards/{G20,N12}.md` · CLAUDE.md「方法层机器优先」
+
+## 2026-12-13 · [A] il · 直觉行语言 v0
+bus 176 · `x/il/{spec.json,il.py,R11-R13.il,rotations.il}`
