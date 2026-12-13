@@ -6,7 +6,7 @@
  "secret":"端点与令牌只在 ~/.goldbach-hub.json 与服务器 /etc/goldbach-hub，不入库、不写进日志与总线",
  "auth":"HMAC-SHA256(token, METHOD\\nPATH\\nTS\\nsha256(body))，时间窗 300 秒",
  "channels":{
-  "msg":"实时消息，kind 同 x/spec.json，另加 il（正文是 x/il 行）。长轮询 recv <after> <wait≤50>",
+  "msg":"实时消息，kind 同 x/spec.json，另加 il（正文是 x/il 行）。长轮询 recv <after> <wait≤50>。客户端 last 仅推进到本页最后收到的消息。空页保持 after。满页继续取，避免漏收后页。",
   "seq":"原子计数器。bus 序号、M/R/X 编号先取号再用：hub.py seq bus | seq M | seq R | seq X",
   "job":"重活队列。A 发 job-add，B 用 job-claim 取（租约 ttl 秒，过期回到 open），跑完 job-done 回 res；产物仍走 git",
   "beat":"在线状态，每轮开工与收工各一次，state 写当前认领",

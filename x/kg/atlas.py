@@ -1,5 +1,6 @@
 """Reproducible local graph. No imports or execution of indexed source code."""
 import hashlib
+import importlib.util
 import json
 import os
 import re
@@ -17,7 +18,7 @@ PATTERNS = (
     'x/ideas/index.jsonl', 'x/ideas/forks.json', 'x/ideas/SOURCES.md', 'x/ideas/notes/*.md',
     'x/rev/tree.jsonl', 'x/rev/laws.jsonl', 'x/rev/cuts.jsonl', 'x/rev/final.json',
     'x/rev/gen/R11/x01*.json','x/rev/gen/R6/table.json','x/rev/kill.json', 'x/rev/meta.json', 'x/rev/worlds.json', 'x/rev/pred/worlds/cheap_*.json',
-    'notes/*.md', 'proofs/*.md', 'experiments/M*/RESULTS.md', 'x/il/*.il',
+    'notes/*.md', 'proofs/*.md', 'experiments/M*/RESULTS.md', 'x/il/*.il', 'x/il/il.py',
 )
 
 
@@ -61,6 +62,14 @@ def tokenize(text):
 def dataset():
     rev = {n['id']: n for n in records('x/rev/tree.jsonl')}
     return obj('x/kg/model.json'), rev, records('x/rev/cuts.jsonl')
+
+
+def il_graph():
+    """Use the IL parser itself. Only the bundled parser is code, *.il stays data."""
+    spec = importlib.util.spec_from_file_location("goldbach_il", ROOT / "x/il/il.py")
+    parser = importlib.util.module_from_spec(spec)
+    spec.loader.exec_module(parser)
+    return parser.graph(list(parser.lines(parser.files([]))))
 
 
 def populate(db, fingerprint):
@@ -263,18 +272,18 @@ def populate(db, fingerprint):
             link(key,'locates',row['id'])
         link(key,'evidence',*(e for e in row.get('ev',[]) if e in ids))
         link(key,'exit',*(e for e in row.get('exits',[]) if e in ids))
-    for path in sorted(ROOT.glob('x/il/*.il')):
-        for n, line in enumerate(path.read_text(encoding='utf-8').splitlines(), 1):
-            if not line.strip() or line[0] not in '?~>!x+':
-                continue
-            claim = re.sub(r'\s+',' ',re.sub(r'^[?+]\d','?',line)[1:].split(' | ')[0].strip())
-            key = 'il:'+hashlib.sha1(claim.encode()).hexdigest()[:6]
-            if key in ids:
-                continue
-            node(key,'il',line[:2].strip()+' '+claim[:110],line,'x/il/'+path.name+'#L'+str(n))
-            for label in set(re.findall(r'(?<![:\w])(?:[FGNX]\d{2}|M\d{2,3})(?![:\w])|rev:\w+|bus:\d+',line)):
-                if label in ids:
-                    link(key,'about',label)
+    il = il_graph()
+    raw = {p.name: p.read_text(encoding='utf-8').splitlines() for p in ROOT.glob('x/il/*.il')}
+    for key, row in il['nodes'].items():
+        line = raw[row['file']][row['n'] - 1]
+        node(key,'il',line[:2].strip()+' '+row['claim'][:110],line,
+             'x/il/'+row['file']+'#L'+str(row['n']))
+        for label in set(re.findall(r'(?<![:\w])(?:[FGNX]\d{2}|M\d{2,3})(?![:\w])|rev:\w+|bus:\d+',line)):
+            if label in ids:
+                link(key,'about',label)
+    for a, rel, b in il['edges']:
+        if b in ids:
+            link(a, rel, b)
     for key, kind, body in db.execute("select id,kind,body from node"):
         if kind in ('memo','note','experiment','source','bus','kg','law','proof'):
             for label in set(re.findall(r'(?<!\w)(?:[FGN]\d{2}|M\d{2,3})(?!\w)',body)):

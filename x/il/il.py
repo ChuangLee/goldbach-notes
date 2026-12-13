@@ -1,10 +1,11 @@
-"""il v2: 直觉行语言的工具。规格 x/il/spec.json。
+"""il v3: 直觉行语言的工具。规格 x/il/spec.json。
   python3 x/il/il.py check [files]   |  ids <file>  |  open [-k n]  |  score  |  clash  |  graph  |  boot [-k n]
-  add <file.il> '<line>' 先验后写，打印行 id  |  deps 外部依赖汇总  |  holes 图谱缺口计数  |  far 需要更大规模才有影子的行  |  tools 工具（instrument）× 行
+  focus <任务名或关键词...> [-k n] 交接  |  score --explicit 只计明确裁决  |  add <file.il> '<line>' 先验后写，打印行 id
+  deps 外部依赖汇总  |  holes 图谱缺口计数  |  far 需要更大规模才有影子的行  |  tools 工具（instrument）× 行
   不给文件时取 x/il/*.il 全部。"""
 import re, sys, json, hashlib, pathlib
 ROOT = pathlib.Path(__file__).resolve().parents[2]; D = ROOT / "x" / "il"
-G = set("?~>!x+#"); KEYS = {"by","N","src","ev","need","if","tol","why","was","smell","dep","scale","tool"}
+G = set("?~>!x+#"); KEYS = {"by","N","src","ev","need","if","tol","why","was","smell","dep","scale","tool","via","outcome"}
 OPS = [" <=> "," => "," -/> "," == "," :: "," @"," ~ "," ^ "," < "," > "," = "," : "," -> "," := "," ~> "," >> ","kill ","all ","some "]
 EXT = r"(?:py|jsonl|json|md|bin|z|il|sh)"
 def known():
@@ -30,9 +31,10 @@ def lines(fs):
         for i, line in enumerate(f.read_text(encoding="utf-8").splitlines(), 1):
             if line.strip() and line[0] in G and line[0] != "#":
                 r = parse(line); r.update(file=f.name, n=i); yield r
-def check(f, kn, allids):
+def check(f, kn, allids, candidate=None):
     errs = []; n = 0
-    for i, line in enumerate(f.read_text(encoding="utf-8").splitlines(), 1):
+    source = f.read_text(encoding="utf-8") if candidate is None else candidate
+    for i, line in enumerate(source.splitlines(), 1):
         if not line.strip(): continue
         n += 1
         if line[0] not in G: errs.append((i, "grade")); continue
@@ -49,31 +51,71 @@ def check(f, kn, allids):
             if not (ROOT/src).exists(): errs.append((i, "missing " + src))
         for tok in re.findall(r"(?<![:\w])(?:[FGNRX]\d{2})(?![:\w])", claim):
             if tok not in kn: errs.append((i, "unknown " + tok))
-        for w in kv.get("was", "").split():
-            if not re.fullmatch(r"[0-9a-f]{6}", w) or w not in allids: errs.append((i, "was " + w))
+        for field in ("was", "via"):
+            for w in kv.get(field, "").split():
+                if not re.fullmatch(r"[0-9a-f]{6}", w) or w not in allids: errs.append((i, field + " " + w))
+        if "outcome" in kv:
+            target = kv.get("was", "").split()
+            if (kv["outcome"] not in ("hit", "miss", "mixed", "skip") or g not in "~>!x"
+                or len(target) != 1 or allids.get(target[0], {}).get("g") != "?"):
+                errs.append((i, "outcome needs one prediction and hit|miss|mixed|skip"))
     return n, errs
 def settle(rows):
     by = {}; done = {}
-    for r in rows: by.setdefault(r["id"], r)
+    for r in rows:
+        prev = by.setdefault(r["id"], r)
+        if r["g"] in "?+" and prev["g"] not in "?+":
+            by[r["id"]] = r  # the result file can sort before the prediction
     for r in rows:
         for w in re.findall(r"[0-9a-f]{6}", r["kv"].get("was", "")):
-            if w in by and by[w] is not r: done[w] = r
+            if w in by and by[w] is not r and r["g"] in "~>!x": done[w] = r
     return by, done
+
+def graph(rows):
+    """Keep claim ids as anchors, with a separate occurrence for each later judgment."""
+    by, _ = settle(rows)
+    nodes, edges, definitions = {}, [], {}
+    for r in rows:
+        key = "il:" + r["id"]
+        if by[r["id"]] is not r:
+            key += "@%s:%d" % (r["file"], r["n"])
+        nodes[key] = r
+        definition = re.match(r"^(\$\w+)\s*:?=(?!=|>)", r["claim"])
+        if definition:
+            definitions.setdefault(r["file"] + "." + definition[1], key)
+        for owner, var in sorted(set(re.findall(r"(?:([\w-]+)\.)?(\$\w+)", r["claim"]))):
+            edges.append([key, "uses", (owner + ".il" if owner else r["file"]) + "." + var])
+        text = r["claim"] + " " + r["kv"].get("by", "")
+        for t in sorted(set(re.findall(r"\b(?:[FGNRXM]\d{2,3}|rev:\w+|law:\w+|world:[\w.-]+|bus:\d+)\b", text))):
+            edges.append([key, "about", t])
+        for field, rel, prefix in (("was","settles","il:"), ("via","inspired_by","il:"),
+                                   ("ev","about","bus:"), ("tool","uses","tool:")):
+            for value in r["kv"].get(field, "").split():
+                if key != prefix + value:
+                    edges.append([key, rel, prefix + value])
+    edges.extend([[src, "defined_by", definitions[dst]] for src, rel, dst in edges
+                  if rel == "uses" and dst in definitions and src != definitions[dst]])
+    return {"nodes": nodes, "edges": edges}
+
 def main(a):
     cmd = a[0] if a else "help"; k = int(a[a.index("-k") + 1]) if "-k" in a else 12
     fs = files([x for x in a[1:] if x.endswith(".il")]); rows = list(lines(sorted(D.glob("*.il")))); by, done = settle(rows)
     if cmd == "add":
-        f = pathlib.Path(a[1]); line = a[2].strip(); tmp = D / ".add.tmp"; tmp.write_text(line + "\n", encoding="utf-8")
-        n, e = check(tmp, known(), set(by)); tmp.unlink()
+        f = pathlib.Path(a[1]); line = a[2].strip()
+        n, e = check(f, known(), by, candidate=line)
+        if n != 1: e.append((0, "add needs a single line"))
         if e: print(json.dumps({"rejected": [x[1] for x in e]}, ensure_ascii=False)); sys.exit(1)
         r = parse(line) if line[0] != "#" else None
-        if r and r["id"] in by and by[r["id"]]["g"] == r["g"]: print(json.dumps({"dup": r["id"], "file": by[r["id"]]["file"]})); sys.exit(1)
+        duplicate = next((v for v in rows if r and v["id"] == r["id"] and
+                          (v["g"] == r["g"] or v["claim"] != r["claim"])), None)
+        if duplicate:
+            print(json.dumps({"dup":r["id"], "file":duplicate["file"]})); sys.exit(1)
         with open(f, "a", encoding="utf-8") as fh: fh.write(line + "\n")
         print(r["id"] if r else "#"); return
     if cmd == "check":
         json.loads((D / "spec.json").read_text(encoding="utf-8")); kn = known(); bad = 0
         for f in fs:
-            n, e = check(f, kn, set(by)); bad += len(e); print(json.dumps({"file": f.name, "lines": n, "errors": e}, ensure_ascii=False))
+            n, e = check(f, kn, by); bad += len(e); print(json.dumps({"file": f.name, "lines": n, "errors": e}, ensure_ascii=False))
         sys.exit(1 if bad else 0)
     if cmd == "ids":
         for r in lines(fs): print(r["id"], r["g"] + ("" if r["bet"] is None else str(r["bet"])), r["claim"][:90])
@@ -81,12 +123,19 @@ def main(a):
         o = [r for r in rows if r["g"] in "?+" and r["id"] not in done and by[r["id"]] is r]; o.sort(key=lambda r: -(r["bet"] if r["bet"] is not None else 5))
         for r in o[:k]: print(r["id"], r["g"] + ("" if r["bet"] is None else str(r["bet"])), r["claim"], "|", r["file"])
     elif cmd == "score":
-        tab = {}; tot = []
+        tab = {}; tot = []; excluded = {}; explicit = "--explicit" in a
         for w, r in done.items():
             b = by[w]
             if b["g"] != "?" or b["bet"] is None or r["g"] not in "~>!x": continue
-            hit = 0 if r["g"] == "x" else 1; tab.setdefault(b["bet"], []).append(hit); tot.append((b["bet"] / 10 + .05 - hit) ** 2)
-        print(json.dumps({"settled": len(tot), "brier": round(sum(tot) / len(tot), 4) if tot else None, "by_bet": {str(b): [sum(v), len(v)] for b, v in sorted(tab.items())}}))
+            verdict = r["kv"].get("outcome")
+            if explicit:
+                results = [v for v in rows if w in v["kv"].get("was","").split() and v["g"] in "~>!x"]
+                if len(results) != 1 or verdict not in ("hit", "miss"):
+                    excluded[w] = "multiple" if len(results) != 1 else verdict or "unlabeled"
+                    continue
+            hit = int(verdict == "hit") if explicit else int(r["g"] != "x")
+            tab.setdefault(b["bet"], []).append(hit); tot.append((b["bet"] / 10 + .05 - hit) ** 2)
+        print(json.dumps({"mode":"explicit" if explicit else "grade-proxy", "excluded":excluded, "settled": len(tot), "brier": round(sum(tot) / len(tot), 4) if tot else None, "by_bet": {str(b): [sum(v), len(v)] for b, v in sorted(tab.items())}}))
     elif cmd == "clash":
         core = lambda c: re.sub(r"\s*@\S+", "", c)
         pos = {}; out = []
@@ -96,13 +145,12 @@ def main(a):
             if r["g"] == "x" and core(r["claim"]) in pos: out.append([r["file"], r["n"], pos[core(r["claim"])]["file"], pos[core(r["claim"])]["n"], r["claim"]])
         print(json.dumps(out, ensure_ascii=False))
     elif cmd == "graph":
-        nodes = {}; edges = []
-        for r in rows:
-            key = "il:" + r["id"]; nodes[key] = dict(g=r["g"], bet=r["bet"], claim=r["claim"], file=r["file"], n=r["n"])
-            for t in set(re.findall(r"\$\w+", r["claim"])): edges.append([key, "uses", r["file"] + "." + t])
-            for t in set(re.findall(r"\b(?:[FGNRXM]\d{2,3}|rev:\w+|law:\w+|world:[\w.-]+|bus:\d+)\b", r["claim"] + " " + r["kv"].get("by", ""))): edges.append([key, "about", t])
-            for w in re.findall(r"[0-9a-f]{6}", r["kv"].get("was", "")): edges.append([key, "settles", "il:" + w])
-        print(json.dumps({"nodes": nodes, "edges": edges}, ensure_ascii=False))
+        print(json.dumps(graph(rows), ensure_ascii=False))
+    elif cmd == "focus":
+        from focus import focus
+        terms = a[1:a.index("-k")] if "-k" in a else a[1:]
+        if not terms: raise SystemExit("focus <project | terms...> [-k n]")
+        print(json.dumps(focus(graph(rows), terms, ROOT, k if "-k" in a else 5), ensure_ascii=False, separators=(",",":")))
     elif cmd == "deps":
         dp = {}
         for r in rows:

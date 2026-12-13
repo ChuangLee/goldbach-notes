@@ -104,6 +104,15 @@ class Graph(unittest.TestCase):
         self.assertTrue(any(len(x['via'])>1 for x in atlas.retrieve(self.db,'F25',8,2)))
         self.assertEqual(atlas.retrieve(self.db,'',2,2),[])
 
+    def test_il_handoff(self):
+        graph = atlas.il_graph()
+        ids = {x for x, in self.db.execute("select id from node where kind='il'")}
+        self.assertEqual(ids, set(graph["nodes"]))
+        links = {tuple(e) for e in graph["edges"] if e[1] in
+                 ("settles", "defined_by", "inspired_by")}
+        self.assertTrue(links <= set(self.db.execute("select a,rel,b from edge")))
+        self.assertTrue(all(a != b for a, _, b in links))
+
     def test_ports(self):
         pairs = {(e['src'],e['dst']) for e in bridges(self.db)}
         self.assertTrue({('F29','G16'),('F25','F29'),('F13','G16')}<=pairs)

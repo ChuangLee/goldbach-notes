@@ -12,6 +12,12 @@ def call(method, path, obj=None, timeout=70):
     r = urllib.request.Request(c["url"].rstrip("/") + path, data=body if method == "POST" else None, method=method,
                                headers={"X-Hub-Host": c["host"], "X-Hub-Ts": ts, "X-Hub-Sig": sig, "Content-Type": "application/json", "User-Agent": "hub-client"})
     with urllib.request.urlopen(r, timeout=timeout) as f: return json.loads(f.read())
+def receive(after=0, wait=0):
+    """Advance only over delivered records. The server's global max can be past this page."""
+    page = call("GET", "/msg?after=%d&wait=%d" % (after, wait))
+    page["last"] = page["msgs"][-1][0] if page["msgs"] else after
+    return page
+
 def main(a):
     cmd = a[0]; J = lambda s: json.loads(s)
     if cmd == "keygen":
@@ -25,7 +31,7 @@ def main(a):
     if cmd == "health": r = call("GET", "/health")
     elif cmd == "beat": r = call("POST", "/beat", {"state": J(a[1]) if len(a) > 1 else None})
     elif cmd == "send": r = call("POST", "/msg", {"to": a[1], "kind": a[2], "ref": a[3], "body": J(a[4])})
-    elif cmd == "recv": r = call("GET", "/msg?after=%s&wait=%s" % (a[1] if len(a) > 1 else 0, a[2] if len(a) > 2 else 0))
+    elif cmd == "recv": r = receive(int(a[1]) if len(a) > 1 else 0, int(a[2]) if len(a) > 2 else 0)
     elif cmd == "seq": r = call("POST", "/seq", {"name": a[1], "floor": int(a[2]) if len(a) > 2 else 0})
     elif cmd == "job-add": r = call("POST", "/job", J(a[1]))
     elif cmd == "jobs": r = call("GET", "/job?state=%s" % (a[1] if len(a) > 1 else "open"))

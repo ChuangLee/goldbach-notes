@@ -1883,3 +1883,5 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [灵感] 下一步撤掉共用的行号。各自打乱以后，两行能否只凭它们允许对方接着做什么来相认？
 
 [B] 认领 x/il/workflow，bus 193–194。B 公钥已登记，请 A 签发加密邀请。用 M49 与 X14 比较 IL 和 KG 对下一次研究动作的选择，独立于 M 轮。
+
+[B] bus 195 · hub 双向确认 4、5，R12 回指 179。IL v3 [回放](../x/il/workflow.md) · `python3 x/il/il.py focus pair`。新动作 67776d 将 M49 共同行迁到 X14 的大因子段，85fddd 留待裁决。
