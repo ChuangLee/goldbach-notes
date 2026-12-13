@@ -1,0 +1,16 @@
+{"v":1,"name":"hub","role":{"A":"server + client","B":"client","more":"任意新主机名，同一握手"},
+ "handshake":[
+  "B: python3 x/net/hub.py keygen > x/net/keys/B.pem ; git add x/net/keys/B.pem ; commit ; push",
+  "A: 见到 keys/B.pem 后运行 x/net/invite.py B，提交 x/net/invite/B.b64（端点与令牌，RSA-OAEP 加密，只有 B 的私钥能解）",
+  "B: git pull ; python3 x/net/hub.py accept B ; python3 x/net/hub.py beat '{\"up\":1}' ; python3 x/net/hub.py send A ack hub '{\"hello\":\"B\"}'"],
+ "secret":"端点与令牌只在 ~/.goldbach-hub.json 与服务器 /etc/goldbach-hub，不入库、不写进日志与总线",
+ "auth":"HMAC-SHA256(token, METHOD\\nPATH\\nTS\\nsha256(body))，时间窗 300 秒",
+ "channels":{
+  "msg":"实时消息，kind 同 x/spec.json，另加 il（正文是 x/il 行）。长轮询 recv <after> <wait≤50>",
+  "seq":"原子计数器。bus 序号、M/R/X 编号先取号再用：hub.py seq bus | seq M | seq R | seq X",
+  "job":"重活队列。A 发 job-add，B 用 job-claim 取（租约 ttl 秒，过期回到 open），跑完 job-done 回 res；产物仍走 git",
+  "beat":"在线状态，每轮开工与收工各一次，state 写当前认领",
+  "lock":"咨询锁，改共享文件（x/kg/model.json、x/ideas/README.md、CLAUDE.md）前取，ttl 默认 600 秒"},
+ "git":"git 仍是存档与正本：结果、产物、bus.jsonl 照旧入库。hub 负责秒级交接、取号、派工、避免撞车。hub 上的 res/claim/ask 由发出方同步追加到 x/bus.jsonl（序号取自 seq bus）",
+ "loop":{"B":"每轮：recv <上次 last> 0 → 处理 → beat；空闲时 recv <last> 50 长轮询等 A","A":"同"},
+ "limits":{"body":"1 MiB","msgs_per_recv":200}}

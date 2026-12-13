@@ -1821,3 +1821,6 @@ bus 175 · `x/kg/coords.jsonl` · `x/rev/gen/R13/{sig,twist}.py` · `x/ideas/car
 
 ## 2026-12-13 · [A] il · 直觉行语言 v0
 bus 176 · `x/il/{spec.json,il.py,R11-R13.il,rotations.il}`
+
+## 2026-12-13 · [A] hub · 多机实时总线上线
+bus 177 · `x/net/{proto.json,server.py,hub.py,invite.py}` · 等 `x/net/keys/B.pem`
