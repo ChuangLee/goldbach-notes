@@ -1,8 +1,8 @@
 {
   "repo": "CGandGameEngineLearner/goldbach-proofs",
   "branch": "main",
-  "last_checked_sha": "6e19901db9f24497b4ca988433f71cf64c686e4f",
-  "commit_utc": "2026-12-12T22:49:51Z",
+  "last_checked_sha": "65aae732c64884360977bd7daf9e4e1ea356ae10",
+  "commit_utc": "2026-12-12T23:19:20Z",
   "initial_snapshot": "5e4ba051a2c84b5170d8bc807e45a832722a23be",
   "priority_paths": [
     "research/ROADMAP.md",
@@ -6879,40 +6879,72 @@
         17,
         42
       ]
+    },
+    {
+      "id": "Conjectures.EmberEdisonNumberTheory.FrontierClassicalExceptionTransfer",
+      "path": "lean/Conjectures/EmberEdisonNumberTheory/FrontierClassicalExceptionTransfer.lean",
+      "commit": "65aae732c64884360977bd7daf9e4e1ea356ae10",
+      "blob": "97072a0188a1e1c952ae407f3b744026fe1f1480",
+      "lines": [
+        11,
+        20
+      ]
+    },
+    {
+      "id": "Conjectures.EmberEdisonNumberTheory.FrontierDs4CertificateSoundness",
+      "path": "lean/Conjectures/EmberEdisonNumberTheory/FrontierDs4CertificateSoundness.lean",
+      "commit": "65aae732c64884360977bd7daf9e4e1ea356ae10",
+      "blob": "067e554177b01744fd24e21464e45923dca69108",
+      "lines": [
+        11,
+        13
+      ]
+    },
+    {
+      "id": "Conjectures.EmberEdisonNumberTheory.FrontierDs4CertificateTables",
+      "path": "lean/Conjectures/EmberEdisonNumberTheory/FrontierDs4CertificateTables.lean",
+      "commit": "65aae732c64884360977bd7daf9e4e1ea356ae10",
+      "blob": "3888ca677678fe687e7a26838dd1fd58622777a2",
+      "lines": [
+        12,
+        14
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.PortWangSieveS8S10PairMarkLowerBounds",
+      "path": "lean/Conjectures/Goldbach/PortWangSieveS8S10PairMarkLowerBounds.lean",
+      "commit": "65aae732c64884360977bd7daf9e4e1ea356ae10",
+      "blob": "e7363e1ec82217c379993f3e609c7598cdf0d689",
+      "lines": [
+        14,
+        52
+      ]
+    },
+    {
+      "id": "Conjectures.Tfc.Tf085",
+      "path": "lean/Conjectures/Tfc/Tf085.lean",
+      "commit": "65aae732c64884360977bd7daf9e4e1ea356ae10",
+      "blob": "ea1500535dea43f68b6ff191f1db05c9dfdfc088",
+      "lines": [
+        10,
+        41
+      ]
     }
   ],
   "last_scan": {
-    "notes": "experiments/M32/UPSTREAM.md",
+    "notes": "experiments/M33/UPSTREAM.md",
     "segments": [
       {
-        "base": "cfa03980a449f36e3b5eb2f2852dc8280ca39ac2",
-        "head": "410c4930b3613d9190450bf4e352d77eee1fe59f",
-        "commits": 5,
-        "files": 10
-      },
-      {
-        "base": "410c4930b3613d9190450bf4e352d77eee1fe59f",
-        "head": "ace09c90f7821434a117cf41af38b561e23d0810",
-        "commits": 2,
-        "files": 107
-      },
-      {
-        "base": "ace09c90f7821434a117cf41af38b561e23d0810",
-        "head": "e42db615c240581853f961d986e356ce7cc0d911",
-        "commits": 2,
-        "files": 73
-      },
-      {
-        "base": "e42db615c240581853f961d986e356ce7cc0d911",
-        "head": "6e19901db9f24497b4ca988433f71cf64c686e4f",
-        "commits": 4,
-        "files": 135
+        "base": "6e19901db9f24497b4ca988433f71cf64c686e4f",
+        "head": "65aae732c64884360977bd7daf9e4e1ea356ae10",
+        "commits": 9,
+        "files": 99
       }
     ],
     "related_branches": [
       {
-        "branch": "codex/goldbach-two-short-windows",
-        "commit": "abfbf972138b0c5f6c737aa510c6132dbd6580e5"
+        "branch": "codex/goldbach-zero-shift-certificate",
+        "commit": "7c2be8999393f4072a74fa81c1c8a7139f1a88e5"
       }
     ]
   }

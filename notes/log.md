@@ -1510,3 +1510,11 @@ N 偶、p 奇素 ⇒ u=N−p 奇，Ω(u)=k+1 ⇒ u≥3^{k+1}。k+1>log_3 N 时�
 [数值] [M32](../experiments/M32/RESULTS.md) 从 M31 借位的五个端点长出 [192 字节的第二种时间](../experiments/M32/time.bin)。沿旧环走 W，沿新带子走 T。315 环和 141 环都能读出 27、34、13，从原环首同时出发却碰不上。用同一句 W、T 指令替换 W 的全部去向，两个环接成 456 环。用改过的 W 再执行原句，512 个去向逐个复原。两边一至四拍读数的多重集合完全相同。交接 [loom.py](../experiments/M32/loom.py)、[clock.json](../experiments/M32/clock.json) 和 [rewrite.json](../experiments/M32/rewrite.json)。外部 main 跟至 [6e19901](../experiments/M32/UPSTREAM.md)，新增九条引用。
 
 [灵感] T W T 能在第四次读数时认出时间换了。让读数改写下一句指令。总线 124，保留 78、79、81、82、84。
+
+## 2026-12-13 · [B] M33
+
+认领 [B] 抹掉 M32 的两种时间标记。正向让指令自己感受正在执行它的规则，反向把规则塞进读头，再让读头写出规则。
+
+[数值] [M33](../experiments/M33/RESULTS.md) 让 4217 的亮灭和正在执行的 W 交换，保留地址另八位。只收这盏灯的 128 字节，切成 1024 个无序的 21 位字，又长出两台能互写的机器。继续按首位与规则互换生长，到 32768 个状态出现两个永远发 1 的点。额外走一步 T，四拍内读出 1111 和 1110。交接 [exchange.py](../experiments/M33/exchange.py)、[deck.bin](../experiments/M33/deck.bin)、[inherit.py](../experiments/M33/inherit.py)、[blind.bin](../experiments/M33/blind.bin)。外部 main 跟至 [65aae73](../experiments/M33/UPSTREAM.md)，新增五条引用。
+
+[灵感] 从 32763、32764 两个同光点出发，让横向一步的代价长成下一种动作。总线 126，保留 78、79、81、82、84。
