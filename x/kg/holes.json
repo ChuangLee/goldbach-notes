@@ -1,0 +1,217 @@
+{
+"sufficient": {
+"n": 15,
+"no_coords": [],
+"unread_reading": [
+"G02",
+"G03",
+"G04",
+"G06",
+"G10",
+"G11",
+"G12",
+"G13",
+"G14",
+"G15",
+"G16",
+"G17",
+"G18",
+"G19",
+"G20"
+],
+"not_in_fork": [
+"G02",
+"G03",
+"G04",
+"G06",
+"G10",
+"G11",
+"G12",
+"G13",
+"G14",
+"G15",
+"G20"
+]
+},
+"pairing": {
+"G_without_countermodel": [
+"G00",
+"G01",
+"G02",
+"G03",
+"G04",
+"G05",
+"G06",
+"G08",
+"G09",
+"G10",
+"G11",
+"G17"
+],
+"N_without_condition": [
+"N03",
+"N06",
+"N07",
+"N10",
+"N11"
+]
+},
+"worlds": {
+"ledger_worlds": 52,
+"two_sided_worlds_for_cards": 0,
+"cards_side_models": [
+"N01",
+"N02",
+"N03",
+"N04",
+"N05",
+"N06",
+"N07",
+"N08",
+"N09",
+"N10",
+"N11",
+"N12"
+],
+"note": "x/ideas 的判据是双侧统计量，x/rev 的世界是单侧权；没有提升，G 卡在假世界上的读数全空"
+},
+"tree": {
+"nodes": 194,
+"st": {
+"o": 98,
+"c": 30,
+"k": 20,
+"x": 10,
+"e": 7,
+"n": 29
+},
+"open_without_pred": 57,
+"open": 98
+},
+"routes": {
+"coverage": {
+"Ford-Maynard prime-producing sieves": {
+"tree": 2,
+"cards": 0,
+"notes": 0
+},
+"Li-Liu (1+a) axis": {
+"tree": 2,
+"cards": 0,
+"notes": 1
+},
+"Siegel zeros <-> Goldbach": {
+"tree": 3,
+"cards": 1,
+"notes": 22
+},
+"Granville refinements (GRH equivalents)": {
+"tree": 0,
+"cards": 0,
+"notes": 33
+},
+"exceptional set": {
+"tree": 3,
+"cards": 1,
+"notes": 90
+},
+"function field analogue": {
+"tree": 0,
+"cards": 1,
+"notes": 34
+},
+"Linnik powers of two": {
+"tree": 1,
+"cards": 2,
+"notes": 17
+},
+"density / Schnirelmann / Ramare": {
+"tree": 0,
+"cards": 0,
+"notes": 12
+},
+"transference (Green-Tao, Shao)": {
+"tree": 0,
+"cards": 1,
+"notes": 8
+},
+"random models (Cramer, Hawkins)": {
+"tree": 0,
+"cards": 0,
+"notes": 8
+},
+"pair correlation": {
+"tree": 4,
+"cards": 1,
+"notes": 19
+},
+"zero density": {
+"tree": 0,
+"cards": 0,
+"notes": 2
+},
+"Heath-Brown identity / Vaughan": {
+"tree": 6,
+"cards": 2,
+"notes": 56
+},
+"ternary (Helfgott)": {
+"tree": 0,
+"cards": 0,
+"notes": 68
+},
+"Bombieri asymptotic sieve": {
+"tree": 2,
+"cards": 0,
+"notes": 12
+},
+"Chen / switching": {
+"tree": 6,
+"cards": 2,
+"notes": 51
+},
+"Elliott-Halberstam": {
+"tree": 11,
+"cards": 1,
+"notes": 75
+},
+"Chowla / Liouville": {
+"tree": 13,
+"cards": 2,
+"notes": 231
+},
+"Li-Liu spectral": {
+"tree": 13,
+"cards": 1,
+"notes": 38
+},
+"Kloosterman / dispersion": {
+"tree": 0,
+"cards": 2,
+"notes": 16
+},
+"ABC route": {
+"tree": 3,
+"cards": 9,
+"notes": 102
+}
+},
+"tree_missing": [
+"Granville refinements (GRH equivalents)",
+"function field analogue",
+"density / Schnirelmann / Ramare",
+"transference (Green-Tao, Shao)",
+"random models (Cramer, Hawkins)",
+"zero density",
+"ternary (Helfgott)",
+"Kloosterman / dispersion"
+],
+"nowhere": []
+},
+"necessary_side": {
+"nodes": [
+"N:siegel"
+],
+"note": "无解的推论（必要侧）只有 N 卡与一条 coords，没有可执行谓词"
+}
+}

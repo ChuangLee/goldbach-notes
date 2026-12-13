@@ -10,3 +10,14 @@
 {"id":"R13:I-T","cls":"law","stmt":"plain divisor rows at sqrt accuracy never certify X01 (tau*<1 at every level); lambda-twisted rows alone never; I(.5)+T(.5) at tau=1 is the border (2^14: +0.004, 2^12: -0.085); tau_T=2 fails","ev":["bus:173"],"src":["x/rev/gen/R13/twist_12.json","x/rev/gen/R13/twist_14.json"]}
 {"id":"M46","cls":"ledger","form":"sum w U J, M_rough-D_rough bracket","real":{"65536":[491,617],"16384":[177.333333,220]},"fake":{"M46:move":[-157,-31],"R12:world_R_14":[-171.594687,-140.20976]},"price":{"input":["mass","U","J","U(U-1)","Uk","UJ"],"accuracy":"exact six sums on these samples","band":[3,6],"marginals_only":"fails with all d<=256 and separate full L,R distributions"},"exits":["rev:MLB","rev:OL4"],"ev":["bus:172","bus:173","bus:179"],"src":["experiments/M46/joint.json","experiments/M47/r12.json","experiments/M47/replay.sh"]}
 {"id":"M47","cls":"law","form":"paired displacement energy of 010010","N":65536,"real":{"energy":0,"M-D":579},"fake":{"M46:move":8809518,"M47:silent":649564.4837601},"price":{"input":"M46 exact center constraints, cap 2, same p for 15013 offsets","energy_at_most_implies_positive":5172,"three_factor_histograms":"insufficient"},"ev":["bus:172","bus:179"],"src":["experiments/M47/machine.py","experiments/M47/result.json","experiments/M47/replay.sh"]}
+{"id":"II17","cls":"new","form":"I(1/2)[BV] ^ II(N^eps..N^nu) => C^- > 0","price":{"nu*":[0.1616,0.1663],"C^-(1/2,0,1/5)":0.362},"real":"unread","fake":{"R12:world_R_14":"unread"},"exits":["rev:SPEC","rev:II17"],"ev":["bus:181"],"src":["x/rev/gen/R14/nodes.jsonl"],"dep":"Ford-Maynard arXiv:2407.14368 Thm 2.7"}
+{"id":"A19","cls":"ledger","form":"(1+a): N=p+rq, r<=q^(a-1); a in [1,2]","price":{"a_uncond":1.9,"a_Wu":1.894,"a_WEH(.999)":1.4},"note":"a-axis = bound on the smaller factor of the C2 layer: r <= N^((a-1)/a): .474 (a=1.9), .286 (a=1.4), 0 (a=1)","exits":["rev:OL4"],"ev":["bus:181"],"src":["x/rev/gen/R14/nodes.jsonl"],"dep":"Li-Liu arXiv:2606.05224"}
+{"id":"G02","cls":"ledger","real":"unread","fake":"unread","why":"三阶 Bonferroni，同 G10 族"}
+{"id":"G03","cls":"ledger","real":{"combined/4c0":[0.985,0.997],"second alone fails":[120120,510510]},"ev":["bus:150"],"src":["x/rev/gen/R9/flow.py"]}
+{"id":"G04","cls":"ledger","real":"unread","fake":"unread"}
+{"id":"G06","cls":"ledger","real":"unread","fake":"unread"}
+{"id":"G11","cls":"ledger","real":"unread","fake":"unread","why":"G10 的异侧版"}
+{"id":"G16","cls":"new","real":"unread","fake":"unread","why":"双位移矩阵三阶子式，[B] C1 树"}
+{"id":"G19","cls":"new","real":"unread","fake":"unread","why":"跨目标交换流，[B] C5 树"}
+{"id":"G20","cls":"ledger","same":"X01","ev":["bus:173"]}
+{"id":"N:siegel","cls":"necessary-side","form":"sparse Hardy-Littlewood => no exceptional zeros; weak Goldbach asymptotic => no Siegel zeros","dep":"Bhowmik-Grimmelt arXiv:2607.27282; Matomaki-Merikoski arXiv:2112.11412; Friedlander-Iwaniec ENT 2022","note":"GRH 已是定理，此支在本项目世界里已闭合","ev":["bus:181"]}

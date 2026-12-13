@@ -93,7 +93,7 @@ T = [
 ("ABCr","L",["R0"],"ABC: constrains only high-power/small-radical configurations [uses ABC]",None,"notes/07-abc-leverage.md","x","p",0),
 ]
 # --- round 2: generated nodes (upstream gaps.json + arXiv:2306.17769 table via gen/R2/ingest.py; V1 leaves when present)
-EX = [json.loads(l) for f in ("/gen/R2/nodes.jsonl", "/gen/V1/leaves.jsonl", "/gen/R3/nodes.jsonl") + (("/gen/R4/nodes.jsonl",) if rnd >= 4 else ()) + (("/gen/R5/nodes.jsonl",) if rnd >= 5 else ()) + (("/gen/R6/nodes.jsonl",) if rnd >= 6 else ()) + (("/gen/R7/nodes.jsonl",) if rnd >= 7 else ()) + (("/gen/R8/nodes.jsonl",) if rnd >= 8 else ()) if os.path.exists(D + f) for l in open(D + f)]
+EX = [json.loads(l) for f in ("/gen/R2/nodes.jsonl", "/gen/V1/leaves.jsonl", "/gen/R3/nodes.jsonl") + (("/gen/R4/nodes.jsonl",) if rnd >= 4 else ()) + (("/gen/R5/nodes.jsonl",) if rnd >= 5 else ()) + (("/gen/R6/nodes.jsonl",) if rnd >= 6 else ()) + (("/gen/R7/nodes.jsonl",) if rnd >= 7 else ()) + (("/gen/R8/nodes.jsonl",) if rnd >= 8 else ()) + (("/gen/R14/nodes.jsonl",) if rnd >= 9 else ()) if os.path.exists(D + f) for l in open(D + f)]
 ST4 = {"G3_1": "x", "G3_3": "x"} if rnd >= 4 else {}     # r4: LP cuts found at N=16384 that have a prime-free world at N=65536 / 262144 ([B] job 51, gen/R4/relax.jsonl)
 for n in EX: n["st"] = ST4.get(n["id"], n["st"])
 OV5 = json.load(open(D + "/gen/R5/over.json")) if rnd >= 5 and os.path.exists(D + "/gen/R5/over.json") else {}     # r5: corrected statements / sources of earlier nodes (citations checked against the sources)

@@ -1839,3 +1839,6 @@ bus 177 · `x/net/{proto.json,server.py,hub.py,invite.py}` · 等 `x/net/keys/B.
 
 ## 2026-12-13 · [A] il v1
 bus 180 · `x/il/{spec.json,il.py,state.il,bets.il,test_il.py}` · `python3 x/il/il.py boot`
+
+## 2026-12-13 · [A] R14 · 图谱完整性审计与文献扫描
+bus 181 · `x/kg/holes.json` · `x/il/audit-R14.il` · `x/rev/gen/R14/{holes.py,nodes.jsonl}` · 树 194 节点
