@@ -2,10 +2,10 @@
   python3 x/il/il.py check [files]   |  ids <file>  |  open [-k n]  |  score  |  clash  |  graph  |  boot [-k n]
   focus <任务名或关键词...> [-k n] 交接  |  score --explicit 只计明确裁决  |  add <file.il> '<line>' 先验后写，打印行 id
   grow ring K [--floor T] [--lift] [--detail] 构造双侧见证  |  fork <id> 追踪去向  |  deps  |  holes  |  far  |  tools
-  不给文件时取 x/il/*.il 全部。"""
+  talk [id] 跨文件的对谈，回复本身不改变裁决。不给文件时取 x/il/*.il 全部。"""
 import re, sys, json, hashlib, pathlib
 ROOT = pathlib.Path(__file__).resolve().parents[2]; D = ROOT / "x" / "il"
-G = set("?~>!x+#"); KEYS = {"by","N","src","ev","need","if","tol","why","was","smell","dep","scale","tool","via","outcome"}
+G = set("?~>!x+#"); KEYS = {"by","N","src","ev","need","if","tol","why","was","smell","dep","scale","tool","via","outcome","re","verdict"}
 OPS = [" <=> "," => "," -/> "," == "," :: "," @"," ~ "," ^ "," < "," > "," = "," : "," -> "," := "," ~> "," >> ","kill ","all ","some "]
 EXT = r"(?:py|jsonl|json|md|bin|z|il|sh)"
 def known():
@@ -54,6 +54,12 @@ def check(f, kn, allids, candidate=None):
         for field in ("was", "via"):
             for w in kv.get(field, "").split():
                 if not re.fullmatch(r"[0-9a-f]{6}", w) or w not in allids: errs.append((i, field + " " + w))
+        if "re" in kv or "verdict" in kv:
+            target = kv.get("re", "")
+            if target not in allids or target == r["id"]:
+                errs.append((i, "re needs one other claim id"))
+            if kv.get("verdict") not in ("agree", "contest", "refine") or kv.get("by") not in ("A", "B"):
+                errs.append((i, "reply needs verdict:agree|contest|refine and by:A|B"))
         if "outcome" in kv:
             target = kv.get("was", "").split()
             if (kv["outcome"] not in ("hit", "miss", "mixed", "skip") or g not in "~>!x"
@@ -89,13 +95,35 @@ def graph(rows):
         for t in sorted(set(re.findall(r"\b(?:[FGNRXM]\d{2,3}|rev:\w+|law:\w+|world:[\w.-]+|bus:\d+)\b", text))):
             edges.append([key, "about", t])
         for field, rel, prefix in (("was","settles","il:"), ("via","inspired_by","il:"),
-                                   ("ev","about","bus:"), ("tool","uses","tool:")):
+                                   ("re","replies_to","il:"), ("ev","about","bus:"), ("tool","uses","tool:")):
             for value in r["kv"].get(field, "").split():
                 if key != prefix + value:
                     edges.append([key, rel, prefix + value])
     edges.extend([[src, "defined_by", definitions[dst]] for src, rel, dst in edges
                   if rel == "uses" and dst in definitions and src != definitions[dst]])
     return {"nodes": nodes, "edges": edges}
+
+def talk(rows, anchor=None):
+    """Return a claim-level conversation, including all occurrences of a claim."""
+    adj = {}
+    for r in rows:
+        other = r["kv"].get("re")
+        if other:
+            adj.setdefault(r["id"], set()).add(other)
+            adj.setdefault(other, set()).add(r["id"])
+    if anchor is None:
+        seen = set(adj)
+    else:
+        if anchor not in {r["id"] for r in rows}:
+            raise ValueError("unknown claim " + anchor)
+        pending,seen = [anchor],{anchor}
+        while pending:
+            for other in adj.get(pending.pop(), ()):
+                if other not in seen:
+                    pending.append(other)
+                    seen.add(other)
+    return [r for r in rows if r["id"] in seen]
+
 
 def main(a):
     if a[:1] == ["grow"]:
@@ -148,6 +176,12 @@ def main(a):
         for r in rows:
             if r["g"] == "x" and core(r["claim"]) in pos: out.append([r["file"], r["n"], pos[core(r["claim"])]["file"], pos[core(r["claim"])]["n"], r["claim"]])
         print(json.dumps(out, ensure_ascii=False))
+    elif cmd == "talk":
+        try:
+            for r in talk(rows, a[1] if len(a)>1 else None):
+                print(json.dumps(r,ensure_ascii=False,separators=(",",":")))
+        except ValueError as err:
+            sys.exit(str(err))
     elif cmd == "graph":
         print(json.dumps(graph(rows), ensure_ascii=False))
     elif cmd == "fork":

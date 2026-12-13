@@ -124,6 +124,16 @@ class Graph(unittest.TestCase):
         n = int(path.split('#L')[1])
         self.assertTrue(atlas.read("x/bus.jsonl").splitlines()[n-1].startswith("[196,"))
 
+    def test_x17_reply_and_routes(self):
+        edges = set(self.db.execute("select a,rel,b from edge"))
+        self.assertIn(('il:bc096a','replies_to','il:5aaa27'), edges)
+        self.assertNotIn(('il:bc096a','settles','il:5aaa27'), edges)
+        self.assertIn(('X17','related','rev:HCsign'), edges)
+        self.assertIn(('X17','detail','kg:research-gram-X17'), edges)
+        cuts = atlas.records("x/rev/cuts.jsonl")
+        row = lambda rnd: {tuple(c[1]) for c in cuts if c[0]==rnd}
+        self.assertEqual(row(14),row(13) | {("HCenergy",),("HCexcess",)})
+
     def test_il_handoff(self):
         graph = atlas.il_graph()
         ids = {x for x, in self.db.execute("select id from node where kind='il'")}

@@ -34,7 +34,9 @@
  },
  "ops": "任意 name[参数](对象)。已用：forget[标签](A) 擦标签，shift[h](A) 平移，tr(A) 转置，pair(A,B) 配对，sum[h](A)，min/max[over](A)。新算子直接用，第一次出现的行用 := 定义",
  "keys": {
-  "by": "见证世界或方法",
+  "by": "见证世界或方法。回复行填 A 或 B，理由另写 why 或 src",
+  "re": "回复一个旧判断的六位 id，另填 verdict 与 by。可同时带 via。仅回复不结案",
+  "verdict": "agree、contest、refine 之一。表示发言者立场，与预测的 outcome 分开",
   "N": "规模",
   "src": "脚本或数据路径（py json jsonl md bin z il sh）",
   "ev": "总线序号",
@@ -63,6 +65,7 @@
  ],
  "tools": {
   "check": "语法、引用、路径",
+  "talk": "talk [id] 按 replies_to 边双向取跨文件对谈和同文的各次记录，输出 JSONL。省略 id 取全部有回复的对谈",
   "ids": "每行的稳定 id",
   "open": "未了结的 ? 与 +，按把握排序",
   "score": "旧口径 grade-proxy 按后续行等级计分。score --explicit 只计唯一明确的 hit 或 miss，列出排除项",

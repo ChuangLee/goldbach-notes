@@ -222,6 +222,13 @@ def populate(db, fingerprint):
     link('X16','uses','X08','X14','X15','M42','M49','bus:195')
     link('X16','proposes','rev:CV16')
     link('X16','related','rev:REFL','rev:DENh','rev:ATG')
+    comb = 'x/kg/research-comb.md'
+    node('X17','construction','X17 · 可选择的平移与正超额',read(comb),comb)
+    link('X17','detail','kg:research-comb','kg:research-gram-X17')
+    link('X17','uses','X16','X14','bus:198','bus:201','bus:202')
+    link('X17','proposes','rev:HC17')
+    link('X17','related','rev:DCH','rev:MVr')
+    link('X17','related','rev:HCforced','rev:HCgram','rev:HCsign','rev:HCswap','rev:DHL','rev:CV1')
     for i, (head, tail) in enumerate(program(model, rev)):
         name = 'rule:'+str(i)
         loc = 'x/rev/tree.jsonl' if head.startswith('rev:') else 'x/kg/model.json'

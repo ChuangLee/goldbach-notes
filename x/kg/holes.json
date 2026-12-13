@@ -73,22 +73,22 @@
 "note": "x/ideas 的判据是双侧统计量，x/rev 的世界是单侧权；没有提升，G 卡在假世界上的读数全空"
 },
 "tree": {
-"nodes": 232,
+"nodes": 245,
 "st": {
-"o": 111,
+"o": 119,
 "c": 34,
 "k": 21,
 "x": 12,
-"e": 7,
-"n": 47
+"e": 8,
+"n": 51
 },
-"open_without_pred": 70,
-"open": 111
+"open_without_pred": 76,
+"open": 119
 },
 "routes": {
 "coverage": {
 "Ford-Maynard prime-producing sieves": {
-"tree": 2,
+"tree": 3,
 "cards": 0,
 "notes": 0
 },
@@ -133,7 +133,7 @@
 "notes": 8
 },
 "random models (Cramer, Hawkins)": {
-"tree": 4,
+"tree": 5,
 "cards": 0,
 "notes": 8
 },
@@ -148,7 +148,7 @@
 "notes": 2
 },
 "Heath-Brown identity / Vaughan": {
-"tree": 7,
+"tree": 8,
 "cards": 2,
 "notes": 56
 },
@@ -168,12 +168,12 @@
 "notes": 51
 },
 "Elliott-Halberstam": {
-"tree": 11,
+"tree": 12,
 "cards": 1,
 "notes": 75
 },
 "Chowla / Liouville": {
-"tree": 16,
+"tree": 19,
 "cards": 2,
 "notes": 231
 },
@@ -264,7 +264,8 @@
 "necessary_side": {
 "nodes": [
 "N:siegel",
-"N:CVoff"
+"N:CVoff",
+"N:HCforced"
 ],
 "note": "无解侧另见 N 卡。N:CVoff 使用同一母体的碰撞预算，输入估计尚缺。"
 }

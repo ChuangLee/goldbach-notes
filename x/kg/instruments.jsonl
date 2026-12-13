@@ -15,3 +15,6 @@
 {"id":"M49-fork","verdict":"new","from":"B","does":"同一八格写入的不同中途欠量。换序执行格内相消与跨世界同行选择，再输出使共同操作可行的格内交换。","src":"experiments/M49/fork.py"}
 {"id":"X16-ring","verdict":"combo","from":"M49 + marginal moves + CRT","does":"生成任一关键视角可单独撤去的见证，抬高所有边际下限，保留集体缺口。","src":"x/il/cover.py"}
 {"id":"X16-owner","verdict":"combo","from":"X14 + Gallagher larger sieve","does":"先逐行认领一个标签，再按互斥素数段用非对角碰撞上界限制占用量。","src":"x/rev/gen/X16/check.py"}
+{"id":"X17-comb","verdict":"combo","from":"X16 + van der Corput + integer occupancy","does":"任给平移集，只看实际用到的距离上界，用同格碰撞的整数最小值反解容量。","src":"x/rev/gen/X17/comb.py"}
+{"id":"X17-price","verdict":"combo","from":"X16 + R18 + discrete convex duality","does":"真实整数保持端点前缀的加权见证，用每标签的单标记名额和一个价格给出独立下界。","src":"x/rev/gen/X17/refill.py"}
+{"id":"X17-gram","verdict":"combo","from":"R18 DHL + Cramer model + BV","does":"在固定矩形上控制两项交叉积，以正超额均值替代任意有界系数的检验，允许损失对数幂。","src":"x/kg/research-gram-X17.md"}
