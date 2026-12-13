@@ -73,17 +73,17 @@
 "note": "x/ideas 的判据是双侧统计量，x/rev 的世界是单侧权；没有提升，G 卡在假世界上的读数全空"
 },
 "tree": {
-"nodes": 257,
+"nodes": 275,
 "st": {
-"o": 128,
+"o": 142,
 "c": 34,
 "k": 21,
 "x": 12,
 "e": 9,
-"n": 53
+"n": 57
 },
-"open_without_pred": 85,
-"open": 128
+"open_without_pred": 99,
+"open": 142
 },
 "routes": {
 "coverage": {
@@ -266,7 +266,8 @@
 "N:siegel",
 "N:CVoff",
 "N:HCforced",
-"N:SHwall"
+"N:SHwall",
+"N:EVbox"
 ],
 "note": "无解侧另见 N 卡。N:CVoff 使用同一母体的碰撞预算，输入估计尚缺。"
 }

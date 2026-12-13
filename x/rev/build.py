@@ -114,6 +114,9 @@ if rnd >= 14:
 if rnd >= 16:
     with open(D + "/gen/X18/nodes.jsonl", encoding="utf-8") as fh:
         EX.extend(json.loads(line) for line in fh if line.strip())
+if rnd >= 17:
+    with open(D + "/gen/X19/nodes.jsonl", encoding="utf-8") as fh:
+        EX.extend(json.loads(line) for line in fh if line.strip())
 XW = {n["id"]: (n["pred"], n["worlds"]) for n in EX if n.get("pred") and "/" in n["pred"]}     # r3: nodes carrying their own predicate file and world row (V1, R3)
 T += [(n["id"], n["kind"], n["parents"], n["stmt"], None if n["id"] in XW else n.get("pred"), n["src"], n["st"], n["g"], n.get("c", 6)) for n in EX]
 RK = dict(T2M="A", M34="A", SINC="A", RC3="A")                       # anchors re-kinded: bridge proved upstream (T2M, M34, SINC) / case split (RC3, edge grade i)

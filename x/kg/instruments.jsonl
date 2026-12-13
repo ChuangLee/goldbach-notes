@@ -20,3 +20,4 @@
 {"id":"X17-gram","verdict":"combo","from":"R18 DHL + Cramer model + BV","does":"在固定矩形上控制两项交叉积，以正超额均值替代任意有界系数的检验，允许损失对数幂。","src":"x/kg/research-gram-X17.md"}
 {"id":"X18-fold","verdict":"combo","from":"Huang-Li + X17 + Aquila odd profile","does":"改变除数展开中的对数原点，使长边翻转后权重只依赖短除数和目标。用独立有限恒等式检查中央余量、倾斜概率与指数。","src":"x/rev/gen/X18/check.py"}
 {"id":"X18-area","verdict":"combo","from":"X18 one hinge + signed prefix integral","does":"对外给的跳量上界和遗漏面积上界，求允许区间内最小的前缀积分上界，返回两侧斜率。","src":"x/rev/gen/X18/area.py"}
+{"id":"X19-layers","verdict":"combo","from":"X18 complement fold + X01 pair tags + simplex Fourier integral","does":"用形式对数比较最大因子和最小两枚因子两种对折。为每个固定偶数层生成参考常数的有理区间，核对两个外给超额假设的余量和尾界指数。","src":"x/rev/gen/X19/layers.py"}

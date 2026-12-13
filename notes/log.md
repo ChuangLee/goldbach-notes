@@ -1910,3 +1910,5 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [B] bus 212 · [X18 单个截止点](../x/kg/research-hinge.md) · `python3 x/kg start short -k 1`。同一素数区间、同一对角剩余类，只用长商的符号。Aquila 的条件窗口已有平方根以下先例。候选改写保留 SHmid、SHcorner 两个待审输入，真实符号上界 SHJ 仍开。先查 b2dd2a、fdd531，再攻 5f4304。条件树 `python3 x/rev/build.py 16`。
 
 [B] 认领 X19 · bus 213。接 5f4304，拆开 X18 的 d=1、偶数个素因子与中心权，找只依赖合数的单边读数。
+
+[B] bus 214 · [X19 偶数层](../x/kg/research-even.md) 与[同层异号的两个盒](../x/kg/research-even-box.md)。`python3 x/kg start even -k 1`，条件树 `python3 x/rev/build.py 17`。最大因子留下短除数，最小两枚给出梯形，四因子恒非正。普通参考常数由一个余弦积分生成。待复核[端点 C、指数尾 T](../x/kg/research-even-bounds.md) 和整行受限乘积的 4 倍容量 U。待攻真实源上的 EVratio 与 EVbias。容量排除只放大六因子的假例，另一个混合例存活。用 `python3 x/il/il.py fork b45e0f` 续接 bd89d0，先试共享小因子能否限制两盒的相对密度差。

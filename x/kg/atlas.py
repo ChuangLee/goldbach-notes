@@ -235,6 +235,13 @@ def populate(db, fingerprint):
     link('X18','uses','X17','bus:206','bus:211','note:14-long-quotient')
     link('X18','proposes','rev:SH18')
     link('X18','related','rev:HLmu','rev:EHf','rev:HCsign','rev:SHwall','rev:SHdrop')
+    even = 'x/kg/research-even.md'
+    node('X19','construction','X19 · 偶数层与固定区域的异常',read(even),even)
+    link('X19','detail','kg:research-even','kg:research-even-bounds','kg:research-even-box')
+    link('X19','uses','X01','X18','bus:212','bus:213')
+    link('X19','proposes','rev:EV19')
+    link('X19','related','rev:SHdrop','rev:EVbox','rev:EVfake')
+    link('X19','related','rev:EVtwobox','rev:EVmix')
     for i, (head, tail) in enumerate(program(model, rev)):
         name = 'rule:'+str(i)
         loc = 'x/rev/tree.jsonl' if head.startswith('rev:') else 'x/kg/model.json'

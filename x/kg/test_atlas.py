@@ -141,6 +141,19 @@ class Graph(unittest.TestCase):
         self.assertEqual(paths(16),paths(15) | new)
         self.assertEqual(paths(16)-paths(15),new)
 
+    def test_x19_separate_tail_and_endpoint(self):
+        paths = lambda rnd: {frozenset(c[1]) for c in atlas.records("x/rev/cuts.jsonl")
+                             if c[0] == rnd}
+        new = {frozenset(["EVcenter","EVtwo","EVhigh"]),
+               frozenset(["EVcenter","EVtail","EVtwo","EVeach"]),
+               frozenset(["EVcenter","EVtail","EVcap","EVratio","EVbias"]),
+               frozenset(["EVcenter","EVtail","EVvalues"])}
+        self.assertEqual(paths(17),paths(16) | new)
+        self.assertEqual(paths(17)-paths(16),new)
+        edges = set(self.db.execute("select a,rel,b from edge"))
+        self.assertIn(('X19','detail','kg:research-even-bounds'), edges)
+        self.assertIn(('X19','related','rev:EVbox'), edges)
+
     def test_il_handoff(self):
         graph = atlas.il_graph()
         ids = {x for x, in self.db.execute("select id from node where kind='il'")}

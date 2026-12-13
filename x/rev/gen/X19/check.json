@@ -1,0 +1,76 @@
+{
+  "model": {
+    "inputs_assumed": {
+      "two": "1/8",
+      "signed_ge6": "1/8"
+    },
+    "scale": 100000000,
+    "reference_2": [
+      69314718,
+      69314719
+    ],
+    "reference_4": [
+      -23863874,
+      -23863873
+    ],
+    "reference_ge6": [
+      4549155,
+      4549156
+    ],
+    "conditional_G_over_SX_floor": 2272253,
+    "positive_margin": true
+  },
+  "boxes": {
+    "scale": 100000000,
+    "positive_reference_ceiling": 5240820,
+    "conditional_G_over_SX_floor": 115330,
+    "six_only_breaches_cap": true,
+    "mixed_six": [
+      392047535,
+      392047536
+    ],
+    "mixed_within_cap": true
+  },
+  "powers": {
+    "K": "1/100",
+    "h_over_L": "1/200",
+    "a_over_h": "6/25"
+  },
+  "formal_rows": [
+    {
+      "k": 2,
+      "weight": "1",
+      "peeled_cut": "-1/2",
+      "positive": "1",
+      "negative_cost": "0",
+      "witness": null
+    },
+    {
+      "k": 4,
+      "weight": "-2",
+      "peeled_cut": "1",
+      "positive": "0",
+      "negative_cost": "2",
+      "witness": null
+    },
+    {
+      "k": 6,
+      "weight": "6",
+      "peeled_cut": "2",
+      "positive": "6",
+      "negative_cost": "0",
+      "witness": [
+        "2",
+        "2"
+      ]
+    },
+    {
+      "k": 6,
+      "weight": "-2",
+      "peeled_cut": "1",
+      "positive": "0",
+      "negative_cost": "2",
+      "witness": null
+    }
+  ]
+}
