@@ -1,8 +1,8 @@
 {
   "repo": "CGandGameEngineLearner/goldbach-proofs",
   "branch": "main",
-  "last_checked_sha": "317d15d1dc4d3af1ddc25056744a85ffe0efeae8",
-  "commit_utc": "2026-12-13T01:46:51Z",
+  "last_checked_sha": "36cc0debf35e2aec2b02c74229cd0bd9ab32472a",
+  "commit_utc": "2026-12-13T02:10:43Z",
   "initial_snapshot": "5e4ba051a2c84b5170d8bc807e45a832722a23be",
   "priority_paths": [
     "research/ROADMAP.md",
@@ -8069,34 +8069,208 @@
         6,
         29
       ]
+    },
+    {
+      "id": "Conjectures.EmberEdisonNumberTheory.FrontierDs4AnalyticSigns",
+      "path": "lean/Conjectures/EmberEdisonNumberTheory/FrontierDs4AnalyticSigns.lean",
+      "commit": "36cc0debf35e2aec2b02c74229cd0bd9ab32472a",
+      "blob": "73395d03a78dffcaf894c7df923601faa51e0109",
+      "lines": [
+        14,
+        15
+      ]
+    },
+    {
+      "id": "Conjectures.EmberEdisonNumberTheory.FrontierDs4CertificateSignPlus",
+      "path": "lean/Conjectures/EmberEdisonNumberTheory/FrontierDs4CertificateSignPlus.lean",
+      "commit": "36cc0debf35e2aec2b02c74229cd0bd9ab32472a",
+      "blob": "45f23038537b11a0603ce8e3db2fa8b9fcf5250e",
+      "lines": [
+        13,
+        14
+      ]
+    },
+    {
+      "id": "Conjectures.EmberEdisonNumberTheory.FrontierDs7CertificateD7",
+      "path": "lean/Conjectures/EmberEdisonNumberTheory/FrontierDs7CertificateD7.lean",
+      "commit": "36cc0debf35e2aec2b02c74229cd0bd9ab32472a",
+      "blob": "40b671a4b59a5544f5378fde291ef21c19a6d44f",
+      "lines": [
+        12,
+        20
+      ]
+    },
+    {
+      "id": "Conjectures.EmberEdisonNumberTheory.FrontierPrimeProductVariance",
+      "path": "lean/Conjectures/EmberEdisonNumberTheory/FrontierPrimeProductVariance.lean",
+      "commit": "36cc0debf35e2aec2b02c74229cd0bd9ab32472a",
+      "blob": "44ebed9e7dacba4ef8b06a097479a45fb11d9cde",
+      "lines": [
+        12,
+        22
+      ]
+    },
+    {
+      "id": "Conjectures.Erdos.P887",
+      "path": "lean/Conjectures/Erdos/P887.lean",
+      "commit": "36cc0debf35e2aec2b02c74229cd0bd9ab32472a",
+      "blob": "c1527b54c571cef794ece416629608eb6e80ca06",
+      "lines": [
+        14,
+        20
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.AlpogeResearchTraceLogTail",
+      "path": "lean/Conjectures/Goldbach/AlpogeResearchTraceLogTail.lean",
+      "commit": "36cc0debf35e2aec2b02c74229cd0bd9ab32472a",
+      "blob": "883ba445d20d421111cd65039027cba139fd83ac",
+      "lines": [
+        4,
+        13
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.SquareShiftDensityManyCentres",
+      "path": "lean/Conjectures/Goldbach/SquareShiftDensityManyCentres.lean",
+      "commit": "36cc0debf35e2aec2b02c74229cd0bd9ab32472a",
+      "blob": "fa755613ebb05d237ecc04a1c93c08c16f8104f8",
+      "lines": [
+        323,
+        333
+      ]
+    },
+    {
+      "id": "Conjectures.OddPerfect.PerfectUniformComponentRadical",
+      "path": "lean/Conjectures/OddPerfect/PerfectUniformComponentRadical.lean",
+      "commit": "36cc0debf35e2aec2b02c74229cd0bd9ab32472a",
+      "blob": "0d970311aa67527954fd4206262a7b73aa91922b",
+      "lines": [
+        64,
+        73
+      ]
+    },
+    {
+      "id": "Conjectures.Tfc.SharedCrossingSharpL1Stability",
+      "path": "lean/Conjectures/Tfc/SharedCrossingSharpL1Stability.lean",
+      "commit": "36cc0debf35e2aec2b02c74229cd0bd9ab32472a",
+      "blob": "596ecf0e3055aa6eb627646b7ed49f863ac87b62",
+      "lines": [
+        5,
+        12
+      ]
+    },
+    {
+      "id": "Conjectures.Cuts.Refute1faaf91a10bd9fd45b60a2e3",
+      "path": "lean/Conjectures/Cuts/Refute1faaf91a10bd9fd45b60a2e3.lean",
+      "commit": "36cc0debf35e2aec2b02c74229cd0bd9ab32472a",
+      "blob": "ea4f402eb2d3c3cd2091db54e66b404a93992167",
+      "lines": [
+        851,
+        852
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.FixedEvenReflectedPrimesOnFixedFactorSimplex",
+      "path": "lean/Conjectures/Goldbach/FixedEvenReflectedPrimesOnFixedFactorSimplex.lean",
+      "commit": "36cc0debf35e2aec2b02c74229cd0bd9ab32472a",
+      "blob": "bcf11e52d54e731be9afb24a34e0e7a0d6dc7784",
+      "lines": [
+        3,
+        32
+      ]
+    },
+    {
+      "id": "Conjectures.Legendre.RichertPrimeRemainderTransfer",
+      "path": "lean/Conjectures/Legendre/RichertPrimeRemainderTransfer.lean",
+      "commit": "36cc0debf35e2aec2b02c74229cd0bd9ab32472a",
+      "blob": "dc797fcf1968e6b7d6283abbd82acc3055556ffb",
+      "lines": [
+        64,
+        78
+      ]
+    },
+    {
+      "id": "Conjectures.PlanarJacobian.HankelGridNonvanishing",
+      "path": "lean/Conjectures/PlanarJacobian/HankelGridNonvanishing.lean",
+      "commit": "36cc0debf35e2aec2b02c74229cd0bd9ab32472a",
+      "blob": "06ccc7f334e24039ec4741a8cc2a4089c5409209",
+      "lines": [
+        89,
+        108
+      ]
+    },
+    {
+      "id": "Conjectures.Tfc.Tf047",
+      "path": "lean/Conjectures/Tfc/Tf047.lean",
+      "commit": "36cc0debf35e2aec2b02c74229cd0bd9ab32472a",
+      "blob": "6e6ec700e166a119d0de79200faf435799e5c8af",
+      "lines": [
+        3,
+        48
+      ]
+    },
+    {
+      "id": "Conjectures.Tfc.Tf048SmoothTests",
+      "path": "lean/Conjectures/Tfc/Tf048SmoothTests.lean",
+      "commit": "36cc0debf35e2aec2b02c74229cd0bd9ab32472a",
+      "blob": "3f77225d545a6a07421b022ed67ff74066eb4828",
+      "lines": [
+        220,
+        256
+      ]
+    },
+    {
+      "id": "Conjectures.Tfc.Tf053",
+      "path": "lean/Conjectures/Tfc/Tf053.lean",
+      "commit": "36cc0debf35e2aec2b02c74229cd0bd9ab32472a",
+      "blob": "f9cbfcc572df49d52437ab3034c748a92ea9b527",
+      "lines": [
+        6,
+        29
+      ]
+    },
+    {
+      "id": "Conjectures.Tfc.Tf080",
+      "path": "lean/Conjectures/Tfc/Tf080.lean",
+      "commit": "36cc0debf35e2aec2b02c74229cd0bd9ab32472a",
+      "blob": "e82548784a5ca86078fe1485bb459a87c7c031d5",
+      "lines": [
+        3,
+        26
+      ]
+    },
+    {
+      "id": "Conjectures.Tfc.Tf081",
+      "path": "lean/Conjectures/Tfc/Tf081.lean",
+      "commit": "36cc0debf35e2aec2b02c74229cd0bd9ab32472a",
+      "blob": "410cc3e09ab928a0404cd3cbb322fc4f351a522c",
+      "lines": [
+        4,
+        27
+      ]
     }
   ],
   "last_scan": {
-    "notes": "experiments/M37/UPSTREAM.md",
+    "notes": "experiments/M38/UPSTREAM.md",
     "segments": [
       {
-        "base": "62846b34299f6424ccd6f179224a18e1007594ff",
-        "head": "eff4da8aad7e3c213d7880e49802dcc1fbe8ae2b",
-        "commits": 19,
-        "files": 53
-      },
-      {
-        "base": "eff4da8aad7e3c213d7880e49802dcc1fbe8ae2b",
-        "head": "e6c4c0645ed20644acea383619583a3a9429149d",
+        "base": "317d15d1dc4d3af1ddc25056744a85ffe0efeae8",
+        "head": "e7f38937924cdc005a59b6ca0b4a2bf9af7e8ed8",
         "commits": 12,
-        "files": 101
+        "files": 142
       },
       {
-        "base": "e6c4c0645ed20644acea383619583a3a9429149d",
-        "head": "317d15d1dc4d3af1ddc25056744a85ffe0efeae8",
-        "commits": 11,
-        "files": 211
+        "base": "e7f38937924cdc005a59b6ca0b4a2bf9af7e8ed8",
+        "head": "36cc0debf35e2aec2b02c74229cd0bd9ab32472a",
+        "commits": 12,
+        "files": 254
       }
     ],
     "related_branches": [
       {
-        "branch": "codex/goldbach-two-short-windows",
-        "commit": "abfbf972138b0c5f6c737aa510c6132dbd6580e5"
+        "branch": "codex/goldbach-polynomial-triple-collisions",
+        "commit": "fd6dd286aef038b95a05f4d1b977b6b324bfb69e"
       }
     ]
   }
