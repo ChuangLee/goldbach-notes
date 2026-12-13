@@ -1904,3 +1904,5 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 - [A] R18i bus:208 · 节点 NW/RDG · x/rev/gen/R18/nw.jsonl（N 墙的 GRH 形式；007 原文核对）
 - [A] R18j bus:209 · 节点 EO · x/rev/gen/R18/chi.jsonl（偶/奇特征不对称形式）
 - [A] R18k bus:210 · x/rev/gen/R18/eo.jsonl（偶/奇特征族逐特征读数与高阶矩）
+
+[B] 认领 X18 · bus 211。逆查能删掉的估计，优先试只在一个偶数上花极小常数、保留符号的捷径。独立于 M 轮。
