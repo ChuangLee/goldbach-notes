@@ -1,8 +1,8 @@
 {
   "repo": "CGandGameEngineLearner/goldbach-proofs",
   "branch": "main",
-  "last_checked_sha": "e10fadac02f6852b052000d5c13b105d372491de",
-  "commit_utc": "2026-12-13T05:47:34Z",
+  "last_checked_sha": "2af586ccdbc3ec220e91ebb2d52a1f83cb6bbe0f",
+  "commit_utc": "2026-12-13T06:34:30Z",
   "initial_snapshot": "5e4ba051a2c84b5170d8bc807e45a832722a23be",
   "priority_paths": [
     "research/ROADMAP.md",
@@ -8989,26 +8989,182 @@
         12,
         40
       ]
+    },
+    {
+      "id": "Conjectures.Erdos.SidonAdaptiveModuliResidueEnergy",
+      "path": "lean/Conjectures/Erdos/SidonAdaptiveModuliResidueEnergy.lean",
+      "commit": "2af586ccdbc3ec220e91ebb2d52a1f83cb6bbe0f",
+      "blob": "0d420740891da98aa3b9d887c1f7b494d54597cd",
+      "lines": [
+        257,
+        275
+      ]
+    },
+    {
+      "id": "Conjectures.Erdos.SidonExactExtensionStateForAFullWindow",
+      "path": "lean/Conjectures/Erdos/SidonExactExtensionStateForAFullWindow.lean",
+      "commit": "2af586ccdbc3ec220e91ebb2d52a1f83cb6bbe0f",
+      "blob": "6d4ad1d0a43d1fd22b326166e14fe7b2aedabc2e",
+      "lines": [
+        4,
+        19
+      ]
+    },
+    {
+      "id": "Conjectures.Erdos.SidonExtensionImpliesLogarithmicPrefixDensity",
+      "path": "lean/Conjectures/Erdos/SidonExtensionImpliesLogarithmicPrefixDensity.lean",
+      "commit": "2af586ccdbc3ec220e91ebb2d52a1f83cb6bbe0f",
+      "blob": "475f2b5733c4d9afcd7e88e2a478c9ff2ccdd4c2",
+      "lines": [
+        229,
+        249
+      ]
+    },
+    {
+      "id": "Conjectures.Erdos.SidonMixedCollisionExactCount",
+      "path": "lean/Conjectures/Erdos/SidonMixedCollisionExactCount.lean",
+      "commit": "2af586ccdbc3ec220e91ebb2d52a1f83cb6bbe0f",
+      "blob": "781f16b429f6e49b6fdda262a7b71109303ae30e",
+      "lines": [
+        3,
+        14
+      ]
+    },
+    {
+      "id": "Conjectures.Erdos.SidonTwoBlockConflictRetention",
+      "path": "lean/Conjectures/Erdos/SidonTwoBlockConflictRetention.lean",
+      "commit": "2af586ccdbc3ec220e91ebb2d52a1f83cb6bbe0f",
+      "blob": "408b1bf46a4da9fbb48942748b40e9eedc033d23",
+      "lines": [
+        78,
+        90
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.MolsTenBinaryRankCutForPartialProjections",
+      "path": "lean/Conjectures/Goldbach/MolsTenBinaryRankCutForPartialProjections.lean",
+      "commit": "2af586ccdbc3ec220e91ebb2d52a1f83cb6bbe0f",
+      "blob": "1ccec20c46e74c6f76d630969c840cb50474c6d2",
+      "lines": [
+        3,
+        13
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.MolsTenCompatibleSignRestrictions",
+      "path": "lean/Conjectures/Goldbach/MolsTenCompatibleSignRestrictions.lean",
+      "commit": "2af586ccdbc3ec220e91ebb2d52a1f83cb6bbe0f",
+      "blob": "c1ff5a9f6db75fc8176e86f2abe9eed9ef4224cc",
+      "lines": [
+        145,
+        154
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.MolsTenEvenCrossNormalization",
+      "path": "lean/Conjectures/Goldbach/MolsTenEvenCrossNormalization.lean",
+      "commit": "2af586ccdbc3ec220e91ebb2d52a1f83cb6bbe0f",
+      "blob": "ffd4f3c5a6f7222ffe67cdf6c8054e15d8a6934c",
+      "lines": [
+        262,
+        272
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.PolynomialEighthMomentSupport",
+      "path": "lean/Conjectures/Goldbach/PolynomialEighthMomentSupport.lean",
+      "commit": "2af586ccdbc3ec220e91ebb2d52a1f83cb6bbe0f",
+      "blob": "ad8faaab5275340af3a2b4b115327d776ddc29a0",
+      "lines": [
+        56,
+        60
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.SierksmaFixedNineSegmentTransfer",
+      "path": "lean/Conjectures/Goldbach/SierksmaFixedNineSegmentTransfer.lean",
+      "commit": "2af586ccdbc3ec220e91ebb2d52a1f83cb6bbe0f",
+      "blob": "042554550a64961ee897b95aa6a6b882bc2df4ee",
+      "lines": [
+        162,
+        175
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.SierksmaTenBlockShapesAndUniqueCenter",
+      "path": "lean/Conjectures/Goldbach/SierksmaTenBlockShapesAndUniqueCenter.lean",
+      "commit": "2af586ccdbc3ec220e91ebb2d52a1f83cb6bbe0f",
+      "blob": "48e262454095d0a875066abbb750244fbc9e97fa",
+      "lines": [
+        4,
+        20
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.SierksmaTenLabelClosedTransfer",
+      "path": "lean/Conjectures/Goldbach/SierksmaTenLabelClosedTransfer.lean",
+      "commit": "2af586ccdbc3ec220e91ebb2d52a1f83cb6bbe0f",
+      "blob": "eea147f625d61fa8e28b4a65b2d878d74d4cf6d9",
+      "lines": [
+        101,
+        109
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.SierksmaTenthPointFeasibilityRegion",
+      "path": "lean/Conjectures/Goldbach/SierksmaTenthPointFeasibilityRegion.lean",
+      "commit": "2af586ccdbc3ec220e91ebb2d52a1f83cb6bbe0f",
+      "blob": "f2c7ec21c6d6f316e60a2243c2700c144770bbee",
+      "lines": [
+        4,
+        10
+      ]
+    },
+    {
+      "id": "Conjectures.LonelyRunner.CommonBadShiftsAtCoprimeRatios",
+      "path": "lean/Conjectures/LonelyRunner/CommonBadShiftsAtCoprimeRatios.lean",
+      "commit": "2af586ccdbc3ec220e91ebb2d52a1f83cb6bbe0f",
+      "blob": "e7f842fbf791aa4beb068c4b0281530c120571e6",
+      "lines": [
+        118,
+        132
+      ]
+    },
+    {
+      "id": "Conjectures.LonelyRunner.ConsecutiveDriftsAdmitASafeSeed",
+      "path": "lean/Conjectures/LonelyRunner/ConsecutiveDriftsAdmitASafeSeed.lean",
+      "commit": "2af586ccdbc3ec220e91ebb2d52a1f83cb6bbe0f",
+      "blob": "5d94245f926da906677a9b8fec70c2e077472edb",
+      "lines": [
+        409,
+        425
+      ]
+    },
+    {
+      "id": "Conjectures.LonelyRunner.WeightedRatioForestSafeShift",
+      "path": "lean/Conjectures/LonelyRunner/WeightedRatioForestSafeShift.lean",
+      "commit": "2af586ccdbc3ec220e91ebb2d52a1f83cb6bbe0f",
+      "blob": "1cf25784b3aa87004c3de4b3d4f7eab22ec3a288",
+      "lines": [
+        295,
+        314
+      ]
     }
   ],
   "last_scan": {
-    "notes": "experiments/M45/UPSTREAM.md",
+    "notes": "experiments/M46/UPSTREAM.md",
     "segments": [
       {
-        "base": "85a9a29b827fab41f285e9dacaee17dd3fe9356a",
-        "head": "e10fadac02f6852b052000d5c13b105d372491de",
-        "commits": 12,
-        "files": 195
+        "base": "e10fadac02f6852b052000d5c13b105d372491de",
+        "head": "2af586ccdbc3ec220e91ebb2d52a1f83cb6bbe0f",
+        "commits": 21,
+        "files": 29
       }
     ],
     "related_branches": [
       {
-        "branch": "codex/goldbach-polynomial-triple-collisions",
-        "commit": "fd6dd286aef038b95a05f4d1b977b6b324bfb69e"
-      },
-      {
-        "branch": "codex/goldbach-sparse-binary-shifts",
-        "commit": "5be7420f56e9662b1a3ed38978eac6f57e361d40"
+        "branch": "codex/goldbach-balanced-linear-window",
+        "commit": "c63680018499e455a45cb9003b2f3458d867d641"
       }
     ]
   }
