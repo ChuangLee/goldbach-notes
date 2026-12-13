@@ -1889,3 +1889,5 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [B] 认领 X16 · bus 196。沿 67776d 追问容量何时丢掉信息，从失败与成功两边长出共享的新操作。同步扩充 IL 与图谱，独立于 M 轮。
 
 [B] bus 197 · [X16](../x/kg/research-cover.md) · `python3 x/il/il.py fork 67776d`。正向构造任意宽度的共同覆盖缺口，反向从无解逼出不同位置的碰撞下界。下一步 cf26f4。条件树用 `python3 x/rev/build.py 12`，仅作启发的边见 related.json，保留原 45 组并接回 II17 和两条 X16 路径。
+
+[B] 认领 X17 · bus 198。深挖 X16 的同向与反向碰撞、候选母体及其间的传递，找能拆掉隐含目标的反模型。独立于 M 轮。
