@@ -1,0 +1,1126 @@
+{
+"repo": "CGandGameEngineLearner/goldbach-proofs",
+"sha": "local",
+"gaps": 1406,
+"tracks": [
+{
+"id": "theta-reflection",
+"feeds": [
+"representations"
+],
+"title": "Theta lifts and prime reflection",
+"n": 95,
+"role": {
+"lemma": 85,
+"conditional": 1,
+"target": 9
+},
+"closed": 0,
+"challenge": 1,
+"refuted": 0,
+"cond": 0,
+"in_tree": 2,
+"to_sink": 2
+},
+{
+"id": "odd-character-interference",
+"feeds": [
+"powers",
+"exceptions"
+],
+"title": "Odd-character zero interference",
+"n": 112,
+"role": {
+"lemma": 103,
+"conditional": 6,
+"target": 3
+},
+"closed": 0,
+"challenge": 1,
+"refuted": 0,
+"cond": 0,
+"in_tree": 2,
+"to_sink": 1
+},
+{
+"id": "representations",
+"feeds": [
+"powers",
+"integrals",
+"exceptions"
+],
+"title": "From prime pairs to a weighted sum",
+"n": 111,
+"role": {
+"lemma": 93,
+"conditional": 6,
+"target": 12
+},
+"closed": 0,
+"challenge": 4,
+"refuted": 0,
+"cond": 0,
+"in_tree": 0,
+"to_sink": 1
+},
+{
+"id": "powers",
+"feeds": [
+"progressions"
+],
+"title": "Remove higher prime powers",
+"n": 11,
+"role": {
+"lemma": 11
+},
+"closed": 0,
+"challenge": 0,
+"refuted": 0,
+"cond": 0,
+"in_tree": 3,
+"to_sink": 3
+},
+{
+"id": "residues",
+"feeds": [
+"series",
+"rational-model"
+],
+"title": "Count admissible residue pairs",
+"n": 10,
+"role": {
+"lemma": 10
+},
+"closed": 0,
+"challenge": 0,
+"refuted": 0,
+"cond": 0,
+"in_tree": 0,
+"to_sink": 2
+},
+{
+"id": "series",
+"feeds": [
+"arc-budget"
+],
+"title": "Lower-bound the local product",
+"n": 13,
+"role": {
+"lemma": 11,
+"target": 2
+},
+"closed": 0,
+"challenge": 0,
+"refuted": 0,
+"cond": 0,
+"in_tree": 8,
+"to_sink": 1
+},
+{
+"id": "fourier",
+"feeds": [
+"integrals"
+],
+"title": "Build the finite Fourier transform",
+"n": 13,
+"role": {
+"lemma": 12,
+"target": 1
+},
+"closed": 0,
+"challenge": 0,
+"refuted": 0,
+"cond": 0,
+"in_tree": 0,
+"to_sink": 2
+},
+{
+"id": "integrals",
+"feeds": [
+"arc-budget",
+"exceptions"
+],
+"title": "Extract continuous Fourier coefficients",
+"n": 12,
+"role": {
+"lemma": 12
+},
+"closed": 0,
+"challenge": 0,
+"refuted": 0,
+"cond": 0,
+"in_tree": 1,
+"to_sink": 1
+},
+{
+"id": "progressions",
+"feeds": [
+"rational-model"
+],
+"title": "From progressions to rational frequencies",
+"n": 16,
+"role": {
+"lemma": 10,
+"conditional": 2,
+"target": 4
+},
+"closed": 0,
+"challenge": 3,
+"refuted": 0,
+"cond": 0,
+"in_tree": 3,
+"to_sink": 2
+},
+{
+"id": "rational-model",
+"feeds": [
+"arc-budget"
+],
+"title": "Evaluate rational main terms",
+"n": 10,
+"role": {
+"lemma": 10
+},
+"closed": 0,
+"challenge": 0,
+"refuted": 0,
+"cond": 0,
+"in_tree": 0,
+"to_sink": 1
+},
+{
+"id": "arc-budget",
+"feeds": [],
+"title": "Major-arc gain and minor-arc cancellation",
+"n": 21,
+"role": {
+"lemma": 11,
+"target": 6,
+"conditional": 4
+},
+"closed": 1,
+"challenge": 2,
+"refuted": 0,
+"cond": 0,
+"in_tree": 2,
+"to_sink": 0
+},
+{
+"id": "exceptions",
+"feeds": [],
+"title": "Control exceptional sets and track what averages imply",
+"n": 110,
+"role": {
+"lemma": 16,
+"conditional": 6,
+"target": 88
+},
+"closed": 0,
+"challenge": 71,
+"refuted": 0,
+"cond": 0,
+"in_tree": 3,
+"to_sink": 0
+},
+{
+"id": "rh-strip-geometry",
+"feeds": [
+"progressions"
+],
+"title": "Strip geometry and reflected zeros",
+"n": 10,
+"role": {
+"lemma": 9,
+"conditional": 1
+},
+"closed": 0,
+"challenge": 0,
+"refuted": 0,
+"cond": 0,
+"in_tree": 0,
+"to_sink": 3
+},
+{
+"id": "rh-zero-blocks",
+"feeds": [
+"progressions"
+],
+"title": "Truncated zero sums with multiplicity",
+"n": 10,
+"role": {
+"lemma": 10
+},
+"closed": 0,
+"challenge": 0,
+"refuted": 0,
+"cond": 0,
+"in_tree": 0,
+"to_sink": 3
+},
+{
+"id": "rh-euler-loss",
+"feeds": [
+"progressions"
+],
+"title": "Euler-factor losses under change of modulus",
+"n": 10,
+"role": {
+"lemma": 10
+},
+"closed": 0,
+"challenge": 0,
+"refuted": 0,
+"cond": 0,
+"in_tree": 0,
+"to_sink": 3
+},
+{
+"id": "rh-residue-blocks",
+"feeds": [
+"progressions"
+],
+"title": "From residue-class errors to frequency bounds",
+"n": 10,
+"role": {
+"lemma": 10
+},
+"closed": 0,
+"challenge": 0,
+"refuted": 0,
+"cond": 0,
+"in_tree": 0,
+"to_sink": 3
+},
+{
+"id": "rh-moving-weights",
+"feeds": [
+"arc-budget"
+],
+"title": "Transfer interval bounds to smooth weights",
+"n": 11,
+"role": {
+"lemma": 11
+},
+"closed": 0,
+"challenge": 0,
+"refuted": 0,
+"cond": 0,
+"in_tree": 0,
+"to_sink": 1
+},
+{
+"id": "rh-pair-errors",
+"feeds": [
+"arc-budget"
+],
+"title": "Propagate one-variable errors into binary convolution",
+"n": 10,
+"role": {
+"lemma": 10
+},
+"closed": 0,
+"challenge": 0,
+"refuted": 0,
+"cond": 0,
+"in_tree": 0,
+"to_sink": 1
+},
+{
+"id": "rh-grh-windows",
+"feeds": [
+"progressions"
+],
+"title": "GRH progression estimates on moving windows",
+"n": 14,
+"role": {
+"conditional": 12,
+"target": 2
+},
+"closed": 0,
+"challenge": 2,
+"refuted": 0,
+"cond": 0,
+"in_tree": 0,
+"to_sink": 3
+},
+{
+"id": "rh-central-support",
+"feeds": [
+"arc-budget"
+],
+"title": "Central support, multiplicity and pointwise gaps",
+"n": 11,
+"role": {
+"lemma": 11
+},
+"closed": 0,
+"challenge": 0,
+"refuted": 0,
+"cond": 0,
+"in_tree": 0,
+"to_sink": 1
+},
+{
+"id": "arc-perturbation",
+"feeds": [
+"arc-budget"
+],
+"title": "Propagate major-arc approximation into the binary coefficient",
+"n": 7,
+"role": {
+"lemma": 7
+},
+"closed": 0,
+"challenge": 0,
+"refuted": 0,
+"cond": 0,
+"in_tree": 0,
+"to_sink": 1
+},
+{
+"id": "modulus-certificates",
+"feeds": [
+"arc-budget"
+],
+"title": "Build the major-arc coefficient table",
+"n": 168,
+"role": {
+"lemma": 168
+},
+"closed": 0,
+"challenge": 0,
+"refuted": 0,
+"cond": 0,
+"in_tree": 0,
+"to_sink": 1
+},
+{
+"id": "minor-truncation",
+"feeds": [
+"arc-budget"
+],
+"title": "Minor arcs after removing small primes",
+"n": 108,
+"role": {
+"lemma": 64,
+"target": 25,
+"conditional": 19
+},
+"closed": 1,
+"challenge": 4,
+"refuted": 0,
+"cond": 0,
+"in_tree": 0,
+"to_sink": 1
+},
+{
+"id": "frontier-medium-arc-scales",
+"feeds": [
+"arc-budget"
+],
+"title": "Frontier 1: Medium-arc Siegel, Gallagher, and BV modulus-band sub-conjectures",
+"n": 8,
+"role": {
+"lemma": 2,
+"target": 5,
+"conditional": 1
+},
+"closed": 0,
+"challenge": 2,
+"refuted": 0,
+"cond": 0,
+"in_tree": 0,
+"to_sink": 1
+},
+{
+"id": "frontier-type2-dyadic-matrix",
+"feeds": [
+"frontier-medium-arc-scales",
+"arc-budget"
+],
+"title": "Frontier 2: Ten-cell dyadic Type-II × Type-II bilinear conjecture matrix",
+"n": 59,
+"role": {
+"lemma": 42,
+"target": 16,
+"conditional": 1
+},
+"closed": 2,
+"challenge": 12,
+"refuted": 0,
+"cond": 0,
+"in_tree": 4,
+"to_sink": 1
+},
+{
+"id": "frontier-moment-antispike",
+"feeds": [
+"arc-budget"
+],
+"title": "Frontier 3: Fourth-moment, 3/4 power-saving, and anti-spike transfer conjectures",
+"n": 18,
+"role": {
+"lemma": 14,
+"target": 3,
+"conditional": 1
+},
+"closed": 1,
+"challenge": 3,
+"refuted": 1,
+"cond": 0,
+"in_tree": 2,
+"to_sink": 1
+},
+{
+"id": "frontier-grh-and-zero-chains",
+"feeds": [
+"frontier-medium-arc-scales",
+"arc-budget"
+],
+"title": "Frontier 4: GRH equivalence chain, no Siegel zeros, and 3/5-BV level",
+"n": 9,
+"role": {
+"conditional": 6,
+"target": 3
+},
+"closed": 0,
+"challenge": 4,
+"refuted": 0,
+"cond": 3,
+"in_tree": 4,
+"to_sink": 1
+},
+{
+"id": "frontier-spatial-sinc-conjectures",
+"feeds": [
+"arc-budget"
+],
+"title": "Frontier 5: Spatial prime correlation and Ramanujan-sinc kernel sub-conjectures",
+"n": 5,
+"role": {
+"lemma": 1,
+"target": 3,
+"conditional": 1
+},
+"closed": 1,
+"challenge": 1,
+"refuted": 0,
+"cond": 0,
+"in_tree": 2,
+"to_sink": 1
+},
+{
+"id": "bilinear-minor-dispersion",
+"feeds": [
+"arc-budget"
+],
+"title": "Rational approximation and minor-arc sums",
+"n": 3,
+"role": {
+"lemma": 3
+},
+"closed": 0,
+"challenge": 0,
+"refuted": 0,
+"cond": 0,
+"in_tree": 0,
+"to_sink": 1
+},
+{
+"id": "bv-endpoint-split",
+"feeds": [
+"modulus-certificates"
+],
+"title": "Small-modulus / top-segment split of the endpoint BV premise",
+"n": 1,
+"role": {
+"lemma": 1
+},
+"closed": 0,
+"challenge": 0,
+"refuted": 0,
+"cond": 0,
+"in_tree": 0,
+"to_sink": 2
+},
+{
+"id": "character-arc-windows",
+"feeds": [
+"frontier-grh-and-zero-chains",
+"frontier-medium-arc-scales",
+"odd-character-interference"
+],
+"title": "Characters and extended arcs",
+"n": 9,
+"role": {
+"lemma": 9
+},
+"closed": 0,
+"challenge": 0,
+"refuted": 0,
+"cond": 0,
+"in_tree": 0,
+"to_sink": 2
+},
+{
+"id": "deep-moment-refutation",
+"feeds": [
+"frontier-moment-antispike"
+],
+"title": "Deep fourth-moment refutation",
+"n": 1,
+"role": {
+"target": 1
+},
+"closed": 0,
+"challenge": 1,
+"refuted": 0,
+"cond": 0,
+"in_tree": 2,
+"to_sink": 2
+},
+{
+"id": "deuring-heilbronn-and-25b-cert",
+"feeds": [
+"rational-model",
+"arc-budget",
+"representations"
+],
+"title": "Quadratic Gauss sums and a 25-billion certificate",
+"n": 2,
+"role": {
+"lemma": 2
+},
+"closed": 0,
+"challenge": 0,
+"refuted": 0,
+"cond": 0,
+"in_tree": 0,
+"to_sink": 1
+},
+{
+"id": "dyadic-reflection",
+"feeds": [
+"odd-character-interference",
+"representations"
+],
+"title": "Dyadic reflection and the Levent GRH explicit formula",
+"n": 21,
+"role": {
+"lemma": 17,
+"target": 1,
+"conditional": 3
+},
+"closed": 0,
+"challenge": 1,
+"refuted": 0,
+"cond": 0,
+"in_tree": 2,
+"to_sink": 2
+},
+{
+"id": "effective-threshold-bridge",
+"feeds": [
+"arc-budget"
+],
+"title": "Effective cutoffs and the Goldbach endpoint",
+"n": 2,
+"role": {
+"lemma": 1,
+"conditional": 1
+},
+"closed": 0,
+"challenge": 0,
+"refuted": 0,
+"cond": 0,
+"in_tree": 0,
+"to_sink": 1
+},
+{
+"id": "exception-density-bridge",
+"feeds": [
+"exceptions",
+"arc-budget"
+],
+"title": "Minor-arc moments and binary Goldbach exceptions",
+"n": 3,
+"role": {
+"conditional": 1,
+"lemma": 2
+},
+"closed": 0,
+"challenge": 0,
+"refuted": 0,
+"cond": 0,
+"in_tree": 0,
+"to_sink": 1
+},
+{
+"id": "exceptional-set-four-sevenths",
+"feeds": [
+"arc-budget"
+],
+"title": "An unconditional 4/7 Goldbach exceptional-set bound",
+"n": 5,
+"role": {
+"target": 3,
+"lemma": 2
+},
+"closed": 0,
+"challenge": 3,
+"refuted": 0,
+"cond": 0,
+"in_tree": 0,
+"to_sink": 1
+},
+{
+"id": "explicit-major-and-ten-billion",
+"feeds": [
+"rational-model",
+"arc-budget",
+"representations"
+],
+"title": "Explicit major arcs and the ten-billion certificate",
+"n": 2,
+"role": {
+"lemma": 2
+},
+"closed": 0,
+"challenge": 0,
+"refuted": 0,
+"cond": 0,
+"in_tree": 0,
+"to_sink": 1
+},
+{
+"id": "explicit-sieve-analytic-inputs",
+"feeds": [
+"rh-grh-windows",
+"progressions",
+"finite-rfc-third",
+"large-sieve-dispersion"
+],
+"title": "Explicit sieve and prime-counting analytic inputs",
+"n": 46,
+"role": {
+"lemma": 40,
+"conditional": 6
+},
+"closed": 0,
+"challenge": 0,
+"refuted": 0,
+"cond": 0,
+"in_tree": 0,
+"to_sink": 2
+},
+{
+"id": "explicit-skirt-inputs",
+"feeds": [
+"frontier-type2-dyadic-matrix",
+"frontier-medium-arc-scales",
+"representations"
+],
+"title": "Skirts and explicit arithmetic inputs",
+"n": 8,
+"role": {
+"lemma": 7,
+"conditional": 1
+},
+"closed": 0,
+"challenge": 0,
+"refuted": 0,
+"cond": 0,
+"in_tree": 0,
+"to_sink": 2
+},
+{
+"id": "farey-inverse-sieve",
+"feeds": [
+"representations"
+],
+"title": "New route · Farey denominator pairs and the inverse sieve",
+"n": 37,
+"role": {
+"target": 19,
+"lemma": 16,
+"conditional": 2
+},
+"closed": 0,
+"challenge": 12,
+"refuted": 0,
+"cond": 0,
+"in_tree": 0,
+"to_sink": 2
+},
+{
+"id": "finite-and-ternary-bridges",
+"feeds": [
+"arc-budget",
+"exceptions",
+"representations"
+],
+"title": "Finite verification, ternary representations, and exceptions",
+"n": 2,
+"role": {
+"conditional": 2
+},
+"closed": 0,
+"challenge": 0,
+"refuted": 0,
+"cond": 0,
+"in_tree": 0,
+"to_sink": 1
+},
+{
+"id": "finite-rfc-fourth",
+"feeds": [
+"representations"
+],
+"title": "Finite-range coverage IV",
+"n": 3,
+"role": {
+"lemma": 3
+},
+"closed": 0,
+"challenge": 0,
+"refuted": 0,
+"cond": 0,
+"in_tree": 0,
+"to_sink": 2
+},
+{
+"id": "finite-rfc-second",
+"feeds": [
+"representations"
+],
+"title": "Finite-range coverage II",
+"n": 8,
+"role": {
+"lemma": 8
+},
+"closed": 0,
+"challenge": 0,
+"refuted": 0,
+"cond": 0,
+"in_tree": 0,
+"to_sink": 2
+},
+{
+"id": "finite-rfc-third",
+"feeds": [
+"representations"
+],
+"title": "Finite-range coverage III",
+"n": 50,
+"role": {
+"lemma": 43,
+"conditional": 5,
+"target": 2
+},
+"closed": 0,
+"challenge": 2,
+"refuted": 0,
+"cond": 0,
+"in_tree": 0,
+"to_sink": 2
+},
+{
+"id": "large-sieve-dispersion",
+"feeds": [
+"arc-budget"
+],
+"title": "Farey spacing and the analytic large sieve",
+"n": 4,
+"role": {
+"lemma": 3,
+"target": 1
+},
+"closed": 0,
+"challenge": 1,
+"refuted": 0,
+"cond": 0,
+"in_tree": 0,
+"to_sink": 1
+},
+{
+"id": "li-liu-spectral",
+"feeds": [],
+"title": "Li–Liu spectral route: zero-free region and operator norm",
+"n": 19,
+"role": {
+"target": 15,
+"lemma": 4
+},
+"closed": 0,
+"challenge": 5,
+"refuted": 0,
+"cond": 0,
+"in_tree": 7,
+"to_sink": 0
+},
+{
+"id": "linnik-all-range",
+"feeds": [
+"minor-truncation"
+],
+"title": "Linnik–Goldbach: primes plus powers of two",
+"n": 55,
+"role": {
+"target": 21,
+"lemma": 17,
+"conditional": 17
+},
+"closed": 0,
+"challenge": 8,
+"refuted": 0,
+"cond": 0,
+"in_tree": 0,
+"to_sink": 2
+},
+{
+"id": "liouville-dilation",
+"feeds": [
+"rough-fifth-parity"
+],
+"title": "Dilation of Liouville correlations and single-point Goldbach–Chowla",
+"n": 28,
+"role": {
+"target": 10,
+"lemma": 18
+},
+"closed": 0,
+"challenge": 0,
+"refuted": 0,
+"cond": 0,
+"in_tree": 2,
+"to_sink": 2
+},
+{
+"id": "major-arc-model-assembly",
+"feeds": [
+"rational-model",
+"arc-budget"
+],
+"title": "The major-arc model",
+"n": 4,
+"role": {
+"lemma": 4
+},
+"closed": 0,
+"challenge": 0,
+"refuted": 0,
+"cond": 0,
+"in_tree": 0,
+"to_sink": 1
+},
+{
+"id": "ratios-conditional",
+"feeds": [
+"arc-budget",
+"exceptions"
+],
+"title": "Pointwise Goldbach under the Ratios Conjecture",
+"n": 3,
+"role": {
+"conditional": 3
+},
+"closed": 3,
+"challenge": 0,
+"refuted": 0,
+"cond": 0,
+"in_tree": 2,
+"to_sink": 1
+},
+{
+"id": "rough-fifth-parity",
+"feeds": [
+"representations",
+"arc-budget"
+],
+"title": "Distinguish primes from triple products at a fixed even target",
+"n": 30,
+"role": {
+"target": 26,
+"conditional": 1,
+"lemma": 3
+},
+"closed": 0,
+"challenge": 0,
+"refuted": 0,
+"cond": 0,
+"in_tree": 6,
+"to_sink": 1
+},
+{
+"id": "selberg-large-sieve-and-power-saving",
+"feeds": [
+"arc-budget",
+"exceptions"
+],
+"title": "Sharp large sieve and power-saving minor arcs",
+"n": 3,
+"role": {
+"lemma": 2,
+"conditional": 1
+},
+"closed": 0,
+"challenge": 0,
+"refuted": 0,
+"cond": 0,
+"in_tree": 0,
+"to_sink": 1
+},
+{
+"id": "signed-factor-windows",
+"feeds": [
+"frontier-type2-dyadic-matrix",
+"frontier-moment-antispike"
+],
+"title": "Signed factors and shift windows",
+"n": 22,
+"role": {
+"lemma": 22
+},
+"closed": 0,
+"challenge": 0,
+"refuted": 0,
+"cond": 0,
+"in_tree": 0,
+"to_sink": 2
+},
+{
+"id": "type2-dyadic-corner",
+"feeds": [
+"frontier-type2-dyadic-matrix"
+],
+"title": "Structural inputs for the Type-II dyadic corner cell",
+"n": 3,
+"role": {
+"lemma": 3
+},
+"closed": 0,
+"challenge": 0,
+"refuted": 0,
+"cond": 0,
+"in_tree": 1,
+"to_sink": 2
+},
+{
+"id": "unconditional-circle-milestones",
+"feeds": [
+"arc-budget",
+"exceptions"
+],
+"title": "Unconditional circle-method milestones",
+"n": 3,
+"role": {
+"lemma": 3
+},
+"closed": 0,
+"challenge": 0,
+"refuted": 0,
+"cond": 0,
+"in_tree": 0,
+"to_sink": 1
+},
+{
+"id": "vaughan-bilinear",
+"feeds": [
+"arc-budget"
+],
+"title": "Vaughan’s identity and bilinear exponential sums",
+"n": 6,
+"role": {
+"target": 3,
+"lemma": 3
+},
+"closed": 0,
+"challenge": 3,
+"refuted": 0,
+"cond": 0,
+"in_tree": 0,
+"to_sink": 1
+},
+{
+"id": "weak-chen-bounds",
+"feeds": [
+"representations"
+],
+"title": "Lower bounds for refined Chen representations",
+"n": 1,
+"role": {
+"target": 1
+},
+"closed": 0,
+"challenge": 1,
+"refuted": 0,
+"cond": 0,
+"in_tree": 2,
+"to_sink": 2
+},
+{
+"id": "wide-arc-signed-remainder",
+"feeds": [
+"frontier-medium-arc-scales"
+],
+"title": "Unconditional signed bounds on widened arcs",
+"n": 5,
+"role": {
+"target": 2,
+"lemma": 3
+},
+"closed": 0,
+"challenge": 2,
+"refuted": 0,
+"cond": 0,
+"in_tree": 0,
+"to_sink": 2
+}
+],
+"sinks": [
+"arc-budget",
+"exceptions",
+"li-liu-spectral"
+],
+"not_in_tree": [
+"representations",
+"residues",
+"fourier",
+"rational-model",
+"rh-strip-geometry",
+"rh-zero-blocks",
+"rh-euler-loss",
+"rh-residue-blocks",
+"rh-moving-weights",
+"rh-pair-errors",
+"rh-grh-windows",
+"rh-central-support",
+"arc-perturbation",
+"modulus-certificates",
+"minor-truncation",
+"frontier-medium-arc-scales",
+"bilinear-minor-dispersion",
+"bv-endpoint-split",
+"character-arc-windows",
+"deuring-heilbronn-and-25b-cert",
+"effective-threshold-bridge",
+"exception-density-bridge",
+"exceptional-set-four-sevenths",
+"explicit-major-and-ten-billion",
+"explicit-sieve-analytic-inputs",
+"explicit-skirt-inputs",
+"farey-inverse-sieve",
+"finite-and-ternary-bridges",
+"finite-rfc-fourth",
+"finite-rfc-second",
+"finite-rfc-third",
+"large-sieve-dispersion",
+"linnik-all-range",
+"major-arc-model-assembly",
+"selberg-large-sieve-and-power-saving",
+"signed-factor-windows",
+"unconditional-circle-milestones",
+"vaughan-bilinear",
+"wide-arc-signed-remainder"
+]
+}

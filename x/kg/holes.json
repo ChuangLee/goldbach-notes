@@ -73,14 +73,14 @@
 "note": "x/ideas 的判据是双侧统计量，x/rev 的世界是单侧权；没有提升，G 卡在假世界上的读数全空"
 },
 "tree": {
-"nodes": 207,
+"nodes": 211,
 "st": {
 "o": 102,
 "c": 30,
 "k": 21,
 "x": 11,
 "e": 7,
-"n": 36
+"n": 40
 },
 "open_without_pred": 60,
 "open": 102
@@ -163,7 +163,7 @@
 "notes": 12
 },
 "Chen / switching": {
-"tree": 6,
+"tree": 11,
 "cards": 2,
 "notes": 51
 },
@@ -178,7 +178,7 @@
 "notes": 231
 },
 "Li-Liu spectral": {
-"tree": 14,
+"tree": 15,
 "cards": 1,
 "notes": 38
 },
@@ -195,6 +195,56 @@
 },
 "tree_missing": [],
 "nowhere": []
+},
+"upstream": {
+"gaps": 1406,
+"tracks": 59,
+"sinks": [
+"arc-budget",
+"exceptions",
+"li-liu-spectral"
+],
+"tracks_not_in_tree": [
+"representations",
+"residues",
+"fourier",
+"rational-model",
+"rh-strip-geometry",
+"rh-zero-blocks",
+"rh-euler-loss",
+"rh-residue-blocks",
+"rh-moving-weights",
+"rh-pair-errors",
+"rh-grh-windows",
+"rh-central-support",
+"arc-perturbation",
+"modulus-certificates",
+"minor-truncation",
+"frontier-medium-arc-scales",
+"bilinear-minor-dispersion",
+"bv-endpoint-split",
+"character-arc-windows",
+"deuring-heilbronn-and-25b-cert",
+"effective-threshold-bridge",
+"exception-density-bridge",
+"exceptional-set-four-sevenths",
+"explicit-major-and-ten-billion",
+"explicit-sieve-analytic-inputs",
+"explicit-skirt-inputs",
+"farey-inverse-sieve",
+"finite-and-ternary-bridges",
+"finite-rfc-fourth",
+"finite-rfc-second",
+"finite-rfc-third",
+"large-sieve-dispersion",
+"linnik-all-range",
+"major-arc-model-assembly",
+"selberg-large-sieve-and-power-saving",
+"signed-factor-windows",
+"unconditional-circle-milestones",
+"vaughan-bilinear",
+"wide-arc-signed-remainder"
+]
 },
 "necessary_side": {
 "nodes": [

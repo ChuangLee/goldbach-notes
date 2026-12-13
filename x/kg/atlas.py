@@ -235,6 +235,13 @@ def populate(db, fingerprint):
                 if tag_id not in ids:
                     node(tag_id,'interface',tag,tag,'x/kg/ports.jsonl')
                 link(row['id'],rel,tag_id)
+    gp_tracks = ROOT / 'x/kg/gp/tracks.json'
+    if gp_tracks.exists():
+        gp = json.loads(gp_tracks.read_text(encoding='utf-8'))
+        for t in gp['tracks']:
+            node('gp:'+t['id'],'upstream-track',t['title'],t,'x/kg/gp/tracks.json')
+        for t in gp['tracks']:
+            link('gp:'+t['id'],'feeds',*('gp:'+f for f in t['feeds']))
     for row in records('x/kg/coords.jsonl'):
         key = 'coord:'+row['id']
         node(key,'coord',row.get('cls','')+' '+row['id'],row,'x/kg/coords.jsonl')
