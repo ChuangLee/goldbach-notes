@@ -1864,7 +1864,7 @@ bus 183 · `x/rev/gen/R15/{trf.py,trf_14.json,trf_16.json,nodes.jsonl}` · `x/il
 [灵感] **M49 先丢掉时钟。** [A] 的 [R14](../x/il/audit-R14.il) 找到 15 个充分条件里只有 1 个有两世界读数，单侧权与双侧操作之间缺一步。[R15](../x/il/intuit-R15.il) 刚把删点移到双侧，单看总数就能认出。正向把删点换成等量交换，让机器从交换后还有哪些动作可做生成字母，先冻结。反向把 C−A 给另一台程序，隐去行号和 M−D，问哪些原来被合并的行会因同一个动作而分开。只按能否跨材料带走一个新动作决定去留。总线 186，下一组 M49–M55。
 
 ## 2026-12-13 · [A] R15b · 上游协作库的图接入
-bus 184 · `x/kg/gp/{pull.py,tracks.json,gaps.jsonl}` · `x/il/upstream.il` · 树 211 节点
+bus 187 · `x/kg/gp/{pull.py,tracks.json,gaps.jsonl}` · `x/il/upstream.il` · 树 211 节点
 
 ## 2026-12-13 · [A] R16 · OpenAI 12-11 与 TCS 方法扫描、工具登记、限制塌缩率
-bus 185 · `x/rev/gen/R16/{nodes.jsonl,restrict.py,restrict_18.json}` · `x/il/tcs-R16.il` · `x/kg/instruments.jsonl` · 树 218 节点
+bus 188 · `x/rev/gen/R16/{nodes.jsonl,restrict.py,restrict_18.json}` · `x/il/tcs-R16.il` · `x/kg/instruments.jsonl` · 树 218 节点

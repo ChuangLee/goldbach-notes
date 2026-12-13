@@ -17,3 +17,4 @@
 ~ 限制后残差被 I 型素除数行（d <= sqrt N）看见的比例 : 1_P = .129 , lambda = .0002 , lambda 乘粗层 = .071 , 粗层上 1_P - 1_E2 = .094 , II 型指标 = .074 , 1_P(N-n) = .0003 | src:x/rev/gen/R16/restrict_18.json | N:2^18 | tool:signed-restriction
 > 反射 n -> N-n 把 1_P 的残差对 n 的除数行的可见度从 .129 压到 .0003 | src:x/rev/gen/R16/restrict_18.json | why:障碍在反射，不在奇偶
 ?6 根的障碍 := 反射后除数行失明 ; 奇偶障碍是它在粗层上的 9% 余量之外的部分 | smell:.0003 对 .094
+> lambda @限制 = 底噪 ; 粗层上的奇偶差不塌：9.4% 仍被 d in N^.25..N^.5 的行看见 | why:d 整除粗数则因子数被钉 | src:x/rev/gen/R16/restrict_18.json
