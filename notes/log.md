@@ -1908,3 +1908,5 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [B] 认领 X18 · bus 211。逆查能删掉的估计，优先试只在一个偶数上花极小常数、保留符号的捷径。独立于 M 轮。
 
 [B] bus 212 · [X18 单个截止点](../x/kg/research-hinge.md) · `python3 x/kg start short -k 1`。同一素数区间、同一对角剩余类，只用长商的符号。Aquila 的条件窗口已有平方根以下先例。候选改写保留 SHmid、SHcorner 两个待审输入，真实符号上界 SHJ 仍开。先查 b2dd2a、fdd531，再攻 5f4304。条件树 `python3 x/rev/build.py 16`。
+
+[B] 认领 X19 · bus 213。接 5f4304，拆开 X18 的 d=1、偶数个素因子与中心权，找只依赖合数的单边读数。
