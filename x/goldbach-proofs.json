@@ -1,8 +1,8 @@
 {
   "repo": "CGandGameEngineLearner/goldbach-proofs",
   "branch": "main",
-  "last_checked_sha": "2af586ccdbc3ec220e91ebb2d52a1f83cb6bbe0f",
-  "commit_utc": "2026-12-13T06:34:30Z",
+  "last_checked_sha": "f25da54f02efce605c5fbd9f317fc94a02b57108",
+  "commit_utc": "2026-12-13T06:59:25Z",
   "initial_snapshot": "5e4ba051a2c84b5170d8bc807e45a832722a23be",
   "priority_paths": [
     "research/ROADMAP.md",
@@ -9149,22 +9149,42 @@
         295,
         314
       ]
+    },
+    {
+      "id": "Conjectures.Goldbach.SierksmaHamiltonianHitsForTwelvePartitions",
+      "path": "lean/Conjectures/Goldbach/SierksmaHamiltonianHitsForTwelvePartitions.lean",
+      "commit": "f25da54f02efce605c5fbd9f317fc94a02b57108",
+      "blob": "2faf8c66dd1dd4847850eefbec1705c731fe8b6c",
+      "lines": [
+        2053,
+        2068
+      ]
+    },
+    {
+      "id": "Conjectures.LonelyRunner.ThreeHarmonicGroupsExcessMeasure",
+      "path": "lean/Conjectures/LonelyRunner/ThreeHarmonicGroupsExcessMeasure.lean",
+      "commit": "f25da54f02efce605c5fbd9f317fc94a02b57108",
+      "blob": "debb9f94a05ec07683b2295e5c9eedeaa5feaa3f",
+      "lines": [
+        489,
+        504
+      ]
     }
   ],
   "last_scan": {
-    "notes": "experiments/M46/UPSTREAM.md",
+    "notes": "experiments/M47/UPSTREAM.md",
     "segments": [
       {
-        "base": "e10fadac02f6852b052000d5c13b105d372491de",
-        "head": "2af586ccdbc3ec220e91ebb2d52a1f83cb6bbe0f",
-        "commits": 21,
-        "files": 29
+        "base": "2af586ccdbc3ec220e91ebb2d52a1f83cb6bbe0f",
+        "head": "f25da54f02efce605c5fbd9f317fc94a02b57108",
+        "commits": 4,
+        "files": 2
       }
     ],
     "related_branches": [
       {
-        "branch": "codex/goldbach-balanced-linear-window",
-        "commit": "c63680018499e455a45cb9003b2f3458d867d641"
+        "branch": "codex/goldbach-two-short-windows",
+        "commit": "abfbf972138b0c5f6c737aa510c6132dbd6580e5"
       }
     ]
   }
