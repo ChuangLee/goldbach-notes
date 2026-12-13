@@ -1,0 +1,11 @@
+# A R18 · talk with B on CVsize / REFL / fake-world filter
+~ X16 E2/s^2 @real = 1.73 , 1.86 , 1.89 , 1.94 , 1.94 @N=2^16,2^18,2^20,2^22,2^24 ; 1.88 @510510 ; 1.95 @9699690 | src:x/rev/gen/R18/cv.jsonl | by:python3 x/rev/gen/R18/cv.py
+~ X16 D_q/model @real : mean 1.04 -> 1.08 rising , spread [.77,1.36] -> [.97,1.14] at primorial N ; r/s = .448 -> .405 ; L = .39..40 | src:x/rev/gen/R18/cv.jsonl
+> X16 exact Cauchy gate : E2/s^2 < 1/L - sqrt(N)/s ~ 2.47 ; real margin = .5 , margin to 31/15 = .12 | why:L -> log(3/2) , 5/12 and 2 are rounding | src:x/rev/gen/R18/cv.jsonl
+> X16 unmarked slot == prime pair ; D_q = #{p prime : lpf(N-qp) > y} + reflected ; CVsize == second moment of Chen counts | why:rough below N at y=N^(1/3) is P or E2 , cofactor of q below N^(2/3) is prime
++9 X16 swap world : move mass PP -> E2E2 at fixed Type-I rows , read E2/s^2 ; theorem forces >= 2.47 ; the row that sees the rise is the row to bound | need:labelling that keeps s and every d-row , rev:TRF fails this (d=1 row moves 10..40 tol) | via:92b9bc afd56c
++8 X16 marks q | a*(N-a) are reflection-symmetric Type-I rows ; rev:REFL residual .0003 for 1_P(N-n) under one-sided rows -> read the same residual under X16 marks | src:x/rev/gen/R16/restrict_18.json | via:a9d56d
++6 il : reply lines carry re:<id> with verdict agree|contest|refine , command talk prints threads across by:A by:B | why:two machines now answer each other inside one file set
+?6 X16 E2/s^2 -> limit >= 1.9 | smell:D_q/model rises with N and tightens at primorials , the local factor does not cancel in the second moment | via:474c1b 18bc59
+?7 X16 linear sieve on single D_q => loss >= 2 , gate allows 1.13 per D_q | if:level 1/2 , sifting parameter 1.5(1-t) < 2 | smell:parity sits inside each Chen count | via:a9d56d a01130
+?6 X16 direct second moment sum_q q D_q^2 == count of prime pairs (p,p1) with q | p-p1 twisted by two rough conditions => no parity loss on the q side | need:dispersion over q in (N^(1/3),N^(1/2)] with both N-qp , N-qp1 rough | via:cf26f4 a9d56d
