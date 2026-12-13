@@ -1,9 +1,10 @@
-"""il v1: 直觉行语言的工具。规格 x/il/spec.json。
+"""il v2: 直觉行语言的工具。规格 x/il/spec.json。
   python3 x/il/il.py check [files]   |  ids <file>  |  open [-k n]  |  score  |  clash  |  graph  |  boot [-k n]
+  add <file.il> '<line>' 先验后写，打印行 id  |  deps 外部依赖汇总  |  holes 图谱缺口计数  |  far 需要更大规模才有影子的行
   不给文件时取 x/il/*.il 全部。"""
 import re, sys, json, hashlib, pathlib
 ROOT = pathlib.Path(__file__).resolve().parents[2]; D = ROOT / "x" / "il"
-G = set("?~>!x+#"); KEYS = {"by","N","src","ev","need","if","tol","why","was","smell"}
+G = set("?~>!x+#"); KEYS = {"by","N","src","ev","need","if","tol","why","was","smell","dep","scale"}
 OPS = [" <=> "," => "," -/> "," == "," :: "," @"," ~ "," ^ "," < "," > "," = "," : "," -> "," := "," ~> "," >> ","kill ","all ","some "]
 EXT = r"(?:py|jsonl|json|md|bin|z|il|sh)"
 def known():
@@ -12,13 +13,14 @@ def known():
         for line in (ROOT/p).read_text(encoding="utf-8").splitlines():
             if line.strip(): out.add(json.loads(line)[k])
     for f in (ROOT/'x'/'kg').glob('research*.md'): out |= set(re.findall(r'^## (X\d\d)', f.read_text(encoding='utf-8'), re.M))
+    out |= {d.name for d in (ROOT/'x'/'rev'/'gen').iterdir() if re.fullmatch(r'[RV]\d+', d.name)}   # 轮次名 R12, V4
     return out
 def norm(claim): return re.sub(r"\s+", " ", claim.strip())
 def lid(claim): return hashlib.sha1(norm(claim).encode()).hexdigest()[:6]
 def parse(line):
     g = line[0]; rest = line[1:]; bet = None
     if g in "?+" and rest[:1].isdigit(): bet = int(rest[0]); rest = rest[1:]
-    parts = [s.strip() for s in rest.split(" | ")]; kv = {}
+    parts = [s.strip() for s in re.split(r"\s*\|\s+(?=[a-zA-Z]+:)", rest)]; kv = {}
     for s in parts[1:]:
         k, _, v = s.partition(":"); kv[k.strip()] = v.strip()
     return dict(g=g, bet=bet, claim=norm(parts[0]), kv=kv, id=lid(parts[0]))
@@ -41,13 +43,14 @@ def check(f, kn, allids):
         if g == ">" and not ({"why","src"} & set(kv)): errs.append((i, "> needs why|src"))
         if g == "x" and "by" not in kv: errs.append((i, "x needs by"))
         if g != "+" and not any(op in " " + claim + " " or claim.startswith(op.strip() + " ") for op in OPS): errs.append((i, "no operator"))
-        if claim.count("(") != claim.count(")") or claim.count("[") != claim.count("]"): errs.append((i, "brackets"))
+        cb = re.sub(r"[(\[][^()\[\]]*,[^()\[\]]*[)\]]", "", claim)   # 区间 (a,b] [a,b) 不计
+        if cb.count("(") != cb.count(")") or cb.count("[") != cb.count("]"): errs.append((i, "brackets"))
         for src in re.findall(r"[\w./-]+\." + EXT + r"\b", kv.get("src", "")):
             if not (ROOT/src).exists(): errs.append((i, "missing " + src))
         for tok in re.findall(r"(?<![:\w])(?:[FGNRX]\d{2})(?![:\w])", claim):
             if tok not in kn: errs.append((i, "unknown " + tok))
-        for w in re.findall(r"[0-9a-f]{6}", kv.get("was", "")):
-            if w not in allids: errs.append((i, "was " + w))
+        for w in kv.get("was", "").split():
+            if not re.fullmatch(r"[0-9a-f]{6}", w) or w not in allids: errs.append((i, "was " + w))
     return n, errs
 def settle(rows):
     by = {}; done = {}
@@ -59,8 +62,16 @@ def settle(rows):
 def main(a):
     cmd = a[0] if a else "help"; k = int(a[a.index("-k") + 1]) if "-k" in a else 12
     fs = files([x for x in a[1:] if x.endswith(".il")]); rows = list(lines(sorted(D.glob("*.il")))); by, done = settle(rows)
+    if cmd == "add":
+        f = pathlib.Path(a[1]); line = a[2].strip(); tmp = D / ".add.tmp"; tmp.write_text(line + "\n", encoding="utf-8")
+        n, e = check(tmp, known(), set(by)); tmp.unlink()
+        if e: print(json.dumps({"rejected": [x[1] for x in e]}, ensure_ascii=False)); sys.exit(1)
+        r = parse(line) if line[0] != "#" else None
+        if r and r["id"] in by and by[r["id"]]["g"] == r["g"]: print(json.dumps({"dup": r["id"], "file": by[r["id"]]["file"]})); sys.exit(1)
+        with open(f, "a", encoding="utf-8") as fh: fh.write(line + "\n")
+        print(r["id"] if r else "#"); return
     if cmd == "check":
-        kn = known(); bad = 0
+        json.loads((D / "spec.json").read_text(encoding="utf-8")); kn = known(); bad = 0
         for f in fs:
             n, e = check(f, kn, set(by)); bad += len(e); print(json.dumps({"file": f.name, "lines": n, "errors": e}, ensure_ascii=False))
         sys.exit(1 if bad else 0)
@@ -92,9 +103,23 @@ def main(a):
             for t in set(re.findall(r"\b(?:[FGNRXM]\d{2,3}|rev:\w+|law:\w+|world:[\w.-]+|bus:\d+)\b", r["claim"] + " " + r["kv"].get("by", ""))): edges.append([key, "about", t])
             for w in re.findall(r"[0-9a-f]{6}", r["kv"].get("was", "")): edges.append([key, "settles", "il:" + w])
         print(json.dumps({"nodes": nodes, "edges": edges}, ensure_ascii=False))
+    elif cmd == "deps":
+        dp = {}
+        for r in rows:
+            for d in re.split(r"\s*;\s*", r["kv"].get("dep", "")):
+                if d: dp.setdefault(d, []).append(r["id"])
+        print(json.dumps(dp, ensure_ascii=False, indent=0))
+    elif cmd == "far":
+        for r in rows:
+            if "scale" in r["kv"] and r["id"] not in done: print(r["id"], r["g"] + ("" if r["bet"] is None else str(r["bet"])), r["kv"]["scale"], r["claim"][:80])
+    elif cmd == "holes":
+        hp = ROOT / "x" / "kg" / "holes.json"
+        if hp.exists():
+            h = json.loads(hp.read_text(encoding="utf-8")); o = [r for r in rows if r["g"] == "?" and r["id"] not in done and by[r["id"]] is r]
+            print("# holes suff=%d unread=%d G-noN=%d N-noG=%d nofork=%d open-nopred=%d routes-missing=%d open-bets=%d far=%d" % (h["sufficient"]["n"], len(h["sufficient"]["unread_reading"]), len(h["pairing"]["G_without_countermodel"]), len(h["pairing"]["N_without_condition"]), len(h["sufficient"]["not_in_fork"]), h["tree"]["open_without_pred"], len(h["routes"]["tree_missing"]), len(o), sum(1 for r in o if "scale" in r["kv"])))
     elif cmd == "boot":
         st = D / "state.il"
         if st.exists(): print(st.read_text(encoding="utf-8").rstrip())
-        print("# open bets"); main(["open", "-k", str(k)])
+        main(["holes"]); print("# open bets"); main(["open", "-k", str(k)])
     else: print(__doc__)
 if __name__ == "__main__": main(sys.argv[1:])

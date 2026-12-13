@@ -27,3 +27,6 @@ x M46 边际 ^ 三元余数表 => M-D > 0 | by:experiments/M47/silent.z | src:ex
 +7 tau*(1), cap* @2^16,2^18 | ev:174
 +5 [B] X07-X15, G16, G19 进 x/kg/coords.jsonl | ev:175
 +4 Codex V4 回执裁决 | src:codex-tasks/V4-mlb-kappa-exchange.md
+~ 树 = 202 节点 ; 文献路线缺 = 0 ; 充分条件两世界读数齐 = 1 of 15 | src:x/kg/holes.json
+> 假世界两类 : RND（密度对、算术无）, TRF（素数去结构化 eps 集）; 账本世界是第三类 | why:R14 审计
+> II17 : nu* in [.1616,.1663] , 有限影子 >= 2^30 | dep:arXiv:2407.14368 | scale:2^30 | why:x/rev/gen/R14/ii.py

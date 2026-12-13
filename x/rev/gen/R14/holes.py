@@ -7,7 +7,7 @@ forks = json.load(open(os.path.join(R, "x/ideas/forks.json"))); infork = {c for 
 G = [i for i in cards if i[0] == "G"]; Nn = [i for i in cards if i[0] == "N"]
 rel = lambda a, b: any(e["to"] == b for e in cards[a]["edges"]) or any(e["to"] == a for e in cards[b]["edges"])
 suff = [i for i in cards if any(e["relation"] == "足以" and e["to"] == "G00" for e in cards[i]["edges"])]
-unread = lambda c: c is None or c.get("real") in (None, "unread") or c.get("fake") in (None, "unread")
+unread = lambda c: c is None or (not c.get("same")) and (c.get("real") in (None, "unread") or c.get("fake") in (None, "unread"))
 notes = " ".join(open(os.path.join(R, "notes", f), encoding="utf-8").read() for f in os.listdir(os.path.join(R, "notes")) if f.endswith(".md") and f != "log.md")
 treetxt = " ".join(t["stmt"] + " " + str(t["src"]) for t in tree.values()); srctxt = open(os.path.join(R, "x/ideas/SOURCES.md"), encoding="utf-8").read()
 routes = {"Ford-Maynard prime-producing sieves": "2407.14368|prime.producing", "Li-Liu (1+a) axis": "2606.05224|1\\+1\\.9", "Siegel zeros <-> Goldbach": "Siegel", "Granville refinements (GRH equivalents)": "Granville",

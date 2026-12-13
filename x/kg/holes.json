@@ -16,8 +16,7 @@
 "G16",
 "G17",
 "G18",
-"G19",
-"G20"
+"G19"
 ],
 "not_in_fork": [
 "G02",
@@ -76,17 +75,17 @@
 "note": "x/ideas 的判据是双侧统计量，x/rev 的世界是单侧权；没有提升，G 卡在假世界上的读数全空"
 },
 "tree": {
-"nodes": 194,
+"nodes": 202,
 "st": {
-"o": 98,
+"o": 99,
 "c": 30,
-"k": 20,
+"k": 21,
 "x": 10,
 "e": 7,
-"n": 29
+"n": 35
 },
 "open_without_pred": 57,
-"open": 98
+"open": 99
 },
 "routes": {
 "coverage": {
@@ -96,47 +95,47 @@
 "notes": 0
 },
 "Li-Liu (1+a) axis": {
-"tree": 2,
+"tree": 3,
 "cards": 0,
 "notes": 1
 },
 "Siegel zeros <-> Goldbach": {
-"tree": 3,
+"tree": 5,
 "cards": 1,
 "notes": 22
 },
 "Granville refinements (GRH equivalents)": {
-"tree": 0,
+"tree": 2,
 "cards": 0,
 "notes": 33
 },
 "exceptional set": {
-"tree": 3,
+"tree": 4,
 "cards": 1,
 "notes": 90
 },
 "function field analogue": {
-"tree": 0,
+"tree": 1,
 "cards": 1,
 "notes": 34
 },
 "Linnik powers of two": {
-"tree": 1,
+"tree": 2,
 "cards": 2,
 "notes": 17
 },
 "density / Schnirelmann / Ramare": {
-"tree": 0,
+"tree": 1,
 "cards": 0,
 "notes": 12
 },
 "transference (Green-Tao, Shao)": {
-"tree": 0,
+"tree": 6,
 "cards": 1,
 "notes": 8
 },
 "random models (Cramer, Hawkins)": {
-"tree": 0,
+"tree": 4,
 "cards": 0,
 "notes": 8
 },
@@ -146,7 +145,7 @@
 "notes": 19
 },
 "zero density": {
-"tree": 0,
+"tree": 2,
 "cards": 0,
 "notes": 2
 },
@@ -156,7 +155,7 @@
 "notes": 56
 },
 "ternary (Helfgott)": {
-"tree": 0,
+"tree": 4,
 "cards": 0,
 "notes": 68
 },
@@ -181,12 +180,12 @@
 "notes": 231
 },
 "Li-Liu spectral": {
-"tree": 13,
+"tree": 14,
 "cards": 1,
 "notes": 38
 },
 "Kloosterman / dispersion": {
-"tree": 0,
+"tree": 2,
 "cards": 2,
 "notes": 16
 },
@@ -196,16 +195,7 @@
 "notes": 102
 }
 },
-"tree_missing": [
-"Granville refinements (GRH equivalents)",
-"function field analogue",
-"density / Schnirelmann / Ramare",
-"transference (Green-Tao, Shao)",
-"random models (Cramer, Hawkins)",
-"zero density",
-"ternary (Helfgott)",
-"Kloosterman / dispersion"
-],
+"tree_missing": [],
 "nowhere": []
 },
 "necessary_side": {

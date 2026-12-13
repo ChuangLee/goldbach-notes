@@ -1,0 +1,287 @@
+{
+"N": 4096,
+"M": 179,
+"rows": [
+{
+"nu": 0.1663,
+"c": 3.0,
+"rows_m": 1,
+"status": "skip"
+},
+{
+"nu": 0.2,
+"c": 3.0,
+"rows_m": 2,
+"cells": 413,
+"s_real": 12.783,
+"minS": -0.2123,
+"op_ratio": 1.668,
+"rounds": 0,
+"status": "converged"
+},
+{
+"nu": 0.2,
+"c": 2.0,
+"rows_m": 2,
+"cells": 413,
+"s_real": 12.783,
+"minS": -0.2123,
+"op_ratio": 1.668,
+"rounds": 0,
+"status": "converged"
+},
+{
+"nu": 0.2,
+"c": 1.5,
+"rows_m": 2,
+"cells": 413,
+"s_real": 12.783,
+"minS": -0.2123,
+"op_ratio": 1.593,
+"rounds": 120,
+"status": "round limit (lower bound on minS)"
+},
+{
+"nu": 0.2,
+"c": 1.2,
+"rows_m": 2,
+"cells": 413,
+"s_real": 12.783,
+"minS": -0.2123,
+"op_ratio": 1.577,
+"rounds": 120,
+"status": "round limit (lower bound on minS)"
+},
+{
+"nu": 0.2,
+"c": 1.0,
+"rows_m": 2,
+"cells": 413,
+"s_real": 12.783,
+"minS": -0.2123,
+"op_ratio": 1.535,
+"rounds": 120,
+"status": "round limit (lower bound on minS)"
+},
+{
+"nu": 0.25,
+"c": 3.0,
+"rows_m": 3,
+"cells": 503,
+"s_real": 12.783,
+"minS": -0.2123,
+"op_ratio": 1.669,
+"rounds": 0,
+"status": "converged"
+},
+{
+"nu": 0.25,
+"c": 2.0,
+"rows_m": 3,
+"cells": 503,
+"s_real": 12.783,
+"minS": -0.2123,
+"op_ratio": 1.669,
+"rounds": 0,
+"status": "converged"
+},
+{
+"nu": 0.25,
+"c": 1.5,
+"rows_m": 3,
+"cells": 503,
+"s_real": 12.783,
+"minS": -0.2123,
+"op_ratio": 1.599,
+"rounds": 120,
+"status": "round limit (lower bound on minS)"
+},
+{
+"nu": 0.25,
+"c": 1.2,
+"rows_m": 3,
+"cells": 503,
+"s_real": 12.783,
+"minS": -0.2123,
+"op_ratio": 1.601,
+"rounds": 120,
+"status": "round limit (lower bound on minS)"
+},
+{
+"nu": 0.25,
+"c": 1.0,
+"rows_m": 3,
+"cells": 503,
+"s_real": 12.783,
+"minS": -0.2123,
+"op_ratio": 1.594,
+"rounds": 120,
+"status": "round limit (lower bound on minS)"
+},
+{
+"nu": 0.33,
+"c": 3.0,
+"rows_m": 7,
+"cells": 758,
+"s_real": 12.798,
+"minS": -0.2123,
+"op_ratio": 1.667,
+"rounds": 0,
+"status": "converged"
+},
+{
+"nu": 0.33,
+"c": 2.0,
+"rows_m": 7,
+"cells": 758,
+"s_real": 12.798,
+"minS": -0.2123,
+"op_ratio": 1.667,
+"rounds": 0,
+"status": "converged"
+},
+{
+"nu": 0.33,
+"c": 1.5,
+"rows_m": 7,
+"cells": 758,
+"s_real": 12.798,
+"minS": -0.2123,
+"op_ratio": 1.595,
+"rounds": 120,
+"status": "round limit (lower bound on minS)"
+},
+{
+"nu": 0.33,
+"c": 1.2,
+"rows_m": 7,
+"cells": 758,
+"s_real": 12.798,
+"minS": -0.2123,
+"op_ratio": 1.557,
+"rounds": 120,
+"status": "round limit (lower bound on minS)"
+},
+{
+"nu": 0.33,
+"c": 1.0,
+"rows_m": 7,
+"cells": 758,
+"s_real": 12.798,
+"minS": -0.2123,
+"op_ratio": 1.571,
+"rounds": 120,
+"status": "round limit (lower bound on minS)"
+},
+{
+"nu": 0.4,
+"c": 3.0,
+"rows_m": 13,
+"cells": 950,
+"s_real": 12.813,
+"minS": -0.2123,
+"op_ratio": 1.667,
+"rounds": 0,
+"status": "converged"
+},
+{
+"nu": 0.4,
+"c": 2.0,
+"rows_m": 13,
+"cells": 950,
+"s_real": 12.813,
+"minS": -0.2123,
+"op_ratio": 1.667,
+"rounds": 0,
+"status": "converged"
+},
+{
+"nu": 0.4,
+"c": 1.5,
+"rows_m": 13,
+"cells": 950,
+"s_real": 12.813,
+"minS": -0.2123,
+"op_ratio": 1.606,
+"rounds": 120,
+"status": "round limit (lower bound on minS)"
+},
+{
+"nu": 0.4,
+"c": 1.2,
+"rows_m": 13,
+"cells": 950,
+"s_real": 12.813,
+"minS": -0.2123,
+"op_ratio": 1.577,
+"rounds": 120,
+"status": "round limit (lower bound on minS)"
+},
+{
+"nu": 0.4,
+"c": 1.0,
+"rows_m": 13,
+"cells": 950,
+"s_real": 12.813,
+"minS": -0.2123,
+"op_ratio": 1.619,
+"rounds": 120,
+"status": "round limit (lower bound on minS)"
+},
+{
+"nu": 0.5,
+"c": 3.0,
+"rows_m": 31,
+"cells": 1234,
+"s_real": 12.831,
+"minS": -0.2123,
+"op_ratio": 1.665,
+"rounds": 0,
+"status": "converged"
+},
+{
+"nu": 0.5,
+"c": 2.0,
+"rows_m": 31,
+"cells": 1234,
+"s_real": 12.831,
+"minS": -0.2123,
+"op_ratio": 1.665,
+"rounds": 0,
+"status": "converged"
+},
+{
+"nu": 0.5,
+"c": 1.5,
+"rows_m": 31,
+"cells": 1234,
+"s_real": 12.831,
+"minS": -0.2123,
+"op_ratio": 1.583,
+"rounds": 120,
+"status": "round limit (lower bound on minS)"
+},
+{
+"nu": 0.5,
+"c": 1.2,
+"rows_m": 31,
+"cells": 1234,
+"s_real": 12.831,
+"minS": -0.2123,
+"op_ratio": 1.589,
+"rounds": 120,
+"status": "round limit (lower bound on minS)"
+},
+{
+"nu": 0.5,
+"c": 1.0,
+"rows_m": 31,
+"cells": 1234,
+"s_real": 12.831,
+"minS": -0.2123,
+"op_ratio": 1.593,
+"rounds": 120,
+"status": "round limit (lower bound on minS)"
+}
+]
+}

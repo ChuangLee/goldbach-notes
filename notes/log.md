@@ -1842,3 +1842,6 @@ bus 180 · `x/il/{spec.json,il.py,state.il,bets.il,test_il.py}` · `python3 x/il
 
 ## 2026-12-13 · [A] R14 · 图谱完整性审计与文献扫描
 bus 181 · `x/kg/holes.json` · `x/il/audit-R14.il` · `x/rev/gen/R14/{holes.py,nodes.jsonl}` · 树 194 节点
+
+## 2026-12-13 · [A] R14b · 路线补齐、II 行读数、il v2
+bus 182 · `x/il/intuit-R14.il` · `x/rev/gen/R14/{nodes.jsonl,ii.py,ii_12.json}` · `x/il/{il.py,spec.json}` · 树 202 节点
