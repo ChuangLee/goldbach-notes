@@ -27,3 +27,5 @@
 {"id":"M45","offers":["joint-action"],"needs":["temporary-switch"],"guard":"同一份材料，先确认串行端点相同。"}
 {"id":"X14","offers":["signed-ledger"],"needs":["marked-factor","joint-action"],"guard":"未筛白蓝票固定，筛后不能另换母体。"}
 {"id":"X15","offers":["joint-action"],"needs":["forced-mass"],"guard":"给单标记项取上界，须反转价格方向。"}
+{"id":"G20","offers":["signed-ledger","price-coordinate"],"needs":["divisor-index","marked-factor"],"guard":"价格只对整除行的线性读头成立。容差按行 √A_d 计，换成块均值要重算。"}
+{"id":"N12","offers":["divisor-index"],"needs":["price-coordinate"],"guard":"点世界绑定 N=2^14。权上限 2，降到 1.29 以下不可行。"}

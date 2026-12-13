@@ -237,3 +237,8 @@
 ### P6　平行复核与改向
 
 [项目 R10 复核入口](https://github.com/ChuangLee/goldbach-notes/tree/60044ab4b665aaf1582115a34b7496fee9f65b19/x/rev/gen/R10) 和[原始交接](https://github.com/ChuangLee/goldbach-notes/blob/60044ab4b665aaf1582115a34b7496fee9f65b19/notes/log.md) 给出分素数预算、标量极值与传播核的反查。采用其中关于 G15 的主要判断。对于固定起始分布，存在某个步数让旧判据通过，当且仅当它可到达单位行。增加步数无法提供独立的算术来源。固定一步通过则仅为充分。
+
+<a id="p7"></a>
+### P7　[A] 的价格与坐标（R11–R13）
+
+[R11 两世界读数](https://github.com/ChuangLee/goldbach-notes/blob/main/x/rev/gen/R11/x01.json) · [R12 价格曲线与临界容差](https://github.com/ChuangLee/goldbach-notes/blob/main/x/rev/gen/R12/tier_14.json) · [R12 最小顶](https://github.com/ChuangLee/goldbach-notes/blob/main/x/rev/gen/R12/cap_14.json) · [R12 新靶世界](https://github.com/ChuangLee/goldbach-notes/blob/main/x/rev/gen/R12/world_R_14.json) · [R13 叶坐标](https://github.com/ChuangLee/goldbach-notes/blob/main/x/rev/gen/R13/sig.json) · [R13 扭行](https://github.com/ChuangLee/goldbach-notes/blob/main/x/rev/gen/R13/twist_14.json) · [机器坐标](https://github.com/ChuangLee/goldbach-notes/blob/main/x/kg/coords.jsonl)。用于 G20、N12。

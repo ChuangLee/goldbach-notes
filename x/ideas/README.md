@@ -129,3 +129,7 @@ G00　每个偶数 N ≥ 4 都有素数对
 | 启发 | 暂时只有对应关系或研究建议 |
 
 初始依据是 [FormalDerivative 固定快照](https://github.com/oovm/FormalDerivative/tree/913014e739f570eca2645a325dab061650cf7c33) 与 [OpenAI 数学仓库固定快照](https://github.com/openai/math/tree/0a7d702ba75db81ba09de7600adeefcd637588c1)。有关发布数量、证明范围与本文使用的具体段落，见[来源 O1](SOURCES.md#o1)。原始材料的快照固定在来源表里。
+
+## [A] 补充　判据的价格坐标
+
+[G20 单标记判据的三条出口](cards/G20.md) · [N12 整张整除表都对的假世界](cards/N12.md) · [来源 P7](SOURCES.md#p7)。每个充分条件在机器坐标里记四项：真实世界读数、假世界读数、所需数据的档位和精度、归属（根 / 账本 / 新）。

@@ -21,6 +21,7 @@
   ["X04",["rough-N","shared-reference","nested-margins","locked-budget"]], ["X01",["X04"]],
   ["X02",["rough-N","fixed-reference","positive-b","moment-budget"]],
   ["X01",["rough-N","signed-pair-positive"]], ["X01",["X02"]],
+  ["G20",["rough-N","rows-below-tau*"]], ["G20",["rough-N","cap-below-cap*"]], ["G20",["rough-N","I-half-sqrt","T-half-sqrt"]],
   ["X14",["fixed-6/25","rough-positive","mean-under-3/4","survival-4/3"]],
   ["X15",["fixed-6/25","rough-positive","mean-under-3/4","log-budget"]],
   ["X14",["X15"]], ["gb",["X14"]],
@@ -30,7 +31,7 @@
   ["gb",["X11"]], ["gb",["X01"]],
   ["G00",["rev:R0","matching-finite-range"]]
  ],
- "instance_routes":["G02","G03","G04","G06","G10","G11","G12","G13","G14","G15","G16","G17","G18","G19"],
+ "instance_routes":["G02","G03","G04","G06","G10","G11","G12","G13","G14","G15","G16","G17","G18","G19","G20"],
  "notes":{
   "fixed-6/25":"固定充分大偶数与 β=6/25，奇素数的补数大于 1。票按重数，不在筛选途中换票。",
   "rough-positive":"同一窗口有粗糙余项，来源为一维下筛。",

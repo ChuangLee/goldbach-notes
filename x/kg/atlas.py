@@ -235,6 +235,13 @@ def populate(db, fingerprint):
                 if tag_id not in ids:
                     node(tag_id,'interface',tag,tag,'x/kg/ports.jsonl')
                 link(row['id'],rel,tag_id)
+    for row in records('x/kg/coords.jsonl'):
+        key = 'coord:'+row['id']
+        node(key,'coord',row.get('cls','')+' '+row['id'],row,'x/kg/coords.jsonl')
+        if row['id'] in ids:
+            link(key,'locates',row['id'])
+        link(key,'evidence',*(e for e in row.get('ev',[]) if e in ids))
+        link(key,'exit',*(e for e in row.get('exits',[]) if e in ids))
     for key, kind, body in db.execute("select id,kind,body from node"):
         if kind in ('memo','note','experiment','source','bus','kg','law','proof'):
             for label in set(re.findall(r'(?<!\w)(?:[FGN]\d{2}|M\d{2,3})(?!\w)',body)):
