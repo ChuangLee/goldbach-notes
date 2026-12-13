@@ -1897,3 +1897,4 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 - [A] R18c bus:202 · x/rev/gen/R18/dhl.jsonl · 节点 DHL/DHLs/CV1（反射行的 Gram 读数；CVsize 归一阶矩）
 - [A] R18d bus:203 · x/rev/gen/R18/dhl_scan.jsonl（60 个偶数的反射行误差；2^24 扫描交 [B]）
 - [A] R18e bus:204 · x/rev/gen/R18/mvr.jsonl · 节点 MVr（反射 Murty–Vatwani 方向）
+- [A] R18g bus:205 · x/il/talk-R18.il（全局回看：有限证书线搁置；存活 DHL、MVr）
