@@ -9,3 +9,6 @@
 ?6 X16 E2/s^2 -> limit >= 1.9 | smell:D_q/model rises with N and tightens at primorials , the local factor does not cancel in the second moment | via:474c1b 18bc59
 ?7 X16 linear sieve on single D_q => loss >= 2 , gate allows 1.13 per D_q | if:level 1/2 , sifting parameter 1.5(1-t) < 2 | smell:parity sits inside each Chen count | via:a9d56d a01130
 ?6 X16 direct second moment sum_q q D_q^2 == count of prime pairs (p,p1) with q | p-p1 twisted by two rough conditions => no parity loss on the q side | need:dispersion over q in (N^(1/3),N^(1/2)] with both N-qp , N-qp1 rough | via:cf26f4 a9d56d
+~ X16 E2/s^2 @swap(PP->E2E2) = 9.84 , 9.23 , 9.09 ; @swap(PP->P.E2) = 4.97 , 4.78 , 4.76 ; @real = 1.88 , 1.93 , 1.94 ; gate 2.47 @N=2^20,2^22,9699690 | src:x/rev/gen/R18/swap.jsonl | by:python3 x/rev/gen/R18/swap.py 2**22 | via:1945ef
+~ X16 D_q @swap(PP->E2E2) / D_q @real : mean 2.16..2.25 , min 1.96 at primorial | src:x/rev/gen/R18/swap.jsonl | via:1945ef 1a668c
++9 X16 bilinear form sum_q q D_q^2 with q as the outer variable : read its value on swap worlds by the same code ; the first estimator that separates 1.94 from 4.76 without knowing D_q is the new row | need:estimator built from pairs (p,p1) with p == p1 mod q and sums over q only | via:569a10 cf26f4

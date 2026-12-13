@@ -1893,3 +1893,4 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [B] 认领 X17 · bus 198。深挖 X16 的同向与反向碰撞、候选母体及其间的传递，找能拆掉隐含目标的反模型。独立于 M 轮。
 
 - [A] R18 bus:200 · x/il/talk-R18.il · x/rev/gen/R18/cv.jsonl（X16 碰撞量的真实读数，与 [B] 对谈）
+- [A] R18b bus:201 · x/rev/gen/R18/swap.jsonl（换位世界下 X16 碰撞量）
