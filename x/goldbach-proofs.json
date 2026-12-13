@@ -1,8 +1,8 @@
 {
   "repo": "CGandGameEngineLearner/goldbach-proofs",
   "branch": "main",
-  "last_checked_sha": "1a16db21a32b7aa1a34e69c0d162ce2e9a83e60e",
-  "commit_utc": "2026-12-13T04:15:22Z",
+  "last_checked_sha": "37357826428112bc688e649672fd99a3bcadc00e",
+  "commit_utc": "2026-12-13T04:38:09Z",
   "initial_snapshot": "5e4ba051a2c84b5170d8bc807e45a832722a23be",
   "priority_paths": [
     "research/ROADMAP.md",
@@ -8829,22 +8829,92 @@
         5,
         14
       ]
+    },
+    {
+      "id": "Conjectures.Erdos.SmoothTriplesProjectionToDefect",
+      "path": "lean/Conjectures/Erdos/SmoothTriplesProjectionToDefect.lean",
+      "commit": "37357826428112bc688e649672fd99a3bcadc00e",
+      "blob": "721faefc0bd2c8866704c3107d2942fd91cdfc3f",
+      "lines": [
+        644,
+        675
+      ]
+    },
+    {
+      "id": "Conjectures.Vizing.FourfoldBoundFromDisjointBlockBudgets",
+      "path": "lean/Conjectures/Vizing/FourfoldBoundFromDisjointBlockBudgets.lean",
+      "commit": "37357826428112bc688e649672fd99a3bcadc00e",
+      "blob": "ddc59f08eaaf30b3584dae048e74344f81f08138",
+      "lines": [
+        3,
+        29
+      ]
+    },
+    {
+      "id": "Conjectures.Vizing.HardBlocksAndSingleHeadRelays",
+      "path": "lean/Conjectures/Vizing/HardBlocksAndSingleHeadRelays.lean",
+      "commit": "37357826428112bc688e649672fd99a3bcadc00e",
+      "blob": "8f13e970d1e014232c95856d0f79c70901406b44",
+      "lines": [
+        3,
+        32
+      ]
+    },
+    {
+      "id": "Conjectures.Vizing.PrivateDomainsAndPetersenRemainders",
+      "path": "lean/Conjectures/Vizing/PrivateDomainsAndPetersenRemainders.lean",
+      "commit": "37357826428112bc688e649672fd99a3bcadc00e",
+      "blob": "e097c261b4bd9b00da39111bcc54b57575645767",
+      "lines": [
+        3,
+        32
+      ]
+    },
+    {
+      "id": "Conjectures.Vizing.RookObstructionToMandatoryTargetHits",
+      "path": "lean/Conjectures/Vizing/RookObstructionToMandatoryTargetHits.lean",
+      "commit": "37357826428112bc688e649672fd99a3bcadc00e",
+      "blob": "b025e613586e8f07e74efab25dd1002a9f07c1b5",
+      "lines": [
+        61,
+        84
+      ]
+    },
+    {
+      "id": "Conjectures.Vizing.RookResidualFiftyThreeAllPartners",
+      "path": "lean/Conjectures/Vizing/RookResidualFiftyThreeAllPartners.lean",
+      "commit": "37357826428112bc688e649672fd99a3bcadc00e",
+      "blob": "0f86723fc1662369a3bb76255585719fe6d1fb65",
+      "lines": [
+        550,
+        564
+      ]
+    },
+    {
+      "id": "Conjectures.Vizing.ThreeBlockProjectionWithProtectedPoints",
+      "path": "lean/Conjectures/Vizing/ThreeBlockProjectionWithProtectedPoints.lean",
+      "commit": "37357826428112bc688e649672fd99a3bcadc00e",
+      "blob": "1332bc16db30fb36338729b421465857551adc12",
+      "lines": [
+        3,
+        25
+      ]
     }
   ],
   "last_scan": {
-    "notes": "experiments/M42/UPSTREAM.md",
+    "notes": "experiments/M43/UPSTREAM.md",
     "segments": [
       {
-        "base": "0b313181f0b5bd9bdc7eb83b3a424a00b9282d97",
-        "head": "1a16db21a32b7aa1a34e69c0d162ce2e9a83e60e",
-        "commits": 13,
-        "files": 61
+        "base": "1a16db21a32b7aa1a34e69c0d162ce2e9a83e60e",
+        "head": "37357826428112bc688e649672fd99a3bcadc00e",
+        "commits": 10,
+        "files": 7
       }
     ],
     "related_branches": [
       {
-        "branch": "goldbach/L-goldbach-log-correlation-iff/348a7270",
-        "commit": "34a70c41483298436f3b094ca1bb40ed4657c4aa"
+        "branch": "goldbach/L-goldbach-coverage-0004-0010/14f370c9",
+        "commit": "fb89a8000686a1600c3004d9a43cb557e3a62954"
       }
     ]
   }
