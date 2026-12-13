@@ -12,3 +12,6 @@
 ~ X16 E2/s^2 @swap(PP->E2E2) = 9.84 , 9.23 , 9.09 ; @swap(PP->P.E2) = 4.97 , 4.78 , 4.76 ; @real = 1.88 , 1.93 , 1.94 ; gate 2.47 @N=2^20,2^22,9699690 | src:x/rev/gen/R18/swap.jsonl | by:python3 x/rev/gen/R18/swap.py 2**22 | via:1945ef
 ~ X16 D_q @swap(PP->E2E2) / D_q @real : mean 2.16..2.25 , min 1.96 at primorial | src:x/rev/gen/R18/swap.jsonl | via:1945ef 1a668c
 +9 X16 bilinear form sum_q q D_q^2 with q as the outer variable : read its value on swap worlds by the same code ; the first estimator that separates 1.94 from 4.76 without knowing D_q is the new row | need:estimator built from pairs (p,p1) with p == p1 mod q and sums over q only | via:569a10 cf26f4
+> X16 linear-sieve bound on D_q == parity world reading : 2.2 x real in D_q , 4.7 x in E2 , above the gate | why:swap doubles every Chen count , F(s) loses the same 2 | via:1a668c 1945ef
+> X16 natural no-rep worlds => E2/s^2 >= 4.76 ; gate = 2.47 ; real = 1.94 ; band [2.47,4.76] is empty of worlds | why:Cauchy gate holds for every labelling , arithmetic worlds overshoot it | src:x/rev/gen/R18/swap.jsonl | via:a01130
+?7 X16 tools = sieve on each q => E2 bound 4.7 s^2 is free and 2.47 s^2 is root | smell:the band holds no arithmetic world , only the proof gap | via:569a10

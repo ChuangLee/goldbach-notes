@@ -44,7 +44,7 @@ def check(f, kn, allids, candidate=None):
         if g == "~" and "src" not in kv: errs.append((i, "~ needs src"))
         if g == ">" and not ({"why","src","dep"} & set(kv)): errs.append((i, "> needs why|src|dep"))
         if g == "x" and "by" not in kv: errs.append((i, "x needs by"))
-        if g != "+" and not any(op in " " + claim + " " or claim.startswith(op.strip() + " ") for op in OPS): errs.append((i, "no operator"))
+        if g != "+" and not any(op in " " + claim + " " or claim.startswith(op.strip() + " ") for op in OPS): errs.append((i, "no operator, use one of" + "".join(OPS)))
         cb = re.sub(r"[(\[][^()\[\]]*,[^()\[\]]*[)\]]", "", claim)   # 区间 (a,b] [a,b) 不计
         if cb.count("(") != cb.count(")") or cb.count("[") != cb.count("]"): errs.append((i, "brackets"))
         for src in re.findall(r"[\w./-]+\." + EXT + r"\b", kv.get("src", "")):
