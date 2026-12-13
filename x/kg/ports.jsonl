@@ -19,3 +19,11 @@
 {"id":"C5","offers":[],"needs":["minimal-repair","divisor-index"],"guard":"能否把单目标的改动延伸到共享伙伴。"}
 {"id":"M38","offers":["exit-intervention"],"needs":["minimal-repair"],"guard":"当前归宿相同仍可由一次后续操作分开。"}
 {"id":"M43","offers":["exit-intervention"],"needs":["minimal-repair"],"guard":"必须只差一个要求，同时记录外部读数。匹配旧表两列不等于已经给出两列间的操作。"}
+{"id":"M44","offers":["temporary-switch"],"needs":["minimal-repair"],"guard":"端点见证保持，区别来自中间要求。"}
+{"id":"X08","offers":["forced-mass","minimal-repair"],"needs":["signed-ledger"],"guard":"三列、整数盒约束，先检验未封锁可行。"}
+{"id":"X09","offers":["minimal-repair"],"needs":["temporary-switch"],"guard":"四列稀疏对照，一步一个简单圈。"}
+{"id":"X10","offers":["signed-ledger"],"needs":["forced-mass"],"guard":"按固定 r 切带，分组不能重计。"}
+{"id":"X13","offers":["tag-histogram"],"needs":["divisor-index"],"guard":"只保护有限模数，完整素数分布未保护。"}
+{"id":"M45","offers":["joint-action"],"needs":["temporary-switch"],"guard":"同一份材料，先确认串行端点相同。"}
+{"id":"X14","offers":["signed-ledger"],"needs":["marked-factor","joint-action"],"guard":"未筛白蓝票固定，筛后不能另换母体。"}
+{"id":"X15","offers":["joint-action"],"needs":["forced-mass"],"guard":"给单标记项取上界，须反转价格方向。"}

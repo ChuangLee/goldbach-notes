@@ -16,7 +16,7 @@ PATTERNS = (
     'x/kg/*.py', 'x/kg/*.json*', 'x/kg/*.md', 'x/bus.jsonl', 'x/goldbach-proofs.json',
     'x/ideas/index.jsonl', 'x/ideas/forks.json', 'x/ideas/SOURCES.md', 'x/ideas/notes/*.md',
     'x/rev/tree.jsonl', 'x/rev/laws.jsonl', 'x/rev/cuts.jsonl', 'x/rev/final.json',
-    'x/rev/gen/R6/table.json','x/rev/kill.json', 'x/rev/meta.json', 'x/rev/worlds.json', 'x/rev/pred/worlds/cheap_*.json',
+    'x/rev/gen/R11/x01*.json','x/rev/gen/R6/table.json','x/rev/kill.json', 'x/rev/meta.json', 'x/rev/worlds.json', 'x/rev/pred/worlds/cheap_*.json',
     'notes/*.md', 'proofs/*.md', 'experiments/M*/RESULTS.md',
 )
 
@@ -187,6 +187,22 @@ def populate(db, fingerprint):
     for code in ('X01','X02','X04'):
         node(code,'hypothesis',code,model['notes'][code],'x/kg/research.md')
         link(code,'detail','kg:research')
+    shift = 'x/kg/research-shift.md'
+    sheet = read(shift)
+    refs = {'X07':['X06','M43'], 'X08':['X07','M42'], 'X09':['X07','M43','M44'],
+            'X10':['X01','X04','X08'], 'X11':['M44','G16'], 'X12':['X11','F01','G02'],
+            'X13':['X12','M39','N10']}
+    refs.update({'X14':['bus:168','M45','F01','X01','rev:MLB','X08'],
+                 'X15':['X14','X08','M45','R11:split']})
+    node('R11:split','archive','Real and adversarial roughness split',
+         obj('x/rev/gen/R11/x01all.json'),'x/rev/gen/R11/x01all.json')
+    link('R11:split','from','bus:168')
+    for code,parents in refs.items():
+        chunk = sheet.split('## '+code,1)[1].split('## ',1)[0].strip()
+        node(code,'hypothesis' if code in model['notes'] else 'construction',
+             chunk.splitlines()[0],chunk,shift)
+        link(code,'detail','kg:research-shift')
+        link(code,'uses',*parents)
     for i, (head, tail) in enumerate(program(model, rev)):
         name = 'rule:'+str(i)
         loc = 'x/rev/tree.jsonl' if head.startswith('rev:') else 'x/kg/model.json'

@@ -74,11 +74,15 @@ class Context:
         if n is not None:
             if n < 4 or n % 2:
                 raise ValueError('N 必须是至少 4 的偶数')
+            if n<6:
+                self.forbidden.update(['true-shifts','rough-N','large-coprime','large-window','fixed-6/25'])
             if n >= 10 and n % 3 == 1:
                 self.env.add('mod3')
             else:
                 self.forbidden.add('mod3')
         self.n = n
+        if self.env & self.forbidden:
+            raise ValueError('前提与指定 N 冲突 '+str(sorted(self.env & self.forbidden)))
         self.labels = closure(self.rules, atoms)
         for x in heads:
             self.labels.setdefault(x, [])

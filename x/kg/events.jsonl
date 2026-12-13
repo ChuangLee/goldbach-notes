@@ -3,3 +3,6 @@
 {"id":"pair","event":"open","evidence":"kg:research","reason":"由 M42 最小补集得到有序二因子窗口。跨过平方根的估计仍缺。"}
 {"id":"slice","event":"finish","evidence":"X04","reason":"抽象三列与两列嵌套，独立时宽表可改一条斜线，共享后由两列锁定。剩余问题接到 pair。"}
 {"id":"unequal","event":"finish","evidence":"X06","reason":"基本圈与列系数判定，response 输出有理系数或非零改写。"}
+{"id":"edge-only","event":"park","evidence":"X13","reason":"两张完整整数平移表保持所有二十项计数，中心相差 2K。"}
+{"id":"price","event":"park","evidence":"bus:168","reason":"R11 指定两世界的差额里，T 只解释约 4%，保留判别器转向 D 的上界。"}
+{"id":"pair","event":"open","evidence":"bus:168","reason":"据 R11 改向单标记与共同筛选，保留 1/4 和 6/25 的不同量词。"}

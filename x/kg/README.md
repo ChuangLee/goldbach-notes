@@ -12,7 +12,20 @@ python3 x/kg audit
 python3 x/kg/test_atlas.py
 ```
 
-**第一问。** [X05](research.md) 已经能判断等差三列的改写是否影响指定目标。X06 已用基本圈处理任意列距。边际只有近似值时，能否把列系数和两端势的总误差压到足够小？把一份新操作送入 `start pair` 的两个世界。在开始新一轮之前，也可用 `start fault` 读入三份只差失败位置的旧模型。
+**第一问。** 收到 [A] 的 [R11](../rev/gen/R11/x01all.json) 后，主攻问题移到 [X14–X15](research-shift.md)。在同一批补数上，同时读最早被哪一段小素数删掉、带着多少枚中等素因子。要找到一个能限制两者联合变化的操作。X06 的逐目标响应经 X08 扩到容量约束，用补表把下界转成上界。原双标记修正保留在 X10。
+
+```sh
+python3 x/kg start pair
+python3 x/kg drift
+python3 x/kg why X14
+python3 x/kg erase x/kg/split.json --upper
+python3 x/kg ladder 9 --gates 2 4 6 --brief
+python3 x/kg signal
+python3 x/kg shadow --n 14400 --period 30 --pairs 3 --background 4
+python3 -m unittest discover -s x/kg -p 'test_*.py'
+```
+
+[探索记录与复用来源](research-shift.md)中，X07–X09 是三列绕数、整表擦除及四列临时格子，X10–X13 记录两条充分条件和一组反模型，X14–X15 区分历史读数与新门槛。`drift` 默认只读 R11。加 `--path` 时传入各阶段的 [名称,白票数,蓝票数] 数组。`erase` 的输入给三套边际和完整格子容量，不给原始权表。`--upper` 对补表运行。`start gates` 和 `start recipients` 分别给出正向工具和反例分支的下一问。
 
 ## 研究调度
 

@@ -6,6 +6,9 @@ import sys
 
 from atlas import connect, dataset, obj, records, retrieve, stats
 from logic import Context, EGraph
+from boundary import archived, compare
+from shift import blind, ladder, upper
+from signals import compile_test, extract, shadow
 from research import response, transfer, audit, band, bridges, panel, plan, portfolio, record
 
 
@@ -27,6 +30,22 @@ def arguments():
             sub.add_argument('--history',action='store_true')
         if command=='start':
             sub.add_argument('task',nargs='?')
+    sub = cmds.add_parser('drift')
+    sub.add_argument('--path',help='JSON array of [gate, mass, mark_mass] on nested sets')
+    sub = cmds.add_parser('shadow')
+    for name in ('n','period','pairs','background'):
+        sub.add_argument('--'+name,type=int,required=True)
+    sub.add_argument('--offsets',type=int,nargs=4,default=[6,12,18,24])
+    sub = cmds.add_parser('signal')
+    sub.add_argument('--hist', help='JSON object mapping H to nonnegative counts')
+    sub = cmds.add_parser('erase')
+    sub.add_argument('file',type=argparse.FileType('r',encoding='utf-8'))
+    sub.add_argument('--target',type=int)
+    sub.add_argument('--upper',action='store_true')
+    sub = cmds.add_parser('ladder')
+    sub.add_argument('k',type=int)
+    sub.add_argument('--gates',nargs='*',type=int,default=[])
+    sub.add_argument('--brief',action='store_true')
     sub = cmds.add_parser('transfer')
     sub.add_argument('leaves',nargs='*',default=['OL4','WZ3','MLB'])
     sub = cmds.add_parser('response')
@@ -61,6 +80,25 @@ def arguments():
 
 
 def run(a):
+    if a.cmd=='drift':
+        return compare(json.loads(a.path)) if a.path else archived()
+    if a.cmd=='shadow':
+        return shadow(a.n,a.period,a.pairs,a.background,a.offsets)
+    if a.cmd=='signal':
+        if a.hist is None:
+            return compile_test()
+        hist = json.loads(a.hist)
+        if not isinstance(hist,dict) or any(not k.isdecimal() or str(int(k))!=k for k in hist):
+            raise ValueError('直方图必须用非负整数的十进制表示作键')
+        return extract({int(k):v for k,v in hist.items()})
+    if a.cmd=='ladder':
+        return ladder(a.k,a.gates,a.brief)
+    if a.cmd=='erase':
+        with a.file as f:
+            data = json.load(f)
+        if a.target is not None:
+            data['target'] = a.target
+        return upper(data) if a.upper else blind(data)
     if a.cmd=='transfer':
         return transfer(a.leaves)
     if a.cmd=='response':
@@ -129,5 +167,5 @@ def run(a):
 if __name__=='__main__':
     try:
         print(json.dumps(run(arguments()),ensure_ascii=False,indent=2))
-    except (ValueError,KeyError,sqlite3.Error) as error:
+    except (ValueError,KeyError,TypeError,sqlite3.Error) as error:
         sys.exit(str(error))
