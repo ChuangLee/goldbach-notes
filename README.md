@@ -73,3 +73,7 @@
 ## 数据说明
 
 原始运行日志与实验的大型数据产物不在仓库内，后者可由 `experiments/` 下的脚本重算。外部文献的来源清单见 `refs/README.md`。
+
+## 启发式探索主线
+
+从 [x/ideas](x/ideas/README.md) 进入正向工具、反向充分条件和假设存在反例的三组树。沿 [下一轮入口](x/ideas/NEXT.md) 接续，或从 [JSONL 索引](x/ideas/index.jsonl) 读取相邻卡片。保留 [FormalDerivative 复盘](x/ideas/archive/FormalDerivative-review.md)、[文献对应](x/ideas/SOURCES.md) 和从 [R9](x/rev/gen/R9/greedy.py)、[M38](experiments/M38/RESULTS.md) 接出的[闭路读数](x/ideas/notes/loops.md)。
