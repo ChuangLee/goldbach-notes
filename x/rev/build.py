@@ -105,6 +105,9 @@ for n in EX: n.update({k: v for k, v in OV7.get(n["id"], {}).items()})
 OV8 = json.load(open(D + "/gen/R8/over.json")) if rnd >= 8 and os.path.exists(D + "/gen/R8/over.json") else {}     # r8: final inventory: hand-off leaves (OL4, MLB), T1 centre, graded parity leaf, V4 status
 for n in EX: n.update({k: v for k, v in OV8.get(n["id"], {}).items()})
 T = [(t[0], t[1], t[2], OV5.get(t[0], {}).get("stmt", t[3]), t[4], OV5.get(t[0], {}).get("src", t[5])) + tuple(t[6:]) for t in T]
+if rnd >= 12:
+    with open(D + "/gen/X16/nodes.jsonl", encoding="utf-8") as fh:
+        EX.extend(json.loads(line) for line in fh if line.strip())
 XW = {n["id"]: (n["pred"], n["worlds"]) for n in EX if n.get("pred") and "/" in n["pred"]}     # r3: nodes carrying their own predicate file and world row (V1, R3)
 T += [(n["id"], n["kind"], n["parents"], n["stmt"], None if n["id"] in XW else n.get("pred"), n["src"], n["st"], n["g"], n.get("c", 6)) for n in EX]
 RK = dict(T2M="A", M34="A", SINC="A", RC3="A")                       # anchors re-kinded: bridge proved upstream (T2M, M34, SINC) / case split (RC3, edge grade i)
@@ -119,6 +122,18 @@ ids = [t[0] for t in T]; assert len(set(ids)) == len(ids)
 NW = len(WN)
 N = {t[0]: dict(id=t[0], kind=t[1], parents=t[2], stmt=t[3], pred=("x/rev/pred/lib.py:" + t[4]) if t[4] else None, src=t[5], st=t[6],
                 worlds=[None] * NW, g=t[7]) for t in T}
+# A thematic link is useful for retrieval, but is not an implication.
+# Keep source records intact and apply edge-specific corrections on export.
+if rnd >= 9:
+    with open(D + "/related.json", encoding="utf-8") as fh:
+        related = json.load(fh)
+    for i, reasons in related.items():
+        if i in N:
+            parents = N[i]["parents"]
+            if any(p not in parents for p in reasons):
+                raise ValueError("stale related edge " + i)
+            N[i]["related"] = reasons
+            N[i]["parents"] = [p for p in parents if p not in reasons]
 for i in WHY:
     if i in N and not N[i]["pred"]: N[i]["np"] = WHY[i]
 cost = {t[0]: t[8] for t in T}; pn = {t[0]: t[4] for t in T}
@@ -175,24 +190,24 @@ def cuts(i, seen=()):
     else: out = [c for sub in cs for c in sub]
     out = set(out); return [c for c in out if not any(d < c for d in out)]
 C0 = cuts("R0"); C = []; ckill = []
-for c in C0:
+for c in sorted(C0, key=lambda cut: (len(cut), sorted(cut))):
     kw = [WN[k] for k in range(1, NW) if ev("R0", k, c)]
     if kw: ckill.append([sorted(c), kw])
     else: C.append(c)
 alive = set(x for c in C for x in c)
 for c, kw in ckill:
-    for x in c:
+    for x in sorted(c):
         if x not in alive and N[x]["st"] == "o" and len(c) == 1: N[x]["st"] = "x"; kills.append([x, kw[0], res[pn[x]][kw[0]]])
 PL = {i: price(i) for i, n in N.items() if n["kind"] == "L" and n["st"] == "o"} if PR else {}
 def ckey(c):
     if not PR: return (sum(cost[x] for x in c),)
-    ps = [PL[x]["pi"] for x in c]; nb = sum(v is None for v in ps); pv = [v for v in ps if v is not None]
+    ps = [PL[x]["pi"] for x in sorted(c)]; nb = sum(v is None for v in ps); pv = [v for v in ps if v is not None]
     return (nb > 0, max(pv, default=1.0), round(sum(pv), 3), nb)
 C = sorted(C, key=lambda c: (ckey(c), sorted(c)))
-freq = collections.Counter(x for c in C for x in c)
+freq = collections.Counter(x for c in C for x in sorted(c))
 sig = collections.Counter(); obj = {}
 for c in C:
-    for x in c: obj.setdefault(pn[x] or "none", set()).add(x)
+    for x in sorted(c): obj.setdefault(pn[x] or "none", set()).add(x)
 with open(D + "/tree.jsonl", "w") as f:
     for i in ids: f.write(json.dumps(dict(N[i], pk="nec" if pn[i] in NEC else None, c=cost[i] if N[i]["kind"] == "L" and N[i]["st"] == "o" else None, **({"pi": PL[i]["pi"], "pm": PL[i]["pm"], **({"d": PL[i]["d"]} if PL[i].get("d") is not None else {}), **({k_: PL[i][k_] for k_ in ("tol", "piG", "kav", "B2") if PL[i].get(k_) is not None})} if i in PL else {})), ensure_ascii=False) + "\n")
 old = [l for l in open(D + "/cuts.jsonl")] if os.path.exists(D + "/cuts.jsonl") else []

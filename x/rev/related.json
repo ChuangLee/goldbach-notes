@@ -1,0 +1,12 @@
+{
+  "ZD":     {"R0":"zero-density input for an exceptional-set estimate"},
+  "CH2":    {"R0":"fixed shift, reflected uniform transfer still missing"},
+  "ERHD":   {"R0":"external theorem, missing exclusion via Chebotarev rows"},
+  "ABCo":   {"R0":"external constants, missing additive bridge"},
+  "GADM":   {"R0":"definition of admissibility, positivity not supplied"},
+  "AX3":    {"R0":"parameter surface, missing endpoint bound"},
+  "DENh":   {"R0":"threshold correspondence, missing pointwise density bound"},
+  "SRL":    {"R0":"proposed restriction method"},
+  "ATG":    {"R0":"tensor reformulation, missing nonvanishing bound"},
+  "REFL":   {"R0":"visibility diagnostic, missing exclusion"}
+}

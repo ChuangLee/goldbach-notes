@@ -1,5 +1,5 @@
 {
-"round": 11,
+"round": 12,
 "depth": 8,
 "multi_parent": {
 "GRH": [
@@ -100,28 +100,151 @@
 "SPEC"
 ]
 },
-"cut_sizes": {},
+"cut_sizes": {
+"2": 14,
+"3": 3,
+"5": 1,
+"1": 28,
+"6": 2
+},
 "cut_kills": [
 [
-[],
+[
+"TY1"
+],
+[
+"liouville",
+"random",
+"hole"
+]
+],
+[
+[
+"GCH",
+"RC3a",
+"RC3b",
+"RC3c",
+"RC3d"
+],
 [
 "liouville",
 "random",
 "rough",
 "hole",
-"odd",
 "rough100",
 "rough300"
 ]
 ]
 ],
-"cheapest": [],
+"cheapest": [
+[
+[
+"FIB",
+"FIR"
+],
+[
+false,
+0.0,
+0.0,
+0
+]
+],
+[
+[
+"ODDc",
+"T1P"
+],
+[
+false,
+0.0,
+0.0,
+0
+]
+],
+[
+[
+"T1s",
+"W635"
+],
+[
+false,
+0.0,
+0.0,
+0
+]
+],
+[
+[
+"CN2",
+"CN3",
+"I7"
+],
+[
+false,
+0.2925,
+0.292,
+0
+]
+],
+[
+[
+"CN2r",
+"CN3r",
+"EH7"
+],
+[
+false,
+0.2925,
+0.292,
+0
+]
+],
+[
+[
+"RC3a",
+"RC3b",
+"RC3c",
+"RC3d",
+"RLd"
+],
+[
+false,
+0.3836,
+0.384,
+0
+]
+],
+[
+[
+"CN3s",
+"T5q"
+],
+[
+false,
+0.6097,
+0.61,
+0
+]
+],
+[
+[
+"CN3",
+"TW3"
+],
+[
+false,
+0.832,
+0.832,
+0
+]
+]
+],
 "price": {
 "unit": "pi(X)=1-B*(I(1/2))/B*(I(1/2)+X), B*=min cap of a prime-free selector world, data tolerance sqrt(sum f^2) (tau=1); pi=1: X alone leaves no prime-free world; shift_log2=log2(B*(th2,+X)/B*(th2)), None=+inf | r4: tol = tolerance class of the leaf's rows, piG = price with Type-I rows at G1; two-sided unit for tape statements: (cap B2*, window k) | r5: ledger leaves priced by their R3/R4 family | r7: SPEC priced by [B] job 59 (spectral bundle)",
 "classes": {
-"blind": 21,
+"blind": 24,
 "blind2:tape-linear AP data of any level; stripe worlds of cap 2/(1-4k/L) pass it for L<N/log^2: the edge to root uses f in {0,1}": 2,
-"w7": 6,
+"w7": 5,
 "hard:RLd": 1,
 "root:strict P-bound": 1,
 "hard:OL": 2,
@@ -153,8 +276,8 @@
 "r5:I beyond 1/2 (lower-bound sieve weights)": 1,
 "r7:II op-norm (degree 2)": 1
 },
-"priced_cuts": 0,
-"blind_cuts": 0
+"priced_cuts": 32,
+"blind_cuts": 16
 },
 "tol": {
 "OLd": 0.02164,
@@ -168,15 +291,15 @@
 "RC3c": 0.15533999999999998,
 "RC3d": 0.15533999999999998
 },
-"nodes": 225,
-"leaves": 169,
+"nodes": 232,
+"leaves": 174,
 "leaf_st": {
 "k": 21,
-"o": 83,
-"x": 9,
+"o": 85,
+"x": 10,
 "e": 7,
 "c": 7,
-"n": 42
+"n": 44
 },
 "kills": [
 [
@@ -196,11 +319,409 @@
 2001,
 -0.94316
 ]
+],
+[
+"TY1",
+"liouville",
+[
+2000,
+0,
+0.36957
+]
 ]
 ],
-"cuts": 0,
-"leaf_freq": [],
-"pred_classes": {},
+"cuts": 48,
+"leaf_freq": [
+[
+"I7",
+3
+],
+[
+"TW3",
+3
+],
+[
+"CN3",
+2
+],
+[
+"RC3a",
+2
+],
+[
+"RC3b",
+2
+],
+[
+"RC3c",
+2
+],
+[
+"RC3d",
+2
+],
+[
+"FIB",
+1
+],
+[
+"FIR",
+1
+],
+[
+"ODDc",
+1
+],
+[
+"T1P",
+1
+],
+[
+"T1s",
+1
+],
+[
+"W635",
+1
+],
+[
+"CN2",
+1
+],
+[
+"CN2r",
+1
+],
+[
+"CN3r",
+1
+],
+[
+"EH7",
+1
+],
+[
+"RLd",
+1
+],
+[
+"CN3s",
+1
+],
+[
+"T5q",
+1
+],
+[
+"I3w",
+1
+],
+[
+"SPEC",
+1
+],
+[
+"MLB",
+1
+],
+[
+"OL4",
+1
+],
+[
+"OLa",
+1
+],
+[
+"OLd",
+1
+],
+[
+"OLw",
+1
+],
+[
+"WZSw",
+1
+],
+[
+"TW4",
+1
+],
+[
+"BM44",
+1
+],
+[
+"DM",
+1
+],
+[
+"G1_07",
+1
+],
+[
+"G1_08",
+1
+],
+[
+"G1_11",
+1
+],
+[
+"HLmu",
+1
+],
+[
+"HUAd",
+1
+],
+[
+"L0",
+1
+],
+[
+"LAY",
+1
+],
+[
+"M34a",
+1
+],
+[
+"MB41",
+1
+],
+[
+"MGCr",
+1
+],
+[
+"TWd",
+1
+],
+[
+"NA46",
+1
+],
+[
+"PANd",
+1
+],
+[
+"SNc",
+1
+],
+[
+"TSF",
+1
+],
+[
+"G1_03",
+1
+],
+[
+"G1_04",
+1
+],
+[
+"T2c11",
+1
+],
+[
+"T2c12",
+1
+],
+[
+"T2c13",
+1
+],
+[
+"T2c22",
+1
+],
+[
+"T2c23",
+1
+],
+[
+"T2c33",
+1
+],
+[
+"Bq",
+1
+],
+[
+"CVmix",
+1
+],
+[
+"Dg",
+1
+],
+[
+"EHs",
+1
+],
+[
+"HSs",
+1
+],
+[
+"II17",
+1
+],
+[
+"K1",
+1
+],
+[
+"LLC",
+1
+],
+[
+"OCI",
+1
+],
+[
+"RATc",
+1
+],
+[
+"THETA",
+1
+],
+[
+"Wd",
+1
+],
+[
+"Z",
+1
+],
+[
+"CVoff",
+1
+],
+[
+"CVsize",
+1
+],
+[
+"S14p",
+1
+],
+[
+"SOTH",
+1
+],
+[
+"ZHa",
+1
+],
+[
+"ZHb",
+1
+]
+],
+"pred_classes": {
+"none": [
+"BM44",
+"CN2",
+"CN2r",
+"CN3",
+"CN3r",
+"CN3s",
+"CVmix",
+"CVoff",
+"CVsize",
+"Dg",
+"EH7",
+"FIB",
+"FIR",
+"G1_03",
+"G1_04",
+"G1_07",
+"G1_08",
+"G1_11",
+"HLmu",
+"HSs",
+"HUAd",
+"I3w",
+"I7",
+"II17",
+"K1",
+"LLC",
+"MB41",
+"MLB",
+"NA46",
+"OCI",
+"ODDc",
+"OL4",
+"OLw",
+"PANd",
+"RATc",
+"S14p",
+"SNc",
+"SOTH",
+"SPEC",
+"T1P",
+"T1s",
+"T2c11",
+"T2c12",
+"T2c13",
+"T2c22",
+"T2c23",
+"T2c33",
+"T5q",
+"THETA",
+"TSF",
+"TW3",
+"TW4",
+"W635",
+"WZSw",
+"Wd",
+"Z",
+"ZHb"
+],
+"rfb_c3": [
+"RC3a",
+"RC3b",
+"RC3c",
+"RC3d"
+],
+"rfb_L": [
+"RLd"
+],
+"O": [
+"OLa",
+"OLd"
+],
+"t2": [
+"DM",
+"M34a"
+],
+"PI": [
+"L0"
+],
+"layer": [
+"LAY"
+],
+"t1": [
+"MGCr"
+],
+"tw": [
+"TWd"
+],
+"tw55": [
+"Bq",
+"EHs"
+],
+"zhang": [
+"ZHa"
+]
+},
 "window": [
 65536,
 262144
@@ -215,7 +736,19 @@
 "rough100",
 "rough300"
 ],
-"cut_classes": {},
+"cut_classes": {
+"asym": 15,
+"ledger": 6,
+"cap": 3,
+"?": 6,
+"sign": 5,
+"?+cap": 1,
+"cap+deg2": 1,
+"minor": 3,
+"prop": 6,
+"exact": 1,
+"comb": 1
+},
 "class_def": {
 "asym": "implies full HL asymptotic (strictly more than root)",
 "prop": "implies central positive proportion",

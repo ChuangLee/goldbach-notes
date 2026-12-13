@@ -74,6 +74,8 @@
   "deps": "按 dep 汇总外部依赖",
   "far": "带 scale 的未了结行（本机规模读不到）",
   "holes": "x/kg/holes.json 的缺口计数一行，boot 自带",
+  "fork": "fork <id> 沿启发和了结边向前追踪，保留通向未决动作、预测和失败的各一条最短路径。路径只说明来源，不推出结论",
+  "grow": "grow ring K [--floor T] [--lift] [--detail] 从 K≥5 构造任一关键视角缺失都能重排的覆盖树。floor 同时抬升所有边际的下限，lift 把指定标记变成选定整数对上的真整除，detail 给每个换位",
   "tools": "工具 × 行：哪件工具被用过几次、来自哪里、判定 new|combo|incremental|unclear"
  }
 }

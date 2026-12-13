@@ -13,3 +13,5 @@
 {"id": "type-I-II-criterion", "verdict": "incremental", "from": "Ford-Maynard", "does": "I/II 型区间上 C^- 的正性判据"}
 {"id": "ground-up-citation", "verdict": "incremental", "from": "arXiv:2611.16527", "does": "AI 证明 40% 引用落在基础层；图的引用深度作度量"}
 {"id":"M49-fork","verdict":"new","from":"B","does":"同一八格写入的不同中途欠量。换序执行格内相消与跨世界同行选择，再输出使共同操作可行的格内交换。","src":"experiments/M49/fork.py"}
+{"id":"X16-ring","verdict":"combo","from":"M49 + marginal moves + CRT","does":"生成任一关键视角可单独撤去的见证，抬高所有边际下限，保留集体缺口。","src":"x/il/cover.py"}
+{"id":"X16-owner","verdict":"combo","from":"X14 + Gallagher larger sieve","does":"先逐行认领一个标签，再按互斥素数段用非对角碰撞上界限制占用量。","src":"x/rev/gen/X16/check.py"}

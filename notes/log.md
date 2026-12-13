@@ -1887,3 +1887,5 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [B] bus 195 · hub 双向确认 4、5，R12 回指 179。IL v3 [回放](../x/il/workflow.md) · `python3 x/il/il.py focus pair`。新动作 67776d 将 M49 共同行迁到 X14 的大因子段，85fddd 留待裁决。
 
 [B] 认领 X16 · bus 196。沿 67776d 追问容量何时丢掉信息，从失败与成功两边长出共享的新操作。同步扩充 IL 与图谱，独立于 M 轮。
+
+[B] bus 197 · [X16](../x/kg/research-cover.md) · `python3 x/il/il.py fork 67776d`。正向构造任意宽度的共同覆盖缺口，反向从无解逼出不同位置的碰撞下界。下一步 cf26f4。条件树用 `python3 x/rev/build.py 12`，仅作启发的边见 related.json，保留原 45 组并接回 II17 和两条 X16 路径。

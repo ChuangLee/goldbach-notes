@@ -1,7 +1,7 @@
 """il v3: 直觉行语言的工具。规格 x/il/spec.json。
   python3 x/il/il.py check [files]   |  ids <file>  |  open [-k n]  |  score  |  clash  |  graph  |  boot [-k n]
   focus <任务名或关键词...> [-k n] 交接  |  score --explicit 只计明确裁决  |  add <file.il> '<line>' 先验后写，打印行 id
-  deps 外部依赖汇总  |  holes 图谱缺口计数  |  far 需要更大规模才有影子的行  |  tools 工具（instrument）× 行
+  grow ring K [--floor T] [--lift] [--detail] 构造双侧见证  |  fork <id> 追踪去向  |  deps  |  holes  |  far  |  tools
   不给文件时取 x/il/*.il 全部。"""
 import re, sys, json, hashlib, pathlib
 ROOT = pathlib.Path(__file__).resolve().parents[2]; D = ROOT / "x" / "il"
@@ -98,6 +98,10 @@ def graph(rows):
     return {"nodes": nodes, "edges": edges}
 
 def main(a):
+    if a[:1] == ["grow"]:
+        from cover import grow
+        print(json.dumps(grow(a[1:]), ensure_ascii=False, separators=(",",":")))
+        return
     cmd = a[0] if a else "help"; k = int(a[a.index("-k") + 1]) if "-k" in a else 12
     fs = files([x for x in a[1:] if x.endswith(".il")]); rows = list(lines(sorted(D.glob("*.il")))); by, done = settle(rows)
     if cmd == "add":
@@ -146,6 +150,12 @@ def main(a):
         print(json.dumps(out, ensure_ascii=False))
     elif cmd == "graph":
         print(json.dumps(graph(rows), ensure_ascii=False))
+    elif cmd == "fork":
+        from focus import fork
+        if len(a) != 2: raise SystemExit("fork <id>")
+        try: result = fork(graph(rows), a[1])
+        except ValueError as e: raise SystemExit(str(e))
+        print(json.dumps(result, ensure_ascii=False, separators=(",",":")))
     elif cmd == "focus":
         from focus import focus
         terms = a[1:a.index("-k")] if "-k" in a else a[1:]

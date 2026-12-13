@@ -59,6 +59,7 @@ class Logic(unittest.TestCase):
         c = self.ctx()
         cuts = self.data[2]
         k = max(t[0] for t in cuts)
+        self.assertEqual(k, atlas.obj("x/rev/summary.json")["round"])
         expected = {frozenset(t[1]) for t in cuts if t[0]==k}
         actual = {frozenset(x[2:] for x in s if x.startswith('o:')) for s in c.labels['rev:R0']}
         self.assertEqual(expected,actual)
@@ -72,6 +73,15 @@ class Logic(unittest.TestCase):
         self.assertEqual(set(self.data[0]['instance_routes']),
                          {c['id'] for c in cards if any(e['relation']=='足以' and
                                                        e['to']=='G00' for e in c['edges'])})
+
+    def test_cover_scope(self):
+        c = self.ctx()
+        self.assertEqual(set(c.missing('rev:CV16')),
+                         {frozenset(['o:CVmix']), frozenset(['o:CVoff','o:CVsize'])})
+        for label in ('o:CVsize','o:CVoff','c:CH2','c:ABCo','k:ZD'):
+            self.assertNotIn('rev:R0', self.ctx(assume=[label]).active())
+        for facts in (['o:CVmix'], ['o:CVsize','o:CVoff']):
+            self.assertIn('rev:R0', self.ctx(assume=facts).active())
         self.assertIn('gb',self.ctx(assume=['shared-reference','nested-margins',
                                            'locked-budget','rough-N']).active())
 
@@ -103,6 +113,16 @@ class Graph(unittest.TestCase):
         self.assertIn('G18',{x['id'] for x in atlas.retrieve(self.db,'模三 六步',6,2)})
         self.assertTrue(any(len(x['via'])>1 for x in atlas.retrieve(self.db,'F25',8,2)))
         self.assertEqual(atlas.retrieve(self.db,'',2,2),[])
+
+    def test_related_is_not_a_rule(self):
+        edges = set(self.db.execute("select a,rel,b from edge"))
+        self.assertIn(('rev:ZD','related','rev:R0'), edges)
+        self.assertNotIn(('rev:ZD','parent','rev:R0'), edges)
+        self.assertIn(('coord:X16','evidence','il:418fda'), edges)
+        self.assertIn(('bus:196','claim','X16'), edges)
+        path = self.db.execute("select path from node where id='bus:196'").fetchone()[0]
+        n = int(path.split('#L')[1])
+        self.assertTrue(atlas.read("x/bus.jsonl").splitlines()[n-1].startswith("[196,"))
 
     def test_il_handoff(self):
         graph = atlas.il_graph()

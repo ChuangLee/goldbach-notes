@@ -67,3 +67,36 @@ def focus(graph, terms, root, limit=5):
                          if k in nodes and k not in selected}
     result["same_event"] = {e: ids for e, ids in events.items() if len(ids) > 1}
     return result
+
+
+def fork(graph, seed):
+    """Shortest provenance paths from a seed to open moves, predictions and negative leaves."""
+    from collections import deque
+    start = seed if seed.startswith("il:") else "il:" + seed
+    nodes = graph["nodes"]
+    if start not in nodes:
+        raise ValueError("unknown IL seed " + seed)
+    changes = defaultdict(list)
+    settled = set()
+    for src, rel, dst in graph["edges"]:
+        if rel in ("inspired_by", "settles"):
+            changes[dst].append((rel, src))
+        if rel == "settles":
+            settled.add(dst)
+    todo = deque([start])
+    paths = {start: []}
+    while todo:
+        key = todo.popleft()
+        for rel, child in sorted(changes[key]):
+            if child not in paths:
+                paths[child] = paths[key] + [[rel, child[3:]]]
+                todo.append(child)
+    out = {"seed": start[3:], "reachable": len(paths), "moves": [], "bets": [], "dead": []}
+    for key, path in paths.items():
+        r = nodes[key]
+        group = {"+": "moves", "?": "bets", "x": "dead"}.get(r["g"])
+        if not group or key in settled:
+            continue
+        out[group].append({"id": key[3:], "path": path, "claim": r["claim"],
+                           "at": r["file"] + "#" + str(r["n"]), **r["kv"]})
+    return out

@@ -73,17 +73,17 @@
 "note": "x/ideas 的判据是双侧统计量，x/rev 的世界是单侧权；没有提升，G 卡在假世界上的读数全空"
 },
 "tree": {
-"nodes": 225,
+"nodes": 232,
 "st": {
-"o": 107,
+"o": 111,
 "c": 34,
 "k": 21,
-"x": 11,
+"x": 12,
 "e": 7,
-"n": 45
+"n": 47
 },
-"open_without_pred": 65,
-"open": 107
+"open_without_pred": 70,
+"open": 111
 },
 "routes": {
 "coverage": {
@@ -263,8 +263,9 @@
 },
 "necessary_side": {
 "nodes": [
-"N:siegel"
+"N:siegel",
+"N:CVoff"
 ],
-"note": "无解的推论（必要侧）只有 N 卡与一条 coords，没有可执行谓词"
+"note": "无解侧另见 N 卡。N:CVoff 使用同一母体的碰撞预算，输入估计尚缺。"
 }
 }

@@ -140,6 +140,7 @@ def populate(db, fingerprint):
         name = 'rev:'+key
         node(name, 'reverse', row['stmt'][:112], row, 'x/rev/tree.jsonl')
         link(name,'parent', *('rev:'+p for p in row['parents']))
+        link(name,'related', *('rev:'+p for p in row.get('related', {})))
         if '.lean' in row['src']:
             for item in info['inputs']:
                 filename = Path(item['path']).name
@@ -177,11 +178,14 @@ def populate(db, fingerprint):
     meta = obj('x/rev/meta.json')
     for i, row in enumerate(meta['yield_table'],1):
         node('method:'+str(i),'method',row['op'],row,'x/rev/meta.json')
-    for seq, host, kind, ref, body in records('x/bus.jsonl'):
+    bus_links = []
+    for line_no, raw_record in enumerate(read('x/bus.jsonl').splitlines(), 1):
+        if not raw_record.strip():
+            continue
+        seq, host, kind, ref, body = json.loads(raw_record)
         name = 'bus:'+str(seq)
-        node(name,'bus',host+' '+kind+' '+ref,body,'x/bus.jsonl#L'+str(seq))
-        if ref in ids:
-            link(name,kind,ref)
+        node(name,'bus',host+' '+kind+' '+ref,body,'x/bus.jsonl#L'+str(line_no))
+        bus_links.append((name,kind,ref))
         if kind == 'res' and isinstance(body,list) and isinstance(body[-1],dict):
             prev = body[-1].get('from', [])
             for num in prev if isinstance(prev,list) else [prev]:
@@ -212,6 +216,12 @@ def populate(db, fingerprint):
              chunk.splitlines()[0],chunk,shift)
         link(code,'detail','kg:research-shift')
         link(code,'uses',*parents)
+    cover = 'x/kg/research-cover.md'
+    node('X16','construction','X16 · 多视角共同覆盖',read(cover),cover)
+    link('X16','detail','kg:research-cover')
+    link('X16','uses','X08','X14','X15','M42','M49','bus:195')
+    link('X16','proposes','rev:CV16')
+    link('X16','related','rev:REFL','rev:DENh','rev:ATG')
     for i, (head, tail) in enumerate(program(model, rev)):
         name = 'rule:'+str(i)
         loc = 'x/rev/tree.jsonl' if head.startswith('rev:') else 'x/kg/model.json'
@@ -265,12 +275,12 @@ def populate(db, fingerprint):
             link(key,'uses',*(k for k in ('tool:'+t for t in row.get('tool','').split()) if k in ids))
             if row['id'].startswith('gp:') and row['id'] in ids:
                 link(key,'judges',row['id'])
-    for row in records('x/kg/coords.jsonl'):
+    coords = records('x/kg/coords.jsonl')
+    for row in coords:
         key = 'coord:'+row['id']
         node(key,'coord',row.get('cls','')+' '+row['id'],row,'x/kg/coords.jsonl')
         if row['id'] in ids:
             link(key,'locates',row['id'])
-        link(key,'evidence',*(e for e in row.get('ev',[]) if e in ids))
         link(key,'exit',*(e for e in row.get('exits',[]) if e in ids))
     il = il_graph()
     raw = {p.name: p.read_text(encoding='utf-8').splitlines() for p in ROOT.glob('x/il/*.il')}
@@ -281,6 +291,8 @@ def populate(db, fingerprint):
         for label in set(re.findall(r'(?<![:\w])(?:[FGNX]\d{2}|M\d{2,3})(?![:\w])|rev:\w+|bus:\d+',line)):
             if label in ids:
                 link(key,'about',label)
+    for row in coords:
+        link('coord:'+row['id'],'evidence',*(e for e in row.get('ev',[]) if e in ids))
     for a, rel, b in il['edges']:
         if b in ids:
             link(a, rel, b)
@@ -292,6 +304,9 @@ def populate(db, fingerprint):
             if kind in ('law','kg','memo','note'):
                 for label in set(re.findall(r'\b[A-Za-z][A-Za-z0-9_]{2,}\b',body)) & rev.keys():
                     link(key,'mentions','rev:'+label)
+    for name, kind, ref in bus_links:
+        if ref in ids:
+            link(name,kind,ref)
     invalid = {x for a,_,b in edges for x in (a,b) if x not in ids}
     if invalid:
         raise ValueError('图中缺少节点 '+str(sorted(invalid)))
