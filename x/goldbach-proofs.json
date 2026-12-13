@@ -1,8 +1,8 @@
 {
   "repo": "CGandGameEngineLearner/goldbach-proofs",
   "branch": "main",
-  "last_checked_sha": "36cc0debf35e2aec2b02c74229cd0bd9ab32472a",
-  "commit_utc": "2026-12-13T02:10:43Z",
+  "last_checked_sha": "a23cd1b733c14b116da0467ee4fd52564c47d06d",
+  "commit_utc": "2026-12-13T02:44:49Z",
   "initial_snapshot": "5e4ba051a2c84b5170d8bc807e45a832722a23be",
   "priority_paths": [
     "research/ROADMAP.md",
@@ -8249,28 +8249,156 @@
         4,
         27
       ]
+    },
+    {
+      "id": "Conjectures.Tfc.Tf045",
+      "path": "lean/Conjectures/Tfc/Tf045.lean",
+      "commit": "a23cd1b733c14b116da0467ee4fd52564c47d06d",
+      "blob": "5e6c32ccfb11e927d3c8ad647ba461b004f70e68",
+      "lines": [
+        6,
+        60
+      ]
+    },
+    {
+      "id": "Conjectures.Tfc.Tf052",
+      "path": "lean/Conjectures/Tfc/Tf052.lean",
+      "commit": "a23cd1b733c14b116da0467ee4fd52564c47d06d",
+      "blob": "80cbe839e6a1032ac6bcdd71a4421e07c671832a",
+      "lines": [
+        6,
+        25
+      ]
+    },
+    {
+      "id": "Conjectures.Tfc.Tf044",
+      "path": "lean/Conjectures/Tfc/Tf044.lean",
+      "commit": "a23cd1b733c14b116da0467ee4fd52564c47d06d",
+      "blob": "5d477799022b7ac642def17f2678818baf764e08",
+      "lines": [
+        6,
+        88
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.FixedEvenRoughFactorMarkerOneSidedBoundaryDebit",
+      "path": "lean/Conjectures/Goldbach/FixedEvenRoughFactorMarkerOneSidedBoundaryDebit.lean",
+      "commit": "a23cd1b733c14b116da0467ee4fd52564c47d06d",
+      "blob": "49d882113f9766dc15c49aa86f82521dc3ddb502",
+      "lines": [
+        4,
+        30
+      ]
+    },
+    {
+      "id": "Conjectures.Tfc.Tf055",
+      "path": "lean/Conjectures/Tfc/Tf055.lean",
+      "commit": "a23cd1b733c14b116da0467ee4fd52564c47d06d",
+      "blob": "85fc1a45919c936d6177733624da8e9f3638c074",
+      "lines": [
+        5,
+        29
+      ]
+    },
+    {
+      "id": "Conjectures.Tfc.Tf056",
+      "path": "lean/Conjectures/Tfc/Tf056.lean",
+      "commit": "a23cd1b733c14b116da0467ee4fd52564c47d06d",
+      "blob": "7ebd5e16ec9a2d8e0b09dff580788808dcbb9830",
+      "lines": [
+        6,
+        29
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.RedTeamBLinnikFiveShortFirstMoment",
+      "path": "lean/Conjectures/Goldbach/RedTeamBLinnikFiveShortFirstMoment.lean",
+      "commit": "a23cd1b733c14b116da0467ee4fd52564c47d06d",
+      "blob": "c98a5b4a097a364a762ff23a5df0902c48799706",
+      "lines": [
+        11,
+        19
+      ]
+    },
+    {
+      "id": "Conjectures.PrimeCertificates.CurveOrderTwoModFour",
+      "path": "lean/Conjectures/PrimeCertificates/CurveOrderTwoModFour.lean",
+      "commit": "a23cd1b733c14b116da0467ee4fd52564c47d06d",
+      "blob": "5006746fecdb63e91065ea9e8087263fffd84d10",
+      "lines": [
+        273,
+        287
+      ]
+    },
+    {
+      "id": "Conjectures.TwinPrimes.CubicSplitPairTraceIdentity",
+      "path": "lean/Conjectures/TwinPrimes/CubicSplitPairTraceIdentity.lean",
+      "commit": "a23cd1b733c14b116da0467ee4fd52564c47d06d",
+      "blob": "913ca951d10c80e39fcbadf37ca97f1abb4f087c",
+      "lines": [
+        169,
+        179
+      ]
+    },
+    {
+      "id": "Conjectures.Cuts.Refute29461c4ec55242bb4f1d1ca1",
+      "path": "lean/Conjectures/Cuts/Refute29461c4ec55242bb4f1d1ca1.lean",
+      "commit": "a23cd1b733c14b116da0467ee4fd52564c47d06d",
+      "blob": "9b9316f453c2763a8f732e0b5ff3fc0f4fc4ff57",
+      "lines": [
+        8,
+        17
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.FixedEvenWideTwoSlopeGroupedPowerSaving",
+      "path": "lean/Conjectures/Goldbach/FixedEvenWideTwoSlopeGroupedPowerSaving.lean",
+      "commit": "a23cd1b733c14b116da0467ee4fd52564c47d06d",
+      "blob": "b1172549902bb71365ad8c27b6651b2d8e0ae835",
+      "lines": [
+        74,
+        100
+      ]
     }
   ],
   "last_scan": {
-    "notes": "experiments/M38/UPSTREAM.md",
+    "notes": "experiments/M39/UPSTREAM.md",
     "segments": [
       {
-        "base": "317d15d1dc4d3af1ddc25056744a85ffe0efeae8",
-        "head": "e7f38937924cdc005a59b6ca0b4a2bf9af7e8ed8",
-        "commits": 12,
-        "files": 142
+        "base": "36cc0debf35e2aec2b02c74229cd0bd9ab32472a",
+        "head": "00cd1e3b4b74b60b9b8a1d5d148d8568a40fe6a7",
+        "commits": 2,
+        "files": 228
       },
       {
-        "base": "e7f38937924cdc005a59b6ca0b4a2bf9af7e8ed8",
-        "head": "36cc0debf35e2aec2b02c74229cd0bd9ab32472a",
-        "commits": 12,
-        "files": 254
+        "base": "00cd1e3b4b74b60b9b8a1d5d148d8568a40fe6a7",
+        "head": "ff21042f0117463e444ad3aa5ad4f8090a28ebee",
+        "commits": 2,
+        "files": 86
+      },
+      {
+        "base": "ff21042f0117463e444ad3aa5ad4f8090a28ebee",
+        "head": "6644c37e589a61f9f02f5b3a68c7b102b5db9c16",
+        "commits": 4,
+        "files": 141
+      },
+      {
+        "base": "6644c37e589a61f9f02f5b3a68c7b102b5db9c16",
+        "head": "41ef99f0204e24a8f12c762b0f111ade1c4b8104",
+        "commits": 4,
+        "files": 115
+      },
+      {
+        "base": "41ef99f0204e24a8f12c762b0f111ade1c4b8104",
+        "head": "a23cd1b733c14b116da0467ee4fd52564c47d06d",
+        "commits": 4,
+        "files": 55
       }
     ],
     "related_branches": [
       {
-        "branch": "codex/goldbach-polynomial-triple-collisions",
-        "commit": "fd6dd286aef038b95a05f4d1b977b6b324bfb69e"
+        "branch": "codex/goldbach-dyadic-entropy-floor",
+        "commit": "85f36356108d842bee940f0e354485552ca4e083"
       }
     ]
   }
