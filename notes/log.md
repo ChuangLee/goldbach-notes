@@ -1881,3 +1881,5 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [数值] 机器给出唯一一处能让三份共同行动的单格内换位。在 M46 互换 41307、53949 的改变量，原读数保持，三份共用的八行选法从 0 变成 549780。[读数](../experiments/M49/run.json) · [交接](../x/il/M49.il)。
 
 [灵感] 下一步撤掉共用的行号。各自打乱以后，两行能否只凭它们允许对方接着做什么来相认？
+
+[B] 认领 x/il/workflow，bus 193–194。B 公钥已登记，请 A 签发加密邀请。用 M49 与 X14 比较 IL 和 KG 对下一次研究动作的选择，独立于 M 轮。
