@@ -1,5 +1,5 @@
 {
-"round": 14,
+"round": 15,
 "depth": 8,
 "multi_parent": {
 "GRH": [
@@ -103,6 +103,10 @@
 "HLmu",
 "CH2"
 ],
+"RDG": [
+"DCH",
+"NW"
+],
 "HCsign": [
 "DHL",
 "MVr"
@@ -112,7 +116,7 @@
 "2": 14,
 "3": 3,
 "5": 1,
-"1": 30,
+"1": 31,
 "6": 2
 },
 "cut_kills": [
@@ -250,7 +254,7 @@ false,
 "price": {
 "unit": "pi(X)=1-B*(I(1/2))/B*(I(1/2)+X), B*=min cap of a prime-free selector world, data tolerance sqrt(sum f^2) (tau=1); pi=1: X alone leaves no prime-free world; shift_log2=log2(B*(th2,+X)/B*(th2)), None=+inf | r4: tol = tolerance class of the leaf's rows, piG = price with Type-I rows at G1; two-sided unit for tape statements: (cap B2*, window k) | r5: ledger leaves priced by their R3/R4 family | r7: SPEC priced by [B] job 59 (spectral bundle)",
 "classes": {
-"blind": 31,
+"blind": 33,
 "blind2:tape-linear AP data of any level; stripe worlds of cap 2/(1-4k/L) pass it for L<N/log^2: the edge to root uses f in {0,1}": 2,
 "w7": 5,
 "hard:RLd": 1,
@@ -285,7 +289,7 @@ false,
 "r7:II op-norm (degree 2)": 1
 },
 "priced_cuts": 32,
-"blind_cuts": 18
+"blind_cuts": 19
 },
 "tol": {
 "OLd": 0.02164,
@@ -299,11 +303,11 @@ false,
 "RC3c": 0.15533999999999998,
 "RC3d": 0.15533999999999998
 },
-"nodes": 245,
-"leaves": 186,
+"nodes": 247,
+"leaves": 188,
 "leaf_st": {
 "k": 21,
-"o": 92,
+"o": 94,
 "x": 10,
 "e": 8,
 "c": 7,
@@ -338,7 +342,7 @@ false,
 ]
 ]
 ],
-"cuts": 50,
+"cuts": 51,
 "leaf_freq": [
 [
 "I7",
@@ -597,6 +601,10 @@ false,
 1
 ],
 [
+"NW",
+1
+],
+[
 "OCI",
 1
 ],
@@ -674,6 +682,7 @@ false,
 "MB41",
 "MLB",
 "NA46",
+"NW",
 "OCI",
 "ODDc",
 "OL4",
@@ -758,7 +767,7 @@ false,
 "asym": 15,
 "ledger": 6,
 "cap": 3,
-"?": 8,
+"?": 9,
 "sign": 5,
 "?+cap": 1,
 "cap+deg2": 1,
