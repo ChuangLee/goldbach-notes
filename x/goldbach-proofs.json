@@ -1,8 +1,8 @@
 {
   "repo": "CGandGameEngineLearner/goldbach-proofs",
   "branch": "main",
-  "last_checked_sha": "12c5f72fa7f906d8f462c120b66d76db96ab8089",
-  "commit_utc": "2026-12-13T00:09:12Z",
+  "last_checked_sha": "94c7399a55f6e77f5ddebe084a6f587dbfa8f4a4",
+  "commit_utc": "2026-12-13T00:44:12Z",
   "initial_snapshot": "5e4ba051a2c84b5170d8bc807e45a832722a23be",
   "priority_paths": [
     "research/ROADMAP.md",
@@ -7219,40 +7219,162 @@
         2967,
         2990
       ]
+    },
+    {
+      "id": "Conjectures.EmberEdisonNumberTheory.FrontierDs6CertificateD6",
+      "path": "lean/Conjectures/EmberEdisonNumberTheory/FrontierDs6CertificateD6.lean",
+      "commit": "94c7399a55f6e77f5ddebe084a6f587dbfa8f4a4",
+      "blob": "624297bb9892795ad862b6380e6cc5d4d228f65f",
+      "lines": [
+        11,
+        19
+      ]
+    },
+    {
+      "id": "Conjectures.EmberEdisonNumberTheory.FrontierPrimeReciprocalWindow",
+      "path": "lean/Conjectures/EmberEdisonNumberTheory/FrontierPrimeReciprocalWindow.lean",
+      "commit": "94c7399a55f6e77f5ddebe084a6f587dbfa8f4a4",
+      "blob": "7db626eb210bfbc0d5ead601d44552d18e00ea68",
+      "lines": [
+        11,
+        17
+      ]
+    },
+    {
+      "id": "Conjectures.Erdos.P886",
+      "path": "lean/Conjectures/Erdos/P886.lean",
+      "commit": "94c7399a55f6e77f5ddebe084a6f587dbfa8f4a4",
+      "blob": "26e6437c89ecf24d203d0819dbdb28a8405891e1",
+      "lines": [
+        32,
+        39
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.FixedEvenAffineJointSlotConditioningDebit",
+      "path": "lean/Conjectures/Goldbach/FixedEvenAffineJointSlotConditioningDebit.lean",
+      "commit": "94c7399a55f6e77f5ddebe084a6f587dbfa8f4a4",
+      "blob": "7b7dded0bba82102b2484ed0ec7a5120987ca135",
+      "lines": [
+        3,
+        19
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.FixedEvenCyclicConvolutionAdaptiveIntervalBound",
+      "path": "lean/Conjectures/Goldbach/FixedEvenCyclicConvolutionAdaptiveIntervalBound.lean",
+      "commit": "94c7399a55f6e77f5ddebe084a6f587dbfa8f4a4",
+      "blob": "0a8e399c5c28dd5baefa78f94e8e676352d04234",
+      "lines": [
+        189,
+        199
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.FixedEvenFixedTargetProgressionLabelCap",
+      "path": "lean/Conjectures/Goldbach/FixedEvenFixedTargetProgressionLabelCap.lean",
+      "commit": "94c7399a55f6e77f5ddebe084a6f587dbfa8f4a4",
+      "blob": "7548121bd0109aa2ceaea4c7fefedd38245ec963",
+      "lines": [
+        3,
+        11
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.FixedEvenJointProductOnCommonThresholdGrid",
+      "path": "lean/Conjectures/Goldbach/FixedEvenJointProductOnCommonThresholdGrid.lean",
+      "commit": "94c7399a55f6e77f5ddebe084a6f587dbfa8f4a4",
+      "blob": "eaf3c24609175f12cbcf0951a7cbb6bfd7c97e50",
+      "lines": [
+        4,
+        12
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.FixedEvenLiftedFareyDenominatorMultiplicity",
+      "path": "lean/Conjectures/Goldbach/FixedEvenLiftedFareyDenominatorMultiplicity.lean",
+      "commit": "94c7399a55f6e77f5ddebe084a6f587dbfa8f4a4",
+      "blob": "3b54ee0130905a803af86f2209d382b07f04752e",
+      "lines": [
+        7,
+        12
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.FixedEvenMangoldtPrimePowerConvolutionProduct",
+      "path": "lean/Conjectures/Goldbach/FixedEvenMangoldtPrimePowerConvolutionProduct.lean",
+      "commit": "94c7399a55f6e77f5ddebe084a6f587dbfa8f4a4",
+      "blob": "02c6ef3f6b7a8f46d6ccde15d5e5f9534e09fdff",
+      "lines": [
+        311,
+        324
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.FixedEvenReflectedGammaParityDeterminant",
+      "path": "lean/Conjectures/Goldbach/FixedEvenReflectedGammaParityDeterminant.lean",
+      "commit": "94c7399a55f6e77f5ddebe084a6f587dbfa8f4a4",
+      "blob": "4e9ee1ff1dfbf80d4005dee33721f69fe2833329",
+      "lines": [
+        60,
+        70
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.FixedEvenSelbergSquareForcedSquarefreeDivisor",
+      "path": "lean/Conjectures/Goldbach/FixedEvenSelbergSquareForcedSquarefreeDivisor.lean",
+      "commit": "94c7399a55f6e77f5ddebe084a6f587dbfa8f4a4",
+      "blob": "747a6083bf7c14355ee16558b22110ee5c6e788a",
+      "lines": [
+        1640,
+        1653
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.FixedEvenSharedRootRandomizedSquareIntervalError",
+      "path": "lean/Conjectures/Goldbach/FixedEvenSharedRootRandomizedSquareIntervalError.lean",
+      "commit": "94c7399a55f6e77f5ddebe084a6f587dbfa8f4a4",
+      "blob": "da873f75f823659ddda3ff1d685fa011d77b6dbd",
+      "lines": [
+        647,
+        665
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.FixedEvenSquaredWindowFrequencyTail",
+      "path": "lean/Conjectures/Goldbach/FixedEvenSquaredWindowFrequencyTail.lean",
+      "commit": "94c7399a55f6e77f5ddebe084a6f587dbfa8f4a4",
+      "blob": "1533758813bc7fa1e84c196c572e11813960bb23",
+      "lines": [
+        3,
+        14
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.FixedEvenWeightedRowExcessAndPairMoment",
+      "path": "lean/Conjectures/Goldbach/FixedEvenWeightedRowExcessAndPairMoment.lean",
+      "commit": "94c7399a55f6e77f5ddebe084a6f587dbfa8f4a4",
+      "blob": "505de3ecbbb7c00e0692c6ba8d3355d83550a251",
+      "lines": [
+        29,
+        44
+      ]
     }
   ],
   "last_scan": {
-    "notes": "experiments/M34/UPSTREAM.md",
+    "notes": "experiments/M35/UPSTREAM.md",
     "segments": [
       {
-        "base": "65aae732c64884360977bd7daf9e4e1ea356ae10",
-        "head": "01a442b1eac5a47fb29b2d9ad9eed8250915d26b",
-        "commits": 8,
-        "files": 39
-      },
-      {
-        "base": "01a442b1eac5a47fb29b2d9ad9eed8250915d26b",
-        "head": "399df3b05dafebf3ca5416b865f05cf5a212daba",
-        "commits": 13,
-        "files": 16
-      },
-      {
-        "base": "399df3b05dafebf3ca5416b865f05cf5a212daba",
-        "head": "01a6f1fee99a47070e36a221b4b9165f20d03047",
-        "commits": 7,
-        "files": 9
-      },
-      {
-        "base": "01a6f1fee99a47070e36a221b4b9165f20d03047",
-        "head": "12c5f72fa7f906d8f462c120b66d76db96ab8089",
-        "commits": 8,
-        "files": 290
+        "base": "12c5f72fa7f906d8f462c120b66d76db96ab8089",
+        "head": "94c7399a55f6e77f5ddebe084a6f587dbfa8f4a4",
+        "commits": 20,
+        "files": 104
       }
     ],
     "related_branches": [
       {
-        "branch": "codex/goldbach-wheel-error-decay",
-        "commit": "03d45379f40a8f26981ec3168d9fb2d34ece252d"
+        "branch": "codex/goldbach-character-partner-count",
+        "commit": "ed50b44a35bb57551104ae7f5f113d3a58020936"
       }
     ]
   }
