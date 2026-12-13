@@ -1,0 +1,96 @@
+{
+"N": 262144,
+"rows": [
+{
+"f": "1_P",
+"z=7": {
+"R2": 0.3246,
+"floor": 0.0008,
+"typeI_visible_of_residual": 0.1351
+},
+"z=11": {
+"R2": 0.3694,
+"floor": 0.0088,
+"typeI_visible_of_residual": 0.1288
+}
+},
+{
+"f": "lambda",
+"z=7": {
+"R2": 0.0013,
+"floor": 0.0008,
+"typeI_visible_of_residual": 0.0002
+},
+"z=11": {
+"R2": 0.0099,
+"floor": 0.0088,
+"typeI_visible_of_residual": 0.0002
+}
+},
+{
+"f": "1_rough(N^1/4)",
+"z=7": {
+"R2": 0.6962,
+"floor": 0.0008,
+"typeI_visible_of_residual": 0.2047
+},
+"z=11": {
+"R2": 0.7866,
+"floor": 0.0088,
+"typeI_visible_of_residual": 0.1947
+}
+},
+{
+"f": "lambda*1_rough",
+"z=7": {
+"R2": 0.0062,
+"floor": 0.0008,
+"typeI_visible_of_residual": 0.0707
+},
+"z=11": {
+"R2": 0.0139,
+"floor": 0.0088,
+"typeI_visible_of_residual": 0.0705
+}
+},
+{
+"f": "1_P - 1_E2 on rough",
+"z=7": {
+"R2": 0.0026,
+"floor": 0.0008,
+"typeI_visible_of_residual": 0.094
+},
+"z=11": {
+"R2": 0.0091,
+"floor": 0.0088,
+"typeI_visible_of_residual": 0.0938
+}
+},
+{
+"f": "1_P(N-n)",
+"z=7": {
+"R2": 0.3246,
+"floor": 0.0008,
+"typeI_visible_of_residual": 0.0005
+},
+"z=11": {
+"R2": 0.3694,
+"floor": 0.0088,
+"typeI_visible_of_residual": 0.0003
+}
+},
+{
+"f": "II: 1[n=kl, k in (N^.2,N^.3], l prime]",
+"z=7": {
+"R2": 0.0378,
+"floor": 0.0008,
+"typeI_visible_of_residual": 0.0737
+},
+"z=11": {
+"R2": 0.0678,
+"floor": 0.0088,
+"typeI_visible_of_residual": 0.0739
+}
+}
+]
+}

@@ -1,10 +1,10 @@
 """il v2: 直觉行语言的工具。规格 x/il/spec.json。
   python3 x/il/il.py check [files]   |  ids <file>  |  open [-k n]  |  score  |  clash  |  graph  |  boot [-k n]
-  add <file.il> '<line>' 先验后写，打印行 id  |  deps 外部依赖汇总  |  holes 图谱缺口计数  |  far 需要更大规模才有影子的行
+  add <file.il> '<line>' 先验后写，打印行 id  |  deps 外部依赖汇总  |  holes 图谱缺口计数  |  far 需要更大规模才有影子的行  |  tools 工具（instrument）× 行
   不给文件时取 x/il/*.il 全部。"""
 import re, sys, json, hashlib, pathlib
 ROOT = pathlib.Path(__file__).resolve().parents[2]; D = ROOT / "x" / "il"
-G = set("?~>!x+#"); KEYS = {"by","N","src","ev","need","if","tol","why","was","smell","dep","scale"}
+G = set("?~>!x+#"); KEYS = {"by","N","src","ev","need","if","tol","why","was","smell","dep","scale","tool"}
 OPS = [" <=> "," => "," -/> "," == "," :: "," @"," ~ "," ^ "," < "," > "," = "," : "," -> "," := "," ~> "," >> ","kill ","all ","some "]
 EXT = r"(?:py|jsonl|json|md|bin|z|il|sh)"
 def known():
@@ -40,7 +40,7 @@ def check(f, kn, allids):
         r = parse(line); g, claim, kv = r["g"], r["claim"], r["kv"]
         if set(kv) - KEYS: errs.append((i, "key " + str(sorted(set(kv) - KEYS))))
         if g == "~" and "src" not in kv: errs.append((i, "~ needs src"))
-        if g == ">" and not ({"why","src"} & set(kv)): errs.append((i, "> needs why|src"))
+        if g == ">" and not ({"why","src","dep"} & set(kv)): errs.append((i, "> needs why|src|dep"))
         if g == "x" and "by" not in kv: errs.append((i, "x needs by"))
         if g != "+" and not any(op in " " + claim + " " or claim.startswith(op.strip() + " ") for op in OPS): errs.append((i, "no operator"))
         cb = re.sub(r"[(\[][^()\[\]]*,[^()\[\]]*[)\]]", "", claim)   # 区间 (a,b] [a,b) 不计
@@ -109,6 +109,14 @@ def main(a):
             for d in re.split(r"\s*;\s*", r["kv"].get("dep", "")):
                 if d: dp.setdefault(d, []).append(r["id"])
         print(json.dumps(dp, ensure_ascii=False, indent=0))
+    elif cmd == "tools":
+        ins = {}
+        for l in (ROOT / "x/kg/instruments.jsonl").read_text(encoding="utf-8").splitlines():
+            if l.strip(): r = json.loads(l); ins[r["id"]] = dict(r, lines=[])
+        for r in rows:
+            for t in r["kv"].get("tool", "").split():
+                ins.setdefault(t, dict(id=t, verdict="unregistered", lines=[]))["lines"].append(r["id"])
+        for t in sorted(ins.values(), key=lambda t: -len(t["lines"])): print(t["id"], t.get("verdict"), t.get("from", ""), len(t["lines"]), "|", t.get("does", "")[:70])
     elif cmd == "far":
         for r in rows:
             if "scale" in r["kv"] and r["id"] not in done: print(r["id"], r["g"] + ("" if r["bet"] is None else str(r["bet"])), r["kv"]["scale"], r["claim"][:80])

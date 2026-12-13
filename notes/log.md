@@ -1865,3 +1865,6 @@ bus 183 · `x/rev/gen/R15/{trf.py,trf_14.json,trf_16.json,nodes.jsonl}` · `x/il
 
 ## 2026-12-13 · [A] R15b · 上游协作库的图接入
 bus 184 · `x/kg/gp/{pull.py,tracks.json,gaps.jsonl}` · `x/il/upstream.il` · 树 211 节点
+
+## 2026-12-13 · [A] R16 · OpenAI 12-11 与 TCS 方法扫描、工具登记、限制塌缩率
+bus 185 · `x/rev/gen/R16/{nodes.jsonl,restrict.py,restrict_18.json}` · `x/il/tcs-R16.il` · `x/kg/instruments.jsonl` · 树 218 节点

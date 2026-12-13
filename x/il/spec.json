@@ -45,7 +45,8 @@
   "was": "本行了结的旧行 id（il.py ids 给出）；? 行被 ~ > ! 了结记为中，被 x 了结记为不中",
   "smell": "直觉来源：像哪个已知对象或哪次经历",
   "dep": "依赖的外部结果（arXiv 号或作者年份）；il.py deps 汇总",
-  "scale": "该判断出现有限影子所需的最小规模，如 2^30"
+  "scale": "该判断出现有限影子所需的最小规模，如 2^30",
+  "tool": "该行用到的工具 id（x/kg/instruments.jsonl）；空格分隔，每行至多三个"
  },
  "ids": "kg 节点名直接用（G12, X01, rev:MLB, bus:173, world:...）；临时对象用 $name，在首次出现的行定义，作用域是本文件；跨文件写 文件名.$name",
  "rule": [
@@ -69,6 +70,7 @@
   "add": "先验后写：不合规或 was 指向不存在的行则拒绝，成功打印行 id",
   "deps": "按 dep 汇总外部依赖",
   "far": "带 scale 的未了结行（本机规模读不到）",
-  "holes": "x/kg/holes.json 的缺口计数一行，boot 自带"
+  "holes": "x/kg/holes.json 的缺口计数一行，boot 自带",
+  "tools": "工具 × 行：哪件工具被用过几次、来自哪里、判定 new|combo|incremental|unclear"
  }
 }

@@ -1,0 +1,14 @@
+{"id": "price-LP", "verdict": "new", "from": "A", "does": "min 判据 over 匹配数据档的世界；读 tau*, cap*, theta1*"}
+{"id": "world-signature", "verdict": "new", "from": "A", "does": "世界在全部叶子上的过/不过位串"}
+{"id": "glift", "verdict": "new", "from": "A", "does": "素数子集世界改标后读双侧统计量"}
+{"id": "TRF", "verdict": "combo", "from": "A; Alsetri-Shao", "does": "去掉 N-q 为 z-粗的素数 q"}
+{"id": "bet-calibration", "verdict": "new", "from": "A", "does": "il 下注与 Brier 校准"}
+{"id": "joint-read", "verdict": "new", "from": "B", "does": "M46 联合读数 sum wUJ"}
+{"id": "neighbour-energy", "verdict": "new", "from": "B", "does": "M47 相邻能量行"}
+{"id": "terminal-divisor-bins", "verdict": "unclear", "from": "OpenAI 007", "does": "两点 Chowla 的终端尺度除数分箱"}
+{"id": "signed-restriction", "verdict": "unclear", "from": "OpenAI 112", "does": "带符号宽 b CNF 组合的限制界，与项数无关"}
+{"id": "tensor-price", "verdict": "unclear", "from": "OpenAI 2026-12-11", "does": "算术张量几何：给张量定价"}
+{"id": "lower-bound-by-reduction", "verdict": "incremental", "from": "OpenAI omega", "does": "用另一问题的下界逼出指数"}
+{"id": "saturated-witness-zero-detector", "verdict": "unclear", "from": "OpenAI 003", "does": "零点探测"}
+{"id": "type-I-II-criterion", "verdict": "incremental", "from": "Ford-Maynard", "does": "I/II 型区间上 C^- 的正性判据"}
+{"id": "ground-up-citation", "verdict": "incremental", "from": "arXiv:2611.16527", "does": "AI 证明 40% 引用落在基础层；图的引用深度作度量"}
