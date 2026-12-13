@@ -17,7 +17,7 @@ PATTERNS = (
     'x/ideas/index.jsonl', 'x/ideas/forks.json', 'x/ideas/SOURCES.md', 'x/ideas/notes/*.md',
     'x/rev/tree.jsonl', 'x/rev/laws.jsonl', 'x/rev/cuts.jsonl', 'x/rev/final.json',
     'x/rev/gen/R11/x01*.json','x/rev/gen/R6/table.json','x/rev/kill.json', 'x/rev/meta.json', 'x/rev/worlds.json', 'x/rev/pred/worlds/cheap_*.json',
-    'notes/*.md', 'proofs/*.md', 'experiments/M*/RESULTS.md',
+    'notes/*.md', 'proofs/*.md', 'experiments/M*/RESULTS.md', 'x/il/*.il',
 )
 
 
@@ -242,6 +242,18 @@ def populate(db, fingerprint):
             link(key,'locates',row['id'])
         link(key,'evidence',*(e for e in row.get('ev',[]) if e in ids))
         link(key,'exit',*(e for e in row.get('exits',[]) if e in ids))
+    for path in sorted(ROOT.glob('x/il/*.il')):
+        for n, line in enumerate(path.read_text(encoding='utf-8').splitlines(), 1):
+            if not line.strip() or line[0] not in '?~>!x+':
+                continue
+            claim = re.sub(r'\s+',' ',re.sub(r'^[?+]\d','?',line)[1:].split(' | ')[0].strip())
+            key = 'il:'+hashlib.sha1(claim.encode()).hexdigest()[:6]
+            if key in ids:
+                continue
+            node(key,'il',line[:2].strip()+' '+claim[:110],line,'x/il/'+path.name+'#L'+str(n))
+            for label in set(re.findall(r'(?<![:\w])(?:[FGNX]\d{2}|M\d{2,3})(?![:\w])|rev:\w+|bus:\d+',line)):
+                if label in ids:
+                    link(key,'about',label)
     for key, kind, body in db.execute("select id,kind,body from node"):
         if kind in ('memo','note','experiment','source','bus','kg','law','proof'):
             for label in set(re.findall(r'(?<!\w)(?:[FGN]\d{2}|M\d{2,3})(?!\w)',body)):

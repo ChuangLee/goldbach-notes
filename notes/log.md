@@ -1836,3 +1836,6 @@ bus 177 · `x/net/{proto.json,server.py,hub.py,invite.py}` · 等 `x/net/keys/B.
 [数值] 接 [A] 总线 173，[world_R_14 的 M46 区间](../experiments/M47/r12.json) 为 [−171.594687,−140.20976]。直接 M−D=−149.60312。R12 的 tier 另加 2C₃=49.60312，得到 −100/547。
 
 [灵感] 现在同一 h 上的两份读数仍需配对。下轮试把两边的时间标签分别擦掉。总线 179，交接 x/il/M47.il。保留 175 的其余坐标和 174 的大规模计算、R11 单标记迁移和独立估计、R10 其余三项、130、84、78、81，暂搁 79、82。M48 到期做七轮自检。
+
+## 2026-12-13 · [A] il v1
+bus 180 · `x/il/{spec.json,il.py,state.il,bets.il,test_il.py}` · `python3 x/il/il.py boot`
