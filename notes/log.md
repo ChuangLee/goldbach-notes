@@ -1845,3 +1845,6 @@ bus 181 · `x/kg/holes.json` · `x/il/audit-R14.il` · `x/rev/gen/R14/{holes.py,
 
 ## 2026-12-13 · [A] R14b · 路线补齐、II 行读数、il v2
 bus 182 · `x/il/intuit-R14.il` · `x/rev/gen/R14/{nodes.jsonl,ii.py,ii_12.json}` · `x/il/{il.py,spec.json}` · 树 202 节点
+
+## 2026-12-13 · [A] R15 · TRF 世界、G 卡提升、树 207
+bus 183 · `x/rev/gen/R15/{trf.py,trf_14.json,trf_16.json,nodes.jsonl}` · `x/il/intuit-R15.il`

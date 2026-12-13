@@ -7,11 +7,9 @@
 "G03",
 "G04",
 "G06",
-"G10",
 "G11",
 "G12",
 "G13",
-"G14",
 "G15",
 "G16",
 "G17",
@@ -75,17 +73,17 @@
 "note": "x/ideas 的判据是双侧统计量，x/rev 的世界是单侧权；没有提升，G 卡在假世界上的读数全空"
 },
 "tree": {
-"nodes": 202,
+"nodes": 207,
 "st": {
-"o": 99,
+"o": 102,
 "c": 30,
 "k": 21,
-"x": 10,
+"x": 11,
 "e": 7,
-"n": 35
+"n": 36
 },
-"open_without_pred": 57,
-"open": 99
+"open_without_pred": 60,
+"open": 102
 },
 "routes": {
 "coverage": {
@@ -130,7 +128,7 @@
 "notes": 12
 },
 "transference (Green-Tao, Shao)": {
-"tree": 6,
+"tree": 7,
 "cards": 1,
 "notes": 8
 },
