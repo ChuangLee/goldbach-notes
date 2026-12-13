@@ -1,0 +1,108 @@
+{"id":"FM-II17","kind":"lit","cls":"new","bet":7,"node":"II17","tool":"type-I-II-criterion","src":"arXiv:2407.14368","read":"I(1/2)+II(nu>=.1663) => C^->0 ; nu* in [.1616,.1663]"}
+{"id":"FM-I-alone","kind":"lit","cls":"dead","bet":0,"node":"FM21","tool":"type-I-II-criterion","src":"arXiv:2407.14368","read":"I(gamma<1) 加短 II 留出无素数的非负序列"}
+{"id":"LL-1.9","kind":"lit","cls":"near","bet":4,"node":"A19","tool":"","src":"arXiv:2606.05224","read":"(1+1.9) 无条件 ; 1.894 Wu"}
+{"id":"LL-1.4","kind":"lit","cls":"near","bet":3,"node":"A14","tool":"","src":"arXiv:2606.05224","read":"WEH(.999) => (1+1.4)"}
+{"id":"LL-switch","kind":"lit","cls":"dead","bet":0,"node":"A14","tool":"","src":"arXiv:2606.05224 sec 8","read":"切换原理只给上界"}
+{"id":"BG-siegel","kind":"lit","cls":"closed","bet":0,"node":"ZD","tool":"","src":"arXiv:2607.27282","read":"稀疏 HL => 无例外零点 ; GRH 已定理"}
+{"id":"MM-siegel","kind":"lit","cls":"closed","bet":0,"node":"ZD","tool":"","src":"arXiv:2112.11412","read":"弱 Goldbach 渐近 => 无 Siegel 零点"}
+{"id":"PA-7/12","kind":"lit","cls":"near","bet":2,"node":"EXC","tool":"","src":"arXiv:2610.15559","read":"E(X) << X^(7/12+eps)"}
+{"id":"LL-Epm","kind":"lit","cls":"near","bet":3,"node":"EPM","tool":"","src":"arXiv:2610.26756","read":"quasi-RH Theta<11/12 => E+-(N) << N^(1/2) log^100 ; RH 已定理故成立"}
+{"id":"GRV-avg","kind":"lit","cls":"near","bet":3,"node":"GRV","tool":"","src":"Granville 2007","read":"RH <=> 平均误差 x^(3/2+o(1)) ; mod q 版"}
+{"id":"FFQ-largeq","kind":"lit","cls":"near","bet":3,"node":"FFQ","tool":"","src":"arXiv:0912.1702; arXiv:1808.04001","read":"q 大则函数域 Goldbach ; 水平过 1/2 来自几何"}
+{"id":"DEN-half","kind":"lit","cls":"near","bet":5,"node":"DEN","tool":"","src":"arXiv:2405.18576","read":"相对密度 > 1/2 => A+A 含几乎全部偶数 ; 1/2 最优"}
+{"id":"DEN-matomaki","kind":"lit","cls":"near","bet":2,"node":"DEN","tool":"","src":"Matomaki","read":"密度 alpha => A+A 下密度 >= e^-gamma alpha / loglog(1/alpha)"}
+{"id":"TRF-example","kind":"lit","cls":"dead","bet":0,"node":"TRF","tool":"TRF","src":"arXiv:2405.18576","read":"密度 1-eps 的素数子集，和集漏正比例偶数"}
+{"id":"RND-as","kind":"lit","cls":"near","bet":1,"node":"RND","tool":"","src":"Cramer; Hawkins","read":"随机模型里根 a.s. 成立"}
+{"id":"TER-short","kind":"lit","cls":"near","bet":2,"node":"TER","tool":"","src":"arXiv:1610.02017","read":"三素数几乎相等 theta > 11/20"}
+{"id":"KLO-levels","kind":"lit","cls":"near","bet":4,"node":"KLO","tool":"","src":"BFI; Pascadi via arXiv:2606.05224","read":"4/7 进下界筛 ; 3/5 只进上界筛"}
+{"id":"GEH-6","kind":"lit","cls":"near","bet":2,"node":"GEH","tool":"","src":"arXiv:2306.17769","read":"GEH => 6 的大倍数 n : n 或 n-2 是两素数之和"}
+{"id":"audit-holes","kind":"read","cls":"infra","bet":0,"node":"","tool":"","src":"x/kg/holes.json","read":"充分条件 15 , 两世界读数齐 1 ; G 无 N 对照 12 ; 开且无谓词 57"}
+{"id":"lift-gap","kind":"read","cls":"new","bet":6,"node":"GADM","tool":"glift","src":"x/il/audit-R14.il","read":"x/ideas 双侧统计量与 x/rev 单侧权之间缺提升"}
+{"id":"II-no-shadow","kind":"read","cls":"dead","bet":0,"node":"II17","tool":"price-LP","src":"x/rev/gen/R14/ii_12.json","read":"II 算子范数行 @2^12 = -.2123 ; 有限影子 >= 2^30"}
+{"id":"tau-is-FM21","kind":"read","cls":"ledger","bet":0,"node":"FM21","tool":"price-LP","src":"x/rev/gen/R12","read":"tau* < 1 == FM21 的有限影子"}
+{"id":"TRF-ledger","kind":"world","cls":"ledger","bet":0,"node":"TRFw","tool":"TRF","src":"x/rev/gen/R15/trf_16.json","read":"TRF == 粗层清零不补偿 ; d=1 行 10.7..40.6 倍容差"}
+{"id":"glift-G14","kind":"read","cls":"new","bet":6,"node":"GLIFT","tool":"glift","src":"x/rev/gen/R15/trf_16.json","read":"G14 +.057 -> -.25..-.52 变号"}
+{"id":"glift-identity","kind":"read","cls":"new","bet":7,"node":"GADM","tool":"glift","src":"x/rev/gen/R15/trf_16.json","read":"质量恒等式 1 -> .72...92 ; G 卡数据档 := 恒等式内的标号"}
+{"id":"glift-row3-blind","kind":"read","cls":"ledger","bet":0,"node":"GLIFT","tool":"glift","src":"x/rev/gen/R15/trf_16.json","read":"G10 行 3 看不见 TRF : .096 -> .08...11"}
+{"id":"axes-one-cap","kind":"read","cls":"new","bet":6,"node":"AX3","tool":"price-LP","src":"x/il/intuit-R14.il","read":"a 轴、第三项轴、例外密度轴 == cap 曲面的三个截面"}
+{"id":"half-is-sign","kind":"read","cls":"new","bet":5,"node":"DENh","tool":"price-LP","src":"x/il/intuit-R14.il","read":"密度 1/2 == M-D 变号"}
+{"id":"UP-graph","kind":"upstream","cls":"infra","bet":0,"node":"UPG","tool":"","src":"x/kg/gp/tracks.json","read":"1406 缺口 59 轨道 634 边 ; 汇点 arc-budget, exceptions, li-liu-spectral"}
+{"id":"UP-T2-b1","kind":"upstream","cls":"new","bet":6,"node":"UPT2","tool":"type-I-II-criterion","src":"x/kg/gp/gaps.jsonl","read":"b1 带 n^.0625..n^.25 含 .1663 ; 六格里只 (1,1) 必要"}
+{"id":"UP-1.7693","kind":"upstream","cls":"near","bet":3,"node":"A177","tool":"","src":"x/kg/gp/gaps.jsonl","read":"目标 (1+1.7693) 计数 >= .0005"}
+{"id":"UP-balanced-chen","kind":"upstream","cls":"near","bet":3,"node":"UPBC","tool":"","src":"x/kg/gp/gaps.jsonl","read":"6k+4 几乎全是两个差 <= sqrt n 的 Chen 素数之和"}
+{"id":"UP-modcert-insufficient","kind":"upstream","cls":"ledger","bet":5,"node":"UPG","tool":"price-LP","src":"x/il/upstream.il","read":"168 个模数证书 == I 型行逐模数版，任意档不够"}
+{"id":"OA-chowla2","kind":"lit","cls":"new","bet":6,"node":"CH2","tool":"terminal-divisor-bins","src":"OpenAI 2026-10 family 007; arXiv:2610.17090","read":"两点 Chowla ; 搬到反射对则逐点杀 Liouville 世界"}
+{"id":"OA-signed-restriction","kind":"method","cls":"new","bet":6,"node":"SRL","tool":"signed-restriction","src":"OpenAI family 112","read":"筛权 == 带符号宽 b 合取组合 ; 奇偶障碍的开关引理写法"}
+{"id":"OA-tensor-price","kind":"method","cls":"new","bet":5,"node":"ATG","tool":"tensor-price","src":"OpenAI 2026-12-11","read":"cap*, tau*, 算子范数 == T_N 的三种价"}
+{"id":"OA-ERH-dedekind","kind":"lit","cls":"new","bet":4,"node":"ERHD","tool":"price-LP","src":"OpenAI 2026-12-11","read":"Chebotarev 行成已知数据 ; 非阿贝尔行是新一类"}
+{"id":"OA-abc-explicit","kind":"lit","cls":"closed","bet":1,"node":"ABCo","tool":"","src":"OpenAI 2026-12-11","read":"abc 显式上界 82 页 ; 本项目 ABC 已定理"}
+{"id":"OA-schanuel","kind":"lit","cls":"closed","bet":0,"node":"","tool":"tensor-price","src":"OpenAI 2026-12-11","read":"Schanuel 经周期与单值 ; 与根无直接边"}
+{"id":"OA-omega-9/4","kind":"method","cls":"near","bet":3,"node":"EDL","tool":"lower-bound-by-reduction","src":"Scientific American 2026-12-01","read":"下界经归约逼出指数 ; tau*, cap* 同型"}
+{"id":"OA-zero-detector","kind":"method","cls":"closed","bet":0,"node":"","tool":"saturated-witness-zero-detector","src":"OpenAI family 003","read":"零点探测 Re s > 7/8 ; RH 已定理"}
+{"id":"OA-instruments-other","kind":"method","cls":"near","bet":1,"node":"","tool":"","src":"arXiv:2610.17090","read":"Separated-weight interpolation, Triangular polynomial cells, Latent alphabet gadget, Shared-leg entropy inequality, hole relation"}
+{"id":"mining-cards","kind":"method","cls":"infra","bet":0,"node":"","tool":"","src":"arXiv:2610.17090","read":"每结果至多三件工具 + 四档判定 => x/kg/instruments.jsonl"}
+{"id":"ai-style","kind":"method","cls":"infra","bet":0,"node":"","tool":"ground-up-citation","src":"arXiv:2611.16527","read":"AI 引用 40% 在基础层 ; Jaccard .68 对 .37"}
+{"id":"TCS-ETH","kind":"rumour","cls":"near","bet":1,"node":"TCSr","tool":"","src":"聚合站","read":"定宽 #SAT 次指数计数 ; 无原文"}
+{"id":"TCS-VPVNP","kind":"rumour","cls":"near","bet":1,"node":"TCSr","tool":"","src":"聚合站","read":"VP != VNP ; 无原文"}
+{"id":"restrict-lambda","kind":"read","cls":"ledger","bet":0,"node":"SRL","tool":"signed-restriction","src":"x/rev/gen/R16/restrict_18.json","read":"lambda 限制后 = 底噪 ; I 型可见 .0002"}
+{"id":"restrict-parity-leak","kind":"read","cls":"new","bet":5,"node":"SRL","tool":"signed-restriction","src":"x/rev/gen/R16/restrict_18.json","read":"粗层上 1_P - 1_E2 仍有 .094 被 d in N^.25..N^.5 看见"}
+{"id":"reflection-blind","kind":"read","cls":"new","bet":7,"node":"REFL","tool":"signed-restriction","src":"x/rev/gen/R16/restrict_18.json","read":"反射把除数行可见度 .129 -> .0003 ; 根的障碍在反射"}
+{"id":"gp:theta-reflection","kind":"upstream","cls":"new","bet":5,"node":"","tool":"","src":"x/kg/gp/tracks.json","read":"两侧或双线性对象，不在 I 型数据的张成里 ; 缺口 95"}
+{"id":"gp:odd-character-interference","kind":"upstream","cls":"new","bet":4,"node":"","tool":"","src":"x/kg/gp/tracks.json","read":"两侧或双线性对象，不在 I 型数据的张成里 ; 缺口 112"}
+{"id":"gp:frontier-type2-dyadic-matrix","kind":"upstream","cls":"new","bet":6,"node":"","tool":"","src":"x/kg/gp/tracks.json","read":"两侧或双线性对象，不在 I 型数据的张成里 ; 缺口 59"}
+{"id":"gp:type2-dyadic-corner","kind":"upstream","cls":"new","bet":6,"node":"","tool":"","src":"x/kg/gp/tracks.json","read":"两侧或双线性对象，不在 I 型数据的张成里 ; 缺口 3"}
+{"id":"gp:signed-factor-windows","kind":"upstream","cls":"new","bet":4,"node":"","tool":"","src":"x/kg/gp/tracks.json","read":"两侧或双线性对象，不在 I 型数据的张成里 ; 缺口 22"}
+{"id":"gp:farey-inverse-sieve","kind":"upstream","cls":"new","bet":4,"node":"","tool":"","src":"x/kg/gp/tracks.json","read":"两侧或双线性对象，不在 I 型数据的张成里 ; 缺口 37"}
+{"id":"gp:dyadic-reflection","kind":"upstream","cls":"new","bet":5,"node":"","tool":"","src":"x/kg/gp/tracks.json","read":"两侧或双线性对象，不在 I 型数据的张成里 ; 缺口 21"}
+{"id":"gp:liouville-dilation","kind":"upstream","cls":"new","bet":6,"node":"","tool":"","src":"x/kg/gp/tracks.json","read":"两侧或双线性对象，不在 I 型数据的张成里 ; 缺口 28"}
+{"id":"gp:rough-fifth-parity","kind":"upstream","cls":"new","bet":6,"node":"","tool":"","src":"x/kg/gp/tracks.json","read":"两侧或双线性对象，不在 I 型数据的张成里 ; 缺口 30"}
+{"id":"gp:li-liu-spectral","kind":"upstream","cls":"new","bet":3,"node":"","tool":"","src":"x/kg/gp/tracks.json","read":"两侧或双线性对象，不在 I 型数据的张成里 ; 缺口 19"}
+{"id":"gp:frontier-spatial-sinc-conjectures","kind":"upstream","cls":"new","bet":3,"node":"","tool":"","src":"x/kg/gp/tracks.json","read":"两侧或双线性对象，不在 I 型数据的张成里 ; 缺口 5"}
+{"id":"gp:arc-budget","kind":"upstream","cls":"root","bet":2,"node":"","tool":"","src":"x/kg/gp/tracks.json","read":"逐点小弧节省，与根等价 ; 缺口 21"}
+{"id":"gp:minor-truncation","kind":"upstream","cls":"root","bet":2,"node":"","tool":"","src":"x/kg/gp/tracks.json","read":"逐点小弧节省，与根等价 ; 缺口 108"}
+{"id":"gp:bilinear-minor-dispersion","kind":"upstream","cls":"root","bet":2,"node":"","tool":"","src":"x/kg/gp/tracks.json","read":"逐点小弧节省，与根等价 ; 缺口 3"}
+{"id":"gp:vaughan-bilinear","kind":"upstream","cls":"root","bet":2,"node":"","tool":"","src":"x/kg/gp/tracks.json","read":"逐点小弧节省，与根等价 ; 缺口 6"}
+{"id":"gp:selberg-large-sieve-and-power-saving","kind":"upstream","cls":"root","bet":2,"node":"","tool":"","src":"x/kg/gp/tracks.json","read":"逐点小弧节省，与根等价 ; 缺口 3"}
+{"id":"gp:large-sieve-dispersion","kind":"upstream","cls":"root","bet":2,"node":"","tool":"","src":"x/kg/gp/tracks.json","read":"逐点小弧节省，与根等价 ; 缺口 4"}
+{"id":"gp:unconditional-circle-milestones","kind":"upstream","cls":"root","bet":2,"node":"","tool":"","src":"x/kg/gp/tracks.json","read":"逐点小弧节省，与根等价 ; 缺口 3"}
+{"id":"gp:wide-arc-signed-remainder","kind":"upstream","cls":"root","bet":2,"node":"","tool":"","src":"x/kg/gp/tracks.json","read":"逐点小弧节省，与根等价 ; 缺口 5"}
+{"id":"gp:frontier-medium-arc-scales","kind":"upstream","cls":"root","bet":2,"node":"","tool":"","src":"x/kg/gp/tracks.json","read":"逐点小弧节省，与根等价 ; 缺口 8"}
+{"id":"gp:ratios-conditional","kind":"upstream","cls":"root","bet":2,"node":"","tool":"","src":"x/kg/gp/tracks.json","read":"逐点小弧节省，与根等价 ; 缺口 3"}
+{"id":"gp:exceptions","kind":"upstream","cls":"near","bet":2,"node":"","tool":"","src":"x/kg/gp/tracks.json","read":"平均轴或加项轴上的近邻 ; 缺口 110"}
+{"id":"gp:exception-density-bridge","kind":"upstream","cls":"near","bet":2,"node":"","tool":"","src":"x/kg/gp/tracks.json","read":"平均轴或加项轴上的近邻 ; 缺口 3"}
+{"id":"gp:exceptional-set-four-sevenths","kind":"upstream","cls":"near","bet":2,"node":"","tool":"","src":"x/kg/gp/tracks.json","read":"平均轴或加项轴上的近邻 ; 缺口 5"}
+{"id":"gp:linnik-all-range","kind":"upstream","cls":"near","bet":2,"node":"","tool":"","src":"x/kg/gp/tracks.json","read":"平均轴或加项轴上的近邻 ; 缺口 55"}
+{"id":"gp:weak-chen-bounds","kind":"upstream","cls":"near","bet":2,"node":"","tool":"","src":"x/kg/gp/tracks.json","read":"平均轴或加项轴上的近邻 ; 缺口 1"}
+{"id":"gp:finite-and-ternary-bridges","kind":"upstream","cls":"near","bet":2,"node":"","tool":"","src":"x/kg/gp/tracks.json","read":"平均轴或加项轴上的近邻 ; 缺口 2"}
+{"id":"gp:rh-strip-geometry","kind":"upstream","cls":"closed","bet":0,"node":"","tool":"","src":"x/kg/gp/tracks.json","read":"RH、GRH 已定理 ; 缺口 10"}
+{"id":"gp:rh-zero-blocks","kind":"upstream","cls":"closed","bet":0,"node":"","tool":"","src":"x/kg/gp/tracks.json","read":"RH、GRH 已定理 ; 缺口 10"}
+{"id":"gp:rh-euler-loss","kind":"upstream","cls":"closed","bet":0,"node":"","tool":"","src":"x/kg/gp/tracks.json","read":"RH、GRH 已定理 ; 缺口 10"}
+{"id":"gp:rh-residue-blocks","kind":"upstream","cls":"closed","bet":0,"node":"","tool":"","src":"x/kg/gp/tracks.json","read":"RH、GRH 已定理 ; 缺口 10"}
+{"id":"gp:rh-moving-weights","kind":"upstream","cls":"closed","bet":0,"node":"","tool":"","src":"x/kg/gp/tracks.json","read":"RH、GRH 已定理 ; 缺口 11"}
+{"id":"gp:rh-pair-errors","kind":"upstream","cls":"closed","bet":0,"node":"","tool":"","src":"x/kg/gp/tracks.json","read":"RH、GRH 已定理 ; 缺口 10"}
+{"id":"gp:rh-grh-windows","kind":"upstream","cls":"closed","bet":0,"node":"","tool":"","src":"x/kg/gp/tracks.json","read":"RH、GRH 已定理 ; 缺口 14"}
+{"id":"gp:rh-central-support","kind":"upstream","cls":"closed","bet":0,"node":"","tool":"","src":"x/kg/gp/tracks.json","read":"RH、GRH 已定理 ; 缺口 11"}
+{"id":"gp:frontier-grh-and-zero-chains","kind":"upstream","cls":"closed","bet":0,"node":"","tool":"","src":"x/kg/gp/tracks.json","read":"RH、GRH 已定理 ; 缺口 9"}
+{"id":"gp:character-arc-windows","kind":"upstream","cls":"closed","bet":0,"node":"","tool":"","src":"x/kg/gp/tracks.json","read":"RH、GRH 已定理 ; 缺口 9"}
+{"id":"gp:deuring-heilbronn-and-25b-cert","kind":"upstream","cls":"closed","bet":0,"node":"","tool":"","src":"x/kg/gp/tracks.json","read":"RH、GRH 已定理 ; 缺口 2"}
+{"id":"gp:modulus-certificates","kind":"upstream","cls":"ledger","bet":1,"node":"","tool":"","src":"x/kg/gp/tracks.json","read":"大弧与 I 型档数据，任意精度留世界 ; 缺口 168"}
+{"id":"gp:major-arc-model-assembly","kind":"upstream","cls":"ledger","bet":1,"node":"","tool":"","src":"x/kg/gp/tracks.json","read":"大弧与 I 型档数据，任意精度留世界 ; 缺口 4"}
+{"id":"gp:arc-perturbation","kind":"upstream","cls":"ledger","bet":1,"node":"","tool":"","src":"x/kg/gp/tracks.json","read":"大弧与 I 型档数据，任意精度留世界 ; 缺口 7"}
+{"id":"gp:rational-model","kind":"upstream","cls":"ledger","bet":1,"node":"","tool":"","src":"x/kg/gp/tracks.json","read":"大弧与 I 型档数据，任意精度留世界 ; 缺口 10"}
+{"id":"gp:bv-endpoint-split","kind":"upstream","cls":"ledger","bet":1,"node":"","tool":"","src":"x/kg/gp/tracks.json","read":"大弧与 I 型档数据，任意精度留世界 ; 缺口 1"}
+{"id":"gp:explicit-sieve-analytic-inputs","kind":"upstream","cls":"ledger","bet":1,"node":"","tool":"","src":"x/kg/gp/tracks.json","read":"大弧与 I 型档数据，任意精度留世界 ; 缺口 46"}
+{"id":"gp:explicit-skirt-inputs","kind":"upstream","cls":"ledger","bet":1,"node":"","tool":"","src":"x/kg/gp/tracks.json","read":"大弧与 I 型档数据，任意精度留世界 ; 缺口 8"}
+{"id":"gp:explicit-major-and-ten-billion","kind":"upstream","cls":"ledger","bet":1,"node":"","tool":"","src":"x/kg/gp/tracks.json","read":"大弧与 I 型档数据，任意精度留世界 ; 缺口 2"}
+{"id":"gp:series","kind":"upstream","cls":"ledger","bet":1,"node":"","tool":"","src":"x/kg/gp/tracks.json","read":"大弧与 I 型档数据，任意精度留世界 ; 缺口 13"}
+{"id":"gp:residues","kind":"upstream","cls":"ledger","bet":1,"node":"","tool":"","src":"x/kg/gp/tracks.json","read":"大弧与 I 型档数据，任意精度留世界 ; 缺口 10"}
+{"id":"gp:progressions","kind":"upstream","cls":"ledger","bet":1,"node":"","tool":"","src":"x/kg/gp/tracks.json","read":"大弧与 I 型档数据，任意精度留世界 ; 缺口 16"}
+{"id":"gp:representations","kind":"upstream","cls":"infra","bet":0,"node":"","tool":"","src":"x/kg/gp/tracks.json","read":"定义与搬运 ; 缺口 111"}
+{"id":"gp:powers","kind":"upstream","cls":"infra","bet":0,"node":"","tool":"","src":"x/kg/gp/tracks.json","read":"定义与搬运 ; 缺口 11"}
+{"id":"gp:fourier","kind":"upstream","cls":"infra","bet":0,"node":"","tool":"","src":"x/kg/gp/tracks.json","read":"定义与搬运 ; 缺口 13"}
+{"id":"gp:integrals","kind":"upstream","cls":"infra","bet":0,"node":"","tool":"","src":"x/kg/gp/tracks.json","read":"定义与搬运 ; 缺口 12"}
+{"id":"gp:finite-rfc-second","kind":"upstream","cls":"infra","bet":0,"node":"","tool":"","src":"x/kg/gp/tracks.json","read":"定义与搬运 ; 缺口 8"}
+{"id":"gp:finite-rfc-third","kind":"upstream","cls":"infra","bet":0,"node":"","tool":"","src":"x/kg/gp/tracks.json","read":"定义与搬运 ; 缺口 50"}
+{"id":"gp:finite-rfc-fourth","kind":"upstream","cls":"infra","bet":0,"node":"","tool":"","src":"x/kg/gp/tracks.json","read":"定义与搬运 ; 缺口 3"}
+{"id":"gp:effective-threshold-bridge","kind":"upstream","cls":"infra","bet":0,"node":"","tool":"","src":"x/kg/gp/tracks.json","read":"定义与搬运 ; 缺口 2"}
+{"id":"gp:frontier-moment-antispike","kind":"upstream","cls":"dead","bet":0,"node":"","tool":"","src":"x/kg/gp/tracks.json","read":"上游已反驳或退役 ; 缺口 18"}
+{"id":"gp:deep-moment-refutation","kind":"upstream","cls":"dead","bet":0,"node":"","tool":"","src":"x/kg/gp/tracks.json","read":"上游已反驳或退役 ; 缺口 1"}

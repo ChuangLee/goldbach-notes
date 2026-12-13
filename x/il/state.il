@@ -32,3 +32,4 @@ x M46 边际 ^ 三元余数表 => M-D > 0 | by:experiments/M47/silent.z | src:ex
 > II17 : nu* in [.1616,.1663] , 有限影子 >= 2^30 | dep:arXiv:2407.14368 | scale:2^30 | why:x/rev/gen/R14/ii.py
 ~ 树 = 207 节点 ; TRF 世界入树 ; glift 给 G 卡第一批假读数（G14 变号，恒等式破）| src:x/rev/gen/R15/trf_16.json
 ~ 树 = 218 节点 ; 工具登记 x/kg/instruments.jsonl = 14 件 ; 反射后除数行可见度 = .0003 | src:x/rev/gen/R16/restrict_18.json
+~ 发现总账 = 108 条（new 24 , near 24 , ledger 16 , closed 16 , infra 12 , root 10 , dead 6）; 树 = 225 节点 | src:x/kg/findings.jsonl

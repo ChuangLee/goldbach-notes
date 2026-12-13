@@ -24,6 +24,7 @@ out = dict(
   tree=dict(nodes=len(tree), st=dict(st), open_without_pred=sum(1 for t in tree.values() if t["st"] == "o" and not t["pred"]), open=st["o"]),
   routes=dict(coverage=cov, tree_missing=[k for k, v in cov.items() if v["tree"] == 0], nowhere=[k for k, v in cov.items() if not any(v.values())]),
   upstream=(lambda u: dict(gaps=u["gaps"], tracks=len(u["tracks"]), sinks=u["sinks"], tracks_not_in_tree=u["not_in_tree"]))(json.load(open(os.path.join(R, "x/kg/gp/tracks.json")))) if os.path.exists(os.path.join(R, "x/kg/gp/tracks.json")) else None,
+  findings=(lambda fr: dict(n=len(fr), cls=dict(collections.Counter(r["cls"] for r in fr)), without_tree_node=[r["id"] for r in fr if r["cls"] in ("new", "near", "dead") and not r["id"].startswith("gp:") and r.get("node") not in tree]))(J("x/kg/findings.jsonl")) if os.path.exists(os.path.join(R, "x/kg/findings.jsonl")) else None,
   necessary_side=dict(nodes=[i for i in coords if coords[i].get("cls") == "necessary-side"], note="无解的推论（必要侧）只有 N 卡与一条 coords，没有可执行谓词"))
 json.dump(out, open(os.path.join(R, "x/kg/holes.json"), "w"), ensure_ascii=False, indent=0)
 print(json.dumps({k: (v if k != "routes" else {"tree_missing": v["tree_missing"], "nowhere": v["nowhere"]}) for k, v in out.items()}, ensure_ascii=False, indent=0))

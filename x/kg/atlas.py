@@ -242,6 +242,20 @@ def populate(db, fingerprint):
             node('gp:'+t['id'],'upstream-track',t['title'],t,'x/kg/gp/tracks.json')
         for t in gp['tracks']:
             link('gp:'+t['id'],'feeds',*('gp:'+f for f in t['feeds']))
+    for path, kind, pre in (('x/kg/instruments.jsonl','instrument','tool:'),('x/kg/findings.jsonl','finding','find:')):
+        if (ROOT / path).exists():
+            for row in records(path):
+                key = pre + row['id']
+                if key in ids:
+                    continue
+                node(key, kind, (row.get('cls') or row.get('verdict') or '')+' '+row['id'], row, path)
+    if (ROOT / 'x/kg/findings.jsonl').exists():
+        for row in records('x/kg/findings.jsonl'):
+            key = 'find:'+row['id']
+            link(key,'lands',*(k for k in ['rev:'+row.get('node','')] if k in ids))
+            link(key,'uses',*(k for k in ('tool:'+t for t in row.get('tool','').split()) if k in ids))
+            if row['id'].startswith('gp:') and row['id'] in ids:
+                link(key,'judges',row['id'])
     for row in records('x/kg/coords.jsonl'):
         key = 'coord:'+row['id']
         node(key,'coord',row.get('cls','')+' '+row['id'],row,'x/kg/coords.jsonl')

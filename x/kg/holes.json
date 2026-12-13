@@ -73,17 +73,17 @@
 "note": "x/ideas 的判据是双侧统计量，x/rev 的世界是单侧权；没有提升，G 卡在假世界上的读数全空"
 },
 "tree": {
-"nodes": 211,
+"nodes": 225,
 "st": {
-"o": 102,
-"c": 30,
+"o": 107,
+"c": 34,
 "k": 21,
 "x": 11,
 "e": 7,
-"n": 40
+"n": 45
 },
-"open_without_pred": 60,
-"open": 102
+"open_without_pred": 65,
+"open": 107
 },
 "routes": {
 "coverage": {
@@ -108,7 +108,7 @@
 "notes": 33
 },
 "exceptional set": {
-"tree": 4,
+"tree": 5,
 "cards": 1,
 "notes": 90
 },
@@ -118,7 +118,7 @@
 "notes": 34
 },
 "Linnik powers of two": {
-"tree": 2,
+"tree": 4,
 "cards": 2,
 "notes": 17
 },
@@ -148,7 +148,7 @@
 "notes": 2
 },
 "Heath-Brown identity / Vaughan": {
-"tree": 6,
+"tree": 7,
 "cards": 2,
 "notes": 56
 },
@@ -163,7 +163,7 @@
 "notes": 12
 },
 "Chen / switching": {
-"tree": 11,
+"tree": 13,
 "cards": 2,
 "notes": 51
 },
@@ -173,12 +173,12 @@
 "notes": 75
 },
 "Chowla / Liouville": {
-"tree": 13,
+"tree": 16,
 "cards": 2,
 "notes": 231
 },
 "Li-Liu spectral": {
-"tree": 15,
+"tree": 16,
 "cards": 1,
 "notes": 38
 },
@@ -188,7 +188,7 @@
 "notes": 16
 },
 "ABC route": {
-"tree": 3,
+"tree": 5,
 "cards": 9,
 "notes": 102
 }
@@ -244,6 +244,21 @@
 "unconditional-circle-milestones",
 "vaughan-bilinear",
 "wide-arc-signed-remainder"
+]
+},
+"findings": {
+"n": 108,
+"cls": {
+"new": 24,
+"dead": 6,
+"near": 24,
+"closed": 16,
+"infra": 12,
+"ledger": 16,
+"root": 10
+},
+"without_tree_node": [
+"OA-instruments-other"
 ]
 },
 "necessary_side": {
