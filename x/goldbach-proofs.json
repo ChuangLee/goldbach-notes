@@ -1,8 +1,8 @@
 {
   "repo": "CGandGameEngineLearner/goldbach-proofs",
   "branch": "main",
-  "last_checked_sha": "a23cd1b733c14b116da0467ee4fd52564c47d06d",
-  "commit_utc": "2026-12-13T02:44:49Z",
+  "last_checked_sha": "ebbbbbcdaffb64f013b1b3af4d6e3049740e41be",
+  "commit_utc": "2026-12-13T03:15:46Z",
   "initial_snapshot": "5e4ba051a2c84b5170d8bc807e45a832722a23be",
   "priority_paths": [
     "research/ROADMAP.md",
@@ -8359,46 +8359,330 @@
         74,
         100
       ]
+    },
+    {
+      "id": "Conjectures.Erdos.P324",
+      "path": "lean/Conjectures/Erdos/P324.lean",
+      "commit": "ebbbbbcdaffb64f013b1b3af4d6e3049740e41be",
+      "blob": "ff3f67f052a4cdf2f2a0ec13b9b8313e425788f0",
+      "lines": [
+        466,
+        471
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.FixedEvenDirectSpectrumBudgetCentralCount",
+      "path": "lean/Conjectures/Goldbach/FixedEvenDirectSpectrumBudgetCentralCount.lean",
+      "commit": "ebbbbbcdaffb64f013b1b3af4d6e3049740e41be",
+      "blob": "a312473e08528e06ecaf8b9b9e4f19de2300a161",
+      "lines": [
+        654,
+        689
+      ]
+    },
+    {
+      "id": "Conjectures.JoshiAbc.OpenaiAssemblyObstruction",
+      "path": "lean/Conjectures/JoshiAbc/OpenaiAssemblyObstruction.lean",
+      "commit": "ebbbbbcdaffb64f013b1b3af4d6e3049740e41be",
+      "blob": "d441f4c61794b740318bac6d1126869ab6c6c3ff",
+      "lines": [
+        10,
+        11
+      ]
+    },
+    {
+      "id": "Conjectures.JoshiAbc.OpenaiRationalProbes",
+      "path": "lean/Conjectures/JoshiAbc/OpenaiRationalProbes.lean",
+      "commit": "ebbbbbcdaffb64f013b1b3af4d6e3049740e41be",
+      "blob": "a0a058cf43a2756b24af4e17204b33d3f847440a",
+      "lines": [
+        10,
+        11
+      ]
+    },
+    {
+      "id": "Conjectures.JoshiAbc.OpenaiRationalReduction",
+      "path": "lean/Conjectures/JoshiAbc/OpenaiRationalReduction.lean",
+      "commit": "ebbbbbcdaffb64f013b1b3af4d6e3049740e41be",
+      "blob": "f812f4a2f41ea2629be48e60eae0634f647e2680",
+      "lines": [
+        10,
+        16
+      ]
+    },
+    {
+      "id": "Conjectures.JoshiAbc.OpenaiTensorCost",
+      "path": "lean/Conjectures/JoshiAbc/OpenaiTensorCost.lean",
+      "commit": "ebbbbbcdaffb64f013b1b3af4d6e3049740e41be",
+      "blob": "8d2e1213c47ccaba5bb9b098eac408e4558d8acf",
+      "lines": [
+        10,
+        12
+      ]
+    },
+    {
+      "id": "Conjectures.JoshiAbc.OpenaiWittCertificates",
+      "path": "lean/Conjectures/JoshiAbc/OpenaiWittCertificates.lean",
+      "commit": "ebbbbbcdaffb64f013b1b3af4d6e3049740e41be",
+      "blob": "0554481afa169ba432ee774838a372d6db30d8f9",
+      "lines": [
+        11,
+        13
+      ]
+    },
+    {
+      "id": "Conjectures.JoshiAbc.OpenaiWittVanishing",
+      "path": "lean/Conjectures/JoshiAbc/OpenaiWittVanishing.lean",
+      "commit": "ebbbbbcdaffb64f013b1b3af4d6e3049740e41be",
+      "blob": "29737cae1ea4476d06970892602ba52015312182",
+      "lines": [
+        12,
+        14
+      ]
+    },
+    {
+      "id": "Conjectures.Erdos.SmoothTriplesCrtLevelDivisorGate",
+      "path": "lean/Conjectures/Erdos/SmoothTriplesCrtLevelDivisorGate.lean",
+      "commit": "ebbbbbcdaffb64f013b1b3af4d6e3049740e41be",
+      "blob": "c26082765df58b8cef6547601d108787d19de264",
+      "lines": [
+        3,
+        10
+      ]
+    },
+    {
+      "id": "Conjectures.Erdos.SmoothTriplesEndpointPrimeSeparation",
+      "path": "lean/Conjectures/Erdos/SmoothTriplesEndpointPrimeSeparation.lean",
+      "commit": "ebbbbbcdaffb64f013b1b3af4d6e3049740e41be",
+      "blob": "9948c22c27ddc581df5b26ecad1334398a29e981",
+      "lines": [
+        4,
+        10
+      ]
+    },
+    {
+      "id": "Conjectures.Erdos.SmoothTriplesOverlapPenalty",
+      "path": "lean/Conjectures/Erdos/SmoothTriplesOverlapPenalty.lean",
+      "commit": "ebbbbbcdaffb64f013b1b3af4d6e3049740e41be",
+      "blob": "cac0996637820572639aafca5e95db05f552a27f",
+      "lines": [
+        16,
+        26
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.FixedEvenBesselWindowNegativeMultipleMargin",
+      "path": "lean/Conjectures/Goldbach/FixedEvenBesselWindowNegativeMultipleMargin.lean",
+      "commit": "ebbbbbcdaffb64f013b1b3af4d6e3049740e41be",
+      "blob": "0d0cf21fe2e0785b996d80a82864feaa45783c10",
+      "lines": [
+        9,
+        33
+      ]
+    },
+    {
+      "id": "Conjectures.EmberEdisonNumberTheory.FrontierDs7CertificateD6",
+      "path": "lean/Conjectures/EmberEdisonNumberTheory/FrontierDs7CertificateD6.lean",
+      "commit": "ebbbbbcdaffb64f013b1b3af4d6e3049740e41be",
+      "blob": "8e2a8fbc5e0319fb79d486a5e848dd5ea6dad070",
+      "lines": [
+        12,
+        20
+      ]
+    },
+    {
+      "id": "Conjectures.Erdos.SmoothTriplesBinomialConvolutionGram",
+      "path": "lean/Conjectures/Erdos/SmoothTriplesBinomialConvolutionGram.lean",
+      "commit": "ebbbbbcdaffb64f013b1b3af4d6e3049740e41be",
+      "blob": "d36cee999865bc960461ea50cbc6fb1904699ae2",
+      "lines": [
+        34,
+        41
+      ]
+    },
+    {
+      "id": "Conjectures.Erdos.SmoothTriplesLayerProjectionIdentity",
+      "path": "lean/Conjectures/Erdos/SmoothTriplesLayerProjectionIdentity.lean",
+      "commit": "ebbbbbcdaffb64f013b1b3af4d6e3049740e41be",
+      "blob": "be2441ad4df63abb2bda81052b204aa5228a1f8c",
+      "lines": [
+        36,
+        45
+      ]
+    },
+    {
+      "id": "Conjectures.EmberEdisonNumberTheory.FrontierDs4Certificate",
+      "path": "lean/Conjectures/EmberEdisonNumberTheory/FrontierDs4Certificate.lean",
+      "commit": "ebbbbbcdaffb64f013b1b3af4d6e3049740e41be",
+      "blob": "176b6a097b8fe2b7f8adb7ee0b3a2385d448755c",
+      "lines": [
+        17,
+        18
+      ]
+    },
+    {
+      "id": "Conjectures.EmberEdisonNumberTheory.FrontierTypeI2FourthMoment",
+      "path": "lean/Conjectures/EmberEdisonNumberTheory/FrontierTypeI2FourthMoment.lean",
+      "commit": "ebbbbbcdaffb64f013b1b3af4d6e3049740e41be",
+      "blob": "5fbd5cb290fff768baaeced35540538ed98e22cd",
+      "lines": [
+        14,
+        15
+      ]
+    },
+    {
+      "id": "Conjectures.Erdos.SmoothTriplesCofactorEulerProduct",
+      "path": "lean/Conjectures/Erdos/SmoothTriplesCofactorEulerProduct.lean",
+      "commit": "ebbbbbcdaffb64f013b1b3af4d6e3049740e41be",
+      "blob": "b2b77b1a14bc1927d2b97488568744170b082020",
+      "lines": [
+        1226,
+        1242
+      ]
+    },
+    {
+      "id": "Conjectures.Erdos.SmoothTriplesGcdTailDegree",
+      "path": "lean/Conjectures/Erdos/SmoothTriplesGcdTailDegree.lean",
+      "commit": "ebbbbbcdaffb64f013b1b3af4d6e3049740e41be",
+      "blob": "98ce6a98fafa865da16255587167a8eba5bfccf0",
+      "lines": [
+        80,
+        87
+      ]
+    },
+    {
+      "id": "Conjectures.Erdos.SmoothTriplesKloostermanPrimeGram",
+      "path": "lean/Conjectures/Erdos/SmoothTriplesKloostermanPrimeGram.lean",
+      "commit": "ebbbbbcdaffb64f013b1b3af4d6e3049740e41be",
+      "blob": "41312947dec3f80685a89a8a029a568c86894ef1",
+      "lines": [
+        19,
+        30
+      ]
+    },
+    {
+      "id": "Conjectures.Erdos.SmoothTriplesLagDivisorRegroup",
+      "path": "lean/Conjectures/Erdos/SmoothTriplesLagDivisorRegroup.lean",
+      "commit": "ebbbbbcdaffb64f013b1b3af4d6e3049740e41be",
+      "blob": "9b911f2b75c1a24179b9e21f1a15063ebd0d5fba",
+      "lines": [
+        9,
+        19
+      ]
+    },
+    {
+      "id": "Conjectures.Erdos.SmoothTriplesPoissonPolynomialTransfer",
+      "path": "lean/Conjectures/Erdos/SmoothTriplesPoissonPolynomialTransfer.lean",
+      "commit": "ebbbbbcdaffb64f013b1b3af4d6e3049740e41be",
+      "blob": "d224b9d240ef169fe98c5cb021234dbb3bd42b1c",
+      "lines": [
+        396,
+        410
+      ]
+    },
+    {
+      "id": "Conjectures.Erdos.SmoothTriplesRankinDivisorTail",
+      "path": "lean/Conjectures/Erdos/SmoothTriplesRankinDivisorTail.lean",
+      "commit": "ebbbbbcdaffb64f013b1b3af4d6e3049740e41be",
+      "blob": "b9dad55711c31b943d7e0002e939d660f6b3b33e",
+      "lines": [
+        408,
+        418
+      ]
+    },
+    {
+      "id": "Conjectures.Erdos.SmoothTriplesShortLagWindow",
+      "path": "lean/Conjectures/Erdos/SmoothTriplesShortLagWindow.lean",
+      "commit": "ebbbbbcdaffb64f013b1b3af4d6e3049740e41be",
+      "blob": "ddb3c5bb8fc93f15e2e4723b7003c21acd8a7821",
+      "lines": [
+        7,
+        14
+      ]
+    },
+    {
+      "id": "Conjectures.Erdos.SmoothTriplesSmallRowMass",
+      "path": "lean/Conjectures/Erdos/SmoothTriplesSmallRowMass.lean",
+      "commit": "ebbbbbcdaffb64f013b1b3af4d6e3049740e41be",
+      "blob": "6d284ae77f120cd664cd86af87172dcd6bbdcc9b",
+      "lines": [
+        92,
+        105
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.LinnikOrderGroupedSharedLoss",
+      "path": "lean/Conjectures/Goldbach/LinnikOrderGroupedSharedLoss.lean",
+      "commit": "ebbbbbcdaffb64f013b1b3af4d6e3049740e41be",
+      "blob": "2520d1fe31f48c0f2efb2945eb46b267e90e419e",
+      "lines": [
+        5,
+        12
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.PolynomialTripleCollisions",
+      "path": "lean/Conjectures/Goldbach/PolynomialTripleCollisions.lean",
+      "commit": "ebbbbbcdaffb64f013b1b3af4d6e3049740e41be",
+      "blob": "278be7c247d6ad3920d368ab12dd964724926d5f",
+      "lines": [
+        127,
+        131
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.RedSmallRadicalWindowCount",
+      "path": "lean/Conjectures/Goldbach/RedSmallRadicalWindowCount.lean",
+      "commit": "ebbbbbcdaffb64f013b1b3af4d6e3049740e41be",
+      "blob": "3b1054d20e256459d5e2d252e2308f262f2e5ff2",
+      "lines": [
+        117,
+        124
+      ]
+    },
+    {
+      "id": "Conjectures.JoshiAbc.OpenaiFiniteObstruction",
+      "path": "lean/Conjectures/JoshiAbc/OpenaiFiniteObstruction.lean",
+      "commit": "ebbbbbcdaffb64f013b1b3af4d6e3049740e41be",
+      "blob": "0f8d325506a98795c7ac8e7bb5923d48366e8052",
+      "lines": [
+        11,
+        12
+      ]
     }
   ],
   "last_scan": {
-    "notes": "experiments/M39/UPSTREAM.md",
+    "notes": "experiments/M40/UPSTREAM.md",
     "segments": [
       {
-        "base": "36cc0debf35e2aec2b02c74229cd0bd9ab32472a",
-        "head": "00cd1e3b4b74b60b9b8a1d5d148d8568a40fe6a7",
-        "commits": 2,
-        "files": 228
+        "base": "a23cd1b733c14b116da0467ee4fd52564c47d06d",
+        "head": "04786e28e4623500e560d08b8c51ae6ed0f6e56f",
+        "commits": 11,
+        "files": 72
       },
       {
-        "base": "00cd1e3b4b74b60b9b8a1d5d148d8568a40fe6a7",
-        "head": "ff21042f0117463e444ad3aa5ad4f8090a28ebee",
-        "commits": 2,
-        "files": 86
+        "base": "04786e28e4623500e560d08b8c51ae6ed0f6e56f",
+        "head": "34e4ba3753c147e41062e9de30341ab2c685081b",
+        "commits": 5,
+        "files": 9
       },
       {
-        "base": "ff21042f0117463e444ad3aa5ad4f8090a28ebee",
-        "head": "6644c37e589a61f9f02f5b3a68c7b102b5db9c16",
+        "base": "34e4ba3753c147e41062e9de30341ab2c685081b",
+        "head": "f49c4bbdfc9836fc6ada7d02bf9747a0f790992b",
         "commits": 4,
-        "files": 141
+        "files": 204
       },
       {
-        "base": "6644c37e589a61f9f02f5b3a68c7b102b5db9c16",
-        "head": "41ef99f0204e24a8f12c762b0f111ade1c4b8104",
-        "commits": 4,
-        "files": 115
-      },
-      {
-        "base": "41ef99f0204e24a8f12c762b0f111ade1c4b8104",
-        "head": "a23cd1b733c14b116da0467ee4fd52564c47d06d",
-        "commits": 4,
-        "files": 55
+        "base": "f49c4bbdfc9836fc6ada7d02bf9747a0f790992b",
+        "head": "ebbbbbcdaffb64f013b1b3af4d6e3049740e41be",
+        "commits": 15,
+        "files": 93
       }
     ],
     "related_branches": [
       {
-        "branch": "codex/goldbach-dyadic-entropy-floor",
-        "commit": "85f36356108d842bee940f0e354485552ca4e083"
+        "branch": "codex/goldbach-wheel-error-decay",
+        "commit": "03d45379f40a8f26981ec3168d9fb2d34ece252d"
       }
     ]
   }
