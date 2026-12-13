@@ -1,8 +1,8 @@
 {
   "repo": "CGandGameEngineLearner/goldbach-proofs",
   "branch": "main",
-  "last_checked_sha": "ef86c8cf0973cda7d79612cc4c2e2555dd69f720",
-  "commit_utc": "2026-12-13T07:23:11Z",
+  "last_checked_sha": "9c0b83560af843770b54e01cfc85b285d2812042",
+  "commit_utc": "2026-12-13T07:54:22Z",
   "initial_snapshot": "5e4ba051a2c84b5170d8bc807e45a832722a23be",
   "priority_paths": [
     "research/ROADMAP.md",
@@ -9209,22 +9209,42 @@
         2125,
         2143
       ]
+    },
+    {
+      "id": "Conjectures.TwinPrimes.FqtBezoutUnitsAndProgressionAvg",
+      "path": "lean/Conjectures/TwinPrimes/FqtBezoutUnitsAndProgressionAvg.lean",
+      "commit": "9c0b83560af843770b54e01cfc85b285d2812042",
+      "blob": "cd059823474f40d1021f95a018db9ef8d61d28b0",
+      "lines": [
+        894,
+        920
+      ]
+    },
+    {
+      "id": "Conjectures.TwinPrimes.FqtPoleDecoupling",
+      "path": "lean/Conjectures/TwinPrimes/FqtPoleDecoupling.lean",
+      "commit": "9c0b83560af843770b54e01cfc85b285d2812042",
+      "blob": "05c21aa27ad2087750a2e8dfdc6dd1edcaa145a6",
+      "lines": [
+        3,
+        9
+      ]
     }
   ],
   "last_scan": {
-    "notes": "experiments/M48/UPSTREAM.md",
+    "notes": "experiments/M49/UPSTREAM.md",
     "segments": [
       {
-        "base": "f25da54f02efce605c5fbd9f317fc94a02b57108",
-        "head": "ef86c8cf0973cda7d79612cc4c2e2555dd69f720",
-        "commits": 7,
-        "files": 7
+        "base": "ef86c8cf0973cda7d79612cc4c2e2555dd69f720",
+        "head": "9c0b83560af843770b54e01cfc85b285d2812042",
+        "commits": 4,
+        "files": 2
       }
     ],
     "related_branches": [
       {
-        "branch": "codex/goldbach-periodic-error",
-        "commit": "04f1bb9362dc6aeef559f3424805566bc311cd18"
+        "branch": "codex/goldbach-transference-thresholds",
+        "commit": "8211aaedb8fd22cca0fdb1b02938b4d8fd94a31b"
       }
     ]
   }

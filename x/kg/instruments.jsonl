@@ -12,3 +12,4 @@
 {"id": "saturated-witness-zero-detector", "verdict": "unclear", "from": "OpenAI 003", "does": "零点探测"}
 {"id": "type-I-II-criterion", "verdict": "incremental", "from": "Ford-Maynard", "does": "I/II 型区间上 C^- 的正性判据"}
 {"id": "ground-up-citation", "verdict": "incremental", "from": "arXiv:2611.16527", "does": "AI 证明 40% 引用落在基础层；图的引用深度作度量"}
+{"id":"M49-fork","verdict":"new","from":"B","does":"同一八格写入的不同中途欠量。换序执行格内相消与跨世界同行选择，再输出使共同操作可行的格内交换。","src":"experiments/M49/fork.py"}
