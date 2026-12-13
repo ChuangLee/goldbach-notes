@@ -25,3 +25,8 @@
 +9 rev:DHL : compute |G(it)| on t in [-N,N] at 2^20 , locate large values , test whether they sit on zeros of zeta/L only | need:FFT in log(N-p) , 2^20 points
 x X16 second moment => a row beyond the mark count | by:E2 = marks^2/L within 1% at three N | via:569a10 9437ab
 +8 signed shifts (B claim cf26f4) : aim them at rev:DHL off-diagonal Gram , not at E2 | why:E2 is first-moment , Gram of reflected rows is where the parity world shows | via:cf26f4
+~ rev:DHL err/pred @real over 60 even N near 2^20 = [.0057 , .0118 , .0185] (min, median, max) ; @parity = [.968 , 1.074] ; scale log(N)/sqrt(X) = .054 | src:x/rev/gen/R18/dhl_scan.jsonl | via:ded0ff
+x rev:DHLs => provable from GRH by a multiplicative large sieve | by:explicit formula gives G(it) << sqrt(N*|t|)*log^2 , trivial at |t| ~ N where exact dilation is resolved | via:7ae526 afd1b2
+> literature holds no Type II statement for 1_P(N-m*n) with free coefficients ; nearest = level 1/6 of P ^ (N-P) for almost all N (arXiv:2606.29559) and Type I level 66/107 for Goldbach upper bounds (arXiv:2309.08522) | src:web scan 2026-12-13 | dep:arXiv:2606.29559 arXiv:2309.08522
+?6 rev:DHL for almost all N => follows from the methods of arXiv:2606.29559 ; the content of rev:DHL is uniformity in N | smell:averaging over N restores Parseval | dep:arXiv:2606.29559
++8 rev:DHL worst N : scan 10^4 even N at 2^24 on [B] , fit max err against log(N)/sqrt(X) , look for N with a heavy direction | need:x/rev/gen/R18/dhl.py as is , 10^4 runs
