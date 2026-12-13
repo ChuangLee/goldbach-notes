@@ -73,17 +73,17 @@
 "note": "x/ideas 的判据是双侧统计量，x/rev 的世界是单侧权；没有提升，G 卡在假世界上的读数全空"
 },
 "tree": {
-"nodes": 245,
+"nodes": 257,
 "st": {
-"o": 119,
+"o": 128,
 "c": 34,
 "k": 21,
 "x": 12,
-"e": 8,
-"n": 51
+"e": 9,
+"n": 53
 },
-"open_without_pred": 76,
-"open": 119
+"open_without_pred": 85,
+"open": 128
 },
 "routes": {
 "coverage": {
@@ -153,7 +153,7 @@
 "notes": 56
 },
 "ternary (Helfgott)": {
-"tree": 4,
+"tree": 7,
 "cards": 0,
 "notes": 68
 },
@@ -265,7 +265,8 @@
 "nodes": [
 "N:siegel",
 "N:CVoff",
-"N:HCforced"
+"N:HCforced",
+"N:SHwall"
 ],
 "note": "无解侧另见 N 卡。N:CVoff 使用同一母体的碰撞预算，输入估计尚缺。"
 }

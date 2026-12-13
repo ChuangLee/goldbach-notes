@@ -229,6 +229,12 @@ def populate(db, fingerprint):
     link('X17','proposes','rev:HC17')
     link('X17','related','rev:DCH','rev:MVr')
     link('X17','related','rev:HCforced','rev:HCgram','rev:HCsign','rev:HCswap','rev:DHL','rev:CV1')
+    short = 'x/kg/research-short.md'
+    node('X18','construction','X18 · 固定窗口与单个截止点',read(short),short)
+    link('X18','detail','kg:research-short','kg:research-middle','kg:research-hinge')
+    link('X18','uses','X17','bus:206','bus:211','note:14-long-quotient')
+    link('X18','proposes','rev:SH18')
+    link('X18','related','rev:HLmu','rev:EHf','rev:HCsign','rev:SHwall','rev:SHdrop')
     for i, (head, tail) in enumerate(program(model, rev)):
         name = 'rule:'+str(i)
         loc = 'x/rev/tree.jsonl' if head.startswith('rev:') else 'x/kg/model.json'

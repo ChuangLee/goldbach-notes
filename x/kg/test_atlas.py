@@ -134,6 +134,13 @@ class Graph(unittest.TestCase):
         row = lambda rnd: {tuple(c[1]) for c in cuts if c[0]==rnd}
         self.assertEqual(row(14),row(13) | {("HCenergy",),("HCexcess",)})
 
+    def test_x18_audits_required(self):
+        cuts = atlas.records("x/rev/cuts.jsonl")
+        paths = lambda rnd: {frozenset(c[1]) for c in cuts if c[0]==rnd}
+        new = {frozenset(["SHY","SHmid"]),frozenset(["SHJ","SHmid","SHcorner"])}
+        self.assertEqual(paths(16),paths(15) | new)
+        self.assertEqual(paths(16)-paths(15),new)
+
     def test_il_handoff(self):
         graph = atlas.il_graph()
         ids = {x for x, in self.db.execute("select id from node where kind='il'")}
