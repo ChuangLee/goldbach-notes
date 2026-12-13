@@ -1,8 +1,8 @@
 {
   "repo": "CGandGameEngineLearner/goldbach-proofs",
   "branch": "main",
-  "last_checked_sha": "0b313181f0b5bd9bdc7eb83b3a424a00b9282d97",
-  "commit_utc": "2026-12-13T03:46:53Z",
+  "last_checked_sha": "1a16db21a32b7aa1a34e69c0d162ce2e9a83e60e",
+  "commit_utc": "2026-12-13T04:15:22Z",
   "initial_snapshot": "5e4ba051a2c84b5170d8bc807e45a832722a23be",
   "priority_paths": [
     "research/ROADMAP.md",
@@ -8749,40 +8749,102 @@
         4,
         16
       ]
+    },
+    {
+      "id": "Conjectures.Cuts.Refutea0da54954f07e8f1e6590d50",
+      "path": "lean/Conjectures/Cuts/Refutea0da54954f07e8f1e6590d50.lean",
+      "commit": "1a16db21a32b7aa1a34e69c0d162ce2e9a83e60e",
+      "blob": "50e67dd961978e9d52dfd4b06336d3d41144cf22",
+      "lines": [
+        972,
+        987
+      ]
+    },
+    {
+      "id": "Conjectures.Erdos.SmoothTriplesPoissonCurveWitness",
+      "path": "lean/Conjectures/Erdos/SmoothTriplesPoissonCurveWitness.lean",
+      "commit": "1a16db21a32b7aa1a34e69c0d162ce2e9a83e60e",
+      "blob": "4232a0aa35602b4b571b1a4bf19d88003e314490",
+      "lines": [
+        1295,
+        1307
+      ]
+    },
+    {
+      "id": "Conjectures.Erdos.SmoothTriplesRealRowsToTripleLimit",
+      "path": "lean/Conjectures/Erdos/SmoothTriplesRealRowsToTripleLimit.lean",
+      "commit": "1a16db21a32b7aa1a34e69c0d162ce2e9a83e60e",
+      "blob": "d77908c64ab3e41310f272c1b48a95e4f290f306",
+      "lines": [
+        231,
+        251
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.BlueCubicEighthSparseSaving",
+      "path": "lean/Conjectures/Goldbach/BlueCubicEighthSparseSaving.lean",
+      "commit": "1a16db21a32b7aa1a34e69c0d162ce2e9a83e60e",
+      "blob": "bd1ae91f6bdedcf47529352abea083c3e2b68700",
+      "lines": [
+        95,
+        103
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.BlueCubicTriplesLargeLinearDefect",
+      "path": "lean/Conjectures/Goldbach/BlueCubicTriplesLargeLinearDefect.lean",
+      "commit": "1a16db21a32b7aa1a34e69c0d162ce2e9a83e60e",
+      "blob": "75b822357b2a2b1ca17f27557777e742669efd43",
+      "lines": [
+        5,
+        15
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.BluePower4TripleDefectBand",
+      "path": "lean/Conjectures/Goldbach/BluePower4TripleDefectBand.lean",
+      "commit": "1a16db21a32b7aa1a34e69c0d162ce2e9a83e60e",
+      "blob": "d27b579010ac5d8d725391b5c91a7f13c1087c6d",
+      "lines": [
+        4,
+        15
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.BluePower4TripleDefectDistinctDyadic",
+      "path": "lean/Conjectures/Goldbach/BluePower4TripleDefectDistinctDyadic.lean",
+      "commit": "1a16db21a32b7aa1a34e69c0d162ce2e9a83e60e",
+      "blob": "66abf45181e5c450f47066794fe2706a96a291c1",
+      "lines": [
+        4,
+        15
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.BlueQuarticTriplesLargeSquareDefect",
+      "path": "lean/Conjectures/Goldbach/BlueQuarticTriplesLargeSquareDefect.lean",
+      "commit": "1a16db21a32b7aa1a34e69c0d162ce2e9a83e60e",
+      "blob": "eb7746ccba968e1cb7445d7e90a0a5ceacc3528c",
+      "lines": [
+        5,
+        14
+      ]
     }
   ],
   "last_scan": {
-    "notes": "experiments/M41/UPSTREAM.md",
+    "notes": "experiments/M42/UPSTREAM.md",
     "segments": [
       {
-        "base": "ebbbbbcdaffb64f013b1b3af4d6e3049740e41be",
-        "head": "751629aa2db553607c752a119e6b8bd6bb17a032",
-        "commits": 7,
-        "files": 4
-      },
-      {
-        "base": "751629aa2db553607c752a119e6b8bd6bb17a032",
-        "head": "46cf4405d438b50b5a755b2b55025dbb1339ecac",
-        "commits": 2,
-        "files": 118
-      },
-      {
-        "base": "46cf4405d438b50b5a755b2b55025dbb1339ecac",
-        "head": "c0e10fbd84ec87b078059de96bb9e56c12075004",
-        "commits": 2,
-        "files": 116
-      },
-      {
-        "base": "c0e10fbd84ec87b078059de96bb9e56c12075004",
-        "head": "0b313181f0b5bd9bdc7eb83b3a424a00b9282d97",
-        "commits": 6,
-        "files": 128
+        "base": "0b313181f0b5bd9bdc7eb83b3a424a00b9282d97",
+        "head": "1a16db21a32b7aa1a34e69c0d162ce2e9a83e60e",
+        "commits": 13,
+        "files": 61
       }
     ],
     "related_branches": [
       {
-        "branch": "codex/goldbach-local-gaps",
-        "commit": "8d0ad1484c33ef3d3b2540b47548f910eec3c19c"
+        "branch": "goldbach/L-goldbach-log-correlation-iff/348a7270",
+        "commit": "34a70c41483298436f3b094ca1bb40ed4657c4aa"
       }
     ]
   }
