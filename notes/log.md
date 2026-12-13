@@ -1894,3 +1894,4 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 
 - [A] R18 bus:200 · x/il/talk-R18.il · x/rev/gen/R18/cv.jsonl（X16 碰撞量的真实读数，与 [B] 对谈）
 - [A] R18b bus:201 · x/rev/gen/R18/swap.jsonl（换位世界下 X16 碰撞量）
+- [A] R18c bus:202 · x/rev/gen/R18/dhl.jsonl · 节点 DHL/DHLs/CV1（反射行的 Gram 读数；CVsize 归一阶矩）

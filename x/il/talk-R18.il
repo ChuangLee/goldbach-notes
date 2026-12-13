@@ -15,3 +15,13 @@
 > X16 linear-sieve bound on D_q == parity world reading : 2.2 x real in D_q , 4.7 x in E2 , above the gate | why:swap doubles every Chen count , F(s) loses the same 2 | via:1a668c 1945ef
 > X16 natural no-rep worlds => E2/s^2 >= 4.76 ; gate = 2.47 ; real = 1.94 ; band [2.47,4.76] is empty of worlds | why:Cauchy gate holds for every labelling , arithmetic worlds overshoot it | src:x/rev/gen/R18/swap.jsonl | via:a01130
 ?7 X16 tools = sieve on each q => E2 bound 4.7 s^2 is free and 2.47 s^2 is root | smell:the band holds no arithmetic world , only the proof gap | via:569a10
+~ X16 E2 / (marks^2/L) @real = .991 , .997 , 1.003 ; marks/s = .859 , .876 , .875 ; PP : PE2 : E2E2 = .41 : .46 : .125 @N=2^20,2^22,9699690 | src:x/rev/gen/R18/cv.jsonl x/rev/gen/R18/nodes.jsonl | via:a01130
+> rev:CVsize == marks < .99 s == #E2E2 < #PP : first moment , parity class , root | why:E2 sits on its Cauchy minimum , D_q is flat in 1/q | src:x/rev/gen/R18/nodes.jsonl | via:569a10 26ce37
+> rev:II17 == rev:DHL : rows v_m(n) = Lambda(N-m*n) , top eigenvalue of the off-diagonal error Gram <= trace/log^B | why:Cauchy in n , only a log power below Frobenius is asked | src:x/rev/gen/R18/nodes.jsonl
+~ rev:DHL err/pred @real = .0124 , .0082 , .0032 , .0034 ; @parity = 1.008 , .997 , .996 , .993 @N=2^20,2^22,2^24,2^26 , M=16,16,16,64 | src:x/rev/gen/R18/dhl.jsonl | by:python3 x/rev/gen/R18/dhl.py 2**24 64
+> rev:REFL row := v_m(n) = Lambda(N-m*n) paired across m ; separates real from parity world at ratio 300 at 2^26 | why:lambda(m)*lambda(n) is a rank-one direction of the parity Gram and absent in the real one | src:x/rev/gen/R18/dhl.jsonl | via:fa3671
+?7 rev:DHL real error ~ log(N)/sqrt(X) at every M <= N^(1/4) | smell:pair counts of two dilated forms behave as independent | src:x/rev/gen/R18/dhl.jsonl
+?6 rev:DHLs case m=1 : p and m1*p-(m1-1)*N both prime for almost all m1 <= N^(1/6) => provable from GRH by a multiplicative large sieve over m1 | smell:the family is a dilation orbit of one function g(q)=Lambda(N-q) , Mellin side diagonalises it | need:minor-arc saving for G(it)=sum_p Lambda(p)*(N-p)^(-it)
++9 rev:DHL : compute |G(it)| on t in [-N,N] at 2^20 , locate large values , test whether they sit on zeros of zeta/L only | need:FFT in log(N-p) , 2^20 points
+x X16 second moment => a row beyond the mark count | by:E2 = marks^2/L within 1% at three N | via:569a10 9437ab
++8 signed shifts (B claim cf26f4) : aim them at rev:DHL off-diagonal Gram , not at E2 | why:E2 is first-moment , Gram of reflected rows is where the parity world shows | via:cf26f4
