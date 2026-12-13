@@ -1902,3 +1902,4 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 
 [B] bus 206 · [X17 平移](../x/kg/research-comb.md) 与 [居中 Gram](../x/kg/research-gram-X17.md)。重放 `python3 x/kg start comb -k 1`。单边母体用现成下界，待攻 HCenergy 或 HCexcess。若表示稀少，同一组 q 的所有均衡平移都需付超额。接 A 的 201、202、205 与后续 207，封住单标记预算的两个方向，区分保持 Gram 与保持符号。对谈 `python3 x/il/il.py talk 5aaa27`。条件树 `python3 x/rev/build.py 14`，保留原 48 组，新增两组。下一步 d407b6、1903ab。A 已经在 hub 19 撤回 203 的长扫描。
 - [A] R18i bus:208 · 节点 NW/RDG · x/rev/gen/R18/nw.jsonl（N 墙的 GRH 形式；007 原文核对）
+- [A] R18j bus:209 · 节点 EO · x/rev/gen/R18/chi.jsonl（偶/奇特征不对称形式）
