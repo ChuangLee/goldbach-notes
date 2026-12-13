@@ -1,8 +1,8 @@
 {
   "repo": "CGandGameEngineLearner/goldbach-proofs",
   "branch": "main",
-  "last_checked_sha": "ebbbbbcdaffb64f013b1b3af4d6e3049740e41be",
-  "commit_utc": "2026-12-13T03:15:46Z",
+  "last_checked_sha": "0b313181f0b5bd9bdc7eb83b3a424a00b9282d97",
+  "commit_utc": "2026-12-13T03:46:53Z",
   "initial_snapshot": "5e4ba051a2c84b5170d8bc807e45a832722a23be",
   "priority_paths": [
     "research/ROADMAP.md",
@@ -8649,40 +8649,140 @@
         11,
         12
       ]
+    },
+    {
+      "id": "Conjectures.Erdos.SmoothTriplesBinomialJensenExtraction",
+      "path": "lean/Conjectures/Erdos/SmoothTriplesBinomialJensenExtraction.lean",
+      "commit": "0b313181f0b5bd9bdc7eb83b3a424a00b9282d97",
+      "blob": "1bb224143698a80ff5601b5cf811109b5f240509",
+      "lines": [
+        316,
+        331
+      ]
+    },
+    {
+      "id": "Conjectures.Erdos.SmoothTriplesEnergyMinusLags",
+      "path": "lean/Conjectures/Erdos/SmoothTriplesEnergyMinusLags.lean",
+      "commit": "0b313181f0b5bd9bdc7eb83b3a424a00b9282d97",
+      "blob": "ab635b982f27e784f38ecfb88239c77867d5e143",
+      "lines": [
+        67,
+        93
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.LinnikLogarithmicPrivateSupport",
+      "path": "lean/Conjectures/Goldbach/LinnikLogarithmicPrivateSupport.lean",
+      "commit": "0b313181f0b5bd9bdc7eb83b3a424a00b9282d97",
+      "blob": "631df72926768739a0c616b2129f9084a6ec2da4",
+      "lines": [
+        408,
+        425
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.LinnikTypicalPrivateSupport",
+      "path": "lean/Conjectures/Goldbach/LinnikTypicalPrivateSupport.lean",
+      "commit": "0b313181f0b5bd9bdc7eb83b3a424a00b9282d97",
+      "blob": "83fb537b357365edfb4d4b681ee240286f4f8e1c",
+      "lines": [
+        487,
+        501
+      ]
+    },
+    {
+      "id": "Conjectures.Erdos.P1083",
+      "path": "lean/Conjectures/Erdos/P1083.lean",
+      "commit": "0b313181f0b5bd9bdc7eb83b3a424a00b9282d97",
+      "blob": "9b947470bc37ae7e57957d3992bb630f5802e384",
+      "lines": [
+        39,
+        48
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.RedTeamBLinnikFiveShiftProfile",
+      "path": "lean/Conjectures/Goldbach/RedTeamBLinnikFiveShiftProfile.lean",
+      "commit": "0b313181f0b5bd9bdc7eb83b3a424a00b9282d97",
+      "blob": "cb5866db41db722a45138b6f96714f46f8c48df5",
+      "lines": [
+        10,
+        21
+      ]
+    },
+    {
+      "id": "Conjectures.Cuts.Refute300048b4022f97f7b2833716",
+      "path": "lean/Conjectures/Cuts/Refute300048b4022f97f7b2833716.lean",
+      "commit": "0b313181f0b5bd9bdc7eb83b3a424a00b9282d97",
+      "blob": "ec48fbb4f3ad729a69509242cb391de147ca9f46",
+      "lines": [
+        6,
+        13
+      ]
+    },
+    {
+      "id": "Conjectures.Erdos.SmoothTriplesBinomialToDefect",
+      "path": "lean/Conjectures/Erdos/SmoothTriplesBinomialToDefect.lean",
+      "commit": "0b313181f0b5bd9bdc7eb83b3a424a00b9282d97",
+      "blob": "02ec26ec2650088c5de6a50acd2da270a7283161",
+      "lines": [
+        128,
+        158
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.BluePower3TripleDefectBand",
+      "path": "lean/Conjectures/Goldbach/BluePower3TripleDefectBand.lean",
+      "commit": "0b313181f0b5bd9bdc7eb83b3a424a00b9282d97",
+      "blob": "a35250a7caaa2638239c0a2c4ab3b61de4f9fe48",
+      "lines": [
+        6,
+        18
+      ]
+    },
+    {
+      "id": "Conjectures.Goldbach.BluePower3TripleDefectDistinctDyadic",
+      "path": "lean/Conjectures/Goldbach/BluePower3TripleDefectDistinctDyadic.lean",
+      "commit": "0b313181f0b5bd9bdc7eb83b3a424a00b9282d97",
+      "blob": "f3ddbe994678585166046d90f4c20dd040681ab2",
+      "lines": [
+        4,
+        16
+      ]
     }
   ],
   "last_scan": {
-    "notes": "experiments/M40/UPSTREAM.md",
+    "notes": "experiments/M41/UPSTREAM.md",
     "segments": [
       {
-        "base": "a23cd1b733c14b116da0467ee4fd52564c47d06d",
-        "head": "04786e28e4623500e560d08b8c51ae6ed0f6e56f",
-        "commits": 11,
-        "files": 72
+        "base": "ebbbbbcdaffb64f013b1b3af4d6e3049740e41be",
+        "head": "751629aa2db553607c752a119e6b8bd6bb17a032",
+        "commits": 7,
+        "files": 4
       },
       {
-        "base": "04786e28e4623500e560d08b8c51ae6ed0f6e56f",
-        "head": "34e4ba3753c147e41062e9de30341ab2c685081b",
-        "commits": 5,
-        "files": 9
+        "base": "751629aa2db553607c752a119e6b8bd6bb17a032",
+        "head": "46cf4405d438b50b5a755b2b55025dbb1339ecac",
+        "commits": 2,
+        "files": 118
       },
       {
-        "base": "34e4ba3753c147e41062e9de30341ab2c685081b",
-        "head": "f49c4bbdfc9836fc6ada7d02bf9747a0f790992b",
-        "commits": 4,
-        "files": 204
+        "base": "46cf4405d438b50b5a755b2b55025dbb1339ecac",
+        "head": "c0e10fbd84ec87b078059de96bb9e56c12075004",
+        "commits": 2,
+        "files": 116
       },
       {
-        "base": "f49c4bbdfc9836fc6ada7d02bf9747a0f790992b",
-        "head": "ebbbbbcdaffb64f013b1b3af4d6e3049740e41be",
-        "commits": 15,
-        "files": 93
+        "base": "c0e10fbd84ec87b078059de96bb9e56c12075004",
+        "head": "0b313181f0b5bd9bdc7eb83b3a424a00b9282d97",
+        "commits": 6,
+        "files": 128
       }
     ],
     "related_branches": [
       {
-        "branch": "codex/goldbach-wheel-error-decay",
-        "commit": "03d45379f40a8f26981ec3168d9fb2d34ece252d"
+        "branch": "codex/goldbach-local-gaps",
+        "commit": "8d0ad1484c33ef3d3b2540b47548f910eec3c19c"
       }
     ]
   }
