@@ -30,3 +30,9 @@ x rev:DHLs => provable from GRH by a multiplicative large sieve | by:explicit fo
 > literature holds no Type II statement for 1_P(N-m*n) with free coefficients ; nearest = level 1/6 of P ^ (N-P) for almost all N (arXiv:2606.29559) and Type I level 66/107 for Goldbach upper bounds (arXiv:2309.08522) | src:web scan 2026-12-13 | dep:arXiv:2606.29559 arXiv:2309.08522
 ?6 rev:DHL for almost all N => follows from the methods of arXiv:2606.29559 ; the content of rev:DHL is uniformity in N | smell:averaging over N restores Parseval | dep:arXiv:2606.29559
 +8 rev:DHL worst N : scan 10^4 even N at 2^24 on [B] , fit max err against log(N)/sqrt(X) , look for N with a heavy direction | need:x/rev/gen/R18/dhl.py as is , 10^4 runs
+> X16 band floor = 4.31 in the weighted slot class (B refill , bus:201) ; gate 2.47 < every constructed world | why:weights up to 3 on surviving slots at fixed divisor totals d<=128 | via:21e8e3
+> rev:MVr := level theta for lambda(N-p) in progressions p == a mod q ; one direction of rev:DHL , asked against Type-I weights only | src:x/rev/gen/R18/nodes.jsonl | dep:Murty-Vatwani JNT 2017
+?6 rev:MVr ^ GRH => G00(N) for large N by the Murty-Vatwani transfer | if:theta > 0 fixed , uniform in N | smell:twin argument uses only the shift , reflection changes the sign of one form | dep:Murty-Vatwani JNT 2017
+?5 rev:MVr at theta=0 == reflected Lambda-lambda correlation sum_p lambda(N-p) = o(pi(N)) ; two-point Chowla (rev:CH2) transfers to it for almost all N only | smell:every route so far ends at uniformity in N
++8 read sum_{p == a (q)} lambda(N-p) for q <= N^(1/4) at 2^24 : real , max over a , against sqrt scale | need:one sieve of Omega up to N
+~ rev:MVr @real : sum_p lambda(N-p) = 81 of 295947 primes ; max z over classes = 1.5 , 2.8 , 3.4 , 4.3 , 4.9 @q<=8,32,128,512,2048 , N=2^22 | src:x/rev/gen/R18/mvr.jsonl | by:python3 x/rev/gen/R18/mvr.py 2**22 | via:a20c0c
