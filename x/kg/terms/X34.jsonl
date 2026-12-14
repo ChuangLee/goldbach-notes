@@ -88,3 +88,7 @@
 ["term:tree-state","encode",["term:root"],"whole root, arbitrary future additions and zero erasures",{"single":true,"t":0},"individual branch answers require extra information",["il:af12db"]]
 ["term:scale-predicates","join",["term:unit","term:twice","term:thrice"],"complete four-bit public alphabet",null,null,["il:ad7040"]]
 ["term:scale-layer","layer",["term:scale-predicates"],"complete four-bit public alphabet","summary","missing public antipode",["il:ca203a"]]
+["term:paid-menu","literal",[],"N=132042 tile 234, public alphabet 63367, centered scales 1 2 3",{"1":[[0,15],[1,14],[2,13],[7,8]],"2":[[0,15],[1,14],[2,13],[7,8],[0,7,9,14],[0,7,10,13],[1,2,12,15],[1,7,10,12],[2,7,9,12]],"3":[[0,15],[1,14],[2,13],[7,8],[0,7,9,10,12]]},"unit capacities at all scales",["il:5111d6"]]
+["term:paid-fixed","layer",["term:paid-menu"],"N=132042 tile 234, public alphabet 63367, centered scales 1 2 3","summary","count of reads after compilation",["il:5111d6"]]
+["term:paid-tree","decode",["term:paid-menu"],"N=132042 tile 234, public alphabet 63367, centered scales 1 2 3",{},"other question types",["il:d7a94b"]]
+["term:paid","decode",["term:paid-menu"],"N=132042 tile 234, public alphabet 63367, centered scales 1 2 3",{"at":[0,12,13,14,15],"summary":true},"expected instead of worst depth",["il:de4611","il:1f67ea"]]

@@ -164,3 +164,6 @@
 {"id":"X34-recover","verdict":"combo","from":"割的并与区分延续","does":"用已知问题恢复目标的全部追加回答，或给出任何追加都区分不开的两个输入。","src":"x/kg/pivotal.py"}
 {"id":"X34-layer","verdict":"combo","from":"并封闭族的基、反链分层、按结果选问","does":"从多组单调问题合成保持相同未来区分的最少问题种类，分开计算当场读数。","src":"x/kg/observer.py"}
 {"id":"X34-union","verdict":"combo","from":"集合族决策图、生成集、单点撤回","does":"从允许缺项的割生成全部状态上界，按图精确计数、编码并从编码继续操作。","src":"x/kg/unioncode.py"}
+{"id":"X34-idea","verdict":"combo","from":"首访、统一项、别名与显式后继","does":"同一短句给出实际先例和反例、条件、可执行项及原文，按实际字节上限返回。","src":"x/kg/idea.py"}
+{"id":"X34-minimax","verdict":"combo","from":"坐标打包、对手下界与决策树","does":"对每次搜索产生正确的提问树或失败证书。用能分裂所有旧证书的下一问继续。","src":"x/kg/minimax.py"}
+{"id":"X34-decode","verdict":"combo","from":"未命中的割、最坏深度搜索","does":"把同一套未命中签名转置成隐状态和可用的追加，再由最少问题种类恢复当天答案，交出最坏读取与下界。","src":"x/kg/decode.py"}

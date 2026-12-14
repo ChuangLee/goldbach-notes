@@ -32,6 +32,7 @@
     "twins":"p=m>=3 -> two binary supports with equal spectra and unequal reuse thresholds",
     "future":"{states:{id:[value,{action:[cost,id]}]},pairs:[[id,id]]}, p=null or enabled action list -> quotient and shortest distinguishing operations",
     "inquire":"{rows,labels,weights?,prices?} -> optimal adaptive tree by weighted loss, then worst cost, then column id, or a collision",
+    "decode":"as layer, <=16 active addresses, fresh copies, one bit per masked layer call -> optimal worst-case tree and lower certificate. Optional {at:addresses,summary:true}",
     "branches":"rev:R0 -> per-child contributions to surviving minimal routes with a joint feasibility check",
     "layer":"named or ordered support families -> minimum monotone probes preserving all future distinctions in both directions. p=summary, null for program, {at:[...],t?} for class maximum and answers, {now:[...]} for adaptive current reads",
     "encode":"support families, p={t?,single?,start?|packet?,ops?} -> ZDD class count and width, or incremental encoded answers. single=true takes one predicate with factored cuts. Erasing consumes one unit",
@@ -61,6 +62,7 @@
     ["term:rules36","term:routes36","term:dormant","term:opened"],
     ["term:branches","term:branch-summary","term:branch-state","term:now"],
     ["term:unit","term:twice","term:thrice","term:scale-layer"],
-    ["term:partial-menu","term:partial-two","term:isolated"]
+    ["term:partial-menu","term:partial-two","term:isolated"],
+    ["term:paid-menu","term:paid-fixed","term:paid-tree","term:paid"]
   ]
 }

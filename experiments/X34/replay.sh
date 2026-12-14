@@ -15,7 +15,7 @@ run_x34_part ../../x/kg build
 run_x34_part mine.py
 run_x34_part tiles.py first
 run_x34_part tiles.py test
-for part in laws lift verify twins check_twins transfer_law ask check_ask wire check_wire history reading address_replay transition team revision menu_scale check_scale erase check_erase observers; do
+for part in laws lift verify twins check_twins transfer_law ask check_ask wire check_wire history reading address_replay transition team revision menu_scale check_scale erase check_erase observers decode_scale check_decode; do
     run_x34_part "$part.py"
 done
 if [ "${1:-}" = "--tokens" ] || [ "${2:-}" = "--tokens" ]; then
@@ -25,7 +25,7 @@ fi
 if [ "${1:-}" = "--timing" ] || [ "${2:-}" = "--timing" ]; then
     run_x34_part benchmark.py
 fi
-for part in test_think test_channel test_reading test_pivotal test_observer test_lexicon; do
+for part in test_think test_channel test_reading test_pivotal test_observer test_lexicon test_decode; do
     run_x34_part "../../x/kg/$part.py"
 done
 run_x34_part ../../x/il/il.py check ../../x/il/X34.il
