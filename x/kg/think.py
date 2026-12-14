@@ -29,6 +29,8 @@ def arguments(argv):
     p.add_argument('-k',type=int,default=5)
     p.add_argument('--raw',action='store_true',help='include original records or the addressed text slice')
     p.add_argument('--program',type=argparse.FileType('r',encoding='utf8'),help='additional term array or -')
+    p.add_argument('--compact',action='store_true',help='prepare a literal decision page for unpack')
+    p.add_argument('--after',type=argparse.FileType('r',encoding='utf8'),help='prepare the next page after a previous one, or -')
     p.add_argument('--force',action='store_true')
     return p.parse_args(argv)
 
@@ -120,11 +122,19 @@ def main(argv):
         raise ValueError('--literal-claims requires --tokens')
     if a.program and a.action!='run':
         raise ValueError('--program is for run')
+    if (a.compact or a.after) and a.action!='prepare':
+        raise ValueError('--compact and --after are for prepare')
     if (a.like or a.alias) and a.action!='idea':
         raise ValueError('--alias and --like are for think idea')
     if a.action=='unpack':
         import kernel
-        head,rows=kernel.parse(sys.stdin.read())
+        import pages
+        text=sys.stdin.read()
+        if text.startswith(pages.MAGIC):
+            if a.items:
+                raise ValueError('unpack the whole decision page to keep its corrections visible')
+            return pages.unpack(text)
+        head,rows=kernel.parse(text)
         if a.items:
             index={r[0]:i for i,r in enumerate(rows)}
             def resolve(s):
@@ -150,6 +160,11 @@ def main(argv):
             return kernel.render(graph,budget)
         if a.action in ('prepare','cues'):
             import briefing
+            if a.compact or a.after:
+                import pages
+                last=a.after.read() if a.after else None
+                actions=a.items or (pages.unpack(last)['use'] if last else [])
+                return pages.Book(briefing.live(graph),actions).page(a.bytes if a.bytes is not None else 4096,last)
             return briefing.live(graph).prepare(a.items,a.bytes if a.bytes is not None else 4096,a.action=='cues')
         if a.action in ('read','follow'):
             import reading

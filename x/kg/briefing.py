@@ -212,7 +212,7 @@ class Index:
                {key:v for key,v in r['kv'].items() if key not in ('src','ev','expect')}]
         return a+[self.links.get(k,[])]
 
-    def prepare(self,actions,budget=4096,exact=False):
+    def catalog(self,actions,exact=False):
         actions=list(dict.fromkeys(actions))
         ident,parts=self.anchors(actions)
         role={k:LEVELS[i*2+int(not self.priority(k))] for i,v in enumerate(parts) for k in sorted(v)}
@@ -226,14 +226,21 @@ class Index:
         for key in ('conflict','outside'):
             if key in ident:
                 info[key]=[g for g,w in ident[key]] if key=='conflict' else ident[key]
+        base=len(keys)+1
+        weights={k:base**(len(LEVELS)-1-LEVELS.index(r)) for k,r in role.items()}
+        return info,groups,rows,weights
+
+    def prepare(self,actions,budget=4096,exact=False):
+        catalog=self.catalog(actions,exact)
+        if exact:
+            return catalog
+        info,groups,rows,weights=catalog
         empty=len(terms.code(info).encode())+1
         if empty>budget:
             raise ValueError('insufficient room for action ids and coverage')
         price={k:len(terms.code(r).encode())+1 for k,r in rows.items()}
-        base=len(keys)+1
-        weights={k:base**(len(LEVELS)-1-LEVELS.index(r)) for k,r in role.items()}
         chosen=choose(groups,price,weights,budget-empty+1)
-        info['body']=[rows[k] for k in sorted(chosen,key=lambda k:(role.get(k,'link'),k))]
+        info['body']=[rows[k] for k in sorted(chosen,key=lambda k:(rows[k][1],k))]
         if closure(chosen,self.links)!=chosen or len(terms.code(info).encode())+1>budget:
             raise AssertionError('packet incomplete')
         return info
