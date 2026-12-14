@@ -1,0 +1,267 @@
+{
+  "id": "M62-weight",
+  "date": "2026-12-14",
+  "question": "单侧权重乘上异位多项式会重新读回哪些配对？在全部非负权中能否严格消去这些位置？",
+  "targets": [
+    "M62",
+    "rev:M61score",
+    "rev:M62clean",
+    "tool:M62-weigh",
+    "il:ec70a4"
+  ],
+  "aliases": [
+    "同址",
+    "左权",
+    "权重碰撞",
+    "强制为零",
+    "首合数",
+    "East model",
+    "kinetic constraint",
+    "mixed difference",
+    "gain graph",
+    "Möbius",
+    "balanced cycle",
+    "one-sided weight",
+    "no same-site product",
+    "1000*"
+  ],
+  "queries": [
+    "Boolean functions unique multilinear polynomial expansion derivative mixed discrete derivatives Möbius pseudo-Boolean functions interaction coefficient Grabisch site:arxiv.org",
+    "site:arxiv.org biased product measure polynomial method matching independent set ideal rectangle corruption disjointness bound low degree Boolean functions",
+    "site:arxiv.org linear programming bounds local correlations probability marginals marginal polytope coupling fixed Bernoulli correlation polytope Bell inequalities",
+    "pseudo-Boolean functions multilinear representations discrete derivatives Grabisch Marichal Möbius transforms discrete interaction PDF",
+    "site:arxiv.org unique multilinear polynomial Boolean functions monomial expansion polynomial representations boolean cube real coefficients",
+    "site:arxiv.org structural causality measures interaction Boolean functions mixed partial derivative Fourier coefficients real Boolean hypercube",
+    "graph gains balance positive ratios cycle product switching function biased graph incidence matrix rank multiplicative gain Rybnikov Zaslavsky arxiv",
+    "weighted graphs vector ratio constraint row proportionality two nonzero entries per row kernel generalized flow feasibility circuit balanced components rank gain graph matroid representation site:arxiv.org",
+    "East model kinetically constrained spin chain fixed left excitation irreducible components facilitate nearest neighbor East process site:arxiv.org"
+  ],
+  "scope": "布尔代数、增益图、动力学翻转和稳定集关系分别核对。左右位均可任意翻动。",
+  "next": "把分组变量移出中心区，保留两份同一中心的边际和。",
+  "reading_log": {
+    "read": [
+      "paper:GMR-equivalent",
+      "paper:CFM-East",
+      "paper:EJ-soft",
+      "paper:OBC-L1"
+    ],
+    "reused": [
+      "paper:RZ-balance",
+      "paper:GPT-ideal",
+      "paper:AB-signed"
+    ],
+    "pending": []
+  },
+  "facts": [
+    {
+      "id": "derivative",
+      "relation": "component",
+      "statement": "[推过] 无同址等价于逐右单项检查每条翻位边两端的加权系数相同。正比边、钉零与环路冲突给出非负权的全部自由度。",
+      "scope": "完整布尔输入，禁位以外可保留乘积。",
+      "locator": "weigh.py solve、GMR 摘要及 RZ 平衡定义。",
+      "sources": [
+        "paper:GMR-equivalent",
+        "paper:RZ-balance",
+        "paper:GPT-ideal",
+        "tool:M62-weigh"
+      ],
+      "targets": [
+        "rev:M61score"
+      ],
+      "steps": [
+        {
+          "from": "il:ec70a4",
+          "kind": "translate",
+          "move": "把避免同址写成右单项系数在左字翻位边两端相等。",
+          "guard": "先乘权再做混合差分，禁止先套无配对关系。"
+        }
+      ]
+    },
+    {
+      "id": "east",
+      "relation": "local",
+      "statement": "[推过] 对 Q 可用左权恰按第一个左合数分组。F 上首合数之后尚有四位的分量被钉零，余下逐点非正。",
+      "scope": "任意正链长。相同局部公式、同向等步、外部固定标量的开链平移和可从最早冲突处检出。",
+      "locator": "RESULTS.md 分类，theory.json 长度 1 到 10。",
+      "sources": [
+        "paper:CFM-East",
+        "il:623748",
+        "il:bfc48c",
+        "tool:M62-weigh"
+      ],
+      "targets": [
+        "rev:M61score"
+      ],
+      "steps": [
+        {
+          "from": "fact:M62-weight.derivative",
+          "kind": "derive",
+          "move": "单个右位系数模四迫使左邻为合数时能翻位，按顺序点亮整个后缀。",
+          "guard": "首个合数之前的位不可跨过。"
+        },
+        {
+          "from": "fact:M61-cube.price",
+          "kind": "branch",
+          "move": "把原平方与约简平方分别乘权比较。",
+          "guard": "两者在双素位置可相差非零。"
+        }
+      ]
+    },
+    {
+      "id": "mask",
+      "relation": "local",
+      "statement": "[数值] 固定 1000* 合计 Q 为 17919，正值 27 枚。各枚先求带符号合计。",
+      "scope": "冻结方案 32 枚新偶数，50122 个选中窗口。",
+      "locator": "scan.json、summary.json。",
+      "sources": [
+        "il:880b39",
+        "tool:M62-scan"
+      ],
+      "targets": [
+        "rev:M61score"
+      ],
+      "steps": [
+        {
+          "from": "fact:M62-weight.east",
+          "kind": "test",
+          "move": "选一个不落在可用分量内的左侧规则，先测收益。",
+          "guard": "尚未扣除权重引入的配对。"
+        }
+      ],
+      "measure": {
+        "metric": "N_with_positive_sum",
+        "target": {
+          "base": 33554432,
+          "offset": "130..192 step 2",
+          "h": 30030
+        },
+        "domain": {
+          "width": 5,
+          "weight": "1000*"
+        },
+        "file": "experiments/M62/summary.json",
+        "sha256": "e4b2a09a7c2bd98b6ec8721e2323acb105061fc3a1e970dc7b8290ba8194a319",
+        "at": [
+          "measure",
+          "fixed"
+        ],
+        "value": 27
+      }
+    },
+    {
+      "id": "project",
+      "relation": "local",
+      "statement": "[推过] 掩码内 Q 的无同址延拓为 4W4−6，正值必有中心配对。32 枚约简后全部非正。",
+      "scope": "同址项分别在 1、2、3。真实四态的中心下界合计 1520。",
+      "locator": "audit.py 逐字恒等式，audit.json。",
+      "sources": [
+        "il:ee4a7c",
+        "tool:M62-weigh",
+        "tool:M62-scan"
+      ],
+      "targets": [
+        "rev:M62clean"
+      ],
+      "steps": [
+        {
+          "from": "fact:M62-weight.mask",
+          "kind": "break",
+          "move": "逐字减去约简乘积，将差额按三个配对位置拆账。",
+          "guard": "同一中心不能重复收费。"
+        }
+      ],
+      "measure": {
+        "metric": "N_with_positive_sum",
+        "target": {
+          "base": 33554432,
+          "offset": "130..192 step 2",
+          "h": 30030
+        },
+        "domain": {
+          "width": 5,
+          "weight": "red(1000* Q)"
+        },
+        "file": "experiments/M62/summary.json",
+        "sha256": "e4b2a09a7c2bd98b6ec8721e2323acb105061fc3a1e970dc7b8290ba8194a319",
+        "at": [
+          "measure",
+          "reduced"
+        ],
+        "value": 0
+      }
+    },
+    {
+      "id": "pair",
+      "relation": "local",
+      "statement": "[数值] 事后可任选两个允许位置及每个左字的非负权，只有 10 枚转正，低于预判 16。",
+      "scope": "每个偶数单选，权不超过 1。East 软约束与放开坐标作用不同。",
+      "locator": "scan.py price，scan.json frontier，EJ 摘要。",
+      "sources": [
+        "paper:EJ-soft",
+        "il:e58f8e",
+        "tool:M62-weigh"
+      ],
+      "targets": [
+        "rev:M62clean"
+      ],
+      "steps": [
+        {
+          "from": "fact:M62-weight.project",
+          "kind": "test",
+          "move": "逐个放开同址项并对分量总额取正部。",
+          "guard": "同一偶数的所有窗口共用同一组放开位置。"
+        }
+      ],
+      "measure": {
+        "metric": "N_with_positive_sum",
+        "target": {
+          "base": 33554432,
+          "offset": "130..192 step 2",
+          "h": 30030
+        },
+        "domain": {
+          "width": 5,
+          "weight": "retrospective at most two sites"
+        },
+        "file": "experiments/M62/summary.json",
+        "sha256": "e4b2a09a7c2bd98b6ec8721e2323acb105061fc3a1e970dc7b8290ba8194a319",
+        "at": [
+          "measure",
+          "two"
+        ],
+        "value": 10
+      }
+    },
+    {
+      "id": "all",
+      "relation": "local",
+      "statement": "[推过] 全部干净五位读数在无配对字上落于负一到零时，最大合计为 Z 的负质量。32 张表的最小格为 87，最优值均为零。",
+      "scope": "固定相同窗口函数与同一批起点。未断言重叠窗口可以共同重填。",
+      "locator": "M54 三态逆变换、audit.py signed、OBC 第 4 页。",
+      "sources": [
+        "paper:AB-signed",
+        "paper:OBC-L1",
+        "il:293229",
+        "tool:M54-cube",
+        "tool:M62-scan"
+      ],
+      "targets": [
+        "rev:M62clean"
+      ],
+      "steps": [
+        {
+          "from": "fact:M62-weight.project",
+          "kind": "derive",
+          "move": "把所有局部无同址函数改写成三态表上的点值，同时优化全部次数。",
+          "guard": "取负格选择函数，仅在三态字上限制取值。"
+        },
+        {
+          "from": "tool:M54-cube",
+          "kind": "translate",
+          "move": "把双素替为两个单素减两合，逐格合计。",
+          "guard": "只用张量等式，放弃逐窗独立重填假设。"
+        }
+      ]
+    }
+  ]
+}

@@ -8,6 +8,7 @@ import growth
 import pulse
 import relay
 import weave
+import weigh
 
 from atlas import connect, dataset, obj, records, retrieve, source_map, stats
 from logic import Context, EGraph
@@ -21,6 +22,11 @@ from research import response, transfer, audit, band, bridges, panel, plan, port
 def arguments():
     p = argparse.ArgumentParser(description=__doc__)
     cmds = p.add_subparsers(dest='cmd', required=True)
+    sub = cmds.add_parser('weigh',help='核对左权和二元读数相乘后的同址项，求可行权重与合计上界')
+    sub.add_argument('input',type=argparse.FileType('r',encoding='utf-8'),help='JSON 规格，- 读标准输入')
+    mode = sub.add_mutually_exclusive_group()
+    mode.add_argument('--expand',action='store_true',help='列出指定权重乘积的各项和无配对约束下的展开')
+    mode.add_argument('--margins',action='store_true',help='从两行两列的容量与两份边际和求最少配对')
     sub = cmds.add_parser('weave',help='在无标签整数行上合成共同的二值余数读数')
     sub.add_argument('word')
     sub.add_argument('input',type=argparse.FileType('r',encoding='utf-8'))
@@ -125,6 +131,10 @@ def arguments():
 
 
 def run(a):
+    if a.cmd=='weigh':
+        with a.input as f:
+            d = json.load(f)
+            return weigh.margins(d) if a.margins else weigh.solve(d,expand=a.expand)
     if a.cmd=='weave':
         with a.input as f:
             return weave.synthesize(json.load(f),a.word,a.trace)

@@ -1,0 +1,392 @@
+{
+  "id": "M62-cross",
+  "date": "2026-12-14",
+  "question": "分组移出中心区之后，两张各自可零配对重填的报告共用同一批位置，最少需要交出几对？",
+  "targets": [
+    "M62",
+    "rev:M62cross",
+    "tool:M62-cross",
+    "tool:M62-weigh",
+    "il:27496a"
+  ],
+  "aliases": [
+    "容量冲突",
+    "双边际",
+    "同址标签",
+    "最少配对",
+    "有向割",
+    "负格",
+    "地址前缀",
+    "整数表",
+    "Fréchet bounds",
+    "contingency table",
+    "capacity cut",
+    "same centers",
+    "two margins",
+    "held out",
+    "neighbor key"
+  ],
+  "queries": [
+    "site:arxiv.org contextuality negative probabilities minimum L1 norm negative mass joint probabilities signed measures contextual fraction quasi probabilities tensor product",
+    "site:arxiv.org contextuality nonnegative signed extension empirical models negativity total variation entropic contextuality",
+    "site:arxiv.org hitting rare words overlapping independent sequence pattern Poisson approximation occurrences variance",
+    "site:arxiv.org optimal testing total variation empirical discrete distributions data processing finite alphabet learning distance samples split small counts",
+    "site:arxiv.org prime tuples pattern primes consecutive prime neighbours Gallagher Poisson distribution short intervals Goldbach prime correlations",
+    "site:arxiv.org prime patterns conditional on primes neighboring shifts fixed interval sieve binary Goldbach prime pairs upper lower bound prime tuples",
+    "max flow transportation matrices prescribed row sums column sums entry upper bounds theorem Gale Fulkerson capacitated network flows bipartite cut PDF",
+    "site:arxiv.org feasibility contingency tables upper bounds Fréchet bounds cut bipartite matrices with given margins cell capacities",
+    "site:arxiv.org Fréchet bounds contingency tables data aggregation partial sums row column matrix cell upper bounds disclosure limitation",
+    "Fulkerson network flow feasibility theorem combinatorial applications theorem 1959 DOI capacitated entries matrix rows columns"
+  ],
+  "scope": "固定边际、条件表、容量流与负质量。另查短区间素数、离散分布检验能否直接给出按偶数的下界。",
+  "next": "保持四格各自至少八行，用小素因子的公开位置制造行列差额，同时做保持地址不动的右移对照。",
+  "reading_log": {
+    "read": [
+      "paper:HM-correlations",
+      "paper:HM-CUT",
+      "paper:DGKPP-test",
+      "paper:Fulkerson-feasible",
+      "paper:GL-gaps",
+      "paper:Jha-tail"
+    ],
+    "reused": [
+      "paper:SZP-fiber"
+    ],
+    "pending": [
+      "paper:FF-maxflow"
+    ]
+  },
+  "facts": [
+    {
+      "id": "cell",
+      "relation": "component",
+      "statement": "[推过] m 个位置只知素数和 L+R 时最少配对为正部 (L+R−m)+。实际对数与下界的差恰为 min(PP,CC)。分组细化时下界单调。",
+      "scope": "只固定每组的报告和大小，允许重新安排中心。非对称边际不套用对称割多面体。",
+      "locator": "HM 两篇摘要，refine.py。",
+      "sources": [
+        "paper:HM-correlations",
+        "paper:HM-CUT",
+        "tool:M62-refine"
+      ],
+      "targets": [
+        "rev:M62cross"
+      ],
+      "steps": [
+        {
+          "from": "fact:M62-weight.all",
+          "kind": "branch",
+          "move": "从合并后的符号表返回组别，固定一处中心，其余位置只取左位。",
+          "guard": "只读两端素性各自的合计，最小值允许独立重填。"
+        }
+      ]
+    },
+    {
+      "id": "neighbor",
+      "relation": "local",
+      "statement": "[数值] 后续十二个左位分组对 32 枚全部给出正下界，共 5055。去掉单行组仍有 4042。",
+      "scope": "每个偶数用原方案起点。邻居可能是别处的中心。",
+      "locator": "refine.json 第十二层。",
+      "sources": [
+        "il:f24726",
+        "tool:M62-refine"
+      ],
+      "targets": [
+        "rev:M62cross"
+      ],
+      "steps": [
+        {
+          "from": "fact:M62-cross.cell",
+          "kind": "test",
+          "move": "用之后各位置的左素位组成地址，逐层精细化。",
+          "guard": "保留原始中心集合。"
+        }
+      ]
+    },
+    {
+      "id": "transfer",
+      "relation": "boundary",
+      "statement": "[数值] 训练半区选正组后在另一半合计为 −7804，零枚转正。改用右端循环错位重新选组也有 4700 对合成下界。",
+      "scope": "只描述固定拆分结果。离散分布高置信检验需要另核抽样假设。",
+      "locator": "refine.py trial 及 DGKPP 摘要。",
+      "sources": [
+        "paper:DGKPP-test",
+        "il:6403d3",
+        "tool:M62-refine"
+      ],
+      "targets": [
+        "rev:M62cross"
+      ],
+      "steps": [
+        {
+          "from": "fact:M62-cross.neighbor",
+          "kind": "break",
+          "move": "按起点模步长分成不交半区，固定正组再迁移。",
+          "guard": "留出区内禁止重新取正部。"
+        }
+      ]
+    },
+    {
+      "id": "flow",
+      "relation": "component",
+      "statement": "[推过] 无配对重填是行供给、列需求、四格容量给定的整数流。",
+      "scope": "各报告非负且来自同一真实表。FF 仅作原始出处线索。",
+      "locator": "Fulkerson 第 442、444–445 页，SZP 边际表原像。",
+      "sources": [
+        "paper:Fulkerson-feasible",
+        "paper:FF-maxflow",
+        "paper:SZP-fiber",
+        "tool:M62-weigh"
+      ],
+      "targets": [
+        "rev:M62cross"
+      ],
+      "steps": [
+        {
+          "from": "fact:M62-cross.transfer",
+          "kind": "repair",
+          "move": "地址移出中心区，保留共有前缀和两个私有位，只报行列和。",
+          "guard": "中心读数不能随私有位改变。"
+        },
+        {
+          "from": "fact:M56-glue.pool",
+          "kind": "translate",
+          "move": "将共享标签改成两个划分共同的中心。",
+          "guard": "只允许同一中心有一个读数。"
+        }
+      ]
+    },
+    {
+      "id": "price",
+      "relation": "local",
+      "statement": "[推过] 若两份边际单独非负，则至少需要的配对数为 max(0,max_ij(r_i−c_(1−j)−m_ij))，可在对角格达到。",
+      "scope": "仅两行两列，固定两端素数之和的边际。一般负边际可用整数折点法。",
+      "locator": "weigh.py margins、test_weigh.py 每格容量 0 至 2 全枚举。",
+      "sources": [
+        "il:cd3d33",
+        "tool:M62-weigh"
+      ],
+      "targets": [
+        "rev:M62cross"
+      ],
+      "steps": [
+        {
+          "from": "fact:M62-cross.flow",
+          "kind": "derive",
+          "move": "固定左上格的净数，其余三格受迫，用负部总和的两个中间折点截回可行区间。",
+          "guard": "总和一致且存在真实四态表。"
+        }
+      ]
+    },
+    {
+      "id": "nine",
+      "relation": "local",
+      "statement": "[数值] 预先指定九位公共前缀，32 枚新偶数命中 30 枚，68 处冲突合计强迫 73 对。",
+      "scope": "两份报告各自可零配对重填。例 N=33554654，前缀 111100010，行列均为 3、7，格 11 容量 2。",
+      "locator": "cross.json witnesses9 与 margins.json。",
+      "sources": [
+        "il:863bfc",
+        "tool:M62-cross"
+      ],
+      "targets": [
+        "rev:M62cross"
+      ],
+      "steps": [
+        {
+          "from": "fact:M62-cross.price",
+          "kind": "test",
+          "move": "在给定新偶数上冻结公用与私有位的位置，逐前缀检查。",
+          "guard": "只在两份报告分别非负时计数。"
+        }
+      ],
+      "measure": {
+        "metric": "N_with_positive_joint_defect",
+        "target": {
+          "base": 33554432,
+          "offset": "194..256 step 2",
+          "right_roll": 0,
+          "h": 30030
+        },
+        "domain": {
+          "key_start": 40,
+          "shared": 9,
+          "min_cell": 0,
+          "keep": "all four margins nonnegative"
+        },
+        "file": "experiments/M62/summary.json",
+        "sha256": "e4b2a09a7c2bd98b6ec8721e2323acb105061fc3a1e970dc7b8290ba8194a319",
+        "at": [
+          "measure",
+          "same9",
+          "hits",
+          0
+        ],
+        "value": 30
+      }
+    },
+    {
+      "id": "ten",
+      "relation": "local",
+      "statement": "[数值] 事后扫描的十位前缀命中 32 枚，至少 230 对，单枚至少三对。",
+      "scope": "私有位也随前缀长度后移。",
+      "locator": "cross.json rows，summary.json。",
+      "sources": [
+        "tool:M62-cross"
+      ],
+      "targets": [
+        "rev:M62cross"
+      ],
+      "steps": [
+        {
+          "from": "fact:M62-cross.nine",
+          "kind": "branch",
+          "move": "延长公共前缀，重取两张表的私有位。",
+          "guard": "这是参数扫描，不能冒充预先冻结的九位检验。"
+        }
+      ],
+      "measure": {
+        "metric": "N_with_positive_joint_defect",
+        "target": {
+          "base": 33554432,
+          "offset": "194..256 step 2",
+          "right_roll": 0,
+          "h": 30030
+        },
+        "domain": {
+          "key_start": 40,
+          "shared": 10,
+          "min_cell": 0,
+          "keep": "all four margins nonnegative"
+        },
+        "file": "experiments/M62/summary.json",
+        "sha256": "e4b2a09a7c2bd98b6ec8721e2323acb105061fc3a1e970dc7b8290ba8194a319",
+        "at": [
+          "measure",
+          "same10",
+          "hits",
+          0
+        ],
+        "value": 32
+      }
+    },
+    {
+      "id": "rotate",
+      "relation": "local",
+      "statement": "[数值] 九位地址不动，中心右素位在有序起点之间循环右移一行，仍命中 28 枚，合成下界 72。",
+      "scope": "同一步长和候选池，右移改变一对数的和。",
+      "locator": "summary.py controls。",
+      "sources": [
+        "tool:M62-cross"
+      ],
+      "targets": [
+        "rev:M62cross"
+      ],
+      "steps": [
+        {
+          "from": "fact:M62-cross.nine",
+          "kind": "break",
+          "move": "保持地址和左右列总数，破坏固定和。",
+          "guard": "错位不作为原偶数配对。"
+        }
+      ],
+      "measure": {
+        "metric": "N_with_positive_joint_defect",
+        "target": {
+          "base": 33554432,
+          "offset": "194..256 step 2",
+          "right_roll": 1,
+          "h": 30030
+        },
+        "domain": {
+          "key_start": 40,
+          "shared": 9,
+          "min_cell": 0,
+          "keep": "all four margins nonnegative"
+        },
+        "file": "experiments/M62/summary.json",
+        "sha256": "e4b2a09a7c2bd98b6ec8721e2323acb105061fc3a1e970dc7b8290ba8194a319",
+        "at": [
+          "measure",
+          "rotated9",
+          "hits",
+          0
+        ],
+        "value": 28
+      }
+    },
+    {
+      "id": "floor",
+      "relation": "local",
+      "statement": "[数值] 九位规则下四格容量全达 8 时零枚命中。十位及错位对照也都归零。",
+      "scope": "事后按格大小筛选，未把无命中解释为无配对。",
+      "locator": "summary.json minimum_cell 及 controls。",
+      "sources": [
+        "il:d3645d",
+        "tool:M62-cross"
+      ],
+      "targets": [
+        "rev:M62cross"
+      ],
+      "steps": [
+        {
+          "from": "fact:M62-cross.rotate",
+          "kind": "test",
+          "move": "同时给定最小格大小，在固定和与错位上各核对一次。",
+          "guard": "阈值为后设条件。"
+        },
+        {
+          "from": "fact:M62-cross.ten",
+          "kind": "test",
+          "move": "检查加长前缀的命中是否仍在大格里发生。",
+          "guard": "阶数提高时格大小分布也改变。"
+        }
+      ],
+      "measure": {
+        "metric": "N_with_positive_joint_defect",
+        "target": {
+          "base": 33554432,
+          "offset": "194..256 step 2",
+          "right_roll": 0,
+          "h": 30030
+        },
+        "domain": {
+          "key_start": 40,
+          "shared": 9,
+          "min_cell": 8,
+          "keep": "all four margins nonnegative"
+        },
+        "file": "experiments/M62/summary.json",
+        "sha256": "e4b2a09a7c2bd98b6ec8721e2323acb105061fc3a1e970dc7b8290ba8194a319",
+        "at": [
+          "measure",
+          "same9",
+          "hits",
+          4
+        ],
+        "value": 0
+      }
+    },
+    {
+      "id": "arithmetic",
+      "relation": "boundary",
+      "statement": "[灵感] 固定容量下界，寻找使一格中心素位和偏小且对角格偏大的公共算术分组。",
+      "scope": "相邻素数间距的条件渐近及随机短区间尾部未直接给出逐固定和的冲突。",
+      "locator": "Goldston–Ledoan 与 Jha 摘要。",
+      "sources": [
+        "paper:GL-gaps",
+        "paper:Jha-tail",
+        "il:d3645d"
+      ],
+      "targets": [
+        "rev:M62cross"
+      ],
+      "steps": [
+        {
+          "from": "fact:M62-cross.floor",
+          "kind": "branch",
+          "move": "以小素因子公开遮挡来安排两个私有位。",
+          "guard": "每个给定偶数分别估计容量和差额，并保留错位对照。"
+        }
+      ]
+    }
+  ]
+}

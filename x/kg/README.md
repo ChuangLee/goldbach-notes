@@ -162,3 +162,19 @@ python3 x/kg/test_growth.py
 ## 工作帧与程序合成
 
 `python3 x/kg pulse` 用一帧读取两机状态。`python3 x/kg pulse orientation --role opponent` 单独取反例方向。`python3 x/kg adversary` 追原始对手判断，`python3 x/kg recall '共同秩权' --work M57` 召回 IL。用 `python3 x/kg weave '3&11&33/%1..600/^7' experiments/X26/rows.json` 合成同一张二值表与冲突证书。完整协议、字节预算、角色回收及离线重放见 [X26](research-pulse.md)。
+
+## 单侧权重与两份报告
+
+[M62](../../experiments/M62/RESULTS.md) 的两个入口都用标准库。把文件名换成 `-` 可读标准输入。以下例子分别检查同址项、从两张表求最小配对数，以及在新任务中回溯两组检验。
+
+~~~sh
+python3 x/kg weigh experiments/M62/mask.json --expand
+python3 x/kg weigh experiments/M62/margins.json --margins
+python3 x/kg pulse weight-audit --role opponent
+python3 x/kg grow il:ec70a4 --to fact:M62-cross.floor
+python3 x/kg grow --compare fact:M62-cross.nine fact:M62-cross.ten
+~~~
+
+- 多项式输入 `n` 和 `terms`。每项为 `[系数,左位下标数组,右位下标数组]`。下标从 0 开始，最左位为 0 号。系数与表值可用整数或有理数字符串。`allow` 列允许同时取两端的位置，默认空。`weights` 可用 `1000*` 这样的指示串，或左字到 0 至 1 权重的表。`totals` 为各左字下未加权的读数总和。表中缺项作零。
+- 输出 `rays` 为互不相交、峰值归一的可行权重，`blocked` 为被迫取零的状态及原因。提供 `totals` 时，`maximum` 对所有可行非负权求最大值，指定权重实得值另列 `check.sum`。`check.witnesses` 给出翻位前后左字、右单项位串和两系数。`--expand` 要求 `weights`，输出布尔乘积和按无配对约束约简后的多项式。枚举 $2^n$ 个左字，适合短链。
+- `--margins` 输入 `m` 为两行两列容量，`row` 与 `col` 为每个位置读 $1-$ 左素位 $-$ 右素位的两份边际和。`pairs` 是允许按这些和与容量重填时的最小配对数，`table` 是达到表，`interval` 是左上格的全部整数取值范围。`separate` 表示两份报告分别能否零配对重填。若都能而合并后不能，`cut` 给出冲突行、列、容量及强迫位置。

@@ -1,0 +1,28 @@
+{
+  "task": "M62",
+  "date": "2026-12-14",
+  "N": {
+    "base": 33554432,
+    "from": 130,
+    "to": 192,
+    "step": 2
+  },
+  "n": 5,
+  "h": 30030,
+  "starts": "all odd x from N//4 through N//4+N//32-1-4h, keep gcd(x,h)=gcd(N-x,h)=1",
+  "score": "M61 F and Q. First aggregate over all retained x, no clipping. Also compute exact Boolean normal form without site collisions.",
+  "weights": [
+    "*****",
+    "1****",
+    "1*0**",
+    "100**",
+    "1000*"
+  ],
+  "left": "1 composite 0 prime * ignored. weight is indicator, positions 0 through 4 left to right.",
+  "compare": "For Q solve best nonnegative weights <=1 with permitted collision sets, report each price and zero-collision bound. separately count all start and disjoint truth.",
+  "controls": [
+    "M61 sixteen corners for 16 N, prefix length 5",
+    "independent right flags with common composite probability b, condition on V",
+    "report ceiling over parameters as retrospective, never merge it into fixed trials"
+  ]
+}

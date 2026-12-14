@@ -84,3 +84,7 @@
 {"id":"M59-team","verdict":"combo","from":"X26 pulse 工作帧","does":"三路各读 delay-grid 的对应工作帧，分开重放正扫、反推与对手检验，再由 fuse 合并。","src":"experiments/M59/team.py"}
 {"id":"M59-paired","verdict":"combo","from":"M59 同余覆盖、分母素数幂提升、Beukers–Schlickewei 的 S 单位界","does":"只对内部两端均漏网的行与未挡住的边界大端分配新素数，核查实际位置、同余和反射覆盖总数。","src":"experiments/M59/paired.py"}
 {"id":"M59-share","verdict":"combo","from":"S 单位分组、每素数一类、三行匹配与覆盖证书","does":"建两端共用的余数表，为固定候选表给出最少素数个数的上下界证书和可重放的互素进展。","src":"experiments/M59/share.py"}
+{"id":"M62-weigh","verdict":"combo","from":"布尔混合差分、增益图与有容量的整数表","does":"对左权列出同址位置、全部自由分量及可达最优值。对两份边际和给出最少配对和达到表。","src":"x/kg/weigh.py"}
+{"id":"M62-scan","verdict":"combo","from":"M61-score、M54-cube 与 M62-weigh","does":"保存真实五位全表，重放任意左权、逐处放开预算和三态延拓。","src":"experiments/M62/scan.py"}
+{"id":"M62-refine","verdict":"combo","from":"单组 Fréchet 界、前缀细化与分开验算","does":"用中心之后的左位分组，逐层报告配对下界、实际损失和另一半余数上的有符号合计。","src":"experiments/M62/refine.py"}
+{"id":"M62-cross","verdict":"combo","from":"M56-glue、整数容量流与 M62-weigh","does":"将两个私有位移出中心区。只用容量及两份报告检测交叉冲突，给出前缀和强迫位置。","src":"experiments/M62/cross.py"}
