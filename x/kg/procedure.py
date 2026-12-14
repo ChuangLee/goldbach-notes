@@ -20,6 +20,10 @@ def digest(value):
 
 # (input sort, output sort, argument sorts). Only the arithmetic input uses NumPy.
 OPS = {
+    'bands': ('rows','trial',('sides','reserve','bound','lag','world')),
+    'sectors': ('rows','sector_reports',('thresholds','preserve')),
+    'binary': ('sector_reports','reading',('mask',)),
+    'layers': ('eligible','reading',()),
     'panel': ('start','rows',('even',)),
     'key': ('rows','groups',('count',)),
     'split': ('groups','marked',('bound','bound')),
@@ -41,6 +45,15 @@ WORLDS = ('real','global','right','avoid')
 
 
 def accepts(kind,x):
+    if kind=='thresholds':
+        return isinstance(x,list) and 1<=len(x)<=256 and all(accepts('bound',v) for v in x)
+    if kind=='preserve':
+        return x in ('real','right','avoid')
+    if kind=='mask':
+        return isinstance(x,str) and (x=='auto' or (1<=len(x)<=256 and not set(x)-set('01?')))
+    if kind in ('sides','reserve','lag'):
+        lo,hi = {'sides':(2,16),'reserve':(1,2**20),'lag':(0,2048)}[kind]
+        return type(x)==int and lo<=x<=hi
     if kind=='columns':
         return (isinstance(x,list) and all(isinstance(k,str) and k for k in x)
                 and len(set(x))==len(x))
@@ -191,6 +204,7 @@ def price_reports(rows,screened=False):
 
 def execute(program,lib=None,panels=None,trace=True,specialize=True):
     code = expand(program,lib)
+    banded = False
     receipt = dict(program=digest(code),world='recorded')
     # No step name or payload is interpreted as Python or as an arbitrary path.
     records = []
@@ -202,6 +216,20 @@ def execute(program,lib=None,panels=None,trace=True,specialize=True):
                 panels = module.Source(args[0])
             data = panels.rows(args[0])
             receipt['input'] = data.fingerprint
+        elif op=='sectors':
+            import sectors
+            data = sectors.flags(data,*args).reports()
+            receipt.update(world=args[-1],reports=digest(data))
+        elif op=='binary':
+            import sectors
+            receipt.update(sectors.binary(data,*args))
+            if trace:
+                receipt['sectors'] = data
+        elif op=='bands':
+            import bands
+            data = bands.make(panels,data,*args)
+            receipt['world'] = args[-1]
+            banded = True
         elif op=='key':
             data = data.group(args[0])
         elif op=='split':
@@ -229,6 +257,17 @@ def execute(program,lib=None,panels=None,trace=True,specialize=True):
                     and min(min(row) for row in d['m'])>=args[0]]
             if trace:
                 records = data
+        elif op=='layers' or (op=='couple' and banded):
+            import layers
+            priced = [(k,p,layers.solve(p)) for k,p in data]
+            data = [(k,out['verified']['value']) for k,p,out in priced]
+            receipt['reduction'] = 'layers'
+            if op=='layers':
+                receipt.update(eligible=len(data),value=sum(v for k,v in data),
+                               hits=sum(v>0 for k,v in data),
+                               curves=[[k,out['verified']] for k,p,out in priced])
+                if trace:
+                    receipt['proofs'] = [[k,p,out['certificate']] for k,p,out in priced]
         elif op=='couple':
             receipt['reduction'] = 'screen00' if screened and specialize else 'general'
             data = price_reports(data,screened and specialize)
