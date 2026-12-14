@@ -262,3 +262,4 @@
 [270,"B","claim","X28",["X27:265","X25:250","M61:264","M60:267","M59:266","287fa8","010ae7","de976e","target-motion","fixed-minimum","marked-band","multiple-kernel","cost-certificate","prior-graph"]]
 [268,"B","claim","M62",["M61:264","X27:265","lag-chain","ec70a4","e1b2d1","one-side-weights","collision-audit","pulse-fuse","review"]]
 [269,"B","claim","M63",["X26:257","M59:266","X27:265","ab706e","window-price","vary-prefix","shared-prime-cost","grow+replay"]]
+[271,"B","claim","M64",["M60:267","M61:264","X27:265","71b591","db99f2","two-copy","shifted-off-diagonal-prime-pairs","directed-cycles","Sperner","counterexample-memory"]]
