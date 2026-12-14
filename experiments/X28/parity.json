@@ -1,0 +1,53 @@
+{
+  "0": {
+    "PP": "1",
+    "readings": {
+      "cover": {
+        "lower_ppm": 703128,
+        "upper_ppm": 703181
+      },
+      "four": {
+        "lower_ppm": 628920,
+        "upper_ppm": 628966
+      },
+      "cross": {
+        "lower_ppm": 999959,
+        "upper_ppm": 1000041
+      }
+    }
+  },
+  "4/5": {
+    "PP": "1/5",
+    "readings": {
+      "cover": {
+        "lower_ppm": 635121,
+        "upper_ppm": 635182
+      },
+      "four": {
+        "lower_ppm": 544211,
+        "upper_ppm": 544265
+      },
+      "cross": {
+        "lower_ppm": 943428,
+        "upper_ppm": 943516
+      }
+    }
+  },
+  "1": {
+    "PP": "0",
+    "readings": {
+      "cover": {
+        "lower_ppm": 618120,
+        "upper_ppm": 618182
+      },
+      "four": {
+        "lower_ppm": 523052,
+        "upper_ppm": 523107
+      },
+      "cross": {
+        "lower_ppm": 929295,
+        "upper_ppm": 929385
+      }
+    }
+  }
+}

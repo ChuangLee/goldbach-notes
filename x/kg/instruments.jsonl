@@ -99,3 +99,6 @@
 {"id":"M63-history","verdict":"combo","from":"已提交调研表的全部活动操作","does":"离线用另一个分层扩展对照全部可达节点对，测量历史截断造成的遗漏。","src":"experiments/M63/history.py"}
 {"id":"M63-boundary","verdict":"combo","from":"余数覆盖、Breakout 与投影次梯度","does":"同一份允许余数表上找覆盖，再用行权上界排除另一段覆盖。C++17 只用于生成证书。","src":"experiments/M63/boundary.py"}
 {"id":"M63-single","verdict":"combo","from":"单个整数的真因子与费马小定理","does":"固定 N，对小因子字典以外的补数逐个计算合数见证，遇到不能确定的一行即停。","src":"experiments/M63/single.py"}
+{"id":"X28-price","verdict":"combo","from":"X27 的目标核、线性规划对偶、Bland 枢轴与 Charnes–Cooper 变换","does":"给带区间的非负表或任意维读数核求有理界。返回达到边界的点和行乘子，支持删观测、误差成本、无界和不可行证书。","src":"x/kg/price.py"}
+{"id":"X28-limits","verdict":"combo","from":"一维筛延迟方程、Buchstab 恒等式和向外取整的矩形积分","does":"固定阈值下包住单端质量和筛系数，编译反射表、覆盖率及单标记消去的误差。","src":"experiments/X28/limits.py"}
+{"id":"X28-parity","verdict":"combo","from":"Selberg 奇偶样本与 X22 两端共同形变","does":"在同一形状模型上检验单边筛和三条联合条件，分别保存无素数对、有少量和乘积表三组界。","src":"experiments/X28/parity.py"}

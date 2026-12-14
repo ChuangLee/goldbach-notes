@@ -1,0 +1,393 @@
+{
+  "id": "X28-cover",
+  "date": "2026-12-14",
+  "question": "固定两个筛限，只数两端都粗的合数对。交换筛限的方向可以把正覆盖条件降到哪里？",
+  "targets": [
+    "X28",
+    "rev:XC28",
+    "rev:XC65",
+    "rev:XC60",
+    "rev:XC95",
+    "rev:XCopp",
+    "rev:SC22",
+    "tool:X28-parity"
+  ],
+  "aliases": [
+    "rough composite",
+    "least prime factor",
+    "Goldbach sieve",
+    "switching",
+    "Liouville",
+    "Buchstab",
+    "Dickman",
+    "Selberg examples",
+    "two rough ends",
+    "粗合数",
+    "单标记消去",
+    "联合覆盖",
+    "反射比例"
+  ],
+  "queries": [
+    "Goldbach joint rough numbers composite lower bound Buchstab linear sieve",
+    "Goldbach sieve rough complements multiplicity Chen explicit roughness",
+    "products distinct primes Bombieri Vinogradov Theorem 3.2",
+    "linear sieve Buchstab Dickman parity problem Liouville Selberg examples",
+    "Fréchet Hoeffding bounds joint mass"
+  ],
+  "scope": "固定偶数、两个不同的筛限。区分同一表内的恒等式、待核的单端分布、联合比较假说与只有形状的反模型。",
+  "next": "固定右侧最小因子后换商，先对 t=1,4/5 测出新增约束是否独立，再按同一固定和的另一个分布估计定价。",
+  "reading_log": {
+    "read": [
+      "paper:Granville-Siegel",
+      "paper:MV-Selberg",
+      "paper:Bahbouhi-K",
+      "paper:Ratliff-shift",
+      "paper:PT-Linnik"
+    ],
+    "reused": [
+      "paper:BV-products",
+      "paper:KT-BV",
+      "paper:MS-switch",
+      "paper:Fan-rough",
+      "paper:Ford-parity",
+      "paper:Ford-Maynard",
+      "paper:WZS-26",
+      "paper:HS-Bonferroni",
+      "paper:Lichtman-upper"
+    ],
+    "pending": [
+      "paper:Rough-Chen-sum",
+      "paper:ENT-2022-p02",
+      "paper:Nelsen-FH"
+    ]
+  },
+  "facts": [
+    {
+      "id": "screen",
+      "relation": "component",
+      "statement": "取固定粗合数源时，按素因子数分层，每层只需所有因子属于同一区间的互异乘积列。",
+      "scope": "先在平方自由源上应用分布定理，主项去互素，例外只在实际计数里恢复。联合筛假设仍待审。",
+      "locator": "Liu–Park–Song 3.2，Kumchev–Tolev 8，Matomäki–Zuniga Alterman 2.5，Fan (1.2)",
+      "sources": [
+        "paper:BV-products",
+        "paper:KT-BV",
+        "paper:MS-switch",
+        "paper:Fan-rough",
+        "kg:research-X28",
+        "il:b9a201"
+      ],
+      "targets": [
+        "rev:XCscreen"
+      ],
+      "steps": [
+        {
+          "from": "fact:X22-mirror.prod",
+          "kind": "translate",
+          "move": "把多个因子盒收成同一区间，反射端保留 N 模 d 的剩余类。",
+          "guard": "用 d 与 N 互素的模数，N 是剩余类代表，求和上限为 N。"
+        }
+      ]
+    },
+    {
+      "id": "ratio",
+      "relation": "local",
+      "statement": "V=[R8,Z6]，T=[R8,R6]。若 liminf T/V 至少 13/20，则三条单边界和交换恒等式给出 liminf PP 至少 .022234。",
+      "scope": "覆盖是额外输入，结论依赖固定筛限的分布估计。",
+      "locator": "X28 一至三，cover-bound 的四个乘子",
+      "sources": [
+        "kg:research-X28",
+        "il:b3588a",
+        "il:64a1c1",
+        "tool:X28-price"
+      ],
+      "targets": [
+        "rev:XC65"
+      ],
+      "steps": [
+        {
+          "from": "fact:X27-target.clash",
+          "kind": "branch",
+          "move": "丢掉非最小标记并改数全部粗合数对。",
+          "guard": "重新定义两端与分母，不从八行表外推。"
+        },
+        {
+          "from": "fact:X28-cover.screen",
+          "kind": "derive",
+          "move": "将 V 换成 D+h8-h6，只对 D 取上界。",
+          "guard": "T 不变，所有反射均计有序对。"
+        },
+        {
+          "from": "fact:X28-price.fraction",
+          "kind": "test",
+          "move": "求六格非负表的界及其对偶。",
+          "guard": "覆盖读数以外只给单端区间。"
+        }
+      ]
+    },
+    {
+      "id": "empty",
+      "relation": "local",
+      "statement": "六格区间在撤去覆盖后允许零素数对。T/V 最低 .58275564…，加入 PP=0 后最高 .64822012…。",
+      "scope": "有理外包表的尖锐端点。没有展示整数配对达到端点。",
+      "locator": "X28 二，cover-minimum 与 cover-empty",
+      "sources": [
+        "kg:research-X28",
+        "il:7fb1de",
+        "tool:X28-price"
+      ],
+      "targets": [
+        "rev:XCcap"
+      ],
+      "steps": [
+        {
+          "from": "fact:X28-cover.ratio",
+          "kind": "break",
+          "move": "删去覆盖行，另在 PP=0 切片上最大化比例。",
+          "guard": "比例分母有单独正下界，上下端点对应不同优化。"
+        }
+      ]
+    },
+    {
+      "id": "four",
+      "relation": "local",
+      "statement": "将右筛限改为 N^(5/24)，右侧合数至多四个素因子，若新覆盖率达到 3/5 则 liminf PP 至少 .063692。",
+      "scope": "右端总体改变，比例不能跨域相减。",
+      "locator": "X28 二，four-bound",
+      "sources": [
+        "il:024efe",
+        "kg:research-X28",
+        "tool:X28-price"
+      ],
+      "targets": [
+        "rev:XC60"
+      ],
+      "steps": [
+        {
+          "from": "fact:X28-cover.ratio",
+          "kind": "branch",
+          "move": "只换右端筛限重编表。",
+          "guard": "同时重算分母、筛常数及允许的因子数。"
+        }
+      ]
+    },
+    {
+      "id": "cross",
+      "relation": "local",
+      "statement": "若 [R8,R9] 至少渐近达到普通合数质量乘积的 95%，则 liminf PP 至少 .080300。",
+      "scope": "分母换为普通质量乘积，未用独立性作为事实。",
+      "locator": "X28 二，cross, floor, cap",
+      "sources": [
+        "il:e752c7",
+        "kg:research-X28",
+        "tool:X28-limits"
+      ],
+      "targets": [
+        "rev:XC95"
+      ],
+      "steps": [
+        {
+          "from": "fact:X28-cover.ratio",
+          "kind": "branch",
+          "move": "换到普通乘积基准，保留反射的两个方向。",
+          "guard": "需要独立的联合质量下界。"
+        }
+      ]
+    },
+    {
+      "id": "erase",
+      "relation": "local",
+      "statement": "对窗口内每个素因子扣一票，恰有一票的行全部消去。反射剩余项只有超额票与未命中的粗合数。",
+      "scope": "带符号备线。精确消去逐行成立，估计还需标记模数的筛。",
+      "locator": "X28 五，limits.json singleton",
+      "sources": [
+        "il:6c9f9a",
+        "tool:X28-limits",
+        "kg:research-X28",
+        "paper:HS-Bonferroni",
+        "paper:WZS-26"
+      ],
+      "targets": [
+        "rev:XCerase"
+      ],
+      "steps": [
+        {
+          "from": "fact:X27-target.marks",
+          "kind": "translate",
+          "move": "把目标改为窗口内出现一次后的净票。",
+          "guard": "每个不同素因子只扣一次。"
+        },
+        {
+          "from": "fact:X25-cut.freeze",
+          "kind": "branch",
+          "move": "在固定权内先做点态消去。",
+          "guard": "正负两端保留相同定义域。"
+        }
+      ]
+    },
+    {
+      "id": "parity",
+      "relation": "local",
+      "statement": "把 X22 的形状配对改成 u u − t v v。t 为 1 和 4/5 时通过所有单端区间，同时违反三条额外比较。",
+      "scope": "前者 PP=0，后者 PP=1/5。均未强制固定整数和。",
+      "locator": "X28 四，Granville §1.2，Montgomery–Vaughan §21.4",
+      "sources": [
+        "il:b4e7dc",
+        "tool:X28-parity",
+        "kg:research-X28",
+        "paper:Granville-Siegel",
+        "paper:MV-Selberg",
+        "paper:Ford-parity",
+        "paper:Ford-Maynard"
+      ],
+      "targets": [
+        "rev:XCopp"
+      ],
+      "steps": [
+        {
+          "from": "fact:X22-mirror.parity",
+          "kind": "translate",
+          "move": "用半差的 Dickman 值给各筛限统一赋有符号质量。",
+          "guard": "仅定义形状配对，t 在单位区间。"
+        },
+        {
+          "from": "fact:X28-cover.empty",
+          "kind": "test",
+          "move": "同一模型同时送入两条覆盖条件和乘积条件。",
+          "guard": "先检查子格非负与单端筛，再比较。"
+        }
+      ]
+    },
+    {
+      "id": "six_model",
+      "relation": "local",
+      "statement": "t=4/5 时，右筛指数 1/6 的覆盖上界为 635182 百万分之一。",
+      "scope": "形状模型的向外取整上端。",
+      "locator": "parity.json 4/5 cover",
+      "sources": [
+        "tool:X28-parity"
+      ],
+      "targets": [
+        "rev:XC65"
+      ],
+      "steps": [
+        {
+          "from": "fact:X28-cover.parity",
+          "kind": "test",
+          "move": "代入 6 和 8。",
+          "guard": "同一 t。"
+        }
+      ],
+      "measure": {
+        "metric": "coverage_upper_ppm",
+        "target": {
+          "count": "[R8,Ri]",
+          "fraction_of": "[R8,Zi]",
+          "model": "X22",
+          "strength": "4/5"
+        },
+        "domain": {
+          "left": 8,
+          "right": "6"
+        },
+        "file": "experiments/X28/parity.json",
+        "sha256": "1d4da9a935aef26308e553de67fda12015d3fda4fb01139f8255b83b57f125c3",
+        "at": [
+          "4/5",
+          "readings",
+          "cover",
+          "upper_ppm"
+        ],
+        "value": 635182
+      }
+    },
+    {
+      "id": "four_model",
+      "relation": "local",
+      "statement": "t=4/5 时，右筛指数 5/24 的覆盖上界为 544265 百万分之一。",
+      "scope": "形状模型的向外取整上端。",
+      "locator": "parity.json 4/5 four",
+      "sources": [
+        "tool:X28-parity"
+      ],
+      "targets": [
+        "rev:XC60"
+      ],
+      "steps": [
+        {
+          "from": "fact:X28-cover.parity",
+          "kind": "test",
+          "move": "代入 24/5 和 8。",
+          "guard": "同一 t。"
+        }
+      ],
+      "measure": {
+        "metric": "coverage_upper_ppm",
+        "target": {
+          "count": "[R8,Ri]",
+          "fraction_of": "[R8,Zi]",
+          "model": "X22",
+          "strength": "4/5"
+        },
+        "domain": {
+          "left": 8,
+          "right": "24/5"
+        },
+        "file": "experiments/X28/parity.json",
+        "sha256": "1d4da9a935aef26308e553de67fda12015d3fda4fb01139f8255b83b57f125c3",
+        "at": [
+          "4/5",
+          "readings",
+          "four",
+          "upper_ppm"
+        ],
+        "value": 544265
+      }
+    },
+    {
+      "id": "neighbors",
+      "relation": "boundary",
+      "statement": "粗补数和显式粗糙度的陈氏问题也按最小素因子切分。读到的命题没有给此处 T/V。",
+      "scope": "素数源、平移任务或另一阈值不能直接搬成两个合数源。",
+      "locator": "Bahbouhi v1，Ratliff 摘要，Lichtman Thm 1.2",
+      "sources": [
+        "paper:Bahbouhi-K",
+        "paper:Ratliff-shift",
+        "paper:Lichtman-upper"
+      ],
+      "targets": [
+        "rev:XC65"
+      ],
+      "steps": []
+    },
+    {
+      "id": "wrong",
+      "relation": "rejected",
+      "statement": "Linnik 的二次幂近似允许移动目标和。",
+      "scope": "本表始终固定同一 N。",
+      "locator": "Platt–Trudgian abstract",
+      "sources": [
+        "paper:PT-Linnik"
+      ],
+      "targets": [
+        "rev:XC28"
+      ],
+      "steps": []
+    },
+    {
+      "id": "read",
+      "relation": "lead",
+      "statement": "粗糙陈氏定理的具体阈值与一般边际极值工具仍待对照。",
+      "scope": "保留摘要、无法读取的入口及对照材料，没有用作推算输入。",
+      "locator": "Zenodo 20372012，ENT 1.1，Nelsen §2.5",
+      "sources": [
+        "paper:Rough-Chen-sum",
+        "paper:ENT-2022-p02",
+        "paper:Nelsen-FH"
+      ],
+      "targets": [
+        "rev:XCcap"
+      ],
+      "steps": []
+    }
+  ]
+}

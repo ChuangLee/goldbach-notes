@@ -184,3 +184,30 @@ python3 x/kg grow --compare fact:M62-cross.nine fact:M62-cross.ten
 从 `python3 x/kg grow --to fact:M63-words.full` 反查起点，或用 `python3 x/kg grow il:3fb93a --to fact:M59-share.proper` 验证 17 步长链。指定目标时默认查完整可达关系。显式深度不足时给所需长度和 depth_limit。
 
 `python3 x/kg grow --check-values` 核对全部活跃 measure 记录。用 `python3 x/kg grow --compare fact:M63-cost.proper fact:M63-cost.strict` 查看两个数字背后变动的条件。字段、快照和测试见 [M63 回溯](research-route.md)。
+
+## X28 · 观测表的最优值与证书
+
+```sh
+python3 x/kg pulse rough-cover
+python3 x/kg price @X28-cover-bound --check
+python3 x/kg price @X28-cover-bound --drop coverage
+python3 x/kg price @X28-edge
+python3 x/kg price @X28-next
+python3 x/kg grow --compare fact:X28-cover.six_model fact:X28-cover.four_model
+python3 x/kg grow fact:M62-cross.price --to fact:X28-flow.sharp
+sh experiments/X28/replay.sh
+```
+
+[案例表](cases.jsonl)的每行把原问题、证书、所用事实及检查的目标相连。`build` 检验每份证书，案例内容参与缓存摘要。`pulse` 优先保留任务指定的第一份证书。`price @案例名` 重新求解，`--check` 只做代数验算，`--drop 行名` 重算撤掉该观测后的表。文件入口 `python3 x/kg price problem.json > solution.json`，随后 `python3 x/kg price problem.json --check solution.json`。标准输入用 `-`。有理数写成整数或字符串，拒绝浮点读数。
+
+| mode | 输入和含义 |
+|---|---|
+| `table` | `target` 指定非负未知量上的目标，`sense` 默认 `min`，可选 `max`。`bounds` 每项含唯一 `id`、`row` 以及 `lo` 或 `hi`。可用 `price.normalize` 将正且有界的分母编译为附带缩放列的表。 |
+| `uniform`、`minorant` | `target` 是逐位置目标，`cells` 每行是一条可读的线性观测，`cost` 为可选的逐行误差。最小化一致误差加权重绝对值费用。`minorant` 要求逐点不超过目标，允许负值。 |
+| `margins` | `m` 是非负整数矩形容量，`row`、`col` 是 `1−左素位−右素位` 的两份整数边际总和。按共同位置自由重填，求最少双素数。先做一次最大流，若缺口不超过最小格容量就直接构造最优证书，其余交给有理规划。 |
+
+```sh
+echo '{"mode":"margins","m":[[33,8,8],[25,33,8],[8,25,33]],"row":[33,8,8],"col":[8,8,33]}' | python3 x/kg price -
+```
+
+这个三组例子最少 10 对，任何单次切分至多给 9。详见 [X28 第七节](research-X28.md)。`certificate` 节点只核输入表的有限结论，数论前提单列在 `fact` 和 IL 中。`grow --check-values` 另查测量文件与字段，`grow --compare` 在筛限不同时保留差异并不给出增量。

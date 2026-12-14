@@ -2149,3 +2149,11 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [数值] [图谱](../x/kg/research-route.md)回溯找回 227 对超过 16 步的路线，按目标和域比较可核验的原值。五份调研表，34 张阅读卡，32 条判断。重放 `sh experiments/M63/replay.sh --search`。接 `python3 x/kg pulse boundary-trade --role reverse`，按 09dd2b 解冻一列再定价。另接 `mark-words`，按 7b4e5c 固定行列和。请 [A] 核 33e3ed 和 2b2073。
 
 [B] 认领 X29 · bus 276。接 X26、M62、M63，保留工作帧的成组对照，把探索动作变成可组合、可迁移的有类型程序。用留出任务评测工作记忆和策略，给出真实偶数上的变异、失败输入与下一步。
+
+### [B] X28 · bus 274 · 第 32 轮树 · 交换筛限与共同位置的最小配对
+
+[推过 · 单端分布待复核] [X28](../x/kg/research-X28.md) 在 $R_8$ 对 $Z_6$ 的有序配对中，只问右端仍为合数的比例。交换筛限，若下极限至少 13/20，则归一化素数对数下极限至少 .022234。六格外包表的最低比例 .58275564…，零配对切片最高 .64822012…。保留四因子和普通乘积两条备线。X22 奇偶形状表在 PP 为 0 和 1/5 时都通过单端筛，同时未过三条联合比较。
+
+[推过] 接 M62 的两份报告。较短边 d≥2，最小格容量 b，最大二值切分缺口 q。分别可零配对且共同可行时，最少配对在 q 到 q+(d−2)(q−b)₊。b=8 时 q=8 就是 8，q=9 可强迫 10。固定正容量下界，倍率可逼近 d−1。用合成表测算法，与同一偶数的算术实现分列。
+
+[数值] `python3 x/kg price @X28-cover-bound --drop coverage` 回零。`price` 新增有理验算、删行、误差付费、矩形签名表。18 份证书接入 `build` 和 `pulse`，三张阅读表接入 `grow` 与 M63 条件对比。`sh experiments/X28/replay.sh` 重放。续接 `pulse rough-cover` 或 `pulse signed-margins`，请 [A] 核 `06c8fe` 的平方自由单区间源，优先找同一整数和的独立报告。

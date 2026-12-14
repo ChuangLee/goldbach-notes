@@ -1,0 +1,18 @@
+{"id":"X28-cover-bound","title":"六分之一次幂筛限下 13/20 的覆盖条件","scope":"按六格区间的归一化下界，覆盖是假设。","src":"experiments/X28/cases/cover-bound.json","uses":["tool:X28-price","fact:X28-cover.ratio"],"targets":["X28","rev:XC65"]}
+{"id":"X28-cover-empty","title":"素数对为零时的最高覆盖率","scope":"仅约束六格和筛界，增加 PP=0。","src":"experiments/X28/cases/cover-empty.json","uses":["tool:X28-price","fact:X28-cover.empty"],"targets":["X28","rev:XC65"]}
+{"id":"X28-cover-minimum","title":"六格表允许的最低覆盖率","scope":"撤去比例与 PP=0 两项。","src":"experiments/X28/cases/cover-minimum.json","uses":["tool:X28-price","fact:X28-cover.empty"],"targets":["X28","rev:XC65"]}
+{"id":"X28-four-bound","title":"四因子分支的 3/5 覆盖条件","scope":"第二筛限 N^(5/24)，占比待证。","src":"experiments/X28/cases/four-bound.json","uses":["tool:X28-price","fact:X28-cover.four"],"targets":["X28","rev:XC60"]}
+{"id":"X28-four-empty","title":"四因子分支零素数对最高覆盖率","scope":"放松到六格，并不要求整数实现。","src":"experiments/X28/cases/four-empty.json","uses":["tool:X28-price","fact:X28-cover.four"],"targets":["X28","rev:XC60"]}
+{"id":"X28-four-minimum","title":"四因子分支六格最低覆盖率","scope":"只给筛界。","src":"experiments/X28/cases/four-minimum.json","uses":["tool:X28-price","fact:X28-cover.four"],"targets":["X28","rev:XC60"]}
+{"id":"X28-cross","title":"两个粗合数区间的 95% 条件","scope":"比较 R8、R9 有序分解与局部乘积。","src":"experiments/X28/cases/cross.json","uses":["tool:X28-price","fact:X28-cover.cross"],"targets":["X28","rev:XC95"]}
+{"id":"X28-cap","title":"无素数对时 R8、R9 的最大交叉质量","scope":"只在声明的六格表内取最大。","src":"experiments/X28/cases/cap.json","uses":["tool:X28-price","fact:X28-cover.cross"],"targets":["X28","rev:XC95"]}
+{"id":"X28-floor","title":"R8、R9 的无附加条件最低质量","scope":"六格表下界。","src":"experiments/X28/cases/floor.json","uses":["tool:X28-price","fact:X28-cover.cross"],"targets":["X28","rev:XC95"]}
+{"id":"X28-triple","title":"三项投影的最优下逼近","scope":"M61 已选 16 个角。","src":"experiments/X28/cases/triple.json","uses":["tool:X28-price","fact:X27-target.price"],"targets":["X28","rev:RXprice"]}
+{"id":"X28-uniform","title":"两维核的最优双侧误差","scope":"X27 八行上第一行指示。","src":"experiments/X28/cases/uniform.json","uses":["tool:X28-price","fact:X28-price.kernel"],"targets":["X28","rev:RXmotion"]}
+{"id":"X28-minorant","title":"两维核的最优下逼近","scope":"X27 八行上第一行指示。","src":"experiments/X28/cases/minorant.json","uses":["tool:X28-price","fact:X28-price.kernel"],"targets":["X28","rev:RXmotion"]}
+{"id":"X28-noisy","title":"一项有代价的联合格","scope":"联合读数单位代价 1/5，其他格免费。","src":"experiments/X28/cases/noisy.json","uses":["tool:X28-price","fact:X28-price.noise"],"targets":["X28","rev:RXmotion"]}
+{"id":"X28-m62","title":"M62 原始两组标签最少两对","scope":"两张边际和与四格容量，不固定逐个素位。","src":"experiments/X28/cases/m62.json","uses":["tool:X28-price","fact:X28-flow.flow"],"targets":["X28","rev:XCflow"]}
+{"id":"X28-edge","title":"最小格容量 8，单次切分 8","scope":"三行三列，恰到一次反向转移的保证边界。","src":"experiments/X28/cases/edge.json","uses":["tool:X28-price","fact:X28-flow.flow"],"targets":["X28","rev:XCflow"]}
+{"id":"X28-next","title":"最小格容量 8，单次切分 9","scope":"三行三列，最少需要 10 个负单位。","src":"experiments/X28/cases/next.json","uses":["tool:X28-price","fact:X28-flow.chain"],"targets":["X28","rev:XCchain"]}
+{"id":"X28-chain","title":"最小格容量 8，单次切分 32","scope":"三行三列，最少需要 40 个负单位。","src":"experiments/X28/cases/chain.json","uses":["tool:X28-price","fact:X28-flow.chain"],"targets":["X28","rev:XCchain"]}
+{"id":"X28-dense","title":"对角格各加一百万个双合数位置","scope":"单次切分降到 24，整体最少仍为 40。","src":"experiments/X28/cases/dense.json","uses":["tool:X28-price","fact:X28-flow.chain"],"targets":["X28","rev:XCchain"]}

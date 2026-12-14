@@ -78,10 +78,12 @@ def evidence(db, key):
     kind, title, raw, path = _node(db,key)
     if kind=='il':
         title = raw
-    elif kind in ('knowledge','instrument','coord','reverse','paper','reading','adversary'):
+    elif kind in ('knowledge','instrument','coord','reverse','paper','reading','adversary','certificate'):
         d = json.loads(raw)
         if kind=='knowledge':
             title = [d['date'],d['relation'],d['statement'],d['scope'],d['sources']]
+        if kind=='certificate':
+            title = [d['title'],d['status'],d['value'],d['scope'],'price @'+d['id']+' --check']
         if kind=='instrument':
             path, title = d.get('src',path), d.get('does',title)
         if kind=='coord':
@@ -254,6 +256,7 @@ def frame(db, focus=None, role='lead', limit=4096):
     fixed = [keys[0]]
     if role in ('opponent','lead'):
         fixed += [world]
+    fixed += [k for k in keys if k.startswith('case:')][:1]
     if role=='reverse':
         fixed += ['rev:'+p[2:] for p in header['need']['first'] or [] if p.startswith('o:')]
     if role=='lead':

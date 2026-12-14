@@ -1,0 +1,169 @@
+{
+  "id": "X28-price",
+  "date": "2026-12-14",
+  "question": "给同一表的观测区间、误差和目标，怎样同时返回最佳线性代价及不能更好的见证？",
+  "targets": [
+    "X28",
+    "tool:X28-price",
+    "rev:RXprice",
+    "rev:RXmotion",
+    "rev:XCcap"
+  ],
+  "aliases": [
+    "linear fractional programming",
+    "Bland rule",
+    "dual certificate",
+    "Charnes Cooper",
+    "Farkas lemma",
+    "one sided uniform approximation",
+    "price",
+    "分式规划",
+    "观测误差",
+    "核内方向",
+    "有理证书"
+  ],
+  "queries": [
+    "Bland finite pivoting rules original Theorem 1.1",
+    "CGAL solution certificates infeasible unbounded SCIP exact mode proof logging",
+    "Charnes Cooper linear fractional programming positive denominator convex optimization",
+    "LP duality certificate primal dual weak duality MIT"
+  ],
+  "scope": "小型有理线性问题与有限观测核。外界给出读数误差。仅为已登记的表检验证书。",
+  "next": "给新增候选行一个来自推导的有理成本，在同一行域上先算测量何时值得使用。",
+  "reading_log": {
+    "read": [
+      "paper:Bland-pivot",
+      "paper:MIT-LP-dual",
+      "paper:Charnes-Cooper",
+      "paper:Boyd-fraction",
+      "paper:Imai-CC",
+      "paper:CGAL-QP",
+      "paper:SCIP-exact"
+    ],
+    "reused": [
+      "paper:Lenth-estimability",
+      "paper:Bun-Thaler-dual"
+    ],
+    "pending": [
+      "paper:UTD-fraction"
+    ]
+  },
+  "facts": [
+    {
+      "id": "lp",
+      "relation": "component",
+      "statement": "有限有理规划可保留原始点及同值对偶乘子、不可行分离式或无界射线。",
+      "scope": "两阶段单纯形与证书验算分开。有限表成立不自动赋予数学假设。",
+      "locator": "Bland 1.1，MIT duality，CGAL 10.7，SCIP proof logging",
+      "sources": [
+        "paper:Bland-pivot",
+        "paper:MIT-LP-dual",
+        "paper:CGAL-QP",
+        "paper:SCIP-exact"
+      ],
+      "targets": [
+        "tool:X28-price"
+      ],
+      "steps": []
+    },
+    {
+      "id": "fraction",
+      "relation": "implied",
+      "statement": "正且有界的分母允许精确缩放区间行，令分母等于一。",
+      "scope": "下限严格为正。上限有限使缩放变量不能取零。",
+      "locator": "Boyd–Vandenberghe §4.3.2，Charnes–Cooper 1962，Papadogeorgou 等附录 Theorem 4",
+      "sources": [
+        "paper:Charnes-Cooper",
+        "paper:Boyd-fraction",
+        "paper:Imai-CC"
+      ],
+      "targets": [
+        "rev:XCcap",
+        "tool:X28-price"
+      ],
+      "steps": [
+        {
+          "from": "fact:X28-price.lp",
+          "kind": "translate",
+          "move": "增加缩放列，原常数乘缩放变量。",
+          "guard": "先登记分母取值区间。"
+        }
+      ],
+      "map": "t=1/(d·x), y=tx, d·y=1, l t ≤ A y ≤ h t, 1/hi ≤ t ≤ 1/lo. Recover x=y/t."
+    },
+    {
+      "id": "kernel",
+      "relation": "local",
+      "statement": "X27 八行读数秩 6。固定联合格的最优一致误差为 1/4，从下方为 1/2。M61 三项从下方仍为 1/8。",
+      "scope": "允许任意有符号实系数，分别优化多维和一维的核。",
+      "locator": "X28 六，uniform, minorant, triple",
+      "sources": [
+        "il:727f4e",
+        "tool:X28-price",
+        "kg:research-X28",
+        "paper:Lenth-estimability",
+        "paper:Bun-Thaler-dual"
+      ],
+      "targets": [
+        "rev:RXmotion",
+        "rev:RXprice"
+      ],
+      "steps": [
+        {
+          "from": "fact:X27-target.kernel",
+          "kind": "derive",
+          "move": "将核内任意方向拆成正负质量，优化目标。",
+          "guard": "冻结观测域和目标。"
+        },
+        {
+          "from": "fact:X27-target.price",
+          "kind": "test",
+          "move": "用一般求解器复核三项误差。",
+          "guard": "下方允许负值。"
+        },
+        {
+          "from": "fact:M61-cube.degree",
+          "kind": "test",
+          "move": "重建全部三维投影的指示行。",
+          "guard": "次序和原十六个角一致。"
+        }
+      ]
+    },
+    {
+      "id": "noise",
+      "relation": "local",
+      "statement": "X27 八行再给误差 1/5 的目标读数，最优总成本降到 1/5。",
+      "scope": "合成读数只测算法。没有取得数论上的带误差联合读数。",
+      "locator": "X28 六，noisy",
+      "sources": [
+        "il:727f4e",
+        "tool:X28-price"
+      ],
+      "targets": [
+        "rev:RXmotion"
+      ],
+      "steps": [
+        {
+          "from": "fact:X28-price.kernel",
+          "kind": "branch",
+          "move": "对每格的绝对权重收费，核约束放宽为误差区间。",
+          "guard": "误差代价独立逐格给定。"
+        }
+      ]
+    },
+    {
+      "id": "pending",
+      "relation": "lead",
+      "statement": "分式规划的补充讲义保留为待核查入口。",
+      "scope": "提取不完整，实际变换使用已核资料。",
+      "locator": "UT Dallas fractional programming notes",
+      "sources": [
+        "paper:UTD-fraction"
+      ],
+      "targets": [
+        "tool:X28-price"
+      ],
+      "steps": []
+    }
+  ]
+}

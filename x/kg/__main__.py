@@ -9,6 +9,7 @@ import pulse
 import relay
 import weave
 import weigh
+import price
 
 from atlas import connect, dataset, obj, records, retrieve, source_map, stats
 from logic import Context, EGraph
@@ -27,6 +28,10 @@ def arguments():
     mode = sub.add_mutually_exclusive_group()
     mode.add_argument('--expand',action='store_true',help='列出指定权重乘积的各项和无配对约束下的展开')
     mode.add_argument('--margins',action='store_true',help='从两行两列的容量与两份边际和求最少配对')
+    sub = cmds.add_parser('price', help='精确求解小型观测表，或独立验算保存的证书')
+    sub.add_argument('source', help='问题 JSON 路径、- 或 @案例名')
+    sub.add_argument('--check', nargs='?', const='', help='证书文件，省略文件时验证入库案例')
+    sub.add_argument('--drop',action='append',default=[],help='撤去指定表约束，可重复')
     sub = cmds.add_parser('weave',help='在无标签整数行上合成共同的二值余数读数')
     sub.add_argument('word')
     sub.add_argument('input',type=argparse.FileType('r',encoding='utf-8'))
@@ -135,6 +140,8 @@ def run(a):
         with a.input as f:
             d = json.load(f)
             return weigh.margins(d) if a.margins else weigh.solve(d,expand=a.expand)
+    if a.cmd=='price':
+        return price.command(a.source,a.check,a.drop)
     if a.cmd=='weave':
         with a.input as f:
             return weave.synthesize(json.load(f),a.word,a.trace)

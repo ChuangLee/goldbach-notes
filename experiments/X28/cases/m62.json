@@ -1,0 +1,1 @@
+{"problem":{"mode":"margins","m":[[17,13],[8,2]],"row":[3,7],"col":[3,7]},"solution":{"result":{"status":"optimal","sha256":"32d4bee8d45fac2d368b50aba9529bdedebe2e191c7bb9c929b98b7ce81c6afa","value":"2","table":[[-2,5],[5,2]]},"certificate":{"status":"optimal","point":["0","5","5","2","2","0","0","0"],"uses":{"col0.hi":"1","row1.lo":"1","CC1,1.hi":"1"}}}}

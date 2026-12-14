@@ -11,6 +11,7 @@ from pathlib import Path
 
 from logic import program
 import prior
+import price
 import relay
 
 HOME = Path(__file__).resolve().parent
@@ -45,6 +46,7 @@ def dump(value):
 def digest():
     h = hashlib.sha256()
     paths = {p for pat in PATTERNS for p in ROOT.glob(pat)}
+    paths.update(price.case_path(rec) for rec in records('x/kg/cases.jsonl'))
     for p in sorted(paths.union(prior.documents(ROOT))):
         h.update(str(p.relative_to(ROOT)).encode() + b'\0')
         h.update(hashlib.sha256(p.read_bytes()).digest())
@@ -345,6 +347,19 @@ def populate(db, fingerprint):
     for group in obj('x/kg/equations.json'):
         node('eq:'+group['scope'],'equality',group['scope'],group,'x/kg/equations.json')
         link('eq:'+group['scope'],'based-on',*group['refs'])
+    # A finite certificate is evidence for its stated table only. Indexing
+    # verifies saved algebra, never imports or runs the experiment that made it.
+    for case in records('x/kg/cases.jsonl'):
+        key = 'case:'+case['id']
+        p,cert = price.read_case(case)
+        result = price.verify(p,cert)
+        evidence = dict(case, status=result['status'],value=result.get('value'),
+                        sha256=result['sha256'],supports=sorted(cert['certificate'].get('uses',{})))
+        node(key,'certificate',case['title'],evidence,case['src'])
+        for source in case['uses']:
+            link(key,'uses',source)
+        for target in case['targets']:
+            link(target,'checks',key)
     for row in records('x/kg/projects.jsonl'):
         key = 'task:'+row['id']
         node(key,'project',row['question'],row,'x/kg/projects.jsonl')

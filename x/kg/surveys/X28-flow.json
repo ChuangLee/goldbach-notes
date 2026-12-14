@@ -1,0 +1,240 @@
+{
+  "id": "X28-flow",
+  "date": "2026-12-14",
+  "question": "M62 的一条切分给出的最小配对数，对一般有限分组何时仍然精确？",
+  "targets": [
+    "X28",
+    "M62",
+    "rev:XCflow",
+    "rev:XCchain",
+    "tool:X28-price",
+    "rev:M62cross"
+  ],
+  "aliases": [
+    "signed transportation",
+    "negative mass",
+    "minimum cost circulation",
+    "min cost flow",
+    "capacity floor",
+    "residual path decomposition",
+    "binary cut",
+    "Bertsekas",
+    "边际重填",
+    "反向弧",
+    "最小格容量"
+  ],
+  "queries": [
+    "signed bounded transportation minimum negative mass two way table bounds deficit minimum cell capacity",
+    "min cost flow dual node potentials capacity integer transportation network incidence matrix",
+    "flow decomposition simple paths and cycles residual augmenting flow difference maximum cut"
+  ],
+  "scope": "给定位置容量和两份 D 的行列报告，允许重新分配标签。先检验报告单独非负与联合可行。",
+  "next": "固定公共筛选并只用外侧信息把两个标签各分三类。在 q>b 的表上寻找联合增益，在 q≤b 的表上检验单次切分。",
+  "reading_log": {
+    "read": [
+      "paper:MIT-flow-residual",
+      "paper:MIT-cost-paths",
+      "paper:Bertsekas-network",
+      "paper:MIT-flow-notes"
+    ],
+    "reused": [
+      "paper:FF-maxflow",
+      "paper:Fulkerson-feasible",
+      "paper:OBC-L1"
+    ],
+    "pending": [
+      "paper:DTU-mincost",
+      "paper:Flow-survey"
+    ]
+  },
+  "facts": [
+    {
+      "id": "panels",
+      "relation": "local",
+      "statement": "重读 M62 九位地址的 68 份命中报告，通用求解器与两组解析算法逐份一致，合计 73 对。44 份由 q≤b 直接出证书。",
+      "scope": "只复用原 32 枚中的已命中报告，不推断新命中率。",
+      "locator": "test_price.py 的 test_m62_census，M62 cross.json witnesses9",
+      "sources": [
+        "kg:research-X28",
+        "tool:X28-price",
+        "tool:M62-cross"
+      ],
+      "targets": [
+        "rev:XCflow"
+      ],
+      "steps": [
+        {
+          "from": "fact:M62-cross.nine",
+          "kind": "test",
+          "move": "每份只取 m、row、col，验算后才比较 need。",
+          "guard": "保留原九位前缀与分组，位置不重复计。"
+        },
+        {
+          "from": "fact:X28-flow.flow",
+          "kind": "test",
+          "move": "计数足以一步转移的面板。",
+          "guard": "q>b 仍单独核对两组解析界。"
+        }
+      ]
+    },
+    {
+      "id": "compile",
+      "relation": "component",
+      "statement": "给每格两条相反方向的弧，容量各为 m，正向费用为零、反向费用为一。最小费用等于最少的双素位置。",
+      "scope": "约束只含签名的边际和与位置容量，同时两向有流可对消。",
+      "locator": "M62 两张表，Bertsekas 5，MIT min cost flow",
+      "sources": [
+        "tool:M62-weigh",
+        "tool:X28-price",
+        "paper:Bertsekas-network",
+        "paper:MIT-cost-paths",
+        "paper:OBC-L1"
+      ],
+      "targets": [
+        "rev:XCflow"
+      ],
+      "steps": [
+        {
+          "from": "fact:M62-cross.flow",
+          "kind": "translate",
+          "move": "对正向容量流加入反向计费弧。",
+          "guard": "同一位置只交两素位之和，允许混合态。"
+        },
+        {
+          "from": "fact:X28-price.lp",
+          "kind": "branch",
+          "move": "将有符号变量拆成两组非负整数读数。",
+          "guard": "证书核对实际达到的整数表。"
+        }
+      ]
+    },
+    {
+      "id": "flow",
+      "relation": "local",
+      "statement": "当两维至少为 2，单独非负且共同可行，令 q 为最大二值切分缺口，b 为最小格容量，d 为较短边。最少配对落在 q 与 q+(d-2)(q-b)_+ 之间。",
+      "scope": "q≤b 时直接构造达到 q 的表。用两组时总精确。",
+      "locator": "X28 七，MIT flow decomposition, residual capacities",
+      "sources": [
+        "kg:research-X28",
+        "il:7d2c1d",
+        "tool:X28-price",
+        "paper:MIT-flow-residual",
+        "paper:MIT-flow-notes",
+        "paper:FF-maxflow",
+        "paper:Fulkerson-feasible"
+      ],
+      "targets": [
+        "rev:XCflow"
+      ],
+      "steps": [
+        {
+          "from": "fact:M62-cross.price",
+          "kind": "derive",
+          "move": "扩大两张报告的分组数，给最先 b 个缺口各付一次反向流。",
+          "guard": "每行列容量足够，余量由简单路径承接。"
+        },
+        {
+          "from": "fact:X28-flow.compile",
+          "kind": "derive",
+          "move": "取最大正向流，按路径长度区分反向费用。",
+          "guard": "仅保证签名表的最小值。"
+        }
+      ]
+    },
+    {
+      "id": "chain",
+      "relation": "local",
+      "statement": "三级切分的三组表可有 b=8、q=9、最少 10 对。对角填入双合数位置可让两边的边际比率接近一。",
+      "scope": "合成容量与有符号报告，未规定算术实现。",
+      "locator": "X28 七，edge、next、chain、dense",
+      "sources": [
+        "il:927f0e",
+        "tool:X28-price",
+        "kg:research-X28"
+      ],
+      "targets": [
+        "rev:XCchain"
+      ],
+      "steps": [
+        {
+          "from": "fact:X28-flow.flow",
+          "kind": "test",
+          "move": "构造刚好越过 b 的三组整数表，交回同值价格和重填。",
+          "guard": "保持三类标签，共用位置。"
+        },
+        {
+          "from": "fact:M62-cross.floor",
+          "kind": "branch",
+          "move": "要求每格至少 8 行，改测三组容量。",
+          "guard": "不沿用两组实测命中率。"
+        }
+      ]
+    },
+    {
+      "id": "sharp",
+      "relation": "local",
+      "statement": "固定 n 和正容量下界，最少负质量与最大二值缺口之比可以逼近 n−1。",
+      "scope": "n 乘 n，令对角和次对角容量一同增长。",
+      "locator": "X28 七，chain.py",
+      "sources": [
+        "il:d7a398",
+        "kg:research-X28"
+      ],
+      "targets": [
+        "rev:XCchain"
+      ],
+      "steps": [
+        {
+          "from": "fact:X28-flow.chain",
+          "kind": "derive",
+          "move": "使用 n 级递减整数价格，逐格填入等号解。",
+          "guard": "R 至少 n²b，填表取 h=0。"
+        }
+      ]
+    },
+    {
+      "id": "gap",
+      "relation": "boundary",
+      "statement": "多级价格放大已经出现的缺口。没有正缺口时仅靠这些报告无法排除零配对。",
+      "scope": "在 X28 的固定粗数域上仍需独立的外侧报告。",
+      "locator": "X28 七",
+      "sources": [
+        "kg:research-X28",
+        "il:691636"
+      ],
+      "targets": [
+        "rev:XC65",
+        "rev:M62cross"
+      ],
+      "steps": [
+        {
+          "from": "fact:X28-cover.empty",
+          "kind": "branch",
+          "move": "把共同位置限定在粗数对，试加两份新报告。",
+          "guard": "单边筛给不出外侧报告。"
+        },
+        {
+          "from": "fact:X28-flow.flow",
+          "kind": "test",
+          "move": "检验给定报告是否已可取零。",
+          "guard": "按同一组位置核算。"
+        }
+      ]
+    },
+    {
+      "id": "pending",
+      "relation": "lead",
+      "statement": "继续查找对最小格容量与最大切分缺口同时显式追踪的已有界。",
+      "scope": "只记录检索范围，未作首创判断。",
+      "locator": "DTU slides, Networks survey",
+      "sources": [
+        "paper:DTU-mincost",
+        "paper:Flow-survey"
+      ],
+      "targets": [
+        "rev:XCflow"
+      ],
+      "steps": []
+    }
+  ]
+}

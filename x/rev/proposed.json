@@ -1,5 +1,5 @@
 {
-"round": 31,
+"round": 32,
 "proposed": [
 {
 "id": "M58loop",
@@ -130,6 +130,72 @@
 {
 "id": "RXprice",
 "round": "X27",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "XC28",
+"round": "X28",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "XCscreen",
+"round": "X28",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "XCdata",
+"round": "X28",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "XC65",
+"round": "X28",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "XC60",
+"round": "X28",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "XC95",
+"round": "X28",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "XCcap",
+"round": "X28",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "XCopp",
+"round": "X28",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "XCerase",
+"round": "X28",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "XCflow",
+"round": "X28",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "XCchain",
+"round": "X28",
 "adv": "blind",
 "dropped_parents": []
 }
