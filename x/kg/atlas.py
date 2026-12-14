@@ -18,7 +18,7 @@ import relay
 HOME = Path(__file__).resolve().parent
 ROOT = HOME.parents[1]
 PATTERNS = (
-    'x/kg/fibers/*.json', 'x/kg/*.py', 'x/kg/*.json*', 'x/kg/*.md', 'x/bus.jsonl', 'x/goldbach-proofs.json',
+    'x/kg/terms/*.jsonl', 'x/kg/fibers/*.json', 'x/kg/*.py', 'x/kg/*.json*', 'x/kg/*.md', 'x/bus.jsonl', 'x/goldbach-proofs.json',
     'x/ideas/index.jsonl', 'x/ideas/forks.json', 'x/ideas/SOURCES.md', 'x/ideas/notes/*.md',
     'x/rev/tree.jsonl', 'x/rev/laws.jsonl', 'x/rev/cuts.jsonl', 'x/rev/final.json',
     'x/rev/adversary.json', 'x/rev/proposed.json', 'x/rev/gen/X20/r19.json',
@@ -476,6 +476,8 @@ def populate(db, fingerprint):
         if b in ids or rel=='cites':
             link(a, rel, b)
     fibers.index(ROOT,node,link)
+    import terms
+    terms.index(ROOT,ids,node,link)
     invalid = {x for a,_,b in edges for x in (a,b) if x not in ids}
     if invalid:
         raise ValueError('图中缺少节点 '+str(sorted(invalid)))

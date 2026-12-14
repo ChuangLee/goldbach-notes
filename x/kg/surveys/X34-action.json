@@ -1,0 +1,402 @@
+{
+  "id": "X34-action",
+  "date": "2026-12-14",
+  "question": "用同一组原始读数，判定存在和返回可执行选择分别需要哪些问题？能否用一个编译结果加速多批任务？",
+  "targets": [
+    "X34",
+    "tool:X34-inquire",
+    "tool:X34-circuit"
+  ],
+  "aliases": [
+    "提问成本",
+    "决策树",
+    "奇偶查询",
+    "自适应",
+    "parity decision tree",
+    "optimal decision tree",
+    "stochastic boolean function evaluation",
+    "knowledge compilation",
+    "subproblem caching",
+    "algebraic model counting"
+  ],
+  "queries": [
+    "parity decision trees Fourier sparse degree",
+    "stochastic boolean function evaluation correlated linear tests",
+    "optimal tree nonuniform costs exact dynamic programming",
+    "knowledge compilation algebraic model counting cached subproblems"
+  ],
+  "scope": "线性差字问题按回复位计。实际生成和执行时间、共享读取、事后审计分计。",
+  "next": "让上端只作一次顺读，同时计入通信方向、生成策略和共享的读取。",
+  "facts": [
+    {
+      "id": "xor",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "两条四元依赖只交于一点的八个安全字，其缺失的九个非零差在重编后恰是外位为一、另外两对各非零。",
+      "scope": "五维安全字互异。零异或另外算，因为不能经可逆线性换元成为全一。",
+      "locator": "ask.table / target，check_ask.canonical",
+      "sources": [
+        "il:603191",
+        "term:menu",
+        "paper:X34-Sparse",
+        "paper:X34-Parity",
+        "paper:X34-Deg"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-scale.twins",
+          "kind": "derive",
+          "move": "以唯一交点平移，取两对独立平面基和外点。",
+          "guard": "只有两条四字依赖，交点唯一。"
+        }
+      ],
+      "form": [
+        "and",
+        "$outer",
+        [
+          "nonzero",
+          "$left"
+        ],
+        [
+          "nonzero",
+          "$right"
+        ]
+      ]
+    },
+    {
+      "id": "cost",
+      "grade": "推过",
+      "relation": "component",
+      "statement": "任一候选子集同标签则停，否则最优总损失为问价乘该组总质量，加各回答子组最优损失后对可分问题取最小。",
+      "scope": "每个世界非负整数频数。零权表示排除，正权都要求正确。损失相同时依次按最坏价和当前列编号选择。",
+      "locator": "inquire.Questions.compile 与 fixed_parity",
+      "sources": [
+        "tool:X34-inquire",
+        "term:policies",
+        "paper:X34-Tree",
+        "paper:X34-Approx",
+        "paper:X34-Diagram",
+        "paper:M64-cost",
+        "paper:X32-KofN",
+        "paper:X32-Gap",
+        "paper:X32-Sym"
+      ],
+      "steps": [
+        {
+          "from": "fact:X32-order.version",
+          "kind": "branch",
+          "move": "用任意有限世界和行动标签替代有序三态，用提问切分剩余候选。",
+          "guard": "同读数异标签须报冲突。"
+        }
+      ],
+      "form": [
+        "min",
+        "$j",
+        [
+          "add",
+          [
+            "mul",
+            "$cost",
+            "$mass"
+          ],
+          [
+            "sum",
+            "$children"
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "fixed",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "每个区间按物理可行差选最省的固定线性问题组，在 714 个实测 D=2 区间共问 2942 位。",
+      "scope": "另付全部 5771 个区间总数 23728 位。重编码由下端决定。",
+      "locator": "ask.json#real.total.map.fixed",
+      "sources": [
+        "il:5e23df",
+        "il:d4834b",
+        "term:menu"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-action.cost",
+          "kind": "test",
+          "move": "每个区间按物理可行差选最省的固定线性问题组。",
+          "guard": "只允许五位地址差的 31 个线性奇偶问题，问价一位。"
+        }
+      ],
+      "measure": {
+        "metric": "二次提问回复位",
+        "target": {
+          "output": "map",
+          "tile": 96
+        },
+        "domain": {
+          "k": 6,
+          "N": 64,
+          "D2": 714,
+          "arm": "real"
+        },
+        "file": "experiments/X34/ask.json",
+        "sha256": "0c41af5ad72442fbe8da8d7eb4821b8206bd9e88fd20e2437c577608f5b5595d",
+        "at": [
+          "real",
+          "total",
+          "map.fixed"
+        ],
+        "value": 2942
+      }
+    },
+    {
+      "id": "map",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "按所有物理两址组合的频数选择自适应问题，要求返回具体非零差，在 714 个实测 D=2 区间共问 1288 位。",
+      "scope": "另付全部 5771 个区间总数 23728 位。重编码由下端决定。",
+      "locator": "ask.json#real.total.map.physical",
+      "sources": [
+        "il:5e23df",
+        "il:d4834b",
+        "term:menu"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-action.cost",
+          "kind": "test",
+          "move": "按所有物理两址组合的频数选择自适应问题，要求返回具体非零差。",
+          "guard": "只允许五位地址差的 31 个线性奇偶问题，问价一位。"
+        }
+      ],
+      "measure": {
+        "metric": "二次提问回复位",
+        "target": {
+          "output": "map",
+          "tile": 96
+        },
+        "domain": {
+          "k": 6,
+          "N": 64,
+          "D2": 714,
+          "arm": "real"
+        },
+        "file": "experiments/X34/ask.json",
+        "sha256": "0c41af5ad72442fbe8da8d7eb4821b8206bd9e88fd20e2437c577608f5b5595d",
+        "at": [
+          "real",
+          "total",
+          "map.physical"
+        ],
+        "value": 1288
+      }
+    },
+    {
+      "id": "uniform",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "在等权 32 差上编译一次后移植，要求返回具体非零差，在 714 个实测 D=2 区间共问 1480 位。",
+      "scope": "另付全部 5771 个区间总数 23728 位。重编码由下端决定。",
+      "locator": "ask.json#real.total.map.ambient",
+      "sources": [
+        "il:5e23df",
+        "il:d4834b",
+        "term:menu"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-action.cost",
+          "kind": "test",
+          "move": "在等权 32 差上编译一次后移植，要求返回具体非零差。",
+          "guard": "只允许五位地址差的 31 个线性奇偶问题，问价一位。"
+        }
+      ],
+      "measure": {
+        "metric": "二次提问回复位",
+        "target": {
+          "output": "map",
+          "tile": 96
+        },
+        "domain": {
+          "k": 6,
+          "N": 64,
+          "D2": 714,
+          "arm": "real"
+        },
+        "file": "experiments/X34/ask.json",
+        "sha256": "0c41af5ad72442fbe8da8d7eb4821b8206bd9e88fd20e2437c577608f5b5595d",
+        "at": [
+          "real",
+          "total",
+          "map.ambient"
+        ],
+        "value": 1480
+      }
+    },
+    {
+      "id": "flag",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "按物理两址频数自适应，只判存在，在 714 个实测 D=2 区间共问 1166 位。",
+      "scope": "另付全部 5771 个区间总数 23728 位。重编码由下端决定。",
+      "locator": "ask.json#real.total.flag.physical",
+      "sources": [
+        "il:5e23df",
+        "il:d4834b",
+        "term:menu"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-action.cost",
+          "kind": "test",
+          "move": "按物理两址频数自适应，只判存在。",
+          "guard": "只允许五位地址差的 31 个线性奇偶问题，问价一位。"
+        }
+      ],
+      "measure": {
+        "metric": "二次提问回复位",
+        "target": {
+          "output": "flag",
+          "tile": 96
+        },
+        "domain": {
+          "k": 6,
+          "N": 64,
+          "D2": 714,
+          "arm": "real"
+        },
+        "file": "experiments/X34/ask.json",
+        "sha256": "0c41af5ad72442fbe8da8d7eb4821b8206bd9e88fd20e2437c577608f5b5595d",
+        "at": [
+          "real",
+          "total",
+          "flag.physical"
+        ],
+        "value": 1166
+      }
+    },
+    {
+      "id": "compare",
+      "grade": "数值",
+      "relation": "boundary",
+      "statement": "同价原始异或方法与归纳出的坐标测试在每个允许差上都相同。错位 668 个 D=2 中，返回映射的自适应问 1219 位、固定 2744 位。",
+      "scope": "一次物理访问可以同时累计总数和异或，回复位下降与 CPU 和能源分别测。",
+      "locator": "ask.json#rotation 与 ask.py 的逐对核对",
+      "sources": [
+        "il:5560ea",
+        "il:d4834b",
+        "paper:M66-Blackwell"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-action.map",
+          "kind": "test",
+          "move": "重建所有右端双标赋值，再轮换实际标签测问价。",
+          "guard": "在整个共同粗核的模 210 类里循环。"
+        }
+      ]
+    },
+    {
+      "id": "compile",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "相同二元问题列的所有非空可达子集只编译一次。2451 个状态、9517 个分支在不同权值和目标下重放，2764 棵完整策略的摘要全同。",
+      "scope": "要求非空有限输入和正问价。批量实现限单位成本二值问题，输入行互异，正权子集已明示。",
+      "locator": "circuit.Circuit，reuse.json，check_ask.py",
+      "sources": [
+        "il:245796",
+        "term:policies",
+        "paper:X34-AMC",
+        "paper:X34-Scaling",
+        "paper:X34-MurTree",
+        "paper:X34-DB",
+        "paper:X34-Classes"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-action.cost",
+          "kind": "derive",
+          "move": "把条件划分从目标和频数中提出来。编译后再插入每个任务的权值。",
+          "guard": "静态问题菜单不变。"
+        }
+      ],
+      "measure": {
+        "metric": "同策略重放数",
+        "target": {
+          "tasks": "flag+map",
+          "d": 5
+        },
+        "domain": {
+          "N": 64,
+          "arms": 2
+        },
+        "file": "experiments/X34/reuse.json",
+        "sha256": "bcdb8fa2cdbbddcb45c40785d87de4a3372b210a7b7d5ebed0f7526560a691dd",
+        "at": [
+          "policies"
+        ],
+        "value": 2764
+      }
+    },
+    {
+      "id": "cpu",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "共用相同问题划分，三轮轮换，逐例、分批 128 和整批的冷启动生成 CPU 中位数分别为 3618314000、1310844000 和 282856000 纳秒。",
+      "scope": "本机每轮重编与生成所有树。排除构造算术输入、散列核对和实际问答。",
+      "locator": "benchmark.json，benchmark.py",
+      "sources": [
+        "il:594918"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-action.compile",
+          "kind": "test",
+          "move": "给逐例方法同样的预编译表，重算 CPU。",
+          "guard": "同一组全部输出摘要相同。"
+        }
+      ],
+      "measure": {
+        "metric": "整批生成 CPU 纳秒",
+        "target": {
+          "tasks": "flag+map",
+          "d": 5
+        },
+        "domain": {
+          "N": 64,
+          "arms": 2,
+          "repeat": 3
+        },
+        "file": "experiments/X34/benchmark.json",
+        "sha256": "073513437edd59784b513ed5395d3f4e468e2059d2b281ac1b623e78767f8b3b",
+        "at": [
+          "median_ns",
+          "batch"
+        ],
+        "value": 282856000
+      }
+    }
+  ],
+  "reading_log": {
+    "read": [
+      "paper:X34-AMC",
+      "paper:X34-Approx",
+      "paper:X34-Classes",
+      "paper:X34-DB",
+      "paper:X34-Deg",
+      "paper:X34-Diagram",
+      "paper:X34-MurTree",
+      "paper:X34-Parity",
+      "paper:X34-Scaling",
+      "paper:X34-Sparse",
+      "paper:X34-Tree"
+    ],
+    "reused": [
+      "paper:M64-cost",
+      "paper:M66-Blackwell",
+      "paper:X32-Gap",
+      "paper:X32-KofN",
+      "paper:X32-Sym"
+    ],
+    "pending": []
+  }
+}

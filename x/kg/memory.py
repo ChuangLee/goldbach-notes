@@ -32,6 +32,7 @@ def request(header,order,direct,readings):
         core.append(header['world'])
     core += [k for k in direct if k.startswith('case:')][:1]
     core += [k for k in direct if k.startswith('proc:')][:1]
+    core += [k for k in direct if k.startswith('term:')]
     # Retain independent role material before filling from the ordinary ranking.
     extra = []
     if role=='reverse':
@@ -221,8 +222,8 @@ def state(db,focus):
         focus = 'task:'+name
         keys = list(dict.fromkeys([task['target'],*task['uses']]))
     else:
-        if not focus.startswith('fact:'):
-            raise ValueError('expected a project id or a fact id')
+        if not focus.startswith(('fact:','term:')):
+            raise ValueError('expected a project, fact or term id')
         keys = [focus]
     measured = dict(measure.active(db))
     parser = atlas.il_parser()
@@ -236,6 +237,10 @@ def state(db,focus):
         data = dict(kind=kind,revision=revision,source=source,title=title)
         if kind=='instrument':
             data['does'] = json.loads(raw).get('does',title)
+        if kind=='term':
+            _,op,inputs,guard,param,rival,via=json.loads(raw)
+            data.update(op=op,inputs=inputs,guard=guard,parameters=param,
+                        rival=rival,uses=via,replay='python3 x/kg think run '+k)
         if kind=='procedure':
             item = json.loads(raw)
             data.update(signature=item['signature'],code=item['body'],guard=item['scope'],

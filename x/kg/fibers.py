@@ -3,6 +3,7 @@ Panel files are plain JSON. A graph query never runs experiment code.
 """
 from collections import Counter, defaultdict
 from fractions import Fraction
+from delta import blocker
 from hashlib import sha256
 from itertools import combinations
 import json
@@ -144,14 +145,8 @@ def inspect(p,only=None,at=None,mix=None,mod=None,minimum=False):
                 minimal.append(mask)
         def decode(mask):
             return [k for j,k in enumerate(selected) if mask>>j&1]
-        # Incremental transversal enumeration, discarding strict supersets after each step.
-        choices = {0}
-        for e in minimal:
-            candidates = {c|1<<j for c in choices for j in range(len(pos)) if e>>j&1}
-            choices = set()
-            for c in sorted(candidates,key=lambda v:(bin(v).count('1'),v)):
-                if not any((k&c)==k for k in choices):
-                    choices.add(c)
+        choices = [sum(1<<j for j in s) for s in
+                   blocker([j for j in range(len(pos)) if e>>j&1] for e in minimal)]
         best = min((len(decode(m)) for m in choices),default=None)
         out['minimum'] = dict(size=best,sets=[decode(m) for m in sorted(choices) if len(decode(m))==best],
                               constraints=[[decode(m),need[m]] for m in minimal])

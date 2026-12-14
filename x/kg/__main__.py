@@ -25,6 +25,7 @@ from research import response, transfer, audit, band, bridges, panel, plan, port
 def arguments():
     p = argparse.ArgumentParser(description=__doc__)
     cmds = p.add_subparsers(dest='cmd', required=True)
+    cmds.add_parser('think',help='以统一项读全库，找对手、同形操作和可执行输入。用 think --help 查看。')
     sub = cmds.add_parser('run',help='执行有类型的观测程序、重算结果或提取重复操作')
     sub.add_argument('source',help='JSON 程序、标准输入 - 或 @程序名')
     sub.add_argument('--index',type=int,help='重放已提取程序包中的一项，从零计数')
@@ -317,11 +318,14 @@ def run(a):
 
 if __name__=='__main__':
     try:
+        if sys.argv[1:2]==['think']:
+            import think
+            sys.exit(think.command(sys.argv[2:]))
         args = arguments()
         result = run(args)
         if args.cmd in ('pulse','apply','state'):
             print(pulse.encode(result))
         else:
             print(json.dumps(result,ensure_ascii=False,indent=2))
-    except (ValueError,KeyError,TypeError,sqlite3.Error,OSError) as error:
+    except (ValueError,KeyError,TypeError,IndexError,sqlite3.Error,OSError) as error:
         sys.exit(str(error))

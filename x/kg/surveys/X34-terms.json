@@ -1,0 +1,340 @@
+{
+  "id": "X34-terms",
+  "date": "2026-12-14",
+  "question": "当结论、反例、文献和动作共用表示，哪些旧知识可以折叠，哪些必须保留区分实验？",
+  "targets": [
+    "X34",
+    "tool:X34-terms",
+    "tool:X34-memory",
+    "tool:X34-future"
+  ],
+  "aliases": [
+    "规律的规律",
+    "新语言",
+    "研究体系",
+    "记忆",
+    "行动等价",
+    "版本空间",
+    "有符号区间",
+    "counterexample",
+    "Datalog",
+    "equality saturation",
+    "theory exploration",
+    "hypergraph dualization",
+    "active automata learning",
+    "local citation recommendation",
+    "graph retrieval",
+    "working memory"
+  ],
+  "queries": [
+    "minimal transversals monotone boolean dualization",
+    "active learning automata equivalence apartness",
+    "symbolic learning program library wake sleep theory exploration",
+    "temporal local citation recommendation",
+    "graph structured agent memory budget compression evidence"
+  ],
+  "scope": "只把已验证操作的输入当作共同前提。查询文本、引用、近似换元、行动等价分别记录。",
+  "next": "按实际新轮的无引用首句前瞻计分。检查新出现的动作能否区分上次压缩的状态。",
+  "facts": [
+    {
+      "id": "record",
+      "grade": "推过",
+      "relation": "component",
+      "statement": "单条七元记录把动作及共同输入、作用域、输出、竞争解释与证据分开。程序显式求值。另有出处的原记录可按 ID 精确展开。",
+      "scope": "已登记输入是有序列表。只有有限的本地运算表可执行。正文、注释、文件中的表达式保持为数据。",
+      "locator": "terms.project / index / evaluate，corpus.audit",
+      "sources": [
+        "tool:X34-terms",
+        "tool:X34-inventory",
+        "term:root",
+        "paper:X34-Egg",
+        "paper:X34-Theory",
+        "paper:X34-Wake",
+        "paper:ProvDM",
+        "paper:X26-DreamCoder",
+        "paper:X29-Stitch"
+      ],
+      "steps": [
+        {
+          "from": "fact:X31-unify.ternary",
+          "kind": "branch",
+          "move": "把旧事实的换元输入与原始读数一起接入有限操作。",
+          "guard": "同一局部变换不推出整体目标相同。"
+        }
+      ],
+      "form": [
+        "record",
+        "$operator",
+        "$inputs",
+        "$domain",
+        "$answer",
+        "$rival",
+        "$evidence"
+      ]
+    },
+    {
+      "id": "interval",
+      "grade": "推过",
+      "relation": "same",
+      "statement": "两簇上闭条件之差的极大布尔区间可由正簇的极小成员与负簇剩余超边的极小横截成对列出。",
+      "scope": "有限原子集。正端 P 落入负簇时无区间。空边与空族取不同的对偶。",
+      "locator": "delta.difference / blocker，term:mine",
+      "sources": [
+        "tool:X34-delta",
+        "term:compare-again",
+        "paper:X34-Dual",
+        "paper:X34-Tropical",
+        "paper:X34-ETH",
+        "paper:X32-DeR",
+        "paper:X32-DJLM",
+        "paper:M64-reduct"
+      ],
+      "steps": [
+        {
+          "from": "fact:X32-order.version",
+          "kind": "derive",
+          "move": "逐个正端删除所有已具备的负边原子，对剩余边取最小横截。",
+          "guard": "负性由向上封闭的竞争条件触发。"
+        }
+      ],
+      "form": [
+        "difference",
+        [
+          "up",
+          "$yes"
+        ],
+        [
+          "up",
+          "$no"
+        ]
+      ],
+      "map": {
+        "from": [
+          "fact:X32-order.version",
+          "paper:X34-Dual"
+        ],
+        "via": "把坐标的包含关系作为偏序，以正谓词交负谓词的补，横截正好拒绝每条负边。"
+      }
+    },
+    {
+      "id": "future",
+      "grade": "推过",
+      "relation": "same",
+      "statement": "固定动作表后，按读数、动作可用性、价格和后继类反复细分。稳定分块等于所有有限后续操作都不能区分的关系。",
+      "scope": "确定性有限系统。完整记录缺动作、标价及终点输出。增加动作须重新分块。",
+      "locator": "future.quotient / witness，DFA 商，Apartness 摘要",
+      "sources": [
+        "tool:X34-future",
+        "term:refine",
+        "term:coarse",
+        "paper:X34-Reactive",
+        "paper:X34-DFA",
+        "paper:X34-Apart",
+        "paper:X34-Active",
+        "paper:M66-Blackwell"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-terms.interval",
+          "kind": "branch",
+          "move": "从一次差异移到所有允许后续。",
+          "guard": "每个分歧能沿同一串操作核验。"
+        }
+      ],
+      "form": [
+        "forall",
+        "$word",
+        [
+          "eq",
+          [
+            "observe",
+            "$s",
+            "$word"
+          ],
+          [
+            "observe",
+            "$t",
+            "$word"
+          ]
+        ]
+      ],
+      "map": {
+        "from": [
+          "paper:X34-DFA",
+          "paper:X34-Apart"
+        ],
+        "via": "状态输出和带价格边加可观察标记，缺动作有专门标记。同步积图的最早输出分歧给出最短实验。"
+      }
+    },
+    {
+      "id": "not-tokenizer",
+      "grade": "推过",
+      "relation": "rejected",
+      "statement": "平坦自动机的分词目标与在同址记录中保存后续操作的目标不同。",
+      "scope": "只用作术语排歧。",
+      "locator": "检索命中标题与摘要",
+      "sources": [
+        "paper:X34-Tokenizer"
+      ],
+      "steps": []
+    },
+    {
+      "id": "inverse",
+      "grade": "推过",
+      "relation": "same",
+      "statement": "从三种不配对局部状态独立求逆，在 M67 之前的 151 个小整数字面矩阵中找回 M54、M56、M58 的三张表。",
+      "scope": "核对常数列、输入翻转和换序、输出重排。比较分子，分母和相交地址另验。",
+      "locator": "history.source_match，三处 AST 坐标在 history.json#source",
+      "sources": [
+        "il:19787d",
+        "term:inverse",
+        "tool:X34-basis",
+        "paper:X31-Tangent",
+        "paper:M67-ABbasis"
+      ],
+      "steps": [
+        {
+          "from": "fact:X31-unify.ternary",
+          "kind": "translate",
+          "move": "把离散字作列，加总数行求逆，代入旧矩阵核对。",
+          "guard": "常数列是总数。"
+        }
+      ],
+      "form": [
+        "mat",
+        [
+          [
+            0,
+            1,
+            0
+          ],
+          [
+            0,
+            0,
+            1
+          ],
+          [
+            1,
+            -1,
+            -1
+          ]
+        ]
+      ],
+      "map": {
+        "from": [
+          "fact:X31-unify.ternary",
+          "term:inverse"
+        ],
+        "via": "按 history.json#source.hits 的 perm、flip、rows 逐个代换旧表。"
+      }
+    },
+    {
+      "id": "reading",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "五段历史共 93 条跨文件引用请求。已读编号独列，首次引用按边计，未读前五席原前缀法找回 21/69，新组合 25/69，已读五编号找回 47/47。",
+      "scope": "回放按 Git 起点可见的异文件记录。前缀按文件行序，全含没有标签的前行。中间三段看过，另两条本轮示例均未命中。",
+      "locator": "reading-plan.json，reading.json#total，experience.split",
+      "sources": [
+        "il:590237",
+        "tool:X34-memory",
+        "paper:X34-Engrama",
+        "paper:X34-Bitemporal",
+        "paper:X34-Mosaic",
+        "paper:X34-Entity",
+        "paper:X34-Prism",
+        "paper:X34-Budget",
+        "paper:X34-Local",
+        "paper:X34-Temporal",
+        "paper:X34-CiteBart",
+        "paper:X29-IterCOMP"
+      ],
+      "steps": [
+        {
+          "from": "il:c0fe3f",
+          "kind": "repair",
+          "move": "把已读号另存，合并新句、全文前缀和已读经验的未读候选。",
+          "guard": "计价相同五席。"
+        }
+      ],
+      "measure": {
+        "metric": "首次引用命中边数",
+        "target": {
+          "rank": 5,
+          "only": "unseen"
+        },
+        "domain": {
+          "cuts": 5,
+          "edges": 69
+        },
+        "file": "experiments/X34/reading.json",
+        "sha256": "8b13a0d7d1f7ed07405a65c8fbc8ab2228cab5b4b0e2217981a41831ca65ee60",
+        "at": [
+          "total",
+          "fresh",
+          "unseen"
+        ],
+        "value": 25
+      }
+    },
+    {
+      "id": "fit",
+      "grade": "数值",
+      "relation": "rejected",
+      "statement": "只用旧引用拟合的文本排序在 69 条首次引用中找回 10 条，未排除已读项的旧前缀法为 20 条。",
+      "scope": "各取五项。与使用实际读过的旧编号区分。",
+      "locator": "reading.json#total.fresh",
+      "sources": [
+        "il:c0fe3f",
+        "tool:X34-memory",
+        "paper:X29-Cegis"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-terms.record",
+          "kind": "test",
+          "move": "训练排序与操作重放分别验收。",
+          "guard": "后续行的元数据不可进入问题。"
+        }
+      ]
+    }
+  ],
+  "reading_log": {
+    "read": [
+      "paper:X34-Active",
+      "paper:X34-Apart",
+      "paper:X34-Bitemporal",
+      "paper:X34-Budget",
+      "paper:X34-CiteBart",
+      "paper:X34-DFA",
+      "paper:X34-Dual",
+      "paper:X34-ETH",
+      "paper:X34-Egg",
+      "paper:X34-Engrama",
+      "paper:X34-Entity",
+      "paper:X34-Local",
+      "paper:X34-Mosaic",
+      "paper:X34-Prism",
+      "paper:X34-Reactive",
+      "paper:X34-Temporal",
+      "paper:X34-Theory",
+      "paper:X34-Tokenizer",
+      "paper:X34-Tropical",
+      "paper:X34-Wake"
+    ],
+    "reused": [
+      "paper:M64-reduct",
+      "paper:M66-Blackwell",
+      "paper:M67-ABbasis",
+      "paper:ProvDM",
+      "paper:X26-DreamCoder",
+      "paper:X29-Cegis",
+      "paper:X29-IterCOMP",
+      "paper:X29-Stitch",
+      "paper:X31-Tangent",
+      "paper:X32-DJLM",
+      "paper:X32-DeR"
+    ],
+    "pending": []
+  }
+}

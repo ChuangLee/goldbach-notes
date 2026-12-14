@@ -1,0 +1,11 @@
+{
+ "after":["ask.json","benchmark.json"],
+ "target":"One allowed receiver knows which eight eligible safe words K are present. Sender only knows all public addresses and that a request concerns an eligible tile. Every eligible K and every assignment of upper bits remain possible. Compare returning the flag and returning the raw nonzero XOR on success (null on failure).",
+ "bases":[17,18,19,20],"offsets":[702,710,722,732,740,752,764,780,794,806,816,824,838,846,858,870],
+ "tile":96,"k":6,
+ "universe":"Lower admits exactly 8 safe addresses with 8 distinct five-bit letters and exactly two four-relations intersecting once. Space of raw upper differences is all unordered physical pairs. Treat distinct seats with equal letters separately.",
+ "message":"Charge one common activation per selected tile, report without and with activation. Fixed-order single scan. If exact total requested, every bit is read, plus conditional message for D=2. Compare all 5 raw bits, fixed length and shortest binary prefix codes for physical pair weights on raw differences and on complete action classes. No distribution of actual upper bits enters the codebook.",
+ "early":"When the only output is the action, compare stopping after the third one with earliest forced answer in the same order. Compare separately the policy allowed to choose the next address but never reread it. Use the graph of potentially successful pairs across every feasible K, never the actual private K. Report possible public and known-K lower bounds separately.",
+ "policy":"Compare fixed order, a one-success threshold for fair independent bits and optimal unrestricted read order at p=1/2 for size at most 23 (retain first exception). Retain earliest counterexample to lower empirical cost and keeps odds for all estimates. Common full arithmetic audit, same right rotation as twins.",
+ "separate":"Report case outputs requiring D separately from action-only. An empty public graph returns failure immediately. A positive output must name a valid transformation via the raw difference. No hidden lower bits are given to the sender. Report physical-site reads, answer bits and one-time preparation separately."
+}

@@ -91,6 +91,9 @@ def evidence(db, key):
     kind, title, raw, path = _node(db,key)
     if kind=='il':
         title = raw
+    elif kind=='term':
+        _,op,args,guard,_,rival,_ = json.loads(raw)
+        title = ['think run '+key,op,args,guard,rival]
     elif kind=='procedure':
         d = json.loads(raw)
         title = [d['signature'],d['scope'],d.get('recipe',d['body'])]
@@ -123,6 +126,9 @@ def evidence(db, key):
                               order by e.rel,e.a""",(key,)).fetchall()
     # Fingerprint registered code in the checkout, never arbitrary paths from cards.
     code = None
+    if kind=='term':
+        import terms
+        code = terms.revision(db,key)
     if kind=='instrument' and isinstance(path,str):
         p = (atlas.ROOT/path).resolve()
         prefixes = ('x/kg/','x/il/','x/rev/gen/','experiments/')
@@ -206,7 +212,7 @@ def lanes(db, seeds, question, readings, g=None):
     tools.sort(key=lambda k:not k.startswith('tool:'))
     # layout reserves one procedure. Keep the rest reachable when a forward
     # reader widens its budget, even with a long list of incidental IL matches.
-    programs = [k for k in ordered if k.startswith('proc:')]
+    programs = [k for k in ordered if k.startswith(('proc:','term:'))]
     return {
         'forward': [tools, list(moves), [k for k in related if mem.rows[k]['g']=='+'],
                     [k for k in ranked if k not in related and k not in mem.closed
@@ -283,6 +289,7 @@ def layout(db, focus=None, role='lead', limit=4096):
         fixed += [world]
     fixed += [k for k in keys if k.startswith('case:')][:1]
     fixed += [k for k in keys if k.startswith('proc:')][:1]
+    fixed += [k for k in keys if k.startswith('term:')]
     if role=='reverse':
         fixed += ['rev:'+p[2:] for p in header['need']['first'] or [] if p.startswith('o:')]
     if role=='lead':

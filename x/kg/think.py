@@ -1,0 +1,159 @@
+"""Machine interface for named research terms, observations, rivals and actions."""
+import argparse
+from contextlib import closing
+import json
+import sys
+
+import atlas
+import attention
+import basis
+import corpus
+import delta
+import pack
+import terms
+
+
+def arguments(argv):
+    p=argparse.ArgumentParser(prog='python3 x/kg think',description=__doc__)
+    p.add_argument('action',nargs='?',default='board',help='board, schema, audit, pack, get, compare, run, match, search or a draft')
+    p.add_argument('items',nargs='*')
+    p.add_argument('--tier',choices=['front','core','claims','decisions','atlas','all'],default='core')
+    p.add_argument('--bytes',type=int)
+    p.add_argument('--work',help='use prior lines of this IL file as the working context')
+    p.add_argument('--read',action='append',default=[],help='earlier il:ID read in this session')
+    p.add_argument('--peer',action='append',default=[],help='earlier uncited thought in this session')
+    p.add_argument('-k',type=int,default=5)
+    p.add_argument('--raw',action='store_true',help='include original records or the addressed text slice')
+    p.add_argument('--program',type=argparse.FileType('r',encoding='utf8'),help='additional term array or -')
+    p.add_argument('--force',action='store_true')
+    return p.parse_args(argv)
+
+
+def materialize(db,graph,key,raw):
+    if '@' in key and key.startswith('file:') and not db.execute(
+            'select 1 from files where path=?',(key[5:],)).fetchone():
+        key,lo=key.rsplit('@',1)
+        lo=int(lo)
+    else:
+        lo=0
+    r=corpus.show(db,key)
+    if not raw:
+        return r
+    source=graph.execute('select body from node where id=?',(key,)).fetchone()
+    if source:
+        r['raw']=source[0]
+    else:
+        name=r['path'].split('#L')[0]
+        fp,fmt=db.execute('select sha,kind from files where path=?',(name,)).fetchone()
+        src,_=corpus.source(atlas.ROOT,name)
+        if corpus.sha(src)!=fp:
+            raise ValueError('stale document '+name)
+        if fmt!='text':
+            r['raw']=None
+        elif key.startswith('fn:'):
+            f=r['term'][4]
+            r['raw']=''.join(src.decode().splitlines(keepends=True)[f['start']-1:f['end']])
+        elif key.startswith('mat:'):
+            r['raw']=src.decode().splitlines()[r['term'][4]['line']-1]
+        else:
+            row=db.execute('select hi from spans where path=? and lo=?',(name,lo)).fetchone()
+            if not row:
+                raise ValueError('not a span boundary')
+            r['raw']=src[lo:row[0]].decode()
+            r['next']=key+'@'+str(row[0]) if row[0]<len(src) else None
+    return r
+
+
+def contrast(db,ids):
+    if len(ids)<2 or len(ids)!=len(set(ids)):
+        raise ValueError('compare at least two different IDs')
+    rows=[corpus.get(db,k) for k in ids]
+    vals=[list(map(terms.code,t[1:6])) for t in rows]
+    on=delta.distinguish(vals)
+    return dict(ids=ids,fields=terms.KEYS[1:6],same_fields=on['same'],
+                tests=[[terms.KEYS[j+1] for j in u] for u in on['tests']],
+                rivals=[delta.separate(v,[(ids[j],w) for j,w in enumerate(vals) if i!=j])
+                        for i,v in enumerate(vals)],terms=rows)
+
+
+def board(db,graph):
+    import pulse
+    view=pulse.frame(graph)
+    header=view['header']
+    count=dict(db.execute('select kind,count(*) from unit group by kind'))
+    frontier=terms.evaluate(graph,'term:root')['value']
+    negative=list(db.execute("select id from unit where sign='x' order by id"))
+    return dict(agenda=header.get('agenda'),selected=header.get('focus'),
+                open_routes=len(frontier),unit_counts=count,negative=len(negative),fields=terms.KEYS,
+                entry=['think schema','think pack --tier front','think pack --tier claims','think pack --tier core',
+                       'think search DRAFT --work ROUND --peer PRIOR','think get ID --raw','think compare ID ID',
+                       'think match term:inverse','think run term:root','think run term:refine',
+                       'state action-equivalence','think audit'])
+
+
+def main(argv):
+    a=arguments(argv)
+    if a.program and a.action!='run':
+        raise ValueError('--program is for run')
+    if a.action=='schema':
+        spec=json.loads((atlas.HOME/'operations.json').read_text())
+        if set(spec['operations'])!=set(terms.ARITY):
+            raise ValueError('incomplete operation registry')
+        return dict(spec,arity=terms.ARITY)
+    with closing(atlas.connect()) as graph:
+        if a.action=='run':
+            if len(a.items)!=1:
+                raise ValueError('run needs a term ID')
+            extra=json.load(a.program) if a.program else []
+            if extra or a.items[0].startswith(('file:','mat:','fn:')):
+                with closing(corpus.connect(graph)) as db:
+                    return terms.evaluate(graph,a.items[0],extra,db)
+            return terms.evaluate(graph,a.items[0],extra)
+        with closing(corpus.connect(graph,force=a.force)) as db:
+            if a.action=='audit':
+                return corpus.audit(db,graph)
+            if a.action=='get':
+                if not a.items:
+                    raise ValueError('get needs IDs')
+                return [materialize(db,graph,key,a.raw) for key in a.items]
+            if a.action=='compare':
+                return contrast(db,a.items)
+            if a.action=='pack':
+                if a.tier in ('decisions','claims'):
+                    return pack.decisions(db,graph,a.bytes if a.bytes is not None else 640000,a.tier)
+                limits=dict(front=32000,core=256000,atlas=600000,all=1800000)
+                return pack.render(db,a.bytes if a.bytes is not None else limits[a.tier],a.tier)
+            if a.action=='match':
+                if len(a.items)!=1:
+                    raise ValueError('expected a term, fact, matrix ID or a JSON object')
+                subject=a.items[0]
+                if subject.startswith('term:'):
+                    result=terms.evaluate(graph,subject,corpus=db)
+                    return dict(basis.search(db,result['value']),input=subject,trace=result['sha256'])
+                if subject.startswith('fact:'):
+                    record=corpus.get(db,subject)
+                    if not isinstance(record[4],list):
+                        raise ValueError('fact has no structural form')
+                    return dict(basis.search(db,dict(form=record[4][1])),input=subject)
+                if subject.startswith('mat:'):
+                    return dict(basis.search(db,corpus.get(db,subject)[4]),input=subject)
+                return basis.search(db,json.loads(subject))
+            if a.action=='board':
+                return board(db,graph)
+            q=' '.join(([] if a.action=='search' else [a.action])+a.items)
+            session=None
+            if a.work or a.read:
+                import experience
+                session=experience.resume(graph,a.work,q,a.peer,a.read,min(5,a.k))
+            return attention.Search(db).focus(q,a.bytes if a.bytes is not None else 6000,a.k,a.peer,session)
+
+
+def command(argv):
+    result=main(argv)
+    if isinstance(result,str):
+        sys.stdout.write(result)
+    else:
+        print(terms.code(result))
+    if isinstance(result,dict) and result.get('ok') is False:
+        return 1
+    return 0

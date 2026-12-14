@@ -1,0 +1,520 @@
+{
+  "id": "X34-scale",
+  "date": "2026-12-14",
+  "question": "哪些小二元边际先在分数或有符号填法中可行，何时整数可行，能否反过来指定所有可行放大倍数？",
+  "targets": [
+    "X34",
+    "tool:X34-dilate",
+    "tool:X34-spectrum",
+    "task:joint-periods"
+  ],
+  "aliases": [
+    "整数洞",
+    "二元边际",
+    "放大倍数",
+    "全部删除",
+    "数值半群",
+    "最小可行尺度",
+    "bimodular",
+    "binary marginal semigroup",
+    "non-normal 0/1 polytope",
+    "rational cone",
+    "covering array",
+    "Apéry set",
+    "Sidon set",
+    "affine circuit",
+    "divisibility barrier"
+  ],
+  "queries": [
+    "bounded determinant full dimensional integral program",
+    "non-normal 0/1 polytope binary marginal semigroup saturation on faces",
+    "universality theorem 3-way transportation",
+    "minimum dilation numerical semigroup realization",
+    "strength two covering arrays",
+    "sum-free sets affine equivalence over F2",
+    "circulant incidence cyclic interval",
+    "threshold function k asummability"
+  ],
+  "scope": "固定区间、下端素性和两端粗筛。上端只公开总数与单个二元列合计或条件差字。已知列联表结果与本轮的单址容量、中心目标和逐列删除分别核对。",
+  "next": "查任意逐列可删二值中心报告的谱分类。寻找不靠挑选区间的跨尺度读数。",
+  "facts": [
+    {
+      "id": "near",
+      "grade": "推过",
+      "relation": "boundary",
+      "statement": "既有 0/1 多胞体的例子用四个偶重字得到 1110 的二倍洞，末位固定。二元图边际的正规性与三维运输普适性各有不同的行列约束。",
+      "scope": "四位全活的中心需求还要每次删一列就有解。三维运输表允许另一套二维边际。",
+      "locator": "Most p.11，De Loera–Onn Thms 1.1–1.2，旧图模型卡",
+      "sources": [
+        "term:d4",
+        "paper:X34-Most",
+        "paper:X34-Ample",
+        "paper:X34-Lattice",
+        "paper:X34-Toric",
+        "paper:X34-Faces",
+        "paper:X34-Infeas",
+        "paper:X34-Holes",
+        "paper:X34-Universality",
+        "paper:X34-Report",
+        "paper:X34-Slim",
+        "paper:X34-Spanning",
+        "paper:SS-binary",
+        "paper:KLRY-holes"
+      ],
+      "steps": []
+    },
+    {
+      "id": "triple",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "在三位二元列和总数的有界表中，分数零可填而整数不可填，恰在安全支持为一整个奇偶类且其唯一解为非整数半解时出现。",
+      "scope": "容量及报告为整数，局部可重排。列 = (1,bit1,bit2,bit3)。",
+      "locator": "RESULTS.md 三位边界，tiles.independent，motifs.json",
+      "sources": [
+        "il:3b8fa7",
+        "term:d3",
+        "paper:X34-Bimodular",
+        "paper:X34-Det",
+        "paper:X34-Geom",
+        "paper:X34-Match"
+      ],
+      "steps": [
+        {
+          "from": "fact:M61-cube.mid",
+          "kind": "translate",
+          "move": "固定下端，把每个可用地址当独立列，枚举整数填与二倍填之差。",
+          "guard": "换成单列边际，未复用旧窗口的相交地址。"
+        },
+        {
+          "from": "fact:X34-terms.interval",
+          "kind": "derive",
+          "move": "枚举不可删除的正负支持，再用最大子式推广容量。",
+          "guard": "三位加总数。"
+        }
+      ],
+      "form": [
+        "minus",
+        [
+          "feasible",
+          "$rational",
+          "$capacity",
+          "$report"
+        ],
+        [
+          "feasible",
+          "$integer",
+          "$capacity",
+          "$report"
+        ]
+      ]
+    },
+    {
+      "id": "tile",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "32 个新偶数的 81736 个非空区间里，三位左端选择器询问 575 个，找回 19 个整数障碍，错位 17 个。",
+      "scope": "两端最小因子大于 N 的六次根，宽 96。每个区间按自身大小定长，四个计数合收 7928 位，全问 1220680 位。",
+      "locator": "test.json，verify.py 逐址复算",
+      "sources": [
+        "il:6c4b99",
+        "il:5c2db3",
+        "il:940b74",
+        "paper:X30-Gale"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-scale.triple",
+          "kind": "test",
+          "move": "先看可用支持，再比较上下端全扫的独立二乘二分解。",
+          "guard": "相同地址和左端原始信息。"
+        }
+      ],
+      "measure": {
+        "metric": "三位整数障碍区间",
+        "target": {
+          "report": "3 first margins+total",
+          "tile": 96
+        },
+        "domain": {
+          "k": 6,
+          "N": 32,
+          "arm": "real"
+        },
+        "file": "experiments/X34/test.json",
+        "sha256": "61839daed350a35bbb6ada8d6beab4d3d623818ce6f625443ade52ce6299cd87",
+        "at": [
+          "real",
+          "total",
+          "three"
+        ],
+        "value": 19
+      }
+    },
+    {
+      "id": "four",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "四位全中心、无互补对、删任一位即有解且二倍可填的支持有 816 个，分七轨。每个有有符号整数解，其中 384 个可行全部 q≥2，432 个只有偶数可行。",
+      "scope": "每种字至少一个可用址，放大时同步放大容量。在此族三倍可行等价于每对坐标都覆盖四种取值。",
+      "locator": "laws.json#four，laws.face，test.json 中实测 14 与错位 3",
+      "sources": [
+        "il:85b789",
+        "il:19efaa",
+        "term:compress",
+        "paper:X34-Cover",
+        "paper:X34-Detect",
+        "paper:X34-Small"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-scale.triple",
+          "kind": "branch",
+          "move": "让奇偶障碍落在一个面上，容许有符号解离开该面。",
+          "guard": "四位各报告一次。"
+        }
+      ],
+      "form": [
+        "eq",
+        [
+          "cover2",
+          "$S"
+        ],
+        [
+          "admits",
+          "$S",
+          3
+        ]
+      ]
+    },
+    {
+      "id": "monoid",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "零字和每个只缺一位的字，加一组共缺某位的额外字。全部中心可行放大倍数恰由 d−1 和额外字重量生成。因此任意非空有限正整数生成集都能实现。",
+      "scope": "D=2，边际全一。报告与容量同时乘 q，每个字有可用址。公因数大于一时属于有公因数的加法幺半群。",
+      "locator": "spectrum.analyze / witness，RESULTS.md 反向构造",
+      "sources": [
+        "il:27db78",
+        "term:copies",
+        "paper:X34-Hilbert",
+        "paper:X34-Elastic",
+        "paper:X34-Shift",
+        "paper:X34-Apery",
+        "paper:X34-CI",
+        "paper:X34-Polyhed"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-scale.four",
+          "kind": "derive",
+          "move": "选一个原点，以一位缺失的字补齐每个删除解，再按想要的生成元加字。",
+          "guard": "额外字共同缺一位。"
+        }
+      ],
+      "form": [
+        "generators",
+        [
+          "sub",
+          "$d",
+          1
+        ],
+        [
+          "weight",
+          "$extra"
+        ]
+      ]
+    },
+    {
+      "id": "collision",
+      "grade": "数值",
+      "relation": "rejected",
+      "statement": "七项旧特征和维度全部相同的两个六位支持，额外字分别取 {3,5} 与 {3,7}，只有后者允许三倍。",
+      "scope": "固定零字与六个只缺一位的字。额外字用二进制低位在前编码。",
+      "locator": "change.json#train，term:collision",
+      "sources": [
+        "il:e7fe7a",
+        "term:six-actual"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-scale.four",
+          "kind": "break",
+          "move": "保留双列全覆盖、支持大小和可行性旧读数，改变能否生成 3。",
+          "guard": "此处维数上移为六。"
+        }
+      ]
+    },
+    {
+      "id": "repair",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "在额外字重量指示中由一对冲突选出重量三存在位。7–10 维 66 个换位翻转样例与独立求和枚举一致，三倍可行 12 个。",
+      "scope": "共缺一位，已有重量 2，没有重量 1，d≥6。新例由同族生成。",
+      "locator": "change.json#test，transfer_law.test",
+      "sources": [
+        "term:repair",
+        "il:e7fe7a"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-scale.collision",
+          "kind": "repair",
+          "move": "按能否生成目标倍数提问，并找回原点。",
+          "guard": "需要星形框架和共同空位。"
+        }
+      ]
+    },
+    {
+      "id": "orbit",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "F2 五位六点回路与一个平面外点足以实现 ⟨3,4⟩。64 个新偶数选出 1950 个区间，固定第一映射 5 次，全部映射 60 次，同价直接非零异或检查也有 60 次。",
+      "scope": "只在 D=2 时读五位差，真实总价 9271 位。全体置换与直接算法使用同一字。错位 43 次。",
+      "locator": "lift.json，verified.json，spectrum.six / align",
+      "sources": [
+        "il:45e28d",
+        "il:9a5a99",
+        "il:f4a390",
+        "term:five",
+        "paper:X34-Sidon",
+        "paper:X34-Affine"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-scale.monoid",
+          "kind": "test",
+          "move": "把六元依赖送到零字与五个一缺字，外点送到重量三。",
+          "guard": "六点中两两异或互异，外点在仿射包之外。"
+        }
+      ],
+      "measure": {
+        "metric": "五位三倍起填区间",
+        "target": {
+          "tile": 96,
+          "generators": "3,4"
+        },
+        "domain": {
+          "k": 6,
+          "N": 64,
+          "arm": "real"
+        },
+        "file": "experiments/X34/lift.json",
+        "sha256": "47d9720c2e41a07335e85eb5ba0ab897b584415723880998ac372c365ae557b0",
+        "at": [
+          "real",
+          "total",
+          "union"
+        ],
+        "value": 60
+      }
+    },
+    {
+      "id": "twins",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "任意 m≥3，两个 2m−1 维、2m+2 字支持具有相同可行谱 ⟨m−1,m⟩，每个真投影都可填，尺度 m 的唯一填法峰值分别为 m−1 与 1。",
+      "scope": "考察所有倍数时容量同步放大。再次禁止复用时每个安全字仅有一个地址。",
+      "locator": "spectrum.twins，RESULTS.md 循环弧与星形两式",
+      "sources": [
+        "il:802581",
+        "term:twins",
+        "paper:X34-DLX"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-scale.monoid",
+          "kind": "branch",
+          "move": "把生成元从额外字改记在循环弧与单点的重量恒等式里。",
+          "guard": "固定奇维 d=2m−1。"
+        },
+        {
+          "from": "fact:M67-packing.sites",
+          "kind": "translate",
+          "move": "固定放大目标与允许的地址重用上界。",
+          "guard": "同址状态不能分别重新分配。"
+        }
+      ],
+      "form": [
+        "difference",
+        [
+          "maxload",
+          "$star",
+          "$m"
+        ],
+        [
+          "maxload",
+          "$cycle",
+          "$m"
+        ]
+      ]
+    },
+    {
+      "id": "physical",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "新 64 枚实测 149 个非零差双重编码，三倍报告下两边均有六个不同地址可填的有 139 个，其中星形最小命中数为一的 103 个、为二的 36 个，循环侧全为零。",
+      "scope": "原始 D=2 真实命中与放大的反事实需求分开。物理可行须允许在原下端素数处放置右标记。",
+      "locator": "twins-check.json#prices.real 和 checks.real",
+      "sources": [
+        "il:feac68",
+        "il:898e52",
+        "term:refine"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-scale.twins",
+          "kind": "test",
+          "move": "同一组八址，分别构造两份仿射编码。",
+          "guard": "两条四项依赖仅共享一点。"
+        }
+      ],
+      "measure": {
+        "metric": "同址双重编码数",
+        "target": {
+          "tile": 96,
+          "d": 5
+        },
+        "domain": {
+          "k": 6,
+          "N": 64,
+          "arm": "real"
+        },
+        "file": "experiments/X34/change.json",
+        "sha256": "ccb79c112639884c7ca6e1a2e33ae894bcffe51ceabd537498dac5d1df00f06a",
+        "at": [
+          "actions",
+          "real",
+          "rows"
+        ],
+        "value": 149
+      }
+    },
+    {
+      "id": "empty",
+      "grade": "数值",
+      "relation": "boundary",
+      "statement": "实测 10 处与错位 18 处即便允许命中也没有星形一次性赋值。其余错位例有 108 处。",
+      "scope": "相同原始可动域，用动态规划分别给出最优赋值或不可行。",
+      "locator": "check_twins.all_six",
+      "sources": [
+        "il:2fd322"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-scale.physical",
+          "kind": "break",
+          "move": "重新开放所有地址检查整份报告是否物理可行。",
+          "guard": "只比较双方非空实例。"
+        }
+      ]
+    },
+    {
+      "id": "hits",
+      "grade": "推过",
+      "relation": "rejected",
+      "statement": "阈值函数、边际独立、Ehrhart 系数与信息准则是相邻术语，检索条目不承担整数可填性的推断。",
+      "scope": "目标需要指定中心、逐位删除和物理容量。",
+      "locator": "各卡标题与限制",
+      "sources": [
+        "paper:X34-Threshold",
+        "paper:X34-Asum",
+        "paper:X34-ReadOnce",
+        "paper:X34-Marginal",
+        "paper:X34-AIC",
+        "paper:X34-Matroid"
+      ],
+      "steps": []
+    },
+    {
+      "id": "names",
+      "grade": "推过",
+      "relation": "rejected",
+      "statement": "分拆计数、正则化次数、多面体参数化和分次环没有直接给出本轮的中心二元实现。",
+      "scope": "只据阅读定位排除本次使用。",
+      "locator": "各卡定位",
+      "sources": [
+        "paper:X34-Core",
+        "paper:X34-Ord",
+        "paper:X34-Iterator",
+        "paper:X34-Growth",
+        "paper:X34-Ehrhart",
+        "paper:X34-Graded"
+      ],
+      "steps": []
+    },
+    {
+      "id": "arcs",
+      "grade": "推过",
+      "relation": "rejected",
+      "statement": "循环区间、舍入、圈基、指派、Steiner 设计与精确覆盖应用和本轮奇长等宽弧的中心报告分别处理。",
+      "scope": "按列差分直接核对唯一性。",
+      "locator": "各卡检索片段和摘要",
+      "sources": [
+        "paper:X34-Douglas",
+        "paper:X34-Steiner",
+        "paper:X34-Cycles",
+        "paper:X34-Rounding",
+        "paper:X34-Positroid",
+        "paper:X34-Alcoved",
+        "paper:X34-QAP"
+      ],
+      "steps": []
+    }
+  ],
+  "reading_log": {
+    "read": [
+      "paper:X34-AIC",
+      "paper:X34-Affine",
+      "paper:X34-Alcoved",
+      "paper:X34-Ample",
+      "paper:X34-Apery",
+      "paper:X34-Asum",
+      "paper:X34-Bimodular",
+      "paper:X34-CI",
+      "paper:X34-Core",
+      "paper:X34-Cover",
+      "paper:X34-Cycles",
+      "paper:X34-DLX",
+      "paper:X34-Det",
+      "paper:X34-Detect",
+      "paper:X34-Douglas",
+      "paper:X34-Ehrhart",
+      "paper:X34-Elastic",
+      "paper:X34-Faces",
+      "paper:X34-Geom",
+      "paper:X34-Graded",
+      "paper:X34-Growth",
+      "paper:X34-Hilbert",
+      "paper:X34-Holes",
+      "paper:X34-Infeas",
+      "paper:X34-Iterator",
+      "paper:X34-Lattice",
+      "paper:X34-Marginal",
+      "paper:X34-Match",
+      "paper:X34-Matroid",
+      "paper:X34-Most",
+      "paper:X34-Ord",
+      "paper:X34-Polyhed",
+      "paper:X34-Positroid",
+      "paper:X34-QAP",
+      "paper:X34-ReadOnce",
+      "paper:X34-Report",
+      "paper:X34-Rounding",
+      "paper:X34-Shift",
+      "paper:X34-Sidon",
+      "paper:X34-Slim",
+      "paper:X34-Small",
+      "paper:X34-Spanning",
+      "paper:X34-Steiner",
+      "paper:X34-Threshold",
+      "paper:X34-Toric",
+      "paper:X34-Universality"
+    ],
+    "reused": [
+      "paper:KLRY-holes",
+      "paper:SS-binary",
+      "paper:X30-Gale"
+    ],
+    "pending": []
+  }
+}

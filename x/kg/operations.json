@@ -1,0 +1,50 @@
+{
+  "version":1,
+  "term":["term:id","op",["input id"],"domain","out/parameter","rival",["evidence id"]],
+  "program":"UTF-8 JSON array of terms for think run term:id --program - . Library files under x/kg/terms are JSONL. All references resolve before evaluation. Only ordered inputs run. Legacy records supply their output field as data.",
+  "operations":{
+    "literal":"p -> p",
+    "assert":"p -> p, annotated assertion, never added to proof closure",
+    "ask":"p -> p, untested question",
+    "reject":"p -> p, requires a rival or witness",
+    "json":"p={file,sha256} -> pinned data from experiments/<round>/ or x/kg/{fibers,surveys}/",
+    "call":"proc:id -> result of an installed complete procedure, registered local operations only",
+    "missing":"rev:id -> minimal open conjunctions, under the current project assumptions and allowed cuts",
+    "take":"object, p=[key|position,...] -> descendant",
+    "project":"table, p=[column,...] -> selected columns in order",
+    "join":"one or more inputs -> ordered vector",
+    "transpose":"rectangular table -> columns as rows",
+    "canon":"prefix expression -> normalize variables by first appearance and compose integer matrices",
+    "basis":"d+1 independent d-bit words -> {matrix,den} mapping total and marginals to word counts",
+    "bits":"p=width -> binary words in little-endian order",
+    "dilate":"integer vectors, p={total,scale} -> prime changes from scaling capacities and target, witnesses and minimal questions",
+    "dual":"family of sets -> inclusion-minimal transversals",
+    "minus":"two families of sets -> prime {on,off,release} intervals in up(left) minus up(right)",
+    "edits":"intervals, p=active atoms -> least additions and deletions per interval",
+    "effects":"intervals, probes -> truth matrix",
+    "separate":"target, [[name,rival],...] -> all minimal projections with deletion witnesses or first collision",
+    "distinguish":"rows -> all equal pairs and minimal tests separating the remaining pairs",
+    "learn":"table, labels -> all minimal exact projections, deletion witnesses or collision, requires same domain",
+    "predict":"model, rows -> list of label lists for every rule and row, empty list for unknown key, same domain only",
+    "challenge":"model, rows -> explicit out-of-domain predictions with both domain tags, validate separately",
+    "spectrum":"positive integer generators -> binary support, total 2, all first margins 1",
+    "fill":"spectrum, p=[scale,...] -> per-scale list of [word,count] pairs or null",
+    "twins":"p=m>=3 -> two binary supports with equal spectra and unequal reuse thresholds",
+    "future":"{states:{id:[value,{action:[cost,id]}]},pairs:[[id,id]]}, p=null or enabled action list -> quotient and shortest distinguishing operations",
+    "inquire":"{rows,labels,weights?,prices?} -> optimal adaptive tree by weighted loss, then worst cost, then column id, or a collision",
+    "circuit":"{rows,instances:[{labels,weights?}]} -> one tree per task over shared distinct binary rows with unit test price, NumPy"
+  },
+  "example":[
+    ["term:ab","literal",[],"sites",[[0],[1,2]],null,[]],
+    ["term:bc","literal",[],"sites",[[1,2],[0,3]],null,[]],
+    ["term:changed","minus",["term:ab","term:bc"],"sites",null,"second rule also holds",[]]
+  ],
+  "paths":[
+    ["term:no-hit","term:inverse","think match term:inverse"],
+    ["term:b3","term:d3","term:shapes","term:effects","term:questions","term:compare-again"],
+    ["term:compress","term:extrapolate","term:failure"],
+    ["term:twins","term:coarse","term:refine"],
+    ["term:menu","term:policies","term:map-policy"],
+    ["proc:X30-join","term:old-joint","term:old-answer"]
+  ]
+}
