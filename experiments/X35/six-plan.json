@@ -1,0 +1,6 @@
+{
+  "base": "frozen pairs.json and lift.json",
+  "aim": "Determine the smallest input dimension at which two nonconstant monotone Boolean answers need an interruption to attain the free physical optimum, allowing all nonconstant monotone combinations of the answers. Check the original two tasks separately.",
+  "compression": "Every optimal first physical bit licenses at least one raw output. If no task can start optimally, some changed raw answer cannot be followed in one of the two child states. Dualize on all inputs and both outputs to put such a child at 0. Name the changed blocked job b, permute the other addresses, and group identical low children. Try every possible higher b with the same a. If a also changes then the upper child must block a. Price every remaining candidate including all other first bits and ties. Verify both selector and physical restrictions. No claim about a gap from a single bad first move.",
+  "compatibility": "Compare a table built by Boolean restrictions of all 5-input pairs with an independent sufficient statistic of viable first jobs. For n=6 retain counts and a reproducible representative for each new failure profile. If n=6 is clear for all monotone questions, use the seven-input lift. Replay independent input assignments on physical layouts and check read sequences, not just costs."
+}

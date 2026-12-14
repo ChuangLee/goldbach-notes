@@ -33,8 +33,8 @@ class Jobs:
         paths=pivotal.families(groups[k] for k in self.raw)
         self.xs=sorted(frozenset().union(*chain.from_iterable(paths)))
         n=len(self.xs)
-        if n>9:
-            raise ValueError('use smaller factors or the X35 batch compiler for more than 9 atoms')
+        if n>10:
+            raise ValueError('use smaller factors or the X35 batch compiler for more than 10 atoms')
         self.mass=1<<n
         self.universe=all_rows=(1<<self.mass)-1
         vars_=[sum(1<<a for a in range(self.mass) if a>>i&1) for i in range(n)]
@@ -69,11 +69,11 @@ class Jobs:
             f.cache_clear()
 
     def _info(self,s):
-        live=sum(1<<j for j,p in enumerate(self.y) if 0<s&p<s)
+        live=sum(1<<j for j,p in enumerate(self.y) if 0<(s&p)<s)
         moves=[]
         if live:
             for i,v in enumerate(self.columns):
-                if 0<s&v<s:
+                if 0<(s&v)<s:
                     can=sum(1<<j for j,h in enumerate(self.grad[i]) if s&h)
                     if can:
                         moves.append((i,can,s&~v,s&v))
@@ -216,3 +216,20 @@ def follow(policy,sites,mode,read):
     if type(k) is not int or not -8<=k<0:
         raise ValueError('bad leaf')
     return dict(answers=[(-1-k)>>j&1 for j in range(3)],reads=used)
+
+
+def select(a,b,selectors):
+    """Two incomparable payload assignments with bottom and top at the ends."""
+    if (not isinstance(a,dict) or not isinstance(b,dict) or not a or set(a)!=set(b)
+            or not all(isinstance(k,str) for k in a)):
+        raise ValueError('the two questions need identical output names')
+    if not isinstance(selectors,list) or len(selectors)!=2 or selectors[0]==selectors[1]:
+        raise ValueError('two distinct fresh selectors required')
+    keys=sorted(a)
+    fs=pivotal.families([a[k] for k in keys]+[b[k] for k in keys]+[[selectors]])
+    if set(selectors)&frozenset().union(*chain.from_iterable(fs[:-1])):
+        raise ValueError('a selector occurs in the payload')
+    new=[]
+    for j in range(len(keys)):
+        new.append([selectors]+[[selectors[t],*p] for t in (0,1) for p in fs[j+t*len(keys)]])
+    return {k:[sorted(p) for p in g] for k,g in zip(keys,pivotal.families(new))}
