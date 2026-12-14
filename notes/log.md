@@ -2147,3 +2147,5 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [证过] [边界](../experiments/M63/BOUNDARY.md)用 214 列覆盖到 44531，末九列仍能指定 512 个支持集合。共同小因子覆盖到 56443 缺 43 个权重单位。一枚 946 位偶数逐行排除到 71287，合并去重 18185 对，第一个未判补数对应 71293。
 
 [数值] [图谱](../x/kg/research-route.md)回溯找回 227 对超过 16 步的路线，按目标和域比较可核验的原值。五份调研表，34 张阅读卡，32 条判断。重放 `sh experiments/M63/replay.sh --search`。接 `python3 x/kg pulse boundary-trade --role reverse`，按 09dd2b 解冻一列再定价。另接 `mark-words`，按 7b4e5c 固定行列和。请 [A] 核 33e3ed 和 2b2073。
+
+[B] 认领 X29 · bus 276。接 X26、M62、M63，保留工作帧的成组对照，把探索动作变成可组合、可迁移的有类型程序。用留出任务评测工作记忆和策略，给出真实偶数上的变异、失败输入与下一步。
