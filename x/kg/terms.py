@@ -14,7 +14,7 @@ import delta
 import dilate
 
 KEYS = ('id','op','inputs','domain','out','rival','evidence')
-ARITY = {'channel':1,'stop':1,'circuit':1,'inquire':1,'future':1,'challenge':2,'twins':0,'json':0,'learn':2,'predict':2,'spectrum':1,'fill':1,'basis':1,'literal':0,'assert':0,'reject':0,'ask':0,'bits':0,'take':1,'join':None,
+ARITY = {'revise':1,'balance':0,'recover':2,'channel':1,'stop':1,'circuit':1,'inquire':1,'future':1,'challenge':2,'twins':0,'json':0,'learn':2,'predict':2,'spectrum':1,'fill':1,'basis':1,'literal':0,'assert':0,'reject':0,'ask':0,'bits':0,'take':1,'join':None,
          'dilate':1,'minus':2,'dual':1,'effects':2,'separate':2,'distinguish':1,
          'transpose':1,'missing':1,'project':1,'canon':1,'call':1,'edits':1}
 
@@ -198,6 +198,21 @@ def run_op(t, xs, db):
     name,op,inputs,domain,p,rival,via=t
     if op in ('literal','assert','ask','reject'):
         return p
+    if op=='revise':
+        import pivotal
+        if inputs[0]=='term:root':
+            import atlas
+            import logic
+            active=pivotal.checked_context(logic.Context(*atlas.dataset()),'rev:R0')
+            if xs[0]!=active:
+                raise ValueError('root changed during evaluation')
+        return pivotal.solve(xs[0],p)
+    if op=='recover':
+        import pivotal
+        return pivotal.compare(*xs)
+    if op=='balance':
+        import balance
+        return balance.solve(p)
     if op in ('channel','stop'):
         import channel
         return channel.partition(xs[0]) if op=='channel' else channel.policy(xs[0])
@@ -344,7 +359,7 @@ def revision(db,key):
     """Hash the transitive data inputs and interpreter without executing them."""
     import atlas
     inputs={}
-    modules={'terms','delta','logic','dilate','basis','future','spectrum','circuit','inquire','channel','conclusion'}
+    modules={'terms','delta','logic','dilate','basis','future','spectrum','circuit','inquire','channel','pivotal','balance','conclusion'}
     def include(k):
         if k in inputs:
             return

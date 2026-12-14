@@ -13,6 +13,9 @@ import delta
 import logic
 
 
+_popcount=getattr(int,'bit_count',lambda v:bin(v).count('1'))
+
+
 def components(routes):
     groups=[]
     for path in routes:
@@ -50,7 +53,7 @@ class Block:
         for mask in range(full+1):
             by=[0]*(n+1)
             for h in cuts:
-                by[(mask&h).bit_count()]|=h
+                by[_popcount(mask&h)]|=h
             d=next(i for i,s in enumerate(by) if s)
             cover=mask
             for r in range(d,n+1):
@@ -90,9 +93,11 @@ class Memory:
         self.cap=sum(min(map(len,c.cuts)) for c in self.parts)
 
     def state(self,values):
+        if isinstance(values,(str,bytes,dict)):
+            raise ValueError('expected a set or sequence of addresses')
         a=frozenset(values)
-        if not a<=self.atoms:
-            raise ValueError('outside active support '+str(sorted(a-self.atoms)))
+        if not a<=self.atoms or any(type(x) not in (int,str) for x in a):
+            raise ValueError('outside active support '+str(sorted(a-self.atoms,key=str)))
         return a
 
     def truth(self,values):
@@ -235,8 +240,10 @@ class Memory:
         """Consume the code alone. Never read the historical subset on an update."""
         state=self.unpack(packet)
         t=packet['t']
+        if not isinstance(operation,(list,tuple)) or len(operation)!=2:
+            raise ValueError('expected a pair [add|erase,address]')
         op,x=operation
-        if x not in self.atoms:
+        if type(x) not in (int,str) or x not in self.atoms:
             raise ValueError('unknown action address')
         if op=='add':
             return self.pack(state|{x},t)
@@ -258,6 +265,8 @@ def solve(paths,request):
     if request is None:
         return m.count()
     if isinstance(request,dict) and ('start' in request or 'packet' in request):
+        if 'start' in request and 'packet' in request:
+            raise ValueError('provide a starting set or an encoded packet')
         packet=(m.pack(request['start'],request.get('t',0)) if 'start' in request
                 else request['packet'])
         run=[]
@@ -279,3 +288,34 @@ def solve(paths,request):
         if out['same']!=(w is None or w['price']>t):
             raise ValueError('class and witness disagree')
     return out
+
+
+def compare(known,target):
+    """Can all future answers of target be deduced from the known menu?
+
+    A support family is a monotone predicate. Evaluate additions from the
+    same original state. Adding all addresses outside a minimal cut reveals
+    exactly whether that cut is already hit. A union of visible cuts is
+    therefore visible. If x is uncovered, U-H and U-H+x witness failure.
+    """
+    if not isinstance(known,list):
+        raise ValueError('expected a list of support families')
+    src=[logic.minimal(group) for group in known]
+    dst=logic.minimal(target)
+    atoms=frozenset().union(*dst,*(w for f in src for w in f))
+    cuts=[(i,c) for i,f in enumerate(src) for c in delta.blocker(f,limit=50000)]
+    recipe=[]
+    for h in delta.blocker(dst,limit=50000):
+        need=set(h)
+        take=[]
+        for i,c in cuts:
+            if c<=h and need&c:
+                take.append([i,sorted(c)])
+                need-=c
+        if need:
+            x=min(need)
+            a=atoms-h
+            b=a|{x}
+            return dict(recovers=False,cut=sorted(h),pivot=x,left=sorted(a),right=sorted(b))
+        recipe.append([sorted(h),take])
+    return dict(recovers=True,universe=sorted(atoms),unions=recipe)

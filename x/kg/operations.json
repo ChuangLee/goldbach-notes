@@ -32,6 +32,9 @@
     "twins":"p=m>=3 -> two binary supports with equal spectra and unequal reuse thresholds",
     "future":"{states:{id:[value,{action:[cost,id]}]},pairs:[[id,id]]}, p=null or enabled action list -> quotient and shortest distinguishing operations",
     "inquire":"{rows,labels,weights?,prices?} -> optimal adaptive tree by weighted loss, then worst cost, then column id, or a collision",
+    "balance":"p=1..4 -> complete finite primitive degrees for all centered scales, each active word usable q times",
+    "revise":"monotone minimal supports, p=null -> all budgets. p={left,right?,t?} -> equivalence and least paid distinction. p={start|packet,t?,ops?} -> encoded trace. Each operation [add|erase,atom], t is an initial erasure budget.",
+    "recover":"list of monotone support families and a target family -> union recipe for all future additions, or a pair of states inseparable by any old addition but differing at the target",
     "channel":"{rows,weights?} with one column per receiver -> one-way action classes, representatives, fixed width and minimum expected prefix code, all pairs possible",
     "stop":"{edges,bits?} one neighbor mask per site -> fair optimal order until first one, optional adaptive trace and successful pair, exactly two marked sites forming an edge, n<=17",
     "circuit":"{rows,instances:[{labels,weights?}]} -> one tree per task over shared distinct binary rows with unit test price, NumPy"
@@ -49,6 +52,9 @@
     ["term:menu","term:policies","term:map-policy"],
     ["proc:X30-join","term:old-joint","term:old-answer"],
     ["term:receivers","term:send"],
-    ["term:edge-sites","term:stop"]
+    ["term:edge-sites","term:stop"],
+    ["term:root","term:revision","term:levels"],
+    ["term:four-atoms","term:unit-menu","term:all-from-one"],
+    ["term:partial-menu","term:partial-two","term:isolated"]
   ]
 }
