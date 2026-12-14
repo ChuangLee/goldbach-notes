@@ -361,6 +361,17 @@ def populate(db, fingerprint):
             link(key,'uses',source)
         for target in case['targets']:
             link(target,'checks',key)
+    # Inspect typed syntax and links without running a stored procedure.
+    import procedure
+    for name,item in procedure.catalog().items():
+        key = 'proc:'+name
+        node(key,'procedure',item['title'],item,'x/kg/procedures.jsonl')
+        link(key,'uses',*item['uses'])
+        for step in item.get('recipe',[]):
+            if step[0]=='call':
+                link(key,'calls','proc:'+step[1])
+        for target in item['targets']:
+            link(target,'replay',key)
     for row in records('x/kg/projects.jsonl'):
         key = 'task:'+row['id']
         node(key,'project',row['question'],row,'x/kg/projects.jsonl')

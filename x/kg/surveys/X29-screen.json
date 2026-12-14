@@ -1,0 +1,387 @@
+{
+  "id": "X29-screen",
+  "date": "2026-12-14",
+  "question": "公开小因子能否在四格均大时制造两份边际的联合缺口？什么对照能分辨缺口的来源？",
+  "targets": [
+    "X29",
+    "M62",
+    "rev:M62cross",
+    "tool:X29-search",
+    "tool:X29-run"
+  ],
+  "aliases": [
+    "控制变量",
+    "条件置换",
+    "同报告",
+    "公共标记",
+    "条件错位",
+    "单格约简",
+    "三项公式",
+    "CEGIS",
+    "rough filter",
+    "conditional permutation",
+    "Buchstab",
+    "counterexample guided synthesis",
+    "对角损失",
+    "公开标记翻转",
+    "容量割"
+  ],
+  "queries": [
+    "site:arxiv.org Agent Workflow Memory induction reusable workflows 2409 agentic memory tool sequences experience automatic",
+    "site:arxiv.org conditional permutation test within strata conditional independence fixed grouped permutation exact test exchangeability",
+    "site:arxiv.org Goldbach rough numbers sieve dimension two parity conditional probability both prime min divisor p sifted set",
+    "site:arxiv.org counterexample guided inductive synthesis survey program synthesis conditional verification CEGIS expressions",
+    "site:arxiv.org preserving conditional permutation negative controls sieve short intervals rough pairs Buchstab density parities twin primes Goldbach",
+    "site:cambridge.org Fulkerson network flow feasibility theorem combinatorial applications 1959 capacity supply max flow min cut"
+  ],
+  "scope": "先读 M62 及 X28 再核对粗数、局部置换和反例引导程序合成。固定地址上的有限观察，不做显著性判断。",
+  "next": "在三行三列实际地址上找出强过每一个单格下界的代价。先算各格密度，再看联合边际。",
+  "reading_log": {
+    "read": [
+      "paper:X29-Cond",
+      "paper:X29-Local",
+      "paper:X29-Discrete",
+      "paper:X29-Bins",
+      "paper:X29-Cegis"
+    ],
+    "reused": [
+      "paper:Fan-rough",
+      "paper:Fulkerson-feasible"
+    ],
+    "pending": []
+  },
+  "facts": [
+    {
+      "id": "real",
+      "relation": "local",
+      "statement": "[数值] 两侧按不超过 211 的真素因子标记，不再用远端素位。留出 32 枚全部命中，合计下界 107537，最小格 9430 行。",
+      "scope": "从 75 种候选中先在发现段选两份程序，再用验证段选择。未对逐大偶数给出渐近估计。",
+      "locator": "plan.json、train.json、test.json、audit.json。",
+      "sources": [
+        "paper:Fan-rough",
+        "tool:X29-search",
+        "il:b97f94",
+        "proc:X29-real"
+      ],
+      "targets": [
+        "rev:M62cross"
+      ],
+      "steps": [
+        {
+          "from": "fact:M62-cross.arithmetic",
+          "kind": "test",
+          "move": "把别处的素位分组改成中心上可知的真因子标记，固定容量门槛。",
+          "guard": "逐列读标记，保留未标记的合数。"
+        }
+      ],
+      "measure": {
+        "metric": "N_with_positive_joint_defect",
+        "target": {
+          "base": 33554432,
+          "offset": "322..384 step 2",
+          "h": 30030,
+          "world": "real"
+        },
+        "domain": {
+          "groups": 1,
+          "left": 211,
+          "right": 211,
+          "min_cell": 8,
+          "keep": "all four margins nonnegative"
+        },
+        "file": "experiments/X29/test.json",
+        "sha256": "fa52a5317a746222c8c8be663cd643eab1615c6ec160e453bef1360824eb7231",
+        "at": [
+          "rows",
+          0,
+          "world",
+          "real",
+          0
+        ],
+        "value": 32
+      }
+    },
+    {
+      "id": "global",
+      "relation": "local",
+      "statement": "[数值] 右素位在全表循环一步，32 枚都失去正值，却在标记为右合的行上放入了 313136 个右素标签。",
+      "scope": "全局错位改变可观察的先验条件。",
+      "locator": "audit.json aggregate.global。",
+      "sources": [
+        "paper:X29-Cond",
+        "proc:X29-global",
+        "tool:X29-search"
+      ],
+      "targets": [
+        "rev:M62cross"
+      ],
+      "steps": [
+        {
+          "from": "fact:X29-screen.real",
+          "kind": "break",
+          "move": "先冻结地址再错位右素位，复核已知合数行。",
+          "guard": "合成的二值标签不能作真实素数。"
+        }
+      ],
+      "measure": {
+        "metric": "N_with_positive_joint_defect",
+        "target": {
+          "base": 33554432,
+          "offset": "322..384 step 2",
+          "h": 30030,
+          "world": "global"
+        },
+        "domain": {
+          "groups": 1,
+          "left": 211,
+          "right": 211,
+          "min_cell": 8,
+          "keep": "all four margins nonnegative"
+        },
+        "file": "experiments/X29/test.json",
+        "sha256": "fa52a5317a746222c8c8be663cd643eab1615c6ec160e453bef1360824eb7231",
+        "at": [
+          "rows",
+          0,
+          "world",
+          "global",
+          0
+        ],
+        "value": 0
+      }
+    },
+    {
+      "id": "right",
+      "relation": "local",
+      "statement": "[数值] 右素位在同一组的同一右标记内循环一步，32 枚全正，合计 107712。",
+      "scope": "这是一个确定置换，保留右标记和各层右素总数，不给出交换性假设。",
+      "locator": "panels.py rotate，test.json rows 0。",
+      "sources": [
+        "paper:X29-Local",
+        "paper:X29-Discrete",
+        "paper:X29-Bins",
+        "il:b97f94",
+        "proc:X29-right"
+      ],
+      "targets": [
+        "rev:M62cross"
+      ],
+      "steps": [
+        {
+          "from": "fact:X29-screen.global",
+          "kind": "repair",
+          "move": "只在同一右标记内移动右列。",
+          "guard": "自动核对违背右侧标记的数目为零。"
+        }
+      ],
+      "measure": {
+        "metric": "N_with_positive_joint_defect",
+        "target": {
+          "base": 33554432,
+          "offset": "322..384 step 2",
+          "h": 30030,
+          "world": "right"
+        },
+        "domain": {
+          "groups": 1,
+          "left": 211,
+          "right": 211,
+          "min_cell": 8,
+          "keep": "all four margins nonnegative"
+        },
+        "file": "experiments/X29/test.json",
+        "sha256": "fa52a5317a746222c8c8be663cd643eab1615c6ec160e453bef1360824eb7231",
+        "at": [
+          "rows",
+          0,
+          "world",
+          "right",
+          0
+        ],
+        "value": 32
+      }
+    },
+    {
+      "id": "reduce",
+      "relation": "local",
+      "statement": "[推过] 两个标记各自蕴含同侧合数，两个边际分别可无配对重填时，联合下界就是未标记格的单格密度正部。",
+      "scope": "m11=D11。只有格 00 可有负数。普通全局错位与未注明来源的表不能直接走此约简。",
+      "locator": "research-memory.md 及 procedure.py price_reports。",
+      "sources": [
+        "il:415cb4",
+        "tool:X29-run",
+        "tool:M62-weigh"
+      ],
+      "targets": [
+        "rev:M62cross"
+      ],
+      "steps": [
+        {
+          "from": "fact:X29-screen.right",
+          "kind": "derive",
+          "move": "在所有可能重填中用切割给下界，原有格净值给达到表。",
+          "guard": "每侧标记都要蕴含合数，四个边际分别非负。"
+        },
+        {
+          "from": "fact:M62-cross.price",
+          "kind": "translate",
+          "move": "检查强迫配对的对角格是否被两个标记锁定。",
+          "guard": "标记语义由输入程序传递。"
+        }
+      ]
+    },
+    {
+      "id": "sparse",
+      "relation": "local",
+      "statement": "[数值] 577 个正部线性式在 74 个输入上只剩两项并列的三系数公式，扩大到 1272 个输入仍全中。删去标记条件立即有反例。",
+      "scope": "八个特征中最多三个非零，系数为正负一。搜索重获已推得的公式。",
+      "locator": "synthesize.py、rule.json。",
+      "sources": [
+        "paper:X29-Cegis",
+        "tool:X29-synthesize",
+        "il:415cb4"
+      ],
+      "targets": [
+        "rev:M62cross"
+      ],
+      "steps": [
+        {
+          "from": "fact:X29-screen.reduce",
+          "kind": "test",
+          "move": "取短式候选并按错误样本成批剔除，撤去假设再求反例。",
+          "guard": "穷举的规模与语法写入产物。"
+        }
+      ]
+    },
+    {
+      "id": "avoid",
+      "relation": "local",
+      "statement": "[数值] 每格内右素位优先放在左合行，全部容量和两份报告不变，32 枚的双素标签总数从 217098 变成 107537。",
+      "scope": "合成表保留给定的二值信息，无法据此把重排理解为另一个真实整数样本。",
+      "locator": "audit.json，fiber:X29-avoid。",
+      "sources": [
+        "il:5f95d5",
+        "proc:X29-avoid",
+        "fiber:X29-avoid"
+      ],
+      "targets": [
+        "rev:M62cross"
+      ],
+      "steps": [
+        {
+          "from": "fact:X29-screen.reduce",
+          "kind": "test",
+          "move": "在各格内先填左合行，取得每个格的最少重叠。",
+          "guard": "对照真实列，按组核实两份边际。"
+        },
+        {
+          "from": "fact:M64-memory.rock",
+          "kind": "translate",
+          "move": "将同报告异目标的行及来源摘要写入可复核面板。",
+          "guard": "原行与合成行分别命名。"
+        }
+      ],
+      "measure": {
+        "metric": "minimum_binary_pairs_sum",
+        "target": {
+          "base": 33554432,
+          "offset": "322..384 step 2",
+          "h": 30030,
+          "world": "avoid"
+        },
+        "domain": {
+          "groups": 1,
+          "left": 211,
+          "right": 211,
+          "min_cell": 8,
+          "keep": "all four margins nonnegative"
+        },
+        "file": "experiments/X29/test.json",
+        "sha256": "fa52a5317a746222c8c8be663cd643eab1615c6ec160e453bef1360824eb7231",
+        "at": [
+          "rows",
+          0,
+          "world",
+          "avoid",
+          1
+        ],
+        "value": 107537
+      }
+    },
+    {
+      "id": "ambiguity",
+      "relation": "local",
+      "statement": "[数值] 将每枚偶数的实测和避让两行等权放入面板，即使给出偶数、四格大小和四条边际，配对数仍有 1 比特条件熵。",
+      "scope": "这 64 行人为配平，量测的是所构面板。",
+      "locator": "python3 x/kg run @X29-collision。",
+      "sources": [
+        "proc:X29-collision",
+        "fiber:X29-avoid",
+        "tool:M64-fibers"
+      ],
+      "targets": [
+        "rev:M62cross"
+      ],
+      "steps": [
+        {
+          "from": "fact:X29-screen.avoid",
+          "kind": "derive",
+          "move": "按全部观测列划分原像，并在每个原像内比较配对数。",
+          "guard": "两标签总数必须逐偶数不同。"
+        }
+      ]
+    },
+    {
+      "id": "opposite",
+      "relation": "local",
+      "statement": "[推过] 两行两列中，联合下界等于各格直接缺口扣掉对角格的左右素标签总数后，取最大值和零中较大者。",
+      "scope": "M62 的容量割改写。要求四条边际各自非负，报告来自同一个二值赋值。",
+      "locator": "experiments/M62/RESULTS.md 两张表，X29 第五节。",
+      "sources": [
+        "paper:Fulkerson-feasible",
+        "il:17b97c",
+        "tool:M62-weigh"
+      ],
+      "targets": [
+        "rev:M62cross"
+      ],
+      "steps": [
+        {
+          "kind": "derive",
+          "from": "fact:M62-cross.price",
+          "move": "把每个割的容量减格和改写成两边的素标签数之和。",
+          "guard": "同一个标记分区，取对角格。"
+        }
+      ]
+    },
+    {
+      "id": "flip",
+      "relation": "local",
+      "statement": "[数值] 新 32 枚乘七种右标记翻转，两格都有实配对。224 张真实表里旧简式错 32 张，通式与保留原标记重排各有 64 个正值。",
+      "scope": "偏移 386 至 448，逐二。地址奇剩余类按顺序翻转前 d 类，d 从一到七。",
+      "locator": "experiments/X29/flip.json summary 与 examples。",
+      "sources": [
+        "proc:X29-flip",
+        "tool:X29-flip",
+        "il:06ce50"
+      ],
+      "targets": [
+        "rev:M62cross"
+      ],
+      "steps": [
+        {
+          "kind": "break",
+          "from": "fact:X29-screen.reduce",
+          "move": "让公开右标记失去合数保证，再对照旧简式与通式。",
+          "guard": "条件置换同时保留隐藏的右合数标记。"
+        },
+        {
+          "kind": "test",
+          "from": "fact:X29-screen.opposite",
+          "move": "用实际各格的两端素数各计一次，逐表核对。",
+          "guard": "分开报告重排与实测。"
+        }
+      ]
+    }
+  ]
+}

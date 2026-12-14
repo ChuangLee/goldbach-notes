@@ -232,3 +232,16 @@ python3 x/kg fibers M64-rolled
 `ambiguous` 计目标不同且联合读数无法区分的样本总数。`conditional_bits` 用表内行等权计算目标在联合读数下的条件熵。`--at` 限定该样本所在格，求最小列集时仍与全表的异目标行比较。`--minimum` 把每对异目标行的可区分列作为一条边，删除含有更小边的边，再枚举最小基数击中集和每条保留边的一对证人。返回 `null` 表示全部列也不够，零表示目标恒定。最坏时间随列数指数增长。`--mix` 按指定顺序先线性合并，`--mod` 再逐列取余。求最小列集只用原列。
 
 可选 `contrast` 指定两个等长非空样本名列表，允许重复计数。未指定 `--at` 时同时报告各列总和、各列直方图、联合元组直方图是否相同。若各列直方图相同，`additive_lower` 是两组目标均值之差绝对值的一半，约束各读数分别作用任意函数后相加的最坏误差。重新混合会改变可用函数类。表的适用范围见 `scope`，全域结论另见 [M64](../../experiments/M64/PRICE.md)。
+
+## X29 · 可执行的工作记忆
+
+```sh
+python3 x/kg state screen-control
+python3 x/kg pulse screen-control --role reverse
+python3 x/kg run @X29-transfer
+python3 x/kg run @X29-collision
+python3 x/kg run experiments/X29/learn.json --index 4
+sh experiments/X29/replay.sh
+```
+
+`state` 恢复带版本的证据，`pulse` 成组选择读数，`run` 重放有类型的程序。`programs` 数组经 `--learn` 可抽取重复指令，再用 `--index` 选择程序。原始证据、预算实验、条件错位和短式失效例见 [X29](research-memory.md)。

@@ -5,6 +5,7 @@ import json
 from pathlib import Path
 
 import atlas
+import measure
 import relay
 from logic import Context
 from recall import Memory
@@ -78,6 +79,9 @@ def evidence(db, key):
     kind, title, raw, path = _node(db,key)
     if kind=='il':
         title = raw
+    elif kind=='procedure':
+        d = json.loads(raw)
+        title = [d['signature'],d['scope'],d.get('recipe',d['body'])]
     elif kind=='fiber':
         d = json.loads(raw)
         title = [d['target'],d['scope'],d['n'],'python3 x/kg fibers '+d['id']+' --minimum']
@@ -220,7 +224,7 @@ class FrameTooSmall(ValueError):
     """Even the mandatory header exceeds the selected byte limit."""
 
 
-def frame(db, focus=None, role='lead', limit=4096):
+def layout(db, focus=None, role='lead', limit=4096):
     if role not in ('lead',*ROLES) or type(limit)!=int or not 1<=limit<=1000000:
         raise ValueError('invalid role or byte limit')
     tasks = portfolio()
@@ -254,8 +258,7 @@ def frame(db, focus=None, role='lead', limit=4096):
         header['admissions'] = dict(Counter(d[2] for d in readings.values()))
     # Hash the complete focus and standard world, even if they don't fit in the view.
     header['scope'] = digest([evidence(db,k)[0] for k in [focus,world,keys[0]]])
-    cards = {}
-    out = dict(id='0'*24, header=header, cards=cards)
+    out = dict(id='0'*24, header=header, cards={})
     if len(encode(out).encode())+1>limit:
         raise FrameTooSmall('byte limit below mandatory handoff, increase --bytes')
     if role=='lead':
@@ -266,6 +269,7 @@ def frame(db, focus=None, role='lead', limit=4096):
     if role in ('opponent','lead'):
         fixed += [world]
     fixed += [k for k in keys if k.startswith('case:')][:1]
+    fixed += [k for k in keys if k.startswith('proc:')][:1]
     if role=='reverse':
         fixed += ['rev:'+p[2:] for p in header['need']['first'] or [] if p.startswith('o:')]
     if role=='lead':
@@ -273,20 +277,23 @@ def frame(db, focus=None, role='lead', limit=4096):
         fixed += streams[0][:1]
         fixed += [k for k in streams[1] if k.startswith('fact:')][:1]
         fixed += [k for k in streams[0] if k.startswith('tool:')][:1]
-    # Account for the exact compact UTF-8 wire format, including its newline.
-    used = len(encode(out).encode())+1
-    for k in dict.fromkeys(fixed+list(interleave(streams))):
-        if k in stale:
-            continue
-        card = evidence(db,k)
-        cost = len(encode({k:card}).encode())-2+bool(cards)
-        if used+cost<=limit:
-            cards[k] = card
-            used += cost
-        if limit-used < 40:
-            break
-    out['id'] = digest([header,cards])
-    return out
+    order = list(dict.fromkeys(fixed+list(interleave(streams))))
+    order = [k for k in order if k not in stale]
+    direct = [k for k in keys[1:] if k not in stale] if task else []
+    return header,order,direct
+
+
+def frame(db, focus=None, role='lead', limit=4096):
+    header,order,direct = layout(db,focus,role,limit)
+    rows = {}
+    for k in direct:
+        if k.startswith('fact:'):
+            m = json.loads(_node(db,k)[2]).get('measure')
+            if m is not None:
+                rows[k] = measure.check(m)
+    import memory
+    spec = memory.request(header,order,direct,list(rows))
+    return memory.project(spec,lambda k:evidence(db,k),rows)
 
 
 def verify(frame):
@@ -372,8 +379,13 @@ def fuse(db, answers):
             def stable(h):
                 state = {k:v for k,v in h['agenda'].items() if k not in ('active','carried')}
                 return dict(h,agenda=state)
+            def current(k):
+                if 'measurement_base' in view['header'] and k.startswith('fact:'):
+                    # A projected measurement is usable only in its exact scope.
+                    return live['cards'].get(k)
+                return evidence(db,k)
             if (view['id']!=a['base'] or stable(view['header'])!=stable(live['header'])
-                    or any(view['cards'].get(k)!=evidence(db,k) for k in a['reads'])
+                    or any(k not in view['cards'] or view['cards'][k]!=current(k) for k in a['reads'])
                     or any(db.execute("select 1 from edge where rel='supersedes' and b=?",
                                       (k,)).fetchone() for k in a['reads'])):
                 raise ValueError('stale view '+role)

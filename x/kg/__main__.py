@@ -24,6 +24,12 @@ from research import response, transfer, audit, band, bridges, panel, plan, port
 def arguments():
     p = argparse.ArgumentParser(description=__doc__)
     cmds = p.add_subparsers(dest='cmd', required=True)
+    sub = cmds.add_parser('run',help='执行有类型的观测程序、重算结果或提取重复操作')
+    sub.add_argument('source',help='JSON 程序、标准输入 - 或 @程序名')
+    sub.add_argument('--index',type=int,help='重放已提取程序包中的一项，从零计数')
+    mode = sub.add_mutually_exclusive_group()
+    mode.add_argument('--check',help='重放并核对已有回执')
+    mode.add_argument('--learn',action='store_true',help='从完整程序数组提取可重用的连续操作')
     sub = cmds.add_parser('weigh',help='核对左权和二元读数相乘后的同址项，求可行权重与合计上界')
     sub.add_argument('input',type=argparse.FileType('r',encoding='utf-8'),help='JSON 规格，- 读标准输入')
     mode = sub.add_mutually_exclusive_group()
@@ -49,6 +55,11 @@ def arguments():
     sub.add_argument('--role',choices=['lead',*pulse.ROLES],default='lead')
     sub.add_argument('--bytes',type=int,default=4096)
     sub.add_argument('--since',help='与旧帧的差分')
+    sub = cmds.add_parser('state',help='按任务或事实读可核验的数值、条件、比较和后继操作')
+    sub.add_argument('focus')
+    mode = sub.add_mutually_exclusive_group()
+    mode.add_argument('--since',help='相对已存状态的变化，可用 apply 重建')
+    mode.add_argument('--check',help='核对已存状态与当前证据')
     sub = cmds.add_parser('apply',help='在旧帧上重放差分')
     sub.add_argument('base')
     sub.add_argument('delta')
@@ -144,6 +155,9 @@ def arguments():
 
 
 def run(a):
+    if a.cmd=='run':
+        import procedure
+        return procedure.command(a.source,a.check,a.learn,a.index)
     if a.cmd=='weigh':
         with a.input as f:
             d = json.load(f)
@@ -222,6 +236,16 @@ def run(a):
             if not a.panel and (a.only is not None or a.mix or a.mod is not None or a.at is not None or a.minimum):
                 raise ValueError('supply a panel id')
             return fibers.query(db,a.panel,only=a.only,at=a.at,mix=a.mix,mod=a.mod,minimum=a.minimum)
+        if a.cmd=='state':
+            import memory
+            result = memory.state(db,a.focus)
+            if a.check:
+                saved = pulse.load(a.check)
+                pulse.verify(saved)
+                if pulse.encode(saved)!=pulse.encode(result):
+                    raise ValueError('state changed, use --since to inspect')
+                return dict(verified=result['id'])
+            return pulse.delta(pulse.load(a.since),result) if a.since else result
         if a.cmd=='adversary':
             return relay.status(db)
         if a.cmd=='pulse':
@@ -280,7 +304,7 @@ if __name__=='__main__':
     try:
         args = arguments()
         result = run(args)
-        if args.cmd in ('pulse','apply'):
+        if args.cmd in ('pulse','apply','state'):
             print(pulse.encode(result))
         else:
             print(json.dumps(result,ensure_ascii=False,indent=2))

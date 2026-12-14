@@ -1,0 +1,278 @@
+{
+  "id": "X29-memory",
+  "date": "2026-12-14",
+  "question": "固定字节预算下如何把结论、对照和下一步带到新会话，如何从程序中提取能重放的操作？",
+  "targets": [
+    "X29",
+    "X26",
+    "M62",
+    "M63",
+    "tool:X29-state",
+    "tool:X29-select",
+    "tool:X29-run"
+  ],
+  "aliases": [
+    "工作记忆",
+    "上下文管理",
+    "成组对照",
+    "程序性记忆",
+    "工作流归纳",
+    "可执行语言",
+    "context compression",
+    "procedural memory",
+    "typed programs",
+    "workflow induction",
+    "held-out replay",
+    "Stitch",
+    "DSPy"
+  ],
+  "queries": [
+    "site:arxiv.org agent procedural memory executable workflows agent workflow memory induction library program synthesis Stitch abstraction DreamCoder",
+    "site:arxiv.org prompt compression context evidence sets multi hop complete support retrieval knapsack submodular budget multi evidence reasoning",
+    "site:arxiv.org executable memory agents typed programs reusable skills verification December 2026",
+    "site:arxiv.org optimizing language programs DSPy compiling declarative language model calls reasoning action program aided language models PAL",
+    "site:arxiv.org negative controls placebo tests observational data falsification permutation selection bias holdout reusable overfitting data analysis adaptivity",
+    "site:arxiv.org learning programs compression library abstractions Stitch top down synthesis programs"
+  ],
+  "scope": "复用 X26 的分层和图召回，量测 M62/M63 的成组数值、下一步和工具。程序提取仅限闭合片段。",
+  "next": "监测跨题引用、下轮实际使用率与旧证据损失，保留遗漏及低预算测试。",
+  "reading_log": {
+    "read": [
+      "paper:X29-STEC",
+      "paper:X29-IterCOMP",
+      "paper:X29-BRIEF",
+      "paper:X29-DSPy",
+      "paper:X29-AWM",
+      "paper:X29-Stitch"
+    ],
+    "reused": [
+      "paper:X26-MemGPT",
+      "paper:X26-HippoRAG",
+      "paper:X26-DreamCoder"
+    ],
+    "pending": []
+  },
+  "facts": [
+    {
+      "id": "state",
+      "relation": "local",
+      "statement": "[推过] state 将目标、来源版本、带条件数值、差异和后继操作编成可作差分的状态。pulse 优先整组保留任务直接声明的数值，装不下整组时返回缺项编号。",
+      "scope": "状态只代表外部工作记录。只按显式引用组装，不把动作当逻辑蕴涵。",
+      "locator": "memory.py，pulse.py，M63 measure.py。",
+      "sources": [
+        "paper:X26-MemGPT",
+        "paper:X26-HippoRAG",
+        "paper:X29-STEC",
+        "paper:X29-IterCOMP",
+        "paper:X29-BRIEF",
+        "tool:X29-state"
+      ],
+      "targets": [
+        "X29"
+      ],
+      "steps": [
+        {
+          "from": "fact:X26-memory.frame",
+          "kind": "derive",
+          "move": "以任务为键加载可核验读数和条件，数值卡成组准入。",
+          "guard": "保留原始来源，预算按规范 UTF-8 字节。"
+        },
+        {
+          "from": "fact:M62-cross.rotate",
+          "kind": "repair",
+          "move": "将错位对照和真实值保留在同一个工作帧。",
+          "guard": "明确两者目标不同。"
+        }
+      ]
+    },
+    {
+      "id": "legacy",
+      "relation": "local",
+      "statement": "[数值] 留出两任务四角色的原策略有 2/8 帧具备全部要求。",
+      "scope": "冻结候选及字节成本。数值、首个工具、目标、首条显式 IL，以及角色要求的世界。",
+      "locator": "frames.json test.legacy.4096。",
+      "sources": [
+        "tool:X29-select",
+        "il:9efabd"
+      ],
+      "targets": [
+        "X29"
+      ],
+      "steps": [
+        {
+          "from": "fact:X29-memory.state",
+          "kind": "test",
+          "move": "以旧排序重放留出任务。",
+          "guard": "冻结相同候选和头部。"
+        }
+      ],
+      "measure": {
+        "metric": "frames_with_all_required_cards",
+        "target": {
+          "cases": "mark-words+boundary-trade",
+          "roles": 4,
+          "frames": 8,
+          "bytes": 4096
+        },
+        "domain": {
+          "selection": "legacy",
+          "layout": "X29/costs.json"
+        },
+        "file": "experiments/X29/frames.json",
+        "sha256": "2c19c6f62cd773466d58dd3550785f4577247a24cb20fed5eccd86faa59b1a32",
+        "at": [
+          "test",
+          "legacy",
+          "4096",
+          "ok"
+        ],
+        "value": 2
+      }
+    },
+    {
+      "id": "first",
+      "relation": "local",
+      "statement": "[数值] 只将数值卡前置，8 帧有 6 帧齐全。",
+      "scope": "同样的两个任务。卡片齐全不等于任务解出。",
+      "locator": "frames.json test.first.4096。",
+      "sources": [
+        "il:9efabd",
+        "tool:X29-select"
+      ],
+      "targets": [
+        "X29"
+      ],
+      "steps": [
+        {
+          "from": "fact:X29-memory.legacy",
+          "kind": "branch",
+          "move": "目标后先塞数值再按旧顺序填充。",
+          "guard": "同时检查被挤掉的动作与工具。"
+        }
+      ],
+      "measure": {
+        "metric": "frames_with_all_required_cards",
+        "target": {
+          "cases": "mark-words+boundary-trade",
+          "roles": 4,
+          "frames": 8,
+          "bytes": 4096
+        },
+        "domain": {
+          "selection": "first",
+          "layout": "X29/costs.json"
+        },
+        "file": "experiments/X29/frames.json",
+        "sha256": "2c19c6f62cd773466d58dd3550785f4577247a24cb20fed5eccd86faa59b1a32",
+        "at": [
+          "test",
+          "first",
+          "4096",
+          "ok"
+        ],
+        "value": 6
+      }
+    },
+    {
+      "id": "chosen",
+      "relation": "local",
+      "statement": "[数值] 在 M62 选择 24 种顺序之一，M63 的 8 帧全具备要求，替换 18 个原有卡位。",
+      "scope": "原有卡位按帧累加。两个留出任务只测卡片保留。",
+      "locator": "frames.py fit，frames.json test.chosen.4096。",
+      "sources": [
+        "paper:X29-DSPy",
+        "tool:X29-select",
+        "tool:X29-state",
+        "il:9efabd"
+      ],
+      "targets": [
+        "X29"
+      ],
+      "steps": [
+        {
+          "from": "fact:X29-memory.first",
+          "kind": "repair",
+          "move": "数值成组，然后优先动作、工具和角色输入，按开发集得分选顺序。",
+          "guard": "留出任务禁止反向调参，记下失去的旧卡数。"
+        }
+      ],
+      "measure": {
+        "metric": "frames_with_all_required_cards",
+        "target": {
+          "cases": "mark-words+boundary-trade",
+          "roles": 4,
+          "frames": 8,
+          "bytes": 4096
+        },
+        "domain": {
+          "selection": "chosen",
+          "layout": "X29/costs.json"
+        },
+        "file": "experiments/X29/frames.json",
+        "sha256": "2c19c6f62cd773466d58dd3550785f4577247a24cb20fed5eccd86faa59b1a32",
+        "at": [
+          "test",
+          "chosen",
+          "4096",
+          "ok"
+        ],
+        "value": 8
+      }
+    },
+    {
+      "id": "learn",
+      "relation": "local",
+      "statement": "[数值] 在八份程序上按含定义在内的 UTF-8 字节选择重复段，得到 filter 8、couple、price，705 减到 603。",
+      "scope": "仅一段无递归参数操作。逐份展开验证。",
+      "locator": "procedure.py learn，learn.json。",
+      "sources": [
+        "paper:X26-DreamCoder",
+        "paper:X29-AWM",
+        "paper:X29-Stitch",
+        "tool:X29-run",
+        "il:f3be63",
+        "proc:cut8"
+      ],
+      "targets": [
+        "X29"
+      ],
+      "steps": [
+        {
+          "from": "fact:X26-memory.language",
+          "kind": "derive",
+          "move": "按输入输出类型枚举可复用的连续程序，计定义与调用的总成本。",
+          "guard": "每次展开字节码和全部结果都要一致。"
+        }
+      ]
+    },
+    {
+      "id": "transfer",
+      "relation": "local",
+      "statement": "[数值] 同一段 cut8 作用于未用于提取的三行三列表和新偶数的两行两列表，结果依次为 10 和 4282。",
+      "scope": "三行三列表使用 X28 的有理最优证书，实数和二值赋值分开。",
+      "locator": "learn.json transfer，catalog.py。",
+      "sources": [
+        "proc:X29-transfer",
+        "case:X28-next",
+        "tool:X29-run"
+      ],
+      "targets": [
+        "X29"
+      ],
+      "steps": [
+        {
+          "from": "fact:X29-memory.learn",
+          "kind": "test",
+          "move": "换输入保留同一子程序和边际接口。",
+          "guard": "只比较各自展开与调用结果。"
+        },
+        {
+          "from": "fact:X28-flow.chain",
+          "kind": "translate",
+          "move": "将三行三列实例接入同一张报告的类型。",
+          "guard": "先验证已存证书再计算。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,48 @@
+{
+  "version": 1,
+  "base": 33554432,
+  "discovery": [
+    258,
+    288
+  ],
+  "validation": [
+    290,
+    320
+  ],
+  "test": [
+    322,
+    384
+  ],
+  "step": 2,
+  "h": 30030,
+  "interval": "M62 layout; odd x from N//4 to N//4+N//32-4h exclusive, both coprime to h",
+  "keys": [
+    1,
+    16,
+    64
+  ],
+  "bounds": [
+    31,
+    59,
+    89,
+    127,
+    211
+  ],
+  "minimum": 8,
+  "controls": [
+    "real",
+    "global",
+    "right",
+    "avoid"
+  ],
+  "rank": [
+    "real hits minus control hits",
+    "real forced minus control forced",
+    "real forced",
+    "smallest sum of bounds",
+    "fewest groups",
+    "smaller left then right bound"
+  ],
+  "policy": "Select global and right winners on discovery. Choose between them on validation using right as control. Freeze both before evaluating the 32 test N. Within-cell avoidance must preserve all reports. Threshold applies to all 4 cells before pricing.",
+  "check": "Enumerate all multisets with each cell size at most 2 respecting public labels. Independent LP certificates on live witnesses."
+}

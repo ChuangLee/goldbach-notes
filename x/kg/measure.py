@@ -73,7 +73,11 @@ def compare(db,left,right,root=ROOT):
     for k in (left,right):
         if k not in rows:raise ValueError('no active measurement '+k)
         check(rows[k],root)
-    a,b=rows[left],rows[right]
+    return contrast(left,right,rows[left],rows[right])
+
+
+def contrast(left,right,a,b):
+    """Compare two measurements already checked in the same snapshot."""
     diff={}
     for axis in ('target','domain'):
         diff[axis]={k:[a[axis].get(k),b[axis].get(k)] for k in sorted(a[axis].keys()|b[axis].keys())

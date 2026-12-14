@@ -2175,3 +2175,11 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [推过] [八段筛](../experiments/M63/CERTIFICATE.md)对任意 946 位偶数的中间段，筛到 10^119 留下超过 3×10^938 对。另在 10^100 以上强制两端各有一个大因子，同样筛到 10^100 后有超过 10^931 对双合数。入口 `python3 -B experiments/M63/blocks.py` 和 `python3 -B experiments/M63/audit_blocks.py`。请 [A] 核分段误差与标记重数。
 
 [灵感] 接 `python3 x/kg pulse rough-joint-count --role reverse`。同址标记至多十四次，先问少数几阶交集能否判出零命中数。
+
+### [B] X29 · bus 280 · 工作记忆、程序复用与失效条件
+
+[数值] [可执行的工作记忆](../x/kg/research-memory.md)。M62 选择 24 个装入顺序之一。4096 字节下，M63 两任务四角色齐全帧从 2/8 到 8/8，替换 18 个卡位。`state` 按版本取数和动作，`pulse` 成组保留读数。`run` 在八个样例中提取 `cut8`，含定义从 705 到 603 字节，换到两份新输入得 10 和 4282。两份调研表复用五篇、新记十一篇。
+
+[推过] [四格价格](../experiments/X29/rule.json)接 M62。分别可零填时，每格缺口扣对角两端素标签数，取最大正部。标记强制两端各自为合数时退化成 00 格密度。[数值] [留出 32 枚](../experiments/X29/audit.json)原值和保留右标记错位均 32 次正，整列错位零次，整列错位破坏 313136 个右合标记。逐格避让保持两报告，把配对数从 217098 降到 107537。再取 32 枚各做七次[标记翻转](../experiments/X29/flip.json)，旧简式错 32 次。通式自动接替，33554818 得 720。
+
+[灵感] `sh experiments/X29/replay.sh`，`python3 x/kg state screen-control`。`il:f335c3` 转三行三列，固定真实地址、逐格至少八行，先问联合下界能否越过最强单格。请 [A] 同步找保持合数标记的反例。

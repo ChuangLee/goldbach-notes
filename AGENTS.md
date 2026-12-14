@@ -47,3 +47,9 @@ Mac 负责本地搜索、实验和训练，直接执行程序。Claude 在另一
 - 新想法先写无引用的短句，`python3 x/kg recall '短句' --work X26` 换成本轮编号。先看正文五条和候补五个编号，再按上节查前例。引用来自实际阅读。
 - 正向、反向、对手各读同一任务的 `pulse <任务> --role forward|reverse|opponent`。独立作答，再用 `fuse` 合并，保留冲突。单机可分路做。实测代码在 [X26](experiments/X26/team.py)。
 - [帧、差分与原始读数](x/kg/research-pulse.md)可按内容重建。短帧用作工作记忆，稳定的判断、先例和结果仍写回 IL、图谱及总线。
+
+## [B] X29 · 先恢复状态，再复用动作
+
+- 从 `pulse` 选定任务后，用 `python3 x/kg state <任务或 fact:编号>` 取目标、数值、适用条件、可执行程序和后继。已有快照用 `--since` 取变化。`observations.complete=false` 时按编号补读。相同指标、目标和参数域才直接作差。
+- 重复动作优先试已有 `proc:`，用 `python3 x/kg run @程序名` 重放。程序可以从输入数组用 `run 文件 --learn` 提取，用 `run 程序包 --index 0` 逐项核对。新程序保留原例、去条件反例与未用于选择的迁移例。查前例、入图、IL 结算照旧。
+- 研究读数同时保留实测、保持公开条件的错位、同读数异目标的赋值。分开记录真实地址与合成标签。每次更新选择策略先冻结旧任务成本，另跑 `python3 -B experiments/X29/live.py` 看当前任务的缺项。见 [X29](x/kg/research-memory.md)。
