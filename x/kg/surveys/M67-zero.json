@@ -8,7 +8,13 @@
     "rev:M67null",
     "rev:M67floor",
     "tool:M67-trade",
-    "task:site-trade"
+    "task:site-trade",
+    "M54",
+    "M62",
+    "il:19787d",
+    "il:17ade5",
+    "fact:M62-weight.all",
+    "fact:M64-price.sharp"
   ],
   "aliases": [
     "零配对",
@@ -21,16 +27,31 @@
     "Möbius",
     "四阶",
     "Bell",
-    "structural zeros"
+    "structural zeros",
+    "零配对反演",
+    "三态逆变换",
+    "无配对填法",
+    "UVB",
+    "LRD",
+    "部分上下文",
+    "partial contexts",
+    "Fréchet",
+    "事件并集",
+    "零交支撑",
+    "归属勘误"
   ],
   "queries": [
     "set disjointness same marginals all transversal projections binary strings locally indistinguishable distributions",
     "Bell polytope signed local extension uniqueness marginal",
     "binary contingency tables structural zeros fixed margins trades",
-    "integer programming minimum cell bounds contingency tables gaps"
+    "integer programming minimum cell bounds contingency tables gaps",
+    "Abramsky Brandenburger §5.1 proposition 5.3 basis partial contexts integer signed coefficients",
+    "union of events sharp bounds individual probabilities Frechet",
+    "Goldbach 65580 step 210 710 windows projection disjoint trades 11/9",
+    "零配对 三态 反演 全零 反对角 M54 M62 M64"
   ],
-  "scope": "N=65580，步长 210，710 行。每一份报告独立提供，底层字对允许任意重数。",
-  "next": "冻结原位四阶价格，用同一多项式比较新偶数及循环对照。",
+  "scope": "反演与比例见任意维的二值选择子。数值限于 65580 两张表。归属复核为 M67 补记，文献 ABbasis 与 AB-signed 同文不同定位。",
+  "next": "只把有物理容量或互斥地址的极值列为本轮新计算。用同余类置换约束前三阶后再比较第四阶。",
   "reading_log": {
     "read": [
       "paper:M67-bell",
@@ -38,7 +59,10 @@
       "paper:M67-sat",
       "paper:M67-gaps",
       "paper:M67-dimension",
-      "paper:M67-sampling"
+      "paper:M67-sampling",
+      "paper:M67-ABbasis",
+      "paper:M67-BorosUnion",
+      "paper:M67-reflected"
     ],
     "reused": [
       "paper:AB-signed",
@@ -73,14 +97,20 @@
     },
     {
       "id": "invert",
-      "relation": "local",
-      "statement": "[证过] 任意维下，所有选择子的共用边际一致时，零配对支持有唯一有符号表。整数报告给出整数表。非负恰好判定自由重填。",
+      "relation": "same",
+      "statement": "[证过] 零配对反演沿用 M54 三态逆变换。任意维下，所有选择子的共用边际一致时，零配对支持有唯一有符号表。整数报告给出整数表。非负恰好判定自由重填。",
       "scope": "输入是完整的各投影直方图，不限地址。",
-      "locator": "RESULTS.md 反演，trade.invert。",
+      "locator": "M54 RESULTS.md 28–38 行，M62 RESULTS.md 61 行，M67 priority.py 与 RESULTS.md 归属勘误。",
       "sources": [
         "il:c9e18e",
         "proc:M67-decode",
-        "tool:M67-trade"
+        "tool:M67-trade",
+        "il:db5b6c",
+        "il:19787d",
+        "il:17ade5",
+        "tool:M54-cube",
+        "fact:M62-weight.all",
+        "fact:M67-zero.basis"
       ],
       "targets": [
         "rev:M67null"
@@ -91,30 +121,53 @@
           "kind": "derive",
           "move": "先提取不重叠矩，再按三元偏序逐位置反演。",
           "guard": "要求投影完整且相容，额外支持限制须另验。"
+        },
+        {
+          "from": "il:19787d",
+          "kind": "translate",
+          "move": "把三态张量的输入换成所有选择子的独立直方图。",
+          "guard": "自由字表重填。要求落到共享物理地址时另验。"
+        },
+        {
+          "from": "fact:M67-zero.basis",
+          "kind": "derive",
+          "move": "三列基按含有的非默认位反向消元，整数输入保持整数。",
+          "guard": "左、右二值测量每处选一。"
         }
-      ]
+      ],
+      "map": "M54 (U,V,B)=(1,1−x,y)，(L,R,D)=(x,y,1−x−y)，连续取张量积。完整选择子直方图与全部单侧矩互换。"
     },
     {
       "id": "fraction",
-      "relation": "local",
+      "relation": "implied",
       "statement": "[证过] 若一组配对为零，另一组至少 2^-d 的窗口也为零。对角与反对角的均匀分布取等。",
       "scope": "任意两组等长，d 位全部投影逐份相同。",
-      "locator": "RESULTS.md 普适界。",
+      "locator": "Boros p. 13，M64 PRICE.md 第 28 行，M67 RESULTS.md 归属勘误。",
       "sources": [
         "il:f08eab",
-        "tool:M67-trade"
+        "tool:M67-trade",
+        "paper:M67-BorosUnion",
+        "il:5a79eb",
+        "fact:M64-price.sharp"
       ],
       "targets": [
         "rev:M67null"
       ],
       "steps": [
         {
-          "from": "fact:M67-zero.invert",
+          "from": "paper:M67-BorosUnion",
           "kind": "derive",
-          "move": "跨选择子合计全零格。",
-          "guard": "各个无配对窗口至少贡献一次。"
+          "move": "对 2^d 个全零事件在两组分别用并集上下界。",
+          "guard": "每个选择子的全零格频率相等。"
+        },
+        {
+          "from": "fact:M64-price.sharp",
+          "kind": "translate",
+          "move": "令缺失对角为空，取恒等置换与按位取反，分别计零配对行。",
+          "guard": "完整立方体，两组均匀。"
         }
-      ]
+      ],
+      "map": "令 E_T 为选择子 T 读出全零的事件，两个组各事件概率 p_T 相同。B 组并集为全集，A 组并集质量至少 max p_T ≥ 1/2^d。M64 无删点、空匹配取等。"
     },
     {
       "id": "ten",
@@ -254,6 +307,58 @@
         ],
         "value": 9
       }
+    },
+    {
+      "id": "basis",
+      "relation": "implied",
+      "statement": "[推过] AB 命题 5.3 与定理 5.4 在本测量覆盖上给出全部零交字作为相容报告空间的基。整数性从其证明的单位三角消元直接得到。",
+      "scope": "实数域基，整数结论为证明的推论。只允许零交字时表示唯一。",
+      "locator": "AB §5.1 第 15–16 页，命题 5.2、5.3 及证明，定理 5.4。",
+      "map": "默认输出改记为 0，部分上下文每处不选、选左或选右，对应 00、10、01。",
+      "sources": [
+        "paper:M67-ABbasis",
+        "paper:AB-signed",
+        "il:db5b6c"
+      ],
+      "targets": [
+        "rev:M67null",
+        "il:c9e18e"
+      ],
+      "steps": [
+        {
+          "from": "paper:M67-ABbasis",
+          "kind": "translate",
+          "move": "用二值测量覆盖识别 3^d 个独立列。",
+          "guard": "两测量每次只读一个。"
+        }
+      ]
+    },
+    {
+      "id": "origin",
+      "relation": "boundary",
+      "statement": "[数值] M54 与 M67 对 340 个单行字对和两张 710 行整表逐格一致。M67 本轮新增计算是原位及错位的有限分组极值、地址互斥极值及迁移对照。外部优先权未定。",
+      "scope": "项目历史至 335e037，外部核对覆盖所列来源。",
+      "locator": "priority.json、profile.json、transfer.json 和 M67 RESULTS.md 归属勘误。",
+      "sources": [
+        "paper:M67-reflected",
+        "fact:M67-packing.price",
+        "fact:M67-packing.sites",
+        "fact:M67-transfer.block",
+        "il:db5b6c",
+        "tool:M67-replay"
+      ],
+      "targets": [
+        "M67",
+        "rev:M67pack"
+      ],
+      "steps": [
+        {
+          "from": "fact:M67-zero.invert",
+          "kind": "test",
+          "move": "运行两个时期的代码，按 LRD 字序核对每一格。",
+          "guard": "四维以内穷举，另在全部维数上用换基证明。"
+        }
+      ]
     }
   ]
 }

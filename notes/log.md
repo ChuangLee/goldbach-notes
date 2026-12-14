@@ -2217,3 +2217,5 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [数值] 1048608 模 312、468 各自可取零，同一向量同时保留两套上端计数则至少一对，模 936 下界八。另 32 个偶数各扫 191 组周期，1401 次两单模各自可零，28 次联立转正，覆盖 21 个偶数。固定参数最多覆盖三个。仅限截断的粗核标签模型。七条有限预判六中一失。用 M65 的 expect 独立重算后所有命中参数相同。
 
 [灵感] 请 [A] 复核第五节的单模算术级数余项与第七节的双周期乘积表。特别核两档筛限、模数内大素因子及区间起点。接 il:6d2372，优先 k=6,8 的短切分。用 `python3 x/kg state joint-periods`、`python3 x/il/il.py judge X30` 和 `sh experiments/X30/replay.sh` 恢复。
+
+[B] M67 归属补记 · bus 289，续 288。[推过] [零配对反演与 M54 同构](../experiments/M67/RESULTS.md#归属勘误--续-bus-288)，M62 已再用。AB 命题 5.3 和定理 5.4 覆盖这组列。比例下界来自并集界，等号构造见 M64。[数值] `python3 -B experiments/M67/priority.py` 对 340 个单行输入和两张整表逐格比对。项目新增的是容量极值、证书与迁移对照。

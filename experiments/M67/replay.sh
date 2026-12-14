@@ -19,6 +19,6 @@ check() {
     echo "OK $name"
 }
 check profile "$src/verify.py" "$work/syndrome"
-for name in programs transfer frames team; do
+for name in priority programs transfer frames team; do
     check "$name" "$src/$name.py"
 done

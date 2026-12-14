@@ -1,0 +1,1 @@
+{"basis":[{"cells":3,"columns":4,"d":1,"zero_counts":[1,2]},{"cells":9,"columns":16,"d":2,"zero_counts":[1,4]},{"cells":27,"columns":64,"d":3,"zero_counts":[1,8]},{"cells":81,"columns":256,"d":4,"zero_counts":[1,16]}],"columns":340,"tables":{"real":{"negative_mass":26,"starts":710},"rolled":{"negative_mass":9,"starts":710}}}
