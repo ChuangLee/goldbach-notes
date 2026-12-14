@@ -1,0 +1,210 @@
+{
+  "id": "X24-transfer",
+  "reading_log": {
+    "read": [
+      "paper:GRS-CRT",
+      "paper:GSS-soft",
+      "paper:FGKT-gap",
+      "paper:FGKMT-hyper",
+      "paper:FKMPT-sieved",
+      "paper:Hough-distinct",
+      "paper:GT-roughgaps",
+      "paper:Akeno-level"
+    ],
+    "reused": [
+      "paper:BD-resultant",
+      "paper:Fan-rough"
+    ],
+    "pending": []
+  },
+  "date": "2026-12-14",
+  "question": "从造素数大间隙、带错余数译码和粗数分布，能给指定 N 的换因子图搬来什么？",
+  "targets": [
+    "X24",
+    "M55",
+    "note:28-isomorphs-coding",
+    "rev:RFrough",
+    "rev:SCrect"
+  ],
+  "aliases": [
+    "CRT code",
+    "soft decision",
+    "余数译码",
+    "共度",
+    "分布水平",
+    "筛后集合",
+    "prime gaps",
+    "大间隙",
+    "covering systems",
+    "rough numbers"
+  ],
+  "queries": [
+    "Chinese remainder codes list decoding weighted agreement product Guruswami Sudan Goldreich Ron Sudan CRT code paper primer",
+    "Chinese remainder codes list recovery Guruswami CRT two residues weighted logarithm rate list decoding",
+    "arxiv Jacobsthal paired Goldbach covering residues primorial covering prime targets exact December 2026 Goldbach cover Jacobsthal function",
+    "long gaps primes hypergraph covering Ford Green Maynard primes residue classes Theorem 3 arxiv",
+    "rough numbers explicit estimates Buchstab Fan sieve least prime factor prime gaps arithmetic progression 2026",
+    "Goldbach least prime summand Jacobsthal covering systems 2026 arxiv binary Goldbach small primes December 2026 sieve",
+    "Hough covering systems minimum modulus theorem local lemma arithmetic progressions cover integers prime moduli Hough Nielsen",
+    "Jacobsthal function Hagedorn algorithm permutations primorial 49 memo number theory results primes gaps 2026 Ziller stacking",
+    "1802.07604 2508.06463 2606.29559 single fixed N quantifier"
+  ],
+  "scope": "分别定位自由选列与固定和、一个禁类与两个禁类、几乎处处与逐个 N、一个坐标与一列多值。目录线索 https://zenodo.org/records/21194754 和 https://zenodo.org/records/22865056 待查正文。",
+  "next": "设计一个列有多个值的译码实例，同时保留同一行只能付一次的附加约束。",
+  "facts": [
+    {
+      "id": "crt",
+      "relation": "component",
+      "statement": "若 W=(N−2)/3，线性端点 bW+t 在新旧两数都被 q 整除，且 q∤b，就得到一个相同的 CRT 坐标。",
+      "scope": "同一行同一端，互异素数的乘积整除 W′−W。",
+      "locator": "GRS abstract，M55 reuse",
+      "sources": [
+        "paper:GRS-CRT",
+        "paper:BD-resultant",
+        "tool:M55-reuse"
+      ],
+      "targets": [
+        "M55",
+        "X24",
+        "note:28-isomorphs-coding"
+      ],
+      "steps": [
+        {
+          "from": "X24",
+          "kind": "branch",
+          "move": "先拆开同端坐标与换行坐标。",
+          "guard": "同一模数要记录所有可取值。"
+        },
+        {
+          "from": "M55",
+          "kind": "translate",
+          "move": "按素数给两次端点值编码。",
+          "guard": "同一线性式的斜率在模 q 下可逆。"
+        }
+      ]
+    },
+    {
+      "id": "list",
+      "relation": "boundary",
+      "statement": "若换行或换端，可接受余数变成一份列表。同一份 log q 权重可能对应多行，按模数计分不能直接给未支付行数。",
+      "scope": "每个模数多重候选，保留行与标签之间的关联。",
+      "locator": "GSS abstract，windows24.py current",
+      "sources": [
+        "paper:GSS-soft",
+        "tool:X24-cover"
+      ],
+      "targets": [
+        "M55",
+        "X24",
+        "note:28-isomorphs-coding"
+      ],
+      "steps": [
+        {
+          "from": "fact:X24-transfer.crt",
+          "kind": "break",
+          "move": "允许同列多值，把命中权重和支付行数分开。",
+          "guard": "同一 q 可以复用。"
+        },
+        {
+          "from": "fact:M56-glue.spectrum",
+          "kind": "branch",
+          "move": "比较保留熵或直方图与保留关联的差异。",
+          "guard": "这里的联合对象是支撑表。"
+        }
+      ]
+    },
+    {
+      "id": "gaps",
+      "relation": "component",
+      "statement": "造大间隙可用超图选边，需控制边命中的概率、共度和覆盖量。",
+      "scope": "先建立随机模型的假设。固定 N 的因子列已完全指定。",
+      "locator": "FGKT abstract，FGKMT §4",
+      "sources": [
+        "paper:FGKT-gap",
+        "paper:FGKMT-hyper"
+      ],
+      "targets": [
+        "M55",
+        "X24",
+        "X16"
+      ],
+      "steps": [
+        {
+          "from": "fact:X24-cover.model",
+          "kind": "branch",
+          "move": "比较自由取边与已固定边的费用。",
+          "guard": "检查各列能否分别选择。"
+        }
+      ]
+    },
+    {
+      "id": "sieved",
+      "relation": "boundary",
+      "statement": "每个素数平均删约一类的筛后大间隙定理与典型的双端筛结构不同。",
+      "scope": "q∤N 时双端互异，q|N 时重合。",
+      "locator": "FKMPT abstract",
+      "sources": [
+        "paper:FKMPT-sieved"
+      ],
+      "targets": [
+        "rev:RFrough",
+        "X24"
+      ],
+      "steps": [
+        {
+          "from": "fact:X24-transfer.gaps",
+          "kind": "break",
+          "move": "按每个 q 实际删掉的类数核查。",
+          "guard": "固定和上不能删除第二类。"
+        }
+      ]
+    },
+    {
+      "id": "infinite",
+      "relation": "rejected",
+      "statement": "Hough 的最小模数限制不能直接排除任意给定长度的空窗。",
+      "scope": "覆盖全整数轴才触发该条件。",
+      "locator": "Hough Thm 1",
+      "sources": [
+        "paper:Hough-distinct"
+      ],
+      "targets": [
+        "M55",
+        "X24"
+      ],
+      "steps": [
+        {
+          "from": "fact:X24-transfer.gaps",
+          "kind": "test",
+          "move": "尝试从互异模覆盖反推有限窗限制。",
+          "guard": "有限区间与全体整数分别处理。"
+        }
+      ]
+    },
+    {
+      "id": "typical",
+      "relation": "boundary",
+      "statement": "几乎所有素数间隙中的粗数与几乎所有偶数的 Goldbach 素数分布都可保留例外。",
+      "scope": "候选 N 由极端条件挑出，不能直接使用典型结论。",
+      "locator": "GT-roughgaps、Akeno-level abstracts",
+      "sources": [
+        "paper:GT-roughgaps",
+        "paper:Akeno-level",
+        "paper:Fan-rough"
+      ],
+      "targets": [
+        "X24",
+        "M55",
+        "rev:RFrough"
+      ],
+      "steps": [
+        {
+          "from": "fact:X24-read.taxonomy",
+          "kind": "test",
+          "move": "在两份筛法摘要上核实际量词。",
+          "guard": "先比较候选数量与例外数。"
+        }
+      ]
+    }
+  ]
+}

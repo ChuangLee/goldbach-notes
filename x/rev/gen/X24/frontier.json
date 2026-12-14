@@ -1,0 +1,108 @@
+{
+  "base": "875da64cb87e67ad2c513032872e41c5bdba4f74",
+  "eligible": 204,
+  "first": [
+    {
+      "id": "work:arxiv:2005.03811",
+      "key": "arxiv:2005.03811",
+      "topics": 21,
+      "at": {
+        "codex-tasks/R2-report.md": "codex-tasks/R2-report.md#L126",
+        "codex-tasks/R2-review-drafts.md": "codex-tasks/R2-review-drafts.md#L12",
+        "codex-tasks/T5-mixed-level.md": "codex-tasks/T5-mixed-level.md#L9",
+        "notes/06-corradi-katai-transfer.md": "notes/06-corradi-katai-transfer.md#L279",
+        "notes/08-mixed-level.md": "notes/08-mixed-level.md#L323",
+        "notes/09-exception-structure.md": "notes/09-exception-structure.md#L185",
+        "notes/10-tool-by-duality.md": "notes/10-tool-by-duality.md#L109",
+        "notes/11-missing-definition.md": "notes/11-missing-definition.md#L203",
+        "notes/12-wild-proofs-atlas.md": "notes/12-wild-proofs-atlas.md#L253",
+        "notes/14-long-quotient.md": "notes/14-long-quotient.md#L34",
+        "notes/15-trajectory.md": "notes/15-trajectory.md#L146",
+        "notes/57-reverse-tree.md": "notes/57-reverse-tree.md#L27",
+        "proofs/T11-projections.md": "proofs/T11-projections.md#L33",
+        "proofs/T11-rough-localization.md": "proofs/T11-rough-localization.md#L3",
+        "proofs/T8-reflection.md": "proofs/T8-reflection.md#L31",
+        "X18": "x/il/X18.il#L3",
+        "talk-R18": "x/il/talk-R18.il#L50",
+        "short": "x/kg/research-short.md#L82",
+        "rev:HLmu": "x/rev/tree.jsonl#L158",
+        "rev:DCH": "x/rev/tree.jsonl#L230",
+        "rev:EHf": "x/rev/tree.jsonl#L231"
+      }
+    },
+    {
+      "id": "work:arxiv:2309.08522",
+      "key": "arxiv:2309.08522",
+      "topics": 13,
+      "at": {
+        "codex-tasks/R2-report.md": "codex-tasks/R2-report.md#L112",
+        "codex-tasks/T5-mixed-level.md": "codex-tasks/T5-mixed-level.md#L20",
+        "codex-tasks/V3-lower-sieve-level.md": "codex-tasks/V3-lower-sieve-level.md#L7",
+        "codex-tasks/V4-mlb-kappa-exchange.md": "codex-tasks/V4-mlb-kappa-exchange.md#L7",
+        "T5-mixed": "experiments/T5-mixed/RESULTS.md#L56",
+        "notes/05-chebyshev-pairs.md": "notes/05-chebyshev-pairs.md#L217",
+        "notes/08-mixed-level.md": "notes/08-mixed-level.md#L333",
+        "notes/14-long-quotient.md": "notes/14-long-quotient.md#L199",
+        "proofs/M5-offdiagonal.md": "proofs/M5-offdiagonal.md#L225",
+        "talk-R18": "x/il/talk-R18.il#L30",
+        "rev:EH7n": "x/rev/tree.jsonl#L151",
+        "rev:MLBn": "x/rev/tree.jsonl#L174",
+        "rev:EHf": "x/rev/tree.jsonl#L231"
+      }
+    },
+    {
+      "id": "work:arxiv:2003.01925",
+      "key": "arxiv:2003.01925",
+      "topics": 12,
+      "at": {
+        "codex-tasks/R3-report.md": "codex-tasks/R3-report.md#L100",
+        "codex-tasks/R8-report.md": "codex-tasks/R8-report.md#L27",
+        "codex-tasks/R9-report.md": "codex-tasks/R9-report.md#L60",
+        "notes/11-missing-definition.md": "notes/11-missing-definition.md#L73",
+        "notes/13-cofactor-sign-object.md": "notes/13-cofactor-sign-object.md#L46",
+        "notes/19-divergent.md": "notes/19-divergent.md#L330",
+        "proofs/T10-cofactor.md": "proofs/T10-cofactor.md#L30",
+        "proofs/T11-one-pair.md": "proofs/T11-one-pair.md#L51",
+        "proofs/T16-cover.md": "proofs/T16-cover.md#L41",
+        "proofs/T16-gap-templates.md": "proofs/T16-gap-templates.md#L23",
+        "proofs/T21-small-z.md": "proofs/T21-small-z.md#L34",
+        "proofs/T22-logconcave.md": "proofs/T22-logconcave.md#L63"
+      }
+    },
+    {
+      "id": "work:arxiv:2306.17769",
+      "key": "arxiv:2306.17769",
+      "topics": 11,
+      "at": {
+        "findings": "x/il/findings.il#L20",
+        "rev:MB41": "x/rev/tree.jsonl#L106",
+        "rev:BM44": "x/rev/tree.jsonl#L107",
+        "rev:HUA": "x/rev/tree.jsonl#L108",
+        "rev:HUAd": "x/rev/tree.jsonl#L109",
+        "rev:NA46": "x/rev/tree.jsonl#L110",
+        "rev:PAN": "x/rev/tree.jsonl#L111",
+        "rev:PANd": "x/rev/tree.jsonl#L112",
+        "rev:ZH": "x/rev/tree.jsonl#L113",
+        "rev:ZHa": "x/rev/tree.jsonl#L114",
+        "rev:ZHb": "x/rev/tree.jsonl#L115"
+      }
+    },
+    {
+      "id": "work:arxiv:1204.0992",
+      "key": "arxiv:1204.0992",
+      "topics": 10,
+      "at": {
+        "codex-tasks/R10-report.md": "codex-tasks/R10-report.md#L232",
+        "codex-tasks/R11-report.md": "codex-tasks/R11-report.md#L113",
+        "codex-tasks/R12-report.md": "codex-tasks/R12-report.md#L219",
+        "codex-tasks/T26-valuated-profile.md": "codex-tasks/T26-valuated-profile.md#L38",
+        "notes/33-vanishing-alternative.md": "notes/33-vanishing-alternative.md#L54",
+        "notes/34-order-mechanism.md": "notes/34-order-mechanism.md#L38",
+        "notes/35-valuated-profile.md": "notes/35-valuated-profile.md#L77",
+        "notes/41-lambda-module.md": "notes/41-lambda-module.md#L83",
+        "proofs/T26-smith.md": "proofs/T26-smith.md#L22",
+        "proofs/T29-tree.md": "proofs/T29-tree.md#L3"
+      }
+    }
+  ]
+}

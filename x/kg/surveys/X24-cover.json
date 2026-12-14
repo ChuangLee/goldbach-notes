@@ -1,0 +1,239 @@
+{
+  "id": "X24-cover",
+  "reading_log": {
+    "read": [
+      "paper:Cornuejols-cover",
+      "paper:ST-balance",
+      "paper:Chvatal-cover"
+    ],
+    "reused": [
+      "paper:BHT-hitting",
+      "paper:SW-strong12",
+      "paper:MD-cover53"
+    ],
+    "pending": [
+      "paper:Lovasz-gap"
+    ]
+  },
+  "date": "2026-12-14",
+  "question": "211 行上的因子重用，可以从局部配对推出全局最小代价吗？",
+  "targets": [
+    "X24",
+    "M55",
+    "M54",
+    "X16",
+    "rev:CVmix",
+    "tool:X24-cover"
+  ],
+  "aliases": [
+    "最小命中集",
+    "packing",
+    "hypergraph transversal",
+    "balanced hypergraph",
+    "强奇圈",
+    "König",
+    "Helly",
+    "命中数",
+    "换因子",
+    "余数覆盖"
+  ],
+  "queries": [
+    "set cover LP dual fractional packing Lovasz Stein transversals fractional cover hypergraphs reference",
+    "Sherali Adams hierarchy constraint satisfaction local distributions LP relaxation Boolean SAT bounded degree course notes",
+    "Lovász ratio of optimal integral fractional covers 1975 Eger abstract covering number Chvatal greedy algorithm set cover weighted original",
+    "numerically exact LP infeasible Farkas lemma certificate integer infeasibility combinatorial optimization simplex notes Cornell",
+    "arxiv balanced hypergraphs max matching vertex cover König theorem Berge strong odd cycle Muller 2009",
+    "balanced 0 1 matrices Berge packing covering polyhedra odd cycle theorem operations research Cornuejols",
+    "hypergraph transversal number matching number kőnig property clutter ideal packing property odd cycle hypergraph transversal fractional covering proof  arxiv",
+    "fractional transversal number duality fractional matching hypergraph textbook arxiv theorem",
+    "Goldbach exact residue covering z*(y) matching hitting proper prime divisor support"
+  ],
+  "scope": "文献覆盖打包对偶、平衡超图、素数余数覆盖和局部证书。对 3 个整数的 211 行重新分解并做整数验证。",
+  "next": "保持每个标签次数和每行度数，交换标签时找第一个改变最小支付数的强奇圈。",
+  "facts": [
+    {
+      "id": "model",
+      "relation": "same",
+      "statement": "一行对应一条边，真素因子对应顶点。旧库免费后，未支付行的最少新增标签数等于横截数。",
+      "scope": "每种素数只计一次，允许一枚素数支付多行。旧库中的素数也要真除旧合数。",
+      "locator": "x/rev/gen/X24/windows24.py current, certificate",
+      "sources": [
+        "tool:M55-reuse",
+        "paper:BHT-hitting",
+        "paper:Cornuejols-cover"
+      ],
+      "targets": [
+        "X24",
+        "M55",
+        "X16",
+        "tool:X24-cover"
+      ],
+      "steps": [
+        {
+          "from": "X24",
+          "kind": "branch",
+          "move": "把新旧因子的可用性转成交叉命中问题。",
+          "guard": "选择源库与新整数。"
+        },
+        {
+          "from": "M55",
+          "kind": "translate",
+          "move": "把逐行交集改成整批行的命中问题。",
+          "guard": "只取真因子，先删掉免费能付的行。"
+        },
+        {
+          "from": "il:ced2f8",
+          "kind": "translate",
+          "move": "让所选旧因子流向任何行。",
+          "guard": "旧库的范围必须先固定。"
+        },
+        {
+          "from": "X16",
+          "kind": "branch",
+          "move": "用实际集合代替投影容额。",
+          "guard": "这一步记录了逐行支撑。"
+        },
+        {
+          "from": "fact:X24-transfer.list",
+          "kind": "repair",
+          "move": "将译码后的坐标重新接回需要支付的行。",
+          "guard": "保留行与素数的二部关联。"
+        }
+      ],
+      "map": "顶点 q ↔ 一种素数。超边 Sᵢ ↔ 可支付第 i 行的标签集。选顶点命中每条边 ↔ 选一批因子覆盖全体。"
+    },
+    {
+      "id": "pack",
+      "relation": "component",
+      "statement": "整数打包给出命中数下界。平衡超图在单位权下可用 König 型等式。",
+      "scope": "最优证书匹配无需预设平衡性。",
+      "locator": "Scheidweiler–Triesch Thm 1.4，Cornuéjols Ch. 6",
+      "sources": [
+        "paper:ST-balance",
+        "paper:Cornuejols-cover",
+        "paper:Chvatal-cover"
+      ],
+      "targets": [
+        "X24",
+        "tool:X24-cover"
+      ],
+      "steps": [
+        {
+          "from": "fact:X24-cover.model",
+          "kind": "derive",
+          "move": "找两两不交的行作下界，选素数作上界。",
+          "guard": "贪心只产候选，两个整数相等才定价。"
+        },
+        {
+          "from": "paper:ST-balance",
+          "kind": "translate",
+          "move": "先查是否有强奇圈。",
+          "guard": "定理要求平衡。"
+        }
+      ]
+    },
+    {
+      "id": "price",
+      "relation": "local",
+      "statement": "[数值] A→B、B→C、C→A 的全价依次 128、118、123。旧 211 行免费时为 76、66、71。旧 3044 行免费时为 41、38、36。",
+      "scope": "3 种旧库乘 3 个新整数，九份上、下界逐一相等。",
+      "locator": "x/rev/gen/X24/windows.json moves[*].cover,banks，check.py verify_min",
+      "sources": [
+        "tool:X24-cover",
+        "paper:SW-strong12"
+      ],
+      "targets": [
+        "M55",
+        "X24",
+        "coord:N:M55reuse"
+      ],
+      "steps": [
+        {
+          "from": "fact:X24-cover.pack",
+          "kind": "test",
+          "move": "在三个实际整数上交付等大打包和命中集。",
+          "guard": "三种库分别核算。"
+        }
+      ]
+    },
+    {
+      "id": "triangle",
+      "relation": "rejected",
+      "statement": "[数值] 整图打包恰等于命中数不能反推平衡。C 的行 2、3、133 两两共享 71、97、131，三重交为空。",
+      "scope": "行编号从 0 开始。子图的匹配、分数覆盖、整数覆盖依次为 1、3/2、2。三图此类三元组数为 2、12、7。",
+      "locator": "x/rev/gen/X24/windows.json moves[1].triangles，research-growth.md §1",
+      "sources": [
+        "tool:X24-cover",
+        "paper:ST-balance",
+        "paper:Lovasz-gap"
+      ],
+      "targets": [
+        "M55",
+        "X24",
+        "rev:CVmix"
+      ],
+      "steps": [
+        {
+          "from": "fact:X24-cover.price",
+          "kind": "break",
+          "move": "缩到最小的两两相交、整体无交行集。",
+          "guard": "所有列均检查，保留三行上的全部支撑。"
+        },
+        {
+          "from": "fact:M56-glue.switch",
+          "kind": "branch",
+          "move": "从全局拼接失败改查三条边是否有共同标签。",
+          "guard": "等频重命名和同一素数可复用是两种不同约束。"
+        }
+      ]
+    },
+    {
+      "id": "distinct",
+      "relation": "local",
+      "statement": "[数值] B→C 放开到全部 3044 个来源时，余下的 38 条边使用 94 个不同标签，边之间完全不交。",
+      "scope": "同一条边可有多个标签。每个未付行仍至少支付一次。",
+      "locator": "windows.json moves[1].banks.all，check.py",
+      "sources": [
+        "tool:X24-cover",
+        "tool:M55-reuse"
+      ],
+      "targets": [
+        "M55",
+        "X24",
+        "coord:N:M55reuse"
+      ],
+      "steps": [
+        {
+          "from": "fact:X24-cover.price",
+          "kind": "test",
+          "move": "只看全库仍未付款的余图。",
+          "guard": "存在大小等于余图行数的打包。"
+        }
+      ]
+    },
+    {
+      "id": "free",
+      "relation": "boundary",
+      "statement": "自由选择模 q 剩余类、指定 N 后寻找现成真因子、指定 N 后每个 q 只能挑一端是三种不同优化。",
+      "scope": "既定 N 的两端禁类由同一个 N 决定。",
+      "locator": "MD-cover53 edition 5，X24 §3",
+      "sources": [
+        "paper:MD-cover53",
+        "tool:M55-window",
+        "tool:X24-orient"
+      ],
+      "targets": [
+        "M55",
+        "X24"
+      ],
+      "steps": [
+        {
+          "from": "fact:X24-cover.triangle",
+          "kind": "repair",
+          "move": "给每列补上左端和右端的身份。",
+          "guard": "同一模数两边都可支付时保留两个文字。"
+        }
+      ]
+    }
+  ]
+}

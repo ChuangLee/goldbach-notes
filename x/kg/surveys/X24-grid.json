@@ -1,0 +1,221 @@
+{
+  "id": "X24-grid",
+  "reading_log": {
+    "read": [
+      "paper:BDFP-Farey",
+      "paper:Monagan-MQ",
+      "paper:HV-larger"
+    ],
+    "reused": [],
+    "pending": [
+      "paper:FLINT-rr"
+    ]
+  },
+  "date": "2026-12-14",
+  "question": "同一个 N，别的有理网格能接收一枚无人复用的因子吗？",
+  "targets": [
+    "X24",
+    "M55",
+    "X22",
+    "rev:SCinverse",
+    "rev:SCrect",
+    "tool:X24-grid"
+  ],
+  "aliases": [
+    "Farey",
+    "有理重构",
+    "rational reconstruction",
+    "交叉乘积",
+    "粗数隔离",
+    "分数网格",
+    "换因子",
+    "同一整数",
+    "格点",
+    "行列式"
+  ],
+  "queries": [
+    "rational reconstruction unique fractions modulo M Farey map bound 2AB algorithms Wang Monagan PDF",
+    "error tolerant rational reconstruction lattice Böhm Decker Fieker Pfister arxiv rational number reconstruction",
+    "Gallagher larger sieve residue classes pairwise product differences primes larger sieve Tao proof pairs",
+    "product of differences rational numbers larger sieve heights rational points Walsh sieve dimension determinant rational fractions",
+    "Goldbach covering rational grid determinant shared prime divisor rough endpoint"
+  ],
+  "scope": "先检交叉乘积，再检退化线。检索了有理重构与大筛。分母至 31，目标网格内点只要求奇、真整除，容许目标端有小因子。",
+  "next": "已转到 X24-return 计算全部 70 行的第一分母。继续区分 k=0 和非零。",
+  "facts": [
+    {
+      "id": "det",
+      "relation": "component",
+      "statement": "u 靠近 aN/d，v 靠近 cN/e。令 t=du−aN，s=ev−cN。若 q 同除 u,v 则 kq=as−ct=aev−cdu。",
+      "scope": "整数交叉乘积恒等式无需逆元。由同一 N 消去主项。",
+      "locator": "BDFP §2，Monagan p.1，research-growth.md §2",
+      "sources": [
+        "paper:BDFP-Farey",
+        "paper:Monagan-MQ",
+        "paper:HV-larger"
+      ],
+      "targets": [
+        "X24",
+        "X22",
+        "M55",
+        "tool:X24-grid"
+      ],
+      "steps": [
+        {
+          "from": "fact:X24-cover.distinct",
+          "kind": "branch",
+          "move": "在同一 N 的别处追踪这批标签。",
+          "guard": "固定同一 N，不再移到下一个偶数。"
+        },
+        {
+          "from": "fact:X22-mirror.inv",
+          "kind": "branch",
+          "move": "从固定和的商切换到固定和的两条有理射线。",
+          "guard": "只借消元结构，模数改成公共素因子。"
+        },
+        {
+          "from": "paper:BDFP-Farey",
+          "kind": "translate",
+          "move": "把有理重构的模差替换成 as−ct。",
+          "guard": "同一模数，分母有上界。"
+        }
+      ]
+    },
+    {
+      "id": "size",
+      "relation": "local",
+      "statement": "[证过] 若 e≤D、|s|≤eR、q>D(|t|+aR)，则 k=0。u 无 ≤D 素因子且 gcd(c,e)=1 时 e 必整除 d。",
+      "scope": "一侧粗糙即可。故 d∈{1,3} 且目标 e∉{1,3} 时共享不可能。",
+      "locator": "research-growth.md §2，windows24.py grid",
+      "sources": [
+        "tool:X24-grid"
+      ],
+      "targets": [
+        "X24",
+        "M55",
+        "rev:SCinverse"
+      ],
+      "steps": [
+        {
+          "from": "fact:X24-grid.det",
+          "kind": "derive",
+          "move": "先限住非零的 q 倍数，再利用 e|cdu。",
+          "guard": "分数既约，源端 u 与 e 互素。"
+        }
+      ]
+    },
+    {
+      "id": "zero",
+      "relation": "rejected",
+      "statement": "[证过] 去掉粗糙性，N=1514、u=505、v=303、q=101、R=1、D=5 在 1/3 和 1/5 网格共享 q，且 k=0。",
+      "scope": "t=s=1，两个端点都是奇合数，q>10。",
+      "locator": "x/rev/gen/X24/check.py check_limits",
+      "sources": [
+        "tool:X24-grid"
+      ],
+      "targets": [
+        "X24",
+        "M55"
+      ],
+      "steps": [
+        {
+          "from": "fact:X24-grid.size",
+          "kind": "break",
+          "move": "让目标分母吃掉源端的因子 5。",
+          "guard": "只取消源端无小因子的约束。"
+        }
+      ]
+    },
+    {
+      "id": "private",
+      "relation": "local",
+      "statement": "[证过] 所有 0<a≤d≤D 的既约中心，半径 R，若两端均无 ≤D 的素因子，则 q>2D²R 只能出现在唯一端点及唯一中心。",
+      "scope": "先得 e=d，再由 av=cu 和粗糙性得 a=c，继而 v=u。",
+      "locator": "research-growth.md §2，check.py check_limits",
+      "sources": [
+        "tool:X24-grid"
+      ],
+      "targets": [
+        "X24",
+        "rev:RFrough",
+        "M55"
+      ],
+      "steps": [
+        {
+          "from": "fact:X24-grid.zero",
+          "kind": "repair",
+          "move": "对两端都加粗糙性，把两个整除关系同时用足。",
+          "guard": "包括同分母的不同分子，q 取严格大于。"
+        }
+      ]
+    },
+    {
+      "id": "scan",
+      "relation": "local",
+      "statement": "[数值] 115 个全库未支付行中，70 个在指定外网格无共用因子，大小界先判出 69 个。三个样本各判出 24/24、26/26、19/20。",
+      "scope": "D=31，R=2660。分子从 1 到 e−1 且分数既约，2≤e≤31 且 e≠3。",
+      "locator": "windows.json isolation，check.py check_return",
+      "sources": [
+        "tool:X24-grid",
+        "tool:X24-cover"
+      ],
+      "targets": [
+        "X24",
+        "M55"
+      ],
+      "steps": [
+        {
+          "from": "fact:X24-grid.size",
+          "kind": "test",
+          "move": "在余下的 41、38、36 行逐项核对。",
+          "guard": "大小判定必须挡住一行的全部真素因子。"
+        }
+      ]
+    },
+    {
+      "id": "miss",
+      "relation": "boundary",
+      "statement": "A 的行 158 仍无共用标签，但 284539≤350393。仅靠大小不能判定它。",
+      "scope": "在选定的三份样本中唯一。",
+      "locator": "windows.json moves[2].isolation，row=158",
+      "sources": [
+        "tool:X24-grid"
+      ],
+      "targets": [
+        "X24",
+        "M55"
+      ],
+      "steps": [
+        {
+          "from": "fact:X24-grid.scan",
+          "kind": "break",
+          "move": "把全枚举和充分条件的差集留下。",
+          "guard": "检查同一目标域。"
+        }
+      ]
+    },
+    {
+      "id": "div",
+      "relation": "local",
+      "statement": "[证过] 写 v=qh。枚举 |ct+kq|≤aeR 和 aeh=cd(u/q)+k，连同 h>1 为奇数、范围、既约检查，恰好列出所有接收点。",
+      "scope": "q 为奇真素因子。此式允许 k=0。",
+      "locator": "windows24.py grid，check.py check_return",
+      "sources": [
+        "tool:X24-grid",
+        "paper:FLINT-rr"
+      ],
+      "targets": [
+        "X24",
+        "M55"
+      ],
+      "steps": [
+        {
+          "from": "fact:X24-grid.miss",
+          "kind": "repair",
+          "move": "用整数 k 和除法余数替代纯大小筛。",
+          "guard": "用直接枚举所有奇倍数独立复核。"
+        }
+      ]
+    }
+  ]
+}

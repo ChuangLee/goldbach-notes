@@ -135,3 +135,20 @@ SQLite 中的 node、edge、ft、meta 可直接查询。规则本身也是节点
 X25 补充 `python3 x/kg/reuse.py rev:SCrect C4 'gain graph' 1103.2879`。一次打开图谱查多种名字，直接关联的判断按 ID 合并，保留原始位置、适用范围、换元、文献版本与阅读程度。`direct` 是显式关联，其中也有边界和反例。`aliases` 单独列同名调研表，避免节点 `C4` 遮住数学术语。仅部分分词命中时只留作查找线索。沿用 `prior` 和 `start` 可看更广的上下文。
 
 调研表可同时给 `reading_log`，参见 [X25-rectangle](surveys/X25-rectangle.json)。`read` 记本次新查的卡，`reused` 记直接复用，`pending` 记尚未拿到原文的线索。卡上的 `access` 继续记录正文、预印本、摘要或二手来源。用 `python3 x/kg/reuse.py --audit X25-rectangle` 查缺卡、未连到判断的文献、已引用却漏记的卡。核对的是已登记的阅读清单，无法观察未登记的浏览过程。旧表可以按其引用反查，标为 `explicit=false`。所有这些关系只帮助检索。
+
+## 图谱生长
+
+[X24](research-growth.md) 把“从这个结果怎样走到下一个实验”写进调研条目。`start` 的 `growth` 列出本题可出发的节点。例子如下。
+
+~~~sh
+python3 x/kg grow -k 5
+python3 x/kg start delay-grid -k 3
+python3 x/kg grow M55 --to fact:X24-return.skip
+python3 x/kg grow X16 --to fact:X24-sign.tail
+python3 x/kg grow fact:X24-grid.det --depth 4 -k 2
+python3 x/kg/test_growth.py
+~~~
+
+- 不给起点时，按至少两组记录共用且还没有阅读卡的来源列出候选。只收 arXiv、DOI 和可辨认的 PDF 地址。同一实验的多份记录合并。普通研究笔记按文件计，条数只用于安排回读次序。新卡的 `edition-of` 边使它在下次重建时退出清单。
+- 给出节点编号时，沿显式有向操作广度优先搜索。默认最多 16 步，`--to` 返回一条最短路线。缺少显式路线时 `paths` 为空。每次访问至多一次，忽略已被勘误取代的节点。未指定终点时先列末端，再按深度排序。
+- 在 `facts` 的条目上可添 `steps` 数组，每项包含 `from`、`kind`、`move`、`guard`。起点用已有图节点编号，终点就是本条。类型依次可用 `translate` 换元、`derive` 推导、`test` 检验、`break` 失效、`repair` 修正、`branch` 分支。写清动作和成立条件。同一目标每个起点只保留一项，过程差异放在中间条目。重建时检查引用，`prior --export` 同步导出 `grow:*` 边。路径只传递研究动作，每步的逻辑强度由本条关系与证据另定。

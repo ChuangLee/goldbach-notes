@@ -1,0 +1,148 @@
+{
+  "id": "X24-return",
+  "reading_log": {
+    "read": [],
+    "reused": [],
+    "pending": []
+  },
+  "date": "2026-12-14",
+  "question": "放开分母，第一次外部复用能否跳过 |k|=1？",
+  "targets": [
+    "X24",
+    "M55",
+    "rev:SCinverse",
+    "tool:X24-grid",
+    "tool:X24-first"
+  ],
+  "aliases": [
+    "第一分母",
+    "最小余因子",
+    "单位行列式",
+    "非零倍数",
+    "first return",
+    "modular inverse",
+    "Farey neighbor"
+  ],
+  "queries": [
+    "rational reconstruction unique fractions modulo M Farey map bound 2AB algorithms Wang Monagan PDF",
+    "error tolerant rational reconstruction lattice Böhm Decker Fieker Pfister arxiv rational number reconstruction",
+    "Gallagher larger sieve residue classes pairwise product differences primes larger sieve Tao proof pairs",
+    "product of differences rational numbers larger sieve heights rational points Walsh sieve dimension determinant rational fractions",
+    "x/kg prior rev:SCinverse，交叉积、余因子和有理数重构"
+  ],
+  "scope": "继续 X24-grid 的全部 70 行，第一次到达保留所有必要候选，不设分母上限。",
+  "next": "固定 q 与 t 后把余因子沿进展变动，找能推迟全部单位解的最短同余条件，检查在同一 N 上能共存几行。",
+  "facts": [
+    {
+      "id": "ray",
+      "relation": "local",
+      "statement": "[证过] 剩余行源分母 d=1 或 3。固定 q，k=0 的首个外分母等于 u/q 的最小素因子 p。取 e=p，c=3a/d，v=3u/p 即达。",
+      "scope": "源端 u 无 ≤31 素因子，0<a≤d，gcd(a,d)=1，|t|≤dR。只查 e≥2 且 e≠3 的既约内点。",
+      "locator": "research-growth.md §2，unlock.py first",
+      "sources": [
+        "tool:X24-first",
+        "tool:X24-grid"
+      ],
+      "targets": [
+        "X24",
+        "M55"
+      ],
+      "steps": [
+        {
+          "from": "fact:X24-grid.div",
+          "kind": "derive",
+          "move": "对 k=0 先除去公共 q，再看 e|d(u/q)。",
+          "guard": "源端 31 粗糙，目标可有小因子。"
+        }
+      ]
+    },
+    {
+      "id": "jump",
+      "relation": "local",
+      "statement": "[证过] 非零倍数若 |k|≥j，必有 e≥⌈(jq+|t|)/(|t|+aR)⌉。给定 e,k 只需求 cd(u/q)≡ae−k mod 2ae。",
+      "scope": "后者同时控制奇倍数和整除，另验窗、范围、既约。",
+      "locator": "unlock.py crosses，research-growth.md §2",
+      "sources": [
+        "tool:X24-first"
+      ],
+      "targets": [
+        "X24",
+        "rev:SCinverse"
+      ],
+      "steps": [
+        {
+          "from": "fact:X24-return.ray",
+          "kind": "derive",
+          "move": "用比例解作终点，解 e 与 k 决定的同余。",
+          "guard": "c≤e−1，保留正负两号。"
+        }
+      ]
+    },
+    {
+      "id": "first",
+      "relation": "local",
+      "statement": "[数值] 70 行的首次复用分母在 34 到 488769，其中 21 行不超过 127。每行首分母都严格小于比例解门槛和二倍数门槛。",
+      "scope": "包括同分母并列到达者在内，全部首达解满足 |k|=1。",
+      "locator": "unlock.json，check.py verify_first",
+      "sources": [
+        "tool:X24-first"
+      ],
+      "targets": [
+        "X24",
+        "M55"
+      ],
+      "steps": [
+        {
+          "from": "fact:X24-return.jump",
+          "kind": "test",
+          "move": "在所有此前隔离的行找全局第一分母。",
+          "guard": "另用模 ae 的唯一逆元和独立奇偶检验排除更早到达。"
+        }
+      ]
+    },
+    {
+      "id": "skip",
+      "relation": "rejected",
+      "statement": "[证过] N=175328，R=3，u=116887=179×653，另端 58441 为素数。首分母 37，c=36，v=170587，k=−2。",
+      "scope": "与样本同为 N≡2 mod 6，源端 31 粗糙。半径和整数改变。",
+      "locator": "check.py check_limits，check_return",
+      "sources": [
+        "tool:X24-first"
+      ],
+      "targets": [
+        "X24",
+        "M55"
+      ],
+      "steps": [
+        {
+          "from": "fact:X24-return.first",
+          "kind": "break",
+          "move": "缩小窗口并改变余因子，使两种单位解都后到。",
+          "guard": "逐个检查 e≤37 的所有奇倍数。"
+        }
+      ]
+    },
+    {
+      "id": "delay",
+      "relation": "lead",
+      "statement": "让 w=d(u/q) 同时阻塞多个 e 上的 ±1 逆元，比较换 q 之后仍能延迟的首分母。",
+      "scope": "先求单行免用小素因子的 w，再联立 N 的同余与尺寸。",
+      "locator": "research-growth.md §4",
+      "sources": [
+        "tool:X24-first"
+      ],
+      "targets": [
+        "X24",
+        "rev:SCinverse"
+      ],
+      "steps": [
+        {
+          "from": "fact:X24-return.skip",
+          "kind": "branch",
+          "move": "反向设计首个倍数为 2 或 3 的行。",
+          "guard": "最终所有行必须共用同一个 N。"
+        }
+      ]
+    }
+  ]
+}

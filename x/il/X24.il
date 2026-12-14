@@ -1,0 +1,8 @@
+# [B] X24
+~ X24 M55 : transversal=packing on all nine price tables yet the 2,3,133 restriction has prices 1 < 3/2 < 2 | via:ced2f8 | tool:X24-cover | src:x/rev/gen/X24/windows.json
+> X24 q shared across reduced grids => kq=aev-cdu and k=0 first exterior denominator == least prime factor of u/q | if:31-rough source d=1 or 3, odd composite, exterior denominators exclude 1 and 3 | why:e divides d(u/q), attain with v=3u/p | tool:X24-grid | src:x/kg/research-growth.md | via:928966
+~ X24 M55 : 70 rows with no old label and no reuse through 31 all first return with unit determinant, 34 <= E <= 488769 | tool:X24-first | src:x/rev/gen/X24/unlock.json x/rev/gen/X24/check.py | via:cb024f
+> X24 unit first return -/> general law for 31-rough sources | why:N=175328 x=3 j=2 R=3 first returns at e=37 c=36 q=179 k=-2 | tool:X24-first | src:x/rev/gen/X24/check.py | via:dda8e6
+> X24 rev:CVmix : fixed-side minimum == G + minimum total minority assignments outside free T | if:consecutive odd rows, endpoints above sqrt(N), every odd q up to sqrt(N) | why:minimize row owners then directions in either order | tool:X24-orient | src:x/kg/research-growth.md | via:928966
+> X24 zero pairs in m rows => product of nondivisor primes used on both sides > m/h(k-size(T)) | if:T contains exactly these primes, k odd primes up to sqrt(N) | why:split into allowed progressions and apply Jacobsthal to each after CRT | tool:X24-orient | src:x/kg/research-growth.md | via:bf6efe
++9 X24 delay unit determinants by changing cofactor residues on several rows of one N | need:smallest joint CRT obstruction with compatible height bound | tool:X24-first | src:x/kg/surveys/X24-return.json | via:b98aa7 667e99

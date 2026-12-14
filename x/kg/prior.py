@@ -6,6 +6,7 @@ import json
 from pathlib import Path
 import re
 import subprocess
+import growth
 from urllib.parse import urlsplit, unquote, parse_qsl, urlencode
 
 
@@ -117,6 +118,8 @@ def load_sheets(root,node,link):
             node(fid,'knowledge',f['statement'],dict(f,date=doc['date'],survey=key),src)
             link(key,'records',fid)
             link(fid,'documented-by',*f['sources'])
+            for step in growth.validate(fid,f.get('steps',[])):
+                link(step['from'],'grow:'+step['kind'],fid)
             if f.get('supersedes'):
                 old=f['supersedes']
                 if not old.startswith('fact:'):raise ValueError('expected fact '+fid)
@@ -255,7 +258,7 @@ def export(db):
             "select id,body,path from node where kind=? order by id",(kind,))]
     data['links']=db.execute("""select a,rel,b from edge where rel in
         ('compares','surveyed','records','documented-by','mentions-work','edition-of','supersedes',
-         'lands','reading-note','research-note')
+         'lands','reading-note','research-note') or rel like 'grow:%'
         order by a,rel,b""").fetchall()
     return data
 

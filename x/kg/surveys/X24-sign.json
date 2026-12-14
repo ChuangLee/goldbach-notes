@@ -1,0 +1,292 @@
+{
+  "id": "X24-sign",
+  "reading_log": {
+    "read": [
+      "paper:ZM-table",
+      "paper:Hagedorn-h",
+      "paper:LMMP-MaxSAT",
+      "paper:E687-y",
+      "paper:OAI-Jac"
+    ],
+    "reused": [
+      "paper:ZM-paired"
+    ],
+    "pending": [
+      "paper:Banthia-gain"
+    ]
+  },
+  "date": "2026-12-14",
+  "question": "若整段没有素数对，多少行必须借用同一素数的另一端？",
+  "targets": [
+    "X24",
+    "X16",
+    "M55",
+    "rev:CVmix",
+    "rev:CVflat",
+    "tool:X24-orient"
+  ],
+  "aliases": [
+    "Jacobsthal",
+    "MaxSAT",
+    "双端费用",
+    "多数端",
+    "定向",
+    "换边代价",
+    "配对间距",
+    "双端覆盖",
+    "paired progression",
+    "prime covering"
+  ],
+  "queries": [
+    "Hough covering systems minimum modulus theorem local lemma arithmetic progressions cover integers prime moduli Hough Nielsen",
+    "Jacobsthal function Hagedorn algorithm permutations primorial 49 memo number theory results primes gaps 2026 Ziller stacking",
+    "site:github.com/openai/math \"A quadratic bound\" Jacobsthal theorem",
+    "site:openai.com \"Jacobsthal\" proof openai math online 2026 sieve",
+    "\"Jacobsthal\" 2026 arxiv quadratic function solution minimum length prime covering prime gaps December 2026",
+    "MaxSAT minimal unsatisfiable subset min unsatisfied clauses survey SAT original maximum satisfiability NP weighted assignment MaxSAT",
+    "2005.03811 2309.08522 2003.01925 Goldbach exceptional set improvement 2026 distribution arithmetic progressions",
+    "Ziller Morack paired Jacobsthal computation h2 n prime up to 73"
+  ],
+  "scope": "比较最坏 k 个素数、给定的前几个素数、配对版、固定 N 的可定向子类。用整数计数区别四者。",
+  "next": "在长段上找互不相交的小矛盾子式。分开单个素数的正负冲突与多素数环。",
+  "facts": [
+    {
+      "id": "paired",
+      "relation": "boundary",
+      "statement": "配对 Jacobsthal 给出研究两端的语言。前 21 个素数的配对值已经有计算。",
+      "scope": "差和起点可变。这里固定 N，每个 q 可选其中一端。",
+      "locator": "ZM-paired Prop. 3.2，ZM-table §2",
+      "sources": [
+        "paper:ZM-paired",
+        "paper:ZM-table",
+        "paper:Hagedorn-h"
+      ],
+      "targets": [
+        "X24",
+        "M55"
+      ],
+      "steps": [
+        {
+          "from": "paper:ZM-paired",
+          "kind": "translate",
+          "move": "固定反射和，给各个素数附上方向。",
+          "guard": "只取两端均大于 √N 的连续奇数行。"
+        },
+        {
+          "from": "fact:X24-transfer.sieved",
+          "kind": "repair",
+          "move": "把每个 q 可选的两端改成只选一端，另计遗漏。",
+          "guard": "允许测量原问题和单端约束的差额。"
+        }
+      ]
+    },
+    {
+      "id": "sat",
+      "relation": "same",
+      "statement": "每个 q 选一个方向。给每行写出两端所有允许的小素因子文字。最少未付行数等于最少不满足子句数。",
+      "scope": "奇素数 q≤√N，两端 >√N。空子句永不满足。q|N 时非空的 q 子句可含相反文字。",
+      "locator": "LMMP §1，orient.py clause, solve",
+      "sources": [
+        "paper:LMMP-MaxSAT",
+        "tool:X24-orient"
+      ],
+      "targets": [
+        "X24",
+        "X16",
+        "M55"
+      ],
+      "steps": [
+        {
+          "from": "X24",
+          "kind": "branch",
+          "move": "从自由复用切换到固定 N 的方向约束。",
+          "guard": "改用全部连续内窗行。"
+        },
+        {
+          "from": "fact:X24-cover.free",
+          "kind": "translate",
+          "move": "每个 q 一个布尔量，行变成文字析取。",
+          "guard": "重新取全段，不能拿预筛后的 211 个稀疏行套连续间距。"
+        },
+        {
+          "from": "fact:X24-sign.paired",
+          "kind": "translate",
+          "move": "把同时禁两类改为二选一。",
+          "guard": "统计二选一的损失。"
+        },
+        {
+          "from": "X16",
+          "kind": "branch",
+          "move": "开放一枚因子在左右两端的分配。",
+          "guard": "核算每个 q 的多数方向。"
+        }
+      ],
+      "map": "σ_q=L/R ↔ 变量正负，q|x 或 q|N−x ↔ 行内正或负文字，反射行漏付 ↔ 子句为假。"
+    },
+    {
+      "id": "identity",
+      "relation": "local",
+      "statement": "[证过] 每个非素数对指定一个负责因子和端点。最少未满足数恰为 G+C，C 为所有指派中 Σ_{q∤N} min(Lq,Rq) 的最小值。",
+      "scope": "两端可同时使用的 T 免收。C 只累计 T 之外，q|N 永远免收。",
+      "locator": "research-growth.md §3，orient.py owner, solve",
+      "sources": [
+        "tool:X24-orient"
+      ],
+      "targets": [
+        "X24",
+        "rev:CVmix"
+      ],
+      "steps": [
+        {
+          "from": "fact:X24-sign.sat",
+          "kind": "derive",
+          "move": "先最小化逐行负责者，再反过来先最小化方向。",
+          "guard": "每个非空行恰选一个文字，空行另计 G。"
+        }
+      ]
+    },
+    {
+      "id": "crt",
+      "relation": "local",
+      "statement": "[证过] 固定方向后每个 q 删一类。自由选类的最小剩余数 J_Q(m) 是固定和最小剩余数的下界，且至少为 ⌊m/h(|Q|)⌋。",
+      "scope": "m 行连续，步长 2。Q 为奇素数集，h(0)=1。",
+      "locator": "research-growth.md §3，orient.py relaxed",
+      "sources": [
+        "paper:Hagedorn-h",
+        "paper:E687-y",
+        "tool:X24-orient"
+      ],
+      "targets": [
+        "X24",
+        "X16"
+      ],
+      "steps": [
+        {
+          "from": "fact:X24-sign.identity",
+          "kind": "derive",
+          "move": "把固定方向的禁类同时平移到 0。",
+          "guard": "CRT 只用来给下界。平移后不要求有原候选 N。"
+        }
+      ]
+    },
+    {
+      "id": "cost",
+      "relation": "implied",
+      "statement": "当 m≍N 时，G+C ≫ log²N·(log log log N)²。若全无素数对则 C 单独承担此下界。",
+      "scope": "N 足够大，m 行都在内窗。使用 OpenAI 9 月 25 日稿和素数定理。",
+      "locator": "OAI-Jac abstract，research-growth.md §3",
+      "sources": [
+        "paper:OAI-Jac",
+        "tool:X24-orient"
+      ],
+      "targets": [
+        "X24",
+        "rev:CVmix"
+      ],
+      "steps": [
+        {
+          "from": "fact:X24-sign.crt",
+          "kind": "derive",
+          "move": "用最坏互素间距上界，再代入素数计数。",
+          "guard": "连续奇数行，长度与 N 同阶。"
+        },
+        {
+          "from": "paper:OAI-Jac",
+          "kind": "translate",
+          "move": "把一个素数的多数端看成唯一禁类。",
+          "guard": "需要另计被牺牲的少数端和 G。"
+        }
+      ],
+      "map": "k=π(√N)−1，Q 为不超过 √N 的奇素数，h(k)≪k²/(log log(3k))²，m/h(k) 给出阶。"
+    },
+    {
+      "id": "tail",
+      "relation": "local",
+      "statement": "[证过] 任意 T⊆{q∈Q:q∤N} 免费双端。P=∏T，G+C_T ≥ ∏_{q∈T}(q−2)·⌊m/(P h(k−|T|))⌋。",
+      "scope": "若 G=0 且 T 含某指派中全部两端都用过的 q∤N，则 P>m/h(k−|T|)。",
+      "locator": "research-growth.md §3，orient.py solve",
+      "sources": [
+        "tool:X24-orient",
+        "paper:OAI-Jac"
+      ],
+      "targets": [
+        "X24",
+        "X16",
+        "rev:CVflat"
+      ],
+      "steps": [
+        {
+          "from": "fact:X24-sign.cost",
+          "kind": "derive",
+          "move": "允许最常换边的若干素数免费，再沿剩余类重用间距。",
+          "guard": "每条子进展步长与剩余素数互素。"
+        }
+      ]
+    },
+    {
+      "id": "finite",
+      "relation": "local",
+      "statement": "[数值] N=10,12,…,288。24570 个短区间中 12248 个 G=0，其中 2290 个 C>0。含免费单素数的指派与定向双算共 116109 次。",
+      "scope": "区间为 √N<x≤N/2 内连续 1 至 6 个奇数。重叠区间不作独立频率。",
+      "locator": "orient.json counts，orient.py run",
+      "sources": [
+        "tool:X24-orient"
+      ],
+      "targets": [
+        "X24",
+        "M55"
+      ],
+      "steps": [
+        {
+          "from": "fact:X24-sign.tail",
+          "kind": "test",
+          "move": "逐项比较两种最小化顺序与实际自由平移下界。",
+          "guard": "空集或单元素 T，半窗另核下界。"
+        }
+      ]
+    },
+    {
+      "id": "gap",
+      "relation": "rejected",
+      "statement": "N=86，x=25,27,29,31 的负责文字依次是 5左、3左、3右、5右。G=0、C=2，自由平移的最小剩余数为 0。",
+      "scope": "Q={3,5,7}，仅四行。不能从自由覆盖还原一个固定和的定向。",
+      "locator": "orient.json first.two_extra",
+      "sources": [
+        "tool:X24-orient"
+      ],
+      "targets": [
+        "X24",
+        "X16"
+      ],
+      "steps": [
+        {
+          "from": "fact:X24-sign.finite",
+          "kind": "break",
+          "move": "查固定和相对自由选类多付至少两行的首例。",
+          "guard": "四行以外仍可有素数对。"
+        }
+      ]
+    },
+    {
+      "id": "gain",
+      "relation": "lead",
+      "statement": "Banthia 摘要给出 h(k) 的更强对数节约线索。",
+      "scope": "只用作追踪，当前费用下界取 OAI-Jac。",
+      "locator": "Banthia-gain abstract",
+      "sources": [
+        "paper:Banthia-gain"
+      ],
+      "targets": [
+        "X24"
+      ],
+      "steps": [
+        {
+          "from": "fact:X24-sign.cost",
+          "kind": "branch",
+          "move": "追查可替换的间距输入。",
+          "guard": "核对发表版本与 h 的定义。"
+        }
+      ]
+    }
+  ]
+}

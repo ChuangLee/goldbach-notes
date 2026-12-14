@@ -55,3 +55,8 @@
 {"id":"M57-rank","verdict":"combo","from":"M53-prefix + Parseval + Sason Prop. 3","does":"按同一行的有序坐标读一个二值事件，把偏差定位到层号及从大端数的名次。","src":"experiments/M57/rank.py"}
 {"id":"M57-row","verdict":"combo","from":"M50 Borel + marked sieves + signed rank weights","does":"跨层只校准总和。用一个确定的有界行权，经过包围异常点的复轮廓将门槛误差压回可求和。","src":"experiments/M57/probe.py"}
 {"id":"X25-rectangle","verdict":"combo","from":"X22 reciprocal graph, cycle products, primitive determinants and prime sums","does":"从小偶数的两种分拆生成四个和式，或从非零子式恢复候选偶数，调用 X22 模逆复查。","src":"x/rev/gen/X25/rectangle.py"}
+{"id":"X24-grow","verdict":"combo","from":"X23-prior + LMC-path + LBD-workflow","does":"按有效引用位置发现跨记录而无卡的来源。沿有方向和条件的操作重放研究路径。","src":"x/kg/growth.py"}
+{"id":"X24-cover","verdict":"combo","from":"M55-reuse + BHT-hitting + ST-balance","does":"把真素因子作为顶点，输出最小命中集、等大不交行集与两两相交但整体无交的三行。","src":"x/rev/gen/X24/windows24.py"}
+{"id":"X24-grid","verdict":"combo","from":"M55-window + BDFP-Farey + HV-larger","does":"固定一枚 N，消去两张有理网格的中心，列出共同因子能抵达的全部内点。","src":"x/rev/gen/X24/windows24.py"}
+{"id":"X24-first","verdict":"combo","from":"X24-grid + SCinverse","does":"取余因子的最小素因子作为比例解分母，解线性同余提前截停，给出首次到达的分母、端点和倍数。","src":"x/rev/gen/X24/unlock.py"}
+{"id":"X24-orient","verdict":"combo","from":"X16 + LMMP-MaxSAT + OAI-Jac","does":"方向付费的两种最小化，放开素数前缀后逐个子进展计算自由平移下界。","src":"x/rev/gen/X24/orient.py"}

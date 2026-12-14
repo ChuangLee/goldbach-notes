@@ -1,0 +1,216 @@
+{
+  "id": "X24-read",
+  "reading_log": {
+    "read": [
+      "paper:LBD-workflow",
+      "paper:LMC-path",
+      "paper:Li-map",
+      "paper:HL-EH",
+      "paper:Lichtman-upper",
+      "paper:EP-GRH",
+      "paper:OSW-universal",
+      "paper:BG-exceptions"
+    ],
+    "reused": [],
+    "pending": []
+  },
+  "date": "2026-12-14",
+  "question": "哪些工作被多处用到却还没有阅读卡？把引用迁移到单个 N 前要核对什么？",
+  "targets": [
+    "X24",
+    "X23",
+    "tool:X24-grow",
+    "note:08-mixed-level",
+    "note:09-exception-structure"
+  ],
+  "aliases": [
+    "文献发现",
+    "路径排序",
+    "PRA",
+    "先例查缺",
+    "前例图谱",
+    "literature based discovery",
+    "混合水平",
+    "elliott halberstam",
+    "universal sampling sets"
+  ],
+  "queries": [
+    "literature based discovery Swanson ABC model bisociative semantic paths linking two literatures systematic review PMC",
+    "knowledge graph reasoning path ranking algorithm Path Ranking Algorithm relational paths Lao Cohen random walks PDF path feature selection",
+    "x/kg grow -k 5 → arXiv:2005.03811 2309.08522 2003.01925 2306.17769 1204.0992",
+    "MaxSAT minimal unsatisfiable subset min unsatisfied clauses survey SAT original maximum satisfiability NP weighted assignment MaxSAT",
+    "2005.03811 2309.08522 2003.01925 Goldbach exceptional set improvement 2026 distribution arithmetic progressions"
+  ],
+  "scope": "在 875da64 上用来源反查跨文件复用，按实验和引用记录分组。检索结果的题录、摘要和原文入口分层。",
+  "next": "依次消化下一批待查，优先把比例上界与单点下界分开。",
+  "facts": [
+    {
+      "id": "links",
+      "relation": "analogy",
+      "statement": "连接两组文献时先取共享来源，再确认能否沿同一操作跨过去。",
+      "scope": "显式边按关系序列读取。共引仅用于发现候选。",
+      "locator": "LBD 检索摘要，Lao 等 §2–3",
+      "sources": [
+        "paper:LBD-workflow",
+        "paper:LMC-path",
+        "paper:Li-map"
+      ],
+      "targets": [
+        "X23",
+        "X24",
+        "tool:X24-grow"
+      ],
+      "steps": [
+        {
+          "from": "X24",
+          "kind": "branch",
+          "move": "从多处被使用的论文中选回读对象。",
+          "guard": "先索引原始引用位置。"
+        },
+        {
+          "from": "X23",
+          "kind": "branch",
+          "move": "从已归一的 work 反向分组。",
+          "guard": "保留每组首个可回读地址。"
+        }
+      ]
+    },
+    {
+      "id": "top",
+      "relation": "local",
+      "statement": "[数值] 前五项的分组数为 21、13、12、11、10。读取后移出无卡候选。",
+      "scope": "875da64 的引用快照，组数是记录来源数，不等于独立证据数。",
+      "locator": "x/rev/gen/X24/frontier.json",
+      "sources": [
+        "tool:X24-grow"
+      ],
+      "targets": [
+        "X24"
+      ],
+      "steps": [
+        {
+          "from": "fact:X24-read.links",
+          "kind": "test",
+          "move": "让同一实验的多份记录只投一次票。",
+          "guard": "排除只有 1 处、已有阅读卡、未辨认为论文线索的来源。"
+        }
+      ]
+    },
+    {
+      "id": "mix",
+      "relation": "component",
+      "statement": "普通 EH 与 Möbius 扭曲变体的水平之和超过 1 是 Huang–Li 条件路线的入口。",
+      "scope": "本库换序保留 n<N−Dq 的活动上界。",
+      "locator": "Huang–Li v2 §3，notes/14-long-quotient.md",
+      "sources": [
+        "paper:HL-EH",
+        "note:14-long-quotient"
+      ],
+      "targets": [
+        "X24",
+        "note:08-mixed-level"
+      ],
+      "steps": [
+        {
+          "from": "fact:X24-read.top",
+          "kind": "translate",
+          "move": "按第一项回到普通列和混合列。",
+          "guard": "逐一对齐权、区间上端、求和次序。"
+        }
+      ]
+    },
+    {
+      "id": "wrong",
+      "relation": "rejected",
+      "statement": "不能将 66/107 的三重良分解权分布直接填进普通无权绝对值估计或扭曲列。文中 Goldbach 应用方向是上界。",
+      "scope": "缺失的是特定权外的分布和第二列。",
+      "locator": "Lichtman v1 abstract, Thm 1.2",
+      "sources": [
+        "paper:Lichtman-upper",
+        "paper:HL-EH"
+      ],
+      "targets": [
+        "note:05-chebyshev-pairs",
+        "note:08-mixed-level",
+        "X24"
+      ],
+      "steps": [
+        {
+          "from": "fact:X24-read.mix",
+          "kind": "break",
+          "move": "把第二项作为第一项的输入尝试。",
+          "guard": "先比权类，再比方向。"
+        }
+      ]
+    },
+    {
+      "id": "ap",
+      "relation": "boundary",
+      "statement": "逐个模数的 GRH 误差直接加总需要承担模数个数。",
+      "scope": "没有获得逐行反射端的同时控制。",
+      "locator": "EP abstract，proofs/T22-logconcave.md",
+      "sources": [
+        "paper:EP-GRH",
+        "proof:T22-logconcave"
+      ],
+      "targets": [
+        "note:11-missing-definition",
+        "X24"
+      ],
+      "steps": [
+        {
+          "from": "fact:X24-read.top",
+          "kind": "test",
+          "move": "核第三项的模数损耗。",
+          "guard": "总误差须小于目标主项。"
+        }
+      ]
+    },
+    {
+      "id": "levels",
+      "relation": "component",
+      "statement": "同一素数的幂次树上可检查逐层占数之差。普适采样集刻画依赖素数幂循环群。",
+      "scope": "多个互素模数组成的表需另作拼接。",
+      "locator": "OSW Thm 4，proofs/T29-tree.md",
+      "sources": [
+        "paper:OSW-universal",
+        "proof:T29-tree"
+      ],
+      "targets": [
+        "X24",
+        "proof:T29-tree"
+      ],
+      "steps": [
+        {
+          "from": "fact:X24-read.top",
+          "kind": "translate",
+          "move": "取第五项的层级占数。",
+          "guard": "固定一棵素数幂树。"
+        }
+      ]
+    },
+    {
+      "id": "taxonomy",
+      "relation": "boundary",
+      "statement": "较弱、充分、相似三类路线要分开。例外集估计只控制候选总数。",
+      "scope": "目标为孤立一个 N 的全窗证书。",
+      "locator": "Li abstract，Bhowmik–Grimmelt abstract",
+      "sources": [
+        "paper:Li-map",
+        "paper:BG-exceptions"
+      ],
+      "targets": [
+        "X24",
+        "note:09-exception-structure"
+      ],
+      "steps": [
+        {
+          "from": "fact:X24-read.top",
+          "kind": "test",
+          "move": "用第四项的分类核例外集命题。",
+          "guard": "量词必须覆盖要排除或构造的单点。"
+        }
+      ]
+    }
+  ]
+}

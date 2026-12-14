@@ -294,6 +294,12 @@ def populate(db, fingerprint):
     link('X23','detail','kg:research-prior')
     link('X23','uses','M53','bus:233','bus:238','tool:X23-prior','tool:X23-poisson')
     link('X23','related','rev:MXpower','rev:MXtrade')
+    growth = 'x/kg/research-growth.md'
+    node('X24','construction','X24 · 因子首次跨网格复用与换边代价',read(growth),growth)
+    link('X24','detail','kg:research-growth')
+    link('X24','uses','M55','X16','X22','X23','bus:243','tool:X24-grow',
+         'tool:X24-cover','tool:X24-grid','tool:X24-first','tool:X24-orient')
+    link('X24','related','rev:CVmix','rev:SCinverse','rev:RFrough','task:witness-change')
     mirror = 'x/kg/research-mirror.md'
     node('X22','construction','X22 · 非最小素因子与同一个 N 下的合数反射',read(mirror),mirror)
     link('X22','detail','kg:research-shell','kg:research-shell-pair','kg:research-mirror','kg:research-inverse')

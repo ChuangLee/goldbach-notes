@@ -4,6 +4,7 @@ import json
 import sqlite3
 import sys
 import prior
+import growth
 
 from atlas import connect, dataset, obj, records, retrieve, source_map, stats
 from logic import Context, EGraph
@@ -24,6 +25,11 @@ def arguments():
     sub.add_argument('query',nargs='?')
     sub.add_argument('-k','--limit',type=int,default=5)
     sub.add_argument('--export',action='store_true',help='导出来源、引用位置、知识、调研与关系')
+    sub = cmds.add_parser('grow',help='跨题待查来源，或从给定节点沿有条件的操作向前走')
+    sub.add_argument('seed',nargs='?')
+    sub.add_argument('--to',dest='goal')
+    sub.add_argument('--depth',type=int,default=16,choices=range(1,33))
+    sub.add_argument('-k','--limit',type=int,default=6)
     for command in ('find','bridges','next','start'):
         sub = cmds.add_parser(command)
         sub.add_argument('-k','--limit',type=int,default=3 if command=='next' else 8)
@@ -158,6 +164,8 @@ def run(a):
             return stats(db)
         if a.cmd=='sources':
             return source_map(db,a.key)
+        if a.cmd=='grow':
+            return growth.explore(db,a.seed,a.goal,a.depth,a.limit)
         if a.cmd=='prior':
             if a.export:
                 return prior.export(db)
@@ -181,6 +189,7 @@ def run(a):
             cites = sorted({v[0] for k in seeds for v in db.execute(
                 "select b from edge where a=? and rel='cites'",(k,))})
             return dict(task=task,prior=prior.brief(db,task,a.limit),attention=brief(db,task,a.limit),
+                        growth=growth.entries(db,seeds),
                         parallel=[t['id'] for t in board['next'] if t['id']!=task['id']],
                         inputs=paths,
                         citations=cites,transfers=interfaces[:a.limit],
