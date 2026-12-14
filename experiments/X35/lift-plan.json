@@ -1,0 +1,40 @@
+{
+  "condition": "Generate all distinct nonconstant monotone output pairs under the uniform product distribution through 5 physical bits. Include inessential bits. For each, keep all globally optimal first commitments and test both orientations, conjunction and disjunction. Charge each physical bit once. The first job must be finished. Keep both continuation costs, free and with the same menu discipline.",
+  "pilot": {
+    "a": [
+      [
+        0,
+        3
+      ],
+      [
+        2
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "b": [
+      [
+        0,
+        3,
+        4
+      ],
+      [
+        1
+      ]
+    ],
+    "scores": [
+      104,
+      108
+    ],
+    "swap": [
+      464,
+      468,
+      464
+    ],
+    "seen": "All unordered monotone pairs through four inputs were tried in one fixed orientation. A seeded search at five and a swap at seven are development examples."
+  },
+  "lift": "Adjoin two selector bits. At 00 return all zero and at 11 all one. Mixed selectors choose one of two lower-level vector functions, optionally permuted or dual. Seek disjoint sets of optimal first questions under unrestricted and under committed continuation. Use the same physical variables on both sides. Measure the cheapest number of interruptions, including composite questions. Retain both assignments at which pure and conditional uses diverge.",
+  "research": "Take all pairs of distinct active outputs in the frozen six-branch factor. Probe every nonempty subset of at most two supports per chosen output for which the exposed union has at most eight atoms. Other optional atoms start false. Deduplicate by address set within each pair and recompute the full residual, including incidental routes. Also test the selector construction on projected branch pairs. No projections are observations about which assumptions will hold."
+}
