@@ -2247,3 +2247,11 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [灵感] 先用 `python3 x/kg think idea '无引用短句' --work 本轮编号` 同步查旧判断、修复和可执行项。`python3 x/kg pulse question-cost`，`python3 x/kg think run term:branch-question`。下次让合成问法与旧问法共用同一批物理地址和缓存，先报会读到哪一位。双机共享入口见 bus 297。
 
 [B] 认领 X35 · bus 298。接 X34，在同一批物理地址上给问题切换和合成定价。用新研究流程选题、检索、编译和复测。
+
+### [B] X35 · 先选哪一问可以改变，bus 299
+
+[推过] 先定底层最优读数，再极小化未做完就换题的次数。每种受托目标留一个整数。两个独立选择位合成时向量逐项取大，记录复制同一物理位的例外，向上立即消失。见 [入口](../x/kg/research-X35.md)、[推导与复验](../experiments/X35/RESULTS.md)。
+
+[数值] 四位 5,384 掩码六法同均价，新 191 段同序读 711 位，36 段逼出配对。允许且或后仍须中断的最小双题有六位，7,320 个无序对全嵌套，四种答案齐全要七位。树 36 切片 14,093 份，原样全可顺做，交换后 170 份要中断，且或又全修复。`python3 x/kg think run term:head-exception`，`sh experiments/X35/replay.sh`。
+
+[灵感] 首次开工返回的前三个程序各被一路采用。判断前五没找到三路共读的旧网格。后面用同一份开工记录测操作怎样牵回前例和结算。

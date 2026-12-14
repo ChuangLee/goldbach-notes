@@ -11,6 +11,16 @@ import terms
 
 
 class Lexicon(unittest.TestCase):
+    def test_ordinals(self):
+        raw='>0 il: A\n0> claim\n1@bets.il:3x !dup\n>2 il: B\n2?8 more\n>3 fact:M.\ny nl exact\n'
+        packed=lexicon.ordinals(raw)
+        self.assertTrue(packed.startswith('>0 il: A\n> claim\n@bets.il:3x !dup'))
+        self.assertEqual(raw,lexicon.ordinals(packed,True))
+        with self.assertRaises(ValueError):
+            lexicon.ordinals(raw.replace('0> claim','2> claim'))
+        with self.assertRaises(ValueError):
+            lexicon.ordinals(raw.replace('0> claim','0>2 il: y'))
+
     def test_run_fields(self):
         codes=lexicon.addresses()
         roles=codes[0]
@@ -54,6 +64,15 @@ class Lexicon(unittest.TestCase):
         with closing(atlas.connect()) as db:
             raw=kernel.render(db)
         protected=lexicon.train(raw,tok,protect=True,edges=True)
+        short=lexicon.train(raw,tok,protect=True,edges=True,runs=True,pairs=True,implicit=True)
+        self.assertEqual(lexicon.expand(short),raw)
+        self.assertLess(cost(short),cost(protected))
+        info,table,visible=lexicon.sections(short)
+        self.assertNotEqual(visible,lexicon.sections(short,restore=False)[2])
+        for k in (0,len(table)//2,len(table)):
+            self.assertEqual(lexicon.expand(lexicon.prefix(short,k)),raw)
+        for old,new in zip(lexicon.segments(raw.split('\n'),True),lexicon.segments(visible.split('\n'),True)):
+            self.assertEqual(old[0].split('\t',1)[0],new[0].split('\t',1)[0])
         self.assertEqual(kernel.parse(raw),kernel.parse(protected))
         self.assertLess(cost(protected),cost(raw))
         self.assertEqual(lexicon.fit(raw,tok,cost(raw)),raw)

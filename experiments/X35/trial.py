@@ -69,6 +69,21 @@ def summary():
     return report
 
 
+def layout(data):
+    # Public information only. The queried bits live in the transcript.
+    grid=read('public')['requests']
+    j=next(i for i,w in enumerate(data['records']) if grid[i]['mode']=='real'
+           and not w['values'][0] and len(w['calls'][0])>2)
+    item=data['records'][j]
+    r=dict(grid[j],policy=read('policies')[item['index']])
+    seen=[]
+    for _,x,v in item['calls'][0]:
+        assert schedule.advance(r,dict(seen=seen))==dict(ask=x,paid=len(seen))
+        seen.append([x,v])
+    assert schedule.advance(r,dict(seen=seen))==dict(answers=item['values'],paid=len(seen))
+    return r
+
+
 if __name__=='__main__':
     data=run()
     data['summary']=summary()
@@ -78,3 +93,4 @@ if __name__=='__main__':
     for row in data['records'][:4]:
         print(row['index'],row['values'],list(map(len,row['calls'])),flush=True)
     emit('trial',data)
+    emit('layout',layout(data))

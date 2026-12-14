@@ -1,0 +1,472 @@
+{
+  "id": "X35-interrupt",
+  "date": "2026-12-15",
+  "question": "共同地址上的多个目标，什么时候必须中断当前目标才达到最少平均读数？能否只在摘要上计算其组合？",
+  "targets": [
+    "X35",
+    "tool:X35-schedule",
+    "tool:X35-obstruction",
+    "tool:X35-profile",
+    "tool:X35-advance"
+  ],
+  "aliases": [
+    "中断",
+    "任务切换",
+    "单调决策树",
+    "按地址计价",
+    "depth-first",
+    "non-depth-first",
+    "SBFE",
+    "multi-output evaluation",
+    "monotone address",
+    "decision tree composition",
+    "direct sum",
+    "D_ave",
+    "literal",
+    "pivotal"
+  ],
+  "queries": [
+    "site:arxiv.org depth first non depth first optimal algorithm AND OR tree independent stochastic Boolean evaluation",
+    "simultaneous stochastic evaluation multiple boolean functions shared variables sequential testing priced information AND OR Multi-output depth-first algorithms",
+    "site:arxiv.org stochastic boolean function evaluation cost optimal decision diagram depth-first interleaved multiple output 2026",
+    "site:arxiv.org \"simultaneous\" \"stochastic Boolean function evaluation\" multiple Boolean functions testing shared variables adaptive strategies multi output",
+    "site:arxiv.org \"monotone\" \"address function\" composition deterministic decision trees monotone selector function direct sum query complexity",
+    "site:arxiv.org \"monotone address\" function boolean functions monotone decision tree complexity Talagrand",
+    "site:arxiv.org \"addressing function\" \"middle layer\" monotone functions complexity monotone Boolean function slice",
+    "\"decision tree\" average case deterministic query complexity composition direct sum uniform distributions address function Boolean functions",
+    "\"interruption\" stochastic boolean function evaluation series parallel systems optimal depth first evaluation sequential testing interleaving value independent"
+  ],
+  "scope": "单位价精确读位。均匀独立输入上先极小化期望，再极小化最坏中断。与算术标签的重放分列。文献槽保存查过的前例与误中。",
+  "next": "保留同一批未见地址，用同样的先验比较首个借位、完成目标和中途切换。另查非均匀位上有共享变量的复合下界。",
+  "facts": [
+    {
+      "id": "entry",
+      "grade": "数值",
+      "relation": "boundary",
+      "statement": "合并前的三路各用了前三个操作中的一个。判断前五漏了三路共读的旧网格。",
+      "scope": "冻结开工帧。三个角色由一台机器分路填写，事后按地址比对。",
+      "locator": "entry.json entry.run / fresh 与 fused.proposals",
+      "sources": [
+        "X35",
+        "fact:X34-decode.grid",
+        "term:branch-question",
+        "term:branch-cost",
+        "term:paid"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-address.il",
+          "kind": "test",
+          "move": "一次对照证据与操作。",
+          "guard": "操作的引用和正文引用分开记。"
+        }
+      ]
+    },
+    {
+      "id": "license",
+      "grade": "推过",
+      "relation": "component",
+      "statement": "同一题的两侧平均值不同恰能授权当前位。把所有最优首位的子菜单先交后并，给每条路径计未完成的换题次数。",
+      "scope": "单调，乘积测度处处为正，两侧其余位同权。按题计中断，先按物理位极小化均值。",
+      "locator": "schedule.Jobs._accept，sites.cpp，X34-Diagram 另看 PDF 页 3 定义 2–3",
+      "sources": [
+        "il:28d4ad",
+        "il:991ba5",
+        "tool:X35-schedule",
+        "paper:X34-Diagram",
+        "paper:X32-DHL",
+        "paper:X32-Sym",
+        "paper:X32-Gap",
+        "paper:X32-KofN",
+        "paper:X34-QMono"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-decode.ideal",
+          "kind": "translate",
+          "move": "问法只决定可读的底层位，公开已读缓存。",
+          "guard": "同物理地址付一次，问法不直接给答案。"
+        }
+      ]
+    },
+    {
+      "id": "scope",
+      "grade": "推过",
+      "relation": "boundary",
+      "statement": "单根深搜的单位成本分离与均衡分布定理都无法直接裁定这里的中断次数。",
+      "scope": "前者可变叶概率，后者限制树形与分布。这里多输出共用地址，允许每次重新选择。",
+      "locator": "Depth 定理 6、Uniform 定理 6(1)，其余为线索",
+      "sources": [
+        "tool:X35-schedule",
+        "paper:X35-Uniform",
+        "paper:X35-Depth",
+        "paper:X35-Equilibrium",
+        "paper:X35-Testing",
+        "paper:X35-DNF",
+        "paper:X35-Sequence"
+      ],
+      "steps": []
+    },
+    {
+      "id": "orbit",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "5384 个严格掩码上，按原问做到结束已达最优。5320 个可只开放两种问法，其余 64 个至少三种。",
+      "scope": "每字一位独立均匀。只求三个尺度即时答案，允许借用已知物理位。",
+      "locator": "trial.json summary.menus 与 check_sites.py",
+      "sources": [
+        "il:c8545c",
+        "il:8b18b6",
+        "tool:X35-schedule"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-decode.scale",
+          "kind": "test",
+          "move": "在同一地址上给原问同样的停读与合并权。",
+          "guard": "每个候选问法能读的原始地址要随条件更新。"
+        }
+      ],
+      "measure": {
+        "metric": "物理位访问",
+        "target": {
+          "goal": "scales",
+          "mode": "fair"
+        },
+        "domain": {
+          "inputs": 10149888,
+          "masks": 5384
+        },
+        "file": "experiments/X35/trial.json",
+        "sha256": "5864ec566876c7cd2de8f12f60310090e61e436d755cef5dafac1c5a3f1b1cb3",
+        "at": [
+          "summary",
+          "orbits",
+          "free"
+        ],
+        "value": 45494768
+      }
+    },
+    {
+      "id": "grid",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "新 64 个中心，191 段读 711/2194 位。六种策略逐地址相同。36 段在一倍强迫配对。",
+      "scope": "公开上端总数二、四个边际一、筛过的候选位置。下端合数位逐位付费。",
+      "locator": "check.json totals.real，layout.json 与 trial.json records[6]",
+      "sources": [
+        "il:0e9b1e",
+        "tool:X35-advance",
+        "term:physical"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-decode.grid",
+          "kind": "test",
+          "move": "按物理重数重编，先发地址，后取标签。",
+          "guard": "保留每次读取，编译与核验另计。"
+        }
+      ],
+      "measure": {
+        "metric": "物理位访问",
+        "target": {
+          "goal": "scales",
+          "mode": "real"
+        },
+        "domain": {
+          "grid": "X35",
+          "strict": 191
+        },
+        "file": "experiments/X35/check.json",
+        "sha256": "0daa341d393437a7001ed249d17cbec652e700b6891cc2a51a897bb0e0b06003",
+        "at": [
+          "totals",
+          "real",
+          "free"
+        ],
+        "value": 711
+      }
+    },
+    {
+      "id": "other",
+      "grade": "数值",
+      "relation": "boundary",
+      "statement": "同余错位读 727/2447 位，六法仍同序。全赋值下原问与自由读法却有 2224 次异序。",
+      "scope": "错位 209 段。全赋值另按 81 种布局各一次。",
+      "locator": "check.json totals.rotation 与 policies，verify_sites.cpp",
+      "sources": [
+        "il:4093f3",
+        "term:layout"
+      ],
+      "steps": [
+        {
+          "from": "fact:X35-interrupt.grid",
+          "kind": "break",
+          "move": "改看所有相同布局的赋值。",
+          "guard": "按输入逐个比，均值相等允许顺序不同。"
+        }
+      ]
+    },
+    {
+      "id": "obstruction",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "首位改变的一道原题若两侧都能继续，便可从该题开工。无合法开局必有一侧子问题封死它。",
+      "scope": "最优首位，两个子问题都能无中断完成。允许原题全体。",
+      "locator": "six.py sweep，pairs.cpp verify",
+      "sources": [
+        "il:a2f8e6",
+        "tool:X35-obstruction"
+      ],
+      "steps": [
+        {
+          "from": "fact:X35-interrupt.license",
+          "kind": "derive",
+          "move": "反查必有的受阻子问题，只生成相容另一半。",
+          "guard": "每个别的首位也须重算，保留平局。"
+        }
+      ]
+    },
+    {
+      "id": "minimum",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "两题、允许且或。首次必须中断为六位，7320 对无序反例按置换、互换和对偶分十类。四种联合答案都出现时首次为七位。",
+      "scope": "公平独立位，非恒定单调题。七位只需存在例。",
+      "locator": "boundary.json counts / small / full，boundary.independent",
+      "sources": [
+        "il:8979a4",
+        "il:bd7ccb",
+        "term:break6",
+        "term:break7"
+      ],
+      "steps": [
+        {
+          "from": "fact:X35-interrupt.obstruction",
+          "kind": "derive",
+          "move": "低侧受阻归类，复核遍历所有有标号低侧。",
+          "guard": "恢复区分首位、输出方向和两侧顺序后去重。"
+        }
+      ],
+      "measure": {
+        "metric": "必须中断的无序对",
+        "target": {
+          "menu": "monotone"
+        },
+        "domain": {
+          "n": 6
+        },
+        "file": "experiments/X35/boundary.json",
+        "sha256": "538d2656d11437035932d3c35ee0329918fde78e1b70b9b1205265db7b2f6963",
+        "at": [
+          "counts",
+          "unordered"
+        ],
+        "value": 7320
+      }
+    },
+    {
+      "id": "price",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "选择器两端恒零恒一，中间取 A 或 B。最低平均价为 2+(cA+cB)/4。",
+      "scope": "非恒定单调题，独立等概率原位，可共享。两个新选择位。",
+      "locator": "RESULTS.md 的逐路径配对。均价定义参见 UniformMean，分块复合与直和另列。",
+      "sources": [
+        "il:d25700",
+        "term:swap",
+        "paper:X35-UniformMean",
+        "paper:X35-Compose",
+        "paper:X35-Sum"
+      ],
+      "steps": [],
+      "form": [
+        "mean",
+        [
+          "select",
+          "$a",
+          "$b"
+        ]
+      ]
+    },
+    {
+      "id": "max",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "每个受托目标的最坏中断次数逐项取大。只在一个分支把同一位复制给全部答案时需查另一边的单点例外，合成后例外消失。",
+      "scope": "固定原题与非恒定单调附加题。先最优均价，可开头直接中断。两位选择器。",
+      "locator": "schedule.profile / combine，RESULTS.md",
+      "sources": [
+        "il:6e5c16",
+        "il:23cdeb",
+        "tool:X35-profile",
+        "term:hierarchy"
+      ],
+      "steps": [
+        {
+          "from": "fact:X35-interrupt.price",
+          "kind": "derive",
+          "move": "均价取等强制两条混合路径各自最优，投影受托目标。",
+          "guard": "用位地址跟踪例外，保留所有最优选择。"
+        }
+      ],
+      "form": [
+        "held",
+        [
+          "select",
+          "$a",
+          "$b"
+        ],
+        "$j"
+      ]
+    },
+    {
+      "id": "literal",
+      "grade": "推过",
+      "relation": "boundary",
+      "statement": "仅记每题中断次数会误判。复制 1 号位允许从 a 启动，复制 0 号位仍只许 b。",
+      "scope": "同一五位负载，复制给全部输出。",
+      "locator": "hierarchy.json boundary.literals",
+      "sources": [
+        "il:165751",
+        "term:head-exception"
+      ],
+      "steps": [
+        {
+          "from": "fact:X35-interrupt.max",
+          "kind": "break",
+          "move": "去掉单点信息。",
+          "guard": "两份记录均价与受托次数相同，区别在所复制地址。"
+        }
+      ]
+    },
+    {
+      "id": "tree",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "树 36 的 14093 个支撑限制中，170 个有优先次序。交换两题后这些位置都须中断，加且或后全消失。",
+      "scope": "各支各选一至两个支撑取并，至多八位，其余固定为零。交换使用两个独立新选择位。",
+      "locator": "research.json，hierarchy.json transfer",
+      "sources": [
+        "il:b3095c",
+        "il:7dfc97",
+        "term:head-swap"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-decode.transfer",
+          "kind": "test",
+          "move": "把分支压到共同的前提地址，再比较问题库。",
+          "guard": "人工交换单列，未交换的保留为对照。"
+        }
+      ]
+    },
+    {
+      "id": "related",
+      "grade": "灵感",
+      "relation": "lead",
+      "statement": "分离、随机复合、最坏深度与其他同词命中保留在检索层。",
+      "scope": "核对计价对象和分布后再迁移。",
+      "locator": "原卡定位，另见子立方划分分离摘要",
+      "sources": [
+        "tool:X35-profile",
+        "paper:X34-QSeparate",
+        "paper:X35-Eccc",
+        "paper:X35-Product",
+        "paper:X35-Tight",
+        "paper:X35-Parity",
+        "paper:X35-Lectures",
+        "paper:X35-Algorithm",
+        "paper:X35-Separations",
+        "paper:X35-Notes",
+        "paper:X35-Port",
+        "paper:X35-Quantum",
+        "paper:X35-Theory",
+        "paper:X35-Video",
+        "paper:X35-Approx",
+        "paper:X35-Threshold",
+        "paper:X35-Miss0",
+        "paper:X35-Miss1",
+        "paper:X35-Miss2",
+        "paper:X35-Miss3",
+        "paper:X35-Miss4",
+        "paper:X35-Miss5"
+      ],
+      "steps": []
+    }
+  ],
+  "mirrors": {
+    "X32-Gap": [
+      "https://par.nsf.gov/servlets/purl/10435780#page=1",
+      "https://lacuna.tiptreesystems.com/work/adaptivity-gaps-for-the-stochastic-boolean-function/version/art_689c6c820a629ba1edd6889b58ff006f",
+      "https://arxiv.org/abs/2208.03810"
+    ],
+    "X32-DHL": [
+      "https://www.cs.umd.edu/projects/reucaar/approx.pdf#page=11"
+    ],
+    "X32-Sym": [
+      "https://www.sciencedirect.com/science/article/pii/S0166218X21004790",
+      "https://arxiv.org/pdf/2111.08793#page=1",
+      "https://arxiv.org/pdf/2111.08793#page=9",
+      "https://arxiv.org/pdf/2111.08793#page=11",
+      "https://arxiv.org/pdf/2111.08793#page=3",
+      "https://arxiv.org/abs/2111.08793",
+      "https://arxiv.org/pdf/2111.08793#page=12",
+      "https://arxiv.org/pdf/2111.08793#page=10"
+    ],
+    "X34-Diagram": [
+      "https://arxiv.org/abs/2606.24672",
+      "https://arxiv.org/pdf/2606.24672#page=3"
+    ],
+    "X32-KofN": [
+      "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.APPROX/RANDOM.2025.26",
+      "https://arxiv.org/abs/2507.05877"
+    ],
+    "X34-QSeparate": [
+      "https://drops.dagstuhl.de/storage/00lipics/lipics-vol040-approx-random2015/LIPIcs.APPROX-RANDOM.2015.915/LIPIcs.APPROX-RANDOM.2015.915.pdf#page=4"
+    ]
+  },
+  "reading_log": {
+    "read": [
+      "paper:X35-Algorithm",
+      "paper:X35-Approx",
+      "paper:X35-Compose",
+      "paper:X35-DNF",
+      "paper:X35-Depth",
+      "paper:X35-Eccc",
+      "paper:X35-Equilibrium",
+      "paper:X35-Lectures",
+      "paper:X35-Miss0",
+      "paper:X35-Miss1",
+      "paper:X35-Miss2",
+      "paper:X35-Miss3",
+      "paper:X35-Miss4",
+      "paper:X35-Miss5",
+      "paper:X35-Notes",
+      "paper:X35-Parity",
+      "paper:X35-Port",
+      "paper:X35-Product",
+      "paper:X35-Quantum",
+      "paper:X35-Separations",
+      "paper:X35-Sequence",
+      "paper:X35-Sum",
+      "paper:X35-Testing",
+      "paper:X35-Theory",
+      "paper:X35-Threshold",
+      "paper:X35-Tight",
+      "paper:X35-Uniform",
+      "paper:X35-UniformMean",
+      "paper:X35-Video"
+    ],
+    "reused": [
+      "paper:X32-DHL",
+      "paper:X32-Gap",
+      "paper:X32-KofN",
+      "paper:X32-Sym",
+      "paper:X34-Diagram",
+      "paper:X34-QMono",
+      "paper:X34-QSeparate"
+    ],
+    "pending": []
+  }
+}

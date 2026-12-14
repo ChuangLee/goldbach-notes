@@ -36,6 +36,11 @@
     "population":"support families, p=null or list of output names -> exact distribution of <=64 feasible vectors over fair independent active atoms",
     "order":"binary labels and positive integer weights -> expected-optimal monotone queries. p={cap?:max depth,direct?:only old queries,uniform?:equal labels,share?:minimum types in this oriented tree,summary?:omit trees}",
     "reply":"same as order. p={options?:order parameters,bits?:binary answers,book?:required after first answer} -> known outputs, remaining count and next question as an OR of ANDs",
+    "schedule":"named monotone support families over <=10 independent fair sites, p={extra?:support families on names,order?:priority,at?:positive sites,frontier?:bool} -> costs summed over inputs, necessary interruptions, minimal menus and optional replay",
+    "select":"two named monotone vectors on possibly overlapping payload sites, p=[fresh s,fresh t] -> 00 zero, 10 left, 01 right, 11 one",
+    "profile":"nonconstant named monotone families, p={extra?:support families on names} -> minimum mean reads and worst interruptions at that mean by inherited job, exceptional first probes keyed by shared site",
+    "combine":"two profile results with the same jobs, p={double?:0..1024} -> profile of select under two new fair sites, optionally followed by repeated self-selection with fresh selectors",
+    "advance":"{policy,sites} from a compiled X35 layout, p={mode?:free|raw|expanded|fixed|interrupt3|interrupt5,seen?:[[site,bit],...]} -> next requested site or answers",
     "branches":"rev:R0 -> per-child contributions to surviving minimal routes with a joint feasibility check",
     "layer":"named or ordered support families -> minimum monotone probes preserving all future distinctions in both directions. p=summary, null for program, {at:[...],t?} for class maximum and answers, {now:[...]} for adaptive current reads",
     "encode":"support families, p={t?,single?,start?|packet?,ops?} -> ZDD class count and width, or incremental encoded answers. single=true takes one predicate with factored cuts. Erasing consumes one unit",
@@ -68,6 +73,11 @@
     ["term:partial-menu","term:partial-two","term:isolated"],
     ["term:paid-menu","term:paid-fixed","term:paid-tree","term:paid"],
     ["term:paid-menu","term:paid-pop","term:paid-order"],
-    ["term:branches","term:branch-pop","term:branch-raw","term:branch-order","term:branch-free"]
+    ["term:branches","term:branch-pop","term:branch-raw","term:branch-order","term:branch-free"],
+    ["term:layout","term:first-site","term:next-site","term:physical"],
+    ["term:boundary","term:job6","term:break6","term:job7","term:break7"],
+    ["term:swap-a","term:swap-b","term:swap","term:pay-swap"],
+    ["term:swap-a","term:head-a","term:head-b","term:head-swap","term:hierarchy"],
+    ["term:head-a","term:head-copy","term:head-exception"]
   ]
 }

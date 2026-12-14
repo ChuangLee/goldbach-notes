@@ -102,13 +102,14 @@ def glyphs(text,tok,mode):
                 yield c
 
 
-def candidates(ids,cost):
+def candidates(ids,cost,pairs=False):
     """A repeated span must have a repeated prefix. Extend only surviving spans."""
+    width=2 if pairs else 3
     places=defaultdict(list)
     for i,row in enumerate(ids):
-        for j in range(len(row)-2):
-            places[tuple(row[j:j+3])].append((i,j))
-    for n in range(3,33):
+        for j in range(len(row)-width+1):
+            places[tuple(row[j:j+width])].append((i,j))
+    for n in range(width,33):
         later=defaultdict(list)
         for key,at in places.items():
             if len(at)<=1:
@@ -136,7 +137,31 @@ def segments(lines,protect):
         yield a,v,b
 
 
-def train(data,tok,mode='glyph',protect=False,edges=False,runs=False):
+def ordinals(body,decode=False):
+    """Keep every block origin. Within an IL block infer the next local slot."""
+    from kernel import KINDS
+    head=re.compile(r'^>([0-9]+) ('+'|'.join(map(re.escape,KINDS.values()))+r')')
+    out=[]
+    slot=None
+    for line in body.split('\n'):
+        m=head.match(line)
+        if m:
+            slot=int(m[1]) if m[2]=='il:' else None
+        elif slot is not None and line:
+            if decode:
+                line=str(slot)+line
+            else:
+                if not line.startswith(str(slot)):
+                    raise ValueError('unexpected IL slot')
+                line=line[len(str(slot)):]
+                if head.match(line):
+                    raise ValueError('IL grade collides with header')
+            slot+=1
+        out.append(line)
+    return '\n'.join(out)
+
+
+def train(data,tok,mode='glyph',protect=False,edges=False,runs=False,pairs=False,implicit=False):
     """Fit a non-overlapping dictionary on this input, charging its own wire size."""
     lines=(recode(data) if edges else data).split('\n')
     parts=list(segments(lines,protect))
@@ -145,7 +170,7 @@ def train(data,tok,mode='glyph',protect=False,edges=False,runs=False):
     price={'number':2,'glyph':1}[mode]
     codes=glyphs(data,tok,mode)
     marker=next(codes,None)
-    choices=sorted(candidates(rows,price),key=lambda x:(-x[0],-x[1],x[2]))
+    choices=sorted(candidates(rows,price,pairs),key=lambda x:(-x[0],-x[1],x[2]))
     replacements=defaultdict(dict)
     occupied=[bytearray(len(v)) for v in rows]
     cache={}
@@ -206,13 +231,16 @@ def train(data,tok,mode='glyph',protect=False,edges=False,runs=False):
         pattern=run_pattern()
         skip=[i for i,(a,v,b) in enumerate(parts) if not b and pattern.search(lines[i])]
         head.update(edge_runs=skip,edge_rule='Last TAB field matching (letter (3 digits)+)+ except body lines edge_runs (0-based). Each group repeats role from row 0, letter row adds thousands to each slot.')
+    if implicit:
+        body=ordinals(body)
+        head.update(implicit='IL row slots implicit from >N il: header, increment one per row. Keep grades and @occurrences.')
     packed='!'+terms.code(head)+'\n'+''.join(c+s+'\n' for c,s in table)+body
     if expand(packed)!=data:
         raise ValueError('dictionary failed roundtrip')
     return packed
 
 
-def sections(text):
+def sections(text,restore=True):
     first,sep,rest=text.partition('\n')
     if not first.startswith('!') or not sep:
         raise ValueError('missing dictionary header')
@@ -226,7 +254,10 @@ def sections(text):
     table={s[:w]:s[w:] for s in data[:-1]}
     if len(table)!=n or any(not s or len(s)>1024 for s in table.values()):
         raise ValueError('invalid dictionary')
-    return meta,table,data[-1]
+    body=data[-1]
+    if restore and 'implicit' in meta:
+        body=ordinals(body,True)
+    return meta,table,body
 
 
 def expand(text):
@@ -260,10 +291,10 @@ def expand(text):
 
 def prefix(text,k):
     """Undo all but the first k entries of a nonrecursive dictionary."""
-    info,table,body=sections(text)
+    info,table,body=sections(text,restore=False)
     if not 0<=k<=len(table):
         raise ValueError('invalid prefix')
-    if k==0 and 'edge_k' not in info:
+    if k==0 and 'edge_k' not in info and 'implicit' not in info:
         return expand(text)
     pairs=list(table.items())
     undo=dict(pairs[k:])
@@ -288,9 +319,15 @@ def fit(source,tok,tokens,budget=600000,protect=False):
     if fits(source):
         return source
     tried=[]
-    for fixed in ([True] if protect else [True,False]):
-        use_edges=1000<=len(source.split('\n'))<1000*len(addresses())
-        full=train(source,tok,'glyph',fixed,use_edges,runs=use_edges)
+    use_edges=1000<=len(source.split('\n'))<1000*len(addresses())
+    # Prefer short dictionaries and explicit local slots while there is room.
+    variants=[(True,False,False),(True,True,False)]
+    if use_edges:
+        variants.append((True,True,True))
+    if not protect:
+        variants.append((False,True,use_edges))
+    for fixed,pairs,implicit in variants:
+        full=train(source,tok,'glyph',fixed,use_edges,runs=use_edges,pairs=pairs,implicit=implicit)
         tried.append([len(tok.encode_ordinary(full)),len(full.encode())])
         if not fits(full):
             continue

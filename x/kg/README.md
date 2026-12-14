@@ -323,3 +323,7 @@ python3 x/kg think audit
 ~~~
 
 取换元参数用 `think match term:inverse`。测试当前可续算的状态用 `think run term:tree-state`、`think run term:branch-state`。一个预算内只保留对下一步有用的区别。证据的原始地址保留，可用 `think get 编号 --raw` 逐一取回。
+
+## X35 · 将提问和中断也作为研究对象
+
+[五个操作及输入例](research-X35.md) · [同址测试、最小反例和选择器合成](../../experiments/X35/RESULTS.md)。`python3 x/kg state interrupt` 取数值和条件。`python3 x/kg think run term:first-site` 给下一地址，`term:break6` 给出做完再切换的额外代价，`term:hierarchy` 直接在两份子问题摘要上计算 64 层。

@@ -200,6 +200,8 @@ def follow(policy,sites,mode,read):
     k=policy['root'][MODES.index(mode)]
     used=[]
     while type(k) is int and k>=0:
+        if k>=len(policy['nodes']) or not isinstance(policy['nodes'][k],list) or len(policy['nodes'][k])!=4:
+            raise ValueError('invalid batch plan node')
         j,i,lo,hi=policy['nodes'][k]
         if (type(i) is not int or not 0<=i<len(columns) or j not in (0,1,2,3,5,6)
                 or any(type(x) is not int or x>=k or x< -8 for x in (lo,hi))):
@@ -233,3 +235,175 @@ def select(a,b,selectors):
     for j in range(len(keys)):
         new.append([selectors]+[[selectors[t],*p] for t in (0,1) for p in fs[j+t*len(keys)]])
     return {k:[sorted(p) for p in g] for k,g in zip(keys,pivotal.families(new))}
+
+
+# The sufficient statistic for arbitrary depth. See experiments/X35/RESULTS.md.
+# An inherited job may be abandoned before the first actual read, for one stop.
+def _held(model,s,bank):
+    jobs=list(members(bank))
+    found={}
+    for left in range(len(model.xs)+2):
+        ok=model.accept(s,left)[1]
+        for j in jobs:
+            if ok[j]>>bank&1:
+                found.setdefault(model.names[j],left)
+        if len(found)==len(jobs):
+            return found
+    raise ValueError('menu cannot follow a free tree')
+
+
+def _fraction(x):
+    return [x.numerator,x.denominator]
+
+
+def profile(groups,p=None):
+    """Minimal worst interruptions for every inherited job at free mean price.
+
+    Keep only strict improvements obtained if a specific optimal first bit
+    could be used even by a job that cannot normally probe it. Such offers
+    matter only next to a leaf whose every raw output copies that same bit.
+    """
+    from fractions import Fraction
+    p={} if p is None else p
+    if not isinstance(p,dict) or set(p)-{'extra'} or not isinstance(p.get('extra',{}),dict):
+        raise ValueError('expected an optional bank of extra jobs')
+    extra=p.get('extra',{})
+    a=Jobs(groups,extra)
+    try:
+        s=a.universe
+        if a.info(s)[0]!=a.expanded:
+            raise ValueError('every job in a selector branch must be nonconstant')
+        price,options=a.price(s)
+        mean=Fraction(price,a.mass)
+        shape={k:sorted(sorted(v) for v in g) for k,g in zip(sorted(extra),
+               pivotal.families(extra[j] for j in sorted(extra)))}
+        out=dict(jobs=a.raw,extra=shape,mean=_fraction(mean))
+        if mean==1:
+            assert len(a.xs)==1
+            out['literal']=a.xs[0]
+        for key,bank in (('raw',a.direct),('expanded',a.expanded)):
+            held=_held(a,s,bank)
+            relief=[]
+            for i,can,lo,hi in options:
+                if can&bank==bank:
+                    continue
+                x,y=_held(a,lo,bank),_held(a,hi,bank)
+                changed={k:max(x[k],y[k]) for k,v in held.items() if max(x[k],y[k])<v}
+                if changed:
+                    relief.append([a.xs[i],changed])
+            out[key]=held
+            if relief:
+                out[key+'_relief']=relief
+        return out
+    finally:
+        a.close()
+
+
+def _validate_profile(x):
+    from fractions import Fraction
+    if not isinstance(x,dict) or set(x)-{
+            'jobs','extra','mean','literal','raw','expanded','raw_relief','expanded_relief'}:
+        raise ValueError('unexpected selector profile')
+    jobs=x.get('jobs')
+    extra=x.get('extra')
+    mean=x.get('mean')
+    if (not isinstance(jobs,list) or not jobs or not all(type(k) is str for k in jobs)
+            or sorted(set(jobs))!=jobs or not isinstance(extra,dict) or set(jobs)&set(extra)
+            or not all(type(k) is str for k in extra) or len(jobs)+len(extra)>8
+            or not isinstance(mean,list) or len(mean)!=2
+            or not all(type(n) is int and n>0 for n in mean)):
+        raise ValueError('invalid job bank or expected price')
+    for g in pivotal.families(extra.values()):
+        if not g or any(not w or not w<=set(jobs) for w in g):
+            raise ValueError('invalid extra question')
+    q=Fraction(*mean)
+    def address(v):
+        return type(v) in (int,str) and v!=''
+    if (q<1 or (q==1)!=('literal' in x)
+            or 'literal' in x and not address(x['literal'])):
+        raise ValueError('invalid literal price')
+    for key in ('raw','expanded'):
+        vals=x.get(key)
+        names=set(jobs) if key=='raw' else set(jobs)|set(extra)
+        if (not isinstance(vals,dict) or set(vals)!=names or
+                any(type(v) is not int or v<0 or (q==1 and v) for v in vals.values())
+                or max(vals.values())>min(vals.values())+1):
+            raise ValueError('invalid interruption costs')
+        edits=x.get(key+'_relief',[])
+        if not isinstance(edits,list):
+            raise ValueError('expected a list of first-probe improvements')
+        seen=set()
+        for row in edits:
+            if (not isinstance(row,list) or len(row)!=2 or not address(row[0]) or row[0] in seen
+                    or not isinstance(row[1],dict) or not row[1]
+                    or any(k not in vals or type(v) is not int or not 0<=v<vals[k]
+                           for k,v in row[1].items())):
+                raise ValueError('invalid exceptional first probe')
+            seen.add(row[0])
+    return q
+
+
+def combine(a,b,p=None):
+    """Compose summaries without expanding truth tables or assuming disjoint payloads.
+
+    Selectors are fresh independent addresses. A double denotes selecting
+    between two copies of the same summary with a fresh pair of selectors.
+    """
+    p={} if p is None else p
+    if (not isinstance(p,dict) or set(p)-{'double'} or type(p.get('double',0)) is not int
+            or not 0<=p.get('double',0)<=1024):
+        raise ValueError('expected 0..1024 additional self-compositions')
+    x,y=_validate_profile(a),_validate_profile(b)
+    if a['jobs']!=b['jobs'] or a['extra']!=b['extra']:
+        raise ValueError('incompatible job definitions')
+    q=2+(x+y)/4
+    q=4+(q-4)/(1<<p.get('double',0))
+    out=dict(jobs=a['jobs'],extra=a['extra'],mean=_fraction(q))
+    for key in ('raw','expanded'):
+        costs={k:max(a[key][k],b[key][k]) for k in a[key]}
+        for side,other in ((a,b),(b,a)):
+            if 'literal' in side:
+                for atom,better in other.get(key+'_relief',[]):
+                    if atom==side['literal']:
+                        costs.update(better)
+        ceiling=1+min(costs.values())
+        out[key]={k:min(v,ceiling) for k,v in costs.items()}
+    return out
+
+
+
+def advance(request,p=None):
+    """Continue a batch program from an ordered transcript of paid bits."""
+    p={} if p is None else p
+    if (not isinstance(request,dict) or not isinstance(request.get('policy'),dict)
+            or not isinstance(request.get('sites'),list) or not isinstance(p,dict)
+            or set(p)-{'mode','seen'} or not isinstance(p.get('seen',[]),list)):
+        raise ValueError('expected a batch policy, sites, mode and paid observations')
+    policy,sites=request['policy'],request['sites']
+    mode,seen=p.get('mode','free'),p.get('seen',[])
+    if (not all(isinstance(policy.get(k),list) for k in ('counts','root','nodes'))
+            or len(policy['root'])!=len(MODES)
+            or not all(isinstance(g,list) and all(type(x) is int for x in g) for g in sites)):
+        raise ValueError('invalid batch plan')
+    pos=0
+
+    class Next(Exception):
+        pass
+
+    def read(x):
+        nonlocal pos
+        if pos==len(seen):
+            raise Next(x)
+        row=seen[pos]
+        pos+=1
+        if (not isinstance(row,list) or len(row)!=2 or type(row[0]) is not int or x!=row[0]
+                or type(row[1]) is not int or row[1] not in (0,1)):
+            raise ValueError('expected paid site '+str(x)+' and a bit')
+        return bool(row[1])
+    try:
+        out=follow(policy,sites,mode,read)
+    except Next as exc:
+        return dict(ask=exc.args[0],paid=pos)
+    if pos<len(seen):
+        raise ValueError('unused observations after the answer')
+    return dict(answers=out['answers'],paid=pos)
