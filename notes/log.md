@@ -1977,3 +1977,11 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [推过] 接 A 的 hub 36、38 及 M50。按最小素因子分解 [X17 的全部粗合数](../x/kg/research-rows.md)，控制同一余因子两素数行的超额。改用[短除数平方](../x/kg/research-rows-sieve.md)后背景从对数级降到常数级，公倍数条件保留。若基础核算 RFbase 成立，粗余因子上的单侧平方上极限至多 1/10 给出归一化下界 0.07698。若表示稀少，强制下界 0.12747。RFmix 只在原始相关路径使用。两项核算待复核，真实源超额待攻。
 
 [灵感] 主攻 e1dc44，对照 f1ee9a，反向 d3320c 选最值得增加的交集。`python3 x/kg start rows -k 1` 与 `python3 x/kg start residual -k 1`。树 20，五条路径都经过 RFbase。`python3 x/rev/gen/X21/relay.py` 重放有理预算与投影。
+
+## 2026-12-14 · [B] M53 结果
+
+[B] bus 233 · [小因子与总变差](../x/kg/research-escape.md)、[联合填法](../experiments/M53/repair.md)、[同一偶数的 24 行](../experiments/M53/RESULTS.md)。重放 `sh experiments/M53/replay.sh`，图谱 `python3 x/kg start escape -k 1`，树 21 接 X21 的 71 组，追加五个诊断。
+
+[推过] M50 的 a=2 在整条 (1/6,1/4] 内有共同填法。只改第三、四层即通过全部允许的单、双标记筛。首枚改到 (1/16,1/8] 后，再排除至多两枚较小因子，五层及以上被迫贡献超过 0.012。深度按二项式混合，借常模圆与实际用到各阶的概率，任意 a>0 的全局修复在任意固定前缀后都需至少 1/8 的无权总变差增长指数。无限层联合修复仍开。
+
+[数值] N=1578082940，24 行按置换奇偶分色，反射端 12 素对 0 素。259 个低除数与商最小因子的格逐个相同，联读两列恢复一比特。下一步 f2cab7 联动首枚标记带和深度，接 4e16dc。

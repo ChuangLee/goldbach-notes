@@ -35,3 +35,6 @@
 {"id":"X21-observe","verdict":"combo","from":"Horn supports, maximum disjoint family and minimum transversal","does":"交还共同缺口、禁用后的备选、任务覆盖和未认领的前提。可从旧提交只取数据重放。","src":"x/kg/observe.py"}
 {"id":"X21-lens","verdict":"combo","from":"IL claims, action order and finite refinement","does":"按操作配对 IL，搜索换序反例和能分开同值行的最小附加读数，按停手记录找重开证据。","src":"x/kg/lens.py"}
 {"id":"X21-relay","verdict":"combo","from":"X17 lower sieve, R19c dispersion, Selberg squares, least-squares residual","does":"粗合数上界预算、阈值对偶、稀有列反模型、短除数投影与标记区间。","src":"x/rev/gen/X21/relay.py"}
+{"id":"M53-fill","verdict":"new","from":"M50-shadow + shared minimum fibres","does":"固定每层最小因子，逐点消掉单、双标记超额。分开输出联合密度和整数筛界夹逼。","src":"experiments/M53/repair.py"}
+{"id":"M53-prefix","verdict":"new","from":"M50-min + binomial truncation","does":"先标一枚，再以随机深度排除更小坐标。常模圆上的系数界和使用各深度的概率把代价转成无权总变差。","src":"experiments/M53/escape.py"}
+{"id":"M53-trade","verdict":"new","from":"M49 + M50-ring + alternating permutations","does":"固定四组素数，枚举偶数使一色反射端全素、另一色全合。单读低除数与商的最小因子逐格同值，联读恢复一比特。","src":"experiments/M53/find.py"}
