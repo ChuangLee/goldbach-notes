@@ -1,0 +1,169 @@
+{
+  "id": "M63-route",
+  "date": "2026-12-14",
+  "question": "一轮实验变成图谱节点后，怎么发现曾经被截断的推理操作，并判断两个数字是否在同一条件下？",
+  "targets": [
+    "M63",
+    "X26",
+    "X24",
+    "tool:M63-grow",
+    "tool:M63-measure"
+  ],
+  "aliases": [
+    "shortest path DAG",
+    "操作回溯",
+    "起点",
+    "文件摘要",
+    "条件可比",
+    "provenance",
+    "RO-Crate",
+    "measurement",
+    "资源变化",
+    "图谱工具"
+  ],
+  "queries": [
+    "Brandes A Faster Algorithm for Betweenness Centrality shortest paths predecessor counting pdf unweighted",
+    "W3C Prov workflow run crate provenance data reusable workflows 2024 arxiv",
+    "shortest paths directed unweighted graph all shortest paths predecessor DAG Brandes centrality provenance scientific reproducible file hash W3C PROV 2026",
+    "site:w3.org provenance PROV DM derivation entities activities revision agents",
+    "research computational experiment comparison reproducible artifacts provenance hashes FAIR RO crates workflow run crate 2025",
+    "prior grow path reconstruction, provenance graph backward shortest paths DAG"
+  ],
+  "scope": "针对明确声明的操作边、活跃判断和有数值的实验记录。",
+  "next": "比较多个轮次，按不同的目标或搜索条件寻找还缺哪一个互换实验。",
+  "reading_log": {
+    "read": [
+      "paper:NPR-dag",
+      "paper:ProvDM",
+      "paper:Leo-run",
+      "paper:FAIR-workflow"
+    ],
+    "reused": [],
+    "pending": []
+  },
+  "facts": [
+    {
+      "id": "paths",
+      "relation": "component",
+      "statement": "正反向最短路层数相加等于最短距离时，通过节点的最短路数是前后两段路径数相乘。",
+      "scope": "只用未退役的研究操作边，不将共引自动转成派生。",
+      "locator": "NPR-dag §§1–2，W3C PROV-DM §2.1.2",
+      "sources": [
+        "paper:NPR-dag",
+        "paper:ProvDM",
+        "tool:M63-grow"
+      ],
+      "targets": [
+        "M63",
+        "X24"
+      ],
+      "steps": [
+        {
+          "from": "fact:X24-read.links",
+          "kind": "derive",
+          "move": "保留所有并列最短路线的数量，展示一条。",
+          "guard": "最短路径共有不等于任意路径都必须经过。"
+        }
+      ]
+    },
+    {
+      "id": "old",
+      "relation": "local",
+      "statement": "[数值] 快照有 2449 对不同节点按方向可达。最长 27 步，227 对超过 16 步。",
+      "scope": "取工具提交 b8f0ea9 时的操作边。",
+      "locator": "history.json，history.py 独立分层扩展",
+      "sources": [
+        "tool:M63-history",
+        "tool:M63-grow"
+      ],
+      "targets": [
+        "M63"
+      ],
+      "steps": [
+        {
+          "from": "fact:M63-route.paths",
+          "kind": "test",
+          "move": "在冻结边集上检查所有可达对。",
+          "guard": "只数不同端点，不数路线重数。"
+        }
+      ]
+    },
+    {
+      "id": "reverse",
+      "relation": "local",
+      "statement": "[数值] 未指定深度的定目标搜索找回全部 227 对。仅给终点时可回溯起点。显式深度截断给出所需长度。",
+      "scope": "仅给起点默认仍展开 16 步，纯环不会凭空补起点。",
+      "locator": "x/kg/research-route.md，x/kg/test_measure.py",
+      "sources": [
+        "tool:M63-history",
+        "tool:M63-grow"
+      ],
+      "targets": [
+        "M63",
+        "X26"
+      ],
+      "steps": [
+        {
+          "from": "fact:M63-route.old",
+          "kind": "repair",
+          "move": "把是否指定终点作为截断策略的条件。",
+          "guard": "退役节点、环和不可达分别处理。"
+        }
+      ]
+    },
+    {
+      "id": "source",
+      "relation": "component",
+      "statement": "实验读数用 JSON 文件、字节摘要、键路径、原值登记。单独检查来源与实际结果。",
+      "scope": "检查器不执行记录中的任何代码。",
+      "locator": "PROV-DM §5.2，Leo 等摘要，FAIR-workflow 索引",
+      "sources": [
+        "paper:ProvDM",
+        "paper:Leo-run",
+        "paper:FAIR-workflow",
+        "tool:M63-measure"
+      ],
+      "targets": [
+        "M63",
+        "X26"
+      ],
+      "steps": [
+        {
+          "from": "fact:X26-memory.replay",
+          "kind": "branch",
+          "move": "在可重放工作帧之外保留数值读数的长期出处。",
+          "guard": "工作帧只用于调度。"
+        }
+      ]
+    },
+    {
+      "id": "compare",
+      "relation": "local",
+      "statement": "[数值] 目标、可选域、指标完全一致才返回右减左。旧菜单两组样本差 −79 位。对新前缀的比较会标出域变化。",
+      "scope": "依赖登记的条件字段，完整性仍由数学核查。",
+      "locator": "research-route.md，M63-cost 的 measure 字段",
+      "sources": [
+        "tool:M63-measure",
+        "tool:M63-verify"
+      ],
+      "targets": [
+        "M63",
+        "M59"
+      ],
+      "steps": [
+        {
+          "from": "fact:M63-route.source",
+          "kind": "test",
+          "move": "核对真实样本、变更文件和类型混淆。",
+          "guard": "严格区分布尔、整数和浮点数。"
+        },
+        {
+          "from": "fact:M63-cost.proper",
+          "kind": "branch",
+          "move": "固定目标并单独控制可选域。",
+          "guard": "只作样本比较，不转移原下界。"
+        }
+      ]
+    }
+  ]
+}

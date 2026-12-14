@@ -1,0 +1,209 @@
+{
+  "id": "M63-words",
+  "date": "2026-12-14",
+  "question": "最小步长内可以把多少不同素因子标记写到固定的真实素数行？",
+  "targets": [
+    "M63",
+    "X27",
+    "M60",
+    "tool:M63-words",
+    "il:fbe921",
+    "il:7b4e5c"
+  ],
+  "aliases": [
+    "nonleast marks",
+    "非最小素因子",
+    "大素数标记",
+    "字母表",
+    "marked support",
+    "CRT codes",
+    "条件熵",
+    "B-free subshift",
+    "覆盖和重叠",
+    "512"
+  ],
+  "queries": [
+    "site:arxiv.org Chinese remainder codes residue number system simultaneous divisibility support binary prime tuples least prime factor CRT prescribed values 2026",
+    "site:arxiv.org Erdős covering prime patterns primitive sets B-free integers hereditary subshift prescribed symbols positive entropy CRT Mirsky",
+    "site:arxiv.org prime pattern pre-sieving least prime factors consecutive integers prescribed least prime factor Chinese remainder theorem",
+    "prior X27-target.marks, M60-cube, GRS-CRT, prescribed divisibility"
+  ],
+  "scope": "实际素数行和最小因子保持。只比较指定的列，均匀选字。",
+  "next": "在固定每行标记数后比较非最小因子造成的同址重叠。",
+  "reading_log": {
+    "read": [
+      "paper:KLW-Bfree",
+      "paper:ELR-Bfree",
+      "paper:GK-spacing"
+    ],
+    "reused": [
+      "paper:GRS-CRT",
+      "paper:M60-gap",
+      "paper:UCL-AP"
+    ],
+    "pending": []
+  },
+  "facts": [
+    {
+      "id": "models",
+      "relation": "boundary",
+      "statement": "B-free 体系中的最大熵测度、CRT 集合间距和纠错译码是三个不同的问题。",
+      "scope": "本实验对有限字逐列编码，均匀选字，不取整数自然密度。",
+      "locator": "两篇 B-free 摘要、Granville–Kurlberg 和 GRS-CRT",
+      "sources": [
+        "paper:KLW-Bfree",
+        "paper:ELR-Bfree",
+        "paper:GK-spacing",
+        "paper:GRS-CRT"
+      ],
+      "targets": [
+        "M63",
+        "X27"
+      ],
+      "steps": [
+        {
+          "from": "fact:X27-target.marks",
+          "kind": "translate",
+          "move": "固定最小标记后，把非最小标记编码成列。",
+          "guard": "固定行号与读数范围。"
+        }
+      ]
+    },
+    {
+      "id": "alphabet",
+      "relation": "local",
+      "statement": "[证过] p 大于行号跨度，每列只能是空白或九个行号之一。N−11=3X 被保护，禁止命中 11。",
+      "scope": "十个奇素数行 3 到 31，保护 X 和 X+6。",
+      "locator": "WORDS.md，words.py table",
+      "sources": [
+        "tool:M63-words",
+        "tool:M63-verify"
+      ],
+      "targets": [
+        "M63",
+        "il:fbe921"
+      ],
+      "steps": [
+        {
+          "from": "fact:M63-cost.low",
+          "kind": "branch",
+          "move": "把 563 之后未收费的素数列当作独立选择。",
+          "guard": "升到 z=2162，控制素数另外取。"
+        },
+        {
+          "from": "fact:M63-words.models",
+          "kind": "derive",
+          "move": "先给每个 p 的符号数上界。",
+          "guard": "该 p 不大于保护上限。"
+        }
+      ]
+    },
+    {
+      "id": "full",
+      "relation": "local",
+      "statement": "[证过] 223 列的所有 10^223 个字都在 3142 位的最小步长内实现。固定旧 987 读数也有 74 列、10^74 个字。",
+      "scope": "同一字内三组共用表。不同字有不同 N，十行合数身份和最小素因子固定。",
+      "locator": "experiments/M63/words.json，verify.py verify_words",
+      "sources": [
+        "tool:M63-words",
+        "tool:M63-verify"
+      ],
+      "targets": [
+        "M63",
+        "il:fbe921"
+      ],
+      "steps": [
+        {
+          "from": "fact:M63-words.alphabet",
+          "kind": "test",
+          "move": "穷举每列的局部符号并用 CRT 拼接。",
+          "guard": "去掉整批列后仍能核验所有 11139 对。"
+        }
+      ]
+    },
+    {
+      "id": "masks",
+      "relation": "local",
+      "statement": "[数值] 在 74 列版本删去标记身份只保留有无，九个平移遍历 512 个不同偶数上的支持集合。",
+      "scope": "不是 M60 的素性字。这里只改非最小标记。",
+      "locator": "words.json masks，WORDS.md，M60-cube.words",
+      "sources": [
+        "tool:M63-words",
+        "tool:M63-verify",
+        "paper:M60-gap"
+      ],
+      "targets": [
+        "M63",
+        "M60",
+        "X27",
+        "il:d4910a"
+      ],
+      "steps": [
+        {
+          "from": "fact:M63-words.full",
+          "kind": "test",
+          "move": "物理重建全部 512 个偶数。",
+          "guard": "全选 00，比较同一个有界前缀。"
+        },
+        {
+          "from": "fact:M60-cube.words",
+          "kind": "branch",
+          "move": "把 512 个素性字的任务换成大素数有无标记。",
+          "guard": "不将两套实例拼成同一张表。"
+        }
+      ]
+    },
+    {
+      "id": "entropy",
+      "relation": "local",
+      "statement": "[推过] D、T 共同增长的最小步长仍允许对最小因子为 3 的真实素数行指定 exp(Ω(z)) 个标记字。",
+      "scope": "取真实素数 a≡2 mod 3，a≤T 且 a≠11。每列大于 T。",
+      "locator": "RESERVE.md，UCL Chapter 11",
+      "sources": [
+        "tool:M63-reserve",
+        "paper:UCL-AP"
+      ],
+      "targets": [
+        "M63",
+        "il:80e12d"
+      ],
+      "steps": [
+        {
+          "from": "fact:M63-reserve.sharp",
+          "kind": "derive",
+          "move": "剩余列各选一个真实素数行。",
+          "guard": "N−a 已经被 3 真除。"
+        },
+        {
+          "from": "fact:M63-words.full",
+          "kind": "derive",
+          "move": "保留同一列最多一个行号的译码。",
+          "guard": "保证储备列数与符号数同时增长。"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "relation": "boundary",
+      "statement": "MF 与 ST 仅给权，两者均缺共同 CRT 地址下指定所有高位标记的实现。",
+      "scope": "对本轮完整物理赋值记 blind。",
+      "locator": "WORDS.md，R20 audit §2",
+      "sources": [
+        "world:MF",
+        "tool:M63-words"
+      ],
+      "targets": [
+        "M63",
+        "il:7b4e5c"
+      ],
+      "steps": [
+        {
+          "from": "fact:M63-words.masks",
+          "kind": "branch",
+          "move": "把问题推进到固定列和行合计的重叠。",
+          "guard": "不能从各自的单列权构造联合整数。"
+        }
+      ]
+    }
+  ]
+}

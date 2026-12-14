@@ -1,0 +1,228 @@
+{
+  "id": "M63-reserve",
+  "date": "2026-12-14",
+  "question": "哪些素数可以在不恢复任何一对旧候选的条件下一起改派？",
+  "targets": [
+    "M63",
+    "M59",
+    "tool:M63-reserve",
+    "il:2b2073"
+  ],
+  "aliases": [
+    "同时改派",
+    "prime gaps",
+    "reserve primes",
+    "光滑数",
+    "S-unit equation",
+    "Størmer",
+    "overlap",
+    "对侧",
+    "商的素因子",
+    "整除表"
+  ],
+  "queries": [
+    "prime number theorem in arithmetic progressions fixed modulus Siegel Walfisz theorem lecture notes primes short interval prime number theorem in AP residue classes 2026",
+    "Erdos Rankin construction reserve primes unused primes prime gap Radziwill smooth Maynard sieve random covering uncovered exceptional set",
+    "S-unit equations smooth counting smooth numbers fixed set of primes volume lattice points smooth gaps s smooth neighbours Størmer consecutive integers finite",
+    "prime number theorem elementary prime distribution fixed intervals prime powers lcm asymptotics theta x course MIT",
+    "\"prime number theorem for arithmetic progressions\" \"fixed\" modulus asymptotic pdf primes p ≡ a mod q MIT",
+    "prime number theorem arithmetic progressions fixed q pi(x q a) asymptotic Kedlaya Tao Siegel Walfisz math notes pdf",
+    "prior FGKMT-hyper, S-unit, reserve primes, private vertices"
+  ],
+  "scope": "单列可以撤去和一整批可以一起撤去是两个不同的判断。",
+  "next": "减小 T 与 D log D 的比例，寻找能同时挪用的素数密度。",
+  "reading_log": {
+    "read": [
+      "paper:Klazar-Stormer",
+      "paper:UCL-AP",
+      "paper:Goodman-PNT",
+      "paper:Harper-BV",
+      "paper:Kedlaya-AP"
+    ],
+    "reused": [
+      "paper:FGKMT-hyper",
+      "paper:FKMPT-sieved",
+      "paper:BS-units",
+      "paper:Xylouris-least",
+      "paper:Yessenov-Dir"
+    ],
+    "pending": []
+  },
+  "facts": [
+    {
+      "id": "cover",
+      "relation": "component",
+      "statement": "筛去大部分位置后，用覆盖选择补稀疏剩余位置。",
+      "scope": "本问题要求替换已用的列后，两端不同时丢失。",
+      "locator": "FGKMT §4.3，FKMPT 摘要",
+      "sources": [
+        "paper:FGKMT-hyper",
+        "paper:FKMPT-sieved"
+      ],
+      "targets": [
+        "M63",
+        "M59"
+      ],
+      "steps": [
+        {
+          "from": "fact:M63-cost.prior",
+          "kind": "branch",
+          "move": "先指定一张参考表，再找空闲列。",
+          "guard": "先前的命中也要保留至少一端。"
+        }
+      ]
+    },
+    {
+      "id": "trial",
+      "relation": "local",
+      "statement": "[数值] 193 对中常数先挡 9 对。上半段 138 个空闲素数，前 83 个补齐 184 对。",
+      "scope": "仅以 987 前缀后实际未付的行为全集。",
+      "locator": "experiments/M63/reserve.json 与 verify.py verify_reserve",
+      "sources": [
+        "tool:M63-reserve",
+        "tool:M63-verify"
+      ],
+      "targets": [
+        "M63",
+        "il:c7a4a2"
+      ],
+      "steps": [
+        {
+          "from": "fact:M63-cost.strict",
+          "kind": "repair",
+          "move": "先还原旧常数，再只动从未收费的列。",
+          "guard": "逐行重查所有已覆盖位置。"
+        },
+        {
+          "from": "fact:M63-reserve.cover",
+          "kind": "test",
+          "move": "在有限表上重算空闲集合。",
+          "guard": "确认余数计划可同时实现。"
+        }
+      ]
+    },
+    {
+      "id": "release",
+      "relation": "local",
+      "statement": "[推过] 上半段 p 若命中非零 w，则 w=±p。对侧若也需上半段 q，就有 |p−q|=14e 且 3 不整除 e。因此同取模 3 余 1 的一批不会同时丢掉两端。",
+      "scope": "先排除光滑对侧，D≥47，T 足够大，固定小素数。",
+      "locator": "experiments/M63/RESERVE.md，reserve.py stress",
+      "sources": [
+        "tool:M63-reserve",
+        "paper:BS-units"
+      ],
+      "targets": [
+        "M63",
+        "il:2b2073"
+      ],
+      "steps": [
+        {
+          "from": "fact:M63-reserve.trial",
+          "kind": "derive",
+          "move": "把换列的风险改写为两大素数的有向差。",
+          "guard": "零偏移和边界单列。"
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "relation": "local",
+      "statement": "[推过] 若对侧为光滑数，则两数只来自光滑分母与带符号光滑偏移的组合，候选至多是固定次对数幂。",
+      "scope": "分母中每个大于 987 的素因子都必须整除 ±p，且分母小于 p。",
+      "locator": "RESERVE.md，Klazar Theorem 1，BS Thm 1.1",
+      "sources": [
+        "tool:M63-reserve",
+        "paper:Klazar-Stormer",
+        "paper:BS-units"
+      ],
+      "targets": [
+        "M63",
+        "il:2b2073"
+      ],
+      "steps": [
+        {
+          "from": "fact:M63-reserve.release",
+          "kind": "derive",
+          "move": "排除对侧无可替换大素因子的一小批。",
+          "guard": "Størmer 整数相邻版本不能直接用于分母。"
+        }
+      ]
+    },
+    {
+      "id": "pnt",
+      "relation": "component",
+      "statement": "模 3 的任一非零类在上半段的素数数目与 z/log z 同阶。",
+      "scope": "只用固定模数。平均模数的 BV 与增长模数的精确误差均非必要。",
+      "locator": "UCL Chapter 11，Goodman §6，Harper §7，Kedlaya 检索线索",
+      "sources": [
+        "paper:UCL-AP",
+        "paper:Goodman-PNT",
+        "paper:Harper-BV",
+        "paper:Kedlaya-AP"
+      ],
+      "targets": [
+        "M63"
+      ],
+      "steps": [
+        {
+          "from": "fact:M63-reserve.count",
+          "kind": "derive",
+          "move": "数出排除后仍能整批动用的列。",
+          "guard": "模数 3 与步长 Q 分开。"
+        }
+      ]
+    },
+    {
+      "id": "sharp",
+      "relation": "local",
+      "statement": "[推过] T≥CD log D，z=D(T+14) 足够大时，最小步长为 lcm(1,…,D)P_z p₁p₂/3，p₁、p₂ 为刚超过 z 的两个素数。",
+      "scope": "C 是很大的绝对常数。对选中代表可取 log N 与 z 同阶。",
+      "locator": "RESERVE.md，Linnik 幂次界，Dirichlet Thm 1.1",
+      "sources": [
+        "paper:Xylouris-least",
+        "paper:Yessenov-Dir",
+        "paper:BS-units",
+        "tool:M63-reserve"
+      ],
+      "targets": [
+        "M63",
+        "il:2b2073"
+      ],
+      "steps": [
+        {
+          "from": "fact:M63-reserve.pnt",
+          "kind": "derive",
+          "move": "用一部分可改派列补齐 O_S(D²) 个内部例外与边界。",
+          "guard": "留一半，排除会整除两臂的余数。"
+        },
+        {
+          "from": "fact:M59-units.growing",
+          "kind": "repair",
+          "move": "把新分配的大素数移到整除表上限以内。",
+          "guard": "先核对整批撤换的风险。"
+        }
+      ]
+    },
+    {
+      "id": "stress",
+      "relation": "boundary",
+      "statement": "[数值] 不看真实行的算术充分条件在 T=32、320、3200 时都留零列，在 32000 时留 67 列。",
+      "scope": "固定 D=47。与直接看真实位置得到的 138 不能混算。",
+      "locator": "experiments/M63/reserve.json stress",
+      "sources": [
+        "tool:M63-reserve"
+      ],
+      "targets": [
+        "M63"
+      ],
+      "steps": [
+        {
+          "from": "fact:M63-reserve.release",
+          "kind": "test",
+          "move": "固定起始相位，不枚举具体未覆盖行，实算光滑数排除条件。",
+          "guard": "零只表示此判据没有交出候选。"
+        }
+      ]
+    }
+  ]
+}

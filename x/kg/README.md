@@ -178,3 +178,9 @@ python3 x/kg grow --compare fact:M62-cross.nine fact:M62-cross.ten
 - 多项式输入 `n` 和 `terms`。每项为 `[系数,左位下标数组,右位下标数组]`。下标从 0 开始，最左位为 0 号。系数与表值可用整数或有理数字符串。`allow` 列允许同时取两端的位置，默认空。`weights` 可用 `1000*` 这样的指示串，或左字到 0 至 1 权重的表。`totals` 为各左字下未加权的读数总和。表中缺项作零。
 - 输出 `rays` 为互不相交、峰值归一的可行权重，`blocked` 为被迫取零的状态及原因。提供 `totals` 时，`maximum` 对所有可行非负权求最大值，指定权重实得值另列 `check.sum`。`check.witnesses` 给出翻位前后左字、右单项位串和两系数。`--expand` 要求 `weights`，输出布尔乘积和按无配对约束约简后的多项式。枚举 $2^n$ 个左字，适合短链。
 - `--margins` 输入 `m` 为两行两列容量，`row` 与 `col` 为每个位置读 $1-$ 左素位 $-$ 右素位的两份边际和。`pairs` 是允许按这些和与容量重填时的最小配对数，`table` 是达到表，`interval` 是左上格的全部整数取值范围。`separate` 表示两份报告分别能否零配对重填。若都能而合并后不能，`cut` 给出冲突行、列、容量及强迫位置。
+
+## M63 · 回溯与实验比较
+
+从 `python3 x/kg grow --to fact:M63-words.full` 反查起点，或用 `python3 x/kg grow il:3fb93a --to fact:M59-share.proper` 验证 17 步长链。指定目标时默认查完整可达关系。显式深度不足时给所需长度和 depth_limit。
+
+`python3 x/kg grow --check-values` 核对全部活跃 measure 记录。用 `python3 x/kg grow --compare fact:M63-cost.proper fact:M63-cost.strict` 查看两个数字背后变动的条件。字段、快照和测试见 [M63 回溯](research-route.md)。

@@ -88,3 +88,14 @@
 {"id":"M62-scan","verdict":"combo","from":"M61-score、M54-cube 与 M62-weigh","does":"保存真实五位全表，重放任意左权、逐处放开预算和三态延拓。","src":"experiments/M62/scan.py"}
 {"id":"M62-refine","verdict":"combo","from":"单组 Fréchet 界、前缀细化与分开验算","does":"用中心之后的左位分组，逐层报告配对下界、实际损失和另一半余数上的有符号合计。","src":"experiments/M62/refine.py"}
 {"id":"M62-cross","verdict":"combo","from":"M56-glue、整数容量流与 M62-weigh","does":"将两个私有位移出中心区。只用容量及两份报告检测交叉冲突，给出前缀和强迫位置。","src":"experiments/M62/cross.py"}
+{"id":"M63-scan","verdict":"combo","from":"X24 同余覆盖与 M59 余数表","does":"用有理中心物理地址反求可用的 X 余数。常数方案和逐素数分配共用成本口径。","src":"experiments/M63/window.py"}
+{"id":"M63-floor","verdict":"combo","from":"周期禁类与 Dirichlet 定理的逆否形式","does":"计算对齐表与最早复用共同强制的最小步长，把未使用的强制列用于控制两臂。","src":"experiments/M63/floor.py"}
+{"id":"M63-reserve","verdict":"combo","from":"M59 S 单位与两端差为 14e 的算术约束","does":"保持已有覆盖不变，找可以同时改派的上半段素数。","src":"experiments/M63/reserve.py"}
+{"id":"M63-words","verdict":"combo","from":"X27 非最小因子与 CRT","does":"为十个固定素数行写入独立大因子列，重建 512 个实际偶数。","src":"experiments/M63/words.py"}
+{"id":"M63-verify","verdict":"combo","from":"M59 独立检查和物理窗口","does":"直接从整数核查真因子、最小步长、禁类、列标记、512 个字及全部 2116 个阈值。","src":"experiments/M63/verify.py"}
+{"id":"M63-team","verdict":"combo","from":"X26 pulse.fuse","does":"分别重算候选、最小步长和对手标记表，合并三份独立声明。","src":"experiments/M63/team.py"}
+{"id":"M63-grow","verdict":"combo","from":"有向操作路径与最短路计数","does":"从结果反查起点，区分显式深度限制和不可达，标出全部最短路的共有节点。","src":"x/kg/growth.py"}
+{"id":"M63-measure","verdict":"combo","from":"工作流执行溯源及指标比较","does":"对照图谱声明与实际 JSON，分开报告目标、搜索范围和单位变化。","src":"x/kg/measure.py"}
+{"id":"M63-history","verdict":"combo","from":"已提交调研表的全部活动操作","does":"离线用另一个分层扩展对照全部可达节点对，测量历史截断造成的遗漏。","src":"experiments/M63/history.py"}
+{"id":"M63-boundary","verdict":"combo","from":"余数覆盖、Breakout 与投影次梯度","does":"同一份允许余数表上找覆盖，再用行权上界排除另一段覆盖。C++17 只用于生成证书。","src":"experiments/M63/boundary.py"}
+{"id":"M63-single","verdict":"combo","from":"单个整数的真因子与费马小定理","does":"固定 N，对小因子字典以外的补数逐个计算合数见证，遇到不能确定的一行即停。","src":"experiments/M63/single.py"}

@@ -1,0 +1,407 @@
+{
+  "id": "M63-cost",
+  "date": "2026-12-14",
+  "question": "改变 X 的前缀同余，能否在保护两臂和首次复用时达到整除表强制的最小步长？",
+  "targets": [
+    "M63",
+    "M59",
+    "task:window-price",
+    "il:ab706e",
+    "tool:M63-scan",
+    "tool:M63-floor"
+  ],
+  "aliases": [
+    "步长下界",
+    "配准",
+    "prefix modulus",
+    "筛表",
+    "prime gaps",
+    "Jacobsthal function",
+    "Chinese remainder",
+    "覆盖分配",
+    "倾斜筛",
+    "同余常数",
+    "3142"
+  ],
+  "queries": [
+    "site:openai.com mathematics tilted sieve large prime gaps December 2026 tilted sieve residue classes Jacobsthal",
+    "site:arxiv.org tilted sieve large gaps between primes OpenAI Sol Freiberg Erdős Rankin November December 2026",
+    "site:github.com/openai/math large prime gaps tilted sieve preprint Sol",
+    "covering primes Jacobsthal function optimal residue search computational methods Hagedorn Ziller arxiv 2026 covering prime gaps",
+    "large gaps between primes different fixed residue classes prime avoiding covering sieve Maynard Erdős covering prime pattern practical covering greedy",
+    "minimal arithmetic progression simultaneously all composite terms least modulus Dirichlet theorem prime gaps covering congruences consecutive composite numbers prime arithmetic progression",
+    "site:arxiv.org arithmetic progressions composite numbers all terms coprime Dirichlet covering residue classes sieve periodic systems Jacobsthal 2026",
+    "prior ab706e, paired Jacobsthal, Chinese remainder, minimum common step"
+  ],
+  "scope": "D=47、半径 32。把可见范围、要求相同的读数和实际可选同余分开。",
+  "next": "改动前缀范围同时核对哪些位长下界还能继续使用。",
+  "reading_log": {
+    "read": [
+      "paper:ZM-alg",
+      "paper:Maynard-long",
+      "paper:OAI-math-index",
+      "paper:OAI-gapdensity",
+      "paper:OAI-additive",
+      "paper:Graz-Dir"
+    ],
+    "reused": [
+      "paper:Freiberg-tilt",
+      "paper:ZM-table",
+      "paper:Yessenov-Dir"
+    ],
+    "pending": []
+  },
+  "facts": [
+    {
+      "id": "prior",
+      "relation": "boundary",
+      "statement": "顺序余数搜索、粗筛和区间覆盖可以复用。每个新素数的同一选择要同时付两端，受保护位置禁止被它整除。",
+      "scope": "指定有理中心。单个连续区间的界不自动给出局部最优解。",
+      "locator": "ZM-alg §§1–2.3，Maynard、Freiberg 摘要及 ZM-table §2",
+      "sources": [
+        "paper:ZM-alg",
+        "paper:Maynard-long",
+        "paper:Freiberg-tilt",
+        "paper:ZM-table"
+      ],
+      "targets": [
+        "M63",
+        "M59"
+      ],
+      "steps": [
+        {
+          "from": "fact:M59-share.group",
+          "kind": "translate",
+          "move": "把待付两端变成同一 X 的两个余数。",
+          "guard": "同时保留首达禁类。"
+        }
+      ]
+    },
+    {
+      "id": "miss",
+      "relation": "rejected",
+      "statement": "OpenAI 的大间隔密度结论研究的是间隔频率。加法大筛的形式化实现也不直接优化本题的有限余数表。",
+      "scope": "题目或工具相邻，量词不同。",
+      "locator": "OpenAI math 条目 026，AdditiveSieve.lean 的 additive_large_sieve",
+      "sources": [
+        "paper:OAI-math-index",
+        "paper:OAI-gapdensity",
+        "paper:OAI-additive"
+      ],
+      "targets": [
+        "M63"
+      ],
+      "steps": [
+        {
+          "from": "fact:M63-cost.prior",
+          "kind": "break",
+          "move": "核对密度目标。",
+          "guard": "位置预定且同一个偶数。"
+        }
+      ]
+    },
+    {
+      "id": "old",
+      "relation": "local",
+      "statement": "[数值] 采用旧第二段常数 14，在两端都接受真因子的规则下，贪心需要 89 个新素数，模数 4275 位。",
+      "scope": "直接用 M59 的 185 个候选和四个控制素数。",
+      "locator": "experiments/M63/scan.json 14",
+      "sources": [
+        "tool:M63-scan",
+        "tool:M59-share"
+      ],
+      "targets": [
+        "M63",
+        "M59"
+      ],
+      "steps": [
+        {
+          "from": "fact:M59-share.proper",
+          "kind": "test",
+          "move": "在精确下界使用的边界规则下重跑贪心。",
+          "guard": "边界 25 已有真因子。"
+        }
+      ],
+      "measure": {
+        "metric": "bits_of_common_X_step",
+        "target": {
+          "D": 47,
+          "T": 32,
+          "phase": "M59-X0-H",
+          "masks": "00/10/01",
+          "prefix": 2162,
+          "old_table_through": 987,
+          "first": "37/47 R=5",
+          "pairs": 11139
+        },
+        "domain": {
+          "choice": "constant 14",
+          "basis": "H*Pz",
+          "menu": "M59 first 185",
+          "controls": "M59 last four"
+        },
+        "file": "experiments/M63/scan.json",
+        "at": [
+          "14",
+          "bits"
+        ],
+        "value": 4275,
+        "sha256": "23689ccafc6bcd743d079fb07a0612d6ffd9af66e2ac3bc3b33d3631d88c8558"
+      }
+    },
+    {
+      "id": "proper",
+      "relation": "local",
+      "statement": "[证过] 同一前缀和候选表，82 个素数达到个数下界，对应构造 4196 位。",
+      "scope": "位长下界 4187 与达到个数下界的样本分开。",
+      "locator": "experiments/M59/proper.json bits",
+      "sources": [
+        "tool:M59-share",
+        "tool:M63-measure"
+      ],
+      "targets": [
+        "M59",
+        "M63",
+        "il:011530"
+      ],
+      "steps": [
+        {
+          "from": "fact:M63-cost.old",
+          "kind": "repair",
+          "move": "对齐两个搜索域后比较同一个目标。",
+          "guard": "只比较两份样本。"
+        }
+      ],
+      "measure": {
+        "metric": "bits_of_common_X_step",
+        "target": {
+          "D": 47,
+          "T": 32,
+          "phase": "M59-X0-H",
+          "masks": "00/10/01",
+          "prefix": 2162,
+          "old_table_through": 987,
+          "first": "37/47 R=5",
+          "pairs": 11139
+        },
+        "domain": {
+          "choice": "constant 14",
+          "basis": "H*Pz",
+          "menu": "M59 first 185",
+          "controls": "M59 last four"
+        },
+        "file": "experiments/M59/proper.json",
+        "at": [
+          "bits"
+        ],
+        "value": 4196,
+        "sha256": "4a39977ad7e97d46b001668f5ef04ed63b4c65a796f0b89d45599df9f4364d0a"
+      }
+    },
+    {
+      "id": "shift",
+      "relation": "local",
+      "statement": "[数值] 九个常数中 −1 对应 3397 位，第二位为 2 对应 3448 位。",
+      "scope": "z 随常数改变。非固定表下的样本。",
+      "locator": "experiments/M63/scan.json -1",
+      "sources": [
+        "tool:M63-scan"
+      ],
+      "targets": [
+        "M63",
+        "il:ab706e",
+        "il:2bbb84",
+        "il:3bfb9e"
+      ],
+      "steps": [
+        {
+          "from": "fact:M63-cost.proper",
+          "kind": "branch",
+          "move": "将 X=1 换成 X=−4。",
+          "guard": "重算 z 和外部素数总价。"
+        }
+      ],
+      "measure": {
+        "metric": "bits_of_common_X_step",
+        "target": {
+          "D": 47,
+          "T": 32,
+          "phase": "M59-X0-H",
+          "masks": "00/10/01",
+          "prefix": 1551,
+          "old_table_through": 987,
+          "first": "37/47 R=5",
+          "pairs": 11139
+        },
+        "domain": {
+          "choice": "constant -1",
+          "basis": "H*Pz",
+          "menu": "M59 first 185",
+          "controls": "M59 last four"
+        },
+        "file": "experiments/M63/scan.json",
+        "at": [
+          "-1",
+          "bits"
+        ],
+        "value": 3397,
+        "sha256": "23689ccafc6bcd743d079fb07a0612d6ffd9af66e2ac3bc3b33d3631d88c8558"
+      }
+    },
+    {
+      "id": "assign",
+      "relation": "local",
+      "statement": "[数值] 先保留到 987，逐素数分配到 1601 即无空缺。先保留到 47 和两个标签，分配到 563 即可。",
+      "scope": "共同前缀内允许改变余数，二者固定部分不同。",
+      "locator": "experiments/M63/window.py 与 scan.json high、low",
+      "sources": [
+        "tool:M63-scan",
+        "tool:M63-verify"
+      ],
+      "targets": [
+        "M63",
+        "il:88aafd",
+        "il:85bae5"
+      ],
+      "steps": [
+        {
+          "from": "fact:M63-cost.shift",
+          "kind": "repair",
+          "move": "放开同一常数，每个素数独立选择余数。",
+          "guard": "加数对按实际地址去重，首达测量半径仍为 5。"
+        }
+      ]
+    },
+    {
+      "id": "forced",
+      "relation": "local",
+      "statement": "[证过] 地址表迫使每个 eP_z 整除 3Q，首达迫使 118 个禁类素数全部参与。恒合数 00 臂迫使两个不同的 z 以外的素数参与。",
+      "scope": "固定相位。三条完整进展。00 两臂始终合数，10 和 01 各留一条互素进展。",
+      "locator": "experiments/M63/RESULTS.md，Dirichlet Thm 1.1",
+      "sources": [
+        "tool:M63-floor",
+        "paper:Yessenov-Dir",
+        "paper:Graz-Dir"
+      ],
+      "targets": [
+        "M63",
+        "il:47ebae"
+      ],
+      "steps": [
+        {
+          "from": "fact:M63-cost.assign",
+          "kind": "derive",
+          "move": "倒推整条进展不改变表的必要条件。",
+          "guard": "同一地址在所有充分大的平移都保持。"
+        },
+        {
+          "from": "fact:M59-mask.wheel",
+          "kind": "derive",
+          "move": "对任一缺失的禁类素数走完整个余数周期。",
+          "guard": "相位固定为 X₀ 模 H。"
+        }
+      ]
+    },
+    {
+      "id": "strict",
+      "relation": "local",
+      "statement": "[证过] z=2162 最小步长 3142 位，且可保留原 987 以内整除表。",
+      "scope": "用未指定的高位列，两个外部控制素数。",
+      "locator": "experiments/M63/floor.json samples.old987",
+      "sources": [
+        "tool:M63-floor",
+        "tool:M63-verify"
+      ],
+      "targets": [
+        "M63",
+        "il:db65f7"
+      ],
+      "steps": [
+        {
+          "from": "fact:M63-cost.forced",
+          "kind": "test",
+          "move": "在 987 以内延续旧余数，改派之后的列。",
+          "guard": "保留前缀内外的相同地址。"
+        }
+      ],
+      "measure": {
+        "metric": "bits_of_common_X_step",
+        "target": {
+          "D": 47,
+          "T": 32,
+          "phase": "M59-X0-H",
+          "masks": "00/10/01",
+          "prefix": 2162,
+          "old_table_through": 987,
+          "first": "37/47 R=5",
+          "pairs": 11139
+        },
+        "domain": {
+          "choice": "free above frozen",
+          "basis": "aligned",
+          "menu": "unrestricted",
+          "controls": "free"
+        },
+        "file": "experiments/M63/floor.json",
+        "at": [
+          "samples",
+          "old987",
+          "bits"
+        ],
+        "value": 3142,
+        "sha256": "612965a020640c2937f91338a7c80562f2859f6cc1982c74b6047f65fa077f0d"
+      }
+    },
+    {
+      "id": "low",
+      "relation": "local",
+      "statement": "[证过] 47≤z≤676 的共同最小步长为 1125 位。全区间 47 至 2162 由 194 段确认。",
+      "scope": "当 z<787，两个高于 z 的控制素数均可从必需列中取得。",
+      "locator": "experiments/M63/floor.json samples.47 和 pieces",
+      "sources": [
+        "tool:M63-verify",
+        "tool:M63-floor"
+      ],
+      "targets": [
+        "M63",
+        "il:47ebae",
+        "il:db65f7"
+      ],
+      "steps": [
+        {
+          "from": "fact:M63-cost.forced",
+          "kind": "test",
+          "move": "用 787、863 两个空闲的必需列控制两臂。",
+          "guard": "高于 z 且三种所需余数全部允许。"
+        }
+      ],
+      "measure": {
+        "metric": "bits_of_common_X_step",
+        "target": {
+          "D": 47,
+          "T": 32,
+          "phase": "M59-X0-H",
+          "masks": "00/10/01",
+          "prefix": 47,
+          "old_table_through": 47,
+          "first": "37/47 R=5",
+          "pairs": 11139
+        },
+        "domain": {
+          "choice": "free above frozen",
+          "basis": "aligned",
+          "menu": "unrestricted",
+          "controls": "free"
+        },
+        "file": "experiments/M63/floor.json",
+        "at": [
+          "samples",
+          "47",
+          "bits"
+        ],
+        "value": 1125,
+        "sha256": "612965a020640c2937f91338a7c80562f2859f6cc1982c74b6047f65fa077f0d"
+      }
+    }
+  ]
+}

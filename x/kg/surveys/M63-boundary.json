@@ -1,0 +1,221 @@
+{
+  "id": "M63-boundary",
+  "date": "2026-12-14",
+  "question": "保留十个最小因子和九列可改写标记，能共同排除多长的素数开头？固定实际整数后又能走多远？",
+  "targets": [
+    "M63",
+    "M55",
+    "task:mark-words",
+    "tool:M63-boundary",
+    "tool:M63-single",
+    "il:09dd2b"
+  ],
+  "aliases": [
+    "第一个未定补数",
+    "最小哥德巴赫分拆",
+    "least Goldbach prime",
+    "joint coverage",
+    "标记自由度",
+    "双向搜索",
+    "次梯度",
+    "加权容量",
+    "Fermat witness",
+    "44531",
+    "56443",
+    "71287"
+  ],
+  "queries": [
+    "prior least Goldbach, Jacobsthal, set cover dual, Fermat",
+    "M55 PRIOR 与 Math Discoveries 余数覆盖原文及说明",
+    "site:cdn.aaai.org The Breakout Method for Escaping from Local Minima Paul Morris 1993",
+    "Boyd Subgradient Methods EE364b projected subgradient",
+    "MathWorld Fermat little theorem"
+  ],
+  "scope": "z=2162，先固定 563 以内的覆盖，再冻结 214 个工作列。每个工作列不得标记十行。只在最后一步取一枚整数。",
+  "next": "给一列早期素数解冻，把新增的内窗与端点行一起加入旧价格表。",
+  "reading_log": {
+    "read": [
+      "paper:MD-cover-walk",
+      "paper:Morris-breakout",
+      "paper:Boyd-SG",
+      "paper:Weisstein-FLT",
+      "paper:Gautier-1993-device"
+    ],
+    "reused": [
+      "paper:MD-cover53",
+      "paper:OHP-first"
+    ],
+    "pending": []
+  },
+  "facts": [
+    {
+      "id": "prior",
+      "relation": "boundary",
+      "statement": "最小加数的实测表、自由余数覆盖和预先指定部分列的共同覆盖有不同的可选项。",
+      "scope": "这里的最小加数取存在分拆的偶数。",
+      "locator": "M55 PRIOR §1，MD-cover-walk 的下一素数判据",
+      "sources": [
+        "paper:OHP-first",
+        "paper:MD-cover53",
+        "paper:MD-cover-walk"
+      ],
+      "targets": [
+        "M55",
+        "M63"
+      ],
+      "steps": [
+        {
+          "from": "fact:M63-words.full",
+          "kind": "translate",
+          "move": "保留最后九列写字，把其余列改为覆盖新的边界行。",
+          "guard": "214 个工作列不得碰原十个小行号。"
+        }
+      ]
+    },
+    {
+      "id": "miss",
+      "relation": "rejected",
+      "statement": "AAAI 1993 编号 040 讨论设备行为解释。Breakout 原文是 007。",
+      "scope": "只采用后者的增权思路。",
+      "locator": "AAAI 1993 首页及图 2",
+      "sources": [
+        "paper:Gautier-1993-device",
+        "paper:Morris-breakout"
+      ],
+      "targets": [
+        "M63"
+      ]
+    },
+    {
+      "id": "cover",
+      "relation": "local",
+      "statement": "[证过] 所有字共同排除到 44531。4628 行有固定真因子，其中 541 行由 214 个工作列负责。",
+      "scope": "十个小行号的最小因子固定，保留 10^9 个字，另重建 512 个具体偶数。",
+      "locator": "BOUNDARY.md、boundary.json factors、verify.py verify_boundary",
+      "sources": [
+        "tool:M63-boundary",
+        "tool:M63-verify",
+        "paper:Morris-breakout"
+      ],
+      "targets": [
+        "M63",
+        "il:38f2e5"
+      ],
+      "steps": [
+        {
+          "from": "fact:M63-boundary.prior",
+          "kind": "test",
+          "move": "给未命中的行增权，改变一个素数的余数。",
+          "guard": "禁列、首达、双臂不变。"
+        },
+        {
+          "from": "fact:M63-words.masks",
+          "kind": "branch",
+          "move": "在另一份分配的最后九列上恢复 512 个支持集合。",
+          "guard": "不沿用 1601 版本的低位表。"
+        }
+      ],
+      "measure": {
+        "metric": "last_consecutive_prime_offset_excluded",
+        "target": {
+          "D": 47,
+          "T": 32,
+          "z": 2162,
+          "X_step_bits": 3142,
+          "base": "M63 plan through 563",
+          "assignment": "boundary.json plan",
+          "population": "all words and all three progressions",
+          "proof": "common small divisor"
+        },
+        "domain": {
+          "fixed_columns": 214,
+          "final_nine": "ten independent letters each"
+        },
+        "file": "experiments/M63/boundary.json",
+        "sha256": "25391bd58290b97d75d9fbb9048ec25f37338c95553013ab78df6a90f3d599ab",
+        "at": [
+          "last"
+        ],
+        "value": 44531
+      }
+    },
+    {
+      "id": "cut",
+      "relation": "local",
+      "statement": "[证过] 覆盖到 56443 的 677 个剩余行等权容量有 724。改权后需求 807200，逐列最大值合计 807157。",
+      "scope": "P_2162 以内共同真因子。固定 563 以内的方案，保留末九列，工作列可任选许可余数。差 43 是权重单位。",
+      "locator": "boundary.json dual.weights，BOUNDARY.md 第二节",
+      "sources": [
+        "tool:M63-boundary",
+        "tool:M63-verify",
+        "paper:Boyd-SG"
+      ],
+      "targets": [
+        "M63",
+        "il:33e3ed",
+        "il:09dd2b"
+      ],
+      "steps": [
+        {
+          "from": "fact:M63-boundary.cover",
+          "kind": "derive",
+          "move": "把当前余数解放为每列独立的最大权组，得到总容量上界。",
+          "guard": "同一列只能取一个允许余数，行权非负。"
+        }
+      ]
+    },
+    {
+      "id": "single",
+      "relation": "local",
+      "statement": "[证过] 一枚 946 位偶数上排除到 71287。小因子 6823 行，费马见证 234 行。与内窗合计 18185 个奇数对。",
+      "scope": "blank.N00，71293 对应的补数通过底数 2 检查，素性未定。",
+      "locator": "single.json、single.py、BOUNDARY.md 第三节",
+      "sources": [
+        "tool:M63-single",
+        "tool:M63-verify",
+        "paper:Weisstein-FLT"
+      ],
+      "targets": [
+        "M63",
+        "il:eddbdf"
+      ],
+      "steps": [
+        {
+          "from": "fact:M63-boundary.cover",
+          "kind": "test",
+          "move": "取空白字的 00 整数，试除后再检验费马同余。",
+          "guard": "只把不等式用于排除合数端对应的分拆。"
+        },
+        {
+          "from": "fact:M63-boundary.cut",
+          "kind": "branch",
+          "move": "逐个检查字典以外的合数证据。",
+          "guard": "放弃整族共用真因子的要求。"
+        }
+      ],
+      "measure": {
+        "metric": "last_consecutive_prime_offset_excluded",
+        "target": {
+          "D": 47,
+          "T": 32,
+          "z": 2162,
+          "X_step_bits": 3142,
+          "base": "M63 plan through 563",
+          "assignment": "boundary.json plan",
+          "population": "blank N00",
+          "proof": "small divisor or Fermat failure"
+        },
+        "domain": {
+          "fixed_columns": 214,
+          "final_nine": "N=14 mod p"
+        },
+        "file": "experiments/M63/single.json",
+        "sha256": "5a7e5775a2e573025d1fc3f936a57a252019f5816471a7b7fdb547952ed308d3",
+        "at": [
+          "last"
+        ],
+        "value": 71287
+      }
+    }
+  ]
+}
