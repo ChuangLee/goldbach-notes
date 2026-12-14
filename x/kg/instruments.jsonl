@@ -24,3 +24,6 @@
 {"id":"X20-transfer","verdict":"combo","from":"X19 simplex constants and common small-prime prefixes","does":"有理区间验证三角逆、有限多项式的全部系数和无限尾。给定奇数距离、远端上界和单侧误差，返回条件性下界。","src":"x/rev/gen/X20/transfer.py"}
 {"id":"X20-sources","verdict":"combo","from":"minimal Horn supports and tagged literature links","does":"按待补条件反查来源、读到的位置及适用缺口。把启发、反模型与可用部件分开。","src":"x/kg/atlas.py"}
 {"id":"X20-moments","verdict":"combo","from":"X20 marked powers, R19 labelled monomials and Dirichlet integrals","does":"把任意正整数幂的同层读数精确拆成逐枚更换的测试，给出有理系数和误差放大倍数。二因子层自动剔除偶数次冗余。","src":"x/rev/gen/X20/moments.py"}
+{"id":"M50-ring","verdict":"combo","from":"M49 + HCsign + OpenAI 382 shared indices","does":"先共用三枚乘积索引再抹名。对居中符号做三角收缩，对真实支撑和奇偶删边图读连通分量和奇圈。","src":"experiments/M50/ring.py"}
+{"id":"M50-min","verdict":"new","from":"X19 + R19 + Buchstab + Borel transform","does":"每层只校准一次，整数最小因子阈值的累计偏差控制负一处的奇性。换到带标记的商上，将整个系数序列平移一层。","src":"experiments/M50/layers.py"}
+{"id":"M50-shadow","verdict":"new","from":"M50-min + Poisson-Dirichlet factorial moments + Laguerre","does":"按指定增长率生成素数层为零、过未标记粗筛的正测度。固定 v=18 的标记测试给出维持最小坐标边际所需的条件信息。","src":"experiments/M50/shadow.py"}

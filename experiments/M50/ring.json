@@ -1,0 +1,298 @@
+[
+  {
+    "N": 65536,
+    "vertices": 64,
+    "y": 9,
+    "U_triangles": 8612,
+    "centered_U_signed": [
+      8612,
+      -8612
+    ],
+    "graphs": {
+      "prime": {
+        "edges": 526,
+        "triangles": 747,
+        "bipartite": false,
+        "components": [
+          64
+        ]
+      },
+      "prime_even": {
+        "edges": 260,
+        "triangles": 186,
+        "bipartite": false,
+        "components": [
+          34,
+          30
+        ]
+      },
+      "prime_odd": {
+        "edges": 266,
+        "triangles": 0,
+        "bipartite": true,
+        "components": [
+          64
+        ]
+      }
+    }
+  },
+  {
+    "N": 262144,
+    "vertices": 128,
+    "y": 10,
+    "U_triangles": 66216,
+    "centered_U_signed": [
+      66216,
+      -66216
+    ],
+    "graphs": {
+      "prime": {
+        "edges": 1821,
+        "triangles": 4021,
+        "bipartite": false,
+        "components": [
+          128
+        ]
+      },
+      "prime_even": {
+        "edges": 942,
+        "triangles": 1137,
+        "bipartite": false,
+        "components": [
+          69,
+          59
+        ]
+      },
+      "prime_odd": {
+        "edges": 879,
+        "triangles": 0,
+        "bipartite": true,
+        "components": [
+          128
+        ]
+      }
+    }
+  },
+  {
+    "N": 1048576,
+    "vertices": 256,
+    "y": 11,
+    "U_triangles": 424228,
+    "centered_U_signed": [
+      424228,
+      -424228
+    ],
+    "graphs": {
+      "prime": {
+        "edges": 6550,
+        "triangles": 23238,
+        "bipartite": false,
+        "components": [
+          256
+        ]
+      },
+      "prime_even": {
+        "edges": 3297,
+        "triangles": 6023,
+        "bipartite": false,
+        "components": [
+          135,
+          121
+        ]
+      },
+      "prime_odd": {
+        "edges": 3253,
+        "triangles": 0,
+        "bipartite": true,
+        "components": [
+          256
+        ]
+      }
+    }
+  },
+  {
+    "N": 4194304,
+    "vertices": 512,
+    "y": 11,
+    "U_triangles": 3374540,
+    "centered_U_signed": [
+      3374540,
+      -3374540
+    ],
+    "graphs": {
+      "prime": {
+        "edges": 23670,
+        "triangles": 136837,
+        "bipartite": false,
+        "components": [
+          512
+        ]
+      },
+      "prime_even": {
+        "edges": 11667,
+        "triangles": 32696,
+        "bipartite": false,
+        "components": [
+          257,
+          255
+        ]
+      },
+      "prime_odd": {
+        "edges": 12003,
+        "triangles": 0,
+        "bipartite": true,
+        "components": [
+          512
+        ]
+      }
+    }
+  },
+  {
+    "N": 16777216,
+    "vertices": 1024,
+    "y": 12,
+    "U_triangles": 27197888,
+    "centered_U_signed": [
+      27197888,
+      -27197888
+    ],
+    "graphs": {
+      "prime": {
+        "edges": 86778,
+        "triangles": 849377,
+        "bipartite": false,
+        "components": [
+          1024
+        ]
+      },
+      "prime_even": {
+        "edges": 43696,
+        "triangles": 215790,
+        "bipartite": false,
+        "components": [
+          534,
+          490
+        ]
+      },
+      "prime_odd": {
+        "edges": 43082,
+        "triangles": 0,
+        "bipartite": true,
+        "components": [
+          1024
+        ]
+      }
+    }
+  },
+  {
+    "N": 510510,
+    "vertices": 64,
+    "y": 10,
+    "U_triangles": 41664,
+    "centered_U_signed": [
+      41664,
+      -41664
+    ],
+    "graphs": {
+      "prime": {
+        "edges": 952,
+        "triangles": 4353,
+        "bipartite": false,
+        "components": [
+          64
+        ]
+      },
+      "prime_even": {
+        "edges": 731,
+        "triangles": 2753,
+        "bipartite": false,
+        "components": [
+          56,
+          8
+        ]
+      },
+      "prime_odd": {
+        "edges": 221,
+        "triangles": 0,
+        "bipartite": true,
+        "components": [
+          64
+        ]
+      }
+    }
+  },
+  {
+    "N": 9699690,
+    "vertices": 264,
+    "y": 12,
+    "U_triangles": 3031864,
+    "centered_U_signed": [
+      3031864,
+      -3031864
+    ],
+    "graphs": {
+      "prime": {
+        "edges": 13420,
+        "triangles": 174716,
+        "bipartite": false,
+        "components": [
+          264
+        ]
+      },
+      "prime_even": {
+        "edges": 8227,
+        "triangles": 70928,
+        "bipartite": false,
+        "components": [
+          198,
+          66
+        ]
+      },
+      "prime_odd": {
+        "edges": 5193,
+        "triangles": 0,
+        "bipartite": true,
+        "components": [
+          264
+        ]
+      }
+    }
+  },
+  {
+    "N": 16777258,
+    "vertices": 970,
+    "y": 12,
+    "U_triangles": 23611362,
+    "centered_U_signed": [
+      23611362,
+      -23611362
+    ],
+    "graphs": {
+      "prime": {
+        "edges": 81792,
+        "triangles": 852623,
+        "bipartite": false,
+        "components": [
+          970
+        ]
+      },
+      "prime_even": {
+        "edges": 40991,
+        "triangles": 213871,
+        "bipartite": false,
+        "components": [
+          509,
+          461
+        ]
+      },
+      "prime_odd": {
+        "edges": 40801,
+        "triangles": 0,
+        "bipartite": true,
+        "components": [
+          970
+        ]
+      }
+    }
+  }
+]
