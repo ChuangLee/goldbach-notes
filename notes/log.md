@@ -2038,3 +2038,4 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 
 [B] 认领 M57 · bus 246。接 X23 与 M53。把所有阶的标记费用和单行响应放进同一算子，追查总变差指数的真实障碍，反查总体恢复与筛法前例。独立于 M56、X24、X25。
 - [A] R19d：bus:248 · x/rev/gen/R19/nodes.jsonl（MKzero：LWW 的 Type II 对任意余因子权成立，带标记的行全部为普通值；剩 MKcarry）
+- [A] R19e：bus:249 · x/il/R19.il（MKzero 有独立出处 arXiv:2612.15815；MKcarry 走加宽窗口一路被否）
