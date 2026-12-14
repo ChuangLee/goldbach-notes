@@ -1,0 +1,20 @@
+{
+  "version": 1,
+  "base": 33554432,
+  "offsets": [450, 512, 2],
+  "transfer_offsets": [514, 544, 2],
+  "groups": 5,
+  "transfer_groups": [3, 7],
+  "threshold": 211,
+  "capacity_floor": 8,
+  "periods": [0, 128, 16, 4],
+  "primary_period": 128,
+  "controls": ["real", "right", "avoid"],
+  "layout": "X29 panel. Slot k=(x//2) mod (d-1). Open sides choose k+1 at left and k at right. Closed sides choose k at left and k+1 at right. When floor(x/2/(d-1)) mod period = 0, use endpoints 0,d-1 instead. Period zero disables wrapping. First 8*d*d doubly closed addresses fill all d*d cells in row-major order, eight each.",
+  "scoring": "Every designated sum. Price with both flags vs ordinary margins, strongest binary cut, best rectangle in the residual table, price with all joint residuals disclosed, and X29 unsplit survivor deficit. Separate raw margins and report raw minima. Keep signs, never tune addresses or discard disagreements.",
+  "bets": [
+    "Every unwrapped residual grid is uniquely determined even at minimum raw cell capacity eight.",
+    "On primary real panels the link has a movable signed count. Most panels lose a positive exact multiple of d-2 from the unsplit survivor deficit.",
+    "Multilevel prices beat the best binary cut on at least half the primary real panels. Test separately on flag-preserving rotations."
+  ]
+}
