@@ -1,0 +1,299 @@
+{
+  "id": "X25-rectangle",
+  "date": "2026-12-14",
+  "question": "固定和的互逆四边形，重叠标签能否分类，能否对每个大偶数生成两种分拆，并对反射和付出什么代价？",
+  "targets": [
+    "X25",
+    "rev:SCrect",
+    "rev:RXzero",
+    "rev:RXgcd",
+    "rev:RXsign",
+    "rev:RXlift",
+    "rev:RXcost",
+    "rev:RXlong",
+    "rev:RXtrim"
+  ],
+  "aliases": [
+    "C4",
+    "4-cycle",
+    "four-cycle",
+    "四边形",
+    "additive energy",
+    "Goldbach factorization graphs",
+    "multiplicative Sidon",
+    "gain graph",
+    "signed graph",
+    "determinantal divisors",
+    "sifting limit",
+    "模双曲线",
+    "小偶数分拆",
+    "共用商",
+    "非零倍数"
+  ],
+  "queries": [
+    "prime labels Goldbach graph 4 cycles fixed sum factorization graph additive energy",
+    "multiplicative Sidon C4 products congruences small integers",
+    "affine group gain graph balance system two variable equations determinant",
+    "Harary balance signed graph switching",
+    "Green Tao linear equations in primes Corollary 1.7",
+    "DHR beta 4 9.0722 sifting limit Franze 8.522 errata",
+    "modular hyperbola arbitrary modulus inverse intervals Shparlinski Theorem 13",
+    "Brun upper sieve fundamental lemma Ford Theorem 3.6",
+    "Smith normal form gcd maximal minors",
+    "Hughes Theorem 12 36 Remark 44 shift uniformity LWW Remark 3",
+    "rev:SCrect",
+    "cebdc3",
+    "fcb684",
+    "2612.15815",
+    "2610.20242"
+  ],
+  "scope": "复用 X22 互逆表、Sidon 方法与 Shparlinski 综述，新增定理级定位。对照加法四元组、增益图、整数子式、四维筛和普通合模的双曲线分布。所查工作未直接覆盖同一个 N 上的对角标签分类、同时生成与总质量。未做全库完备性声明。",
+  "next": "先核 RXlift 的人工补类和 RXcost 的进展矩形。若研究两环共边，检查是否把已删的低质量重新算回主项。另查能否用同一 N 的本原子式约束未成环的有符号边。",
+  "facts": [
+    {
+      "id": "cycle",
+      "relation": "same",
+      "statement": "当八标签固定时，Δ=0 等价于四环的有理斜率乘积为 1。",
+      "scope": "只等价于闭路的线性部分。共同截距 N 和整数顶点另验。原始 Biased graphs 的扫描件仅作线索。",
+      "locator": "Rybnikov–Zaslavsky abstract，research-rectangle.md 式 (1)。",
+      "sources": [
+        "paper:RZ-balance",
+        "kg:research-rectangle",
+        "paper:Zas-biased1"
+      ],
+      "targets": [
+        "rev:RXzero",
+        "rev:SCrect"
+      ],
+      "map": "u→v 取斜率 −q/r，v→u 取逆。沿 11、21、22、12 相乘得 adBC/(bcAD)，等于 1 当且仅当 Δ=0。"
+    },
+    {
+      "id": "primitive",
+      "relation": "local",
+      "statement": "[推过] 非零时以四个替换列子式的公因子恢复 |k| 与唯一候选 N。奇素数标签强制 2 整除 k，27934 取到 2。",
+      "scope": "必须先有真实的互素行。一般非零矩阵给出的候选项还可能不正、不互素或不通过指数界。",
+      "locator": "research-rectangle.md 第二种可能，rectangle.py primitive，Stonek Prop. 2.15 为相邻知识。",
+      "sources": [
+        "paper:Stonek-SNF",
+        "kg:research-rectangle",
+        "il:05e236",
+        "il:01c0ac"
+      ],
+      "targets": [
+        "rev:RXgcd",
+        "rev:RXlong",
+        "il:cebdc3"
+      ]
+    },
+    {
+      "id": "overlap",
+      "relation": "local",
+      "statement": "[推过] 零行列式时，去掉同一分解的重复项，留下四个不同的商 a+d=b+c=S 和一条进展 N=Sv+ach。",
+      "scope": "需两条不同左行、两条不同右列。新增结论允许左右标签集交叠。",
+      "locator": "research-rectangle.md (2)–(3)，rectangle.py patterns/lift。",
+      "sources": [
+        "kg:research-rectangle",
+        "kg:research-inverse",
+        "il:6d88fd",
+        "paper:LP-Sidon"
+      ],
+      "targets": [
+        "rev:RXzero",
+        "rev:SCrect",
+        "il:fcb684"
+      ]
+    },
+    {
+      "id": "prime4",
+      "relation": "implied",
+      "statement": "四个固定分离带内 1 mod 3 的两种分拆有 ≫Y³/log⁴Y 个选择。",
+      "scope": "参数 x,y,z 三维，带宽固定比例。单变量的四个余因子并未由此变成素数。",
+      "locator": "Green–Tao Cor. 1.7，research-rectangle-lift.md 第一段。",
+      "sources": [
+        "paper:GT-linear-17",
+        "kg:research-rectangle-lift"
+      ],
+      "targets": [
+        "rev:RXlift"
+      ],
+      "map": "代入 3x+1, 3y+1, 3z+1, 3(y+z−x)+1，任三枚线性部分独立给复杂度至多 1。参数全零避开任意素数。正体积带给下界。"
+    },
+    {
+      "id": "padding",
+      "relation": "component",
+      "statement": "四维下筛的明确阈值为 8.522。可把有效禁类补到 1、2、4，余项由 28^ω 控制。",
+      "scope": "补类为本地构造。强制整除的素数只放人工类，先排除辅助素数整除行列式，避免其余三格被意外强制。",
+      "locator": "Franze Theorem 1, (2)–(4)，research-rectangle-lift.md 第四步。",
+      "sources": [
+        "paper:Franze-4",
+        "kg:research-rectangle-lift"
+      ],
+      "targets": [
+        "rev:RXlift",
+        "il:694897"
+      ]
+    },
+    {
+      "id": "lift",
+      "relation": "local",
+      "statement": "[推过 · 待复核] 每个充分大偶数的图包含全部 81 种组合。j 次 BC 切换的下界为常数乘 N/log^(7+j)N。",
+      "scope": "原始单标记的符号。固定 N 后走一条进展，辅助素数每次切换花 1/log，最后叠加互不相交的带。",
+      "locator": "research-rectangle-lift.md (L)，rectangle.py budget。",
+      "sources": [
+        "kg:research-rectangle-lift",
+        "paper:Franze-4",
+        "paper:GT-linear-17",
+        "il:b25130"
+      ],
+      "targets": [
+        "rev:RXlift",
+        "rev:RXsign"
+      ]
+    },
+    {
+      "id": "sign",
+      "relation": "boundary",
+      "statement": "负四环排除把每条标记边的符号写成两个顶点符号之积。",
+      "scope": "Harary 的对象是标记边。X22 假世界把因子总数奇偶相反的整行耦合，仍未排除。",
+      "locator": "Zaslavsky Theorem 2.1, Corollary 2.7，有限见证 451886044290698。",
+      "sources": [
+        "paper:Zas-sign",
+        "kg:research-rectangle-lift",
+        "il:e2c7cc"
+      ],
+      "targets": [
+        "rev:RXsign",
+        "rev:SCparity"
+      ]
+    },
+    {
+      "id": "box",
+      "relation": "component",
+      "statement": "先除去 g=(S,N)，模 m=S/g 上右端成为单位。进展步长取逆后变成两个平移区间，可用平方根余项。",
+      "scope": "分段长度至多 m。特化的素模小倍增结果不能直接用于这个合数模数。",
+      "locator": "Shparlinski Theorem 13 (10), Ford Theorem 3.6，research-rectangle-cost.md。",
+      "sources": [
+        "paper:IS-box13",
+        "paper:IS-inverse",
+        "paper:Ford-FL",
+        "paper:CG-small"
+      ],
+      "targets": [
+        "rev:RXcost",
+        "il:694897"
+      ]
+    },
+    {
+      "id": "trim",
+      "relation": "local",
+      "statement": "[推过 · 待复核] Δ=0 的跨分解四边形总数为 O(N/log³N)。四边都有 uv≥N^(3/2)/log^(1/8)N 的非零四边形有 O(N/log^(5/2)N) 个。",
+      "scope": "删有序分解及反序，不重新居中。对全图取原表权。删去的质量只约束直接加总。",
+      "locator": "research-rectangle-cost.md 两段上界及归一化。",
+      "sources": [
+        "kg:research-rectangle-cost",
+        "paper:IS-box13",
+        "paper:Ford-FL",
+        "il:2bbdfa",
+        "il:1f2102"
+      ],
+      "targets": [
+        "rev:RXcost",
+        "rev:RXlong",
+        "rev:RXtrim",
+        "rev:SCbalanced"
+      ]
+    },
+    {
+      "id": "graphs",
+      "relation": "rejected",
+      "statement": "按 Goldbach graph 搜到的素数整除图和半和半差图没有直接给出 X22 的四边形分类。",
+      "scope": "Bożek 的 s→t 要求素数 s|N−t。Das 等研究奇偶图，近 Goldbach 图按半和半差判边。仅排除直接同一性。",
+      "locator": "Bożek Definition 2.1，Das et al. §4，Ghosh–De abstract。",
+      "sources": [
+        "paper:Bozek-GFG",
+        "paper:Das-GG",
+        "paper:GD-near"
+      ],
+      "targets": [
+        "rev:RXzero",
+        "rev:SCinverse"
+      ]
+    },
+    {
+      "id": "paths",
+      "relation": "lead",
+      "statement": "因子路径与近 Goldbach 图的邻接关系可以作为更长闭路的检索入口。",
+      "scope": "Myers 的公开地址本轮无法读取。Ghosh 仅核摘要。未据此推导。",
+      "locator": "notes/15-trajectory.md L288，Prime Multiple Missing Graphs 摘要。",
+      "sources": [
+        "paper:Myers-path",
+        "paper:Ghosh-PMM"
+      ],
+      "targets": [
+        "rev:RXzero",
+        "il:94cb2a"
+      ]
+    },
+    {
+      "id": "shift",
+      "relation": "boundary",
+      "statement": "Hughes 将估计写为固定 ν，Remark 44 明确不含随 x 长大的平移。Lü–Wang–Wu Remark 3 只在附加 Quasi-RH 下提出量级 x 的推广。",
+      "scope": "两者不能直接作为固定每个大 N、无额外假设的 MKzero 或 MKcarry 输入。未评判另行证明的一致版本。",
+      "locator": "Hughes Thms. 12, 36, Remark 44，LWW Remark 3。",
+      "sources": [
+        "paper:Hughes-shift12",
+        "paper:LWW",
+        "il:0662fd"
+      ],
+      "targets": [
+        "bus:248",
+        "bus:249",
+        "il:7ec388",
+        "X25"
+      ]
+    },
+    {
+      "id": "alternative",
+      "relation": "lead",
+      "statement": "另有薄轨道文献使用四维 DHR 筛，β₄ 约为 9.072。",
+      "scope": "只作备选。筛限表已从 Franze p. 2 核过，其余两文仅见检索摘要，未移植薄轨道结论。",
+      "locator": "Franze p. 2, DHR comparison, secondary references to KO and Ehrman.",
+      "sources": [
+        "paper:KO-thin4",
+        "paper:Ehrman-thin4",
+        "paper:Franze-4"
+      ],
+      "targets": [
+        "rev:RXlift"
+      ]
+    }
+  ],
+  "reading_log": {
+    "read": [
+      "paper:RZ-balance",
+      "paper:Stonek-SNF",
+      "paper:Zas-sign",
+      "paper:GT-linear-17",
+      "paper:Franze-4",
+      "paper:IS-box13",
+      "paper:CG-small",
+      "paper:Bozek-GFG",
+      "paper:Das-GG",
+      "paper:GD-near",
+      "paper:Ghosh-PMM",
+      "paper:Hughes-shift12"
+    ],
+    "reused": [
+      "paper:LP-Sidon",
+      "paper:IS-inverse",
+      "paper:Ford-FL",
+      "paper:LWW"
+    ],
+    "pending": [
+      "paper:Myers-path",
+      "paper:Zas-biased1",
+      "paper:KO-thin4",
+      "paper:Ehrman-thin4"
+    ]
+  }
+}

@@ -306,6 +306,15 @@ def populate(db, fingerprint):
     link('rev:SCparity','related','rev:MXtrade','rev:MKrigid','rev:SCdist','rev:SCbalanced')
     link('rev:SCdist','related','rev:SCflip','rev:SCscreen','rev:EVcap')
     link('rev:SClayer','related','rev:SCboth','rev:EVtail')
+    rectangle = 'x/kg/research-rectangle.md'
+    node('X25','construction','X25 · 四边形中的另一个偶数和可删除的质量',read(rectangle),rectangle)
+    link('X25','detail','kg:research-rectangle','kg:research-rectangle-lift','kg:research-rectangle-cost')
+    link('X25','uses','X22','X23','rev:SCrect','rev:SCinverse','bus:237','bus:242','bus:244')
+    link('X25','related','rev:RXzero','rev:RXgcd','rev:RXsign','rev:RXlift','rev:RXcost','rev:RXlong','rev:RXtrim')
+    link('rev:RXzero','related','rev:SCrect','rev:RXlift','rev:RXcost')
+    link('rev:RXsign','related','rev:SCparity','rev:RXlift')
+    link('rev:RXgcd','related','rev:RXlong','rev:SCinverse')
+    link('rev:RXtrim','related','rev:RXcost','rev:RXlong','rev:SCbalanced')
     for i, (head, tail) in enumerate(program(model, rev)):
         name = 'rule:'+str(i)
         loc = 'x/rev/tree.jsonl' if head.startswith('rev:') else 'x/kg/model.json'

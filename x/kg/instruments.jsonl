@@ -54,3 +54,4 @@
 {"id":"M57-cap","verdict":"combo","from":"PSW (89) + DLMF 18.23.7 + two constants","does":"深度圆周和秩响应直线同时定价，共轭极点的原函数产生权和这一费用下的精确极限。","src":"experiments/M57/rank.py"}
 {"id":"M57-rank","verdict":"combo","from":"M53-prefix + Parseval + Sason Prop. 3","does":"按同一行的有序坐标读一个二值事件，把偏差定位到层号及从大端数的名次。","src":"experiments/M57/rank.py"}
 {"id":"M57-row","verdict":"combo","from":"M50 Borel + marked sieves + signed rank weights","does":"跨层只校准总和。用一个确定的有界行权，经过包围异常点的复轮廓将门槛误差压回可求和。","src":"experiments/M57/probe.py"}
+{"id":"X25-rectangle","verdict":"combo","from":"X22 reciprocal graph, cycle products, primitive determinants and prime sums","does":"从小偶数的两种分拆生成四个和式，或从非零子式恢复候选偶数，调用 X22 模逆复查。","src":"x/rev/gen/X25/rectangle.py"}

@@ -129,3 +129,9 @@ python3 x/kg band --r 5 --q 3 --s 7 --h 2 --rows 1 11 41 51 --target 136
 `build` 重建，`stats` 检查内容哈希并在变化后自动重建。`find` 采用 [GraphRAG 的局部检索思路](https://microsoft.github.io/graphrag/query/overview/)，中文双字、英文词和公式词通过 FTS5/BM25 召回，按有类型的边扩展 0 到 3 跳。`via` 中 `^` 表示逆向，分数只用来决定上下文顺序。`bridges` 将 [ports.jsonl](ports.jsonl) 登记的输出与需求配对，默认跳过已有直接卡片关联，`--linked` 可包含它们。保留两端的适用条件，匹配本身只生成问题。
 
 SQLite 中的 node、edge、ft、meta 可直接查询。规则本身也是节点，以 requires、concludes 表示合取超边。卡片正文以 [index.jsonl](../ideas/index.jsonl) 为准，修改后先用原有 vault 工具更新。资料包括卡片、树、文献、研究笔记、证明、M 轮结果、交接总线和上游清单。上游清单只索引已冻结的元数据与提交链接。前例索引另扫 Git 跟踪的研究文本及当前调研单，忽略通信配置。大型二进制、外部服务和未入库的历史资料不参与。`atlas.py` 的 PATTERNS 与 `prior.documents` 共同给出缓存输入，`.cache` 和 Python 缓存不提交。没有调用外部大模型、向量嵌入或云端图数据库。
+
+### 多个别名与阅读记录核对
+
+X25 补充 `python3 x/kg/reuse.py rev:SCrect C4 'gain graph' 1103.2879`。一次打开图谱查多种名字，直接关联的判断按 ID 合并，保留原始位置、适用范围、换元、文献版本与阅读程度。`direct` 是显式关联，其中也有边界和反例。`aliases` 单独列同名调研表，避免节点 `C4` 遮住数学术语。仅部分分词命中时只留作查找线索。沿用 `prior` 和 `start` 可看更广的上下文。
+
+调研表可同时给 `reading_log`，参见 [X25-rectangle](surveys/X25-rectangle.json)。`read` 记本次新查的卡，`reused` 记直接复用，`pending` 记尚未拿到原文的线索。卡上的 `access` 继续记录正文、预印本、摘要或二手来源。用 `python3 x/kg/reuse.py --audit X25-rectangle` 查缺卡、未连到判断的文献、已引用却漏记的卡。核对的是已登记的阅读清单，无法观察未登记的浏览过程。旧表可以按其引用反查，标为 `explicit=false`。所有这些关系只帮助检索。
