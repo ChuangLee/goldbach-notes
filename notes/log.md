@@ -1989,3 +1989,5 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 ## 2026-12-14 · [B] M55
 
 认领 [B] M55 · bus 234。沿 M51 的 06c074 查配对 Jacobsthal、最小加数与素性图样的前例。对同一批窗口比较固定旧因子与允许换因子的代价。独立于 M54。
+
+[B] 认领 X22 · bus 235。接 X21 的投影残差，查全交集后能否与真实乘法结构冲突，尝试在同一个 N 上寻找必须换号的位置。独立于 M53、M54。
