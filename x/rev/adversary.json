@@ -1,0 +1,22 @@
+{
+ "id": "world:MF",
+ "name": "mark-free parity world",
+ "since": [
+  "R19"
+ ],
+ "def": "weights on n = N-p. If n has a prime factor in the mark range [C log L, exp(L^theta)], theta<1/2, L=log N: ordinary. If n is mark-free: weight times 1+(-1)^Omega(n)*t, 0<t<=1. t=1 removes every prime n. On N^(1/u)-rough n this is B's one-parameter family m_k = 1+(-1)^k(1-G) of M50 (P).",
+ "respects": [
+  "every Type I / linear sieve reading at Bombieri-Vinogradov level (parity-blind)",
+  "MKzero: marked rows ordinary for any cofactor weight (arXiv:2610.20242 (4.6), arXiv:2612.15815 Thm 12)",
+  "total twisted sum: mark-free density L^(-theta) gives sum_p mu(N-p) << pi(N) L^(-1/2+eps) (arXiv:2611.28392 Thm 1.2)",
+  "(D) of M50 on the rough part"
+ ],
+ "breaks": [
+  "rev:R0 at t=1",
+  "MKcarry",
+  "LDpp(c) at power-scale c",
+  "any same-layer comparison between a marked corner and the mark-free bulk"
+ ],
+ "rule": "a new sufficient condition states adv: kills (false in MF at t=1, with the reason), passes (true in MF: the condition alone gives nothing new against parity), blind (no reading). Rows of rounds listed in since without adv are reported in x/rev/proposed.json no_adv. Append a round name to since to opt in.",
+ "src": "x/il/R19.il 962d8c cfb10a; x/kg/surveys/R19-marks.json"
+}

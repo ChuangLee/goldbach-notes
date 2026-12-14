@@ -1,11 +1,11 @@
 """il v3: 直觉行语言的工具。规格 x/il/spec.json。
   python3 x/il/il.py check [files]   |  ids <file>  |  open [-k n]  |  score  |  clash  |  graph  |  boot [-k n]
-  focus <任务名或关键词...> [-k n] 交接  |  score --explicit 只计明确裁决  |  add <file.il> '<line>' 先验后写，打印行 id
+  due [-k n] 该结算的下注  |  focus <任务名或关键词...> [-k n] 交接  |  score --explicit 只计明确裁决  |  add <file.il> '<line>' 先验后写，打印行 id
   grow ring K [--floor T] [--lift] [--detail] 构造双侧见证  |  fork <id> 追踪去向  |  deps  |  holes  |  far  |  tools
   talk [id] 跨文件的对谈，回复本身不改变裁决。不给文件时取 x/il/*.il 全部。"""
 import re, sys, json, hashlib, pathlib
 ROOT = pathlib.Path(__file__).resolve().parents[2]; D = ROOT / "x" / "il"
-G = set("?~>!x+#"); KEYS = {"by","N","src","ev","need","if","tol","why","was","smell","dep","scale","tool","via","outcome","re","verdict"}
+G = set("?~>!x+#"); KEYS = {"by","N","src","ev","need","if","tol","why","was","smell","dep","scale","tool","via","outcome","re","verdict","settle"}
 OPS = [" <=> "," => "," -/> "," == "," :: "," @"," ~ "," ^ "," < "," > "," = "," : "," -> "," := "," ~> "," >> ","kill ","all ","some "]
 EXT = r"(?:py|jsonl|json|md|bin|z|il|sh)"
 def known():
@@ -136,6 +136,8 @@ def main(a):
         f = pathlib.Path(a[1]); line = a[2].strip()
         n, e = check(f, known(), by, candidate=line)
         if n != 1: e.append((0, "add needs a single line"))
+        if re.match(r"\?\d", line) and "settle" not in parse(line)["kv"]:
+            e.append((0, "a new bet needs settle:<what observation decides it>; close it later with a line carrying was:<id> | outcome:hit|miss|mixed|skip"))
         if e: print(json.dumps({"rejected": [x[1] for x in e]}, ensure_ascii=False)); sys.exit(1)
         r = parse(line) if line[0] != "#" else None
         duplicate = next((v for v in rows if r and v["id"] == r["id"] and
@@ -212,6 +214,19 @@ def main(a):
     elif cmd == "far":
         for r in rows:
             if "scale" in r["kv"] and r["id"] not in done: print(r["id"], r["g"] + ("" if r["bet"] is None else str(r["bet"])), r["kv"]["scale"], r["claim"][:80])
+    elif cmd == "due":
+        # 未结算的下注里，已有回复或已被同一判断的后续行触及的，按回复立场列出。开工先清这张表。
+        o = {r["id"]: r for r in rows if r["g"] == "?" and r["bet"] is not None and r["id"] not in done and by[r["id"]] is r}
+        rep_ = {}
+        for r in rows:
+            t = r["kv"].get("re")
+            if t in o: rep_.setdefault(t, []).append(r["kv"].get("verdict"))
+            for w in r["kv"].get("via", "").split():
+                if w in o and r["g"] in "x>!~": rep_.setdefault(w, []).append("via:" + r["g"])
+        out = sorted(rep_, key=lambda w: (-sum(v == "contest" or v == "via:x" for v in rep_[w]), -len(rep_[w])))
+        print("# bets open=%d settled=%d due=%d (due = open with a reply or a later line through via)" % (len(o), sum(1 for w in done if by[w]["g"] == "?" and by[w]["bet"] is not None), len(out)))
+        for w in out[:k]:
+            r = o[w]; print(w, "?%d" % r["bet"], ",".join(rep_[w]), "|", r["claim"][:110], "|", r["file"], "| settle:" + r["kv"].get("settle", "-"))
     elif cmd == "holes":
         hp = ROOT / "x" / "kg" / "holes.json"
         if hp.exists():
@@ -220,6 +235,6 @@ def main(a):
     elif cmd == "boot":
         st = D / "state.il"
         if st.exists(): print(st.read_text(encoding="utf-8").rstrip())
-        main(["holes"]); print("# open bets"); main(["open", "-k", str(k)])
+        main(["holes"]); main(["due", "-k", "6"]); print("# open bets"); main(["open", "-k", str(k)])
     else: print(__doc__)
 if __name__ == "__main__": main(sys.argv[1:])

@@ -1,0 +1,18 @@
+{
+"round": 25,
+"proposed": [
+{
+"id": "MKzero",
+"round": "R19",
+"adv": "passes",
+"dropped_parents": []
+},
+{
+"id": "MKcarry",
+"round": "R19",
+"adv": "kills",
+"dropped_parents": []
+}
+],
+"no_adv": []
+}

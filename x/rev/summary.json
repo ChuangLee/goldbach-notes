@@ -1,5 +1,5 @@
 {
-"round": 24,
+"round": 25,
 "depth": 8,
 "multi_parent": {
 "GRH": [
@@ -181,6 +181,14 @@
 "RFmix": [
 "RFraw",
 "RFsieve"
+],
+"MKzero": [
+"LDpp",
+"MK20"
+],
+"MKcarry": [
+"MKzero",
+"MN50"
 ]
 },
 "cut_sizes": {
@@ -375,15 +383,15 @@ false,
 "RC3c": 0.15533999999999998,
 "RC3d": 0.15533999999999998
 },
-"nodes": 380,
-"leaves": 286,
+"nodes": 382,
+"leaves": 288,
 "leaf_st": {
 "k": 21,
 "o": 149,
 "x": 10,
 "e": 9,
 "c": 7,
-"n": 90
+"n": 92
 },
 "kills": [
 [

@@ -2061,3 +2061,4 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [数值] [图谱生长](../x/kg/research-growth.md) 沿 M55 走到 175328 共 13 步。新增 30 张阅读卡、六份调研、40 条判断和 56 条有条件的操作。`python3 x/kg grow` 给下一批待回读论文，`python3 x/kg start delay-grid` 接上首达跳跃。
 
 [证过] 若比例不变，首个外分母等于余因子的最小素因子。M55 的 70 个隔离行全部更早到达，首次交叉乘积差都只用一个素因子。`b98aa7` 给出新的局部反例，175328 的第一个分母 37 跳到负两倍，且 175328=19+175309。[推过] `667e99` 把整个偶数的无解假设接到换边行数和双端模积的必要下界。[重放](../x/rev/gen/X24/check.py) · [直觉行](../x/il/X24.il)。下次 `3fb93a` 在同一个 N 上同时延迟两个位置的单位倍数。
+- [A] 工作流：bus:254 · x/rev/adversary.json、x/rev/proposed.json、il.py due（下注结算、标准对手、节点自动进树；章程重写）
