@@ -1,0 +1,320 @@
+{
+  "free": [
+    {
+      "N": 65528,
+      "W": 5460,
+      "addresses": 2729,
+      "patterns": 436,
+      "support_cap": 729,
+      "entropy_cap": 9.509775,
+      "H": 6.3535157,
+      "all_hits": {
+        "T": 2601,
+        "E": 191237,
+        "effective": 35.376005,
+        "H2": 5.1446992,
+        "cap": 30,
+        "excess": 1028091,
+        "forced": 305,
+        "cells_forced": 6
+      },
+      "one_each": {
+        "T": 4,
+        "E": 4,
+        "effective": 4.0,
+        "H2": 2.0,
+        "cap": 30,
+        "excess": -104,
+        "forced": 0,
+        "cells_forced": 0
+      }
+    },
+    {
+      "N": 65536,
+      "W": 5460,
+      "addresses": 2729,
+      "patterns": 428,
+      "support_cap": 729,
+      "entropy_cap": 9.509775,
+      "H": 6.35653,
+      "all_hits": {
+        "T": 2636,
+        "E": 196516,
+        "effective": 35.358424,
+        "H2": 5.1439821,
+        "cap": 30,
+        "excess": 1053016,
+        "forced": 308,
+        "cells_forced": 6
+      },
+      "one_each": {
+        "T": 0,
+        "E": 0,
+        "forced": 0
+      }
+    },
+    {
+      "N": 65542,
+      "W": 5460,
+      "addresses": 2729,
+      "patterns": 432,
+      "support_cap": 729,
+      "entropy_cap": 9.509775,
+      "H": 6.3587333,
+      "all_hits": {
+        "T": 2704,
+        "E": 207824,
+        "effective": 35.181769,
+        "H2": 5.1367561,
+        "cap": 30,
+        "excess": 1076896,
+        "forced": 297,
+        "cells_forced": 6
+      },
+      "one_each": {
+        "T": 3,
+        "E": 5,
+        "effective": 1.8,
+        "H2": 0.8479969,
+        "cap": 30,
+        "excess": -141,
+        "forced": 0,
+        "cells_forced": 0
+      }
+    }
+  ],
+  "tiled": [
+    {
+      "N": 7776,
+      "W": 1296,
+      "addresses": 93,
+      "patterns": 90,
+      "support_cap": 729,
+      "entropy_cap": 9.509775,
+      "H": 6.4746427,
+      "all_hits": {
+        "T": 438,
+        "E": 5748,
+        "effective": 33.375783,
+        "H2": 5.0607298,
+        "cap": 30,
+        "excess": 19404,
+        "forced": 28,
+        "cells_forced": 4
+      },
+      "one_each": {
+        "T": 2,
+        "E": 2,
+        "effective": 2.0,
+        "H2": 1.0,
+        "cap": 30,
+        "excess": -56,
+        "forced": 0,
+        "cells_forced": 0
+      }
+    },
+    {
+      "N": 46656,
+      "W": 7776,
+      "addresses": 612,
+      "patterns": 465,
+      "support_cap": 729,
+      "entropy_cap": 9.509775,
+      "H": 8.7227512,
+      "all_hits": {
+        "T": 2000,
+        "E": 114420,
+        "effective": 34.958923,
+        "H2": 5.1275888,
+        "cap": 30,
+        "excess": 567400,
+        "forced": 205,
+        "cells_forced": 5
+      },
+      "one_each": {
+        "T": 43,
+        "E": 89,
+        "effective": 20.775281,
+        "H2": 4.3767961,
+        "cap": 30,
+        "excess": -821,
+        "forced": 0,
+        "cells_forced": 0
+      }
+    },
+    {
+      "N": 279936,
+      "W": 46656,
+      "addresses": 3799,
+      "patterns": 1119,
+      "support_cap": 729,
+      "entropy_cap": 9.509775,
+      "H": 9.4006216,
+      "all_hits": {
+        "T": 8919,
+        "E": 2262007,
+        "effective": 35.167248,
+        "H2": 5.1361605,
+        "cap": 30,
+        "excess": 11688351,
+        "forced": 976,
+        "cells_forced": 6
+      },
+      "one_each": {
+        "T": 449,
+        "E": 6427,
+        "effective": 31.367823,
+        "H2": 4.9712135,
+        "cap": 30,
+        "excess": 8791,
+        "forced": 11,
+        "cells_forced": 2
+      }
+    },
+    {
+      "N": 1679616,
+      "W": 279936,
+      "addresses": 23112,
+      "patterns": 1689,
+      "support_cap": 729,
+      "entropy_cap": 9.509775,
+      "H": 9.0758899,
+      "all_hits": {
+        "T": 40610,
+        "E": 46808198,
+        "effective": 35.232548,
+        "H2": 5.1388369,
+        "cap": 30,
+        "excess": 244926160,
+        "forced": 4535,
+        "cells_forced": 6
+      },
+      "one_each": {
+        "T": 3464,
+        "E": 350266,
+        "effective": 34.257667,
+        "H2": 5.098355,
+        "cap": 30,
+        "excess": 1491316,
+        "forced": 287,
+        "cells_forced": 5
+      }
+    },
+    {
+      "N": 10077696,
+      "W": 1679616,
+      "addresses": 139439,
+      "patterns": 2133,
+      "support_cap": 729,
+      "entropy_cap": 9.509775,
+      "H": 8.5635108,
+      "all_hits": {
+        "T": 191988,
+        "E": 1042439710,
+        "effective": 35.358776,
+        "H2": 5.1439964,
+        "cap": 30,
+        "excess": 5586200844,
+        "forced": 22363,
+        "cells_forced": 6
+      },
+      "one_each": {
+        "T": 24218,
+        "E": 16744852,
+        "effective": 35.026378,
+        "H2": 5.1303699,
+        "cap": 30,
+        "excess": 84165964,
+        "forced": 2532,
+        "cells_forced": 6
+      }
+    },
+    {
+      "N": 60466176,
+      "W": 10077696,
+      "addresses": 838512,
+      "patterns": 2399,
+      "support_cap": 729,
+      "entropy_cap": 9.509775,
+      "H": 8.0561685,
+      "all_hits": {
+        "T": 919217,
+        "E": 23881216577,
+        "effective": 35.381778,
+        "H2": 5.1449346,
+        "cap": 30,
+        "excess": 128523395779,
+        "forced": 107920,
+        "cells_forced": 6
+      },
+      "one_each": {
+        "T": 150327,
+        "E": 643657733,
+        "effective": 35.109043,
+        "H2": 5.1337708,
+        "cap": 30,
+        "excess": 3288474939,
+        "forced": 16130,
+        "cells_forced": 6
+      }
+    },
+    {
+      "N": 1081080,
+      "W": 180180,
+      "addresses": 8541,
+      "patterns": 3106,
+      "support_cap": 729,
+      "entropy_cap": 9.509775,
+      "H": 11.2775179,
+      "all_hits": {
+        "T": 49984,
+        "E": 70319152,
+        "effective": 35.529442,
+        "H2": 5.1509431,
+        "cap": 30,
+        "excess": 388825696,
+        "forced": 6187,
+        "cells_forced": 6
+      },
+      "one_each": {
+        "T": 217,
+        "E": 1539,
+        "effective": 30.597141,
+        "H2": 4.9353249,
+        "cap": 30,
+        "excess": 919,
+        "forced": 3,
+        "cells_forced": 1
+      }
+    },
+    {
+      "N": 698377680,
+      "W": 116396280,
+      "addresses": 4974380,
+      "patterns": 4096,
+      "support_cap": 729,
+      "entropy_cap": 9.509775,
+      "H": 10.6042912,
+      "all_hits": {
+        "T": 16242955,
+        "E": 7368982806085,
+        "effective": 35.803257,
+        "H2": 5.1620189,
+        "cap": 30,
+        "excess": 42764102949475,
+        "forced": 2258428,
+        "cells_forced": 6
+      },
+      "one_each": {
+        "T": 439640,
+        "E": 5436901494,
+        "effective": 35.550272,
+        "H2": 5.1517887,
+        "cap": 30,
+        "excess": 30176284780,
+        "forced": 54846,
+        "cells_forced": 6
+      }
+    }
+  ]
+}

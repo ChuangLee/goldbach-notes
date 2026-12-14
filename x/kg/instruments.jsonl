@@ -27,3 +27,5 @@
 {"id":"M50-ring","verdict":"combo","from":"M49 + HCsign + OpenAI 382 shared indices","does":"先共用三枚乘积索引再抹名。对居中符号做三角收缩，对真实支撑和奇偶删边图读连通分量和奇圈。","src":"experiments/M50/ring.py"}
 {"id":"M50-min","verdict":"new","from":"X19 + R19 + Buchstab + Borel transform","does":"每层只校准一次，整数最小因子阈值的累计偏差控制负一处的奇性。换到带标记的商上，将整个系数序列平移一层。","src":"experiments/M50/layers.py"}
 {"id":"M50-shadow","verdict":"new","from":"M50-min + Poisson-Dirichlet factorial moments + Laguerre","does":"按指定增长率生成素数层为零、过未标记粗筛的正测度。固定 v=18 的标记测试给出维持最小坐标边际所需的条件信息。","src":"experiments/M50/shadow.py"}
+{"id":"M52-carry","verdict":"combo","from":"M46 + doubling carries + Krawtchouk","does":"改余数的方向，拆出统计量中直接复原整除标记的部分。固定余下部分搜索反号权。","src":"experiments/M52/carry.py"}
+{"id":"M52-blind","verdict":"combo","from":"M51 + Gram + Renyi-2","does":"隐藏左右位置对应，按共同地址抽组合。由同侧碰撞约束任意配法的命中数。","src":"experiments/M52/blind.py"}
