@@ -1,11 +1,11 @@
 """il v3: 直觉行语言的工具。规格 x/il/spec.json。
   python3 x/il/il.py check [files]   |  ids <file>  |  open [-k n]  |  score  |  clash  |  graph  |  boot [-k n]
-  due [-k n] 该结算的下注  |  focus <任务名或关键词...> [-k n] 交接  |  score --explicit 只计明确裁决  |  add <file.il> '<line>' 先验后写，打印行 id
+  due [-k n] 该结算的下注  |  replay [files] 重放 expect 裁决  |  focus <任务名或关键词...> [-k n] 交接  |  score --explicit 只计明确裁决  |  add <file.il> '<line>' 先验后写，打印行 id
   grow ring K [--floor T] [--lift] [--detail] 构造双侧见证  |  fork <id> 追踪去向  |  deps  |  holes  |  far  |  tools
   talk [id] 跨文件的对谈，回复本身不改变裁决。不给文件时取 x/il/*.il 全部。"""
 import re, sys, json, hashlib, pathlib
 ROOT = pathlib.Path(__file__).resolve().parents[2]; D = ROOT / "x" / "il"
-G = set("?~>!x+#"); KEYS = {"by","N","src","ev","need","if","tol","why","was","smell","dep","scale","tool","via","outcome","re","verdict","settle"}
+G = set("?~>!x+#"); KEYS = {"by","N","src","ev","need","if","tol","why","was","smell","dep","scale","tool","via","outcome","re","verdict","settle","expect"}
 OPS = [" <=> "," => "," -/> "," == "," :: "," @"," ~ "," ^ "," < "," > "," = "," : "," -> "," := "," ~> "," >> ","kill ","all ","some "]
 EXT = r"(?:py|jsonl|json|md|bin|z|il|sh)"
 def known():
@@ -65,6 +65,10 @@ def check(f, kn, allids, candidate=None):
             if (kv["outcome"] not in ("hit", "miss", "mixed", "skip") or g not in "~>!x"
                 or len(target) != 1 or allids.get(target[0], {}).get("g") != "?"):
                 errs.append((i, "outcome needs one prediction and hit|miss|mixed|skip"))
+        if "expect" in kv:
+            import expect
+            try: expect.validate(kv["expect"],kv.get("outcome"))
+            except ValueError as e: errs.append((i,str(e)))
     return n, errs
 def settle(rows):
     by = {}; done = {}
@@ -189,7 +193,17 @@ def main(a):
         for f in fs:
             n, e = check(f, kn, by); bad += len(e); print(json.dumps({"file": f.name, "lines": n, "errors": e}, ensure_ascii=False))
         sys.exit(1 if bad else 0)
-    if cmd == "ids":
+    if cmd == "replay":
+        import expect
+        count = 0
+        for r in lines(fs):
+            if "expect" not in r["kv"]: continue
+            try: print(json.dumps(expect.replay(r),ensure_ascii=False))
+            except (KeyError,ValueError,OSError,ZeroDivisionError) as e:
+                sys.exit(f"{r['file']}:{r['n']} {e}")
+            count += 1
+        if not count: sys.exit("no executable settlements selected")
+    elif cmd == "ids":
         for r in lines(fs): print(r["id"], r["g"] + ("" if r["bet"] is None else str(r["bet"])), r["claim"][:90])
     elif cmd == "open":
         o = [r for r in rows if r["g"] in "?+" and r["id"] not in done and by[r["id"]] is r]; o.sort(key=lambda r: -(r["bet"] if r["bet"] is not None else 5))

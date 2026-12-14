@@ -8,6 +8,7 @@ import sys
 
 import price
 import weigh
+import moments
 
 
 def encode(value):
@@ -41,10 +42,13 @@ OPS = {
     'project': ('samples','samples',('columns',)),
     'separate': ('samples','reading',()),
 }
+OPS.update(moments.OPS)
 WORLDS = ('real','global','right','avoid')
 
 
 def accepts(kind,x):
+    if kind in moments.KINDS:
+        return moments.accepts(kind,x)
     if kind=='thresholds':
         return isinstance(x,list) and 1<=len(x)<=256 and all(accepts('bound',v) for v in x)
     if kind=='preserve':
@@ -204,6 +208,8 @@ def price_reports(rows,screened=False):
 
 def execute(program,lib=None,panels=None,trace=True,specialize=True):
     code = expand(program,lib)
+    if code[0][0] in ('hitgrid','middle'):
+        return moments.run(code,digest,trace)
     banded = False
     receipt = dict(program=digest(code),world='recorded')
     # No step name or payload is interpreted as Python or as an arbitrary path.
