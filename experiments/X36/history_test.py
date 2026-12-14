@@ -146,7 +146,11 @@ def mask():
     return dict(counts=counts,rows=rows)
 
 
-if __name__=='__main__':
+def run(suffix='-active'):
     emit('pilot',role_cases())
-    emit('heldout',mask())
-    emit('temporal',temporal())
+    emit('heldout'+suffix,mask())
+    emit('temporal'+suffix,temporal())
+
+
+if __name__=='__main__':
+    run()

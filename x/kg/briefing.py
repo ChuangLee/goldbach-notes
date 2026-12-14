@@ -182,7 +182,10 @@ class Index:
         common=set(ident.get('all',()))
         possible=set(ident.get('some',()))
         if ident.get('conflict'):
-            for _,group in ident['restore']:
+            for drop,group in ident['restore']:
+                if len(drop)==len(set(actions)):
+                    # Restoring every task with an empty key gives no evidence.
+                    continue
                 for k in group:
                     possible.update(self.task_rows[k][1])
         direct=set()

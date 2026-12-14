@@ -130,7 +130,7 @@ def aggregate(cases):
     return c
 
 
-def run():
+def run(suffix='-active'):
     data=snap(read('plan')['base'])
     idx=data.index()
     pilot=read('pilot')
@@ -146,7 +146,7 @@ def run():
         tests=dict(single=[price(idx,[k]) for k in sorted(idx.actions)],
                    tasks=[price(idx,v) for k,(v,w) in sorted(idx.task_rows.items()) if v])
         missing=[]
-        prior=read('heldout')['rows']
+        prior=read('heldout'+suffix)['rows']
         for case in prior:
             row=price(data.index(omit=case['id']),case['keys'],set(case['goals']))
             control=case['budget'][str(size)]
@@ -159,7 +159,7 @@ def run():
             stats[name]['oversize']=sum(b>size for r in rows for c,b,n in r['steps'])
             print(size,name,dict(stats[name]),flush=True)
         out[str(size)]=dict(stats=stats,tests=tests)
-    emit('packing',dict(pilot=p,budgets=out))
+    emit('packing'+suffix,dict(pilot=p,budgets=out))
     c=census(idx)
     print(c['counts'])
     emit('cues',c)
