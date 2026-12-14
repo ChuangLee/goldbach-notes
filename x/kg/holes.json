@@ -73,17 +73,17 @@
 "note": "x/ideas 的判据是双侧统计量，x/rev 的世界是单侧权；没有提升，G 卡在假世界上的读数全空"
 },
 "tree": {
-"nodes": 275,
+"nodes": 308,
 "st": {
-"o": 142,
+"o": 168,
 "c": 34,
 "k": 21,
 "x": 12,
 "e": 9,
-"n": 57
+"n": 64
 },
-"open_without_pred": 99,
-"open": 142
+"open_without_pred": 125,
+"open": 168
 },
 "routes": {
 "coverage": {
@@ -158,7 +158,7 @@
 "notes": 68
 },
 "Bombieri asymptotic sieve": {
-"tree": 2,
+"tree": 3,
 "cards": 0,
 "notes": 12
 },
@@ -173,7 +173,7 @@
 "notes": 75
 },
 "Chowla / Liouville": {
-"tree": 19,
+"tree": 20,
 "cards": 2,
 "notes": 231
 },
@@ -267,7 +267,9 @@
 "N:CVoff",
 "N:HCforced",
 "N:SHwall",
-"N:EVbox"
+"N:EVbox",
+"N:MKforced",
+"N:MKwitness"
 ],
 "note": "无解侧另见 N 卡。N:CVoff 使用同一母体的碰撞预算，输入估计尚缺。"
 }

@@ -29,3 +29,7 @@
 {"id":"X15","offers":["joint-action"],"needs":["forced-mass"],"guard":"给单标记项取上界，须反转价格方向。"}
 {"id":"G20","offers":["signed-ledger","price-coordinate"],"needs":["divisor-index","marked-factor"],"guard":"价格只对整除行的线性读头成立。容差按行 √A_d 计，换成块均值要重算。"}
 {"id":"N12","offers":["divisor-index"],"needs":["price-coordinate"],"guard":"点世界绑定 N=2^14。权上限 2，降到 1.29 以下不可行。"}
+{"id":"X18","offers":["signed-ledger","divisor-index"],"needs":["marked-factor"],"guard":"同一真实素数源，同一模数归一化。剥掉标记须重算局部因子。"}
+{"id":"X19","offers":["layer-integral","row-tail"],"needs":["marked-factor","signed-ledger"],"guard":"对数折点放在余因子自己的中心。先求行内符号和再取绝对值。"}
+{"id":"X20","offers":["marked-factor","weighted-transition"],"needs":["layer-integral","row-tail","signed-ledger"],"guard":"前缀服从同一联合律。多对数带与固定正幂带须分开处理。"}
+{"id":"rev:MKjump","offers":["exit-intervention"],"needs":["marked-factor"],"guard":"只给深度表赋值。若要升级为实反射例子，须补全同余与稀少支撑条件。"}

@@ -1,5 +1,5 @@
 {
-"round": 17,
+"round": 18,
 "depth": 8,
 "multi_parent": {
 "GRH": [
@@ -133,15 +133,50 @@
 "EVtwo": [
 "EVpair",
 "EVfixed"
+],
+"MKcenter": [
+"MKshort",
+"MKfixed",
+"MKpoint",
+"MKsingle",
+"MKshape",
+"MKany",
+"MKadjacent"
+],
+"MKupper": [
+"MKfixed",
+"MKpoint",
+"MKsingle",
+"MKany",
+"MKadjacent"
+],
+"MKtail": [
+"MKpoint",
+"MKshape",
+"MKadjacent"
+],
+"MKan7": [
+"MKshort",
+"MKfixed",
+"MKpoint",
+"MKsecond"
+],
+"MKanchor": [
+"MKany",
+"MKadjacent"
+],
+"HLCN": [
+"ZP",
+"HLmu"
 ]
 },
 "cut_sizes": {
 "2": 15,
-"3": 6,
-"5": 2,
+"3": 8,
+"5": 5,
 "1": 29,
 "6": 2,
-"4": 1
+"4": 4
 },
 "cut_kills": [
 [
@@ -278,7 +313,7 @@ false,
 "price": {
 "unit": "pi(X)=1-B*(I(1/2))/B*(I(1/2)+X), B*=min cap of a prime-free selector world, data tolerance sqrt(sum f^2) (tau=1); pi=1: X alone leaves no prime-free world; shift_log2=log2(B*(th2,+X)/B*(th2)), None=+inf | r4: tol = tolerance class of the leaf's rows, piG = price with Type-I rows at G1; two-sided unit for tape statements: (cap B2*, window k) | r5: ledger leaves priced by their R3/R4 family | r7: SPEC priced by [B] job 59 (spectral bundle)",
 "classes": {
-"blind": 46,
+"blind": 63,
 "blind2:tape-linear AP data of any level; stripe worlds of cap 2/(1-4k/L) pass it for L<N/log^2: the edge to root uses f in {0,1}": 2,
 "w7": 5,
 "hard:RLd": 1,
@@ -313,7 +348,7 @@ false,
 "r7:II op-norm (degree 2)": 1
 },
 "priced_cuts": 32,
-"blind_cuts": 23
+"blind_cuts": 31
 },
 "tol": {
 "OLd": 0.02164,
@@ -327,15 +362,15 @@ false,
 "RC3c": 0.15533999999999998,
 "RC3d": 0.15533999999999998
 },
-"nodes": 275,
-"leaves": 208,
+"nodes": 308,
+"leaves": 232,
 "leaf_st": {
 "k": 21,
-"o": 107,
+"o": 124,
 "x": 10,
 "e": 9,
 "c": 7,
-"n": 54
+"n": 61
 },
 "kills": [
 [
@@ -366,10 +401,22 @@ false,
 ]
 ]
 ],
-"cuts": 55,
+"cuts": 63,
 "leaf_freq": [
 [
+"MKcenter",
+7
+],
+[
+"MKupper",
+5
+],
+[
 "EVcenter",
+4
+],
+[
+"MKan7",
 4
 ],
 [
@@ -382,6 +429,10 @@ false,
 ],
 [
 "EVtail",
+3
+],
+[
+"MKtail",
 3
 ],
 [
@@ -410,6 +461,10 @@ false,
 ],
 [
 "EVtwo",
+2
+],
+[
+"MKanchor",
 2
 ],
 [
@@ -685,6 +740,18 @@ false,
 1
 ],
 [
+"MKtri",
+1
+],
+[
+"MKlambda",
+1
+],
+[
+"MKmove",
+1
+],
+[
 "SHJ",
 1
 ],
@@ -697,6 +764,22 @@ false,
 1
 ],
 [
+"MKabs",
+1
+],
+[
+"MKan1",
+1
+],
+[
+"MKcost1",
+1
+],
+[
+"MKcost7",
+1
+],
+[
 "EVbias",
 1
 ],
@@ -706,6 +789,26 @@ false,
 ],
 [
 "EVratio",
+1
+],
+[
+"MKper",
+1
+],
+[
+"MKlinear",
+1
+],
+[
+"MKflat",
+1
+],
+[
+"MKmacro",
+1
+],
+[
+"MKonebox",
 1
 ],
 [
@@ -755,6 +858,23 @@ false,
 "II17",
 "K1",
 "MB41",
+"MKabs",
+"MKan1",
+"MKan7",
+"MKanchor",
+"MKcenter",
+"MKcost1",
+"MKcost7",
+"MKflat",
+"MKlambda",
+"MKlinear",
+"MKmacro",
+"MKmove",
+"MKonebox",
+"MKper",
+"MKtail",
+"MKtri",
+"MKupper",
 "MLB",
 "NA46",
 "NW",
@@ -846,7 +966,7 @@ false,
 "asym": 13,
 "ledger": 6,
 "cap": 3,
-"?": 15,
+"?": 23,
 "sign": 5,
 "?+cap": 1,
 "cap+deg2": 1,

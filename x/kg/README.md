@@ -4,6 +4,8 @@
 
 ```sh
 python3 x/kg start -k 4
+python3 x/kg start mark -k 1
+python3 x/kg sources rev:MK20
 python3 x/kg next --history
 python3 x/kg find '模三 六步'
 python3 x/kg find cut:C6
@@ -26,6 +28,10 @@ python3 -m unittest discover -s x/kg -p 'test_*.py'
 ```
 
 [探索记录与复用来源](research-shift.md)中，X07–X09 是三列绕数、整表擦除及四列临时格子，X10–X13 记录两条充分条件和一组反模型，X14–X15 区分历史读数与新门槛。`drift` 默认只读 R11。加 `--path` 时传入各阶段的 [名称,白票数,蓝票数] 数组。`erase` 的输入给三套边际和完整格子容量，不给原始权表。`--upper` 对补表运行。`start gates` 和 `start recipients` 分别给出正向工具和反例分支的下一问。
+
+## 按缺口反查文献
+
+用 `python3 x/kg sources rev:MK20` 先列出默认环境下的各条最小待补路径，再沿每项前提给出资料和适用缺口。`without_paper` 指本表尚未登记资料的前提。直接查询 `rev:MKjump` 这类诊断节点也可以。资料表在 [literature.jsonl](literature.jsonl)，按 `input`、`method`、`countermodel`、`limit`、`lead` 区分已用部件、借用方法、对照模型、适用限制与待查线索。`access` 记录查到的材料层级。每篇的 `gap` 记录还缺什么。引用边不会自动满足条件树的前提。
 
 ## 研究调度
 

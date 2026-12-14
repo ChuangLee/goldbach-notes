@@ -1,0 +1,74 @@
+{
+  "scale": 100000000,
+  "flat": {
+    "off_constant_ceiling": 49111006,
+    "diagonal": 50000000
+  },
+  "all_distances": {
+    "residual_ceiling": 84570,
+    "inverse_norm_ceiling": 517965639,
+    "retained_floor": 13672393
+  },
+  "triangular": {
+    "length": 7,
+    "inverse_norm_ceiling": 2772760005,
+    "residual_ceiling": 76,
+    "signs": "+-+-+-+",
+    "conditional_floor": 15340499
+  },
+  "one": {
+    "mark": 1,
+    "last_depth": 12,
+    "assumed_anchor": "3/2",
+    "assumed_one_sided_cost": "1/16",
+    "norm_ceiling": 517527600,
+    "residual_ceiling": 147119,
+    "conditional_floor": 17213170,
+    "positive_margin": true,
+    "scale": 100000000
+  },
+  "seven": {
+    "mark": 7,
+    "last_depth": 18,
+    "assumed_anchor": "3/2",
+    "assumed_one_sided_cost": "1/100",
+    "norm_ceiling": 3622693200,
+    "residual_ceiling": 170448,
+    "conditional_floor": 13261724,
+    "positive_margin": true,
+    "scale": 100000000
+  },
+  "parity": {
+    "A0": "0",
+    "A7": "2",
+    "scale": 100000000,
+    "k2_cost_floor": [
+      0
+    ],
+    "formal": true
+  },
+  "boundary_jump": {
+    "A0": "0",
+    "A7": "1",
+    "scale": 100000000,
+    "k2_cost_floor": [
+      69314718
+    ],
+    "formal": true
+  },
+  "gradual": {
+    "A0": "0",
+    "A7": "1",
+    "scale": 100000000,
+    "k2_cost_floor": [
+      9902102,
+      9902102,
+      9902102,
+      9902102,
+      9902102,
+      9902102,
+      9902102
+    ],
+    "formal": true
+  }
+}

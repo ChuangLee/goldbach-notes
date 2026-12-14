@@ -154,6 +154,42 @@ class Graph(unittest.TestCase):
         self.assertIn(('X19','detail','kg:research-even-bounds'), edges)
         self.assertIn(('X19','related','rev:EVbox'), edges)
 
+    def test_mark_paths_keep_independent_premises(self):
+        paths = lambda rnd: {frozenset(c[1]) for c in atlas.records("x/rev/cuts.jsonl")
+                             if c[0] == rnd}
+        added = {frozenset(keys.split()) for keys in (
+            'MKcenter MKan7 MKtri', 'MKlambda MKan7 MKmove',
+            'MKcenter MKupper MKan7 MKcost7', 'MKcenter MKupper MKan1 MKcost1',
+            'MKcenter MKupper MKan7 MKper MKtail',
+            'MKcenter MKupper MKanchor MKabs',
+            'MKcenter MKupper MKanchor MKlinear MKtail',
+            'MKcenter MKflat MKmacro MKonebox MKtail')}
+        self.assertEqual(paths(18),paths(17) | added)
+        graph = atlas.source_map(self.db,'rev:MK20')
+        self.assertEqual({frozenset(k[4:] for k in route) for route in graph['missing_routes']},
+                         added)
+        self.assertFalse(graph['without_paper'])
+        hit = graph['evidence']['rev:MKan7']
+        self.assertIn(dict(paper='paper:K1-v4',role='lead'),hit)
+        self.assertEqual(graph['papers']['paper:K1-v4']['access'],'secondary')
+        self.assertFalse(Context(*atlas.dataset()).why('rev:MK20')['active'])
+
+    def test_source_map_for_control(self):
+        report = atlas.source_map(self.db,'rev:MKjump')
+        self.assertEqual(report['missing_routes'],[])
+        self.assertIn(dict(paper='paper:Reichardt-A',role='countermodel'),
+                      report['evidence']['rev:MKjump'])
+        with self.assertRaises(ValueError):
+            atlas.source_map(self.db,'rev:missing-X20')
+
+    def test_r19_crosscheck_does_not_add_a_sufficient_route(self):
+        tree=atlas.dataset()[1]
+        self.assertEqual(tree['RAT']['kind'],'A')
+        for key in ('RAT19','HLCN','ZP'):
+            self.assertEqual(tree[key]['st'],'n')
+        self.assertIn(('rev:RAT19','related','rev:RAT'),
+                      set(self.db.execute("select a,rel,b from edge")))
+
     def test_il_handoff(self):
         graph = atlas.il_graph()
         ids = {x for x, in self.db.execute("select id from node where kind='il'")}

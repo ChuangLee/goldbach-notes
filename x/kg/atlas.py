@@ -107,6 +107,20 @@ def populate(db, fingerprint):
         title, body = block.strip().split('\n', 1)
         key = title.split()[1]
         node('src:'+key, 'source', title, body.strip(), src+'#'+key.lower())
+    # Sources describe how an estimate could be used. Only logic.program adds rules.
+    for paper in records('x/kg/literature.jsonl'):
+        name = 'paper:'+paper['id']
+        if paper['access'] not in {'text','abstract','preprint','secondary'}:
+            raise ValueError('unknown reading status '+name)
+        if not paper['url'].startswith('https://') or not paper['gap'].strip():
+            raise ValueError('missing source or applicability limit '+name)
+        node(name,'paper',paper['title'],paper,paper['url'])
+        for role, targets in paper['links'].items():
+            if role not in {'input','method','countermodel','limit','lead'}:
+                raise ValueError('unknown source role '+role)
+            for target in targets:
+                link(target,'cites',name)
+                link(target,'source:'+role,name)
     for fork in obj('x/ideas/forks.json'):
         key = fork['id']
         node(key, 'fork', fork['title'], fork, 'x/ideas/forks.json')
@@ -242,6 +256,26 @@ def populate(db, fingerprint):
     link('X19','proposes','rev:EV19')
     link('X19','related','rev:SHdrop','rev:EVbox','rev:EVfake')
     link('X19','related','rev:EVtwobox','rev:EVmix')
+    mark = 'x/kg/research-mark.md'
+    node('X20','construction','X20 · 标记后的同层比较与奇偶参数',read(mark),mark)
+    link('X20','detail','kg:research-mark','kg:research-mark-limit','kg:research-mark-step')
+    link('X20','detail','kg:research-mark-r19')
+    link('X20','related','bus:219','bus:220','rev:ZP','rev:HLCN','rev:RAT19')
+    link('rev:RAT19','related','rev:RAT','rev:RATc')
+    link('rev:ZP','related','rev:EVanalytic','rev:MKlinear')
+    link('rev:HLCN','related','rev:SHJ','rev:MKjump')
+    link('X20','uses','X19','X18','bus:214','bus:215','note:15-trajectory')
+    link('X20','proposes','rev:MK20')
+    link('X20','related','rev:EVtwobox','rev:EVmix','rev:MKrigid','rev:MKjump','rev:MKforced')
+    link('rev:MKcenter','related','rev:EVcenter','rev:SHmid')
+    link('rev:MKtail','related','rev:EVtail')
+    link('rev:MKmacro','related','rev:SHmid','rev:EVcap')
+    link('rev:MKlambda','related','rev:FI')
+    link('rev:MKrigid','related','rev:EVmix','rev:EVbox')
+    link('rev:MKjump','related','rev:SHdrop','rev:EVfake')
+    link('rev:MKper','related','rev:EVbias','rev:EVtwobox')
+    link('rev:MKlinear','related','rev:MKmove','rev:MKper','rev:MKabs')
+    link('rev:MKwitness','related','rev:MKforced','rev:MKjump')
     for i, (head, tail) in enumerate(program(model, rev)):
         name = 'rule:'+str(i)
         loc = 'x/rev/tree.jsonl' if head.startswith('rev:') else 'x/kg/model.json'
@@ -358,6 +392,32 @@ def connect(force=False, cache=None):
     finally:
         Path(tmp).unlink(missing_ok=True)
     return sqlite3.connect(path)
+
+
+def source_map(db, key):
+    """Report sources at each open premise. Never grant a premise by citation."""
+    from logic import Context
+    if not db.execute('select 1 from node where id=?',(key,)).fetchone():
+        raise ValueError('unknown graph node '+key)
+    routes = []
+    if key.startswith('rev:'):
+        ctx = Context(*dataset())
+        if key in ctx.labels:
+            routes = [[('rev:'+atom[2:]) if atom[1:2]==':' else atom
+                       for atom in sorted(path)] for path in ctx.missing(key)]
+    targets = {key} | {k for route in routes for k in route}
+    evidence, papers = {}, {}
+    for target in sorted(targets):
+        hits = []
+        for rel,pid,body in db.execute(
+                "select e.rel,n.id,n.body from edge e join node n on n.id=e.b "
+                "where e.a=? and e.rel like 'source:%' order by e.rel,n.id",(target,)):
+            row = json.loads(body)
+            hits.append(dict(paper=pid,role=rel.split(':',1)[1]))
+            papers[pid] = {k:v for k,v in row.items() if k not in ('links','id')}
+        evidence[target] = hits
+    return dict(goal=key, missing_routes=routes, evidence=evidence, papers=papers,
+                without_paper=sorted(t for t in targets-{key} if not evidence[t]))
 
 
 def stats(db):

@@ -1,0 +1,17 @@
+{
+  "ZP": {
+    "id": "ZP",
+    "stmt": "For large even N and the full prime set p<=N-2, the coefficient of z in the big-Omega polynomial counts ordered prime pairs. The R19 script restricts gcd(p,N)=1 and odd p, so can omit the diagonal. Small omega also counts prime powers.",
+    "src": "x/rev/gen/R19/zpoly.py; x/kg/research-mark-r19.md"
+  },
+  "HLCN": {
+    "id": "HLCN",
+    "stmt": "Separate targets for one N: sum Lambda(n) mu(N-n) over all n<N and Liouville on prime complements. The latter is read at z=-1 using big Omega, the former needs squarefree projection and a weight adjustment. A fixed positive shift alone does not supply these reflected estimates.",
+    "src": "x/il/R19.il; x/kg/research-mark-r19.md; arXiv:2610.20242 Remark 3"
+  },
+  "RAT": {
+    "id": "RAT19",
+    "stmt": "Gou-Wang-Xu Theorem 1.1 states the pointwise Goldbach asymptotic under GRH and RCD(omega_D). Related to existing RAT and EO. Keep both external assumptions visible.",
+    "src": "x/rev/gen/R19/nodes.jsonl (RAT); arXiv:2611.18825 Theorem 1.1"
+  }
+}

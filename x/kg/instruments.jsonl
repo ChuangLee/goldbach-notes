@@ -21,3 +21,6 @@
 {"id":"X18-fold","verdict":"combo","from":"Huang-Li + X17 + Aquila odd profile","does":"改变除数展开中的对数原点，使长边翻转后权重只依赖短除数和目标。用独立有限恒等式检查中央余量、倾斜概率与指数。","src":"x/rev/gen/X18/check.py"}
 {"id":"X18-area","verdict":"combo","from":"X18 one hinge + signed prefix integral","does":"对外给的跳量上界和遗漏面积上界，求允许区间内最小的前缀积分上界，返回两侧斜率。","src":"x/rev/gen/X18/area.py"}
 {"id":"X19-layers","verdict":"combo","from":"X18 complement fold + X01 pair tags + simplex Fourier integral","does":"用形式对数比较最大因子和最小两枚因子两种对折。为每个固定偶数层生成参考常数的有理区间，核对两个外给超额假设的余量和尾界指数。","src":"x/rev/gen/X19/layers.py"}
+{"id":"X20-transfer","verdict":"combo","from":"X19 simplex constants and common small-prime prefixes","does":"有理区间验证三角逆、有限多项式的全部系数和无限尾。给定奇数距离、远端上界和单侧误差，返回条件性下界。","src":"x/rev/gen/X20/transfer.py"}
+{"id":"X20-sources","verdict":"combo","from":"minimal Horn supports and tagged literature links","does":"按待补条件反查来源、读到的位置及适用缺口。把启发、反模型与可用部件分开。","src":"x/kg/atlas.py"}
+{"id":"X20-moments","verdict":"combo","from":"X20 marked powers, R19 labelled monomials and Dirichlet integrals","does":"把任意正整数幂的同层读数精确拆成逐枚更换的测试，给出有理系数和误差放大倍数。二因子层自动剔除偶数次冗余。","src":"x/rev/gen/X20/moments.py"}

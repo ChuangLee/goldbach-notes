@@ -4,7 +4,7 @@ import json
 import sqlite3
 import sys
 
-from atlas import connect, dataset, obj, records, retrieve, stats
+from atlas import connect, dataset, obj, records, retrieve, source_map, stats
 from logic import Context, EGraph
 from boundary import archived, compare
 from shift import blind, ladder, upper
@@ -17,6 +17,7 @@ def arguments():
     cmds = p.add_subparsers(dest='cmd', required=True)
     for command in ('build','stats','audit','equiv'):
         cmds.add_parser(command)
+    cmds.add_parser('sources').add_argument('key')
     for command in ('find','bridges','next','start'):
         sub = cmds.add_parser(command)
         sub.add_argument('-k','--limit',type=int,default=3 if command=='next' else 8)
@@ -139,6 +140,8 @@ def run(a):
     try:
         if a.cmd in ('build','stats'):
             return stats(db)
+        if a.cmd=='sources':
+            return source_map(db,a.key)
         if a.cmd=='find':
             return retrieve(db,a.query,a.limit,a.hops)
         if a.cmd=='bridges':
