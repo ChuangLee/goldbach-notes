@@ -1,0 +1,15 @@
+{
+ "base":"59a2b5b",
+ "after":["twins.json","twins-check.json","change.json"],
+ "task":"Use the twins lower-only chooser, unchanged public universe and count price. After D=2 compare exact action programs over the 31 parities of raw five-bit address differences, 1 answer bit per parity. A query may depend on the earlier answers. Report this interface separately from actual site reads, CPU, and the full ground-truth audit.",
+ "targets":["flag: D=2 and nonzero dx with no two safe sites at dx","map: return dx when flag, otherwise null"],
+ "priors":["ambient 32 differences with unit weights","possible differences from all physical pairs with weights equal to their multiplicity, no upper labels"],
+ "methods":["read all 5 raw bits","best fixed linear report on the same physical differences","optimal adaptive tree on ambient prior transported by the lower action profile","optimal adaptive program given physical addresses and multiplicities, exhaustive direct enumeration of the no-safe-pair rival using exactly the same observation interface"],
+ "prices":["count all total bits plus adaptive parity answers separately","count raw site visits per requested parity and share total scan across all five direct accumulators for a fused baseline","report planning and testing CPU on the same inputs separately without treating bits or seconds as joules"],
+ "frozen":"Tie break by least weighted sum of path lengths, then least worst depth, then least numerical parity in coordinates [first two sorted u^s, first two sorted v^s, outsider^s]. Public pair program and fixed program know the entire tile except the upper labels and only launch after D=2. Evaluate exact truth and actual pair count afterwards.",
+ "k":6,"tile":96,"bits":[1,2,3,4,5],
+ "bases":[18,19,20,21],
+ "offsets":[508,516,522,530,542,554,560,572,582,594,602,608,618,626,638,650],
+ "control":"same physical addresses, rotate within the same core and residue mod 210, all three checks repeated",
+ "test":"Verify every D=2 continuation on every physically possible pair. Retain all failures. Retain the first positive, first miss vs 5 and first case of nonoptimal transfer from the ambient prior if present. Missing D=2 occurrences are reported."
+}

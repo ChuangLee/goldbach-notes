@@ -18,3 +18,9 @@
 +9 X34 compare families with every dilation answer equal, but incompatible reuse cost at fixed physical addresses | via:ccec8b dbfe2d | src:experiments/X34/twins-plan.json
 ?8 X34 : the same physical right xor chooses two centered recodings with opposite unit-cap answers at triple demand | if:new real tile set, exactly eight safe sites | settle:one certified complete physical witness for both changes of coordinates | src:experiments/X34/twins-plan.json
 ?7 X34 : twin recoding on fixed sites survives right rotation | if:all 64 fresh sums with no moved sieve violations | settle:one certified rotated occurrence using the same lower map family | src:experiments/X34/twins-plan.json
+~ X34 : 149 twin recodings on 32 sums, 139 cases on 31 admit both once-only reports, two incompatible minima | was:730926 | outcome:hit | src:experiments/X34/twins.json experiments/X34/twins-check.json
+~ X34 : 126 rotated candidates, 108 nonvacuous on 28 sums, same family, zero eligibility violations | was:7191c8 | outcome:hit | src:experiments/X34/twins-check.json
++9 X34 synthesize an action from the same operation that prices the original and distinguishes future continuations | via:feac68 | src:experiments/X34/ask-plan.json
+?8 X34 : adaptive flag saves over one half of five-bit answers on the new exact grid | if:real D=2 cases, ambient transport | settle:twice ambient flag parity cost below 5 times number of cases, no errors | src:experiments/X34/ask-plan.json
+?8 X34 : implementing the actual mapping still saves on linear fixed readings | if:real D=2 cases, direct adaptive physical method | settle:actual map parity cost strictly below cheapest physical fixed reports, no errors | src:experiments/X34/ask-plan.json
+?6 X34 : using physical multiplicities improves on ambient transport on the rotated as well as real map test | settle:strictly fewer parity answer bits in both scans for map | src:experiments/X34/ask-plan.json
