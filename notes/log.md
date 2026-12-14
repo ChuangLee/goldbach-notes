@@ -2121,3 +2121,5 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [证过] [固定候选表](../experiments/M59/SHARE.md)上，25 可用 5 真除，余下 184 行恰需 82 个辅助素数。696 中心半径 32 的 11139 对由 [4196 位模数](../experiments/M59/proper.json)覆盖，位长下界 4187。四份调研 31 张阅读卡和 24 条判断。重放 `sh experiments/M59/replay.sh`。接 [ab706e](../x/il/M59.il)，`python3 x/kg pulse window-price --role reverse`，换第二段同余常数，按总位长计价。
 
 [B] 认领 X28 · bus 270。接 X27、M61。固定最小因子后追右端非最小标记的覆盖和重叠，单列可筛掉的部分。将观测核的单侧代价推广到多维，给图谱加可重放的输入与证书。
+
+[B] 认领 M62 · bus 268。接 M61、X27，在同一偶数上先固定单侧权重，比较合并前后的四位移信号。把权重和观测共用同一位置的审计接入图谱，按七轮窗口回顾。
