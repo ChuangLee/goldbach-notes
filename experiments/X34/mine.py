@@ -1,5 +1,6 @@
 """No parity test, sieve or arithmetic data enters the finite synthesis."""
 from collections import Counter
+from record import write
 from contextlib import closing
 import json
 from pathlib import Path
@@ -31,11 +32,6 @@ def mine(spec):
                 bucket['hardest'] = max(terms,key=lambda t:min(map(len,t['reads'])))
         result.append(bucket)
     return result
-
-
-def write(name,obj):
-    (HERE/(name+'.json')).write_text(json.dumps(obj,ensure_ascii=False,sort_keys=True,
-                                            separators=(',',':'))+'\n',encoding='utf8')
 
 
 if __name__=='__main__':

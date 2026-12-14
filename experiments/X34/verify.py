@@ -7,6 +7,7 @@ import json
 from math import gcd,isqrt,prod
 from operator import xor
 from pathlib import Path
+from record import write as save
 
 HERE=Path(__file__).resolve().parent
 A={0,30,29,27,23,15,7}
@@ -14,11 +15,6 @@ A={0,30,29,27,23,15,7}
 
 def read(name):
     return json.loads((HERE/(name+'.json')).read_text())
-
-
-def save(name,value):
-    (HERE/(name+'.json')).write_text(json.dumps(value,ensure_ascii=False,sort_keys=True,
-                                         separators=(',',':'))+'\n')
 
 
 def bits(v,d):

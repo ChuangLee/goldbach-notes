@@ -344,7 +344,7 @@ def revision(db,key):
     """Hash the transitive data inputs and interpreter without executing them."""
     import atlas
     inputs={}
-    modules={'terms','delta','logic','dilate','basis','future','spectrum','circuit','inquire','conclusion'}
+    modules={'terms','delta','logic','dilate','basis','future','spectrum','circuit','inquire','channel','conclusion'}
     def include(k):
         if k in inputs:
             return

@@ -46,7 +46,7 @@ def graph(files):
     return IL.graph(rows)
 
 
-def snapshot(db,commit):
+def snapshot(db,commit,with_scope=True):
     files=dict(archive(commit,'x/il','x/kg','x/rev/tree.jsonl','experiments','x/ideas/index.jsonl'))
     before=graph(files)
     corpus.schema(db)
@@ -55,7 +55,12 @@ def snapshot(db,commit):
     def add(k,kind,title,v,path):
         body=v if isinstance(v,str) else terms.code(v)
         row=(k,kind,title,body,path)
-        corpus.store(db,terms.project(row),kind,title,path,terms.digest(row),body)
+        t=terms.project(row)
+        if kind=='procedure' and not with_scope:
+            # The first frozen diagnostic exposed signatures only in this field.
+            # Both projections retain the exact same underlying procedure record.
+            t[3]=v['signature']
+        corpus.store(db,t,kind,title,path,terms.digest(row),body)
         nodes.add(k)
     for k,r in before['nodes'].items():
         path='x/il/'+r['file']
@@ -113,11 +118,11 @@ def questions(old,end):
             yield k,claim.strip(' :'),ids
 
 
-def replay(commit,probes=(),future=False,end=Q['baseline']):
+def replay(commit,probes=(),future=False,end=Q['baseline'],with_scope=True):
     out=[]
     peers=defaultdict(list)
     with closing(sqlite3.connect(':memory:')) as db:
-        g=snapshot(db,commit)
+        g=snapshot(db,commit,with_scope)
         old=recall.Memory(g)
         s=attention.Search(db)
         items=list(questions(g,end)) if future else []
@@ -164,14 +169,14 @@ def source_match():
     return dict(cut=Q['archive'],goal=goal,sites=sites,hits=hits)
 
 
-if __name__=='__main__':
+def batch(with_scope):
     result={
-       'edits':replay(Q['baseline'],Q['probes']),
-       'old_alias':replay(Q['archive'],Q['earlier']),
-       'later':replay(Q['archive'],future=True),
-       'earlier':replay('7c94a63d21f4b4304e8d29bb7a3b5d9cb5c99309',future=True,end=Q['archive']),
+       'edits':replay(Q['baseline'],Q['probes'],with_scope=with_scope),
+       'old_alias':replay(Q['archive'],Q['earlier'],with_scope=with_scope),
+       'later':replay(Q['archive'],future=True,with_scope=with_scope),
+       'earlier':replay('7c94a63d21f4b4304e8d29bb7a3b5d9cb5c99309',future=True,end=Q['archive'],with_scope=with_scope),
        'first':replay('5148ef7aa4d2c3a1fa540d221e714978712f23ca',future=True,
-                      end='7c94a63d21f4b4304e8d29bb7a3b5d9cb5c99309'),
+                      end='7c94a63d21f4b4304e8d29bb7a3b5d9cb5c99309',with_scope=with_scope),
     }
     for k,v in result.items():
         print(k,v['n'],v['top5'])
@@ -179,4 +184,9 @@ if __name__=='__main__':
             print(v['rows'])
     result['source']=source_match()
     print('source',result['source']['sites'],[x[0] for x in result['source']['hits']])
-    write('history',result)
+    return result
+
+
+if __name__=='__main__':
+    write('history',batch(False))
+    write('history-scope',batch(True))

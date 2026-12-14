@@ -5,13 +5,11 @@ information. Log loss is for those new addresses only. Each reader makes
 a normalized prediction. A row's feedback can only affect later forecasts.
 """
 from collections import Counter,defaultdict
-from functools import lru_cache
 from math import fsum,log2,sqrt
 from pathlib import Path
 import re
 import subprocess
 
-import attention
 import experience
 import recall
 import terms
@@ -106,6 +104,25 @@ def update(old,forecasts,targets,share=1/16):
 
 def uniform(names):
     return {k:1/len(names) for k in names}
+
+
+def restart(weights):
+    """Open a new file with a half-share of the calibrated prior."""
+    return unit({k:(v+1/len(weights))/2 for k,v in weights.items()})
+
+
+def transfer(local,foreign,links):
+    """Route a quarter of explicitly bound probability. Residue stays local."""
+    if not local:
+        return {}
+    flow=Counter()
+    for k,p in foreign.items():
+        reach=sorted(set(links.get(k,()))&local.keys())
+        if reach:
+            for u in reach:
+                flow[u]+=p/(4*len(reach))
+    residue=1-fsum(flow.values())
+    return {k:residue*p+flow[k] for k,p in local.items()}
 
 
 def grams(s):

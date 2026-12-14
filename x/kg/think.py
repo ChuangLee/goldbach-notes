@@ -15,9 +15,9 @@ import terms
 
 def arguments(argv):
     p=argparse.ArgumentParser(prog='python3 x/kg think',description=__doc__)
-    p.add_argument('action',nargs='?',default='board',help='board, schema, audit, pack, get, compare, run, match, search or a draft')
+    p.add_argument('action',nargs='?',default='board',help='board, schema, audit, pack, unpack, get, compare, run, match, read, follow, search or a draft')
     p.add_argument('items',nargs='*')
-    p.add_argument('--tier',choices=['front','core','claims','decisions','atlas','all'],default='core')
+    p.add_argument('--tier',choices=['front','mind','core','claims','decisions','atlas','all'],default='mind')
     p.add_argument('--bytes',type=int)
     p.add_argument('--work',help='use prior lines of this IL file as the working context')
     p.add_argument('--read',action='append',default=[],help='earlier il:ID read in this session')
@@ -85,8 +85,9 @@ def board(db,graph):
     negative=list(db.execute("select id from unit where sign='x' order by id"))
     return dict(agenda=header.get('agenda'),selected=header.get('focus'),
                 open_routes=len(frontier),unit_counts=count,negative=len(negative),fields=terms.KEYS,
-                entry=['think schema','think pack --tier front','think pack --tier claims','think pack --tier core',
-                       'think search DRAFT --work ROUND --peer PRIOR','think get ID --raw','think compare ID ID',
+                entry=['think schema','think pack --tier front','think pack --tier mind','think unpack SLOT < packet',
+                       'think pack --tier claims','think pack --tier core',
+                       'think read DRAFT --work ROUND','think follow ID','think search DRAFT --work ROUND --peer PRIOR','think get ID --raw','think compare ID ID',
                        'think match term:inverse','think run term:root','think run term:refine',
                        'state action-equivalence','think audit'])
 
@@ -95,12 +96,35 @@ def main(argv):
     a=arguments(argv)
     if a.program and a.action!='run':
         raise ValueError('--program is for run')
+    if a.action=='unpack':
+        import kernel
+        head,rows=kernel.parse(sys.stdin.read())
+        if a.items:
+            index={r[0]:i for i,r in enumerate(rows)}
+            def resolve(s):
+                i=int(s) if s.isdecimal() else index.get(s,-1)
+                if not 0<=i<len(rows):
+                    raise ValueError('unknown slot or key '+s)
+                return [i,*rows[i]]
+            return dict(id=head['id'],selected=[resolve(s) for s in a.items])
+        return dict(header=head,rows=rows)
     if a.action=='schema':
         spec=json.loads((atlas.HOME/'operations.json').read_text())
         if set(spec['operations'])!=set(terms.ARITY):
             raise ValueError('incomplete operation registry')
         return dict(spec,arity=terms.ARITY)
     with closing(atlas.connect()) as graph:
+        if a.action=='pack' and a.tier=='mind':
+            import kernel
+            return kernel.render(graph,a.bytes if a.bytes is not None else 600000)
+        if a.action in ('read','follow'):
+            import reading
+            if a.action=='read':
+                return reading.spend(graph,' '.join(a.items),a.work,a.peer,a.read,
+                                     a.bytes if a.bytes is not None else 6000,a.k)
+            if not a.items or any(not graph.execute('select 1 from node where id=?',(k,)).fetchone() for k in a.items):
+                raise ValueError('follow expects known graph addresses')
+            return reading.expand(graph,a.items)
         if a.action=='run':
             if len(a.items)!=1:
                 raise ValueError('run needs a term ID')

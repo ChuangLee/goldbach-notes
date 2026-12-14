@@ -1,0 +1,346 @@
+{
+  "id": "X34-address",
+  "date": "2026-12-15",
+  "question": "用实际访问的旧地址更新记忆，能否压低寻找前例的成本？怎样把主要结论、工具、边界和出处一起带走？",
+  "targets": [
+    "X34",
+    "tool:X34-address",
+    "tool:X34-read",
+    "tool:X34-mind"
+  ],
+  "aliases": [
+    "首访",
+    "连续预测",
+    "程序签名",
+    "寻址",
+    "词典压缩",
+    "会话推荐",
+    "引用预测",
+    "session recommendation",
+    "context aware citation recommendation",
+    "fixed share",
+    "prequential coding",
+    "cross-lingual retrieval",
+    "lossless prompt compression",
+    "front coding",
+    "TOON"
+  ],
+  "queries": [
+    "\"session-based\" recommendation nearest neighbor adaptive sequence session KNN simple baselines site:arxiv.org",
+    "\"context-aware citation recommendation\" citing contexts graph temporal citation retrieval 2026 site:arxiv.org",
+    "\"associative recall\" agent memory retrieval episodic knowledge graph personalized PageRank HippoRAG 2026 site:arxiv.org",
+    "\"retrieval\" \"recency\" cognitive activation base level associative retrieval session ACT-R recommendation arxiv.org",
+    "\"prequential coding\" online mixture of experts log loss fixed share arxiv",
+    "\"tracking the best expert\" universal code switch distribution log loss arxiv",
+    "\"HippoRAG 2\" associative graph retrieval multi hop arxiv 2026",
+    "site:arxiv.org \"Switching\" \"Fixed Share\" \"log loss\" Koolen de Rooij universal distribution expert sequence priors",
+    "site:arxiv.org cross lingual information retrieval bilingual relevance feedback pseudo document expansion 2026",
+    "site:arxiv.org session based recommendation reset short-term long-term preferences combining personalized sessions context cold start",
+    "site:arxiv.org token efficient lossless serialization LLM input data TOON 2026 tables compact structured data",
+    "site:arxiv.org lossless prompt compression fact graph lossless context compression symbols lossless structured LLM"
+  ],
+  "scope": "以已知的前缀、旧库、旧引用和访问数量为条件。首访标签来自跨文件 via 和跨轮 steps.from。图边、原文和计算时间另计。",
+  "next": "找出需要对应坐标变换才能找回的首访。给同类变换保留至少一个无效条件，换一批新工作再测。",
+  "facts": [
+    {
+      "id": "first",
+      "grade": "推过",
+      "relation": "component",
+      "statement": "同一工作的旧访问可按地址保留。所有新的读取地址属于剩余集合，每一行揭晓前同时计分，揭晓后按实际花掉的地址更新读法。",
+      "scope": "按显式引用验收。无引用和遗漏的前例不在标签中。数字是给定输入的逐地址对数损失。",
+      "locator": "address.Readers.predict，address_replay.observations",
+      "sources": [
+        "tool:X34-address",
+        "il:ac18b9",
+        "paper:X34-SBGNN",
+        "paper:X34-Session",
+        "paper:X34-Empirical",
+        "paper:X34-CiteGCN",
+        "paper:X34-Hybrid",
+        "paper:X34-MissingCite",
+        "paper:X34-Reservoir",
+        "paper:X34-Zoology",
+        "paper:X34-Distributed",
+        "paper:X34-CiteBart",
+        "paper:X26-HippoRAG"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-terms.reading",
+          "kind": "branch",
+          "move": "给各读法的旧地址得分归一，保持同一行各目标揭晓前互不可见。",
+          "guard": "旧快照只含当时已经存在的记录。"
+        }
+      ]
+    },
+    {
+      "id": "switch",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "17 种读法对每个旧地址分配正概率。每次揭晓一个地址后按给它的概率更新权重，再把 1/16 的质量均匀摊回。",
+      "scope": "地址成本为负二进制对数之和。相同待查文本和历史供所有读法共享。",
+      "locator": "address.update / mix，address_replay.run",
+      "sources": [
+        "il:ac18b9",
+        "term:reader-il",
+        "term:reader-fact",
+        "paper:X34-Switch",
+        "paper:X34-Prequential",
+        "paper:X34-HNCode",
+        "paper:X34-Tracking",
+        "paper:X34-NonStat",
+        "paper:X34-Chunk",
+        "paper:X34-ActR",
+        "paper:X34-Retention"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-address.first",
+          "kind": "derive",
+          "move": "混合预测后计分，反馈再选下次混合。",
+          "guard": "不把目标出现前的预测回写。"
+        }
+      ]
+    },
+    {
+      "id": "il",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "旧前缀在五席内命中 21/69。切换混合命中 30/69，地址成本从 492.70221 降至 428.22331 位。",
+      "scope": "IL 的 44 条旧失误已查过。调研表先见过总数和几个例子，在 749b7f5 冻结排序代码。99 条跨轮记录有 2 条已读，M67-zero.fraction 的一步在 06b0fdf 补记。",
+      "locator": "address-il.json#methods.switch",
+      "sources": [
+        "il:456253",
+        "term:visits-il"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-address.switch",
+          "kind": "test",
+          "move": "按同一前缀和读额回放全部首次访问。",
+          "guard": "每次从旧快照重建地址域。"
+        }
+      ],
+      "measure": {
+        "metric": "首次引用命中数",
+        "target": {
+          "method": "switch",
+          "slots": 5
+        },
+        "domain": {
+          "label": "il",
+          "first_visits": 69,
+          "queries": 56,
+          "slots": 5
+        },
+        "file": "experiments/X34/address-il.json",
+        "sha256": "ffaa6f8269a7f27895beb9cb0e74a7f0b205864e82760eeb679c45333c8d0899",
+        "at": [
+          "methods",
+          "switch",
+          "hits"
+        ],
+        "value": 30
+      }
+    },
+    {
+      "id": "fact",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "旧前缀在五席内命中 24/96。切换混合命中 30/96，地址成本从 678.99116 降至 644.47721 位。",
+      "scope": "IL 的 44 条旧失误已查过。调研表先见过总数和几个例子，在 749b7f5 冻结排序代码。99 条跨轮记录有 2 条已读，M67-zero.fraction 的一步在 06b0fdf 补记。",
+      "locator": "address-fact.json#methods.switch",
+      "sources": [
+        "il:cbe017",
+        "term:visits-fact"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-address.switch",
+          "kind": "test",
+          "move": "按同一前缀和读额回放全部首次访问。",
+          "guard": "每次从旧快照重建地址域。"
+        }
+      ],
+      "measure": {
+        "metric": "首次引用命中数",
+        "target": {
+          "method": "switch",
+          "slots": 5
+        },
+        "domain": {
+          "label": "fact",
+          "first_visits": 96,
+          "queries": 90,
+          "slots": 5
+        },
+        "file": "experiments/X34/address-fact.json",
+        "sha256": "521db34c1162bc71f551293d087e2a793131c71e5a369f6e3704c9a6900315ef",
+        "at": [
+          "methods",
+          "switch",
+          "hits"
+        ],
+        "value": 30
+      }
+    },
+    {
+      "id": "cost",
+      "grade": "数值",
+      "relation": "boundary",
+      "statement": "调研引用等权混合命中 28/96，641.93585 位，切换混合多命中两次却多花约 2.54 位。",
+      "scope": "首五席的 0/1 收益与全表对数损失分别定价。",
+      "locator": "address-fact.json#methods",
+      "sources": [
+        "il:3d82e6"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-address.fact",
+          "kind": "break",
+          "move": "把首五席优化与全地址代价放在相同反馈流上。",
+          "guard": "同一个旧库和目标。"
+        }
+      ]
+    },
+    {
+      "id": "reset",
+      "grade": "数值",
+      "relation": "boundary",
+      "statement": "继承的背景权重占 90.07% 时，四个文本通道都排第一的判断被排到第十。新文件开头回放一半均匀权重，IL 从 30 降至 25，调研仍 30，后者 1200 字节可送达 29 条。",
+      "scope": "检验后 IL 保留切换混合，调研在换文件时释放一半权重。已入当前工作的记录只做会话恢复。",
+      "locator": "transition.json#il 与 fact，reading.predict",
+      "sources": [
+        "il:f76043",
+        "il:748443",
+        "term:restart-fact",
+        "paper:X34-Inter",
+        "paper:X34-LongShort",
+        "paper:X34-Conversational"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-address.il",
+          "kind": "break",
+          "move": "逐个文件换初始权重，记录退化与修复。",
+          "guard": "五个新地址，复访地址另计。"
+        }
+      ]
+    },
+    {
+      "id": "pair",
+      "grade": "数值",
+      "relation": "boundary",
+      "statement": "原始证据边让中英文诊断的两个相关地址都排第一。整批重排在 IL 没有多找到，调研净失一条。单列直接文字与文献关联，按实际字节计费。",
+      "scope": "关联边只代表有出处。重排以新文件起始权重为基线。",
+      "locator": "transition.json#diagnosis，reading.anchors",
+      "sources": [
+        "il:8eae04",
+        "il:162eae",
+        "term:restart-replay",
+        "paper:X34-CLQuery",
+        "paper:X34-CLAlign",
+        "paper:X34-Pseudo",
+        "paper:X34-SupportChain",
+        "paper:X34-SHREK",
+        "paper:X34-HippoCode"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-address.reset",
+          "kind": "repair",
+          "move": "原始文献和判断的已知关联独列，不代替首访预测。",
+          "guard": "不能把已存在的明边当成首次猜中。"
+        }
+      ]
+    },
+    {
+      "id": "packet",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "七种记录只存一次约定字段。判断短号从正文恢复，同文后判保留位置。表间引用和方法来源用包内整数回填。渲染后对每个字段和地址解码核对。",
+      "scope": "含文献可用处与缺口，IL 部分条件、正式结论和范围、工具和程序说明、规律、可执行项。原始文件、步骤细节和反向树按稳定 ID 取。",
+      "locator": "kernel.projection / render / parse，test_reading.Packet",
+      "sources": [
+        "tool:X34-mind",
+        "paper:X34-ONTO",
+        "paper:X34-Notation",
+        "paper:X34-TOON",
+        "paper:X34-Dict",
+        "paper:X34-LCM",
+        "paper:X34-LoPace",
+        "paper:X29-BRIEF"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-terms.record",
+          "kind": "derive",
+          "move": "把并存的旧语法先投成行再缩短，最后比较所有投影值。",
+          "guard": "只用相同包内序号；跨版本用稳定 ID。"
+        }
+      ]
+    },
+    {
+      "id": "scope",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "只在程序主检索字段加适用条件，12 条改写问题的前五从 9 到 10。首次分歧是两份周期报告的中文问题。",
+      "scope": "两套投影保留相同原始档案。问题在阅读旧文后改写。",
+      "locator": "history.json#edits，history-scope.json#edits，history.snapshot",
+      "sources": [
+        "tool:X34-memory",
+        "proc:X30-joint-test"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-terms.reading",
+          "kind": "test",
+          "move": "固定快照、问题、正文与索引，仅改变程序的主字段。",
+          "guard": "旧诊断同时重放。"
+        }
+      ]
+    }
+  ],
+  "reading_log": {
+    "read": [
+      "paper:X34-ActR",
+      "paper:X34-CLAlign",
+      "paper:X34-CLQuery",
+      "paper:X34-Chunk",
+      "paper:X34-CiteGCN",
+      "paper:X34-Conversational",
+      "paper:X34-Dict",
+      "paper:X34-Distributed",
+      "paper:X34-Empirical",
+      "paper:X34-HNCode",
+      "paper:X34-HippoCode",
+      "paper:X34-Hybrid",
+      "paper:X34-Inter",
+      "paper:X34-LCM",
+      "paper:X34-LoPace",
+      "paper:X34-LongShort",
+      "paper:X34-MissingCite",
+      "paper:X34-NonStat",
+      "paper:X34-Notation",
+      "paper:X34-ONTO",
+      "paper:X34-Prequential",
+      "paper:X34-Pseudo",
+      "paper:X34-Reservoir",
+      "paper:X34-Retention",
+      "paper:X34-SBGNN",
+      "paper:X34-SHREK",
+      "paper:X34-Session",
+      "paper:X34-SupportChain",
+      "paper:X34-Switch",
+      "paper:X34-TOON",
+      "paper:X34-Tracking",
+      "paper:X34-Zoology"
+    ],
+    "reused": [
+      "paper:X26-HippoRAG",
+      "paper:X29-BRIEF",
+      "paper:X34-CiteBart"
+    ],
+    "pending": []
+  }
+}
