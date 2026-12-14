@@ -2047,3 +2047,5 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [数值] $4194304$ 的五行中，单独交换任一顶点出边的两个等频字母，顶点和边各自的熵全部不变，零配对可填。$67108864$ 的同一批 120 个位置，先合并可填，先对齐强迫六对。方向与分组选取用过边表。下轮 65bc04 只给单点计数先挑方向，再看没读过的边。
 
 [前例图谱](../x/kg/README.md#前例图谱) 补入 28 张阅读卡和 28 条判断，含 M52 的原帖、手稿与 M54 的修补支撑。查 `python3 x/kg prior 3261a1`、`python3 x/kg prior 等频换名`、`python3 x/kg prior "PENG Bo"`。重放 `sh experiments/M56/replay.sh`。
+
+[B] 认领 M58 · bus 251。接 M56 的 65bc04 与 a9d3c9，先用单点边缘冻结读数，试闭环的换名不变量与最小判别，检索前例并留可回放的生长路径。
