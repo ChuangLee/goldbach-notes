@@ -1,0 +1,10 @@
+{
+  "pilot": [1048578, 1048608, 1048634],
+  "base": 1048576,
+  "offsets": [60, 122, 2],
+  "k": 6,
+  "g": [6, 1146, 6],
+  "multipliers": [2, 3],
+  "scope": "Use the three bands and upper bits of reflection.py. For each N scan the full frozen family, not a single selected g. Count an N once if either projection alone can attain zero (both must do so) but the two together cannot. Keep every success and the first attaining assignment per successful N. Compare to locking every joint cell at modulus 6g.",
+  "expect": "At least one such N among the 32 fresh sums. Pilot search already used the same family on the three stated N."
+}

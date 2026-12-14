@@ -230,11 +230,53 @@
         ]
       ],
       "bet": "d317741ef6fafe00edeba54eb85eb3ca1018cd68322c5c684c9be19d6cec5d99"
+    },
+    {
+      "id": "83dffa",
+      "plan": "join-plan.json",
+      "data": "join.json",
+      "path": [
+        "holdout"
+      ],
+      "guard": [
+        [
+          [
+            "sums"
+          ],
+          "=",
+          32
+        ],
+        [
+          [
+            "trials"
+          ],
+          "=",
+          6112
+        ]
+      ],
+      "expect": [
+        [
+          [
+            "separated"
+          ],
+          ">=",
+          1
+        ],
+        [
+          [
+            "verified"
+          ],
+          ">=",
+          1
+        ]
+      ],
+      "bet": "44b664926cbc0c94074830e8d6a617424e14aa5f75dc8fec710f200a2a653b09"
     }
   ],
   "files": {
     "plan.json": "1700e7c552f7172d4ece86aa42d824fa1fb6fb10781d1ee9e9876fda70d5f7cf",
     "repair-plan.json": "41d242effff6824fd99617ae7e7035471eb090a5943a7ffb20c06446a6eb1219",
-    "challenge.json": "dd5008505e0e54da1418fe4d8217cd2d9514cf4e0b2270b088ddb06a7d561709"
+    "challenge.json": "dd5008505e0e54da1418fe4d8217cd2d9514cf4e0b2270b088ddb06a7d561709",
+    "join-plan.json": "51c68f78330a4eb8e2011a2070aca3cd601135c2910684c4387cf970ba33b1f6"
   }
 }
