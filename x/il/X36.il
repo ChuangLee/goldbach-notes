@@ -1,0 +1,3 @@
++9 X36 recover decisions and their corrections from the set of actions about to run | via:1dcca1 8eae04 7dfc97 | src:experiments/X36/entry.json
+?7 X36 : the old selected operations recover the shared X35 measurement and the other three used facts in one closed packet | if:discard task name, first three suggested programs, earlier snapshot, 4096 bytes | settle:compare complete bodies and later judgments to the fixed X35 reading record | src:experiments/X36/plan.json
+?5 X36 : predicting applicable actions from the statement also improves blind top-five retrieval without increasing address bits | if:temporal first contact across different works | settle:compare first targets and surprise to the restart scheme across all windows | src:experiments/X36/plan.json

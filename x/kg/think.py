@@ -15,7 +15,7 @@ import terms
 
 def arguments(argv):
     p=argparse.ArgumentParser(prog='python3 x/kg think',description=__doc__)
-    p.add_argument('action',nargs='?',default='board',help='board, schema, audit, pack, unpack, get, compare, run, match, idea, read, follow, search or a draft')
+    p.add_argument('action',nargs='?',default='board',help='board, schema, audit, pack, unpack, get, compare, run, prepare, cues, match, idea, read, follow, search or a draft')
     p.add_argument('items',nargs='*')
     p.add_argument('--tier',choices=['front','mind','core','claims','decisions','atlas','all'],default='mind')
     p.add_argument('--bytes',type=int)
@@ -148,6 +148,9 @@ def main(argv):
                 return lexicon.fit(kernel.render(graph,8_000_000),lexicon.encoder(),a.tokens,
                                    budget,a.literal_claims)
             return kernel.render(graph,budget)
+        if a.action in ('prepare','cues'):
+            import briefing
+            return briefing.live(graph).prepare(a.items,a.bytes if a.bytes is not None else 4096,a.action=='cues')
         if a.action in ('read','follow'):
             import reading
             if a.action=='read':

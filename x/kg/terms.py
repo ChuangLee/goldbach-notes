@@ -15,7 +15,7 @@ import dilate
 
 KEYS = ('id','op','inputs','domain','out','rival','evidence')
 ARITY = {'branches':1,'layer':1,'encode':1,'revise':1,'balance':0,'recover':2,'channel':1,'stop':1,'circuit':1,'inquire':1,'future':1,'challenge':2,'twins':0,'json':0,'learn':2,'predict':2,'spectrum':1,'fill':1,'basis':1,'literal':0,'assert':0,'reject':0,'ask':0,'bits':0,'take':1,'join':None,
-         'schedule':1,'select':2,'profile':1,'combine':2,'advance':1,
+         'cues':1,'schedule':1,'select':2,'profile':1,'combine':2,'advance':1,
          'population':1,'order':1,'reply':1,'decode':1,'dilate':1,'minus':2,'dual':1,'effects':2,'separate':2,'distinguish':1,
          'transpose':1,'missing':1,'project':1,'canon':1,'call':1,'edits':1}
 
@@ -208,6 +208,9 @@ def run_op(t, xs, db):
     if op=='decode':
         import decode as decoder
         return decoder.solve(xs[0],p)
+    if op=='cues':
+        import cue
+        return cue.solve(xs[0],p)
     if op in ('schedule','select','profile','combine','advance'):
         import schedule
         return {'schedule':schedule.solve,'select':schedule.select,'profile':schedule.profile,
@@ -398,6 +401,8 @@ def revision(db,key):
             modules.update(['procedure','reflection'])
         if t[1] in ('schedule','select','profile','combine','advance'):
             modules.add('schedule')
+        if t[1]=='cues':
+            modules.add('cue')
         for a in t[2]:
             include(a)
     include(key)
