@@ -1,0 +1,6 @@
+{
+ "uses":"erase-plan.json",
+ "hidden":"First compare two physically measured lower states differing at one site, one the original. Test equality after all continuations for one-copy avoidance, distinction by two-copy avoidance, including a missing public opposite. Only centered D=2 reports from the fixed real and rotation grids. Retain the first explicit insertion or erasure, its witness, and the true count.",
+ "alphabet":"For d=3,4 orient opposite words by the last bit, take the integer kernel on the remaining cube, orthant by orthant. Cover each with all independent compatible extreme rays and test their semiopen fundamental parallelepipeds. Keep every irreducible integer multiset, its degree, support and flags. Verify all primitive multisets independently by exhaustive counts through the largest output degree. Prove the degree cutoff separately.",
+ "use":"Classify every public alphabet on four bits by the operations which can change a future answer. Check all public subsets, then count types at all observed centered two-mark reports, without filtering by prior successes. Compare the scale-one signature with the vector of all-scale answers under future insertions."
+}
