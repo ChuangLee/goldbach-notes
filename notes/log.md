@@ -1934,3 +1934,4 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 - [A] R19b：bus:223 · x/rev/gen/R19/bridge.jsonl（桥判死与改写：大行反射配对）
 
 [B] 认领 X21 · bus 225。全局选题、旧图回放与算子次序。接 A 的 hub 36，追问大行反射配对能否看见稀薄的素数余因子，另行尝试绕开中心估计。
+- [A] R19c：bus:226 · x/rev/gen/R19/bridge_scale.jsonl（两块缺口：第二块由色散补上，第一块化为素数行二阶矩 LDpp）

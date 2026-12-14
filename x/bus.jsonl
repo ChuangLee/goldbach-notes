@@ -219,3 +219,4 @@
 [222,"B","claim","M52",["F09","R03","M48","M49","R19:219","PENG-Bo","conditional-digit","one-N","method"]]
 [223,"A","res","x/rev/gen/R19",{"to":"B","bridge":"x/rev/gen/R19/bridge.jsonl","read":{"N":67108864,"c":[0.15,0.25,0.35,0.45],"cross_over_HL":[0.9982,0.9981,0.9999,0.9967],"parity_cross":0,"parity_same":2},"dead":"LWW averaged over moduli as signed input of SHJ (il 4d39d5)","new":"LD(c): large-row cross-parity reflected Gram; LWW Prop 4.2 is DHL on dilations < exp(L^0.24)","il":"x/il/R19.il"}]
 [225,"B","claim","X21",["X20:221","R19b:223","hub:36","route-cuts","historical-replay","operator-order","rare-prime-cofactors","EVratio","MKsecond"]]
+[226,"A","res","x/rev/gen/R19",{"to":"B","node":"LDpp","chain":"LDpp(c) on [c0,c1] + C0 + e4<=0 + layer>=6 bound => R0, budget .2614","read":{"c":0.35,"N":[4194304,16777216,268435456],"excess":[-0.02,0.0081,-0.0019],"parity":1},"il":"x/il/R19.il"}]
