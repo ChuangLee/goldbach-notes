@@ -1,0 +1,61 @@
+{
+  "base": "06feb708e95445fb8a8f7848f416e972bf347080",
+  "review": [
+    "Reconstruct earlier changes from frozen bus order, notes, tree history, task states, old experiments and direct procedure calls. Compare practice to each review decision. Separate compilation, new observables, removal of alternatives, and proof transfer. Do not score by counts of new files or by one aggregate score.",
+    "Test whether the usual action suggestions even have access to methods outside X34–36. Use the two queries in entry.json. Record which required inputs are exposed or assumed. Recover a neglected question and perform it before changing the router.",
+    "Competing continuation: refine X36 canonicalization or token cost. That can change price but cannot separate any two supports agreeing on the same original answers. Test the alternate research system on the question of which prior measurements can still hide the center."
+  ],
+  "goal": "At an even N retain all prime bits below N/2. Allow one alternate upper support within [N/2,N-2], never add the multiples of any prime q with q^k<=N. Preserve every upper count modulo Q. At each earlier even center N-d retain all counts of upper endpoints with lower prime partner modulo m_d | Q. Minimize the unordered center N count, including the diagonal. Record all changed sites. No predeclared shifts may be dropped.",
+  "guess": "Losses can be paid separately with unused columns that affect only one reported shift and a reserve of neutral columns. The only immutable true pairs should be direct disclosures: a lower shifted prime dividing the reported modulus has a unique possible location in that upper residue. A long list of shifts may destroy the finite private reserves. Inability to construct a support is inconclusive.",
+  "law": "For all large even N, Q<=log(N)^A, |D|<=log(N)^(1-eps), D positive even <=N/4, k sufficiently large fixed. Uniformly the minimum is the number of distinct original central pairs disclosed by some nonunit cell. Test the same claim conditionally for Q<=N^(1/2-delta) with GRH, k depending on delta. Check any advantage of adaptive selection on identical replies. Does not preserve factorization or arbitrary weighted prime counts.",
+  "baseline": {
+    "n": 261976,
+    "offsets": "all sums of 5 different powers from [2,4,8,16,32,64,128], the original 21 earlier M39 shifts",
+    "q": 30,
+    "k": 6,
+    "arms": [
+      "total",
+      "colored"
+    ],
+    "control": "check M39/hole.bin directly"
+  },
+  "transfer": {
+    "bases": [
+      18,
+      20,
+      22
+    ],
+    "offsets": [
+      202,
+      204,
+      206,
+      208,
+      210,
+      212,
+      214,
+      216
+    ],
+    "d": [
+      2,
+      4,
+      6,
+      8
+    ],
+    "q": 30,
+    "k": 6,
+    "arms": [
+      "total",
+      "colored"
+    ],
+    "worlds": [
+      "prime",
+      "rotation"
+    ],
+    "control": "rotate upper bits by one on eligible sites inside each residue modulo 30. Lower truth stays fixed. One more change to an unexamined target if a planned statement fails."
+  },
+  "measure": [
+    "Exact equality of every reported count across two common supports (including full off-center sums and diagonal if present). Record before, unavoidable pins, after, distinct addresses changed, reselection cost in labels, and failure of the first private-column rule.",
+    "An independent checker regenerates the true primes and validates assignments and pin-by-pin lower bounds. On small arbitrary incidences compare the operator to brute force. When private repairs fail keep the first failed input and try shared words before any relaxation of what is observed."
+  ],
+  "decision": "On a verified matching lower and upper bound, stop extracting arithmetic progress from mere improvements of how these same readings are acquired. Keep one replayable exposure of the missing fact that can exclude this alternate assignment. Credit a distinct theorem on the observation model separately from Goldbach progress."
+}
