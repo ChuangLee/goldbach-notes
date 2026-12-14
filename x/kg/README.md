@@ -288,3 +288,11 @@ sh experiments/M67/replay.sh
 [数值] [冻结回放](../../experiments/M67/frames.json) 在 M67 开工版本的四个任务、四个角色上重放，覆盖包括核心、已登记数值、工具、动作和全组对照。4096 字节下旧分配完整 0/16，整组分配 14/16，再提取公共条件及缩短引用达到 16/16。3072 字节只能完整交付 6/16，十帧明确标缺。四个任务参与了策略调整。`frames.py --freeze` 输出当前快照的成本，保留原有 `costs.json` 可独立重放旧样本。`team.py` 在新增任务上分别复核正向价格、反向反演与对手置换，按当前证据合并。
 
 索引提交前会再核对输入摘要。若构建中途发生新文件暂存等变化，丢弃本次临时库并自动重建一次。连续两次变化会报错，旧快照保持可读。格式错误直接报告。
+
+## X30 · 两个报告能否共享同一个赋值
+
+用 [同一向量上的双周期](research-X30.md) 复现从单模零解到联立正下界的例子。用 `python3 x/kg state joint-periods` 取交接，`python3 x/kg run @X30-join` 给出两行价格及达到它的赋值摘要。只想判正可用 `@X30-cuts`。任意一对周期可从 `reflect` 接 `independent`，乘积表不合格时结论仍是未知。不同偶数的存在性搜索要同时记录总尝试、入选数、命中数及不同偶数数。
+
+普通边际用 M66 的 `layers`。有公开标记时可从 `panel` 接 `ladder`、`rankladder` 或 `opengrid`，再接 `relabel`、`seal` 和 `levels`。相邻形状可用 `chord`。撤去标记用 `shed`，后接 `cut8`。见 `python3 x/kg run @X30-primary` 和 `@X30-shed`。
+
+`python3 x/il/il.py judge X30` 核对实验计划、问句、整数条件和裁决。`python3 x/il/il.py replay x/il/X30.il` 重新执行绑定了 expect 的程序。用 `sh experiments/X30/replay.sh` 重建算术读数并与保存的结果逐项比较。

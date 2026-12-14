@@ -172,3 +172,18 @@ python3 x/kg grow fact:X28-cover.screen --to fact:X30-orbit.wide
 python3 x/kg pulse joint-periods
 python3 x/kg fibers X30-orbits
 ```
+
+### 九　合入 M65、M66 后的交叉复查
+
+[推过] [M66](../../experiments/M66/) 已独立给出非负边际、正反容量相同时的分层公式和最优值随层数的曲线。第一节与它在这个范围重合。X30 保留一般的带符号行列和以及 $A\ne B$ 的标记情形。不能把 M66 的曲线结论直接移到扩大后的范围。[transfer.py](../../experiments/X30/transfer.py) 对五张普通表分别运行残量最短路和分层最大流，核对最强单层与最终价格。`M66-signed` 得到 2210。再把 X29 的原程序只换整数输入，主例 32 个、双开放复测 16 个同址合计分别为 106474 与 52431。逐个等于前面列出的合并基准。
+
+[数值] 把最后一项预测交给 [M65 的 expect](../il/expect.py) 独立重放。第二个算法 `periodcuts` 直接按 $x\bmod6g$ 建格。两单模皆允许零后，查两行是否有 $r_i>\sum_j\min(c_j,C_{ij})$。与第六节的最小费用分配分别实现。对每一个新偶数比对入选组数及所有命中 $g$，两法一致。`expect` 另验 21/32 和原存在性判据，`judge` 复算预登记条件与其余六条。交叉复核发生在原始读数落盘之后。
+
+```sh
+python3 x/kg run @X30-primary
+python3 x/kg run @X30-join
+python3 x/kg run @X30-cuts
+python3 x/kg run @X30-independent
+python3 x/il/il.py replay x/il/X30.il
+python3 x/kg state chain-support
+```

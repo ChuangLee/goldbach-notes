@@ -490,6 +490,36 @@
         "rev:XNap"
       ],
       "steps": []
+    },
+    {
+      "id": "replay",
+      "relation": "local",
+      "statement": "M65 的 expect 用单行割重算存在性裁决。每个偶数入选组数和全部成功周期与区间法相符。",
+      "scope": "事后独立算法，复用同一组 32 个新偶数。",
+      "locator": "X30 九",
+      "sources": [
+        "kg:research-X30",
+        "tool:M65-expect",
+        "proc:X30-cuts",
+        "il:98f84c"
+      ],
+      "targets": [
+        "rev:XNjoin"
+      ],
+      "steps": [
+        {
+          "from": "fact:X30-orbit.test",
+          "kind": "test",
+          "move": "用模 6g 序号和单行割独立复算。",
+          "guard": "所有 191 个周期每个偶数均查。"
+        },
+        {
+          "from": "fact:X30-chain.judge",
+          "kind": "branch",
+          "move": "将问句裁决与程序重算分别登记。",
+          "guard": "执行程序指纹不等于注册时间。"
+        }
+      ]
     }
   ]
 }

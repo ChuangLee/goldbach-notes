@@ -55,6 +55,9 @@ def catalog():
                    '固定小端与共同粗核外全部位置。',['tool:X30-reflect'])
     yield item('collision','单模标签碰撞',[['fiber','X30-orbits'],['separate']],
                '摘要作相等键，另有直方图逐项校验。',['fiber:X30-orbits','tool:X30-reflect'])
+    yield item('cuts','按行割重算首个新偶数的全部周期',
+               [['reflect',1048636,6],['periodcuts',6,1146,6]],
+               '先检查单模，再找单行缺口。仅判正。',['tool:X30-reflect','il:98f84c'])
     yield item('independent','检查分数运输表能否安全取整',
                [['reflect',1048636,6],['independent',120,180]],
                '只给足以判零的方向。失败时返回未知。',['tool:X30-reflect','il:dee1c0'])

@@ -38,6 +38,14 @@ class Joint(unittest.TestCase):
         with self.assertRaises(ValueError):
             reflection.independent(s,65537,65536)
 
+    def test_cut_domain(self):
+        for args in ((6,5,1),(6,10,3),(1,257,1)):
+            with self.assertRaises(ValueError):
+                reflection.cuts(None,*args)
+        code=[['reflect',1048608,6],['periodcuts',156,156,6]]
+        summary=vm.execute(code)['verified']
+        self.assertEqual(summary,dict(eligible=1,separated=1,successes=[156]))
+
     def test_two_receipts(self):
         code=[['reflect',1048608,6]]
         joined=vm.execute(code+[['cross',156]])['verified']

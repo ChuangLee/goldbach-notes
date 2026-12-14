@@ -102,6 +102,7 @@ class Partition:
 
 OPS={
     'reflect':('start','halfinterval',('reflectionN','roughness')),
+    'periodcuts':('halfinterval','reading',('crossbase','crossbase','crossbase')),
     'independent':('halfinterval','reading',('modulus','modulus')),
     'cross':('halfinterval','reading',('crossbase',)),
     'residues':('halfinterval','partition',('modulus',)),
@@ -112,6 +113,9 @@ OPS={
 def step(op,args,data,receipt):
     if op=='reflect':
         return Source(*args)
+    if op=='periodcuts':
+        receipt.update(world='row cut audit',verified=cuts(data,*args))
+        return
     if op=='independent':
         receipt.update(world='fractional feasibility',verified=independent(data,*args))
         return
@@ -244,3 +248,35 @@ def independent(source,p,q):
     return dict(periods=[p,q],gcd=g,lcm=a*q,overloaded=bad,
                 max_excess=max(0,int(excess.max())),
                 verdict='unknown' if bad else 'zero-attainable')
+
+def cuts(source,first,last,stride):
+    """Independent decision by row cuts, without optimizing the overlap value.
+
+    Index directly by residues modulo 6g. In the two-row transportation
+    problem, the empty and full cuts are automatic once columns fit.
+    """
+    import numpy as np
+    if any(type(z)!=int or not 1<=z<=32768 for z in (first,last,stride)) or \
+            last<first or (last-first)%stride or (last-first)//stride>=256:
+        raise ValueError('expected 1..256 common divisors')
+    n,x=source.n,source.x
+    share=x[source.prime[n-x]]
+    safe=x[~source.prime[x]]
+    def band(z):
+        return (4*z>=n).astype(np.int64)+(32*z>=9*n)
+    b1,b2=band(share),band(safe)
+    eligible=0
+    found=[]
+    for g in range(first,last+1,stride):
+        def table(z,b):
+            # Axis order is band, common residue, mod-2 digit, mod-3 digit.
+            hist=np.bincount(b*(6*g)+z%(6*g),minlength=18*g)
+            return hist.reshape(3,6,g).transpose(0,2,1)[:,:,[0,4,2,3,1,5]].reshape(-1,2,3)
+        demand,C=table(share,b1),table(safe,b2)
+        r,c=demand.sum(2),demand.sum(1)
+        if np.any(r>C.sum(2)) or np.any(c>C.sum(1)):
+            continue
+        eligible+=1
+        if np.any(r>np.minimum(C,c[:,None,:]).sum(2)):
+            found.append(g)
+    return dict(eligible=eligible,successes=found,separated=int(bool(found)))

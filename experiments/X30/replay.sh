@@ -12,7 +12,9 @@ fi
 for step in trial repair orbits challenge join product catalog; do
     "$py" -B "$step.py"
 done
+"$py" -B transfer.py
 "$py" -B ../../x/il/il.py judge X30
+"$py" -B ../../x/il/il.py replay ../../x/il/X30.il
 "$py" -B ../../x/kg/reuse.py --audit-all X30-
 "$py" -B - <<'PY'
 from trial import HERE,sys

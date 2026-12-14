@@ -1,4 +1,6 @@
 from copy import deepcopy
+from pathlib import Path
+from tempfile import TemporaryDirectory
 import unittest
 
 import il
@@ -18,6 +20,18 @@ class Decisions(unittest.TestCase):
                 judge.apply(dict(result=data),rule)
         with self.assertRaises(ValueError):
             judge.at([4],[-1])
+
+    def test_altered_plan(self):
+        src=il.ROOT/'experiments'/'X30'
+        with TemporaryDirectory() as base:
+            record=Path(base)/'experiments'/'X30'
+            record.mkdir(parents=True)
+            (record/'judge.json').write_bytes((src/'judge.json').read_bytes())
+            for name in ('plan.json','repair-plan.json','challenge.json','join-plan.json'):
+                (record/name).write_bytes((src/name).read_bytes())
+            (record/'join-plan.json').write_text('{}')
+            with self.assertRaisesRegex(ValueError,'changed plan join-plan.json'):
+                judge.audit(base,'X30',[])
 
     def test_audit(self):
         rows=list(il.lines(il.files([])))

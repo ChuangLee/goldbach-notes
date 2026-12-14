@@ -373,6 +373,37 @@
         "rev:XNprice"
       ],
       "steps": []
+    },
+    {
+      "id": "transfer",
+      "relation": "local",
+      "statement": "M66 的普通表分层解与带标记求解器在撤去标记的五张表上一致，同址重跑 X29 原程序 32 与 16 例逐一复得合并基准。",
+      "scope": "M66 域内复核。只替换 X29 程序的 N。",
+      "locator": "X30 九",
+      "sources": [
+        "kg:research-X30",
+        "tool:M66-layers",
+        "proc:M66-signed",
+        "proc:X29-real",
+        "proc:X30-profile"
+      ],
+      "targets": [
+        "rev:XNprice"
+      ],
+      "steps": [
+        {
+          "from": "fact:M66-depth.curve",
+          "kind": "test",
+          "move": "对相同整数边际分别运行两种证书。",
+          "guard": "只用非负边际和对称容量。"
+        },
+        {
+          "from": "fact:X30-chain.control",
+          "kind": "test",
+          "move": "在同一地址以原始标记重编码。",
+          "guard": "比较输入指纹。"
+        }
+      ]
     }
   ]
 }
