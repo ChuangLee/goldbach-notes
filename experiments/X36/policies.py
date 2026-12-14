@@ -27,7 +27,7 @@ def exposure():
 
 
 def compile_graph(jobs,orders=False):
-    assert all(len(g)==16 and 0<max(g)<=2 and sum(g)<=20 for g in jobs)
+    assert all(len(g)==16 and 0<max(g)<=2 and sum(g)<=24 for g in jobs)
     assert read('weighted-plan')['priors']==[[1,4],[1,2],[3,4]]
     raw=' '.join(map(str,truth(65535)))+'\n'+''.join(f'{mask(d)} {mask(d,2)}\n' for d in jobs)
     with TemporaryDirectory() as temp:

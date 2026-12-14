@@ -113,7 +113,7 @@ struct Graph {
             buf[m++]={lo,hi,B(w),can[w]};
         }
         assert(m);
-        if(rows.size()>6000000 || edges.size()>75000000)
+        if(rows.size()>8000000 || edges.size()>78000000)
             throw std::runtime_error("orbit graph exceeds in-memory limits");
         U id=rows.size(),start=edges.size();
         edges.insert(edges.end(),buf,buf+m);

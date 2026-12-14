@@ -64,9 +64,9 @@ struct Strategy {
         assert(sum%d==0);
         return mass+sum/d;
     }
-    Strategy(const Graph &graph,int yes,int den):g(graph),table(g.rows.size()),u(yes),d(den),mass(1) {
-        for(U i=0;i<g.width;i++) mass*=d; // d<=4, width<=20
-        for(U i=0;i<g.rows.size();i++) solve(i);
+    Strategy(const Graph &graph,int yes,int den,bool orders):g(graph),table(orders?0:g.rows.size()),u(yes),d(den),mass(1) {
+        for(U i=0;i<g.width;i++) mass*=d; // 24 * 4^25 < 2^55
+        for(U i=0;i<table.size();i++) solve(i);
     }
     void solve(U k) {
         const Vertex &v=g.rows[k];
@@ -135,12 +135,19 @@ struct Strategy {
         } while(std::next_permutation(order.begin(),order.end()));
         assert(i==120);
         std::vector<Orders> result(g.rows.size());
+        std::vector<W> cost(g.rows.size(),0);
         for(U k=0;k<g.rows.size();k++) {
             auto &v=g.rows[k];
-            if(!v.live) result[k].set();
+            if(!v.live) { result[k].set(); continue; }
+            cost[k]=INF;
             for(U t=v.start;t<v.end;t++) {
                 auto &m=g.edges[t];
-                if(fee(table[m.a].free,table[m.b].free)==table[k].free)
+                W price=fee(cost[m.a],cost[m.b]);
+                if(price<cost[k]) {
+                    cost[k]=price;
+                    result[k].reset();
+                }
+                if(price==cost[k])
                     result[k]|=result[m.a]&result[m.b]&legal[v.live][m.can];
             }
         }
@@ -236,25 +243,26 @@ int main(int argc,char **argv) {
         U active,pair;
         std::vector<Position> requests;
         std::vector<size_t> starts;
+        std::vector<U> roots;
         while(std::cin>>active) {
             if(!(std::cin>>pair) || !active || active>=ALL || (pair&~active))
                 throw std::runtime_error("invalid mask");
             Position p{active,0,pair};
-            if(p.width()>20) throw std::runtime_error("too many addresses");
+            if(p.width()>24) throw std::runtime_error("too many addresses");
             g.width=std::max(g.width,U(p.width()));
             requests.push_back(p);
-            g.visit(p);
+            roots.push_back(g.visit(p));
             starts.push_back(g.rows.size());
         }
         std::cout<<g.rows.size()<<" "<<g.edges.size()<<" "<<g.eligibility.size()<<"\n";
         for(size_t n:starts) std::cout<<n<<" ";
         std::cout<<"\n"<<std::flush;
+        if(orders) {g.ids.clear(); g.ids.rehash(0);}
         for(Pair prior:{Pair{1,4},Pair{1,2},Pair{3,4}}) {
-            Strategy s(g,prior[0],prior[1]);
+            Strategy s(g,prior[0],prior[1],orders);
             if(orders) {
                 auto ok=s.priorities();
-                U transform=0;
-                for(Position p:requests) std::cout<<ok[g.locate(p,transform)]<<"\n";
+                for(U root:roots) std::cout<<ok[root]<<"\n";
             } else for(Position p:requests) {s.send(p); std::cout<<"\n";}
         }
     } catch(const std::exception &e) {
