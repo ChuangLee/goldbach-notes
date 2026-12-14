@@ -26,9 +26,7 @@ def exposure():
     return main,extra,old
 
 
-def build():
-    main,extra,old=exposure()
-    jobs=extra+[tuple(m['counts']) for m in old]
+def compile_graph(jobs,orders=False):
     assert all(len(g)==16 and 0<max(g)<=2 and sum(g)<=20 for g in jobs)
     assert read('weighted-plan')['priors']==[[1,4],[1,2],[3,4]]
     raw=' '.join(map(str,truth(65535)))+'\n'+''.join(f'{mask(d)} {mask(d,2)}\n' for d in jobs)
@@ -37,9 +35,17 @@ def build():
         subprocess.run([os.environ.get('CXX','c++'),'-std=c++17','-O3','-Wall','-Wextra',
                         str(HERE/'residual.cpp'),'-o',exe],check=True)
         t=monotonic()
-        lines=subprocess.check_output([exe],input=raw,text=True).splitlines()
+        args=[exe,'--orders'] if orders else [exe]
+        lines=subprocess.check_output(args,input=raw,text=True).splitlines()
         print('plan seconds',round(monotonic()-t,4),
               'max child RSS',resource.getrusage(resource.RUSAGE_CHILDREN).ru_maxrss)
+    return lines
+
+
+def build():
+    main,extra,old=exposure()
+    jobs=extra+[tuple(m['counts']) for m in old]
+    lines=compile_graph(jobs)
     states,moves,eligibility=map(int,lines[0].split())
     sizes=list(map(int,lines[1].split()))
     assert len(sizes)==len(jobs) and len(lines)==2+3*len(jobs)

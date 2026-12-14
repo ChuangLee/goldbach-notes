@@ -2,12 +2,14 @@
 // Restore the original word order before resolving ties of the six policies.
 #include <algorithm>
 #include <array>
+#include <bitset>
 #include <cassert>
 #include <cstdint>
 #include <iostream>
 #include <limits>
 #include <map>
 #include <stdexcept>
+#include <string>
 #include <unordered_map>
 #include <vector>
 
@@ -117,6 +119,33 @@ struct Strategy {
             }
         }
     }
+    using Orders=std::bitset<120>;
+    std::vector<Orders> priorities() const {
+        // A resolved job never returns. The first still live in an order
+        // therefore remains in charge until the selected job is finished.
+        Orders legal[32][32];
+        std::array<int,5> order{0,1,2,3,4};
+        int i=0;
+        do {
+            for(int live=1;live<32;live++) {
+                int j=*std::find_if(order.begin(),order.end(),[&](int w){return live>>w&1;});
+                for(int can=1;can<32;can++) if(can>>j&1) legal[live][can].set(i);
+            }
+            ++i;
+        } while(std::next_permutation(order.begin(),order.end()));
+        assert(i==120);
+        std::vector<Orders> result(g.rows.size());
+        for(U k=0;k<g.rows.size();k++) {
+            auto &v=g.rows[k];
+            if(!v.live) result[k].set();
+            for(U t=v.start;t<v.end;t++) {
+                auto &m=g.edges[t];
+                if(fee(table[m.a].free,table[m.b].free)==table[k].free)
+                    result[k]|=result[m.a]&result[m.b]&legal[v.live][m.can];
+            }
+        }
+        return result;
+    }
     int walk(Position pos,U support,int mode,int held=-1) {
         U transform=0;
         U id=g.locate(pos,transform);
@@ -190,9 +219,11 @@ struct Strategy {
 };
 }
 
-int main() {
+int main(int argc,char **argv) {
     std::ios::sync_with_stdio(false);
     try {
+        bool orders=argc==2 && std::string(argv[1])=="--orders";
+        if(argc>1 && !orders) throw std::runtime_error("optional --orders");
         std::vector<B> truth(ALL);
         for(U i=0;i<ALL;i++) {
             U t;
@@ -220,7 +251,11 @@ int main() {
         std::cout<<"\n"<<std::flush;
         for(Pair prior:{Pair{1,4},Pair{1,2},Pair{3,4}}) {
             Strategy s(g,prior[0],prior[1]);
-            for(Position p:requests) {s.send(p); std::cout<<"\n";}
+            if(orders) {
+                auto ok=s.priorities();
+                U transform=0;
+                for(Position p:requests) std::cout<<ok[g.locate(p,transform)]<<"\n";
+            } else for(Position p:requests) {s.send(p); std::cout<<"\n";}
         }
     } catch(const std::exception &e) {
         std::cerr<<e.what()<<'\n';
