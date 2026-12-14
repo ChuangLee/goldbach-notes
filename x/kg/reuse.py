@@ -2,6 +2,7 @@
 
 Example: python3 x/kg/reuse.py C4 rev:SCrect 'gain graph' 1103.2879
          python3 x/kg/reuse.py --audit X25-rectangle
+         python3 x/kg/reuse.py --audit-all [X25-]
 """
 import argparse
 from collections import defaultdict
@@ -64,6 +65,39 @@ def audit(db,survey):
                 cards=cards,next=doc['next'])
 
 
+def audit_all(db,prefix=''):
+    """Reconcile each sheet independently, then deduplicate cards across sheets."""
+    keys=[key for key, in db.execute("select id from node where kind='survey' order by id")
+          if key.startswith('survey:'+prefix)]
+    if not keys:
+        raise ValueError('no surveys matching '+prefix)
+    group=defaultdict(set)
+    inferred=[]
+    errors={}
+    count=0
+    for key in keys:
+        try:
+            row=audit(db,key)
+        except ValueError as exc:
+            errors[key]=str(exc)
+            continue
+        if not row['ok']:
+            errors[key]={k:row[k] for k in ('missing','uncited','unlogged') if row[k]}
+        if not row['explicit']:
+            inferred.append(key)
+        count+=row['knowledge']
+        for card in row['cards']:
+            group[card['stage']].add(card['id'])
+    # A paper listed as pending in one sheet may already have been read in another.
+    seen=set()
+    counts={}
+    for stage in ('read','reused','pending','inferred'):
+        counts[stage]=len(group[stage]-seen)
+        seen.update(group[stage])
+    return dict(ok=not errors,sheets=len(keys),knowledge=count,distinct_cards=len(seen),
+                by_stage=counts,without_ledger=inferred,errors=errors)
+
+
 def batch(db,queries,limit=5):
     """Match exact IDs and sheet aliases independently. No implied proof edges."""
     aliases=defaultdict(set)
@@ -122,13 +156,17 @@ def main():
     parser=argparse.ArgumentParser(description=__doc__)
     parser.add_argument('queries',nargs='*')
     parser.add_argument('--audit')
+    parser.add_argument('--audit-all',nargs='?',const='',metavar='PREFIX')
     parser.add_argument('-k',type=int,default=5)
     args=parser.parse_args()
-    if bool(args.audit)==bool(args.queries):
-        parser.error('specify search terms or --audit SURVEY')
+    if sum((bool(args.audit),bool(args.queries),args.audit_all is not None))!=1:
+        parser.error('specify search terms, --audit SURVEY or --audit-all [PREFIX]')
     db=atlas.connect()
     try:
-        result=audit(db,args.audit) if args.audit else batch(db,args.queries,args.k)
+        if args.audit_all is not None:
+            result=audit_all(db,args.audit_all)
+        else:
+            result=audit(db,args.audit) if args.audit else batch(db,args.queries,args.k)
     finally:
         db.close()
     print(json.dumps(result,ensure_ascii=False,indent=2))

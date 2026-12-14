@@ -47,11 +47,16 @@ class Coverage(unittest.TestCase):
     def test_x22_separate_scopes(self):
         ctx = Context(*atlas.dataset())
         target = 'rev:SC22'
-        self.assertEqual(survey(ctx,target)['paths'],6)
-        self.assertEqual(survey(ctx,target,['o:SCscreen'])['paths'],2)
+        self.assertEqual(survey(ctx,target)['paths'],7)
+        self.assertEqual(survey(ctx,target,['o:SCscreen'])['paths'],3)
         self.assertEqual(survey(ctx,target,['o:SCdist'])['paths'],4)
         self.assertEqual(survey(ctx,target,['o:SCbase','o:SCdist'])['paths'],0)
-        self.assertEqual(survey(ctx,target,['o:SCflip'])['paths'],5)
+        self.assertEqual(survey(ctx,target,['o:SCflip'])['paths'],6)
+        for atom in ('o:RXfreeze','o:RXmc'):
+            self.assertEqual(survey(ctx,target,[atom])['paths'],6)
+        self.assertIn(frozenset(('o:RXfreeze','o:RXmc','o:SCdist')),ctx.missing('rev:R0'))
+        self.assertFalse(any({'o:RXodd','o:RX196','o:RXpsd'} & path
+                             for path in ctx.missing('rev:R0')))
 
     def test_m57_calibration_path(self):
         ctx = Context(*atlas.dataset())

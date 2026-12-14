@@ -1,0 +1,228 @@
+{
+  "id": "X25-odd",
+  "date": "2026-12-14",
+  "question": "固定和互逆表左右合并后，奇环能迫使同奇偶配对吗，哪些奇数倍可由实际素数实现？",
+  "targets": [
+    "X25",
+    "rev:RXodd",
+    "rev:RXtri",
+    "rev:RXmany",
+    "rev:SCparity"
+  ],
+  "aliases": [
+    "奇环",
+    "odd cycle",
+    "odd circuit packing",
+    "fractional odd cycle packing",
+    "edge-disjoint odd cycles",
+    "frustration index",
+    "bipartite double cover",
+    "余因子三角形",
+    "Liouville coloring",
+    "三个素因子",
+    "奇数倍"
+  ],
+  "queries": [
+    "prime factors Goldbach odd cycles fixed sum graph",
+    "exactly three prime factors binary goldbach",
+    "maxcut fractional odd circuit packing",
+    "signed graph frustration index bipartite all negative",
+    "two prime linear forms Bombieri Vinogradov dimension 2 lower bound",
+    "M33",
+    "M56",
+    "SCparity",
+    "rev:SCrect"
+  ],
+  "scope": "全负图、容量装填及普通筛法有可直接复用的部分。所查范围里没有直接给出在互逆余因子上满足全部区间限制的三角形族。",
+  "next": "检查二次筛的模数、辅助因子和最后互素条件。固定 N 的问题移交 X25-cut，不能把可变 N 的计数当作逐 N 的质量。",
+  "reading_log": {
+    "read": [
+      "paper:CG-odd",
+      "paper:CS-frustration",
+      "paper:Ford-lower33"
+    ],
+    "reused": [
+      "paper:Zas-sign",
+      "paper:KT-BV",
+      "paper:WZS-26"
+    ],
+    "pending": []
+  },
+  "facts": [
+    {
+      "id": "merge",
+      "relation": "implied",
+      "statement": "全负边约束能同时满足，当且仅当合并后的图为二分图。实际余因子奇偶着色若每条边异色，图中就没有奇环。",
+      "scope": "图可二分不保证实际 λ 就是恰当着色。两个副本未合并时读不到奇环。",
+      "locator": "Zaslavsky §5.4 p.23，Cappello–Steffen 摘要。",
+      "sources": [
+        "paper:Zas-sign",
+        "paper:CS-frustration",
+        "kg:research-rectangle-odd"
+      ],
+      "targets": [
+        "rev:RXodd",
+        "rev:SCparity"
+      ],
+      "steps": [
+        {
+          "from": "fact:X25-rectangle.sign",
+          "kind": "translate",
+          "move": "把两个位置代表同一个余因子的顶点合并，只要求相邻顶点异色。",
+          "guard": "左右使用同一份标记规则。"
+        }
+      ],
+      "map": "给每个合并顶点赋 λ(u)，同一条边两个标签各乘一次 −1，乘积不变。把异色作为全负边的平衡条件。"
+    },
+    {
+      "id": "pack",
+      "relation": "component",
+      "statement": "给每条边设容量，任何奇环装填的总权是同色边总容量的下界。",
+      "scope": "只用双计数。按整数分解计数时合并全部重复标记和反向。不能调用特殊图类的等号。",
+      "locator": "Conforti–Gerards 引言、Thm 1、p.5 容量定义。",
+      "sources": [
+        "paper:CG-odd",
+        "kg:research-rectangle-odd"
+      ],
+      "targets": [
+        "rev:RXodd",
+        "rev:RX196"
+      ],
+      "steps": [
+        {
+          "from": "fact:X25-odd.merge",
+          "kind": "derive",
+          "move": "将每环的一条同色边累加。",
+          "guard": "按目标对象设置容量，逐次计算经过的次数。"
+        }
+      ]
+    },
+    {
+      "id": "det",
+      "relation": "local",
+      "statement": "[推过] k=det(D)/N 与环长同奇偶，替换列子式的最大公因子为 |k|。",
+      "scope": "顶点必须互素于 N，相邻点互素，全部标签为奇数。",
+      "locator": "第一节，odd.py cycle。",
+      "sources": [
+        "kg:research-rectangle-odd",
+        "il:892d29",
+        "tool:X25-odd"
+      ],
+      "targets": [
+        "rev:RXodd",
+        "rev:RXgcd"
+      ],
+      "steps": [
+        {
+          "from": "fact:X25-rectangle.primitive",
+          "kind": "derive",
+          "move": "沿环排列列指标，模 2 检查全 1 列重量。",
+          "guard": "删一列后其余列独立。"
+        }
+      ]
+    },
+    {
+      "id": "examples",
+      "relation": "local",
+      "statement": "[数值] 27206 有 k=1 的 CC 三角形，10232 有 k=3 的 CC 三角形。",
+      "scope": "只有第一种乘积和等于原 N。两者都只测试整数上的精确异色要求。",
+      "locator": "第二节，odd.json samples。",
+      "sources": [
+        "kg:research-rectangle-odd",
+        "il:a42c1a",
+        "tool:X25-odd"
+      ],
+      "targets": [
+        "rev:RXtri",
+        "rev:RXodd"
+      ],
+      "steps": [
+        {
+          "from": "fact:X25-odd.det",
+          "kind": "test",
+          "move": "由标签和子式恢复偶数，再反查每条模逆和 Ω 奇偶。",
+          "guard": "保留 C/B 门槛与非最小标记限制。"
+        }
+      ]
+    },
+    {
+      "id": "chen",
+      "relation": "boundary",
+      "statement": "至多两个素因子的加权结果无法单独给两端恰为三个素因子的分解，更不规定三个余因子共用同一个和。",
+      "scope": "用作检索对照。k>1 时六标签还原的是 kN。",
+      "locator": "Wang–Zhu–Song Thm 1.1。",
+      "sources": [
+        "paper:WZS-26",
+        "kg:research-rectangle-odd"
+      ],
+      "targets": [
+        "rev:RXtri",
+        "rev:RXmany"
+      ],
+      "steps": []
+    },
+    {
+      "id": "sieve",
+      "relation": "component",
+      "statement": "[推过] 模 k² 指定六标签使三个子式除 k 后在 k 的素因子处可逆。最后两枚素数依次用一维和二维下筛，模数上界为 O_k(Y^.471)。",
+      "scope": "k 固定，前序标签先固定，再合并本步辅助素数余项。BV 只管各自单位类。",
+      "locator": "Ford Thm 3.3，Kumchev–Tolev Thm 8，第三节。",
+      "sources": [
+        "paper:Ford-lower33",
+        "paper:KT-BV",
+        "kg:research-rectangle-odd",
+        "il:4cddbf"
+      ],
+      "targets": [
+        "rev:RXmany"
+      ],
+      "steps": [
+        {
+          "from": "fact:X25-odd.examples",
+          "kind": "branch",
+          "move": "固定 k，先选六个不交的素数带，再按子式的一次性选 B 和 C。",
+          "guard": "最后才恢复 N，三式需共同除 k 且两两可用。"
+        }
+      ]
+    },
+    {
+      "id": "many",
+      "relation": "local",
+      "statement": "[推过] 逐一指定 27 个字型的某一种，目标是每个固定正奇数 k 覆盖至少常数倍 Y³/log^(6+j)Y 个变动偶数。",
+      "scope": "解析余项待复核。不同字型可以覆盖不同 N。",
+      "locator": "第三节，互素性与重数。",
+      "sources": [
+        "kg:research-rectangle-odd",
+        "il:4cddbf",
+        "tool:X25-odd"
+      ],
+      "targets": [
+        "rev:RXmany"
+      ],
+      "steps": [
+        {
+          "from": "fact:X25-odd.sieve",
+          "kind": "derive",
+          "move": "去掉同时整除 I/k、J/k 的素数，再按互素性沿环传递。",
+          "guard": "合并本步所有辅助因子后再去重，不能对每对辅助素数分别支付删除量。"
+        }
+      ]
+    },
+    {
+      "id": "other",
+      "relation": "rejected",
+      "statement": "M33 的排列环和 M56 的位置相容问题都没有要求相邻余因子的乘积之和固定。",
+      "scope": "可借相容性问题的反模型结构，不能移植有限分类。",
+      "locator": "M56-loop，X25-odd 第一节。",
+      "sources": [
+        "survey:M56-loop",
+        "kg:research-rectangle-odd"
+      ],
+      "targets": [
+        "rev:RXodd",
+        "M56"
+      ],
+      "steps": []
+    }
+  ]
+}

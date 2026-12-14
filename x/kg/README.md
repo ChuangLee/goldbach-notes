@@ -152,3 +152,9 @@ python3 x/kg/test_growth.py
 - 不给起点时，按至少两组记录共用且还没有阅读卡的来源列出候选。只收 arXiv、DOI 和可辨认的 PDF 地址。同一实验的多份记录合并。普通研究笔记按文件计，条数只用于安排回读次序。新卡的 `edition-of` 边使它在下次重建时退出清单。
 - 给出节点编号时，沿显式有向操作广度优先搜索。默认最多 16 步，`--to` 返回一条最短路线。缺少显式路线时 `paths` 为空。每次访问至多一次，忽略已被勘误取代的节点。未指定终点时先列末端，再按深度排序。
 - 在 `facts` 的条目上可添 `steps` 数组，每项包含 `from`、`kind`、`move`、`guard`。起点用已有图节点编号，终点就是本条。类型依次可用 `translate` 换元、`derive` 推导、`test` 检验、`break` 失效、`repair` 修正、`branch` 分支。写清动作和成立条件。同一目标每个起点只保留一项，过程差异放在中间条目。重建时检查引用，`prior --export` 同步导出 `grow:*` 边。路径只传递研究动作，每步的逻辑强度由本条关系与证据另定。
+
+### 跨轮核对
+
+`python3 x/kg/reuse.py --audit-all` 核对全部调研表，`python3 x/kg/reuse.py --audit-all X25-` 按表名前缀筛选。每张表独立核对后按文献卡编号去重，同一张卡按新读、复用、待查、仅由引用推断的顺序计一次。不同定位可对应同一篇文章。缺少独立清单的历史表列在 `without_ledger`，任何显式清单与依据不一致会在 `errors` 列出并返回非零退出码。核对不判定数学结论。
+
+可从 `python3 x/kg/reuse.py 'odd cycle' 'Max-Cut' rev:RXfreeze` 取原始引用与限制，再用 `python3 x/kg grow fact:X25-rectangle.sign --to fact:X25-cut.compress` 沿研究操作回放如何从精确赋号的反例走到同号压缩。

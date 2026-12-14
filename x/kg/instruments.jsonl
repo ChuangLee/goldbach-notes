@@ -60,3 +60,5 @@
 {"id":"X24-grid","verdict":"combo","from":"M55-window + BDFP-Farey + HV-larger","does":"固定一枚 N，消去两张有理网格的中心，列出共同因子能抵达的全部内点。","src":"x/rev/gen/X24/windows24.py"}
 {"id":"X24-first","verdict":"combo","from":"X24-grid + SCinverse","does":"取余因子的最小素因子作为比例解分母，解线性同余提前截停，给出首次到达的分母、端点和倍数。","src":"x/rev/gen/X24/unlock.py"}
 {"id":"X24-orient","verdict":"combo","from":"X16 + LMMP-MaxSAT + OAI-Jac","does":"方向付费的两种最小化，放开素数前缀后逐个子进展计算自由平移下界。","src":"x/rev/gen/X24/orient.py"}
+{"id":"X25-odd","verdict":"combo","from":"X22 reciprocal recovery and X25 determinants","does":"相同余因子合并，重放三角形倍数、环长奇偶和同色分解，并生成固定奇数倍的模平方条件。","src":"x/rev/gen/X25/odd.py"}
+{"id":"X25-cut","verdict":"combo","from":"X25 cofactor sign threshold, weighted cuts, finite exchangeability","does":"给出有序反射、删除项、无向指定割、至多十二点的最大割和均衡抽样的局部边际。","src":"x/rev/gen/X25/cut.py"}

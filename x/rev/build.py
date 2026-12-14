@@ -147,6 +147,9 @@ if rnd >= 23:
 if rnd >= 24:
     with open(D + "/gen/X25/nodes.jsonl", encoding="utf-8") as fh:
         EX.extend(json.loads(line) for line in fh if line.strip())
+if rnd >= 26:
+    with open(D + "/gen/X25/graph.jsonl", encoding="utf-8") as fh:
+        EX.extend(json.loads(line) for line in fh if line.strip())
 # r25 admission: every gen/*/nodes.jsonl row not imported above enters as a proposed node (st "n", src prefixed "proposed;"),
 # parents restricted to ids already present, so either machine can cite rev:<id> at once. A hand import above still wins.
 # Each row may carry adv in {"kills","passes","blind"}: its reading against the standard adversary x/rev/adversary.json.

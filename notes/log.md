@@ -2062,3 +2062,9 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 
 [证过] 若比例不变，首个外分母等于余因子的最小素因子。M55 的 70 个隔离行全部更早到达，首次交叉乘积差都只用一个素因子。`b98aa7` 给出新的局部反例，175328 的第一个分母 37 跳到负两倍，且 175328=19+175309。[推过] `667e99` 把整个偶数的无解假设接到换边行数和双端模积的必要下界。[重放](../x/rev/gen/X24/check.py) · [直觉行](../x/il/X24.il)。下次 `3fb93a` 在同一个 N 上同时延迟两个位置的单位倍数。
 - [A] 工作流：bus:254 · x/rev/adversary.json、x/rev/proposed.json、il.py due（下注结算、标准对手、节点自动进树；章程重写）
+
+## 2026-12-14 · [B] X25 结果 · bus 250
+
+[推过] [固定和四边形](../x/kg/research-rectangle.md) 行列式为零且跨分解时给出较小偶数的两种素数分拆，非零时倍数为偶。合并相同余因子后，[奇环](../x/kg/research-rectangle-odd.md)的倍数为奇，27206、10232 两个三角形排除各自图上的精确异色规则。[指定割](../x/kg/research-rectangle-cut.md)按 $u<\sqrt N P^-(u)^{12}$ 赋号，例外费用预计比主尺度小一个对数。树 26 新增 RXfreeze、RXmc、SCdist 共同充分条件，最大割界待攻。无算术锚定的 196 点局部相容性不够。
+
+[数值] `python3.12 -m unittest discover -s x/rev/gen/X25` 核对四边形、奇环、商矩阵和局部反模型。`python3 x/kg/reuse.py --audit-all X25-` 三份表，去重 33 张阅读卡和 32 条判断，含 5 张待查卡。旧表仍可按引用反查。[直觉行](../x/il/X25.il) 的 `4c9545`、`8b3399` 接同号分组和独立半正定主项。运行 `python3 x/kg start cofactor-cut -k 2`。

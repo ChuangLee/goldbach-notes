@@ -1,0 +1,346 @@
+{
+  "id": "X25-cut",
+  "date": "2026-12-14",
+  "question": "固定和图能否让符号只依赖顶点，并对反射积给出足够精确的割界？",
+  "targets": [
+    "X25",
+    "rev:RXcut",
+    "rev:RXfreeze",
+    "rev:RXmc",
+    "rev:RXpsd",
+    "rev:RX196",
+    "rev:SCbalanced"
+  ],
+  "aliases": [
+    "最大割",
+    "Max-Cut",
+    "maximum cut",
+    "maxcut",
+    "cofactor cut",
+    "符号冻结",
+    "顶点赋号",
+    "谱界",
+    "least eigenvalue",
+    "diagonal perturbation",
+    "Sherali-Adams",
+    "finite exchangeability",
+    "balanced urn",
+    "196",
+    "指定割",
+    "局部分布",
+    "算术图"
+  ],
+  "queries": [
+    "signed max cut frustration index",
+    "maximum cut upper bound weighted Laplacian Delorme Poljak",
+    "sieve Goldbach additive prime graph least eigenvalue expansion divisibility parity",
+    "Selberg upper bound sieve dimension two prime pair polynomial uniform upper bound Brun",
+    "rough numbers Buchstab uniform x y Fan",
+    "Sherali Adams relaxation MAX CUT complete graph balanced uniform distribution k subset variables",
+    "local distributions Sherali-Adams integrality gap Max-Cut",
+    "Diaconis Freedman finite exchangeable sequences sampling without replacement",
+    "rev:SCdist",
+    "Liu-Park-Song",
+    "符号图",
+    "M56-glue"
+  ],
+  "scope": "区分指定的算术割、所有割、相容局部分布和谱证书。前例明确支持若干等价或分量。逐个 N 的删边量与谱界分别记录。",
+  "next": "构造同号分组的商矩阵，固定组内边两倍。优先找独立于待估值的 PSD 主项与单侧误差，复核两次上筛以及 SCdist。",
+  "reading_log": {
+    "read": [
+      "paper:DP-maxcut",
+      "paper:HR-expansion",
+      "paper:H-expansion-notes",
+      "paper:CLRS-local",
+      "paper:OS-SA"
+    ],
+    "reused": [
+      "paper:Ford-FL",
+      "paper:Fan-rough",
+      "paper:BV-products",
+      "paper:CG-odd"
+    ],
+    "pending": [
+      "paper:DF-finite"
+    ]
+  },
+  "facts": [
+    {
+      "id": "freeze",
+      "relation": "local",
+      "statement": "[推过] 将 u<√N r^12 的余因子赋正号，其余赋负。与赋号不符的总边数预计为 O_η(M/log N)。",
+      "scope": "只删有对面标记的 B 例外。τ 按删前原表取。参数 δ、η 固定。",
+      "locator": "第一节，Ford Thm 3.6 上界，Fan 引言。",
+      "sources": [
+        "paper:Ford-FL",
+        "paper:Fan-rough",
+        "kg:research-rectangle-cut",
+        "il:31e0db"
+      ],
+      "targets": [
+        "rev:RXfreeze",
+        "rev:RXsign"
+      ],
+      "steps": [
+        {
+          "from": "fact:X25-rectangle.sign",
+          "kind": "repair",
+          "move": "将逐点精确赋号改成反射和尺度的总损失，按最小素因子切矩形。",
+          "guard": "Q_r U_r=N，固定 u 后只在允许对面有标记时筛。"
+        },
+        {
+          "from": "fact:X25-rectangle.trim",
+          "kind": "branch",
+          "move": "从可删的指定四环改为控制所有大小的符号例外。",
+          "guard": "只删除出错的标记边，允许顶点仍有其他标记。"
+        }
+      ]
+    },
+    {
+      "id": "cut",
+      "relation": "same",
+      "statement": "删边后的有序反射和等于两倍总边权减四倍指定割权。",
+      "scope": "删前的误差估计另依赖 RXfreeze。两端使用同一个标记比，固定的符号由算术决定。",
+      "locator": "第二节式 (C)，cut.py evaluate。",
+      "sources": [
+        "kg:research-rectangle-cut",
+        "il:e42a3e",
+        "tool:X25-cut"
+      ],
+      "targets": [
+        "rev:RXcut",
+        "rev:RXmc"
+      ],
+      "steps": [
+        {
+          "from": "fact:X25-cut.freeze",
+          "kind": "translate",
+          "move": "合并同一余因子，按无序边存两端权的绝对值乘积。",
+          "guard": "保留有序反射的二倍系数。"
+        }
+      ],
+      "map": "两向求和每条同色边加 2w，每条异色边减 2w。"
+    },
+    {
+      "id": "target",
+      "relation": "local",
+      "statement": "[推过] 所有割超额的上极限至多 .2475M 足够。若表示稀少，指定割的归一化超额下极限大于 .249165。",
+      "scope": "两者同用 SCdist 和 RXfreeze，前者放开了指定符号。MF 只给 N−p 一侧的行，无法单独评估合数对的图。",
+      "locator": "第二节，X22 (M)，x/rev/adversary.json。",
+      "sources": [
+        "kg:research-rectangle-cut",
+        "kg:research-mirror",
+        "il:247e2d"
+      ],
+      "targets": [
+        "rev:RXmc",
+        "rev:SCdist",
+        "rev:SCbalanced"
+      ],
+      "steps": [
+        {
+          "from": "fact:X25-cut.cut",
+          "kind": "derive",
+          "move": "将 −.99 和 −.996660 除以 −4，记录相反的方向。",
+          "guard": "先固定极限量纲 M，再放开符号。"
+        }
+      ]
+    },
+    {
+      "id": "dp",
+      "relation": "same",
+      "statement": "对邻接矩阵加对角项使其半正定的最小总代价，等于 Delorme–Poljak 谱上界的四倍减两倍 W。",
+      "scope": "对加权无自环图成立。给出的只是充分条件，实际待求的是算术图上的代价。",
+      "locator": "Delorme–Poljak pp. 557–558 (1)–(3)，第二节 (D)。",
+      "sources": [
+        "paper:DP-maxcut",
+        "kg:research-rectangle-cut",
+        "il:3ef7ad"
+      ],
+      "targets": [
+        "rev:RXpsd",
+        "rev:RXmc"
+      ],
+      "steps": [
+        {
+          "from": "fact:X25-cut.target",
+          "kind": "translate",
+          "move": "把最大割上界接到迹零修正拉普拉斯。",
+          "guard": "使用无向总边权 W，非负权留在 A 中。"
+        }
+      ],
+      "map": "令 α=(2W+Σd)/m，令 h=α1−d−deg，得到 αI−L−diag(h)=A+diag(d)，反向取 α 为修正后的最大特征值。"
+    },
+    {
+      "id": "expansion",
+      "relation": "analogy",
+      "statement": "Helfgott–Radziwiłł 对整除图的局部扩张把谱和奇偶联系起来。",
+      "scope": "参考剔除例外和减主项。整除图的边、中心化、几乎处处的范围与每个 N 都有差异。说明文与原文是同一线索。",
+      "locator": "两篇摘要。",
+      "sources": [
+        "paper:HR-expansion",
+        "paper:H-expansion-notes"
+      ],
+      "targets": [
+        "rev:RXpsd",
+        "rev:RXmc"
+      ],
+      "steps": [
+        {
+          "from": "fact:X25-cut.dp",
+          "kind": "branch",
+          "move": "尝试先扣局部因子主项，再给差额单侧谱界。",
+          "guard": "主项要半正定，且不能包含待估指定割。"
+        }
+      ]
+    },
+    {
+      "id": "weight",
+      "relation": "local",
+      "statement": "[推过] 四个商带就给 u_K>38。用 SCdist 及 [P,P]≥0 才能推出删后 W>97M。",
+      "scope": "普通粗数界单独给不了配对下界。BV-products 在 SCdist 中用于固定素因子带，第一节的例外上界无需这项。",
+      "locator": "Fan (1.3)，Liu–Park–Song Thm 3.2，第三节。",
+      "sources": [
+        "paper:Fan-rough",
+        "paper:BV-products",
+        "kg:research-rectangle-cut",
+        "tool:X25-cut"
+      ],
+      "targets": [
+        "rev:RX196",
+        "rev:SCdist"
+      ],
+      "steps": [
+        {
+          "from": "fact:X25-cut.freeze",
+          "kind": "derive",
+          "move": "保留所有 C 对 C，用 X22 的非负读数估总权。",
+          "guard": "反射积使用原奇异级数和有序分解。"
+        }
+      ]
+    },
+    {
+      "id": "pack",
+      "relation": "boundary",
+      "statement": "任何按边容量累加的奇环装填，单靠每环至少一条同色边只能给至多 W/3 的保证。",
+      "scope": "当 W>97M 时不足以达到 W/2−.2475M。可继续使用多边相互约束。",
+      "locator": "第三节，容量装填。",
+      "sources": [
+        "paper:CG-odd",
+        "kg:research-rectangle-cut"
+      ],
+      "targets": [
+        "rev:RX196",
+        "rev:RXodd"
+      ],
+      "steps": [
+        {
+          "from": "fact:X25-odd.pack",
+          "kind": "break",
+          "move": "将全部环的耗边量求和，每环至少三条边。",
+          "guard": "只考察按边容量累加同色保证的方法。"
+        }
+      ]
+    },
+    {
+      "id": "urn",
+      "relation": "local",
+      "statement": "[推过] 不放回抽取 98 正、98 负，给所有至多 196 点的子集相容分布，每对相关为 −1/195。",
+      "scope": "W>97M 时击穿未锚定顶点分布松弛。若加上算术指定符号或全局 PSD，原假分布不再适用。",
+      "locator": "Chan 等附录 A 开头，第三节，cut.py local_word。DF 只为相关题录。",
+      "sources": [
+        "paper:CLRS-local",
+        "paper:DF-finite",
+        "kg:research-rectangle-cut",
+        "il:effbbd",
+        "tool:X25-cut"
+      ],
+      "targets": [
+        "rev:RX196",
+        "rev:RXmc"
+      ],
+      "steps": [
+        {
+          "from": "fact:X25-cut.weight",
+          "kind": "test",
+          "move": "用固定总权下界选一个偶数 b，使 2W/(b−1)>.99M。",
+          "guard": "这里只检查各子集自身的顶点赋值分布及其相容性。"
+        },
+        {
+          "from": "fact:X25-cut.pack",
+          "kind": "branch",
+          "move": "把单环的上限推广为联合分布反测。",
+          "guard": "在所有子集上使用同一有限总体。"
+        },
+        {
+          "from": "fact:M56-loop.signed",
+          "kind": "translate",
+          "move": "将位置边际可同时实现的问题移到任意顶点子集。",
+          "guard": "不把 M56 的位置状态当成余因子的算术符号。"
+        }
+      ]
+    },
+    {
+      "id": "sa",
+      "relation": "boundary",
+      "statement": "强谱条件下，Sherali–Adams 也能对最大割给出接近一半的上界。",
+      "scope": "未确认余因子图的非平凡特征值条件。可用层数依赖图参数，与固定 196 点的局部反测相容。",
+      "locator": "O’Donnell–Schramm 摘要。",
+      "sources": [
+        "paper:OS-SA",
+        "kg:research-rectangle-cut"
+      ],
+      "targets": [
+        "rev:RXmc",
+        "rev:RX196"
+      ],
+      "steps": []
+    },
+    {
+      "id": "wrong",
+      "relation": "rejected",
+      "statement": "X17 的矩形割范数与 T7 的平方割证书均不能直接读成这个最大割。",
+      "scope": "X17 两轴可独立选择，当前是同一顶点函数两次出现。T7 的变量为候选整数权。",
+      "locator": "research-gram-X17 第 4 项，T7-duality RESULTS 及本稿第二节。",
+      "sources": [
+        "kg:research-gram-X17",
+        "kg:research-rectangle-cut"
+      ],
+      "targets": [
+        "rev:RXmc",
+        "rev:RXpsd"
+      ],
+      "steps": []
+    },
+    {
+      "id": "compress",
+      "relation": "local",
+      "statement": "[灵感] 仅合并算术符号相同的顶点。对 TᵀAT 的单侧对角代价达到 .99M 可恢复指定割。",
+      "scope": "组内边要以两倍留在对角。此步不能推出全图最大割结论。",
+      "locator": "第四节。",
+      "sources": [
+        "kg:research-rectangle-cut",
+        "il:4c9545",
+        "il:8b3399"
+      ],
+      "targets": [
+        "rev:RXpsd",
+        "rev:SCbalanced"
+      ],
+      "steps": [
+        {
+          "from": "fact:X25-cut.urn",
+          "kind": "repair",
+          "move": "保留决定符号的最小素因子与余因子带，检查压缩后的全局二次型。",
+          "guard": "不能再把顶点独立赋号。"
+        },
+        {
+          "from": "fact:X25-cut.dp",
+          "kind": "branch",
+          "move": "把谱证书限到同号组上的分段常值向量。",
+          "guard": "归一化仍用 M，组对角保留原边。"
+        }
+      ]
+    }
+  ]
+}

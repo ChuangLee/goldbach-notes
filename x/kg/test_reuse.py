@@ -46,6 +46,18 @@ class Reuse(unittest.TestCase):
         self.assertIn('fact:X25-rectangle.shift',z['direct'])
         self.assertEqual(r['facts']['fact:X25-rectangle.shift']['relation'],'boundary')
 
+    def test_ledger_coverage(self):
+        full=reuse.audit_all(self.db)
+        self.assertTrue(full['ok'],full['errors'])
+        self.assertIn('survey:X22-mirror',full['without_ledger'])
+        x=reuse.audit_all(self.db,'X25-')
+        self.assertEqual(x['without_ledger'],[])
+        self.assertEqual(x['distinct_cards'],sum(x['by_stage'].values()))
+        self.assertGreaterEqual(x['knowledge'],32)
+        self.assertEqual(x['by_stage']['inferred'],0)
+        with self.assertRaises(ValueError):
+            reuse.audit_all(self.db,'no-matching-survey-')
+
     def test_audit_and_unlinked_card(self):
         doc=reuse.audit(self.db,'X25-rectangle')
         self.assertTrue(doc['explicit'] and doc['ok'])
@@ -64,6 +76,7 @@ class Reuse(unittest.TestCase):
             self.db.execute('update node set body=? where id=?',(json.dumps(payload),key))
             out=reuse.audit(self.db,key)
             self.assertFalse(out['ok'])
+            self.assertIn(key,reuse.audit_all(self.db)['errors'])
             self.assertEqual(out['unlogged'],['paper:IS-box13'])
             self.assertIn('paper:KLP-uniform',out['uncited'])
             self.assertEqual(out['missing'],['paper:no-such-reading'])
