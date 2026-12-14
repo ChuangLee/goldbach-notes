@@ -1,0 +1,240 @@
+{
+  "version": 1,
+  "rules": [
+    {
+      "id": "1be105",
+      "plan": "plan.json",
+      "data": "stats.json",
+      "path": [
+        "5/0",
+        "real"
+      ],
+      "guard": [
+        [
+          [
+            "sums"
+          ],
+          "=",
+          32
+        ],
+        [
+          [
+            "raw_min"
+          ],
+          ">=",
+          8
+        ]
+      ],
+      "expect": [
+        [
+          [
+            "movable"
+          ],
+          "=",
+          0
+        ]
+      ],
+      "bet": "88e291509e1141e5d50851efffa251865f66ccba9b2665750bd4c10a70cd9ca0"
+    },
+    {
+      "id": "a43e68",
+      "plan": "plan.json",
+      "data": "stats.json",
+      "path": [
+        "5/128",
+        "real"
+      ],
+      "guard": [
+        [
+          [
+            "sums"
+          ],
+          "=",
+          32
+        ],
+        [
+          [
+            "raw_min"
+          ],
+          ">=",
+          8
+        ]
+      ],
+      "expect": [
+        [
+          [
+            "movable"
+          ],
+          "=",
+          32
+        ],
+        [
+          [
+            "positive_multiple"
+          ],
+          ">=",
+          17
+        ]
+      ],
+      "bet": "ca4f00e73f2ddc47bd165bdceb826c3dffc370f2762528e9feb744f6fd1d20a1"
+    },
+    {
+      "id": "58abab",
+      "plan": "plan.json",
+      "data": "stats.json",
+      "path": [
+        "5/128"
+      ],
+      "guard": [
+        [
+          [
+            "real",
+            "sums"
+          ],
+          "=",
+          32
+        ],
+        [
+          [
+            "right",
+            "sums"
+          ],
+          "=",
+          32
+        ]
+      ],
+      "expect": [
+        [
+          [
+            "real",
+            "strict_binary"
+          ],
+          ">=",
+          16
+        ]
+      ],
+      "bet": "5437c6ac3375a470ec7f8039049d0d6f788dd23aa50d3b1875cefd2f59c55297"
+    },
+    {
+      "id": "072bdd",
+      "plan": "repair-plan.json",
+      "data": "repair.json",
+      "path": [
+        "rankladder",
+        "stats"
+      ],
+      "guard": [
+        [
+          [
+            "real",
+            "sums"
+          ],
+          "=",
+          16
+        ],
+        [
+          [
+            "right",
+            "sums"
+          ],
+          "=",
+          16
+        ]
+      ],
+      "expect": [
+        [
+          [
+            "real",
+            "movable"
+          ],
+          "=",
+          16
+        ],
+        [
+          [
+            "right",
+            "movable"
+          ],
+          "=",
+          16
+        ]
+      ],
+      "bet": "aabc576a66bd899a910c1d60382fecd7121dc11a06395b93af16f48d6cf07390"
+    },
+    {
+      "id": "595fa0",
+      "plan": "repair-plan.json",
+      "data": "repair.json",
+      "path": [
+        "opengrid",
+        "stats",
+        "real"
+      ],
+      "guard": [
+        [
+          [
+            "floor"
+          ],
+          ">=",
+          8
+        ],
+        [
+          [
+            "sums"
+          ],
+          "=",
+          16
+        ]
+      ],
+      "expect": [
+        [
+          [
+            "wins"
+          ],
+          ">=",
+          1
+        ]
+      ],
+      "bet": "fd1b8d22e74ef67c514d3680f9367e377789d23db470a93e7f357c8baaaee4c0"
+    },
+    {
+      "id": "b99ecd",
+      "plan": "challenge.json",
+      "data": "challenge-results.json",
+      "path": [],
+      "guard": [
+        [
+          [
+            "sums"
+          ],
+          "=",
+          8
+        ]
+      ],
+      "expect": [
+        [
+          [
+            "forced",
+            "210"
+          ],
+          "=",
+          0
+        ],
+        [
+          [
+            "forced",
+            "2310"
+          ],
+          ">=",
+          3
+        ]
+      ],
+      "bet": "d317741ef6fafe00edeba54eb85eb3ca1018cd68322c5c684c9be19d6cec5d99"
+    }
+  ],
+  "files": {
+    "plan.json": "1700e7c552f7172d4ece86aa42d824fa1fb6fb10781d1ee9e9876fda70d5f7cf",
+    "repair-plan.json": "41d242effff6824fd99617ae7e7035471eb090a5943a7ffb20c06446a6eb1219",
+    "challenge.json": "dd5008505e0e54da1418fe4d8217cd2d9514cf4e0b2270b088ddb06a7d561709"
+  }
+}

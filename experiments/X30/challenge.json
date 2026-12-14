@@ -1,0 +1,8 @@
+{
+  "base": 2097152,
+  "offsets": [2, 4, 6, 8, 10, 12, 14, 16],
+  "k": 6,
+  "moduli": [210, 2310, 30030],
+  "bands": ["sqrt(N) < x < N/4", "N/4 <= x < 9N/32", "9N/32 <= x < N/2"],
+  "lock": "Keep all lower bits and everything outside the paired rough core fixed. Match the upper count in every (band, residue of x) class. No tuning after reading results."
+}
