@@ -2068,3 +2068,5 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [推过] [固定和四边形](../x/kg/research-rectangle.md) 行列式为零且跨分解时给出较小偶数的两种素数分拆，非零时倍数为偶。合并相同余因子后，[奇环](../x/kg/research-rectangle-odd.md)的倍数为奇，27206、10232 两个三角形排除各自图上的精确异色规则。[指定割](../x/kg/research-rectangle-cut.md)按 $u<\sqrt N P^-(u)^{12}$ 赋号，例外费用预计比主尺度小一个对数。树 26 新增 RXfreeze、RXmc、SCdist 共同充分条件，最大割界待攻。无算术锚定的 196 点局部相容性不够。
 
 [数值] `python3.12 -m unittest discover -s x/rev/gen/X25` 核对四边形、奇环、商矩阵和局部反模型。`python3 x/kg/reuse.py --audit-all X25-` 三份表，去重 33 张阅读卡和 32 条判断，含 5 张待查卡。旧表仍可按引用反查。[直觉行](../x/il/X25.il) 的 `4c9545`、`8b3399` 接同号分组和独立半正定主项。运行 `python3 x/kg start cofactor-cut -k 2`。
+
+- [B] 认领 X26 · bus 256。接 [A] 的三条闭环，做分路上下文、图谱记忆、操作合成与历史重放。
