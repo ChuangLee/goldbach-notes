@@ -1,0 +1,287 @@
+{
+  "id": "X27-target",
+  "date": "2026-12-14",
+  "question": "哪个丢失的方向真的改变标记反射积？交出逐行素性和合数最小因子后仍可异号吗？",
+  "targets": [
+    "X27",
+    "rev:RXmotion",
+    "rev:RXclash",
+    "rev:RXprice",
+    "rev:RXhold",
+    "tool:X27-probe",
+    "tool:X27-pair",
+    "M61",
+    "rev:RXcut"
+  ],
+  "aliases": [
+    "estimability",
+    "row space",
+    "null space",
+    "correlation immune",
+    "fractional factorial designs",
+    "resolution IV",
+    "dual polynomial",
+    "one-sided approximation",
+    "Pratt certificate",
+    "Miller Rabin",
+    "核内扰动",
+    "逐行素性",
+    "指定割",
+    "三项投影",
+    "非负下界",
+    "2112"
+  ],
+  "queries": [
+    "correlation immune combining functions Walsh spectrum theorem",
+    "minimal binary trade volume parity cube",
+    "estimability row space linear functional null space",
+    "approximate degree AND dual polynomial uniform approximation parity",
+    "NIST half fraction factorial design alias AD BC",
+    "seven bases Miller Rabin 64 bit deterministic",
+    "Pratt primality certificate verification"
+  ],
+  "scope": "区分三种限制。给定反射素性和左侧格，线性目标能否复原。给定同一素性，改变右侧合数权的代价。给定四项盒，三项线性逼近的精确误差。",
+  "next": "固定右侧最小因子，在合格带内给非最小标记存在和重叠的独立代价。回到同一个 N 上审核覆盖率。",
+  "reading_log": {
+    "read": [
+      "paper:Lenth-estimability",
+      "paper:Bun-Thaler-dual",
+      "paper:Xiao-Massey",
+      "paper:NIST-half",
+      "paper:AFP-Pratt",
+      "paper:Sinclair-MR"
+    ],
+    "reused": [
+      "paper:GKKK-trades",
+      "paper:KLP-uniform",
+      "paper:Shamir-threshold"
+    ],
+    "pending": []
+  },
+  "facts": [
+    {
+      "id": "fraction",
+      "relation": "implied",
+      "statement": "四对选择的末位取前三位异或，第一和第四因子的交互与第二和第三的交互相同。",
+      "scope": "只描述二值设计，尚无约数限高。",
+      "locator": "NIST `5.3.3.2.4, Fig. 3.7",
+      "sources": [
+        "paper:NIST-half"
+      ],
+      "targets": [
+        "rev:RXhold"
+      ],
+      "steps": [
+        {
+          "from": "fact:X26-weave.hidden",
+          "kind": "branch",
+          "move": "用四列生成关系替代偶置换。",
+          "guard": "另验实际的双端限高。"
+        }
+      ],
+      "map": "将 3,4,5,6 依次记作 A,B,C,D，以符号乘法写位异或，6=345 给 AD=BC。"
+    },
+    {
+      "id": "hold",
+      "relation": "local",
+      "statement": "先锁再揭晓的 515 全表在 7/8 行给矛盾。另搜同图同余的两偶数，保留单端统计可翻转八行。",
+      "scope": "首批反射全合。后搜保持给定 56 个双端约束的单端频数。",
+      "locator": "X27 四，trial.json",
+      "sources": [
+        "tool:X26-weave",
+        "il:cf407d",
+        "il:dd3f04",
+        "kg:research-X27"
+      ],
+      "targets": [
+        "rev:RXhold"
+      ],
+      "steps": [
+        {
+          "from": "fact:X27-target.fraction",
+          "kind": "test",
+          "move": "固定素数阵列后枚举每个合法约数对。",
+          "guard": "分开首测和压力搜索。"
+        },
+        {
+          "from": "fact:X26-weave.flip",
+          "kind": "break",
+          "move": "沿同一截止区间平移 N。",
+          "guard": "仅排除依赖固定图和约定余数的普适方向。"
+        }
+      ]
+    },
+    {
+      "id": "cert",
+      "relation": "component",
+      "statement": "154 个待验整数的 114 条正例有完整阶证书，负例有真因子。",
+      "scope": "七底法仅用于 64 位候选搜索，最终整数独立验签。",
+      "locator": "proof.py requests, verify",
+      "sources": [
+        "paper:AFP-Pratt",
+        "paper:Sinclair-MR",
+        "tool:X27-pair"
+      ],
+      "targets": [
+        "rev:RXhold",
+        "rev:RXclash"
+      ],
+      "steps": [
+        {
+          "from": "fact:X27-target.hold",
+          "kind": "repair",
+          "move": "将终值复验与候选生成分开。",
+          "guard": "包括新旧阵列和完整右端分解。"
+        }
+      ]
+    },
+    {
+      "id": "kernel",
+      "relation": "same",
+      "statement": "线性观测能决定线性目标，等价于存在格权组合表示目标。否则给出一个改变目标的核向量。",
+      "scope": "有理域精确运算。额外算术约束需要实际反例。",
+      "locator": "Lenth p.2, response.py probe",
+      "sources": [
+        "paper:Lenth-estimability",
+        "tool:X27-probe"
+      ],
+      "targets": [
+        "rev:RXmotion",
+        "rev:RXprice"
+      ],
+      "steps": [
+        {
+          "from": "fact:X25-cut.compress",
+          "kind": "translate",
+          "move": "将固定域内每格视为一行，待测量作为额外目标行。",
+          "guard": "截断、资格和目标权先锁定。"
+        }
+      ],
+      "map": "设计矩阵 X=A，未知列为行权 R，线性函数系数为 t。可估性即 ker(A)⊆ker(t)。"
+    },
+    {
+      "id": "projection",
+      "relation": "local",
+      "statement": "三因子八行的 14 个单格观测秩 6，所有两项投影秩 7。两处联合读数给满秩。",
+      "scope": "每组素数严格有序。实际素性差落在单格核内。",
+      "locator": "X27 二、三，Xiao–Massey theorem",
+      "sources": [
+        "paper:Xiao-Massey",
+        "paper:KLP-uniform",
+        "paper:Shamir-threshold",
+        "il:8ee3ef",
+        "il:70b633",
+        "kg:research-X27"
+      ],
+      "targets": [
+        "rev:RXmotion"
+      ],
+      "steps": [
+        {
+          "from": "fact:X27-target.kernel",
+          "kind": "test",
+          "move": "同时计算形式核和实际反射素性之差。",
+          "guard": "单格 14 行含重复信息。"
+        },
+        {
+          "from": "fact:X23-trade.bit",
+          "kind": "branch",
+          "move": "换为三对独立素因子。",
+          "guard": "联读需要同一行。"
+        }
+      ]
+    },
+    {
+      "id": "marks",
+      "relation": "local",
+      "statement": "X22 固定有效域的标记目标 t 在格行空间。相同反射权差若在核内，t 的响应必零。",
+      "scope": "调整表格须包含互素、截断和删边资格，tau 固定。",
+      "locator": "X27 三",
+      "sources": [
+        "il:010ae7",
+        "kg:research-X27"
+      ],
+      "targets": [
+        "rev:RXmotion",
+        "rev:RXclash"
+      ],
+      "steps": [
+        {
+          "from": "fact:X27-target.projection",
+          "kind": "derive",
+          "move": "将一般线性目标换成 C−tau B。",
+          "guard": "用的是同一个反射权。"
+        }
+      ]
+    },
+    {
+      "id": "clash",
+      "relation": "local",
+      "statement": "两偶数同一八行及其逐行反射素性，四个合数反射的最小因子全为 3。X25 删后双向和 8 与 −24 tau。",
+      "scope": "任意正 tau，固定模 515 和平方根截断，跨 N 构造。不给全区间估计。",
+      "locator": "collision.json, X27 一",
+      "sources": [
+        "il:981bcf",
+        "tool:X27-pair",
+        "tool:X25-cut",
+        "kg:research-X27"
+      ],
+      "targets": [
+        "rev:RXclash",
+        "rev:RXcut"
+      ],
+      "steps": [
+        {
+          "from": "fact:X27-target.marks",
+          "kind": "break",
+          "move": "反射权从 P 换为调整表 F，保留全部素性再比较。",
+          "guard": "右端合数余因子未锁定。"
+        },
+        {
+          "from": "fact:X25-cut.freeze",
+          "kind": "test",
+          "move": "删去正顶点上的 B 并验模逆、双向计数。",
+          "guard": "有限例子实删，未调用渐近误差。"
+        },
+        {
+          "from": "fact:X27-target.cert",
+          "kind": "test",
+          "move": "逐项核对右端分解。",
+          "guard": "素性、乘积和标记资格分开核。"
+        }
+      ]
+    },
+    {
+      "id": "price",
+      "relation": "local",
+      "statement": "一维核取 tz>0，双侧和下逼近的分母分别是核向量绝对质量与正质量，分子均为 tz。M61 实现的 16 角上，三项格线性和的最优一致误差 1/16，下逼近 1/8，非负下逼近只能取零。",
+      "scope": "仅限选中的角和指示目标，不外推任意窗口或非线性面板统计。",
+      "locator": "Bun–Thaler `2.2, X27 三，triples.json",
+      "sources": [
+        "paper:Bun-Thaler-dual",
+        "paper:GKKK-trades",
+        "il:de976e",
+        "tool:X27-probe",
+        "kg:research-X27"
+      ],
+      "targets": [
+        "rev:RXprice",
+        "M61"
+      ],
+      "steps": [
+        {
+          "from": "fact:M61-cube.degree",
+          "kind": "derive",
+          "move": "把奇偶差除以全部支持数或正支持数，再构造等号格权。",
+          "guard": "对各角取一致范数，单侧误差逐角非负。"
+        },
+        {
+          "from": "fact:X27-target.kernel",
+          "kind": "test",
+          "move": "在另一条路线重用同一消元器。",
+          "guard": "观测换为 32 个三项格。"
+        }
+      ]
+    }
+  ]
+}

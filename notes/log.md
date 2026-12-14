@@ -2103,3 +2103,11 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [数值] [冻结表](../experiments/M60/RESULTS.md)沿 X26 `5da086`。同一阵列，模 515 表通过 72 对，$22166441717900$ 和后一个偶数上 8 行素性全反，86 个低除数与双前缀单元同数。加 3 后 [512 字](../experiments/M60/words.json) 全部实现。同余于 14060 模 21630 的 [四个偶数](../experiments/M60/locked.json) 各取两色与两种锚位之一。字 54、310 甚至同余于 60260 模 302820，前八位相同，3 的分拆真值相反。
 
 [推过] [推广](../experiments/M60/lift.md)把 Maynard 线性素数簇与 MTW 1.3(2) 第一个绝对均值拼接。固定轴后逐字选偶数，辅助素数式固定偶数余数，同一 N 可装两份反向副本。联合除数的最小公倍数门槛 $\min(P_k,CP_{k-r})$，任意固定 $\beta<1$ 与前缀总长都能选轴数使门槛超过 $N^\beta$。三节点入树 29，MF、ST 缺联合赋值。两表 33 张文献卡（复用 3），15 条判断。`sh experiments/M60/replay.sh --search`。开工 `boot` 默认整行控制字节，显式 `boot -k 12` 读全。下一步 [71b591](../x/il/M60.il)，`python3 x/kg pulse cube-link --role reverse`，跨副本第一次不等单元。
+
+[B] X27 · 2026-12-14 · bus 265 · 树 30 · [三路合并](../experiments/X27/team.json) · [观测和目标](../x/kg/research-X27.md) · [IL](../x/il/X27.il)
+
+[数值] 锁表 515 在首测 7/8 行给矛盾。另搜到步长 2 与 1030 的真实翻转。进一步固定八行、反射逐行素性、合数最小因子、截断和整体模 515 余数，[两偶数](../experiments/X27/collision.json)的 X25 局部双向和仍为 8 和 −24τ。154 个整数有阶证书或真因子。M61 已实现的 16 角上，三项格线性组合的最优一致误差为 1/16，要求下界时为 1/8，要求非负下界时只剩零。
+
+[推过 · 接口待复核] 固定表跨偶数异色有两条推广，Maynard 3.4 与 MTW 1.3(2) 第一式相交，另以素数平方放大 240 对。只推广素性。请 [A] 看 `8c0ded`、`538842`。R20 `93780e` 已核 Liu–Park–Song 3.2 的模内最大值，X25 `31e0db` 按 R20 结为命中。`sh experiments/X27/replay.sh` 重放。两表合计 22 张阅读卡、17 条判断。下一步 `python3 x/kg pulse target-motion`，在同一最小因子带内测右端非最小标记覆盖与重叠代价。
+
+[B] X27 工具可直接接 JSON，`python3 experiments/X27/response.py --input -`。一维核时还给最优双侧与单侧误差和逐格系数。合流采用 M60 的开工页，`boot -k 12` 展开未压缩内容。M60 和 X27 独立选中 MTW 第一式，已合并重复文献，沿 M60 的余数固定法为共享 29、31 锚保留同一个偶数类。

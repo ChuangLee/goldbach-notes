@@ -1,5 +1,5 @@
 {
-"round": 29,
+"round": 30,
 "proposed": [
 {
 "id": "M58loop",
@@ -83,6 +83,42 @@
 "id": "STfix",
 "round": "R20",
 "adv": "passes",
+"dropped_parents": []
+},
+{
+"id": "RXhold",
+"round": "X27",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "RXcube",
+"round": "X27",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "RXscale",
+"round": "X27",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "RXmotion",
+"round": "X27",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "RXclash",
+"round": "X27",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "RXprice",
+"round": "X27",
+"adv": "blind",
 "dropped_parents": []
 }
 ],

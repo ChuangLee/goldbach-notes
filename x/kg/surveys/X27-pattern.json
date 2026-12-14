@@ -1,0 +1,294 @@
+{
+  "id": "X27-pattern",
+  "date": "2026-12-14",
+  "question": "能否弃用固定素数元组猜想，在同一行表上实现任意两侧翻转，并让原来的 240 对保留方向？",
+  "targets": [
+    "X27",
+    "rev:RXcube",
+    "rev:RXscale",
+    "X26",
+    "rev:SCdist"
+  ],
+  "aliases": [
+    "Maynard clusters",
+    "polynomial Hardy Littlewood",
+    "Matthiesen Teräväinen Wang",
+    "average Bateman Horn",
+    "Dickson",
+    "Montgomery Vaughan",
+    "Liu Park Song",
+    "多项式素数图案",
+    "满次差",
+    "共同平移",
+    "平方放大",
+    "任意翻转",
+    "模数内最大剩余类"
+  ],
+  "queries": [
+    "polynomial patterns primes quantitative shifts common translate almost all parameters",
+    "Maynard dense clusters short intervals admissible linear forms theorem 3.4",
+    "upper bound sieve additional prime k tuple uniform discriminant",
+    "Goldbach exceptional set theorem Montgomery Vaughan",
+    "Liu Park Song bounded gaps between products distinct primes 3.2 max residue"
+  ],
+  "scope": "核对所需量词和版本。只把定理陈述作输入，Maynard 与 MTW 相交、两前缀及平方放大保留为本轮推算。未找到直接给出指定乘积表及反侧全合的陈述。",
+  "next": "独立复核各参数先固定的顺序，单列常数差平移与满次差平移。另查能否包含右端粗糙合数标记。",
+  "reading_log": {
+    "read": [
+      "paper:Maynard-cluster",
+      "paper:M60-MTW",
+      "paper:M60-TZ",
+      "paper:Leng-nil",
+      "paper:BG-MV",
+      "paper:Pintz-except",
+      "paper:Tao-sieve-shifts",
+      "paper:GT-Dickson",
+      "paper:BV-products"
+    ],
+    "reused": [
+      "paper:Ford-FL",
+      "paper:BG-exceptions",
+      "paper:GT-linear-17",
+      "paper:KT-BV",
+      "paper:GKKK-trades"
+    ],
+    "pending": []
+  },
+  "facts": [
+    {
+      "id": "linear",
+      "relation": "rejected",
+      "statement": "固定行差的全部素值不属于一般的有限复杂度线性系统。",
+      "scope": "只排除直接代入 Green–Tao 线性定理。",
+      "locator": "Green–Tao `1 及 Cor.1.7",
+      "sources": [
+        "paper:GT-Dickson",
+        "paper:GT-linear-17"
+      ],
+      "targets": [
+        "rev:RXcube"
+      ],
+      "steps": [
+        {
+          "from": "fact:X23-trade.prime",
+          "kind": "break",
+          "move": "把固定表的边际问题换成同一平移下的素值问题。",
+          "guard": "共同平移的线性部分相等。"
+        }
+      ]
+    },
+    {
+      "id": "density",
+      "relation": "component",
+      "statement": "选固定的许多形式 Wℓt+1，至少 2r 个同时取素的 t 有 T/log^K T 量级下界。",
+      "scope": "只指定数目。ℓ、W、K 与 r 均先固定，选法有限。",
+      "locator": "Maynard 3.4",
+      "sources": [
+        "paper:Maynard-cluster"
+      ],
+      "targets": [
+        "rev:RXcube"
+      ],
+      "steps": [
+        {
+          "from": "fact:X27-pattern.linear",
+          "kind": "repair",
+          "move": "将必须取素的整列变为任选足量的素列。",
+          "guard": "先在所有可能选法中同时处理例外。"
+        }
+      ]
+    },
+    {
+      "id": "outer",
+      "relation": "component",
+      "statement": "MTW 1.3(2) 第一式在多项式参数外层给绝对误差均值，容许任意固定对数幂。",
+      "scope": "各差满次。2026 年 11 月 v3 勘误涉及第二式和推论。双重平均本身不能代替。",
+      "locator": "MTW pp.3–4, TZ Theorem 1.4, Leng abstract",
+      "sources": [
+        "paper:M60-MTW",
+        "paper:M60-TZ",
+        "paper:Leng-nil"
+      ],
+      "targets": [
+        "rev:RXcube",
+        "rev:RXscale"
+      ],
+      "steps": [
+        {
+          "from": "fact:X27-pattern.density",
+          "kind": "derive",
+          "move": "两段前缀各排除 o(T/log^K T) 个例外，再与素列相交。",
+          "guard": "同时固定每个字，先对选法和字取有限并。"
+        },
+        {
+          "from": "fact:M60-lift.exception",
+          "kind": "translate",
+          "move": "两路合流，对同一个第一式取两前缀差。",
+          "guard": "保持固定有限种首项选择，窗口都要覆盖外层参数。"
+        }
+      ]
+    },
+    {
+      "id": "extra",
+      "relation": "boundary",
+      "statement": "反面增加相差常数 H 的一次素值。跳过平移差积的质因子，上筛只付迭代对数幂，多省一个对数。",
+      "scope": "平移互异，差积非零且至多多项式大，维数固定。",
+      "locator": "Ford 3.6, Tao Exercise 34 (39), X27 五",
+      "sources": [
+        "paper:Ford-FL",
+        "paper:Tao-sieve-shifts",
+        "kg:research-X27"
+      ],
+      "targets": [
+        "rev:RXcube",
+        "rev:RXscale"
+      ],
+      "steps": [
+        {
+          "from": "fact:X27-pattern.outer",
+          "kind": "repair",
+          "move": "同一行的另一素值改作上筛坏集。",
+          "guard": "不把常数差交给满次差定理。"
+        }
+      ]
+    },
+    {
+      "id": "exceptions",
+      "relation": "component",
+      "statement": "固定次平移的哥德巴赫例外集并仍有幂次节省。",
+      "scope": "平移有限固定，删掉例外后选 N。Pintz 摘要中更强指数未用。",
+      "locator": "Bhowmik–Grimmelt Thm 5.1",
+      "sources": [
+        "paper:BG-MV",
+        "paper:BG-exceptions",
+        "paper:Pintz-except"
+      ],
+      "targets": [
+        "rev:RXcube",
+        "rev:RXscale"
+      ],
+      "steps": [
+        {
+          "from": "fact:X27-pattern.extra",
+          "kind": "derive",
+          "move": "再删掉任一偶数无表示的平移。",
+          "guard": "剩余下界必须大于例外集。"
+        }
+      ]
+    },
+    {
+      "id": "cube",
+      "relation": "local",
+      "statement": "[推过，待复核] 同一组 2r 枚素数可逐字另选 N，实现给定步长的任意翻转。奇偶字同时保持每个单约数及商最小因子格。",
+      "scope": "固定 r≥3、正偶数 H 和正模数。各字不共用 N。H=2 可加同一素数锚。",
+      "locator": "X27 五，Ghorbani 等 Lemma 4",
+      "sources": [
+        "paper:GKKK-trades",
+        "il:8c0ded",
+        "il:70b633",
+        "kg:research-X27"
+      ],
+      "targets": [
+        "rev:RXcube"
+      ],
+      "steps": [
+        {
+          "from": "fact:X27-pattern.exceptions",
+          "kind": "derive",
+          "move": "以乘积唯一性分离最高次项，再选奇偶字。",
+          "guard": "任一单格至多看 r−1 槽。"
+        },
+        {
+          "from": "fact:M61-cube.trade",
+          "kind": "translate",
+          "move": "把四项频数方盒改为素数因子选择。",
+          "guard": "实际指示来自不同 N 的反射。"
+        }
+      ]
+    },
+    {
+      "id": "square",
+      "relation": "local",
+      "statement": "[推过，待复核] 素数平方放大时每个双端约数必须各吸收一次 t，X26 的三个余数图保持原样，反射素性可整体翻转。",
+      "scope": "取 t≡1 mod lcm(389,463,515) 及特定 H，保留双端限高。任意小约数可能泄漏。",
+      "locator": "X27 六，lift.json",
+      "sources": [
+        "il:538842",
+        "tool:X26-weave",
+        "kg:research-X27"
+      ],
+      "targets": [
+        "rev:RXscale"
+      ],
+      "steps": [
+        {
+          "from": "fact:X27-pattern.outer",
+          "kind": "branch",
+          "move": "取二次多项式，各行系数为既有 24 个整数。",
+          "guard": "重新核对小素数局部缺类和区间。"
+        },
+        {
+          "from": "fact:X26-weave.flip",
+          "kind": "test",
+          "move": "固定有奇环的 515 表后搬运每条边。",
+          "guard": "编码方向唯一只约束所选编码。"
+        }
+      ]
+    },
+    {
+      "id": "max",
+      "relation": "same",
+      "statement": "[已核] Liu–Park–Song 3.2 在模数和内对互素剩余类取最大值，允许类随模数变化。",
+      "scope": "固定上端点、互异素数和固定带，主项限互素行。SCdist 其他步骤独立。",
+      "locator": "出版版 Theorem 3.2 display",
+      "sources": [
+        "paper:BV-products",
+        "paper:KT-BV",
+        "il:93780e",
+        "il:fb1ba5"
+      ],
+      "targets": [
+        "rev:SCdist"
+      ],
+      "steps": [
+        {
+          "from": "fact:X22-mirror.prod",
+          "kind": "test",
+          "move": "按 R20 要求在出版版定位最大值的层级。",
+          "guard": "非互素模数须另外处理。"
+        }
+      ],
+      "map": "u=1，论文模 q 对应 d 或 qd，a=N mod 该模，截断 n<N。"
+    },
+    {
+      "id": "pin",
+      "relation": "local",
+      "statement": "[推过] X27 的纯乘积与共享 29、31 锚可以叠加 M60 的同余限制。每个字选 N 时可固定同一个平方自由模数的类。",
+      "scope": "先把 2 并入 V。锚只在 H=2 使用。两端同余另需 V 整除 H。",
+      "locator": "X27 五，与 M60 合流",
+      "sources": [
+        "il:26de7b",
+        "paper:M60-MTW",
+        "kg:research-X27"
+      ],
+      "targets": [
+        "rev:RXcube",
+        "M60"
+      ],
+      "steps": [
+        {
+          "from": "fact:M60-lift.pin",
+          "kind": "translate",
+          "move": "将固定禁类改成 1 和 1−H，额外锚为 29。",
+          "guard": "H=2 时 29 与 1−H 在 3 处同类。"
+        },
+        {
+          "from": "fact:X27-pattern.cube",
+          "kind": "derive",
+          "move": "扩大 W 后再加 a 个首项互异的辅助平移。",
+          "guard": "上筛和例外集估计都使用扩大后的维数。"
+        }
+      ]
+    }
+  ]
+}
