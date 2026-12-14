@@ -141,9 +141,9 @@ def anchors(graph,il,fact,q,age,read):
     return focal,pairs
 
 
-def spend(graph,q,work=None,peers=(),read=(),budget=6000,limit=5):
-    if not q.strip() or not 1<=limit<=100 or budget<512:
-        raise ValueError('expected draft, 1..100 addresses and at least 512 bytes')
+def plan(graph,q,work=None,peers=(),read=(),limit=5):
+    if not q.strip() or not 1<=limit<=100:
+        raise ValueError('expected draft and 1..100 addresses')
     il,fact=memory(graph)
     both={**il,**fact}
     if any(k not in both for k in read):
@@ -171,6 +171,13 @@ def spend(graph,q,work=None,peers=(),read=(),budget=6000,limit=5):
     witness=list(dict.fromkeys(v for a,r,v in links if v in both and v not in read))
     ids=[k for k in dict.fromkeys([*witness,*chosen,*focal,*paired]) if k not in read]
     packet.update(unread=len(ids),unshown_links=len(links))
+    return packet,both,ids,links,pairs
+
+
+def spend(graph,q,work=None,peers=(),read=(),budget=6000,limit=5):
+    if budget<512:
+        raise ValueError('expected at least 512 bytes')
+    packet,both,ids,links,pairs=plan(graph,q,work,peers,read,limit)
     if len(terms.code(packet).encode())+1>budget:
         raise ValueError('insufficient room for address lists, reduce -k or increase --bytes')
     for key,edges in [('links',links),('pairs',pairs)]:

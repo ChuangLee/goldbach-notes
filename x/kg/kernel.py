@@ -166,6 +166,9 @@ def render(graph,budget=600000):
 
 def parse(data):
     try:
+        if data.startswith('!'):
+            import lexicon
+            data=lexicon.expand(data)
         rows=[]
         lines=data.split('\n')
         if not lines[0].startswith('#') or lines[-1]:

@@ -118,6 +118,36 @@ class Observer(unittest.TestCase):
             with self.assertRaises(ValueError):
                 unioncode.solve(groups,wrong)
 
+    def test_switch_questions(self):
+        # One AND with arbitrary future insertions can inspect either bit.
+        # The three immediate labels on the right have the same future code.
+        joint={'both':[[0,1]]}
+        many={'left':[[0]],'right':[[1]],'either':[[0],[1]]}
+        for t in (0,1,2):
+            for a in masks(2):
+                old=unioncode.solve(joint,dict(start=sorted(a),t=t))[0]
+                updates=[['add',1]]+[['erase',0]]*t
+                prev=unioncode.solve(many,dict(packet=old['packet'],ops=updates))
+                new=unioncode.solve(many,dict(start=sorted(a),t=t,ops=updates))
+                self.assertEqual(prev,new)
+                self.assertEqual(prev[0]['answer']['either'],bool(a))
+                self.assertEqual(old['answer']['both'],len(a)==2)
+                for other in ({'either':[[0],[1]]},{'both':[[1,2]]}):
+                    with self.assertRaises(ValueError):
+                        unioncode.solve(other,dict(packet=old['packet']))
+
+    def test_address_types(self):
+        self.assertEqual(observer.Menu([[]]*12).names,list(map(str,range(12))))
+        for bad in (['abc'],{'x':['ab']},[[[True]]],[[['']]],[[[0]],[['0']]]):
+            with self.assertRaises(ValueError):
+                observer.Menu(bad)
+        for a in ('xy',{'x':True},[[1]],[True]):
+            with self.assertRaises(ValueError):
+                observer.solve([[['x','y']]],{'at':a})
+        for v in ([],{},None):
+            with self.assertRaises(ValueError):
+                unioncode.solve([],dict(packet=v))
+
 
 if __name__=='__main__':
     unittest.main()

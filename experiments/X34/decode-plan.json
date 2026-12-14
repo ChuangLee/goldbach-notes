@@ -1,0 +1,8 @@
+{
+ "base":"de47431",
+ "object":"The fixed two monotone predicates obtained by height layers for every public word mask for which three dilation questions were necessary. Freeze the decoder's inputs. Do not change layers after seeing a hidden subset. One query applies a named predicate to a fresh copy with any public subset inserted and returns one bit.",
+ "target":"Recover all three present feasibility bits, for scales 1, 2 and 3. Every subset of the public mask is a possible hidden input. Measure worst depth, the sum of visited bits under uniform hidden subsets and the realized length on physical data separately. Compare with the 30-read fixed decoder on N=132042 tile 234, with the three raw answers, with stopping permitted for the raw answers, and with the same free insertion option available to the old menu.",
+ "challenge":"Derive lower bounds from indistinguishable rival states, certify every claimed upper bound by applying the policy to every subset. Separate a change of decoder, a change of probes and changes of the side information. Price how many probe names are needed separately from decoder calls.",
+ "transfer":"Use the four-bit masks and physical lower labels on a new disjoint 64-center grid, include all centered requests before inspecting the lower assignment. Tabulate the cases with 3 to 2 reduction. Preserve rotations within rough residue buckets and include all successes and failures.",
+ "grid":{"bases":[17,18,19,20],"offsets":[1414,1426,1438,1450,1462,1474,1486,1498,1510,1522,1534,1546,1558,1570,1582,1594],"tile":96,"k":6,"d":4}
+}

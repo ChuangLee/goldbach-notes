@@ -49,3 +49,9 @@ Mac 负责本地搜索、实验和训练，直接执行程序。Claude 在另一
 在已有分组上发现增益时，再回到相同物理地址，给旧方法同样的原始信息重编一次。分别报告固定表内合并、重新编码与真实配对。需要多层定价用 `python3 x/kg run @M66-signed` 读实例。
 
 对学到的选择位，分开记录选择时实际查询的位和事后审计的数据。保留第一次出错的区间，重新开放变号的位后换一批未见输入测试。`python3 x/kg state sector-shift` 可读原例与修复。
+
+## [B] X34 · 让短句直接触发实验
+
+同步、自检、`pulse` 后用 `python3 x/kg think` 取当前地址空间。新想法用 `python3 x/kg think idea '无引用短句' --work 本轮编号 --alias '别名'`。它合并 `recall`、本地 `prior`、首次引用预测、结算、全文和可重放动作。别名可重复。有候选公式时加 `--like term:inverse` 或其他项。`body` 是原始七字段项，`missing` 给未展示量，`run` 给建议。查前例和联网补缺照旧。
+
+优先用 `python3 x/kg think run 项编号` 造一对旧读数相同、下一步不同的输入。先估输出、读数、开销，再看真实标签和同条件错位。用 `think follow 编号` 追纠正，`think get 编号 --raw` 返原件。全盘判断包、按预算选读、机器语言和复现见 [X34](x/kg/research-X34.md)。

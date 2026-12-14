@@ -1,0 +1,66 @@
+"""One-pass dictionaries. Every selected claim and link must round trip."""
+from contextlib import closing
+import importlib.util
+import json
+import unittest
+
+import atlas
+import kernel
+import lexicon
+import terms
+
+
+class Lexicon(unittest.TestCase):
+    def test_addresses(self):
+        roles=sorted(kernel.STEPS.values())
+        fields=''.join(r+str(k) for r in roles for k in [0,13,392,999,1000,1786,2000,3210,3999])
+        raw='>0 il: M7\n0+8 word\t@'+fields+'\n1~ abc\t@@\t@\n2?9 c\t@\n'
+        b=lexicon.recode(raw)
+        self.assertNotEqual(b,raw)
+        self.assertEqual(lexicon.recode(b,True),raw)
+        for row,inverse in [('1a xxx\t@a4000',False),('2~ xxx\t@S1',True)]:
+            with self.assertRaises(ValueError):
+                lexicon.recode(row,inverse)
+
+    def test_handwritten(self):
+        from hashlib import sha256
+        v='exact 123 & 阅读。\n'
+        meta=dict(format='mind-dict/1',size=2,width=1,sha256=sha256(v.encode()).hexdigest())
+        encoded='!'+terms.code(meta)+'\nÄexact 123\nβ阅读。\nÄ & β\n'
+        self.assertEqual(lexicon.expand(encoded),v)
+        self.assertEqual(lexicon.expand(lexicon.prefix(encoded,1)),v)
+        self.assertEqual(lexicon.prefix(encoded,0),v)
+        for z in [encoded[:-1],encoded.replace('Äexact','Äβ'),encoded.replace('β阅读','Ä阅读'),
+                  encoded.replace('exact','extra'),encoded[1:]]:
+            with self.assertRaises(ValueError):
+                lexicon.expand(z)
+
+    @unittest.skipUnless(importlib.util.find_spec('tiktoken'),'optional o200k tokenizer')
+    def test_adaptive(self):
+        tok=lexicon.encoder()
+        cost=lambda v:len(tok.encode_ordinary(v))
+        with closing(atlas.connect()) as db:
+            raw=kernel.render(db)
+        protected=lexicon.train(raw,tok,protect=True,edges=True)
+        self.assertEqual(kernel.parse(raw),kernel.parse(protected))
+        self.assertLess(cost(protected),cost(raw))
+        self.assertEqual(lexicon.fit(raw,tok,cost(raw)),raw)
+        target=cost(protected)+200
+        p=lexicon.fit(raw,tok,target,protect=True)
+        self.assertLessEqual(cost(p),target)
+        self.assertEqual(lexicon.expand(p),raw)
+        meta,table,body=lexicon.sections(p)
+        self.assertEqual(meta['size'],len(table))
+        active=False
+        for source,new in zip(raw.split('\n'),body.split('\n')):
+            if source.startswith('>'):
+                name=source.split()[1]
+                active=name.startswith(('il:','fact:'))
+            if active:
+                self.assertEqual(new.split('\t')[0],source.split('\t')[0])
+        with self.assertRaises(ValueError):
+            lexicon.fit('nothing\n',tok,1,budget=1)
+
+
+if __name__=='__main__':
+    unittest.main()

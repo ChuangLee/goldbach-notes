@@ -41,12 +41,13 @@ def union(rows):
 
 class Menu:
     def __init__(self,groups):
+        ordered=isinstance(groups,list)
         if isinstance(groups,list):
             groups={str(i):g for i,g in enumerate(groups)}
         if not isinstance(groups,dict) or not all(isinstance(k,str) for k in groups):
             raise ValueError('named or ordered list of finite support families')
-        self.names=sorted(groups)
-        self.paths=[logic.minimal(groups[k]) for k in self.names]
+        self.names=list(groups) if ordered else sorted(groups)
+        self.paths=pivotal.families(groups[k] for k in self.names)
         self.cuts=[delta.blocker(g,limit=50000) for g in self.paths]
         self.atoms=union(p for g in self.paths for p in g)
         self.all=sorted({c for group in self.cuts for c in group if c},key=key)
@@ -88,7 +89,7 @@ class Menu:
     def close(self,a,t=0):
         if type(t) is not int or t<0:
             raise ValueError('expected nonnegative budget')
-        a=frozenset(a)
+        a=pivotal.state(a,self.atoms)
         return a|frozenset(x for x,p in self.prices(a).items() if p>t)
 
     def compile(self,source,target):
@@ -220,9 +221,9 @@ def solve(groups,action):
     if not isinstance(action,dict):
         raise ValueError('expected summary, null, or a state request')
     if 'now' in action:
-        return read_now(menu,direct(menu),frozenset(action['now']))
+        return read_now(menu,direct(menu),pivotal.state(action['now'],menu.atoms))
     if 'at' in action:
-        a=frozenset(action['at'])
+        a=pivotal.state(action['at'],menu.atoms)
         t=action.get('t',0)
         closed=menu.close(a,t)
         result,n=menu.execute(menu.decode,menu.layers,a)

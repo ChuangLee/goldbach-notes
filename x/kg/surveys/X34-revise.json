@@ -1,0 +1,482 @@
+{
+  "id": "X34-revise",
+  "date": "2026-12-15",
+  "question": "什么变化第一次使同一份研究记忆必须分裂？",
+  "targets": [
+    "X34",
+    "tool:X34-revise",
+    "tool:X34-balance",
+    "tool:X34-recover"
+  ],
+  "aliases": [
+    "撤回",
+    "勘误",
+    "最小割",
+    "责任",
+    "极小路径",
+    "状态同余",
+    "保号分解",
+    "可见性",
+    "contingency sets",
+    "simple games",
+    "coherent systems",
+    "right congruence",
+    "pivotal",
+    "Davenport constant",
+    "Graver basis",
+    "Lawrence lifting",
+    "Hilbert basis",
+    "complete independence"
+  ],
+  "queries": [
+    "site:arxiv.org causality responsibility monotone Boolean functions minimum contingency sets minimal cut sets database resilience noncontingency",
+    "site:arxiv.org simple games minimal blocking coalitions swings desirability minimal winning coalition transversal min cut voting power",
+    "site:arxiv.org semilattice automata syntactic congruence commutative idempotent union minimal deterministic automaton languages closed sets residuals",
+    "site:arxiv.org limited deletions right congruence minimal deterministic automaton quotient monotone boolean function query reversible memory",
+    "site:arxiv.org rational marginal polytopes binary variables semigroup nonnormal holes integer decomposition bounded repeated observations",
+    "site:arxiv.org \"contingency sets\" \"hitting sets\" minimum responsibility causality databases monotone Boolean query",
+    "\"minimal cut sets\" \"pivotal\" coherent systems reliability component importance monotone Boolean path sets",
+    "\"syntactic congruence\" \"semilattice\" subset union finite languages minimal automata upsets idempotent",
+    "\"Graver basis\" \"2 x 2 x 2\" independence model binary 3-way no two factorial interactions 3 cube Segre configuration primitive binomials",
+    "site:arxiv.org Graver basis independence model 2x2x2 three binary variables complete independence cube circuits degree",
+    "\"Graver\" \"binary\" hierarchical models \"complete independence\" 3 factors Markov bases primitive binomial hypercube site:arxiv.org",
+    "site:arxiv.org Hilbert basis \"fundamental parallelepiped\" cone extreme rays integer points simplicial cones Graver orthants",
+    "\"minimal zero-sum\" hypercube {-1,1} Davenport constant dimension 4 vector Graver basis",
+    "\"Graver basis\" \"2 × 2 × 2\" \"independence\" complete three way tables toric ideals cube degrees 20",
+    "\"Graver basis\" Hilbert basis \"orthants\" matrix lattice Onn irreducible conformal decomposition arxiv",
+    "\"Davenport constant\" \"hypercube\" {-1,1} primitive zero sum sequences boxes lattice cube 4 3 arxiv",
+    "\"square-free moves of the Graver basis\" \"three-way complete\" arxiv 2 2 2",
+    "“three-way complete independence” “Graver” “2 × 2 × 2” degree 3 lattice basis arxiv",
+    "“2x2x2” “Graver basis” independence 20 degree 3 binomials 4ti2",
+    "“The Davenport constant” “hypercube” “-1,1” minimal zero sum {-1,1}^d",
+    "site:arxiv.org union-closed sets join irreducible generators finite semilattice minimal generating sets",
+    "site:arxiv.org disjunctive group testing Boolean OR matrix closure separating systems containment of rows",
+    "site:arxiv.org minimal cut sets monotone dualization blocker hypergraphs monotone Boolean functions"
+  ],
+  "scope": "有限单调布尔问题。自由追加，付费撤回。算术部分对报告和每个座位按相同比例放大。",
+  "next": "把恢复判据直接作为合成新问题的操作，保留方向和所需的额外读数。",
+  "facts": [
+    {
+      "id": "price",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "对缺位 x，最少撤回次数等于所有含 x 的极小割与当前集合的交数最小值。任意两组在对称差两向逐位取最小。",
+      "scope": "每个操作只改一位，免费追加，任意中途可停，两组执行同一串动作。",
+      "locator": "Memory.prices / witness",
+      "sources": [
+        "il:a6b27c",
+        "term:dormant",
+        "paper:X34-Resp",
+        "paper:X34-Datalog",
+        "paper:X34-Fault",
+        "paper:X34-LocalMono",
+        "paper:X34-Budget2",
+        "paper:X34-Multilevel",
+        "paper:X34-Pivot",
+        "paper:X34-Coherent",
+        "paper:X34-Structure"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-terms.future",
+          "kind": "derive",
+          "move": "从可分的最短动作改用极小割，为每个枢轴找私人支持。",
+          "guard": "收费按整串中的撤回数。不活跃字母没有私人支持。"
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "同类有唯一最大集合。分块后按各块最低撤回数之和加最大额外撤回数统计固定点，用后缀计数逐块编解码。",
+      "scope": "同余在追加下封闭。全集不含缺位，单列一次。固定模型与预算共用。",
+      "locator": "Memory.close / suffix / rank / step",
+      "sources": [
+        "il:0c014d",
+        "term:opened",
+        "paper:X34-Effect",
+        "paper:X34-Consent",
+        "paper:X34-Loop",
+        "paper:X34-Right",
+        "paper:X34-Reversible",
+        "paper:X34-ZeroOne",
+        "paper:X34-Free",
+        "paper:X34-NFA"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-revise.price",
+          "kind": "derive",
+          "move": "保留超过撤回预算的隐位，并把各块价差组成表。",
+          "guard": "仅用最大代表预测后续回答，原始前提按来源恢复。"
+        }
+      ]
+    },
+    {
+      "id": "tree",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "树 36 的 79 条支持用 134 位。只追加所需 79 位，一次撤回 93 位，第 22 档用满 134 位，56 档所有赋值可分。",
+      "scope": "2a61b1e，环境与活跃支持之并通过冲突检查。并未假设研究命题间逻辑独立。",
+      "locator": "revision.json#sizes.levels",
+      "sources": [
+        "il:af12db",
+        "term:rules36",
+        "term:levels"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-revise.count",
+          "kind": "test",
+          "move": "把当前允许的支持交给编码器，用剩余支持独立核零档。",
+          "guard": "先核可选域联合可行。"
+        }
+      ],
+      "measure": {
+        "metric": "定长位数",
+        "target": {
+          "goal": "rev:R0",
+          "t": 0
+        },
+        "domain": {
+          "tree": 36,
+          "atoms": 134,
+          "paths": 79
+        },
+        "file": "experiments/X34/revision.json",
+        "sha256": "ccc61515acad8451f33499b6876895ef00ffd30fe20c13642af3faa112c4430d",
+        "at": [
+          "sizes",
+          "levels",
+          0,
+          2
+        ],
+        "value": 79
+      }
+    },
+    {
+      "id": "dormant",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "MKper 在两个尚无完整支持的赋值间，任意追加和五次撤回都不可见。六次撤回后三次追加可分，这是这类赋值中的最大撤回价。",
+      "scope": "对每个块、极小割和割外字母扩张到仍失败的最大配置，其余块的最低代价为零。",
+      "locator": "revision.dormant",
+      "sources": [
+        "term:repair-sequence",
+        "term:repair-control",
+        "il:af12db"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-revise.tree",
+          "kind": "branch",
+          "move": "在目标成立前找代价最高的隐位，并重放两条相同的后续。",
+          "guard": "不等同于现实中的证明进度。"
+        }
+      ],
+      "measure": {
+        "metric": "最少撤回数",
+        "target": {
+          "pivot": "o:MKper"
+        },
+        "domain": {
+          "tree": 36,
+          "both_losing": true
+        },
+        "file": "experiments/X34/revision.json",
+        "sha256": "ccc61515acad8451f33499b6876895ef00ffd30fe20c13642af3faa112c4430d",
+        "at": [
+          "hidden",
+          "opening",
+          "price"
+        ],
+        "value": 6
+      }
+    },
+    {
+      "id": "recover",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "恢复目标的所有追加答案当且仅当每个目标极小割都是已知极小割的并。若缺 x，割的补与再加 x 给出反例。",
+      "scope": "允许在同一初态的独立副本上问任意追加。预算包含零时充要，允许同样撤回后的充分性沿用。",
+      "locator": "pivotal.compare",
+      "sources": [
+        "il:786c52",
+        "term:isolated",
+        "term:all-from-one",
+        "paper:X34-RegClosed",
+        "paper:X34-Breadth",
+        "paper:X34-Implications",
+        "paper:X34-GroupTest",
+        "paper:X34-AlmostDisjunct",
+        "paper:X34-OffTopic",
+        "paper:X34-ETH",
+        "paper:M64-cover"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-revise.price",
+          "kind": "derive",
+          "move": "追加割的补集直接询问初态是否击中它。",
+          "guard": "单向替代只要求已知问题提供足够区分。"
+        }
+      ]
+    },
+    {
+      "id": "basis",
+      "grade": "推过",
+      "relation": "component",
+      "statement": "消去互补对后，以最高位定向。剩余平衡多重集等价于低一维完全独立表一次边际矩阵的保号整核向量。",
+      "scope": "每个字任一位的同值总数为 q，故该字用量自动不超过 q。每个活字至少有一处容量 q 的地址。",
+      "locator": "balance.kernel / wordlist",
+      "sources": [
+        "il:bd56be",
+        "tool:X34-balance",
+        "paper:BO-Graver",
+        "paper:KLRY-holes",
+        "paper:X34-Convex",
+        "paper:X34-Cocoa",
+        "paper:X34-Sparse2",
+        "paper:X34-Segre",
+        "paper:X34-Toric2",
+        "paper:X34-Lawrence",
+        "paper:X34-Primal",
+        "paper:X34-Domino",
+        "paper:X34-Davenport",
+        "paper:X34-Indispensable",
+        "paper:X34-Hilbert2",
+        "paper:X34-MarkovBook",
+        "paper:X34-Ports",
+        "paper:X34-MPIGraver"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-scale.monoid",
+          "kind": "translate",
+          "move": "把所有比例的判定统一转成不可分平衡词和容量。",
+          "guard": "中心报告、两种位值的总数相等。"
+        }
+      ]
+    },
+    {
+      "id": "primitive",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "四位不可分多重集在一、二、三倍各 8、24、16 个。独立同象限极射线组按秩有 40、248、480、320 组，满秩子式公因数都是一。",
+      "scope": "Hara–Takemura 表一已有无重二阶移动 12 对。这里计方向，另核三阶重字，用独立支撑消元核次数截止。",
+      "locator": "balance.sectors 与 check_scale.verify_lines",
+      "sources": [
+        "il:bf44d0",
+        "term:four-atoms",
+        "paper:X34-Hara"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-revise.basis",
+          "kind": "derive",
+          "move": "逐象限覆盖独立极射线锥，查半开基本平行多面体，再逐词复核。",
+          "guard": "限一至四位。一般维数尚需新的锥。"
+        }
+      ]
+    },
+    {
+      "id": "five",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "四位所有倍数只余一、二、三、五、六五种问题。五是二和三的交，六是并。",
+      "scope": "一倍可行推出任意倍可行。余下仅由 2 与 3 相加，每个问题只看安全字集合。",
+      "locator": "menu_scale.family",
+      "sources": [
+        "il:ad7040",
+        "term:scale-predicates"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-revise.primitive",
+          "kind": "derive",
+          "move": "按可用次数的加法半群求全部回答类型。",
+          "guard": "相同字可按比例重复。一次性不同地址的规则另算。"
+        }
+      ]
+    },
+    {
+      "id": "mask",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "四位 65536 种公开字母表中，27496 种的一倍未来足够。允许五和六后，128 种所需问题从二降到一，800 种从三降到二。",
+      "scope": "实际覆盖 402 个对称代表的 456531 个子状态，另查全部三位字母表。统计问题种类，允许重复独立询问。",
+      "locator": "scale-check.json / check_scale.from_moves",
+      "sources": [
+        "il:b68324",
+        "term:isolated"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-revise.recover",
+          "kind": "test",
+          "move": "按所有未来单点追加的可分性独立核菜单。",
+          "guard": "公开缺掉的字不能通过追加获得。"
+        },
+        {
+          "from": "fact:X34-revise.five",
+          "kind": "derive",
+          "move": "在五种提问中枚举所有最小可用集合。",
+          "guard": "保持追加后的全部区分。"
+        }
+      ],
+      "measure": {
+        "metric": "一倍已足的公开集合数",
+        "target": {
+          "d": 4
+        },
+        "domain": {
+          "alphabets": 65536
+        },
+        "file": "experiments/X34/scale-menu.json",
+        "sha256": "e0c9a1dade7dcf67d8e561c91d9d1cc9ad3325e1cb573fcb240a2e92a8f3da77",
+        "at": [
+          "4",
+          "summary",
+          "unit_sufficient"
+        ],
+        "value": 27496
+      }
+    },
+    {
+      "id": "physical",
+      "grade": "数值",
+      "relation": "boundary",
+      "statement": "三位实测强制命中地址 1303 个，其中 1 个恰需两次撤回才能区分。等公开标记错位 1378 个中也有 1 个。",
+      "scope": "64 枚新偶数，宽 96。实际标签和一个反事实赋值。不同于对未知偶数保证存在配对。",
+      "locator": "erase.json#real.dims.3.examples.depth_2",
+      "sources": [
+        "il:a15b52",
+        "il:6ee418",
+        "il:35e855"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-revise.price",
+          "kind": "test",
+          "move": "逐个配对位置翻转下端可用性，删除重字并添加对边。",
+          "guard": "待测初态无法零填。上端标记不动。"
+        }
+      ],
+      "measure": {
+        "metric": "二次撤回配对地址数",
+        "target": {
+          "d": 3,
+          "mode": "real"
+        },
+        "domain": {
+          "grid": 64,
+          "core": 6,
+          "width": 96
+        },
+        "file": "experiments/X34/erase.json",
+        "sha256": "971c13857eede12d106d4e819d30722b104c6b1a6b5b35c98b58f1186e785450",
+        "at": [
+          "real",
+          "dims",
+          "3",
+          "total",
+          "paired_2"
+        ],
+        "value": 1
+      }
+    },
+    {
+      "id": "isolate",
+      "grade": "数值",
+      "relation": "boundary",
+      "statement": "缺公开互补字时，单点可以永远不影响一倍却改变二倍。三位、四位实测各 78 个区间，错位各 71 个。四位另有 10 个实测区间能改变三倍。",
+      "scope": "三位与四位区间可能重叠。每对状态一端实测，翻转位置不在两个上端标记中。",
+      "locator": "erase.json#real.dims.4.examples.missing_3 / check_erase.py",
+      "sources": [
+        "il:c61418",
+        "il:ca203a",
+        "term:isolated"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-revise.mask",
+          "kind": "break",
+          "move": "找完全缺失对字的活字，翻一处可用性，列出变号端具体地址。",
+          "guard": "可见性随询问集合变化。"
+        }
+      ],
+      "measure": {
+        "metric": "一倍永不可见而二倍翻转的区间数",
+        "target": {
+          "d": 4,
+          "mode": "real"
+        },
+        "domain": {
+          "grid": 64,
+          "core": 6,
+          "width": 96
+        },
+        "file": "experiments/X34/erase.json",
+        "sha256": "971c13857eede12d106d4e819d30722b104c6b1a6b5b35c98b58f1186e785450",
+        "at": [
+          "real",
+          "dims",
+          "4",
+          "total",
+          "missing_2"
+        ],
+        "value": 78
+      }
+    }
+  ],
+  "reading_log": {
+    "read": [
+      "paper:X34-AlmostDisjunct",
+      "paper:X34-Breadth",
+      "paper:X34-Budget2",
+      "paper:X34-Cocoa",
+      "paper:X34-Coherent",
+      "paper:X34-Consent",
+      "paper:X34-Convex",
+      "paper:X34-Datalog",
+      "paper:X34-Davenport",
+      "paper:X34-Domino",
+      "paper:X34-Effect",
+      "paper:X34-Fault",
+      "paper:X34-Free",
+      "paper:X34-GroupTest",
+      "paper:X34-Hara",
+      "paper:X34-Hilbert2",
+      "paper:X34-Implications",
+      "paper:X34-Indispensable",
+      "paper:X34-Lawrence",
+      "paper:X34-LocalMono",
+      "paper:X34-Loop",
+      "paper:X34-MPIGraver",
+      "paper:X34-MarkovBook",
+      "paper:X34-Multilevel",
+      "paper:X34-NFA",
+      "paper:X34-OffTopic",
+      "paper:X34-Pivot",
+      "paper:X34-Ports",
+      "paper:X34-Primal",
+      "paper:X34-RegClosed",
+      "paper:X34-Resp",
+      "paper:X34-Reversible",
+      "paper:X34-Right",
+      "paper:X34-Segre",
+      "paper:X34-Sparse2",
+      "paper:X34-Structure",
+      "paper:X34-Toric2",
+      "paper:X34-ZeroOne"
+    ],
+    "reused": [
+      "paper:BO-Graver",
+      "paper:KLRY-holes",
+      "paper:M64-cover",
+      "paper:X34-ETH"
+    ],
+    "pending": []
+  }
+}

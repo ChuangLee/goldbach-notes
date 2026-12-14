@@ -80,25 +80,38 @@ def multiply(first,last):
     return out
 
 
-class Memory:
-    def __init__(self,paths):
+def families(groups):
+    """One address type for the entire menu, before any minimization."""
+    types=set()
+    result=[]
+    for paths in groups:
         if not isinstance(paths,(list,tuple)) or any(not isinstance(p,(list,tuple,set,frozenset)) for p in paths):
             raise ValueError('expected a finite family of supports')
-        types={type(x) for p in paths for x in p}
+        types.update(type(x) for p in paths for x in p)
         if len(types)>1 or not types<={int,str} or any(x=='' for p in paths for x in p):
             raise ValueError('use all integer or all string addresses')
-        self.paths=logic.minimal(paths)
+        result.append(logic.minimal(paths))
+    return result
+
+
+def state(values,atoms):
+    if not isinstance(values,(list,tuple,set,frozenset)) or any(type(x) not in (int,str) for x in values):
+        raise ValueError('expected a set or sequence of addresses')
+    a=frozenset(values)
+    if not a<=atoms:
+        raise ValueError('outside active support '+str(sorted(a-atoms,key=str)))
+    return a
+
+
+class Memory:
+    def __init__(self,paths):
+        self.paths,=families([paths])
         self.atoms=frozenset().union(*self.paths)
         self.parts=[Block(g,self.paths) for g in components(self.paths) if g]
         self.cap=sum(min(map(len,c.cuts)) for c in self.parts)
 
     def state(self,values):
-        if isinstance(values,(str,bytes,dict)):
-            raise ValueError('expected a set or sequence of addresses')
-        a=frozenset(values)
-        if not a<=self.atoms or any(type(x) not in (int,str) for x in a):
-            raise ValueError('outside active support '+str(sorted(a-self.atoms,key=str)))
-        return a
+        return state(values,self.atoms)
 
     def truth(self,values):
         s=self.state(values)
@@ -228,6 +241,8 @@ class Memory:
 
     def unpack(self,packet):
         from terms import digest
+        if not isinstance(packet,dict) or not {'key','bits','t'}<=packet.keys():
+            raise ValueError('expected a packet with a budget')
         if packet['key']!=digest([sorted(p) for p in self.paths]):
             raise ValueError('different supports')
         w=packet['bits']
@@ -269,10 +284,11 @@ def solve(paths,request):
             raise ValueError('provide a starting set or an encoded packet')
         packet=(m.pack(request['start'],request.get('t',0)) if 'start' in request
                 else request['packet'])
-        run=[]
-        for op in [None,*request.get('ops',[])]:
-            if op is not None:
-                packet=m.step(packet,op)
+        run=[dict(packet=packet,answer=m.truth(m.unpack(packet)))]
+        if 't' in request and (type(request['t']) is not int or request['t']!=packet['t']):
+            raise ValueError('different continuation budget')
+        for op in request.get('ops',[]):
+            packet=m.step(packet,op)
             run.append(dict(packet=packet,answer=m.truth(m.unpack(packet))))
         return run
     if not isinstance(request,dict) or 'left' not in request:
@@ -300,8 +316,7 @@ def compare(known,target):
     """
     if not isinstance(known,list):
         raise ValueError('expected a list of support families')
-    src=[logic.minimal(group) for group in known]
-    dst=logic.minimal(target)
+    *src,dst=families([*known,target])
     atoms=frozenset().union(*dst,*(w for f in src for w in f))
     cuts=[(i,c) for i,f in enumerate(src) for c in delta.blocker(f,limit=50000)]
     recipe=[]

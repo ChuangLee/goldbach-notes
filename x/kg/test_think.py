@@ -496,6 +496,43 @@ class Corpus(unittest.TestCase):
                             for t in d['trials'] for v in t['rows']))
         self.assertEqual(sum(1 for k in saved('history')['source']['hits']),3)
 
+    def test_draft_to_action(self):
+        import idea
+        q='同样的物理位置能否在放大以后重复使用'
+        alias='fact:M67-packing.sites'
+        session=idea.compose(self.graph,self.db,q,aliases=[alias],budget=8192)
+        self.assertLessEqual(len(terms.code(session).encode())+1,8192)
+        self.assertEqual(session['prior'][1][0],'id')
+        old=pulse.recall(q,None,5,[],5,self.graph)
+        self.assertEqual(session['recall'],[r['id'] for r in old['hits']])
+        self.assertEqual(session['reserve'],old['reserve'])
+        self.assertIn(alias,[row[0] for row in session['body']])
+        self.assertIn('term:refine',[row[0] for row in session['run']])
+        for k,op,via in session['run']:
+            self.assertEqual(op,terms.load(self.graph,k)[1])
+        result=terms.evaluate(self.graph,'term:refine')['value']
+        self.assertEqual([t['values'] for t in result['tests']],[[1,0],[2,0],[None,0]])
+
+    def test_draft_to_correction(self):
+        import idea
+        import reading
+        import think
+        q='one sided report basis for three ternary words'
+        like=think.match(self.graph,self.db,'term:inverse')
+        r=idea.compose(self.graph,self.db,q,read=['il:652a76'],shape=like,budget=8192)
+        self.assertEqual(len(r['change'])+r['missing']['change'],len(list(idea.structural(like))))
+        self.assertIn(['il:652a76','settles','il:8eae04'],r['links'])
+        self.assertLessEqual(len(terms.code(r).encode())+1,8192)
+        keys=[v[0] for v in r['body']]
+        self.assertNotIn('il:652a76',keys)
+        self.assertIn('il:8eae04',keys)
+        self.assertEqual(len(keys),len(set(keys)))
+        links=reading.exclusions(self.graph)
+        for t in r['body']:
+            self.assertEqual(t,corpus.get(self.db,t[0]))
+            for link in reading.related(links,[t[0]]):
+                self.assertIn(link,r['links'])
+
 
 if __name__=='__main__':
     unittest.main()

@@ -4,6 +4,8 @@ from heapq import heappop, heappush
 
 import inquire
 
+_popcount=getattr(int,'bit_count',lambda v:bin(v).count('1'))
+
 
 def book(rows,weights):
     """One sender, every receiver column possible. Class IDs follow first occurrence.
@@ -87,7 +89,7 @@ def inspect(g,read,order=None,adapt=False,probability=(1,2)):
     while s and live(g,s,marked):
         if adapt and len(marked)==1:
             friends=s&g[marked[0]]
-            a=friends.bit_count()
+            a=_popcount(friends)
             first=friends if 2*(d-p)**a>d**a else s^friends
             order=list(inquire.members(first))+list(inquire.members(s^first))
             adapt=False
@@ -117,8 +119,8 @@ def optimize(g):
     def dp(s):
         if not live(g,s,[]):
             return 0,None
-        n=s.bit_count()
-        cost,i=min((dp(s^(1<<i))[0]+after_one(n-1,(g[i]&s).bit_count()),i)
+        n=_popcount(s)
+        cost,i=min((dp(s^(1<<i))[0]+after_one(n-1,_popcount(g[i]&s)),i)
                    for i in inquire.members(s))
         return (1<<n)+cost,i
     s=(1<<len(g))-1

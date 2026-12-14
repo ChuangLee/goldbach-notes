@@ -42,6 +42,18 @@ def run(count=False):
                           counts=header['counts'],links=header['edges'],
                           o200k_base=len(tok.encode_ordinary(data)) if tok else None)
         print(name,len(rows),len(raw),meta['mind']['o200k_base'],flush=True)
+        if tok:
+            import lexicon
+            for mode,limit in [('direct',128000),('tight',120000),('shortest',None)]:
+                v=lexicon.fit(data,tok,limit) if limit else lexicon.train(data,tok,edges=True)
+                assert kernel.parse(v)==(header,rows)
+                raw=v.encode()
+                name='X34-'+mode+'.txt'
+                (cache/name).write_bytes(raw)
+                size=lexicon.sections(v)[0]['size'] if v.startswith('!') else 0
+                meta[mode]=dict(projection=header['id'],rows=len(rows),bytes=len(raw),sha256=sha256(raw).hexdigest(),
+                                o200k_base=len(tok.encode_ordinary(v)),dictionary=size)
+                print(name,len(rows),len(raw),meta[mode]['o200k_base'],size,flush=True)
     (cache/'X34-context.json').write_text(json.dumps(meta,indent=2)+'\n')
 
 

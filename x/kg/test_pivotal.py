@@ -121,6 +121,8 @@ class Pivotal(unittest.TestCase):
                   lambda:a.unpack(dict(p,bits='x')),lambda:a.step(p,'ab'),
                   lambda:a.step(a.pack([],0),['erase','a']),
                   lambda:pivotal.Memory([['b']]).unpack(p),
+                  lambda:pivotal.solve([['x'],['a','b']],dict(packet=p,t=2)),
+                  lambda:pivotal.solve([['x'],['a','b']],dict(packet=p,ops=[None])),
                   lambda:pivotal.solve([['b']],dict(packet=p,start=[])),
                   lambda:pivotal.Memory([[1],['x']]),lambda:pivotal.Memory([['']])]:
             with self.assertRaises(ValueError):

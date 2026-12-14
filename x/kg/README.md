@@ -307,3 +307,19 @@ echo '{"axes":[["divides",[6,12,18,36]]],"policy":"balance","tape":"10"}' | pyth
 ~~~
 
 `--next` 返回候选点和各答复应追加的位。完成时 remaining 为零。完整重放给出每点的状态、三态必问点和只问中间层的分组证书。轴为 subset、divides、up、down 的有限直积，原坐标按细化方向排列。见 [X32](../../experiments/X32/RESULTS.md)。
+
+## X34 · 统一项与可执行区别
+
+[开工、内存包与语言](research-X34.md) 和 [算术实测](../../experiments/X34/RESULTS.md)。默认入口只读，按名称输出原始项及后继。`think pack` 输出文本包，`think unpack` 解码。词元计价另用 tiktoken。`think run` 只在指定了登记操作时求值。
+
+~~~sh
+python3 x/kg think
+python3 x/kg think idea '同样的物理位置能否在放大以后重复使用' --alias fact:M67-packing.sites --bytes 8192
+python3 x/kg think run term:coarse
+python3 x/kg think run term:refine
+python3 x/kg think follow il:652a76
+python3 x/kg think pack --tier front
+python3 x/kg think audit
+~~~
+
+取换元参数用 `think match term:inverse`。测试当前可续算的状态用 `think run term:tree-state`、`think run term:branch-state`。一个预算内只保留对下一步有用的区别。证据的原始地址保留，可用 `think get 编号 --raw` 逐一取回。

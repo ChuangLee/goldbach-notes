@@ -1,0 +1,390 @@
+{
+  "id": "X34-observer",
+  "date": "2026-12-15",
+  "question": "已知的一组问题可以压成几种新的问题？保留其当下和全部后续分别需要多少位？",
+  "targets": [
+    "X34",
+    "tool:X34-layer",
+    "tool:X34-union",
+    "tool:X34-mind"
+  ],
+  "aliases": [
+    "可恢复",
+    "反链分层",
+    "最少提问",
+    "不可约割",
+    "联合辨别",
+    "并封闭",
+    "短语词典",
+    "Mirsky",
+    "Dilworth",
+    "join irreducible",
+    "union-closed family",
+    "ZDD",
+    "zero-suppressed decision diagram",
+    "family algebra",
+    "dictionary encoding"
+  ],
+  "queries": [
+    "Mirsky theorem poset minimum partition antichains height dual Dilworth original theorem 1971",
+    "site:arxiv.org antichain partition Mirsky theorem longest chain height poset",
+    "site:arxiv.org unique base union-closed family join irreducibles minimal generating sets semilattice irreducible elements",
+    "\"monotone Boolean functions\" \"antichain\" minimal cut sets closure systems basis of implicates union generators",
+    "\"Zero-suppressed BDDs\" Minato representing families of sets union join product ZBDD operation",
+    "\"ZDD\" \"union\" join family product enumeration ranking sets Knuth frontier based search",
+    "site:arxiv.org \"ZDD\" cardinality ranking unranking sets binary decision diagrams",
+    "site:arxiv.org \"union-closed\" family shadows bases union generators irreducible",
+    "site:arxiv.org \"lossless\" \"dictionary\" token compression prompt natural language codebook token budget 2026 LLMLingua",
+    "site:arxiv.org replacing repeated n-grams shorter token dictionary macros attention retrieval long context tokens 2026",
+    "site:arxiv.org \"compact\" \"serialization\" \"lossless\" token length JSON tabular data prompting dictionary 2026"
+  ],
+  "scope": "初态自由，追加可施于独立副本。问题个数、实际读数和持久状态分开。词元比较用 de47431 的同一判断投影。",
+  "next": "把已知支持改写后的最小区分动作放到下一条直觉旁，观察对真实首访的增益。",
+  "facts": [
+    {
+      "id": "height",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "所需单调问题最少种类是非空并不可约割的最长严格包含链长度。按最长链终点高度分层，每层的割合成一个单调问题。",
+      "scope": "必须两向保留所有追加区分。若允许读取更多信息，一个全坐标合取就能在追加下读出所有位。",
+      "locator": "observer.Menu / Theorem 11 of Base / Mirsky Theorem 6.2",
+      "sources": [
+        "il:9b4fc3",
+        "term:branch-program",
+        "paper:X34-Base",
+        "paper:X34-Mirsky",
+        "paper:X34-Chains",
+        "paper:X34-Dilworth",
+        "paper:X34-Treewidth",
+        "paper:X34-Avoid",
+        "paper:X34-Level",
+        "paper:X34-Boundary",
+        "paper:X34-UC",
+        "paper:X34-RegClosed",
+        "paper:X34-Implications"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-revise.recover",
+          "kind": "derive",
+          "move": "两向恢复等价于生成相同的并封闭族。保留非空原子并分成最少反链。",
+          "guard": "空并只表示常数，省略。允许新问题直接读相同的独立变量。"
+        }
+      ]
+    },
+    {
+      "id": "shadow",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "最大代表的补正是各极小割最多删 t 位所得片段的所有并。对一族生成元，按首位拆低高，含首位的部分只需从投影闭包中过滤含高支生成元的集合。",
+      "scope": "撤回预算 t 固定，全部可能副本上逐次比较结果。并封闭后与其子族作并乘等价于上闭过滤。",
+      "locator": "Diagram.span / shadow / containing",
+      "sources": [
+        "il:a2f244",
+        "tool:X34-union",
+        "paper:X34-Minato",
+        "paper:X34-Zlead",
+        "paper:X34-TAOCP",
+        "paper:X34-Zfamily",
+        "paper:X34-Zquant",
+        "paper:X34-TopZ",
+        "paper:X34-Blow"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-revise.count",
+          "kind": "translate",
+          "move": "把按代价数固定点变成数可生成的缺位集合。",
+          "guard": "决策图的中间节点可能远大于最后的图。"
+        }
+      ]
+    },
+    {
+      "id": "exhaust",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "三变量 20 种单调判定的 1048576 种菜单，按实际延续形成 61 种等价关系。最少种类、双向恢复、各撤回档编解码一致。",
+      "scope": "每个等价关系取一套最少提问，零至三次撤回。",
+      "locator": "test_observer.check_all",
+      "sources": [
+        "il:9b4fc3",
+        "tool:X34-layer"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-observer.height",
+          "kind": "test",
+          "move": "直接构造输入对的可分掩码，遍历所有菜单。",
+          "guard": "三变量全空间。"
+        }
+      ],
+      "measure": {
+        "metric": "未来辨别关系数",
+        "target": {
+          "inputs": 3
+        },
+        "domain": {
+          "menus": 1048576
+        },
+        "file": "experiments/X34/observers.json",
+        "sha256": "f0aa290afae0da42c44c60527cf4f171a18679d7deef550fd207229464014842",
+        "at": [
+          "exhaustive",
+          "equivalences"
+        ],
+        "value": 61
+      }
+    },
+    {
+      "id": "root",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "树 36 的 63 个直接孩子按现存最小路线记贡献，22 个会变。326 个非空不可约割分为 182、48、96 三层。根的 57 档计数与独立分块算法逐档相同。",
+      "scope": "空贡献只表示没有这批最小路线。新增规则和冲突约束要重新生成。",
+      "locator": "observers.json#research.program",
+      "sources": [
+        "il:b457c7",
+        "il:6af47c",
+        "term:branch-summary",
+        "term:tree-state"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-observer.height",
+          "kind": "test",
+          "move": "每个直接孩子取原来的最小支持与根支持表之交，去重后覆盖根。",
+          "guard": "只代表可走通路线的贡献。"
+        },
+        {
+          "from": "fact:X34-observer.shadow",
+          "kind": "test",
+          "move": "用分块乘积给出根的所有割，再用决策图算所有撤回预算。",
+          "guard": "独立直方图计算结果不喂给构图。"
+        }
+      ],
+      "measure": {
+        "metric": "最少单调问题种类",
+        "target": {
+          "goal": "root contributions"
+        },
+        "domain": {
+          "tree": 36,
+          "atoms": 134
+        },
+        "file": "experiments/X34/observers.json",
+        "sha256": "f0aa290afae0da42c44c60527cf4f171a18679d7deef550fd207229464014842",
+        "at": [
+          "research",
+          "program",
+          "summary",
+          "minimum"
+        ],
+        "value": 3
+      }
+    },
+    {
+      "id": "price",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "同一批前提保留各分支未来要 89 位，一次撤回要 115 位。只读即时答案有二的 21 次方种，固定计划读 22 位，选择下一问最坏 21 位。",
+      "scope": "即时模式只询问当前分支。每种可行结果向量权重为一，不借初态概率。",
+      "locator": "observer.direct / read_now",
+      "sources": [
+        "il:cc9b44",
+        "term:now",
+        "term:branch-state",
+        "term:branch-retract",
+        "paper:X32-TT"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-observer.root",
+          "kind": "branch",
+          "move": "拆开共享变量的分量，枚举可行正向见证，再由询问器选地址。",
+          "guard": "同一判定只询问一次。"
+        },
+        {
+          "from": "fact:X34-action.compile",
+          "kind": "translate",
+          "move": "把地址对换为可同时成立的分支向量。",
+          "guard": "模式可实现性由完整前提集合复核。"
+        }
+      ],
+      "measure": {
+        "metric": "即时最坏读取位数",
+        "target": {
+          "goal": "current branch vector"
+        },
+        "domain": {
+          "tree": 36,
+          "patterns": 2097152
+        },
+        "file": "experiments/X34/observers.json",
+        "sha256": "f0aa290afae0da42c44c60527cf4f171a18679d7deef550fd207229464014842",
+        "at": [
+          "research",
+          "immediate",
+          "worst"
+        ],
+        "value": 21
+      }
+    },
+    {
+      "id": "scale",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "允许任意单调问题后，5384 种四位公开字母表从三种降到两种。实测 2185 个窗口中出现 138 次，错位 2132 个中 149 次。",
+      "scope": "对已经读过的撤回网格回看。独立代入每个对称代表的所有初态。",
+      "locator": "observers.scale / grid",
+      "sources": [
+        "il:4b488f",
+        "term:scale-layer"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-revise.mask",
+          "kind": "branch",
+          "move": "把只能取放大倍数的限制删掉，同时要求新旧两向恢复。",
+          "guard": "不可多读取原问题无法区分的字。"
+        }
+      ],
+      "measure": {
+        "metric": "减少问题种类的窗口数",
+        "target": {
+          "d": 4,
+          "mode": "real"
+        },
+        "domain": {
+          "grid": 64,
+          "requests": 2185
+        },
+        "file": "experiments/X34/observers.json",
+        "sha256": "f0aa290afae0da42c44c60527cf4f171a18679d7deef550fd207229464014842",
+        "at": [
+          "scale",
+          "4",
+          "observations",
+          "real",
+          "strict"
+        ],
+        "value": 138
+      }
+    },
+    {
+      "id": "cost",
+      "grade": "数值",
+      "relation": "boundary",
+      "statement": "N 为 132042 的第 234 段，最少种类从三到二，固定还原程序却用 30 次询问。",
+      "scope": "这是当前程序的成本，允许优化解码器。",
+      "locator": "observers.json#scale.4.observations.real.first",
+      "sources": [
+        "il:5111d6",
+        "tool:X34-layer"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-observer.scale",
+          "kind": "break",
+          "move": "从第一次减少问题种类的实测地址还原三个原始答案。",
+          "guard": "分别报告类型数与调用数。"
+        }
+      ]
+    },
+    {
+      "id": "dict",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "冻结时 2716 条记录和 2749 条内部引用。原包 126993 词元，编号版 119955，符号版 112964，保留判断正文的符号版 119013。",
+      "scope": "o200k_base，含表和头部，固定字段逐字还原。运行端按实际输入重计。",
+      "locator": "lexicon_eval.analyze / lexicon.fit",
+      "sources": [
+        "il:9a2068",
+        "tool:X34-mind",
+        "paper:X34-Dict",
+        "paper:X34-LoPace",
+        "paper:X34-Rand",
+        "paper:X34-Effort",
+        "paper:X34-FusionCache",
+        "paper:X34-Ngrams"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-address.packet",
+          "kind": "repair",
+          "move": "按重复词元串节省量选择代号，词典与正文同计，最终再分词。",
+          "guard": "保留每条记录的标识、顺序和末尾内部引用。"
+        }
+      ],
+      "measure": {
+        "metric": "词元数",
+        "target": {
+          "mode": "direct-glyph"
+        },
+        "domain": {
+          "snapshot": "de47431",
+          "encoding": "o200k_base"
+        },
+        "file": "experiments/X34/lexicon.json",
+        "sha256": "6f7180c3ee4249d1fa10b576df9cbd6b5ec5a874bad950b4c95281db25f497df",
+        "at": [
+          "variants",
+          "direct-glyph",
+          "tokens"
+        ],
+        "value": 119013
+      }
+    },
+    {
+      "id": "anchor",
+      "grade": "数值",
+      "relation": "boundary",
+      "statement": "最短测试版改写了 811 条 IL 和 524 条整理判断的正文。保护正文时原句全在，按 12 万词元截整行仍含全部记录，原包只能放 2586 条。",
+      "scope": "检查直接字面匹配及解码后文本。排名变化另按真实引用核验。",
+      "locator": "lexicon.json#variants",
+      "sources": [
+        "il:b95db7",
+        "tool:X34-mind"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-observer.dict",
+          "kind": "break",
+          "move": "按原句在本行开头能否直接查到计损，给保护版重新分配开销。",
+          "guard": "固定原始行序。"
+        }
+      ]
+    }
+  ],
+  "reading_log": {
+    "read": [
+      "paper:X34-Avoid",
+      "paper:X34-Base",
+      "paper:X34-Blow",
+      "paper:X34-Boundary",
+      "paper:X34-Chains",
+      "paper:X34-Dilworth",
+      "paper:X34-Effort",
+      "paper:X34-FusionCache",
+      "paper:X34-Level",
+      "paper:X34-Minato",
+      "paper:X34-Mirsky",
+      "paper:X34-Ngrams",
+      "paper:X34-Rand",
+      "paper:X34-TAOCP",
+      "paper:X34-TopZ",
+      "paper:X34-Treewidth",
+      "paper:X34-UC",
+      "paper:X34-Zfamily",
+      "paper:X34-Zlead",
+      "paper:X34-Zquant"
+    ],
+    "reused": [
+      "paper:X32-TT",
+      "paper:X34-Dict",
+      "paper:X34-Implications",
+      "paper:X34-LoPace",
+      "paper:X34-RegClosed"
+    ],
+    "pending": []
+  }
+}

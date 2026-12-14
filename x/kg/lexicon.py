@@ -1,0 +1,276 @@
+"""Reversible token dictionaries for decision packets. Decode needs no tokenizer."""
+from collections import defaultdict
+import hashlib
+import re
+import unicodedata
+
+import terms
+
+
+def addresses():
+    """One role letter also carries the thousands part of an absolute slot."""
+    from kernel import STEPS
+    base=''.join(sorted(STEPS.values()))
+    extra=''.join(x for x in 'abcdefghijklmnopqrstuvwxyz' if x not in base)
+    n=len(base)
+    return [base,base.upper(),extra[:n],extra[:n].upper()]
+
+
+def recode(data,decode=False):
+    abc=addresses()
+    def change(m):
+        r,s=m.groups()
+        if decode:
+            j=next((i for i,v in enumerate(abc) if r in v),None)
+            if j is None or len(s)>3 or (j and len(s)!=3):
+                raise ValueError('invalid extended address')
+            return abc[0][abc[j].index(r)]+str(1000*j+int(s))
+        j=int(s)//1000
+        if j>=len(abc):
+            raise ValueError('too many slots for short addressing')
+        return abc[j][abc[0].index(r)]+s[-3:]
+    lines=[]
+    for row in data.split('\n'):
+        a,v,b=split(row)
+        if b:
+            b=re.sub(r'([a-zA-Z])([0-9]+)',change,b)
+        lines.append(a+v+b)
+    return '\n'.join(lines)
+
+
+def split(line):
+    """Never reassign a slot, edit an address prefix or hide an edge list."""
+    head,space,body=line.partition(' ')
+    if not space or line.startswith(('#','>')):
+        return line,'',''
+    text,sep,tail=body.rpartition('\t@')
+    return (head+space,text,sep+tail) if sep else (head+space,body,'')
+
+
+def glyphs(text,tok,mode):
+    used=set(text)
+    if mode=='number':
+        for sep in '§¶¤℃※∆★♪':
+            if sep not in used and len(tok.encode_ordinary(sep))==1:
+                for i in range(1000):
+                    yield sep+str(i).zfill(3)
+                return
+    if mode!='glyph':
+        raise ValueError('expected number or glyph')
+    for a,b in [(0x2100,0x2800),(0x3001,0x3100),(0xac00,0xd7a4),(0x4e00,0xa000)]:
+        for i in range(a,b):
+            c=chr(i)
+            if c not in used and unicodedata.category(c)[0] in 'LSN' and len(tok.encode_ordinary(c))==1:
+                yield c
+
+
+def candidates(ids,cost):
+    """A repeated span must have a repeated prefix. Extend only surviving spans."""
+    places=defaultdict(list)
+    for i,row in enumerate(ids):
+        for j in range(len(row)-2):
+            places[tuple(row[j:j+3])].append((i,j))
+    for n in range(3,33):
+        later=defaultdict(list)
+        for key,at in places.items():
+            if len(at)<=1:
+                continue
+            gain=len(at)*(n-cost)-n-cost-1
+            if gain>0:
+                yield gain,n,key,at
+            for i,j in at:
+                if j+n<len(ids[i]):
+                    later[key+(ids[i][j+n],)].append((i,j))
+        if not later:
+            return
+        places=later
+
+
+def segments(lines,protect):
+    kind=''
+    for line in lines:
+        if line.startswith('>'):
+            kind=line.split(' ')[1].split(':')[0]
+        a,v,b=split(line)
+        if protect and kind in ('il','fact') and v:
+            claim,tab,v=v.partition('\t')
+            a+=claim+tab
+        yield a,v,b
+
+
+def train(data,tok,mode='glyph',protect=False,edges=False):
+    """Fit a non-overlapping dictionary on this input, charging its own wire size."""
+    lines=(recode(data) if edges else data).split('\n')
+    parts=list(segments(lines,protect))
+    rows=[tok.encode_ordinary(v) for a,v,b in parts]
+    counts=list(map(len,rows))
+    price={'number':2,'glyph':1}[mode]
+    codes=glyphs(data,tok,mode)
+    marker=next(codes,None)
+    choices=sorted(candidates(rows,price),key=lambda x:(-x[0],-x[1],x[2]))
+    replacements=defaultdict(dict)
+    occupied=[bytearray(len(v)) for v in rows]
+    cache={}
+    def raw(z):
+        if z not in cache:
+            cache[z]=tok.decode_single_token_bytes(z)
+        return cache[z]
+    def render(i):
+        bb=[]
+        pos=0
+        for j,(n,s) in sorted(replacements[i].items()):
+            bb.extend(raw(z) for z in rows[i][pos:j])
+            bb.append(s.encode())
+            pos=j+n
+        bb.extend(raw(z) for z in rows[i][pos:])
+        return b''.join(bb).decode()
+    table=[]
+    for gain,n,key,places in choices:
+        if marker is None:
+            break
+        try:
+            phrase=b''.join(map(raw,key)).decode()
+        except UnicodeDecodeError:
+            continue
+        if not phrase.strip():
+            continue
+        applied=[]
+        touched=set()
+        for i,j in places:
+            if not any(occupied[i][j:j+n]):
+                replacements[i][j]=n,marker
+                occupied[i][j:j+n]=bytes([1])*n
+                applied.append((i,j))
+                touched.add(i)
+        overhead=len(tok.encode_ordinary(marker+phrase+'\n'))
+        accept=False
+        if len(applied)*(n-price)>overhead:
+            changed={i:len(tok.encode_ordinary(render(i))) for i in touched}
+            accept=sum(counts[i]-new for i,new in changed.items())>overhead
+        if accept:
+            for i,v in changed.items():
+                counts[i]=v
+            table.append((marker,phrase))
+            marker=next(codes,None)
+        else:
+            for i,j in applied:
+                del replacements[i][j]
+                occupied[i][j:j+n]=bytes(n)
+    body='\n'.join(a+render(i)+b for i,(a,v,b) in enumerate(parts))
+    head=dict(format='mind-dict/1',size=len(table),width=1 if mode=='glyph' else 4,
+              decode='Replace first width chars of each dictionary row in packet by remainder. One pass.',
+              sha256=hashlib.sha256(data.encode()).hexdigest())
+    if edges:
+        head.update(edge_k=addresses(),edge_rule='At @ edges letter column gives original role in row 0, row index adds thousands to slot.')
+    packed='!'+terms.code(head)+'\n'+''.join(c+s+'\n' for c,s in table)+body
+    if expand(packed)!=data:
+        raise ValueError('dictionary failed roundtrip')
+    return packed
+
+
+def sections(text):
+    first,sep,rest=text.partition('\n')
+    if not first.startswith('!') or not sep:
+        raise ValueError('missing dictionary header')
+    meta=terms.decode(first[1:])
+    if not isinstance(meta,dict) or meta.get('format')!='mind-dict/1':
+        raise ValueError('invalid dictionary format')
+    n,w=meta['size'],meta['width']
+    if type(n) is not int or not 0<=n<=10000 or type(w) is not int or w not in (1,4):
+        raise ValueError('bad dictionary size')
+    data=rest.split('\n',n)
+    table={s[:w]:s[w:] for s in data[:-1]}
+    if len(table)!=n or any(not s or len(s)>1024 for s in table.values()):
+        raise ValueError('invalid dictionary')
+    return meta,table,data[-1]
+
+
+def expand(text):
+    meta,table,body=sections(text)
+    if table:
+        take=re.compile('|'.join(map(re.escape,table)))
+        if any(take.search(s) for s in table.values()):
+            raise ValueError('recursive dictionary')
+        out=[]
+        end=0
+        budget=8_000_000
+        for m in take.finditer(body):
+            piece=table[m[0]]
+            budget-=m.start()-end+len(piece)
+            if budget<0:
+                raise ValueError('packet too large')
+            out.extend((body[end:m.start()],piece))
+            end=m.end()
+        out.append(body[end:])
+        body=''.join(out)
+    if 'edge_k' in meta:
+        if meta['edge_k']!=addresses():
+            raise ValueError('invalid address map')
+        body=recode(body,True)
+    if hashlib.sha256(body.encode()).hexdigest()!=meta['sha256']:
+        raise ValueError('dictionary changed decoded data')
+    return body
+
+
+def prefix(text,k):
+    """Undo all but the first k entries of a nonrecursive dictionary."""
+    info,table,body=sections(text)
+    if not 0<=k<=len(table):
+        raise ValueError('invalid prefix')
+    if k==0 and 'edge_k' not in info:
+        return expand(text)
+    pairs=list(table.items())
+    undo=dict(pairs[k:])
+    if undo:
+        if info['width']==1:
+            body=body.translate(str.maketrans(undo))
+        else:
+            rule=re.compile('|'.join(map(re.escape,undo)))
+            body=rule.sub(lambda m:undo[m[0]],body)
+    return ('!'+terms.code(dict(info,size=k))+'\n'+
+            ''.join(c+s+'\n' for c,s in pairs[:k])+body)
+
+
+def fit(source,tok,tokens,budget=600000,protect=False):
+    """Use the literal input when possible, then preserve complete claim fields.
+    Retest the actual serialized cost. Token boundaries change at substitutions.
+    """
+    if type(tokens) is not int or tokens<1 or budget<1:
+        raise ValueError('positive token and byte limits required')
+    def fits(data):
+        return len(data.encode())<=budget and len(tok.encode_ordinary(data))<=tokens
+    if fits(source):
+        return source
+    tried=[]
+    for fixed in ([True] if protect else [True,False]):
+        use_edges=1000<=len(source.split('\n'))<1000*len(addresses())
+        full=train(source,tok,'glyph',fixed,use_edges)
+        tried.append([len(tok.encode_ordinary(full)),len(full.encode())])
+        if not fits(full):
+            continue
+        lo=-1
+        hi=sections(full)[0]['size']
+        best=full
+        # An actually feasible upper endpoint is maintained even if substitutions
+        # have nonmonotone costs when re-tokenized with the surrounding text.
+        while lo+1<hi:
+            mid=(lo+hi)//2
+            test=prefix(full,mid)
+            if fits(test):
+                best=test
+                hi=mid
+            else:
+                lo=mid
+        if expand(best)!=source or not fits(best):
+            raise ValueError('budget or expansion mismatch')
+        return best
+    raise ValueError('no complete variant fits. Tried [o200k tokens,bytes] '+str(tried)+
+                     '. Use a larger allowance or think read for selected evidence.')
+
+
+def encoder():
+    try:
+        import tiktoken
+    except ImportError as exc:
+        raise ValueError('token pricing requires tiktoken and o200k_base. Plain think pack and unpack use the standard library.') from exc
+    return tiktoken.get_encoding('o200k_base')

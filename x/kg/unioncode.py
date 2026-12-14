@@ -211,6 +211,8 @@ class Code:
         self.size=self.graph.sizes[self.root]
         self.width=(self.size-1).bit_length()
         from terms import digest
+        # Bind the codec, not the names of questions. Two menus with
+        # identical generators may decode the same state to different answers.
         self.key=digest(['root' if scalar else 'menu',t,order,cuts])
 
     def pack(self,a):
@@ -219,6 +221,8 @@ class Code:
         return dict(key=self.key,t=self.t,bits=format(rank,'0'+str(self.width)+'b') if self.width else '')
 
     def unpack(self,packet):
+        if not isinstance(packet,dict):
+            raise ValueError('expected a packet')
         w=packet.get('bits')
         if packet.get('key')!=self.key or type(packet.get('t')) is not int or packet['t']!=self.t:
             raise ValueError('wrong question codebook')
@@ -259,6 +263,8 @@ def solve(data,request):
     if 'start' in request and 'packet' in request:
         raise ValueError('use either a starting state or a prior packet')
     p=request.get('packet')
+    if 'packet' in request and (not isinstance(p,dict) or 't' not in p):
+        raise ValueError('expected a packet with a budget')
     t=request.get('t',p['t'] if p is not None else 0)
     book=Code(menu,t)
     if p is None and 'start' not in request:
@@ -273,7 +279,7 @@ def solve(data,request):
         return dict(packet=p,answer=answer)
     out=[emit()]
     for op in request.get('ops',[]):
-        after=Code(menu,book.t-1) if op and op[0]=='erase' and book.t>0 else book
+        after=Code(menu,book.t-1) if isinstance(op,(list,tuple)) and op and op[0]=='erase' and book.t>0 else book
         p=book.step(p,op,after)
         book=after
         out.append(emit())

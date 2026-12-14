@@ -15,12 +15,16 @@ import terms
 
 def arguments(argv):
     p=argparse.ArgumentParser(prog='python3 x/kg think',description=__doc__)
-    p.add_argument('action',nargs='?',default='board',help='board, schema, audit, pack, unpack, get, compare, run, match, read, follow, search or a draft')
+    p.add_argument('action',nargs='?',default='board',help='board, schema, audit, pack, unpack, get, compare, run, match, idea, read, follow, search or a draft')
     p.add_argument('items',nargs='*')
     p.add_argument('--tier',choices=['front','mind','core','claims','decisions','atlas','all'],default='mind')
     p.add_argument('--bytes',type=int)
+    p.add_argument('--tokens',type=int,help='price the complete mind packet with o200k_base')
+    p.add_argument('--literal-claims',action='store_true',help='keep all IL and fact statements explicit in token mode')
+    p.add_argument('--alias',action='append',default=[],help='also search this name, paper or graph ID in idea')
+    p.add_argument('--like',help='attach exact change-of-variable candidates for this term, fact, matrix or JSON')
     p.add_argument('--work',help='use prior lines of this IL file as the working context')
-    p.add_argument('--read',action='append',default=[],help='earlier il:ID read in this session')
+    p.add_argument('--read',action='append',default=[],help='earlier il:ID or fact:ID read in this session')
     p.add_argument('--peer',action='append',default=[],help='earlier uncited thought in this session')
     p.add_argument('-k',type=int,default=5)
     p.add_argument('--raw',action='store_true',help='include original records or the addressed text slice')
@@ -85,17 +89,38 @@ def board(db,graph):
     negative=list(db.execute("select id from unit where sign='x' order by id"))
     return dict(agenda=header.get('agenda'),selected=header.get('focus'),
                 open_routes=len(frontier),unit_counts=count,negative=len(negative),fields=terms.KEYS,
-                entry=['think schema','think pack --tier front','think pack --tier mind','think unpack SLOT < packet',
+                entry=['think idea DRAFT --work ROUND --alias NAME','think schema','think pack --tier front','think pack --tier mind','think pack --tokens 128000','think unpack SLOT < packet',
                        'think pack --tier claims','think pack --tier core',
                        'think read DRAFT --work ROUND','think follow ID','think search DRAFT --work ROUND --peer PRIOR','think get ID --raw','think compare ID ID',
                        'think match term:inverse','think run term:root','think run term:refine',
+                       'think run term:branch-summary','think run term:now','think run term:tree-state',
                        'state action-equivalence','think audit'])
+
+
+def match(graph,db,subject):
+    if subject.startswith('term:'):
+        result=terms.evaluate(graph,subject,corpus=db)
+        return dict(basis.search(db,result['value']),input=subject,trace=result['sha256'])
+    if subject.startswith('fact:'):
+        record=corpus.get(db,subject)
+        if not isinstance(record[4],list):
+            raise ValueError('fact has no structural form')
+        return dict(basis.search(db,dict(form=record[4][1])),input=subject)
+    if subject.startswith('mat:'):
+        return dict(basis.search(db,corpus.get(db,subject)[4]),input=subject)
+    return basis.search(db,json.loads(subject))
 
 
 def main(argv):
     a=arguments(argv)
+    if a.tokens is not None and (a.action!='pack' or a.tier!='mind'):
+        raise ValueError('--tokens is for think pack --tier mind')
+    if a.literal_claims and a.tokens is None:
+        raise ValueError('--literal-claims requires --tokens')
     if a.program and a.action!='run':
         raise ValueError('--program is for run')
+    if (a.like or a.alias) and a.action!='idea':
+        raise ValueError('--alias and --like are for think idea')
     if a.action=='unpack':
         import kernel
         head,rows=kernel.parse(sys.stdin.read())
@@ -116,7 +141,12 @@ def main(argv):
     with closing(atlas.connect()) as graph:
         if a.action=='pack' and a.tier=='mind':
             import kernel
-            return kernel.render(graph,a.bytes if a.bytes is not None else 600000)
+            budget=a.bytes if a.bytes is not None else 600000
+            if a.tokens is not None:
+                import lexicon
+                return lexicon.fit(kernel.render(graph,8_000_000),lexicon.encoder(),a.tokens,
+                                   budget,a.literal_claims)
+            return kernel.render(graph,budget)
         if a.action in ('read','follow'):
             import reading
             if a.action=='read':
@@ -150,18 +180,12 @@ def main(argv):
             if a.action=='match':
                 if len(a.items)!=1:
                     raise ValueError('expected a term, fact, matrix ID or a JSON object')
-                subject=a.items[0]
-                if subject.startswith('term:'):
-                    result=terms.evaluate(graph,subject,corpus=db)
-                    return dict(basis.search(db,result['value']),input=subject,trace=result['sha256'])
-                if subject.startswith('fact:'):
-                    record=corpus.get(db,subject)
-                    if not isinstance(record[4],list):
-                        raise ValueError('fact has no structural form')
-                    return dict(basis.search(db,dict(form=record[4][1])),input=subject)
-                if subject.startswith('mat:'):
-                    return dict(basis.search(db,corpus.get(db,subject)[4]),input=subject)
-                return basis.search(db,json.loads(subject))
+                return match(graph,db,a.items[0])
+            if a.action=='idea':
+                import idea
+                shape=match(graph,db,a.like) if a.like else None
+                return idea.compose(graph,db,' '.join(a.items),a.work,a.peer,a.read,a.alias,shape,
+                                    a.bytes if a.bytes is not None else 10000,a.k)
             if a.action=='board':
                 return board(db,graph)
             q=' '.join(([] if a.action=='search' else [a.action])+a.items)
