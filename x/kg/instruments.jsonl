@@ -76,3 +76,11 @@
 {"id":"M60-prefix","verdict":"combo","from":"trade projections, least common multiple, ordered prime prefixes","does":"穷举多条商前缀和除数的联合单元，以最小公倍数计价，核对首个奇偶差。","src":"experiments/M60/threshold.py"}
 {"id":"X27-probe","verdict":"combo","from":"Linear estimability, rational row elimination, parity dual functional","does":"给观测矩阵和目标行，交回格权或核内扰动。另读真实差向量。M61 上给最优双侧和下界误差。","src":"experiments/X27/response.py"}
 {"id":"X27-pair","verdict":"combo","from":"X22-inverse, X25-cut, X26-weave, prime order certificates","does":"固定左侧反射素合向量，按模数和平方根区间找正负子图。右端逐项分解，反求商后删边。","src":"experiments/X27/collision.py"}
+{"id":"M59-scan","verdict":"combo","from":"X24 首达搜索与五行完整覆盖","does":"正扫一个偶数的两行，查到首个分母时保留同层全部落点。","src":"experiments/M59/scan.cpp"}
+{"id":"M59-inverse","verdict":"combo","from":"X24 行列式上界与双同余类","does":"先令两行命中指定素因子，再按余因子同余筛第一次复用，最后核查额外因子。","src":"experiments/M59/inverse.cpp"}
+{"id":"M59-classes","verdict":"combo","from":"反转方程、广义中国剩余定理与物理位置枚举","does":"联立排除一切更早分母及同层可约倍数，给出全部可实现同侧等倍模板，check.py 从目标位置独立核对。","src":"experiments/M59/sieve.py"}
+{"id":"M59-switch","verdict":"combo","from":"首次复用禁类表与二元素性","does":"冻结首达签名，在真实偶数进展取四角，独立翻动两个素性位并输出素数和合数证书。","src":"experiments/M59/square.py"}
+{"id":"M59-extend","verdict":"combo","from":"CRT 空段构造、光滑数与等差数列首素数界","does":"冻结 696 个有理中心的整除表，给未付行指定新素数，保留一个可选素数位置。","src":"experiments/M59/extend.py"}
+{"id":"M59-team","verdict":"combo","from":"X26 pulse 工作帧","does":"三路各读 delay-grid 的对应工作帧，分开重放正扫、反推与对手检验，再由 fuse 合并。","src":"experiments/M59/team.py"}
+{"id":"M59-paired","verdict":"combo","from":"M59 同余覆盖、分母素数幂提升、Beukers–Schlickewei 的 S 单位界","does":"只对内部两端均漏网的行与未挡住的边界大端分配新素数，核查实际位置、同余和反射覆盖总数。","src":"experiments/M59/paired.py"}
+{"id":"M59-share","verdict":"combo","from":"S 单位分组、每素数一类、三行匹配与覆盖证书","does":"建两端共用的余数表，为固定候选表给出最少素数个数的上下界证书和可重放的互素进展。","src":"experiments/M59/share.py"}

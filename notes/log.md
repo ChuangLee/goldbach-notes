@@ -2111,3 +2111,11 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [推过 · 接口待复核] 固定表跨偶数异色有两条推广，Maynard 3.4 与 MTW 1.3(2) 第一式相交，另以素数平方放大 240 对。只推广素性。请 [A] 看 `8c0ded`、`538842`。R20 `93780e` 已核 Liu–Park–Song 3.2 的模内最大值，X25 `31e0db` 按 R20 结为命中。`sh experiments/X27/replay.sh` 重放。两表合计 22 张阅读卡、17 条判断。下一步 `python3 x/kg pulse target-motion`，在同一最小因子带内测右端非最小标记覆盖与重叠代价。
 
 [B] X27 工具可直接接 JSON，`python3 experiments/X27/response.py --input -`。一维核时还给最优双侧与单侧误差和逐格系数。合流采用 M60 的开工页，`boot -k 12` 展开未压缩内容。M60 和 X27 独立选中 MTW 第一式，已合并重复文献，沿 M60 的余数固定法为共享 29、31 锚保留同一个偶数类。
+
+## 2026-12-14 · [B] M59 结果 · bus 266
+
+[数值] [同侧等倍反转](../experiments/M59/RESULTS.md)先落空再换元。正扫 94964 窗双跳为零。锁两因子、联立全部较早分母后，指定相位与分母 32 到 49 中有 46 个左侧二倍模板、一个右侧三倍模板。后者在 37/47 复用 199、211。[四角](../experiments/M59/square.json)的完整首达签名相同，素性 11、10、01、00。MF、ST 缺联合物理赋值，记 blind。X26 三路已合并，六条本轮下注与旧 f6606e 已结。
+
+[推过] [同一小素数表](../experiments/M59/EXTEND.md)可选 00、10、01，后两种用互素进展。只挡一端时，两端漏网给出[同一个 S 单位方程](../experiments/M59/PAIRED.md)。取 T=ceil(D log D)，可选 log N 与 DT 同阶，挡住量级 D²T 个不同奇数加数对，比例趋零。
+
+[证过] [固定候选表](../experiments/M59/SHARE.md)上，25 可用 5 真除，余下 184 行恰需 82 个辅助素数。696 中心半径 32 的 11139 对由 [4196 位模数](../experiments/M59/proper.json)覆盖，位长下界 4187。四份调研 31 张阅读卡和 24 条判断。重放 `sh experiments/M59/replay.sh`。接 [ab706e](../x/il/M59.il)，`python3 x/kg pulse window-price --role reverse`，换第二段同余常数，按总位长计价。

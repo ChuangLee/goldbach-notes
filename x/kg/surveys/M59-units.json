@@ -1,0 +1,169 @@
+{
+  "id": "M59-units",
+  "date": "2026-12-14",
+  "question": "只封一端，能否让分母和半径共同增长并估计同一偶数的覆盖成本？",
+  "targets": [
+    "M59",
+    "X24",
+    "il:093b3a",
+    "task:window-price",
+    "tool:M59-paired"
+  ],
+  "aliases": [
+    "paired CRT",
+    "S-unit equation",
+    "有理 S 单位",
+    "对侧",
+    "共同增长",
+    "同余覆盖",
+    "大端",
+    "中心密度"
+  ],
+  "queries": [
+    "S-unit equation x+y=1 rational S-units finite solutions Siegel Evertse Beukers Schlickewei arxiv latest S unit bounds 2026",
+    "Goldbach simultaneous prime free intervals rational multiples large gaps S unit equation smooth numbers prime pairs CRT avoiding primes Goldbach near rationals Erdős 2026",
+    "Farey fractions length summatory totient 3/pi^2 asymptotic math references",
+    "Beukers Schlickewei The equation x+y=1 finitely generated groups theorem 1.1 rank",
+    "Goldbach prime gaps simultaneous rational multiples CRT centered prime segments late 2026"
+  ],
+  "scope": "对照小端 CRT 空段、内部有理中心、S 单位定理和真实位置去重。首行给出完整见证。",
+  "next": "把相同 S 单位下的中心作为一组，用不同大素数的同余类求共享覆盖。",
+  "reading_log": {
+    "read": [
+      "paper:BS-units",
+      "paper:Kanemitsu-sums",
+      "paper:AFPFarey",
+      "paper:Farey-length",
+      "paper:Akeno-small",
+      "paper:Centered-segments",
+      "paper:Crossed-rescues",
+      "paper:Local-stability"
+    ],
+    "reused": [
+      "paper:Xylouris-least",
+      "paper:Yessenov-Dir"
+    ],
+    "pending": []
+  },
+  "facts": [
+    {
+      "id": "edge",
+      "relation": "boundary",
+      "statement": "固定小端的 CRT 构造可排除一批预定表示。最小间隔或中点稳定性不能代替对一批指定中心的同时控制。",
+      "scope": "选定 N，端点和内部窗口分开。",
+      "locator": "Centered §§9–10，Akeno abstract，另两项检索摘要",
+      "sources": [
+        "paper:Centered-segments",
+        "paper:Akeno-small",
+        "paper:Crossed-rescues",
+        "paper:Local-stability"
+      ],
+      "targets": [
+        "M59"
+      ],
+      "steps": [
+        {
+          "from": "fact:M59-mask.joint",
+          "kind": "branch",
+          "move": "只要求每对有一个真因子。",
+          "guard": "小端被自身整除不算。"
+        }
+      ]
+    },
+    {
+      "id": "cancel",
+      "relation": "local",
+      "statement": "[推过] 大素数部分提升至 p^(1+v_p(e))，内部两端都漏网时 14c+t 和 14(e−c)−t 的 p 阶恰为 v_p(e)。",
+      "scope": "X≡1 mod RL₁，987<p≤D(T+14)。",
+      "locator": "experiments/M59/PAIRED.md，paired.py boundary",
+      "sources": [
+        "tool:M59-paired"
+      ],
+      "targets": [
+        "M59",
+        "il:ab55d4"
+      ],
+      "steps": [
+        {
+          "from": "fact:M59-units.edge",
+          "kind": "derive",
+          "move": "将接收位置与其互补位置的两个偏移写在一起。",
+          "guard": "先提升模数再消去分母。"
+        }
+      ]
+    },
+    {
+      "id": "finite",
+      "relation": "local",
+      "statement": "[推过] 未挡住的内部行令 x=(14c+t)/(14e)，x 与 1−x 都是同一 S 的单位。每个内部中心需补的行数及偏离半径有绝对上界。",
+      "scope": "只在指定进展。S 含至 987 的全部素数。高度上界未实算。",
+      "locator": "Beukers–Schlickewei Thm 1.1，PAIRED.md",
+      "sources": [
+        "paper:BS-units",
+        "tool:M59-paired"
+      ],
+      "targets": [
+        "M59",
+        "il:ab55d4"
+      ],
+      "steps": [
+        {
+          "from": "fact:M59-units.cancel",
+          "kind": "derive",
+          "move": "利用两端的和固定，归一成 x+y=1。",
+          "guard": "排除零和约分后仍含大素数两种可能。"
+        }
+      ]
+    },
+    {
+      "id": "growing",
+      "relation": "local",
+      "statement": "[推过] T=ceil(D log D) 时可保持三种指定素性，选 log N 与 DT 同阶的代表，同时排除约 3D²T/(2π²) 个不同奇数加数对。",
+      "scope": "选定进展上的代表。窗口外未检查的比例趋于一。",
+      "locator": "Kanemitsu introduction，另两份 Farey 索引，PAIRED.md",
+      "sources": [
+        "paper:Kanemitsu-sums",
+        "paper:Farey-length",
+        "paper:AFPFarey",
+        "paper:Xylouris-least",
+        "paper:Yessenov-Dir"
+      ],
+      "targets": [
+        "M59",
+        "il:093b3a"
+      ],
+      "steps": [
+        {
+          "from": "fact:M59-units.finite",
+          "kind": "derive",
+          "move": "按中心估补行数，再用中心数和最小间距计真实加数对。",
+          "guard": "反射去重，单独处理边界与半数。"
+        }
+      ]
+    },
+    {
+      "id": "price",
+      "relation": "local",
+      "statement": "[数值] 696 个中心半径 32。11139 个不同奇数加数对，前缀后内补 184、边补 1，三组共同模数 5466 位。",
+      "scope": "00 有实际样本。10、01 给出互素进展。",
+      "locator": "experiments/M59/paired.json 与 paired.py verify",
+      "sources": [
+        "tool:M59-paired",
+        "tool:M59-extend"
+      ],
+      "targets": [
+        "M59",
+        "il:ac08e6",
+        "il:1dcd5d"
+      ],
+      "steps": [
+        {
+          "from": "fact:M59-units.growing",
+          "kind": "test",
+          "move": "计算不同半径和分母下需要的实际模数位数。",
+          "guard": "按不同物理位置去重并检查真因子。"
+        }
+      ]
+    }
+  ]
+}

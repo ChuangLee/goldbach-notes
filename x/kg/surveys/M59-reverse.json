@@ -1,0 +1,233 @@
+{
+  "id": "M59-reverse",
+  "date": "2026-12-14",
+  "question": "同一个 N 上，两行何时首次到达同一分数中心，距离仍为六且方向相反？",
+  "targets": [
+    "M59",
+    "X24",
+    "task:delay-grid",
+    "il:3fb93a"
+  ],
+  "aliases": [
+    "同分母反转",
+    "Farey neighbor",
+    "primitive determinant",
+    "first return",
+    "余数联立",
+    "相邻存活行",
+    "共因子",
+    "分母限制"
+  ],
+  "queries": [
+    "Farey fractions congruence restricted numerators denominators gap distribution determinants parity Boca Cobeli Zaharescu even denominators successor",
+    "adjacent fractions Farey subsequence odd denominators index determinant numerator classes rational lattice visible points prime divisors",
+    "Goldbach paired Jacobsthal primes sieve binary covering constructions congruences transference 2026 December prime covering rough numbers limit original",
+    "modular inverse distribution fractions Farey congruence class determinants recent arxiv 2026 small denominators",
+    "Erdos Rankin construction prime gaps CRT block of composite integers primes linear forms 2026 fixed progression Chinese remainder system pre-sieving large primes",
+    "Farey index determinants parity differences consecutive odd denominators Haynes fractions odd denominators arxiv distributions",
+    "x/kg prior 3fb93a, determinant, Farey neighbor, visible lattice points, simultaneous modular inverses"
+  ],
+  "scope": "对照分数序列相邻、受限分母、随机平移区间的最小分母，以及受共同反射和约束的有限命中。",
+  "next": "解除等绝对倍数，保留共同中心和物理间距。",
+  "reading_log": {
+    "read": [
+      "paper:Haynes-odd",
+      "paper:Haynes-far",
+      "paper:Haynes-sub",
+      "paper:CIZ-odd",
+      "paper:CZ-even",
+      "paper:CZ-AP",
+      "paper:ABCZ-SL",
+      "paper:CCC-kfree",
+      "paper:BCLZ-poly",
+      "paper:Marklof-min"
+    ],
+    "reused": [],
+    "pending": []
+  },
+  "facts": [
+    {
+      "id": "adj",
+      "relation": "boundary",
+      "statement": "限制奇偶或禁止一种素因子后，相邻分数的差分子与分母和可以改变。",
+      "scope": "Farey 序按分数大小相邻。共同 N 的首达按外部分母首次可用来定义。",
+      "locator": "Haynes 三篇摘要，CIZ p.1 与 CZ-even abstract",
+      "sources": [
+        "paper:Haynes-odd",
+        "paper:Haynes-far",
+        "paper:Haynes-sub",
+        "paper:CIZ-odd",
+        "paper:CZ-even"
+      ],
+      "targets": [
+        "M59",
+        "X24"
+      ],
+      "steps": [
+        {
+          "from": "fact:X24-return.skip",
+          "kind": "branch",
+          "move": "回查受限 Farey 序列的相邻差。",
+          "guard": "对齐邻接规则。"
+        }
+      ]
+    },
+    {
+      "id": "classes",
+      "relation": "analogy",
+      "statement": "分母进展、逆元高度和最小分母的统计问题给出三个可比较的截断。",
+      "scope": "保留源余因子模 2ae 的坐标，再枚举给定 N 上的每一候选。",
+      "locator": "CZ-AP、ABCZ-SL、Marklof-min abstracts",
+      "sources": [
+        "paper:CZ-AP",
+        "paper:ABCZ-SL",
+        "paper:Marklof-min"
+      ],
+      "targets": [
+        "M59",
+        "tool:M59-inverse"
+      ],
+      "steps": [
+        {
+          "from": "fact:M59-reverse.adj",
+          "kind": "translate",
+          "move": "把共同整数留下，在每个分母取一次同余表。",
+          "guard": "逐个分母检查奇倍数与既约性。"
+        }
+      ]
+    },
+    {
+      "id": "wrong",
+      "relation": "rejected",
+      "statement": "多项式分母或无 k 次幂分母的分布不能直接判两行是否同处首次命中。",
+      "scope": "这里约束的对象是源端和目标倍数。",
+      "locator": "BCLZ-poly、CCC-kfree abstracts",
+      "sources": [
+        "paper:BCLZ-poly",
+        "paper:CCC-kfree"
+      ],
+      "targets": [
+        "M59"
+      ],
+      "steps": [
+        {
+          "from": "fact:M59-reverse.classes",
+          "kind": "break",
+          "move": "核对截断施加在哪个变量。",
+          "guard": "不把源端的粗糙性移到外分母。"
+        }
+      ]
+    },
+    {
+      "id": "empty",
+      "relation": "local",
+      "statement": "[数值] 给定前向范围 94964 窗，单行以上 94，双行零。",
+      "scope": "10000≤N≤30000000，N≡2 mod 6，R=5，E 在 32 到 90。",
+      "locator": "experiments/M59/forward.json，scan.cpp",
+      "sources": [
+        "tool:M59-scan",
+        "tool:X24-grid"
+      ],
+      "targets": [
+        "M59",
+        "il:d2e834",
+        "il:141915"
+      ],
+      "steps": [
+        {
+          "from": "il:3fb93a",
+          "kind": "test",
+          "move": "在一整个窗口枚举两个相距 6 的位置。",
+          "guard": "四端 31 粗糙，全部 5 行无配对。"
+        },
+        {
+          "from": "M59",
+          "kind": "test",
+          "move": "先查连续的整数范围。",
+          "guard": "两行共用相同的 N。"
+        }
+      ]
+    },
+    {
+      "id": "factor",
+      "relation": "local",
+      "statement": "[数值] 把两个因子放到整数之前枚举，521 份候选留下 76 个双跳，17 个同分母。唯一同中心例的二倍可由系数公因子约去。",
+      "scope": "t=11 和 −7，先指定右端素数，再还原整行支撑。",
+      "locator": "experiments/M59/reverse.json，inverse.cpp",
+      "sources": [
+        "tool:M59-inverse",
+        "tool:M59-scan"
+      ],
+      "targets": [
+        "M59",
+        "il:38520c"
+      ],
+      "steps": [
+        {
+          "from": "fact:M59-reverse.empty",
+          "kind": "repair",
+          "move": "先解 q|u 与 p|u−6，再查其他标签是否更早。",
+          "guard": "比较前后两种搜索范围。"
+        },
+        {
+          "from": "fact:M59-reverse.classes",
+          "kind": "test",
+          "move": "预存奇倍数可接受标签的上界。",
+          "guard": "只在标签大于下端时使用。"
+        }
+      ]
+    },
+    {
+      "id": "flip",
+      "relation": "local",
+      "statement": "[推过] 两行同侧、目标同中心且间距反向，绝对倍数同为 K，则 K(q+p)=6(aE+3c)。",
+      "scope": "系数要求 gcd(aE,3c)=1。两端偏移使同号不可能。",
+      "locator": "experiments/M59/RESULTS.md §2",
+      "sources": [
+        "tool:M59-classes",
+        "tool:X24-first"
+      ],
+      "targets": [
+        "M59",
+        "X24",
+        "il:500ec5"
+      ],
+      "steps": [
+        {
+          "from": "fact:M59-reverse.factor",
+          "kind": "derive",
+          "move": "对两个相反位移作差。",
+          "guard": "同一接收分母和分子，目标次序反转。"
+        },
+        {
+          "from": "fact:X24-grid.det",
+          "kind": "derive",
+          "move": "保留两个非零倍数，消去两个目标中心。",
+          "guard": "绝对倍数相等。"
+        }
+      ]
+    },
+    {
+      "id": "unique",
+      "relation": "local",
+      "statement": "[数值] 2901 个初始类，2698 个在单个模数失败，156 个联立失败。余下 46 种左侧二倍，1 种右侧三倍。",
+      "scope": "固定相位 X≡1 mod 6，R=5，32≤E≤49。三倍模板为 37/47，标签 199、211。",
+      "locator": "experiments/M59/primitive.json，check.py upper",
+      "sources": [
+        "tool:M59-classes"
+      ],
+      "targets": [
+        "M59",
+        "il:f78912"
+      ],
+      "steps": [
+        {
+          "from": "fact:M59-reverse.flip",
+          "kind": "test",
+          "move": "按余数而非整数高度联立所有更早分母的排除式。",
+          "guard": "实际样本还要排除四端的额外素因子。"
+        }
+      ]
+    }
+  ]
+}

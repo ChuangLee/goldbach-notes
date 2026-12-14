@@ -1,0 +1,237 @@
+{
+  "id": "M59-mask",
+  "date": "2026-12-14",
+  "question": "完整首次复用签名究竟能识别哪一位素性？",
+  "targets": [
+    "M59",
+    "X24",
+    "task:delay-grid",
+    "tool:M59-switch"
+  ],
+  "aliases": [
+    "固定小素数表",
+    "素性方块",
+    "Linnik least prime",
+    "CRT sieve",
+    "同一首达读数",
+    "小素因子",
+    "反例世界"
+  ],
+  "queries": [
+    "Linnik least prime arithmetic progression bound theorem 2026 exponent Xylouris 5.2 abstract arxiv",
+    "Linnik theorem polynomial least prime progression CRT prescribed composite nearest arithmetic covering least prime theorem Maynard pre-sieving",
+    "Dirichlet theorem arithmetic progressions prescribed composite neighbors primes residue pattern primes Chinese remainder Tao CRT prime tuples December 2026",
+    "site:arxiv.org primes prescribed patterns consecutive primes avoiding arithmetic progressions CRT admissible tuples",
+    "sieving system, FGKMT Chinese remainder theorem, periodic sieve, mark-free parity, f6606e"
+  ],
+  "scope": "分别对照单个既约类的素数、连续素数模式、CRT 空段、外部反射窗。分开单个代表、无穷多代表与最小代表的大小界。",
+  "next": "让分母上限和屏蔽半径共同增长，用单位模数长度可强制的窗口占比做比较。",
+  "reading_log": {
+    "read": [
+      "paper:Xylouris-least",
+      "paper:Tao-Linnik",
+      "paper:Yessenov-Dir",
+      "paper:Lau-pattern"
+    ],
+    "reused": [
+      "paper:FKMPT-sieved",
+      "paper:FGKMT-hyper",
+      "paper:Lichtman-upper",
+      "paper:HL-EH"
+    ],
+    "pending": []
+  },
+  "facts": [
+    {
+      "id": "wheel",
+      "relation": "local",
+      "statement": "[证过] 沿 X=X₀+jH，因子首次复用签名等价于 j 避开 118 个非空禁类列。比例约 0.165015548092。",
+      "scope": "只在指定进展内，保留源行号、因子、有符号倍数、目标分数。",
+      "locator": "experiments/M59/period.py，check.py verify_period",
+      "sources": [
+        "tool:M59-switch",
+        "paper:FKMPT-sieved"
+      ],
+      "targets": [
+        "M59",
+        "X24"
+      ],
+      "steps": [
+        {
+          "from": "fact:M59-reverse.unique",
+          "kind": "derive",
+          "move": "固定小模数，把后来素因子的提前命中写为序号的禁类。",
+          "guard": "非零倍只需到 987，零倍由源端无小因子排除。"
+        }
+      ]
+    },
+    {
+      "id": "bits",
+      "relation": "local",
+      "statement": "[数值] j=0、36、26、62 的两位素性为 11、10、01、00。其余八端全合数。",
+      "scope": "四个偶数不同。首达签名和五行换边代价固定。",
+      "locator": "experiments/M59/square.json，check.py square",
+      "sources": [
+        "tool:M59-switch",
+        "tool:X24-orient"
+      ],
+      "targets": [
+        "M59",
+        "il:fc2126"
+      ],
+      "steps": [
+        {
+          "from": "fact:M59-mask.wheel",
+          "kind": "test",
+          "move": "把两个可行步子相加，核对第四角。",
+          "guard": "每个素数带 Lucas 证书，每个合数给真因子。"
+        },
+        {
+          "from": "fact:X24-sign.tail",
+          "kind": "branch",
+          "move": "冻结一份单端支付方案，允许左右素性变化。",
+          "guard": "这里只给五行，G 和 C 都为零。"
+        }
+      ]
+    },
+    {
+      "id": "world",
+      "relation": "boundary",
+      "statement": "MF 与 ST 指定的是 N−p 的权。完整的物理窗口还需要合数行和它们在别的中心的落点。",
+      "scope": "两种权对本题四角均缺这层映射，记 blind。",
+      "locator": "x/rev/adversary.json，R20 §2",
+      "sources": [
+        "world:MF",
+        "tool:M59-switch"
+      ],
+      "targets": [
+        "M59",
+        "X26"
+      ],
+      "steps": [
+        {
+          "from": "fact:M59-mask.bits",
+          "kind": "test",
+          "move": "把表中的素数行切换成合数行。",
+          "guard": "核对标准世界是否赋值全部物理行。"
+        }
+      ]
+    },
+    {
+      "id": "crt",
+      "relation": "component",
+      "statement": "按每个素数指定禁类可用 CRT 造空段。",
+      "scope": "本题多个有理中心还须同步保持除以分母后的余数。",
+      "locator": "FGKMT §1，FKMPT Definition 1",
+      "sources": [
+        "paper:FGKMT-hyper",
+        "paper:FKMPT-sieved"
+      ],
+      "targets": [
+        "M59",
+        "X24"
+      ],
+      "steps": [
+        {
+          "from": "fact:M59-mask.wheel",
+          "kind": "branch",
+          "move": "把大小分开的新素数用于剩余位置。",
+          "guard": "保留 H 与小素数表，外部因子避开自由臂。"
+        }
+      ]
+    },
+    {
+      "id": "one",
+      "relation": "component",
+      "statement": "Dirichlet 给每条既约进展无穷素数，Linnik 给其中一个代表的幂次上界。",
+      "scope": "每种掩码只保留一个自由的素数线性式。",
+      "locator": "Yessenov Thm 1.1，Xylouris abstract，Tao Linnik constant",
+      "sources": [
+        "paper:Yessenov-Dir",
+        "paper:Xylouris-least",
+        "paper:Tao-Linnik"
+      ],
+      "targets": [
+        "M59",
+        "tool:M59-extend"
+      ],
+      "steps": [
+        {
+          "from": "fact:M59-mask.crt",
+          "kind": "derive",
+          "move": "给每个待排除位置分配辅助素数，留下单个既约类。",
+          "guard": "具体检查两种候选自由臂与全部模数互素。"
+        }
+      ]
+    },
+    {
+      "id": "joint",
+      "relation": "local",
+      "statement": "[推过] 任意 T≥32，z=47(T+14)。696 个中心的同一小素数整除表容许 00、10、01 三组，均可取 log N=O(T) 的代表。",
+      "scope": "素数臂的对侧分别被 199 或 211 堵住。比较不同 N，首达测量半径始终固定为 5。",
+      "locator": "experiments/M59/EXTEND.md，extension.json，extend.py",
+      "sources": [
+        "tool:M59-extend",
+        "paper:Xylouris-least",
+        "paper:Yessenov-Dir"
+      ],
+      "targets": [
+        "M59",
+        "il:883587"
+      ],
+      "steps": [
+        {
+          "from": "fact:M59-mask.one",
+          "kind": "derive",
+          "move": "把未付的非特殊位置压缩到 987 光滑整数。",
+          "guard": "固定分母上限 47，固定小素数前缀后取 T 趋大。"
+        }
+      ]
+    },
+    {
+      "id": "two",
+      "relation": "rejected",
+      "statement": "单个既约进展的最小素数界不能令两臂同时为素数。",
+      "scope": "间距是固定的 6，11 只给一份有限证书。",
+      "locator": "Lau abstract，M59 EXTEND.md",
+      "sources": [
+        "paper:Lau-pattern",
+        "tool:M59-switch"
+      ],
+      "targets": [
+        "M59"
+      ],
+      "steps": [
+        {
+          "from": "fact:M59-mask.joint",
+          "kind": "break",
+          "move": "尝试保留两个同时为素数的坐标。",
+          "guard": "单臂进展不控制另一臂。"
+        }
+      ]
+    },
+    {
+      "id": "weight",
+      "relation": "rejected",
+      "statement": "Lichtman 第 1.7 定理的小位移与三重良分解权不提供 Huang–Li 直接代入所需的范围。",
+      "scope": "结算既有 f6606e，限定于直接套用。",
+      "locator": "Lichtman v1 Thm 1.7，Huang–Li §1，EXTEND.md",
+      "sources": [
+        "paper:Lichtman-upper",
+        "paper:HL-EH"
+      ],
+      "targets": [
+        "il:f6606e",
+        "il:ea2bee"
+      ],
+      "steps": [
+        {
+          "from": "fact:X24-read.wrong",
+          "kind": "test",
+          "move": "补核位移范围。",
+          "guard": "同一 N 尺度，检查权和绝对值位置。"
+        }
+      ]
+    }
+  ]
+}

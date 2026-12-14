@@ -1,0 +1,139 @@
+{
+  "id": "M59-share",
+  "date": "2026-12-14",
+  "question": "同一个新素数可以给多少对加数同时提供真因子？",
+  "targets": [
+    "M59",
+    "X24",
+    "il:1dcd5d",
+    "task:window-price",
+    "tool:M59-share"
+  ],
+  "aliases": [
+    "paired Jacobsthal",
+    "辅助素数",
+    "共用余数",
+    "三行匹配",
+    "资源覆盖",
+    "贪心",
+    "双覆盖",
+    "tilted sieve"
+  ],
+  "queries": [
+    "paired Jacobsthal set cover greedy forbidden residues CRT prime covering",
+    "prime gap covering congruences greedy Erdős Rankin Jacobsthal paired greedy covering algorithm primes arxiv 2026",
+    "site:openai.com Jacobsthal covering algorithm greedy primes Erdős 2026"
+  ],
+  "scope": "原选单与最后四个控制素数固定。约束每个新素数用一个 X 余数。",
+  "next": "同时改变第二段素数的 X 余数和覆盖规则，取真实位长。",
+  "reading_log": {
+    "read": [
+      "paper:Ulam-689",
+      "paper:Freiberg-tilt",
+      "paper:Primorial-atlas"
+    ],
+    "reused": [
+      "paper:Chvatal-cover",
+      "paper:ZM-paired"
+    ],
+    "pending": []
+  },
+  "facts": [
+    {
+      "id": "group",
+      "relation": "local",
+      "statement": "[推过] 同一 x 同侧命中强迫两个有理中心模 p 相同。p>D² 时不可能。25 对同组行允许换边后只有 3 个大素数机会。",
+      "scope": "D=47，T=32，p>4324，所有内部剩余行。",
+      "locator": "SHARE.md，share.py matches",
+      "sources": [
+        "tool:M59-share",
+        "paper:ZM-paired",
+        "paper:Primorial-atlas"
+      ],
+      "targets": [
+        "M59",
+        "il:1dcd5d"
+      ],
+      "steps": [
+        {
+          "from": "fact:M59-units.price",
+          "kind": "test",
+          "move": "先按 S 单位分组。",
+          "guard": "同一分组内分开查同侧和异侧。"
+        }
+      ]
+    },
+    {
+      "id": "greedy",
+      "relation": "local",
+      "statement": "[数值] 放开分组，逐次取最多新增行，90 个素数、4287 位。",
+      "scope": "一个素数选一个类，边界只挡大端。",
+      "locator": "SHARE.md，share.json",
+      "sources": [
+        "tool:M59-share",
+        "paper:Chvatal-cover",
+        "paper:Ulam-689",
+        "paper:Freiberg-tilt"
+      ],
+      "targets": [
+        "M59",
+        "il:3fe866"
+      ],
+      "steps": [
+        {
+          "from": "fact:M59-share.group",
+          "kind": "repair",
+          "move": "将每个实际加数对连接到两端合法同余类。",
+          "guard": "保留位和另一端均须检验。"
+        }
+      ]
+    },
+    {
+      "id": "pack",
+      "relation": "local",
+      "statement": "[证过] 40 种三行类共用 21 项资源覆盖，故可分得三行的类至多 21 个。边界大端模式需且只需 83 个辅助素数。",
+      "scope": "固定 185 个候选素数，另四个控制素数固定。",
+      "locator": "SHARE.md，optimal.json",
+      "sources": [
+        "tool:M59-share",
+        "tool:X24-cover"
+      ],
+      "targets": [
+        "M59",
+        "il:7896c0"
+      ],
+      "steps": [
+        {
+          "from": "fact:M59-share.greedy",
+          "kind": "derive",
+          "move": "将每行分配给一个命中类，再取三元匹配上界。",
+          "guard": "单个强制独占行额外计费。"
+        }
+      ]
+    },
+    {
+      "id": "proper",
+      "relation": "local",
+      "statement": "[证过] 唯一独占行的对侧是 25，可用 5 真除。剩余 184 行恰需 82 个辅助素数，最优模数位长在 4187 与 4196 之间。",
+      "scope": "只在固定前缀、固定候选表、控制素数不变时。",
+      "locator": "SHARE.md，proper.json 与独立物理核查",
+      "sources": [
+        "tool:M59-share",
+        "tool:M59-paired"
+      ],
+      "targets": [
+        "M59",
+        "il:011530",
+        "il:ab706e"
+      ],
+      "steps": [
+        {
+          "from": "fact:M59-share.pack",
+          "kind": "repair",
+          "move": "边界小端若已为合数也接受真因子。",
+          "guard": "逐一判真除，素数自身无效。"
+        }
+      ]
+    }
+  ]
+}
