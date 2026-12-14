@@ -294,3 +294,16 @@ sh experiments/M67/replay.sh
 `python3 x/il/il.py judge X30` 核对实验计划、问句、整数条件和裁决。`python3 x/il/il.py replay x/il/X30.il` 重新执行绑定了 expect 的程序。用 `sh experiments/X30/replay.sh` 重建算术读数并与保存的结果逐项比较。
 
 在 M67 的整组对照上需要自动补齐时，用 `python3 x/kg pulse joint-periods --bytes 3072 --expand-to 4096`。只在已登记的数值或对照不齐时增加预算，每次至多翻倍。达到上限仍有缺项则报告编号。省略 `--expand-to` 仍严格使用初始上限。
+
+## X32 · 根据前面的回答选择下一次观测
+
+[两种否定的价值](research-X32.md) 给出偏序的构造、两种回答接口的必问点和新样本成本。相同选点程序可作用于单张表或整批的逐点最小值。保持顺序的条件须在当前任务上核对。下一次观测只用已取得的回答。
+
+~~~sh
+python3 x/kg state query-order
+python3 x/kg prior --form fact:X32-order.lift
+python3 x/kg frontier experiments/X32/example.json
+echo '{"axes":[["divides",[6,12,18,36]]],"policy":"balance","tape":"10"}' | python3 x/kg frontier - --next
+~~~
+
+`--next` 返回候选点和各答复应追加的位。完成时 remaining 为零。完整重放给出每点的状态、三态必问点和只问中间层的分组证书。轴为 subset、divides、up、down 的有限直积，原坐标按细化方向排列。见 [X32](../../experiments/X32/RESULTS.md)。

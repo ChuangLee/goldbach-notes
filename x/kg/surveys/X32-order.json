@@ -1,0 +1,549 @@
+{
+  "id": "X32-order",
+  "date": "2026-12-14",
+  "question": "能否从不同任务抽取同一回答语言，用更多局部状态换取更少的总查询、回答位和运算？",
+  "targets": [
+    "X32",
+    "tool:X32-order",
+    "task:joint-periods"
+  ],
+  "aliases": [
+    "规律的规律",
+    "按需观测",
+    "三态",
+    "序凸集",
+    "最小教学集",
+    "偏序",
+    "teaching set",
+    "teaching dimension",
+    "version space",
+    "monotone Boolean functions",
+    "d-monotone",
+    "learning-augmented",
+    "adaptive query"
+  ],
+  "queries": [
+    "monotone Boolean function learning poset border queries Hansel",
+    "version space monotone anti-monotone inductive queries",
+    "adaptive sequential evaluation threshold functions stochastic costs",
+    "learning augmented search monotone with predictions 2026",
+    "teaching dimension neighbour concepts order convex sets"
+  ],
+  "scope": "先查 IL、M64、M65、X29、M66、X30 和 X31 的结构。联网核单调分解、偏序重建、教学下界、预测辅助算法，排除分布近似和不同问题口径。",
+  "next": "查序凸概念类的逐输入最小教学集与部分立方体表述。用整除范围外的共同倍数合并物理读取。",
+  "reading_log": {
+    "read": [
+      "paper:X32-CBD",
+      "paper:X32-Convex",
+      "paper:X32-DHL",
+      "paper:X32-DJLM",
+      "paper:X32-DeR",
+      "paper:X32-Dist",
+      "paper:X32-Equi",
+      "paper:X32-Gap",
+      "paper:X32-Greedy",
+      "paper:X32-Ideal",
+      "paper:X32-KofN",
+      "paper:X32-Learn",
+      "paper:X32-Mono",
+      "paper:X32-RTD",
+      "paper:X32-RTDC",
+      "paper:X32-Sample",
+      "paper:X32-Sky",
+      "paper:X32-Sym",
+      "paper:X32-TT",
+      "paper:X32-Teach",
+      "paper:X32-Tree"
+    ],
+    "reused": [
+      "paper:BHT-hitting",
+      "paper:M64-cost",
+      "paper:M64-reduct",
+      "paper:M66-Blackwell",
+      "paper:X26-DreamCoder",
+      "paper:X29-Stitch",
+      "paper:X30-Gale"
+    ],
+    "pending": []
+  },
+  "facts": [
+    {
+      "id": "version",
+      "grade": "推过",
+      "relation": "same",
+      "statement": "合读通过而单读都不通过的集合是序凸的版本空间。",
+      "locator": "De Raedt 等摘要，Constraint-based Data Mining p.409。",
+      "sources": [
+        "paper:X32-DeR",
+        "paper:X32-DJLM",
+        "paper:X32-CBD"
+      ],
+      "scope": "两项单读与合读的成功谓词都沿同一偏序单调。",
+      "map": {
+        "via": "单调约束取合读成功，反单调约束取两份单读均失败。交集在可比点间封闭。",
+        "from": [
+          "paper:X32-DeR",
+          "paper:X32-DJLM",
+          "paper:X32-CBD"
+        ]
+      },
+      "form": [
+        "and",
+        [
+          "joint",
+          "$a",
+          "$b"
+        ],
+        [
+          "not",
+          [
+            "or",
+            [
+              "single",
+              "$a"
+            ],
+            [
+              "single",
+              "$b"
+            ]
+          ]
+        ]
+      ],
+      "steps": []
+    },
+    {
+      "id": "learn",
+      "grade": "推过",
+      "relation": "component",
+      "statement": "把跨签名时发生的目标变化累加，取满足各转移的最小非降奇偶编码。",
+      "locator": "§2.5 引理 7–8 和 frontier.alphabet。",
+      "sources": [
+        "paper:X32-Mono",
+        "paper:X26-DreamCoder",
+        "paper:X29-Stitch",
+        "tool:X32-order"
+      ],
+      "scope": "合并训练签名后有变色回路则拒绝。训练只约束已出现的转移。",
+      "steps": [
+        {
+          "kind": "derive",
+          "move": "由单个布尔读数改成带方向的有序回答。",
+          "guard": "要能判定否定的原因。",
+          "from": "fact:X32-order.version"
+        }
+      ]
+    },
+    {
+      "id": "mask",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "M64 八列的两个互补组有 18 个仅合读成功的掩码。M65 十个混合矩的两个重叠组有一个。相同五种原始结果压成三个有序值。",
+      "locator": "model.json train，learn.dataset。",
+      "sources": [
+        "fiber:M64-32768",
+        "fact:M65-moments.minimum",
+        "paper:M64-reduct",
+        "tool:X32-order"
+      ],
+      "scope": "M64 判读同一行的目标。M65 在已固定的 32 枚上逐个排零。",
+      "form": [
+        "and",
+        [
+          "joint",
+          "$a",
+          "$b"
+        ],
+        [
+          "not",
+          [
+            "or",
+            [
+              "single",
+              "$a"
+            ],
+            [
+              "single",
+              "$b"
+            ]
+          ]
+        ]
+      ],
+      "steps": [
+        {
+          "kind": "translate",
+          "move": "从两条反链还原整张布尔表，再取两个子字典及并集。",
+          "guard": "不可把掩码推广到新偶数。",
+          "from": "fact:M65-moments.minimum"
+        },
+        {
+          "kind": "test",
+          "move": "合并两份转移关系，保留最小编码。",
+          "guard": "原始列名与目标语义仅在本题使用。",
+          "from": "fact:X32-order.learn"
+        }
+      ]
+    },
+    {
+      "id": "lift",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "双周期 g 整除、分段细化和删去无配对行共同保持强迫配对。",
+      "locator": "research-X32.md 第三节，periods.py。",
+      "sources": [
+        "paper:X30-Gale",
+        "il:5d08dd",
+        "tool:X30-reflect",
+        "paper:M66-Blackwell"
+      ],
+      "scope": "固定同一批上端位和小端位，强筛删去的每个位置没有双一。",
+      "form": [
+        "and",
+        [
+          "joint",
+          "$a",
+          "$b"
+        ],
+        [
+          "not",
+          [
+            "or",
+            [
+              "single",
+              "$a"
+            ],
+            [
+              "single",
+              "$b"
+            ]
+          ]
+        ]
+      ],
+      "steps": [
+        {
+          "kind": "derive",
+          "move": "从逐次两行割换到方案间可行赋值的映射。",
+          "guard": "报告必须可合并。",
+          "from": "fact:X30-orbit.replay"
+        },
+        {
+          "kind": "translate",
+          "move": "把充分列集换成强迫配对的两种模类及其联立。",
+          "guard": "各分支分别验证单调性。",
+          "from": "fact:X32-order.mask"
+        }
+      ]
+    },
+    {
+      "id": "queries",
+      "grade": "推过",
+      "relation": "component",
+      "statement": "重建单调布尔函数可以比较未决上锥与下锥大小。两个计数在文中的一般平均最优问题上不够。",
+      "locator": "Torvik–Triantaphyllou p.157 Theorem 8。",
+      "sources": [
+        "paper:X32-TT",
+        "tool:X32-order"
+      ],
+      "scope": "三态重建同时问两个阈值。",
+      "steps": []
+    },
+    {
+      "id": "cost",
+      "grade": "推过",
+      "relation": "boundary",
+      "statement": "逐位随机求值、给定答案的核验、测量获取与调度成本各有计量。",
+      "locator": "随机布尔求值与学习增强综述摘要。",
+      "sources": [
+        "paper:X32-DHL",
+        "paper:X32-Gap",
+        "paper:X32-Sym",
+        "paper:X32-KofN",
+        "paper:X32-Learn",
+        "paper:M64-cost"
+      ],
+      "scope": "没有乘积分布或独立性假设。",
+      "steps": []
+    },
+    {
+      "id": "other",
+      "grade": "推过",
+      "relation": "rejected",
+      "statement": "top-k 接口、连接排序、限制正答数的搜索、找单个树顶点和分布测试均不直接给出此处的精确位数。",
+      "locator": "各卡题名、摘要、Ideal 定理 1.2。",
+      "sources": [
+        "paper:X32-Sky",
+        "paper:X32-Equi",
+        "paper:X32-Ideal",
+        "paper:X32-Tree",
+        "paper:X32-Dist",
+        "paper:X32-Sample"
+      ],
+      "steps": []
+    },
+    {
+      "id": "failed",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "六种顺序在两道旧题按查询比例和选出 product。初次迁移实际问 5484 次，按固定顺序剪枝为 5481 次。",
+      "locator": "trial.json real.each 和 decisions.json。",
+      "sources": [
+        "il:4c2749",
+        "il:ee0bec",
+        "il:7c1a85",
+        "tool:X32-check"
+      ],
+      "scope": "首批真实 16 枚。",
+      "steps": [
+        {
+          "kind": "test",
+          "move": "同时给出固定顺序和动态顺序。",
+          "guard": "按查询数选择。",
+          "from": "fact:X32-order.queries"
+        },
+        {
+          "kind": "break",
+          "move": "冻结评分函数再换整除格。",
+          "guard": "只复用策略，不移植个案值。",
+          "from": "fact:X32-order.mask"
+        }
+      ],
+      "measure": {
+        "metric": "queries",
+        "target": {
+          "task": "periods",
+          "N": 16,
+          "world": "real",
+          "points": 8192
+        },
+        "domain": {
+          "batch": "trial",
+          "method": "product"
+        },
+        "file": "experiments/X32/trial.json",
+        "sha256": "0d78524608e3e52dbfa9c7a942fcbeb3ba6c790615fce1dfa4a18c0b658811c8",
+        "at": [
+          "real",
+          "each",
+          "selected",
+          "probes"
+        ],
+        "value": 5484
+      }
+    },
+    {
+      "id": "repair",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "八个固定顺序中选出 1 比 2。新 16 枚共问 3893 次，全部 8192 个三态与整数分配一致。",
+      "locator": "static.json，holdout.json real.each.static。",
+      "sources": [
+        "il:c37c85",
+        "tool:X32-check"
+      ],
+      "scope": "2^20 与 2^22 各加 140 到 154 的偶偏移。",
+      "steps": [
+        {
+          "kind": "repair",
+          "move": "固定上下锥的权重和排序，仍跳过已决定的点。",
+          "guard": "模型只指定次序。",
+          "from": "fact:X32-order.failed"
+        }
+      ],
+      "measure": {
+        "metric": "queries",
+        "target": {
+          "task": "periods",
+          "N": 16,
+          "world": "real",
+          "points": 8192
+        },
+        "domain": {
+          "batch": "holdout",
+          "method": "static"
+        },
+        "file": "experiments/X32/holdout.json",
+        "sha256": "8f5dd548baaa7f704700733ca6b5aedbeba6cf213a6c7df3f188fb4d1b34edd6",
+        "at": [
+          "real",
+          "each",
+          "static",
+          "probes"
+        ],
+        "value": 3893
+      }
+    },
+    {
+      "id": "shift",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "原错位在第二次留出打破 56880 个右端筛标记，分开资格后为零，合读才够的点数为 73。",
+      "locator": "holdout.json shift，periods.Sample。",
+      "sources": [
+        "il:bdd940",
+        "il:d9308e",
+        "tool:X32-check"
+      ],
+      "scope": "同一右端置换贯穿两档筛限，仍可能改变周期报告。",
+      "steps": [
+        {
+          "kind": "break",
+          "move": "按 210 余类和共同资格错位。",
+          "guard": "较大尺度会遗漏右端的 11 因子。",
+          "from": "fact:X32-order.lift"
+        },
+        {
+          "kind": "repair",
+          "move": "把右端资格加入错位分组，审核所有实际位。",
+          "guard": "各层必须是无固定点置换。",
+          "from": "il:bdd940"
+        }
+      ]
+    },
+    {
+      "id": "teach",
+      "grade": "推过",
+      "relation": "component",
+      "statement": "每个仅差一个标签的相邻概念都强迫单独读取该点。",
+      "locator": "Balbach PDF p.26，M56 证书复杂度。",
+      "sources": [
+        "paper:X32-Teach",
+        "paper:BHT-hitting",
+        "paper:X32-RTDC"
+      ],
+      "scope": "对目标概念逐个计价。",
+      "steps": []
+    },
+    {
+      "id": "teaching-limits",
+      "grade": "推过",
+      "relation": "boundary",
+      "statement": "图星形概念的递归教学、凸几何维数和最容易教的概念与这里给定一张表的最短教学集口径不同。",
+      "locator": "RTD §3.1，其余摘要。",
+      "sources": [
+        "paper:X32-RTD",
+        "paper:X32-Convex",
+        "paper:X32-Greedy"
+      ],
+      "steps": []
+    },
+    {
+      "id": "certificate",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "只问中间层时，极小、极大正点，两侧最近外点和不可比点合成唯一最小教学集。问三态时，严格下方的最大值与严格上方的最小值不同之处恰为必问点。",
+      "locator": "research-X32.md 第四节，test_frontier.test_binary_cost。",
+      "sources": [
+        "il:ae23ba",
+        "tool:X32-order"
+      ],
+      "scope": "所有保序三态函数。算术可实现性另验。",
+      "steps": [
+        {
+          "kind": "derive",
+          "move": "对序凸集列出全部相邻概念，再证明这些点足够。",
+          "guard": "有限偏序。",
+          "from": "fact:X32-order.teach"
+        }
+      ]
+    },
+    {
+      "id": "binary",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "新 16 例的二值证书至少 7439 次，动态三态策略实问 3256 次，前缀回答共 4740 位。",
+      "locator": "binary.json holdout_real，holdout.json real.each.balance。",
+      "sources": [
+        "il:9997d4",
+        "tool:X32-order"
+      ],
+      "scope": "共享序、编码器和选点程序，只传回答位。",
+      "steps": [
+        {
+          "kind": "test",
+          "move": "逐张从位串恢复，把二值离线下限与三态实际读取并列。",
+          "guard": "两者都要找全中间层。",
+          "from": "fact:X32-order.certificate"
+        }
+      ],
+      "measure": {
+        "metric": "point_certificate",
+        "target": {
+          "task": "periods",
+          "N": 16,
+          "world": "real",
+          "points": 8192
+        },
+        "domain": {
+          "batch": "binary",
+          "method": "binary"
+        },
+        "file": "experiments/X32/binary.json",
+        "sha256": "17c5aa50e2eb328784bd1fe526ffd71dbce6c3d7a842eda4ee911c557f142fa8",
+        "at": [
+          "holdout_real",
+          "binary"
+        ],
+        "value": 7439
+      }
+    },
+    {
+      "id": "cpu",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "相同预处理及缓存，静态次序比动态平衡多问 637 次，查询阶段的 CPU 时间更少。",
+      "locator": "cpu.json，benchmark.py。",
+      "sources": [
+        "tool:X32-cpu",
+        "tool:X32-check"
+      ],
+      "scope": "arm64，三次轮换取各枚中位再求和。",
+      "steps": [
+        {
+          "kind": "test",
+          "move": "固定输入与投影构造，分列查询与预处理。",
+          "guard": "同机一次测量。",
+          "from": "fact:X32-order.cost"
+        }
+      ]
+    },
+    {
+      "id": "cache",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "现有 1024 个直方图键中 1014 个含必问点。",
+      "locator": "binary.json holdout_real.caches。",
+      "sources": [
+        "il:5104fc",
+        "il:30add2"
+      ],
+      "scope": "固定把 g 映到不超过 384 的最大倍数，不使用底表的额外信息。",
+      "steps": [
+        {
+          "kind": "derive",
+          "move": "把每条不可省略的读数映到共用底表，取像集。",
+          "guard": "每点只可从指定键读。",
+          "from": "fact:X32-order.binary"
+        }
+      ],
+      "measure": {
+        "metric": "cache_certificate",
+        "target": {
+          "task": "periods",
+          "N": 16,
+          "world": "real",
+          "points": 8192
+        },
+        "domain": {
+          "batch": "binary",
+          "method": "ternary"
+        },
+        "file": "experiments/X32/binary.json",
+        "sha256": "17c5aa50e2eb328784bd1fe526ffd71dbce6c3d7a842eda4ee911c557f142fa8",
+        "at": [
+          "holdout_real",
+          "caches"
+        ],
+        "value": 1014
+      }
+    }
+  ]
+}

@@ -139,3 +139,6 @@
 {"id":"X30-expand","verdict":"incremental","from":"M67 成组对照和已有的按需扩大读数范围","does":"在指定上限内补齐当前角色缺少的登记观测和对照。保留原有固定预算入口。","src":"x/kg/pulse.py"}
 {"id":"X31-conclusion","verdict":"combo","from":"X23 前例、X25 阅读核对、X26 工作帧、X29 状态和 W3C PROV-DM","does":"一次编译调研结论，保留换元与共同依据。按 IL 正反查，按有序项、变量重命名和整矩阵合成找候选。","src":"x/kg/conclusion.py"}
 {"id":"X31-audit","verdict":"incremental","from":"X29 任务回放与 M67 归属复核","does":"固定旧表与任务，测量五个入口保留的换元、IL 回查命中、逐角色必要项和字节成本。","src":"experiments/X31/audit.py"}
+{"id":"X32-order","verdict":"combo","from":"版本空间、单调函数重建与分组查询","does":"从签名的目标翻转提取有序码，按蕴含删查询，恢复完整答复或下一点，比较两种接口必问的位置。","src":"x/kg/frontier.py"}
+{"id":"X32-check","verdict":"combo","from":"X30 双模整数流与筛层细化","does":"用同一套真实地址和右端资格错位对照，分开按需切分与全表分配，复核每个状态。","src":"experiments/X32/holdout.py"}
+{"id":"X32-cpu","verdict":"combo","from":"M66 重编码和策略计费","does":"在相同缓存重编的输入上轮换三套调度，分计拟合、预处理和查询的 CPU 时间。","src":"experiments/X32/benchmark.py"}
