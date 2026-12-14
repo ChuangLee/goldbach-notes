@@ -1,0 +1,204 @@
+{
+  "id": "X31-unify",
+  "date": "2026-12-14",
+  "question": "如何让直觉命中的旧判断反查来源和换元，并在结构相同而条件不同的情况下保留判断边界？",
+  "targets": [
+    "X31",
+    "tool:X31-conclusion"
+  ],
+  "aliases": [
+    "同构",
+    "调研结论",
+    "换元",
+    "前例",
+    "结构检索",
+    "公式检索",
+    "query-by-expression",
+    "closeMatch",
+    "provenance",
+    "gain graph",
+    "无不动点作用",
+    "三态张量"
+  ],
+  "queries": [
+    "structural equivalence mathematical retrieval",
+    "SKOS provenance PROV-DM MathWebSearch formula retrieval",
+    "Tangent math formula search expression similarity",
+    "SKOS closeMatch transitive exactMatch",
+    "PROV-DM primary source revision quotation",
+    "X25-rectangle.cycle X26-weave.cycle balanced cycle gain graph",
+    "math/0210052 gain map",
+    "1608.06661 fixed point",
+    "M54 M67 zero hit inversion"
+  ],
+  "scope": "旧表、IL 行和任务以 328d94f 为基准。结构项仅比较已声明的操作，适用域保存在各结论上。",
+  "next": "从新任务的式子盲查前例，另计漏标结构、同形异域和非直接引用。数值之外比较哪些候选实际改变下一次操作。",
+  "reading_log": {
+    "read": [
+      "paper:X31-SKOS",
+      "paper:X31-Tangent",
+      "paper:X31-RZ52"
+    ],
+    "reused": [
+      "paper:ProvDM",
+      "paper:X26-PermGame",
+      "paper:RZ-balance",
+      "paper:Zas-sign"
+    ],
+    "pending": [
+      "paper:Zas-biased1"
+    ]
+  },
+  "facts": [
+    {
+      "id": "source",
+      "grade": "推过",
+      "relation": "component",
+      "statement": "区分引用、修订和派生。调研记录只写一次，引用和执行动作各有入口。",
+      "sources": [
+        "paper:ProvDM",
+        "tool:X31-conclusion"
+      ],
+      "locator": "PROV-DM `5.2。conclusion.normalize、prior.load_sheets。"
+    },
+    {
+      "id": "shape",
+      "grade": "推过",
+      "relation": "analogy",
+      "statement": "按表达式找候选，限定比较操作的方向。相近概念、换元等价、依据和证明分开处理。",
+      "sources": [
+        "paper:X31-SKOS",
+        "paper:X31-Tangent",
+        "tool:X31-conclusion"
+      ],
+      "locator": "SKOS `10.1–10.3。Tangent 摘要。conclusion.canonical、candidates。",
+      "steps": [
+        {
+          "from": "fact:X31-unify.source",
+          "kind": "branch",
+          "move": "把公式查询结果留在检索视图中。",
+          "guard": "查到结构相同仍须分别读取各自适用域。"
+        }
+      ]
+    },
+    {
+      "id": "ternary",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "M54 将三态总数逐坐标变换为左素、右素、两合。变换后的所有格非负，等价于可按整数重数回填无配对的标签。",
+      "scope": "完整三态合计。元组物理位置不相交，允许自由重填。输入基按 1,x,y 排列，先变到 U,V,B。",
+      "locator": "experiments/M54/RESULTS.md 28–38 行，x/il/M54.il 第 7–9 行。",
+      "sources": [
+        "il:19787d",
+        "il:17ade5",
+        "tool:M54-cube"
+      ],
+      "targets": [
+        "M54",
+        "tool:M54-cube"
+      ],
+      "form": ["nonnegative",["tensor",["compose",["mat",[[1,-1,0],[0,0,1],[0,1,-1]]],["mat",[[1,0,0],[1,-1,0],[0,0,1]]]],"$k"]],
+      "steps": [
+        {
+          "from": "il:19787d",
+          "kind": "translate",
+          "move": "将每个输入写成 (1,1−x,y)，再作用三态逆矩阵。",
+          "guard": "左右指示均用 1 表示素数。"
+        }
+      ]
+    },
+    {
+      "id": "xor",
+      "grade": "推过",
+      "relation": "implied",
+      "statement": "X26 固定行色后每条边为二元平移。可赋值等价于每条闭路的异或和为零，每个连通分支固定一点即决定全支。",
+      "scope": "非单位元没有不动点的群作用。XOR 的非零平移交换两个值。只看一张固定行色的图。",
+      "locator": "Rybnikov–Zaslavsky v5 p. 9 Lemma 5.2。对照 Permutation graphs and unique games p. 4 Theorem 1 与 X26-weave.cycle。",
+      "map": {
+        "from": [
+          "paper:X31-RZ52"
+        ],
+        "via": "取作用集和增益群均为 F₂，边增益 z 作用为 x ↦ x⊕z。沿闭路复合得到平移，存在不动点当且仅当总增益为零。"
+      },
+      "sources": [
+        "fact:X26-weave.cycle",
+        "paper:X26-PermGame",
+        "paper:Zas-sign"
+      ],
+      "targets": [
+        "X26",
+        "X31",
+        "tool:X26-weave"
+      ],
+      "steps": [
+        {
+          "from": "paper:X31-RZ52",
+          "kind": "translate",
+          "move": "把无不动点作用取成二元平移。",
+          "guard": "固定行色，逐连通分支。"
+        }
+      ]
+    },
+    {
+      "id": "slope",
+      "grade": "推过",
+      "relation": "boundary",
+      "statement": "X25 的闭路乘积只检验线性部分。复合映射 t ↦ t+1 的斜率为 1，整点上没有不动点。",
+      "scope": "一般仿射映射反例。四环标签能否实现该复合仍依赖截距与整数约束。",
+      "locator": "research-rectangle.md 式 (1)，X25-rectangle.cycle，Rybnikov–Zaslavsky p. 9。",
+      "sources": [
+        "fact:X25-rectangle.cycle",
+        "paper:RZ-balance",
+        "paper:X31-RZ52",
+        "paper:Zas-biased1"
+      ],
+      "steps": [
+        {
+          "from": "fact:X31-unify.xor",
+          "kind": "break",
+          "move": "只保留仿射变换的斜率，取截距为 1。",
+          "guard": "检验丢掉平移分量的后果。"
+        }
+      ]
+    },
+    {
+      "id": "audit",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "直接引用的 228 对旧 IL 行与结论在前五条中从 15 对增至 228 对。36 条换元在五个入口均保留。",
+      "locator": "experiments/X31/audit.py，before.json 与 after.json。",
+      "sources": [
+        "tool:X31-audit",
+        "tool:X31-conclusion"
+      ],
+      "steps": [
+        {
+          "from": "fact:M67-zero.origin",
+          "kind": "test",
+          "move": "冻结有直接引用的旧判断，逐个反查使用它的结论。",
+          "guard": "只测已登记的引用，语义相似度另计。"
+        }
+      ]
+    },
+    {
+      "id": "budget",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "在同一批旧卡成本上统一选择顺序，148 份无登记数值的角色帧中，必要项齐全的从 124 份变成 148 份，结论席位从 187 个变成 179 个。",
+      "scope": "328d94f 的 49 个任务，4096 字节。48 份已有登记数值的帧沿用原选择顺序。",
+      "locator": "experiments/X31/policy.py 与 policy.json。",
+      "sources": [
+        "tool:X31-audit",
+        "tool:X31-conclusion"
+      ],
+      "steps": [
+        {
+          "from": "fact:X31-unify.audit",
+          "kind": "repair",
+          "move": "去掉按有无数值分流，比较同一批卡片的成本与覆盖。",
+          "guard": "同时统计角色材料和可选结论减少量。"
+        }
+      ]
+    }
+  ]
+}

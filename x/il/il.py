@@ -5,7 +5,7 @@
   talk [id] 跨文件的对谈，回复本身不改变裁决。不给文件时取 x/il/*.il 全部。"""
 import re, sys, json, hashlib, pathlib
 ROOT = pathlib.Path(__file__).resolve().parents[2]; D = ROOT / "x" / "il"
-G = set("?~>!x+#"); KEYS = {"by","N","src","ev","need","if","tol","why","was","smell","dep","scale","tool","via","outcome","re","verdict","settle","expect"}
+G = set("?~>!x+#"); KEYS = {"by","N","src","ev","need","if","tol","why","was","smell","dep","scale","tool","via","outcome","re","verdict","settle","expect","fact"}
 OPS = [" <=> "," => "," -/> "," == "," :: "," @"," ~ "," ^ "," < "," > "," = "," : "," -> "," := "," ~> "," >> ","kill ","all ","some "]
 EXT = r"(?:py|jsonl|json|md|bin|z|il|sh)"
 def known():
@@ -15,6 +15,9 @@ def known():
             if line.strip(): out.add(json.loads(line)[k])
     for f in (ROOT/'x'/'kg').glob('research*.md'): out |= set(re.findall(r'^## (X\d\d)', f.read_text(encoding='utf-8'), re.M))
     out |= {d.name for d in (ROOT/'x'/'rev'/'gen').iterdir() if re.fullmatch(r'[RV]\d+', d.name)}   # 轮次名 R12, V4
+    for p in (ROOT/'x/kg/surveys').glob('*.json'):
+        sheet = json.loads(p.read_text(encoding='utf-8'))
+        out.update('fact:'+sheet['id']+'.'+f['id'] for f in sheet['facts'])
     return out
 def norm(claim): return re.sub(r"\s+", " ", claim.strip())
 def lid(claim): return hashlib.sha1(norm(claim).encode()).hexdigest()[:6]
@@ -51,6 +54,11 @@ def check(f, kn, allids, candidate=None):
             if not (ROOT/src).exists(): errs.append((i, "missing " + src))
         for tok in re.findall(r"(?<![:\w])(?:[FGNRX]\d{2})(?![:\w])", claim):
             if tok not in kn: errs.append((i, "unknown " + tok))
+        if "fact" in kv:
+            refs = kv["fact"].split()
+            if not refs: errs.append((i, "empty fact reference"))
+            for name in refs:
+                if "fact:"+name not in kn: errs.append((i, "unknown fact:"+name))
         for field in ("was", "via"):
             for w in kv.get(field, "").split():
                 if not re.fullmatch(r"[0-9a-f]{6}", w) or w not in allids: errs.append((i, field + " " + w))
@@ -111,7 +119,8 @@ def graph(rows):
         for t in sorted(set(re.findall(r"\b(?:[FGNRXM]\d{2,3}|rev:\w+|law:\w+|world:[\w.-]+|bus:\d+)\b", text))):
             edges.append([key, "about", t])
         for field, rel, prefix in (("was","settles","il:"), ("via","inspired_by","il:"),
-                                   ("re","replies_to","il:"), ("ev","about","bus:"), ("tool","uses","tool:")):
+                                   ("re","replies_to","il:"), ("ev","about","bus:"), ("tool","uses","tool:"),
+                                   ("fact","cites","fact:")):
             for value in r["kv"].get(field, "").split():
                 if key != prefix + value:
                     edges.append([key, rel, prefix + value])

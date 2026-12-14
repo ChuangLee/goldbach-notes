@@ -460,9 +460,6 @@ def populate(db, fingerprint):
                 link(key,'about',label)
     for row in coords:
         link('coord:'+row['id'],'evidence',*(e for e in row.get('ev',[]) if e in ids))
-    for a, rel, b in il['edges']:
-        if b in ids:
-            link(a, rel, b)
     for key, kind, body in db.execute("select id,kind,body from node"):
         if kind in ('memo','note','experiment','source','bus','kg','law','proof'):
             for label in set(re.findall(r'(?<!\w)(?:[FGN]\d{2}|M\d{2,3})(?!\w)',body)):
@@ -475,6 +472,9 @@ def populate(db, fingerprint):
         if ref in ids:
             link(name,kind,ref)
     prior.index(db,ROOT,node,link)
+    for a, rel, b in il['edges']:
+        if b in ids or rel=='cites':
+            link(a, rel, b)
     fibers.index(ROOT,node,link)
     invalid = {x for a,_,b in edges for x in (a,b) if x not in ids}
     if invalid:

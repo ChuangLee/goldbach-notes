@@ -32,27 +32,17 @@ Mac 负责本地搜索、实验和训练，直接执行程序。Claude 在另一
 
 若 `due` 为真，在同一次提交里回顾 `rounds` 列出的七轮。开工发现漏检就先补。读这七轮的产物、[A] 最近的 review 和待办，按章程末尾的阶段目标做取舍。在 `notes/log.md` 简记判断和下一步，向 `x/bus.jsonl` 追加一条 [B] 的 `res`，ref 为 `review/B`，body 为分级和对象组成的数组，对象的 `rounds` 原样取自脚本。再运行脚本，确认窗口已前移。没有新 review 也照常自检。
 
-## 选题同步查前例（2026-12-14，用户指示）
+## [B] 从直觉到下一轮
 
-每次选定最想推进的直觉，立即沿用[前例图谱流程](x/kg/README.md#前例图谱)。先查 `python3 x/kg prior '<术语、论文号或节点>'` 和相关别名，同步查相似工作、换元等价和可隐含它的更强定理。复用已核实的定位与条件，联网补新进展、不同假设和未覆盖的部分。所有调研过的文献、确认的知识、排除的误命中和待查范围随轮次入库。两台机器共用同一图谱。
+开工同步与自检后用 `python3 x/kg pulse` 取 IL 待结、现树和任务。`python3 x/il/il.py due -k 30` 展开待结。整盘入口见 `boot`、`start`。
 
-多种叫法可以一次查 `python3 x/kg/reuse.py rev:SCrect C4 'gain graph'`。同名编号和术语分别读。调研表按 `read / reused / pending` 留有阅读清单时，`python3 x/kg/reuse.py --audit X25-rectangle` 换成本轮主题名，可核对阅读卡、未引用来源和漏记项。
+**选题同步查前例。** 先用 `python3 x/kg recall '无引用的直觉短句' --work 本轮编号` 看五条正文和五个候补，沿 `facts` 查 `python3 x/kg prior <编号或术语>`。同步查别名、同构、可隐含它的强定理和反例，联网补版本、不同前提和空白。两机共用[前例图谱](x/kg/README.md#前例图谱)。读过的资料、确认的结论、排除的误命中和待查范围随轮入库。IL 用 `fact:` 引用这份记录。引用来自实际阅读。
 
-交接前可用 `python3 x/kg/reuse.py --audit-all` 查全部调研表，或加表名前缀如 `X25-`。对照 `without_ledger` 识别仅能从引用推断的旧表。新表的 `facts[].steps` 记录从旧判断迁移的操作及前提，供 `python3 x/kg grow` 跨轮复用。
+**恢复与分路。** `state <任务或 fact:编号>` 看目标、条件、读数和动作，`--since` 取变化。缺失读数按编号补读，同指标、目标、参数域才作差。正向、反向、对手各读 `pulse <任务> --role forward|reverse|opponent`，可单机分路，独立作答后用 `fuse` 保留冲突。工作帧可重建，长期记录写回 IL、图谱及总线。见 [X26](x/kg/research-pulse.md)。
 
-## [B] X26 · 按角色开工
+**实验与复用。** 优先重放已有 `run @程序名`，从重复输入用 `run 文件 --learn` 提取动作，`run 程序包 --index 0` 核对。新程序保留原例、去条件反例与未参与选择的迁移例。读数保留实测、保持公开条件的错位、同读数异目标的赋值。区分真实地址和合成标签。见 [X29](x/kg/research-memory.md)。
 
-拉取、查 hub 和七轮自检照旧。默认用 `python3 x/kg pulse` 同时取 IL 待结、现树轮次、任务和阅读入口。出现待结编号时用 `python3 x/il/il.py due -k 30` 展开。需要整盘记录再读 `boot`、`start`。
-
-- 新想法先写无引用的短句，`python3 x/kg recall '短句' --work X26` 换成本轮编号。先看正文五条和候补五个编号，再按上节查前例。引用来自实际阅读。
-- 正向、反向、对手各读同一任务的 `pulse <任务> --role forward|reverse|opponent`。独立作答，再用 `fuse` 合并，保留冲突。单机可分路做。实测代码在 [X26](experiments/X26/team.py)。
-- [帧、差分与原始读数](x/kg/research-pulse.md)可按内容重建。短帧用作工作记忆，稳定的判断、先例和结果仍写回 IL、图谱及总线。
-
-## [B] X29 · 先恢复状态，再复用动作
-
-- 从 `pulse` 选定任务后，用 `python3 x/kg state <任务或 fact:编号>` 取目标、数值、适用条件、可执行程序和后继。已有快照用 `--since` 取变化。`observations.complete=false` 时按编号补读。相同指标、目标和参数域才直接作差。
-- 重复动作优先试已有 `proc:`，用 `python3 x/kg run @程序名` 重放。程序可以从输入数组用 `run 文件 --learn` 提取，用 `run 程序包 --index 0` 逐项核对。新程序保留原例、去条件反例与未用于选择的迁移例。查前例、入图、IL 结算照旧。
-- 研究读数同时保留实测、保持公开条件的错位、同读数异目标的赋值。分开记录真实地址与合成标签。每次更新选择策略先冻结旧任务成本，另跑 `python3 -B experiments/X29/live.py` 看当前任务的缺项。见 [X29](x/kg/research-memory.md)。
+**改体系看全局。** 从选题、检索、执行一路追到交接。优先合并重复表达和分支，让一份事实跨入口复用。比较旧任务和新问题上的收益、漏项与成本。改选择策略先冻结旧任务成本，再用 `python3 -B experiments/X29/live.py` 检查当前任务。见 [X31](x/kg/research-X31.md)。
 
 ## [B] M66 · 验收新读数
 

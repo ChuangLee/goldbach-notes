@@ -106,8 +106,6 @@
         "proc:M67-decode",
         "tool:M67-trade",
         "il:db5b6c",
-        "il:19787d",
-        "il:17ade5",
         "tool:M54-cube",
         "fact:M62-weight.all",
         "fact:M67-zero.basis"
@@ -135,7 +133,14 @@
           "guard": "左、右二值测量每处选一。"
         }
       ],
-      "map": "M54 (U,V,B)=(1,1−x,y)，(L,R,D)=(x,y,1−x−y)，连续取张量积。完整选择子直方图与全部单侧矩互换。"
+      "map": {
+        "from": [
+          "il:19787d",
+          "il:17ade5"
+        ],
+        "via": "M54 (U,V,B)=(1,1−x,y)，(L,R,D)=(x,y,1−x−y)，连续取张量积。完整选择子直方图与全部单侧矩互换。"
+      },
+      "form": ["nonnegative",["tensor",["mat",[[0,1,0],[0,0,1],[1,-1,-1]]],"$d"]]
     },
     {
       "id": "fraction",
@@ -146,9 +151,7 @@
       "sources": [
         "il:f08eab",
         "tool:M67-trade",
-        "paper:M67-BorosUnion",
-        "il:5a79eb",
-        "fact:M64-price.sharp"
+        "il:5a79eb"
       ],
       "targets": [
         "rev:M67null"
@@ -167,7 +170,13 @@
           "guard": "完整立方体，两组均匀。"
         }
       ],
-      "map": "令 E_T 为选择子 T 读出全零的事件，两个组各事件概率 p_T 相同。B 组并集为全集，A 组并集质量至少 max p_T ≥ 1/2^d。M64 无删点、空匹配取等。"
+      "map": {
+        "from": [
+          "paper:M67-BorosUnion",
+          "fact:M64-price.sharp"
+        ],
+        "via": "令 E_T 为选择子 T 读出全零的事件，两个组各事件概率 p_T 相同。B 组并集为全集，A 组并集质量至少 max p_T ≥ 1/2^d。M64 无删点、空匹配取等。"
+      }
     },
     {
       "id": "ten",
@@ -314,9 +323,13 @@
       "statement": "[推过] AB 命题 5.3 与定理 5.4 在本测量覆盖上给出全部零交字作为相容报告空间的基。整数性从其证明的单位三角消元直接得到。",
       "scope": "实数域基，整数结论为证明的推论。只允许零交字时表示唯一。",
       "locator": "AB §5.1 第 15–16 页，命题 5.2、5.3 及证明，定理 5.4。",
-      "map": "默认输出改记为 0，部分上下文每处不选、选左或选右，对应 00、10、01。",
+      "map": {
+        "from": [
+          "paper:M67-ABbasis"
+        ],
+        "via": "默认输出改记为 0，部分上下文每处不选、选左或选右，对应 00、10、01。"
+      },
       "sources": [
-        "paper:M67-ABbasis",
         "paper:AB-signed",
         "il:db5b6c"
       ],

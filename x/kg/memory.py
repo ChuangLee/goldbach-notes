@@ -3,7 +3,9 @@ from itertools import combinations
 import json
 
 import atlas
+import conclusion
 import measure
+import prior
 import pulse
 
 
@@ -119,7 +121,7 @@ def allocate(spec,fetch):
         if k not in cards:
             cards[k] = fetch(k)
         return cost(k,cards[k])
-    header,keys = choose(spec,charge,POLICY if spec['groups']['read'] else 'legacy')
+    header,keys = choose(spec,charge,POLICY)
     out = envelope(header,{k:cards[k] for k in keys})
     if size(out)>header['limit']:
         raise ValueError('wire budget exceeded')
@@ -243,14 +245,14 @@ def state(db,focus):
             data.update(guard=item['scope'],sha256=item['sha256'])
         if kind=='knowledge':
             row = json.loads(raw)
-            data.update(guard=row['scope'],relation=row['relation'],sources=row['sources'],
-                        statement=row['statement'],locator=row.get('locator'))
+            data.update(guard=row['scope'],**conclusion.view(row))
             if k in measured:
                 data['measure'] = measure.check(measured[k])
                 facts.append(k)
         if kind=='il':
             r = parser.parse(raw)
-            data.update(op=r['g'],args=r['kv'],claim=r['claim'])
+            data.update(op=r['g'],args=r['kv'],claim=r['claim'],
+                        facts=list(prior.current(db,prior.direct(db,k))))
         cards[k] = data
     contrasts = []
     for a,b in combinations(facts,2):

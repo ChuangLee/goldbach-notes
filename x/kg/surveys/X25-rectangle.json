@@ -57,7 +57,6 @@
       "scope": "只等价于闭路的线性部分。共同截距 N 和整数顶点另验。原始 Biased graphs 的扫描件仅作线索。",
       "locator": "Rybnikov–Zaslavsky abstract，research-rectangle.md 式 (1)。",
       "sources": [
-        "paper:RZ-balance",
         "kg:research-rectangle",
         "paper:Zas-biased1"
       ],
@@ -65,7 +64,13 @@
         "rev:RXzero",
         "rev:SCrect"
       ],
-      "map": "u→v 取斜率 −q/r，v→u 取逆。沿 11、21、22、12 相乘得 adBC/(bcAD)，等于 1 当且仅当 Δ=0。"
+      "map": {
+        "from": [
+          "paper:RZ-balance"
+        ],
+        "via": "u→v 取斜率 −q/r，v→u 取逆。沿 11、21、22、12 相乘得 adBC/(bcAD)，等于 1 当且仅当 Δ=0。"
+      },
+      "form": ["eq",["product","$Q","$walk"],["identity","$Q"]]
     },
     {
       "id": "primitive",

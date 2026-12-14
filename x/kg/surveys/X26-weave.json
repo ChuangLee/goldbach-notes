@@ -56,8 +56,6 @@
       "scope": "自环要求行色为零，重边必须同色。",
       "locator": "Permutation graphs and unique games Thm 1，Zaslavsky Thm 2.1。",
       "sources": [
-        "paper:X26-PermGame",
-        "paper:Zas-sign",
         "kg:research-pulse"
       ],
       "targets": [
@@ -72,7 +70,14 @@
           "guard": "两端和所有公共因子共用同一个余数表。"
         }
       ],
-      "map": "边置换为 x ↦ x XOR z(n)。绕圈后有不动点等价于异或为零。按生成树从一点赋值可扩张到全图。"
+      "map": {
+        "from": [
+          "paper:X26-PermGame",
+          "paper:Zas-sign"
+        ],
+        "via": "边置换为 x ↦ x XOR z(n)。绕圈后有不动点等价于异或为零。按生成树从一点赋值可扩张到全图。"
+      },
+      "form": ["eq",["product","$bit","$cycle"],["identity","$bit"]]
     },
     {
       "id": "hidden",

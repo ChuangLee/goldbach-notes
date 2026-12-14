@@ -7,6 +7,7 @@ from pathlib import Path
 import re
 import subprocess
 import growth
+import conclusion
 from urllib.parse import urlsplit, unquote, parse_qsl, urlencode
 
 
@@ -21,7 +22,7 @@ AX = re.compile(r'^(?:arxiv\s*[:：]?\s*|(?:https?://)?(?:(?:www|export)\.)?arxi
 DOI = re.compile(r'^(?:doi:\s*|https?://(?:dx\.)?doi\.org/)?(10\.\d{4,9}/\S+)$',re.I)
 TEXT = {'.md','.txt','.bib','.tex','.json','.jsonl','.il','.rst','.py'}
 DROP = {'x/kg/prior.py','x/kg/test_prior.py'}
-RELATIONS = ('same','implied','local','component','boundary','analogy','rejected','lead')
+RELATIONS = conclusion.RELATIONS
 
 
 def documents(root):
@@ -105,19 +106,12 @@ def load_sheets(root,node,link):
             if not isinstance(doc[field],list):raise ValueError(f'{src}: expected list {field}')
         node(key,'survey',doc['question'],{k:v for k,v in doc.items() if k!='facts'},src)
         for t in doc['targets']:link(t,'surveyed',key)
-        for f in doc['facts']:
-            fid='fact:'+doc['id']+'.'+f['id']
-            if f['relation'] not in RELATIONS:
-                raise ValueError('unknown relation '+fid)
-            for field in ('statement','scope','locator','sources','targets'):
-                if not f.get(field): raise ValueError(f'{fid}: missing {field}')
-            if not isinstance(f['sources'],list) or not isinstance(f['targets'],list):
-                raise ValueError('expected lists of graph IDs '+fid)
-            if f['relation'] in ('same','implied') and not f.get('map'):
-                raise ValueError('missing variable map '+fid)
-            node(fid,'knowledge',f['statement'],dict(f,date=doc['date'],survey=key),src)
+        for record in doc['facts']:
+            fid,f = conclusion.normalize(doc,record)
+            node(fid,'knowledge',f['statement'],f,src)
             link(key,'records',fid)
             link(fid,'documented-by',*f['sources'])
+            link(fid,'map-input',*f['basis'])
             for step in growth.validate(fid,f.get('steps',[])):
                 link(step['from'],'grow:'+step['kind'],fid)
             if f.get('supersedes'):
@@ -258,12 +252,38 @@ def export(db):
             "select id,body,path from node where kind=? order by id",(kind,))]
     data['links']=db.execute("""select a,rel,b from edge where rel in
         ('compares','surveyed','records','documented-by','mentions-work','edition-of','supersedes',
-         'lands','reading-note','research-note') or rel like 'grow:%'
+         'lands','reading-note','research-note','map-input') or rel like 'grow:%'
+        or (rel='cites' and b like 'fact:%')
         order by a,rel,b""").fetchall()
     return data
 
 
-def lookup(db,query,limit=5,seeds=()):
+def direct(db,key):
+    """Immediate comparisons, exact sources and explicit citations. No keyword hits."""
+    ids = {key} if key.startswith('fact:') else set()
+    ids.update(f for f, in db.execute("""select b from edge where a=?
+        and rel in ('compares','records','cites') and b like 'fact:%'
+        union select a from edge where rel='documented-by' and (b=? or b in
+            (select a from edge where b=? and rel='edition-of'))""",(key,key,key)))
+    return sorted(ids)
+
+
+def current(db,keys):
+    """Replace retired entries with all live successors, preserving branch order."""
+    seen = set()
+    todo = list(keys)
+    for key in todo:
+        if key in seen:continue
+        seen.add(key)
+        newer = [v for v, in db.execute(
+            "select a from edge where b=? and rel='supersedes' order by a",(key,))]
+        if newer:
+            todo.extend(newer)
+        else:
+            yield key
+
+
+def lookup(db,query,limit=5,seeds=(),*,live=False):
     from atlas import tokenize
     query=query.strip()
     if not query:raise ValueError('empty prior search')
@@ -281,7 +301,8 @@ def lookup(db,query,limit=5,seeds=()):
         for prefix in ('rev:','paper:','survey:','task:'):
             exact=db.execute('select id from node where id=?',(prefix+query,)).fetchone()
             if exact:break
-    start=list(dict.fromkeys(([exact[0]] if exact else [])+list(seeds)))
+    if exact:key=exact[0]
+    start=list(dict.fromkeys(([key] if exact else [])+list(seeds)))
     mode='id' if start else 'miss'
     direct_cards=[c for c, in db.execute(
         "select a from edge where b=? and rel='edition-of' order by a",(key,))]
@@ -304,7 +325,9 @@ def lookup(db,query,limit=5,seeds=()):
     seen={}
     # Follow evidence edges only. General graph neighbourhoods belong to "find".
     task_nodes=set()
-    todo=[(s,0) for s in start]
+    immediate = direct(db,key) if exact else []
+    active = set(current(db,immediate))
+    todo=[(s,0) for s in start]+[(s,1) for s in immediate]
     for k,depth in todo:
         if k in seen:continue
         seen[k]=depth
@@ -358,27 +381,33 @@ def lookup(db,query,limit=5,seeds=()):
     # Keep a question's direct comparisons ahead of broad topical reading lists.
     # An explicit identifier still opens the original, including any correction.
     def rank(r):
-        return (r['id']!=key, bool(r.get('superseded_by')), seen[r['id']],
-                RELATIONS.index(r['relation']))
-    facts=sorted(groups['knowledge'],key=rank)[:limit]
+        return (r['id']!=key, bool(r.get('superseded_by')), r['id'] not in active,
+                key not in r['basis'], seen[r['id']], RELATIONS.index(r['relation']))
+    facts=sorted((r for r in groups['knowledge'] if not (live and r.get('superseded_by'))),
+                 key=rank)[:limit]
     def preferred(items,ids):
         order=list(dict.fromkeys([key]+ids))
         priority={k:i for i,k in enumerate(order)}
         return sorted(items,key=lambda r:priority.get(r['id'],len(order)))[:limit]
     surveys=preferred(groups['survey'],[r['survey'] for r in facts])
-    readings=preferred(groups['paper'],direct_cards+[s for r in facts for s in r['sources']])
+    # At k=1 return the locator that supports this comparison, even if another
+    # section of the same publication is also cited.
+    evidence=[s for r in facts for s in r['basis']+r['sources']]
+    readings=preferred(groups['paper'],direct_cards+evidence)
     top={w for r in readings for w, in db.execute(
         "select b from edge where a=? and rel='edition-of'",(r['id'],))}
     works=sorted(groups['work'],key=lambda w:(w!=key,w not in top))[:limit]
-    return dict(query=query,matched=bool(start),mode=mode,hits=start[:limit],
+    result=dict(query=query,matched=bool(start),mode=mode,hits=start[:limit],direct=sorted(active),
                 surveys=surveys,facts=facts,readings=readings,
                 works=[catalogue(db,w,limit) for w in works],local=groups['local'])
+    if facts and key==facts[0]['id'] and 'form' in facts[0]:
+        result['candidates']=conclusion.candidates(db,key,limit)['candidates']
+    return result
 
 
 def brief(db,task,limit):
-    result=lookup(db,task['target'],limit,task['uses'])
+    result=lookup(db,task['target'],limit,task['uses'],live=True)
     return dict(search='python3 x/kg prior '+task['target'],
                 surveys=[dict(id=r['id'],date=r['date'],next=r['next']) for r in result['surveys']],
-                facts=[dict(id=r['id'],relation=r['relation'],statement=r['statement'],scope=r['scope'],
-                            sources=r['sources']) for r in result['facts'] if not r.get('superseded_by')],
+                facts=[dict(id=r['id'],**conclusion.view(r)) for r in result['facts']],
                 papers=[r['id'] for r in result['readings']])

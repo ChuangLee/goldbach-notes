@@ -5,12 +5,13 @@ Example: python3 x/kg/reuse.py C4 rev:SCrect 'gain graph' 1103.2879
          python3 x/kg/reuse.py --audit-all [X25-]
 """
 import argparse
-from collections import defaultdict
+from collections import Counter, defaultdict
 import json
 import unicodedata
 
 import atlas
 import prior
+import conclusion
 
 
 def name(s):
@@ -35,7 +36,13 @@ def audit(db,survey):
         raise ValueError('expected survey')
     refs=defaultdict(list)
     facts=linked(db,key,'records')
+    coverage = dict(graded=0,forms=0,maps=0,bound=0)
     for f in facts:
+        _,record=content(db,f)
+        coverage['graded'] += record['grade'] is not None
+        coverage['forms'] += 'form' in record
+        coverage['maps'] += 'map' in record
+        coverage['bound'] += bool(record['basis'])
         for p in linked(db,f,'documented-by'):
             if p.startswith('paper:'):
                 refs[p].append(f)
@@ -61,7 +68,7 @@ def audit(db,survey):
     uncited=sorted(set(registered)-set(refs))
     unlogged=sorted(set(refs)-set(registered)) if ledger is not None else []
     return dict(survey=key,explicit=ledger is not None,ok=not(missing or uncited or unlogged),
-                missing=missing,uncited=uncited,unlogged=unlogged,knowledge=len(facts),
+                missing=missing,uncited=uncited,unlogged=unlogged,knowledge=len(facts),coverage=coverage,
                 cards=cards,next=doc['next'])
 
 
@@ -75,6 +82,7 @@ def audit_all(db,prefix=''):
     inferred=[]
     errors={}
     count=0
+    coverage=Counter()
     for key in keys:
         try:
             row=audit(db,key)
@@ -86,6 +94,7 @@ def audit_all(db,prefix=''):
         if not row['explicit']:
             inferred.append(key)
         count+=row['knowledge']
+        coverage.update(row['coverage'])
         for card in row['cards']:
             group[card['stage']].add(card['id'])
     # A paper listed as pending in one sheet may already have been read in another.
@@ -94,7 +103,7 @@ def audit_all(db,prefix=''):
     for stage in ('read','reused','pending','inferred'):
         counts[stage]=len(group[stage]-seen)
         seen.update(group[stage])
-    return dict(ok=not errors,sheets=len(keys),knowledge=count,distinct_cards=len(seen),
+    return dict(ok=not errors,sheets=len(keys),knowledge=count,coverage=coverage,distinct_cards=len(seen),
                 by_stage=counts,without_ledger=inferred,errors=errors)
 
 
@@ -111,35 +120,20 @@ def batch(db,queries,limit=5):
     # Include direct source metadata even if a partial-text search ranks other hits higher.
     def remember(fid):
         if fid in facts:
-            return [fid]
-        newer=[v for v, in db.execute(
-            "select a from edge where b=? and rel='supersedes' order by a",(fid,))]
-        if newer:
-            return [k for n in newer for k in remember(n)]
+            return
         _,f=content(db,fid)
-        facts[fid]={k:f[k] for k in ('relation','statement','scope','locator','map','sources','targets')
-                    if k in f}
+        facts[fid]=conclusion.view(f)
         for p in f['sources']:
             if p.startswith('paper:'):
                 _,b=content(db,p)
                 cards[p]={k:b[k] for k in ('access','url','locator','gap')}
-        return [fid]
     for q in dict.fromkeys(queries):
         row=prior.lookup(db,q,limit)
         same=sorted(aliases.get(name(q),()))
         exact=row['hits'][0] if row['mode']=='id' else None
-        direct=set()
-        if exact:
-            if exact.startswith('fact:'):
-                direct.add(exact)
-            direct.update(linked(db,exact,'compares'))
-            direct.update(linked(db,exact,'records'))
-            editions=[p for p, in db.execute(
-                "select a from edge where b=? and rel='edition-of'",(exact,))]
-            for p in [exact]+editions:
-                direct.update(f for f, in db.execute(
-                    "select a from edge where b=? and rel='documented-by'",(p,)))
-        direct_ids=sorted({n for f in direct for n in remember(f)})
+        direct_ids=row['direct']
+        for fid in direct_ids:
+            remember(fid)
         # Broad and partial matches are only leads. Keep them out of the list of direct facts.
         related=set(same)
         related.update(s['id'] for s in row['surveys'] if row['mode']!='some-terms')

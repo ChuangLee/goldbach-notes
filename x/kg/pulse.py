@@ -5,6 +5,8 @@ import json
 from pathlib import Path
 
 import atlas
+import conclusion
+import prior
 import measure
 import relay
 from logic import Context
@@ -32,11 +34,14 @@ def load(path):
     return json.loads(Path(path).read_text(encoding='utf-8'))
 
 
-def recall(claim, work=None, limit=5, peers=(), reserve=0):
-    mem = Memory(atlas.il_graph(), atlas.records('x/bus.jsonl'))
+def recall(claim, work=None, limit=5, peers=(), reserve=0, db=None):
+    mem = Memory(atlas.il_graph(db), atlas.records('x/bus.jsonl'))
     keys = mem.rank(claim,'live' if work else 'anchored',peers,work)
     hits = [dict(id=k, at=r['file']+'#'+str(r['n']), grade=r['g'], claim=r['claim'],
                  closed=k in mem.closed) for k in keys[:limit] for r in [mem.rows[k]]]
+    if db is not None:
+        for hit in hits:
+            hit['facts'] = list(prior.current(db,prior.direct(db,hit['id'])))
     if reserve:
         return dict(hits=hits, reserve=keys[limit:limit+reserve])
     return hits
@@ -95,7 +100,7 @@ def evidence(db, key):
     elif kind in ('knowledge','instrument','coord','reverse','paper','reading','adversary','certificate'):
         d = json.loads(raw)
         if kind=='knowledge':
-            title = [d['date'],d['relation'],d['statement'],d['scope'],d['sources']]
+            title = conclusion.compact(d)
         if kind=='certificate':
             title = [d['title'],d['status'],d['value'],d['scope'],'price @'+d['id']+' --check']
         if kind=='instrument':
@@ -148,10 +153,10 @@ def lanes(db, seeds, question, readings, g=None):
     ordered = dict.fromkeys(seeds)
     # Keep the task's own falsification tables ahead of incidental neighbors.
     negative = dict.fromkeys(k for k in ordered if k.startswith('fiber:'))
-    facts, moves, old = {}, {}, set()
+    facts, moves = {}, {}
     for key in ordered:
         for rel, dst in db.execute("""select rel,b from edge where a=?
-                and (rel in ('compares','exit','uses','records','source:countermodel','replay')
+                and (rel in ('compares','exit','uses','records','cites','source:countermodel','replay')
                 or rel like 'grow:%') order by rel,b""",(key,)):
             if dst.startswith('fact:'):
                 facts[dst] = None
@@ -161,20 +166,16 @@ def lanes(db, seeds, question, readings, g=None):
                 negative[dst] = None
         if key.startswith('fact:'):
             facts[key] = None
-    queue = list(facts)
-    while queue:
-        key = queue.pop()
-        for dst, in db.execute("select a from edge where b=? and rel='supersedes' order by a",(key,)):
-            old.add(key)
-            if dst not in facts:
-                facts[dst] = None
-                queue.append(dst)
+        if key.startswith('il:'):
+            facts.update(dict.fromkeys(prior.direct(db,key)))
     # Explicit inputs outrank the many incidental sheets attached to a whole round.
     def relevance(k):
         fact = json.loads(_node(db,k)[2])
         return (k in ordered,len(set(fact['targets']) & ordered.keys()),
                 fact['relation'] not in ('rejected','lead'),fact['date'])
-    facts = sorted((k for k in facts if k not in old),key=relevance,reverse=True)
+    active = sorted(prior.current(db,facts),key=relevance,reverse=True)
+    old = facts.keys()-set(active)
+    facts = active
     for k in facts:
         if json.loads(_node(db,k)[2])['relation'] in ('boundary','rejected'):
             negative[k] = None

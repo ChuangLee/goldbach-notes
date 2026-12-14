@@ -63,24 +63,32 @@ python3 x/rev/gen/X21/relay.py
 
 ## 前例图谱
 
-每次选出最想做的点，先读 `start` 的 `prior`，再用关键词、公式别名、任务、树节点、IL 行号或论文标识查同一对象。并行查原领域、别的领域改名后的操作、可推出它的强定理和反例。已有原文定位与适用条件可直接复用。对新版本、不同量词、缺页或尚未覆盖的路径补查。把这次范围和下一次值得查的差额写回。
+选题时用直觉短句查 IL，从 `facts` 进已知结论，沿来源、别名和换元补查相近工作、强定理与反例。已有定位和适用条件直接复用。版本更新、不同量词、缺页和新方向联网补查。参考 [X23](research-prior.md) 和 [X31](research-X31.md)。
 
-```sh
-python3 x/kg start escape -k 4
-python3 x/kg prior '随机截断'
-python3 x/kg prior 'Meixner'
+~~~sh
+python3 x/kg recall '三态逆变换能否判定无配对填法' --work X31
+python3 x/kg prior 17ade5
 python3 x/kg prior arXiv:1702.05574
-python3 x/kg prior f2cab7
-python3 x/kg prior rev:MXpower
-python3 x/kg prior survey:X23-trade -k 12
-python3 x/kg prior
+python3 x/kg/reuse.py rev:SCrect C4 'gain graph'
+python3 x/kg prior --form fact:M67-zero.invert
+python3 x/kg state fact:M67-zero.basis
+python3 x/kg build
+python3 x/kg/reuse.py --audit-all
 python3 x/kg prior --export > /tmp/goldbach-prior.json
-```
+~~~
 
-1. **按来源找回。** `work` 保留规范键、原始拼写和逐行引用。arXiv 版本、摘要、PDF、10.48550 DOI 共用键。外站的同号记录分开。普通 URL 保留路径与业务参数，合并页内锚点，原锚点仍在 `traces`。论文、代码、索引、讲义都会进来源层。单有链接只表示出现过。`local` 复用旧来源表、查证笔记、`findings`、推导和 IL 的原记录及路径。
-2. **记录读到哪里。** 逐一登记实际调研的文献，包括只读摘要、未采用、重复发表和误命中。已有卡保留，再次使用直接引用 `paper:编号`。新读到的版本或不同深度在 [literature.jsonl](literature.jsonl) 追加一行，复制相近行填写 `id,title,url,locator,access,borrow,gap,links`。`access` 取 `text / preprint / abstract / secondary`。已确认同一原稿的异站地址可放 `aliases` 数组。源站同号或标题接近不足以合并。
-3. **存可复用的判断。** 每个主题一份 [surveys/轮次-主题.json](surveys/X23-rank.json)。给出 `id,date,question,targets,aliases,queries,scope,next,facts`。每条知识记录 `id,statement,scope,locator,sources,targets,relation`。关系 `same / implied` 必须附 `map` 指明变量和方向，`component / analogy` 记部件和类比，`boundary / rejected` 记边界与排除，`lead` 记未核原文的线索，`local` 记本地推导、状态和重放路径。未找到直接前例时把查过的范围记入 `scope`，把核实的相邻结论或待查缺口写成一条记录。更正时另写新记录，`supersedes` 指向旧 `fact:主题.条目`。旧记录保留并标记继任者。
-4. **重建和交接。** `python3 x/kg build` 验日期、必填字段、图中引用、换元与勘误链。`python3 x/kg/test_prior.py` 离线重放。[X23](research-prior.md) 展示从判定同一公式到改进截断深度。`sources` 列出每个前提的 `comparisons`，`prior` 按类别各给前 `-k` 项。`mode` 区分编号、全部分词、部分分词、空结果。部分分词只作邻近提示。`--export` 给出整库的来源与位置、阅读卡、调研、知识、旧判断和边，索引缓存无需提交。调研边只提供证据，证明规则仍由 `logic.program` 管理。
+**查到哪一层。** `work` 汇集同稿的 arXiv 版本、摘要、PDF 和 10.48550 DOI，`traces` 保留每次出现的位置。普通 URL 保留路径及业务参数，页内锚点在原引用上。不同站点同号分开。`paper` 记录一次阅读的版本、深度和定位。`fact` 是带条件的单条判断。`direct` 列显式关联，包括边界和排除，`-k` 限制展开量。`reuse.py` 单列重名的 `aliases`。`mode` 区分编号、全词、部分命中和未命中。`local` 指向项目原件。结构匹配留在 `candidates` 中，证明规则归 `logic.program`。
+
+**只写一份。** 文献逐一进入 [literature.jsonl](literature.jsonl)，包括只读摘要、未采用、重复发表和误命中。沿用已有 `paper:编号`。新版本或新阅读深度另给 `id,title,url,locator,access,borrow,gap,links`。`access` 取 `text / preprint / abstract / secondary`。已核实的同稿地址可放 `aliases`。调研正本是 [surveys/轮次-主题.json](surveys/X31-unify.json)，由 [conclusion.py](conclusion.py) 编译。
+
+| 对象 | 写入和复用 |
+|---|---|
+| 一次调研 | `id,date,question,aliases,queries,targets,scope,next,facts`。`scope` 写查到哪里，`next` 写待补差额。`reading_log` 里的 `read / reused / pending` 分别是新读、复用、待查的卡号。 |
+| 一条判断 | `id,statement,relation,locator,sources`。`scope,targets` 可从主题继承。`grade` 取灵感、数值、推过、证过。旧记录沿用句首标注，未标记保留空值。`supersedes` 指向被更正的 `fact:主题.条目`，原记录可回查。 |
+| 与已有工作的关系 | `same / implied` 给换元 `"map":{"from":["paper:编号"],"via":"换元及方向"}`。`from` 列表是共同依据，自动计入 `sources`，输出为 `basis` 和换元文本 `map`。旧字符串保留文本、依据未单列。`component / analogy` 记部件和类比，`boundary / rejected` 记边界和排除，`lead` 记线索，`local` 记项目推导或计算。 |
+| 复用 | IL 写 `\| fact:M67-zero.invert M67-zero.basis`。`prior`、`start`、`state` 和 `reuse.py` 读取同一判断。`form` 可选，用有序前缀项跨术语找候选。`steps` 与 `measure` 供 `grow` 和读数回放。 |
+
+**核对。** `build` 检查引用、换元和勘误链。`reuse.py --audit X31-unify` 查缺卡、漏引、漏记，`--audit-all [前缀]` 跨表核对，按新读、复用、待查、推断顺序去重。`without_ledger` 只可从引用推断。`coverage` 显示分级、结构、换元和明确依据的覆盖量。`prior --export` 导出文献位置、阅读卡、调研、结论和边，保留历史。
 
 ## 研究调度
 
@@ -130,12 +138,6 @@ python3 x/kg band --r 5 --q 3 --s 7 --h 2 --rows 1 11 41 51 --target 136
 
 SQLite 中的 node、edge、ft、meta 可直接查询。规则本身也是节点，以 requires、concludes 表示合取超边。卡片正文以 [index.jsonl](../ideas/index.jsonl) 为准，修改后先用原有 vault 工具更新。资料包括卡片、树、文献、研究笔记、证明、M 轮结果、交接总线和上游清单。上游清单只索引已冻结的元数据与提交链接。前例索引另扫 Git 跟踪的研究文本及当前调研单，忽略通信配置。大型二进制、外部服务和未入库的历史资料不参与。`atlas.py` 的 PATTERNS 与 `prior.documents` 共同给出缓存输入，`.cache` 和 Python 缓存不提交。没有调用外部大模型、向量嵌入或云端图数据库。
 
-### 多个别名与阅读记录核对
-
-X25 补充 `python3 x/kg/reuse.py rev:SCrect C4 'gain graph' 1103.2879`。一次打开图谱查多种名字，直接关联的判断按 ID 合并，保留原始位置、适用范围、换元、文献版本与阅读程度。`direct` 是显式关联，其中也有边界和反例。`aliases` 单独列同名调研表，避免节点 `C4` 遮住数学术语。仅部分分词命中时只留作查找线索。沿用 `prior` 和 `start` 可看更广的上下文。
-
-调研表可同时给 `reading_log`，参见 [X25-rectangle](surveys/X25-rectangle.json)。`read` 记本次新查的卡，`reused` 记直接复用，`pending` 记尚未拿到原文的线索。卡上的 `access` 继续记录正文、预印本、摘要或二手来源。用 `python3 x/kg/reuse.py --audit X25-rectangle` 查缺卡、未连到判断的文献、已引用却漏记的卡。核对的是已登记的阅读清单，无法观察未登记的浏览过程。旧表可以按其引用反查，标为 `explicit=false`。所有这些关系只帮助检索。
-
 ## 图谱生长
 
 [X24](research-growth.md) 把“从这个结果怎样走到下一个实验”写进调研条目。`start` 的 `growth` 列出本题可出发的节点。例子如下。
@@ -152,12 +154,6 @@ python3 x/kg/test_growth.py
 - 不给起点时，按至少两组记录共用且还没有阅读卡的来源列出候选。只收 arXiv、DOI 和可辨认的 PDF 地址。同一实验的多份记录合并。普通研究笔记按文件计，条数只用于安排回读次序。新卡的 `edition-of` 边使它在下次重建时退出清单。
 - 给出节点编号时，沿显式有向操作广度优先搜索。默认最多 16 步，`--to` 返回一条最短路线。缺少显式路线时 `paths` 为空。每次访问至多一次，忽略已被勘误取代的节点。未指定终点时先列末端，再按深度排序。
 - 在 `facts` 的条目上可添 `steps` 数组，每项包含 `from`、`kind`、`move`、`guard`。起点用已有图节点编号，终点就是本条。类型依次可用 `translate` 换元、`derive` 推导、`test` 检验、`break` 失效、`repair` 修正、`branch` 分支。写清动作和成立条件。同一目标每个起点只保留一项，过程差异放在中间条目。重建时检查引用，`prior --export` 同步导出 `grow:*` 边。路径只传递研究动作，每步的逻辑强度由本条关系与证据另定。
-
-### 跨轮核对
-
-`python3 x/kg/reuse.py --audit-all` 核对全部调研表，`python3 x/kg/reuse.py --audit-all X25-` 按表名前缀筛选。每张表独立核对后按文献卡编号去重，同一张卡按新读、复用、待查、仅由引用推断的顺序计一次。不同定位可对应同一篇文章。缺少独立清单的历史表列在 `without_ledger`，任何显式清单与依据不一致会在 `errors` 列出并返回非零退出码。核对不判定数学结论。
-
-可从 `python3 x/kg/reuse.py 'odd cycle' 'Max-Cut' rev:RXfreeze` 取原始引用与限制，再用 `python3 x/kg grow fact:X25-rectangle.sign --to fact:X25-cut.compress` 沿研究操作回放如何从精确赋号的反例走到同号压缩。
 
 ## 工作帧与程序合成
 

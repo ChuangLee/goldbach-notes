@@ -4,6 +4,7 @@ import json
 import sqlite3
 import sys
 import prior
+import conclusion
 import growth
 import pulse
 import relay
@@ -75,9 +76,11 @@ def arguments():
         cmds.add_parser(command)
     cmds.add_parser('sources').add_argument('key')
     sub = cmds.add_parser('prior',help='查前例、同构、结论边界与历史引用')
-    sub.add_argument('query',nargs='?')
+    key = sub.add_mutually_exclusive_group()
+    key.add_argument('query',nargs='?')
+    key.add_argument('--form',help='按前缀项 JSON 或 fact:编号找同形候选')
+    key.add_argument('--export',action='store_true',help='导出来源、引用位置、知识、调研与关系')
     sub.add_argument('-k','--limit',type=int,default=5)
-    sub.add_argument('--export',action='store_true',help='导出来源、引用位置、知识、调研与关系')
     sub = cmds.add_parser('grow',help='跨题待查来源，或从给定节点沿有条件的操作向前走')
     sub.add_argument('seed',nargs='?')
     sub.add_argument('--to',dest='goal')
@@ -170,10 +173,6 @@ def run(a):
             return weave.synthesize(json.load(f),a.word,a.trace)
     if a.cmd=='apply':
         return pulse.apply(pulse.load(a.base),pulse.load(a.delta))
-    if a.cmd=='recall':
-        if a.reserve<0:
-            raise ValueError('reserve must be nonnegative')
-        return pulse.recall(a.claim,a.work,a.limit,a.peer,a.reserve)
     if a.cmd=='observe':
         return observe(a.goal, a.without, a.at, a.limit, a.seed, a.world, a.assume)
     if a.cmd=='drift':
@@ -269,7 +268,14 @@ def run(a):
                 raise ValueError('depth and limit must be positive')
             if a.goal and not a.seed:return growth.origins(db,a.goal,a.depth,a.limit)
             return growth.explore(db,a.seed,a.goal,a.depth,a.limit)
+        if a.cmd=='recall':
+            if a.reserve<0:
+                raise ValueError('reserve must be nonnegative')
+            return pulse.recall(a.claim,a.work,a.limit,a.peer,a.reserve,db)
         if a.cmd=='prior':
+            if a.form is not None:
+                term = a.form if a.form.startswith('fact:') else json.loads(a.form)
+                return conclusion.candidates(db,term,a.limit)
             if a.export:
                 return prior.export(db)
             return prior.lookup(db,a.query,a.limit) if a.query else prior.counts(db)
