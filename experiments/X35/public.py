@@ -8,7 +8,7 @@ import sys
 
 HERE=Path(__file__).resolve().parent
 ROOT=HERE.parents[1]
-sys.path.insert(0,str(HERE.parent/'X34'))
+sys.path.insert(1,str(HERE.parent/'X34'))
 from menu_scale import family,bits,members
 from decode_scale import images
 

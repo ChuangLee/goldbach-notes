@@ -1,0 +1,8 @@
+{
+  "basis": "X35 lift and six-address boundary",
+  "price": "Mean minimum reads. Among all minimizing trees (all ties), minimize worst unresolved interruptions. A prior job may be dropped immediately for one interruption, or for free if already resolved.",
+  "domain": "Each raw job and each extra monotone combination has both possible values. Joint fair independent payload bits may overlap. Each internal node has two independent fresh fair selectors. Compare raw and expanded separately.",
+  "law": "00 bottom, 10 A, 01 B, 11 top. price=2+(priceA+priceB)/4. Inherited costs R combine by pointwise maximum unless a side copies a literal x to every output. If the opposite side has x as an optimal first probe, it can inherit jobs immediately after that x. Take any improvements, then clip to min+1. At a composite node every globally optimal first probe is pivotal for every question, so exceptions do not propagate.",
+  "challenge": "Keep a free common first bit essential to a single job only, combine with a literal branch naming or avoiding that bit. Swap assignments and compare raw against meet and join. Exhaust all original and swapped supports from research.json. Reprice arbitrary overlaps and nested jobs at 1..3 raw outputs with every optimal first probe retained. Re-evaluate full outputs, inherited costs, prices and exception records directly.",
+  "scale": "Compile the pilot swap and all real projected tasks. Compare with re-evaluating both selectors from all physical bits. Measure process CPU separately including leaf preparation. Repeatedly self-compose the pilot swap 63 more levels, keeping the actual price as a rational."
+}
