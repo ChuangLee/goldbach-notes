@@ -167,8 +167,20 @@ class Memory:
         return choice
 
     def solve(self, ask, policy):
-        while (i := self.pick(policy)) is not None:
-            self.read(i, ask)
+        if isinstance(policy,dict):
+            # Compile the order once. Membership in the remaining cones is
+            # still checked online. Predictions cannot supply an answer.
+            a, b = policy['ratio']
+            if any(type(x) != int or x <= 0 for x in (a,b)):
+                raise ValueError('positive weights required')
+            def key(i):
+                return abs(a*self.order.down[i].bit_count()-b*self.order.up[i].bit_count())
+            for i in sorted(range(len(self.order.points)),key=key):
+                if (self.free[1] | self.free[-1]) >> i & 1:
+                    self.read(i, ask)
+        else:
+            while (i := self.pick(policy)) is not None:
+                self.read(i, ask)
         return [self.bounds(i)[0] for i in range(len(self.order.points))]
 
 

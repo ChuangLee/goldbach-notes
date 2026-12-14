@@ -1,0 +1,8 @@
+{
+  "control": "Keep the old rotation as a failed trial. Split each stratum by whether the right address is excluded at k=6, then shift again. Require a derangement, no broken exclusion, and no paired address in the removed set.",
+  "known": "On the real 16 grids product used 5484 probes. Balance used 3281 and was selected after this batch. Use these grids for the next policy, not for its validation.",
+  "repair": "Freeze a priority list using only the cone sizes and/or answers on the first real grids. Skip implied points. Compare with adaptive balance and exact scanning, including selection time and identical rollup.",
+  "holdout_bases": [1048576,4194304],
+  "holdout_offsets": [140,142,144,146,148,150,152,154],
+  "timing": "CPU process time on packed inputs, compare median of three paired trials. Record preparation separately from routing and audit. Measure individual real maps. No CPU threshold in model selection."
+}
