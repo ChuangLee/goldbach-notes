@@ -68,3 +68,7 @@
 {"id":"X26-pulse","verdict":"combo","from":"IL, task states, closed bets, versioned adversary readings, explicit citations","does":"按角色给出定长上限的工作帧、差分和交接校验。保留证据的版本与限制。","src":"x/kg/pulse.py"}
 {"id":"X26-recall","verdict":"combo","from":"prior IL edges, draft claims, bus claims","does":"正文、同批草案、旧的 IL 边和认领分路检索，合并名次。","src":"x/kg/recall.py"}
 {"id":"X26-weave","verdict":"combo","from":"M53-trade, X25-odd, parity cover, binary elimination","does":"剥去指定公因子，双端限高，共用余数表，枚举两种方向和方向自由，返回线性冲突及短奇环。","src":"x/kg/weave.py"}
+{"id":"M61-trees","verdict":"combo","from":"M58 joint residues and tree-edge congestion","does":"五点全部有序不共边生成树对，找撤去边缘合计后仍有逐标量伪装的精确目标格。","src":"experiments/M61/trees.py"}
+{"id":"M61-chain","verdict":"combo","from":"positive-lag counts, finite automaton and dynamic programming","does":"两计数的最少配对数，四计数在有界盒上取可达闭包并给每个漏报维度一份见证。","src":"experiments/M61/chain.py"}
+{"id":"M61-score","verdict":"combo","from":"M54 diagonal audit and the matching graph stable set ideal","does":"展开二步计数的平方，消去同位置乘积，比较两读数及单独的加权区间下界。","src":"experiments/M61/quadratic.py"}
+{"id":"M61-cube","verdict":"combo","from":"X23 joint bit and minimum-volume binary trades","does":"同一偶数一次选齐十六个不交窗口，保存全套三维联合频数一致的配对与无配对对照。","src":"experiments/M61/cube.py"}

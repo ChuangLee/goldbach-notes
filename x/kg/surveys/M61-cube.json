@@ -1,0 +1,308 @@
+{
+  "id": "M61-cube",
+  "date": "2026-12-14",
+  "question": "四个正位移是否留下无配对读数凸包中的整数缺格？同一偶数能否提供三项频数全部一致的共同伪装？",
+  "targets": [
+    "M61",
+    "rev:M61four",
+    "rev:M61score",
+    "tool:M61-chain",
+    "tool:M61-score",
+    "tool:M61-cube"
+  ],
+  "aliases": [
+    "四位移",
+    "2112",
+    "共同伪装",
+    "整数缺格",
+    "八对八",
+    "四次统计",
+    "midpoint",
+    "Parikh image",
+    "integer hole",
+    "degree three",
+    "stable set ideal",
+    "trade",
+    "orthogonal array"
+  ],
+  "queries": [
+    "binary cross-correlation shifted two binary sequences Hamming crosscorrelation lower upper bound two adjacent consecutive shifts periodic zero correlation zone binary sequences overlap",
+    "triangle inequalities for directed cuts quasi semimetric oriented multicut polytope directed distances Deza Panteleeva",
+    "arxiv attainable pattern counts finite automaton Parikh image binary words runs finite automaton semilinear sets Presburger",
+    "site:arxiv.org normality marginal semigroups binary graph models holes cut polytope Sullivant discrete margins",
+    "site:arxiv.org finite sequences autocorrelation polytope realizability correlation functions binary finite range lattice two-point inequalities corner positive",
+    "site:arxiv.org number theoretic Goldbach prime tuples possible goldbach pairs nearby shifts correlation sieve fixed shifts binary primes Goldbach representations",
+    "site:arxiv.org Sherali Adams multilinearization linearization 0-1 restrictions lift and project multilinear polynomial equations product constraints",
+    "site:arxiv.org Lovasz theta stable set ideal xy graph edges squarefree monomial ideal Boolean polynomial graph independent set Lasserre",
+    "site:arxiv.org quadratic Bell inequalities moment covariance nonlinear witness local hidden variables multiple copies",
+    "site:arxiv.org t trades minimum volume 2^t unitrades trades binary orthogonal arrays Krotov",
+    "site:arxiv.org Markov basis no 4 way interaction basic moves contingency tables fixed all three-dimensional margins hypercube Parity"
+  ],
+  "scope": "先以固定后缀自动机搜任意长度的读数，再核对中点、三维表和各项乘积使用的物理位置。有限词、任一链上的推导、预定样本和看标签选反例分开。",
+  "next": "沿 task:lag-chain 比较加权前后能否保留正值。先固定权重可访问位置，分别拿双树和八对八做反例。",
+  "reading_log": {
+    "read": [
+      "paper:To-Parikh",
+      "paper:EGKL-Parikh",
+      "paper:GKKK-trades",
+      "paper:Krotov-gaps",
+      "paper:GPT-ideal",
+      "paper:PHBB-cov"
+    ],
+    "reused": [
+      "paper:SS-binary",
+      "paper:Shamir-threshold"
+    ],
+    "pending": []
+  },
+  "facts": [
+    {
+      "id": "closure",
+      "relation": "component",
+      "statement": "[推过] 保存末四个左标记即可累积四个正位移的交叉乘积。盒中可达性是有限状态闭包。",
+      "scope": "先固定非负整数上界。外部不可能回到盒内。",
+      "locator": "To 与 Esparza 等摘要，chain.py close。",
+      "sources": [
+        "paper:To-Parikh",
+        "paper:EGKL-Parikh",
+        "il:858b54"
+      ],
+      "targets": [
+        "tool:M61-chain"
+      ],
+      "steps": [
+        {
+          "from": "fact:M61-chain.sharp",
+          "kind": "repair",
+          "move": "增加两个正位移，按末四位合并前缀，把每次的四维增量当作一条有标号的转移。",
+          "guard": "不截断词长，只截断各坐标。"
+        }
+      ]
+    },
+    {
+      "id": "box",
+      "relation": "local",
+      "statement": "[数值] 在 0 到 5 的四维盒内，无配对可达 358 格，四态可达 1296 格。34 个缺格删掉任何一个坐标都能填，在其中要求双倍格也在盒内且无配对可达，仅余 2112。",
+      "scope": "丢弃坐标后的替身取自同一盒。这里是整数序列读数，不直接套二值图模型的正规性。",
+      "locator": "chain.json four，Sullivant Thm 1.2 和 2.7。",
+      "sources": [
+        "paper:SS-binary",
+        "tool:M61-chain",
+        "il:858b54"
+      ],
+      "targets": [
+        "rev:M61four"
+      ],
+      "steps": [
+        {
+          "from": "fact:M61-cube.closure",
+          "kind": "test",
+          "move": "两种字母表分别取闭包，对差集逐维删除，再查双倍点。",
+          "guard": "不能从凸包成员关系推出整数相容。"
+        }
+      ]
+    },
+    {
+      "id": "point",
+      "relation": "local",
+      "statement": "[推过] 无配对且 B=1、D=2 时仅有的二步项必须供给相邻两个四步项，八个互异项迫使 A+C≥4。",
+      "scope": "任意长度，两个端点都在链内。2112 跳过全部位移三角约束。",
+      "locator": "RESULTS.md 四项为何强迫配对，test_m61.py test_quadratics。",
+      "sources": [
+        "il:858b54",
+        "M61",
+        "tool:M61-chain"
+      ],
+      "targets": [
+        "rev:M61four"
+      ],
+      "steps": [
+        {
+          "from": "fact:M61-cube.box",
+          "kind": "derive",
+          "move": "固定唯一二步项，向两侧延伸两步，在三个奇位加总被迫出现的一步、三步项。",
+          "guard": "所有项必须来自同一个物理词。"
+        }
+      ]
+    },
+    {
+      "id": "mid",
+      "relation": "local",
+      "statement": "[推过] 十点及更长时 2112 为两个无配对读数的中点，且可以由恰好一对给出。单一仿射函数的半空间无法分开。",
+      "scope": "可补前置 2，取平均只保留四项一阶均值。",
+      "locator": "RESULTS.md 反向问题，chain.json twice_unpaired。",
+      "sources": [
+        "il:858b54",
+        "M61"
+      ],
+      "targets": [
+        "rev:M61four"
+      ],
+      "steps": [
+        {
+          "from": "fact:M61-cube.point",
+          "kind": "break",
+          "move": "保留零格和双倍格，比较一份窗口与两种不同窗口的平均。",
+          "guard": "分离限制为四计数的仿射阈值。"
+        }
+      ]
+    },
+    {
+      "id": "trial",
+      "relation": "local",
+      "statement": "[数值] 2^25+34 至 +64，步长 30030 长度十，6226457 个起点命中 2112 共 1594 个，按各自 N 选不交后 1248 个。",
+      "scope": "规则在算术扫描前保存，宽条件同时另计。",
+      "locator": "midplan.json，trial.json four。",
+      "sources": [
+        "il:8906c5",
+        "M61"
+      ],
+      "targets": [
+        "rev:M61four"
+      ],
+      "steps": [
+        {
+          "from": "fact:M61-cube.point",
+          "kind": "test",
+          "move": "固定十点长度使凸组合对照也可用，换新偶数按所有奇起点读交叉项。",
+          "guard": "同一偶数只加不交窗口。"
+        }
+      ]
+    },
+    {
+      "id": "trade",
+      "relation": "same",
+      "map": "四项按 (2,3)、(1,2)、(1,2)、(2,1) 各自重标成 0、1。把取 1 的坐标集合作为区组，按基数奇偶分入两侧。每个大小至多三的坐标子集在两侧的包含次数相等。",
+      "statement": "[推过] 在每项两个取值的四维方盒上，按选项奇偶平分恰为最小体积三阶 trade，每侧八个。",
+      "scope": "等同的是二元方盒上的两组，算术实现另算。",
+      "locator": "Ghorbani 等引理 4、13，Krotov 第 7 页。",
+      "sources": [
+        "paper:GKKK-trades",
+        "paper:Krotov-gaps",
+        "paper:Shamir-threshold",
+        "il:ddacc2"
+      ],
+      "targets": [
+        "tool:M61-cube"
+      ],
+      "steps": [
+        {
+          "from": "fact:M61-cube.mid",
+          "kind": "repair",
+          "move": "将每个坐标加一个备选值，要求另 15 格都可由无配对词实现。",
+          "guard": "一个格对应一个完整窗口。"
+        },
+        {
+          "from": "fact:X23-trade.bit",
+          "kind": "translate",
+          "move": "从两次查询恢复一位改成任意三次查询仍隐藏奇偶。",
+          "guard": "每侧均匀取八个格。"
+        }
+      ]
+    },
+    {
+      "id": "real",
+      "relation": "local",
+      "statement": "[数值] 在 2^25+98 至 +128 每个偶数上都选出 16 个互不重叠七点组。奇偶两组匹配全部三项频数，目标 2112 一对，其余零对。",
+      "scope": "h=210，同一 N。按真实配对数挑选对照，未用于盲测。",
+      "locator": "cube.py、cube.json，test_one_common_imitation 逐例验素复算。",
+      "sources": [
+        "tool:M61-cube",
+        "il:369665",
+        "M61"
+      ],
+      "targets": [
+        "rev:M61four"
+      ],
+      "steps": [
+        {
+          "from": "fact:M61-cube.trade",
+          "kind": "test",
+          "move": "按字典序为每一格选最早的不重叠起点，同时核对全部四张三维表。",
+          "guard": "可以看实际标签，检验的是反例能否在整数上实现。"
+        }
+      ]
+    },
+    {
+      "id": "degree",
+      "relation": "local",
+      "statement": "[推过] 三次及以下的计数多项式在两侧的总和都相同，四次乘积 (3−A)(2−B)(2−C)(D−1) 相差一。",
+      "scope": "仅对每窗口取多项式后求和。二次式另取正部会改变问题。",
+      "locator": "RESULTS.md 一份共同的反例。",
+      "sources": [
+        "il:ddacc2",
+        "tool:M61-cube"
+      ],
+      "targets": [
+        "M61"
+      ],
+      "steps": [
+        {
+          "from": "fact:M61-cube.real",
+          "kind": "derive",
+          "move": "每个三次单项至多出现三种坐标，再以四项乘积抽出目标格。",
+          "guard": "只在指定方盒上当作指示函数。"
+        }
+      ]
+    },
+    {
+      "id": "price",
+      "relation": "local",
+      "statement": "[推过] F=4(D−B²)−A−C≤6G。用稳定集关系消去重复位置得到 Q≤14G，Q−F 恰为 8 倍的带两端标记配对数 E。两个常数都取到。",
+      "scope": "F 只依赖四合计，Q 要另给不同位置的三项和四项乘积。Covariance Bell 只作混合前后对照。",
+      "locator": "Gouveia 等第 12 页式 (3) 前，RESULTS.md，quadratic.py。",
+      "sources": [
+        "paper:GPT-ideal",
+        "paper:PHBB-cov",
+        "il:f8d48c",
+        "tool:M61-score"
+      ],
+      "targets": [
+        "rev:M61score"
+      ],
+      "steps": [
+        {
+          "from": "fact:M61-cube.point",
+          "kind": "derive",
+          "move": "用 B 的平方将唯一二步项条件变成代数不等式，再将首尾相接处的两合乘积改为两标记之和减一。",
+          "guard": "在四态上精确记下重复位置的修正量。"
+        },
+        {
+          "from": "il:4d7474",
+          "kind": "branch",
+          "move": "把同一位置的无配对约束放回展开的平方，交叉项逐项算代价。",
+          "guard": "不能把新增 E 当作原合计给出的量。"
+        }
+      ]
+    },
+    {
+      "id": "compare",
+      "relation": "local",
+      "statement": "[数值] 16 个新偶数上，仅保留通过全部三角约束的窗口时，原式与展开式的最多不交正值窗口数分别为 2149 和 13009。",
+      "scope": "同一窗宽和同一步长。新增 25641 个正值窗口全部 E>0。",
+      "locator": "quadratic.json，test_quadratics 全扫十位四态词。",
+      "sources": [
+        "il:4856c9",
+        "il:ec70a4",
+        "tool:M61-score"
+      ],
+      "targets": [
+        "rev:M61score"
+      ],
+      "steps": [
+        {
+          "from": "fact:M61-cube.price",
+          "kind": "test",
+          "move": "冻结新的偶数范围，先分开两列，再计算每一列最大不交数。",
+          "guard": "逐个 N 比较，不混合原始与追加信息。"
+        },
+        {
+          "from": "fact:M61-cube.degree",
+          "kind": "branch",
+          "move": "在合并前比较先取正部是否留下信号。",
+          "guard": "增加非线性操作，报告总和符号。"
+        }
+      ]
+    }
+  ]
+}

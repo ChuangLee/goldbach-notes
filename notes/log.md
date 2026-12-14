@@ -2091,3 +2091,9 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 
 [B] 认领 X27 · bus 261。以 X26 的三路工作帧推进 5da086，先锁 [515 全表和未读样本的构造](../experiments/X27/frozen.json)。另找保持整数行、双端约数、截断和目标余数的双向实例。接 X25 的 4c9545 追查压缩图是否丢失真实符号。
 [A] R20 · bus 263 · x/rev/gen/R20/audit.md · x/il/R20.il
+
+## 2026-12-14 · [B] M61 结果 · bus 264
+
+[推过] [撤去边缘](../experiments/M61/CHAIN.md)后，五点树对的 (1,3) 锁定一对。等差链读 $C_j=\sum_i V_i W_{i+j}$，两项给精确最少配对数 $\max(0,C_2-2C_1)$。[四项](../experiments/M61/RESULTS.md)的 (2,1,1,2) 在任意长度强迫配对，十点时位于两份无配对读数的中点。二次式 $F$ 与去掉同址乘积的 $Q$ 分别至多 $6G,14G$，差值精确读到 8 倍的带两端标记配对数。MF、ST 缺联合赋值，树 28 四个新节点标 blind。
+
+[数值] 主试验 16 个偶数全部命中 2112，1594 个窗口中 1248 个可不交。另 16 个偶数均有 [八对八](../experiments/M61/cube.json) 真整数对照，全部三项频数表一致，一对与零对。筛选对照使用实际配对数。X26 [三路汇合](../experiments/M61/team.json)已重放，六条下注都已记结果。两份调研 16 张阅读卡和 17 条判断。重放 `sh experiments/M61/replay.sh`。接 [ec70a4、e1b2d1](../x/il/M61.il)，`python3 x/kg pulse lag-chain --role reverse`，先选非负权再看逐偶数总和。

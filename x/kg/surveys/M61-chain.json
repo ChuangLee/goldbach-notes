@@ -1,0 +1,229 @@
+{
+  "id": "M61-chain",
+  "date": "2026-12-14",
+  "question": "完全撤去占数后，双树还能否锁定一对？若只看两个正位移交叉计数，还能多推出什么？",
+  "targets": [
+    "M61",
+    "rev:M58joint",
+    "rev:M61tree",
+    "rev:M61lag",
+    "tool:M61-trees",
+    "tool:M61-chain"
+  ],
+  "aliases": [
+    "无边缘",
+    "定向位移",
+    "两步计数",
+    "双树",
+    "fundamental cut",
+    "spanning tree congestion",
+    "lifted multicut",
+    "directed triangle inequality",
+    "two-lag cross-correlation"
+  ],
+  "queries": [
+    "multivariate Tutte polynomial two edge colours Potts polynomial support bichromatic counts graph spanning trees missing values modulo 4",
+    "graph coloring equality connections graph cuts multicut cycle inequalities trees support binary partitions chordless cycle inequalities clique partitioning",
+    "edge-disjoint spanning trees small orders pairs of spanning trees graph partition combinatorial Grünwald arboricity possible simultaneous cuts multigraph",
+    "arxiv fundamental cuts spanning tree congestion number of edges cross bipartition induced by deleting tree edge spanning tree congestion definition",
+    "site:arxiv.org lifted multicut polytope paths inequality path cut inequalities tree connected graph Andres",
+    "site:arxiv.org directed multicut triangle inequalities quasi semimetric complete digraph order multicut cone",
+    "binary cross-correlation shifted two binary sequences Hamming crosscorrelation lower upper bound two adjacent consecutive shifts periodic zero correlation zone binary sequences overlap",
+    "triangle inequalities for directed cuts quasi semimetric oriented multicut polytope directed distances Deza Panteleeva",
+    "arxiv attainable pattern counts finite automaton Parikh image binary words runs finite automaton semilinear sets Presburger"
+  ],
+  "scope": "先按单侧二元乘积在同一窗口的代价比较。无向树和有向等差链分别统计。已有树割和定向三角约束只覆盖必要性的一部分。",
+  "next": "两项已经有达到下界的填法。沿 M61-cube 加两个正位移，并先找凸包内的整数缺格。",
+  "reading_log": {
+    "read": [
+      "paper:LMN-congestion",
+      "paper:ADIL-lifted",
+      "paper:NIZA-box",
+      "paper:DDP-small",
+      "paper:Nelson-GR",
+      "paper:MG-pairs"
+    ],
+    "reused": [
+      "paper:Sokal-Potts"
+    ],
+    "pending": [
+      "paper:DP-quasi"
+    ]
+  },
+  "facts": [
+    {
+      "id": "cut",
+      "relation": "component",
+      "statement": "[推过] 无配对且第一树恰有一条异色边时，第二树的异色计数等于该基本割在两树并图上的拥塞减一。",
+      "scope": "两树无共边，两块各自常色。允许同色出现在不连通位置，普通 lifted multicut 的逆推不能照搬。",
+      "locator": "Lampis 等第 7 页，Andres 等命题 3，CHAIN.md。",
+      "sources": [
+        "paper:LMN-congestion",
+        "paper:ADIL-lifted",
+        "paper:NIZA-box",
+        "paper:Sokal-Potts",
+        "il:06f1e7"
+      ],
+      "targets": [
+        "rev:M61tree"
+      ],
+      "steps": [
+        {
+          "from": "il:06f1e7",
+          "kind": "translate",
+          "move": "撤去占数，从第一树只有一个异色边倒求第二树能读到的值。",
+          "guard": "树上取真实计数一，先排除模四别名。"
+        },
+        {
+          "from": "fact:M58-joint.remove",
+          "kind": "repair",
+          "move": "原树对已有 60 个无配对伪装，改在五点的全部树对上选边。",
+          "guard": "选择只接触抽象词。"
+        }
+      ]
+    },
+    {
+      "id": "tree",
+      "relation": "local",
+      "statement": "[推过] 五点两树 01 03 04 12 与 02 13 14 24 读到 1 和 3 时，只有位置 0 或 3 恰有一对。16 种模四标量各有无配对替身。",
+      "scope": "合计全撤，目标格有 18 个四态原像。",
+      "locator": "trees.json tables.tree，CHAIN.md。",
+      "sources": [
+        "tool:M61-trees",
+        "il:3c3664",
+        "M61"
+      ],
+      "targets": [
+        "rev:M61tree"
+      ],
+      "steps": [
+        {
+          "from": "fact:M61-chain.cut",
+          "kind": "derive",
+          "move": "列出四个基本割在第二树上的大小 4、1、2、2，再用第二树的叶子定位。",
+          "guard": "零字母删去所有相邻边。"
+        }
+      ]
+    },
+    {
+      "id": "trial",
+      "relation": "local",
+      "statement": "[数值] 1140 对有序五点树中 240 对可满足锁定一对且每个投影可模仿。预选树在 32 个连续偶数的 178258 个不交块命中 2833 个。",
+      "scope": "2^24+34 到 +96，U 升序五个一组。四点同一目标零组，四点另能锁定两对。",
+      "locator": "trees.py survey，trial.json first.trees。",
+      "sources": [
+        "tool:M61-trees",
+        "il:3c3664"
+      ],
+      "targets": [
+        "M61"
+      ],
+      "steps": [
+        {
+          "from": "fact:M61-chain.tree",
+          "kind": "test",
+          "move": "先穷举后冻结树对，再对整批新 N 扫描。",
+          "guard": "各偶数分开。"
+        }
+      ]
+    },
+    {
+      "id": "path",
+      "relation": "component",
+      "statement": "[推过] 无配对时 V_i W_k 不超过 V_i W_j 加 V_j W_k。允许两素时补上 P_j 即可。",
+      "scope": "只对互异的三个位置使用，方向固定，交叉项不必对称。",
+      "locator": "DP-quasi 索引与 DDP-small 摘要，CHAIN.md。",
+      "sources": [
+        "paper:DP-quasi",
+        "paper:DDP-small",
+        "il:db99f2"
+      ],
+      "targets": [
+        "rev:M61lag"
+      ],
+      "steps": [
+        {
+          "from": "il:db99f2",
+          "kind": "translate",
+          "move": "把每次异色比较拆成正向位移，沿位置顺序平移。",
+          "guard": "换成整数计数，撤去反向项和每条边上的取模。"
+        },
+        {
+          "from": "fact:M61-chain.tree",
+          "kind": "branch",
+          "move": "从第一树的连通性改成有向路径逐段传递。",
+          "guard": "固定步长 h。"
+        }
+      ]
+    },
+    {
+      "id": "sharp",
+      "relation": "local",
+      "statement": "[推过] 开链上给 A=C1 和 B=C2，配对数最小值恰为 max(0,B−2A)。非负整数还须满足长度上下界、2A−B≤n、2B−A≤n−1，这些条件也充分。",
+      "scope": "全部四态词，无其他边缘。短词左补 2 即可延长。",
+      "locator": "CHAIN.md 构造表。chain.py construct 和 optimal 独立检查至 40 位的 11441 格。",
+      "sources": [
+        "il:cd0326",
+        "tool:M61-chain",
+        "M61"
+      ],
+      "targets": [
+        "rev:M61lag"
+      ],
+      "steps": [
+        {
+          "from": "fact:M61-chain.path",
+          "kind": "derive",
+          "move": "连续的 1 给出两条长度限制，按 A−B 和 B−2A 分区构造达到下界的词。",
+          "guard": "同一开链只给两个计数。"
+        }
+      ]
+    },
+    {
+      "id": "pool",
+      "relation": "local",
+      "statement": "[数值] h=210，五点同时粗筛的 34784 个起点命中 2184 个，不交下界合计 1959。改用全部奇起点得 30610。逐 N 先合计再取正部全部为零。",
+      "scope": "32 个偶数。两行互有重合。模四 02 时精确定位于 1、3。",
+      "locator": "trial.json first，trees.json tables.chain，trial.py pack。",
+      "sources": [
+        "il:b18d13",
+        "il:65d616",
+        "M61"
+      ],
+      "targets": [
+        "rev:M61lag"
+      ],
+      "steps": [
+        {
+          "from": "fact:M61-chain.sharp",
+          "kind": "test",
+          "move": "在同一 N 平移固定长度和步长，比较合并与先取正部再做不交选择。",
+          "guard": "不交选择须在同余类内分别优化。"
+        }
+      ]
+    },
+    {
+      "id": "guard",
+      "relation": "boundary",
+      "statement": "[推过] 从右端反射到两合时保留同一个 N、同一个左端区间、同一组起点。固定和的关系及相邻素数对的总量无法提供这组联合位移输入。",
+      "scope": "记录检索邻近命中，未采用其中的算术下界。",
+      "locator": "Nelson 及 Milner-Gulland 摘要。",
+      "sources": [
+        "paper:Nelson-GR",
+        "paper:MG-pairs",
+        "il:db99f2"
+      ],
+      "targets": [
+        "M61"
+      ],
+      "steps": [
+        {
+          "from": "fact:M61-chain.pool",
+          "kind": "break",
+          "move": "逐项比较已有素数计数所保留的位置和相邻和的交叉配对。",
+          "guard": "输入必须在同一个平移窗口。"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "work": "M61",
+  "day": "2026-12-14",
+  "base": 33554432,
+  "first": 34,
+  "last": 64,
+  "step": 2,
+  "interval": "[N//4,N//4+N//32)",
+  "strides": [
+    210,
+    30030
+  ],
+  "lengths": [
+    7,
+    10
+  ],
+  "filter": "all x odd, x+(n-1)h in interval, no other sieve",
+  "counts": "C_j=sum V_i W_(i+j) at j=1..4. No knowledge of i=i terms in decision",
+  "primary": [
+    2,
+    1,
+    1,
+    2
+  ],
+  "second": "C2=1,C4=2,C1+C3<=3",
+  "control": "order by x and count maximum disjoint index intervals separately by stride and length, never pool distinct experiments",
+  "holdout": "main trial n=10 and h=30030. secondary stride and length tallied apart."
+}

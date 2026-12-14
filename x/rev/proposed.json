@@ -1,5 +1,5 @@
 {
-"round": 27,
+"round": 28,
 "proposed": [
 {
 "id": "M58loop",
@@ -16,6 +16,30 @@
 {
 "id": "M58joint",
 "round": "M58",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "M61tree",
+"round": "M61",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "M61lag",
+"round": "M61",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "M61four",
+"round": "M61",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "M61score",
+"round": "M61",
 "adv": "blind",
 "dropped_parents": []
 },
