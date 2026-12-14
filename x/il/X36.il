@@ -20,3 +20,6 @@ x X36 removing every action -/> evidence for an observed group | by:201 unassign
 ~ X36 : 115 real and 133 rotated strict reports, of which 5 and 8 exceed 16 million address states | src:experiments/X36/layouts.json
 x X36 merging equal restricted diagrams at the same names -/> handling all large layouts under 6M states | by:the 15 word case N=4197900 tile 13296 exceeds the limit, the one per word control takes 1377117 states | via:5e24b5 | src:experiments/X36/residual.cpp
 +9 X36 put every partial grid report through the same four-coordinate group and pull choices back before resolving ties | via:4093f3 | src:experiments/X36/layouts.json
+~ X36 : bias 1/4 makes fixed order cost more on 62/172 main layouts and 12/13 budget overflows, zero for 1/2 and 3/4, none need interruption | was:c10d22 | outcome:hit | src:experiments/X36/policies.json
+~ X36 : orbit sharing uses 2875417 states instead of 838598589 on all 185 layouts, all 81 old fair plans reproduced with original tie order | via:69aca9 | src:experiments/X36/policies.json
+?6 X36 : one shared priority order among 120 covers every free optimum at all three biases | if:optimize each raw test after fixing the order, select using 37 representatives | settle:intersect the permissible priorities before duplicates, then with all new ones and report any losses | src:experiments/X36/policies.json
