@@ -1,0 +1,20 @@
+{
+  "train": ["M64-32768", "M65-minimum"],
+  "blind": ["M64-132272", "periods"],
+  "split": {"M64":[195,60], "M65":[895,1015]},
+  "policies": ["bottom","top","balance","sum","worst","product"],
+  "select": "least sum of fractions of probes, ties by order",
+  "periods": {
+    "bases": [1048576,2097152],
+    "offsets": [124,126,128,130,132,134,136,138],
+    "k": [8,6],
+    "g": [6,384,6],
+    "depth": [0,1,2,3],
+    "reports": ["2g","3g"],
+    "bands": "X30 bands, each divided into 2^depth equal intervals from 0, N/4, 9N/32 to N/4, 9N/32, N/2 respectively, then truncate at sqrt N",
+    "control": "one cyclic right shift by ascending x inside each (x mod 210, membership in k=6 core) stratum of the k=8 core, same shift across all probes",
+    "goal": "Recover the full ordered three-state map. Also query the pointwise minimum across each eight-number batch. Compare that last task to first obtaining all eight maps and to a short-circuit minimum at every point."
+  },
+  "accounting": "Count one answer per requested point and even number. Prefix-code the remaining possible states. Separate setup, selection, computation and exhaustive audit. Compare with identical histogram rollups.",
+  "mutations": ["erase the reason for a negative answer", "replace divisibility by numeric comparison", "aggregate over fresh numbers using the same decision rule"]
+}
