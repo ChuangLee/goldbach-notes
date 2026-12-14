@@ -294,6 +294,18 @@ def populate(db, fingerprint):
     link('X23','detail','kg:research-prior')
     link('X23','uses','M53','bus:233','bus:238','tool:X23-prior','tool:X23-poisson')
     link('X23','related','rev:MXpower','rev:MXtrade')
+    mirror = 'x/kg/research-mirror.md'
+    node('X22','construction','X22 · 非最小素因子与同一个 N 下的合数反射',read(mirror),mirror)
+    link('X22','detail','kg:research-shell','kg:research-shell-pair','kg:research-mirror','kg:research-inverse')
+    link('rev:SCinverse','related','rev:SCbalanced','rev:SCraw','rev:SCparity','rev:SCrect')
+    link('rev:SCrect','related','rev:MXtrade','M54','rev:SCcommon')
+    link('X22','uses','X21','M50','M53','M54','bus:231','bus:233','bus:235','bus:236')
+    link('X22','proposes','rev:SC22')
+    link('X22','related','rev:SCpolar','rev:SCparity','rev:SCforced','rev:SCcommon','rev:SClayer')
+    link('rev:SCsilent','related','rev:RFdual','rev:RFrough')
+    link('rev:SCparity','related','rev:MXtrade','rev:MKrigid','rev:SCdist','rev:SCbalanced')
+    link('rev:SCdist','related','rev:SCflip','rev:SCscreen','rev:EVcap')
+    link('rev:SClayer','related','rev:SCboth','rev:EVtail')
     for i, (head, tail) in enumerate(program(model, rev)):
         name = 'rule:'+str(i)
         loc = 'x/rev/tree.jsonl' if head.startswith('rev:') else 'x/kg/model.json'

@@ -1,5 +1,5 @@
 {
-"round": 21,
+"round": 22,
 "depth": 8,
 "multi_parent": {
 "GRH": [
@@ -183,12 +183,12 @@
 ]
 },
 "cut_sizes": {
-"2": 20,
-"3": 10,
+"2": 22,
+"3": 13,
 "5": 5,
 "1": 29,
 "6": 2,
-"4": 5
+"4": 6
 },
 "cut_kills": [
 [
@@ -325,7 +325,7 @@ false,
 "price": {
 "unit": "pi(X)=1-B*(I(1/2))/B*(I(1/2)+X), B*=min cap of a prime-free selector world, data tolerance sqrt(sum f^2) (tau=1); pi=1: X alone leaves no prime-free world; shift_log2=log2(B*(th2,+X)/B*(th2)), None=+inf | r4: tol = tolerance class of the leaf's rows, piG = price with Type-I rows at G1; two-sided unit for tape statements: (cap B2*, window k) | r5: ledger leaves priced by their R3/R4 family | r7: SPEC priced by [B] job 59 (spectral bundle)",
 "classes": {
-"blind": 76,
+"blind": 86,
 "blind2:tape-linear AP data of any level; stripe worlds of cap 2/(1-4k/L) pass it for L<N/log^2: the edge to root uses f in {0,1}": 2,
 "w7": 5,
 "hard:RLd": 1,
@@ -360,7 +360,7 @@ false,
 "r7:II op-norm (degree 2)": 1
 },
 "priced_cuts": 32,
-"blind_cuts": 39
+"blind_cuts": 45
 },
 "tol": {
 "OLd": 0.02164,
@@ -374,15 +374,15 @@ false,
 "RC3c": 0.15533999999999998,
 "RC3d": 0.15533999999999998
 },
-"nodes": 343,
-"leaves": 256,
+"nodes": 367,
+"leaves": 274,
 "leaf_st": {
 "k": 21,
-"o": 137,
+"o": 147,
 "x": 10,
 "e": 9,
 "c": 7,
-"n": 72
+"n": 80
 },
 "kills": [
 [
@@ -413,7 +413,7 @@ false,
 ]
 ]
 ],
-"cuts": 71,
+"cuts": 77,
 "leaf_freq": [
 [
 "MKcenter",
@@ -433,6 +433,14 @@ false,
 ],
 [
 "MKan7",
+4
+],
+[
+"SCbase",
+4
+],
+[
+"SCscreen",
 4
 ],
 [
@@ -477,6 +485,10 @@ false,
 ],
 [
 "MNthree",
+2
+],
+[
+"SCdist",
 2
 ],
 [
@@ -772,6 +784,14 @@ false,
 1
 ],
 [
+"SCbalanced",
+1
+],
+[
+"SCraw",
+1
+],
+[
 "SHY",
 1
 ],
@@ -801,6 +821,18 @@ false,
 ],
 [
 "RFweighted",
+1
+],
+[
+"SCore",
+1
+],
+[
+"SCratio",
+1
+],
+[
+"SCsame",
 1
 ],
 [
@@ -841,6 +873,14 @@ false,
 ],
 [
 "MNtransfer",
+1
+],
+[
+"SCboth",
+1
+],
+[
+"SCflip",
 1
 ],
 [
@@ -962,6 +1002,16 @@ false,
 "RFtail",
 "RFweighted",
 "S14p",
+"SCbalanced",
+"SCbase",
+"SCboth",
+"SCdist",
+"SCflip",
+"SCore",
+"SCratio",
+"SCraw",
+"SCsame",
+"SCscreen",
 "SHJ",
 "SHY",
 "SHcorner",
@@ -1043,7 +1093,7 @@ false,
 "asym": 13,
 "ledger": 6,
 "cap": 3,
-"?": 31,
+"?": 37,
 "sign": 5,
 "?+cap": 1,
 "cap+deg2": 1,

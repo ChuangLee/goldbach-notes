@@ -1,0 +1,21 @@
+{
+  "scale": 1000000,
+  "ratio": "99/100",
+  "T_upper": 11387465,
+  "core_mass_lower": 30534068,
+  "buffer_mass_lower": 29311332,
+  "envelope_upper": 39013453,
+  "lost_upper": 116608,
+  "debt_lower": 557036,
+  "buffer_accuracy_lower": 996021,
+  "core_accuracy_lower": 986061,
+  "goldbach_lower": 62868,
+  "via_985_lower": 25234,
+  "sparse_core_upper": 984289,
+  "sparse_ratio_upper": 988220,
+  "paired_lower": 23599,
+  "composite_accuracy_lower": 987103,
+  "composite_margin_lower": 99818,
+  "sparse_composite_ratio_lower": 1001346,
+  "forced_layer_lower": 201
+}

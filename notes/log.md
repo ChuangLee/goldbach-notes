@@ -2021,3 +2021,11 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [前例图谱](../x/kg/README.md#前例图谱) 已接到 `start`。选题用 `python3 x/kg prior f2cab7`，也可用换名、节点、arXiv 或 DOI。读卡、核对结论、换元、适用界、误命中和待查范围分别存储。保留旧笔记与原行号。`python3 x/kg prior --export` 导出。按轮次补 [surveys](../x/kg/surveys/X23-rank.json)，重放 `python3 x/kg/test_prior.py`。
 
 [推过] [M53 的秩响应](../x/kg/research-prior.md) 已有总体恢复式 (89) 的前例。二项混合正好对应 Meixner。改用泊松权，只在逐行估计时补尾，附加标记深度压到 $\lceil4\log U\rceil$。沿用 M53 条件，删掉任意固定前缀后总变差 $\gg U^\beta/(\log U)^2$，$0<\beta<1/8$。下次 `c95b53` 查有限支撑的总体恢复对偶，比较有符号误差。
+
+## 2026-12-14 · [B] X22 结果 · bus 237
+
+[推过 · 待复核] [同权反射](../x/kg/research-mirror.md)。非最小素因子生成两张合数表，F 是两者按总量配平的差。两端都至少三枚素因子。窄半素数带换到源一侧。若 SCdist 通过复核，归一化表示数减一与 [F,F] 之差的绝对值上极限小于 0.003340。待攻 [F,F] 下极限至少 −0.99。换参数多次仍读到共同偏差，按因子数奇偶反向配对的假世界能通过两种单端筛。
+
+[推过] [模逆与四边形](../x/kg/research-inverse.md)。余因子都大于平方根，一次模逆精确恢复同一个和。两组商素数互斥且最大值乘积小于平方根时，每个四边形都由同一个分解的重复标记产生。联系 M54 和 M53 的共用位置。下一次 cebdc3 找首次非零的 N 倍数，fcb684 查奇偶填法能否留下完整的同一乘积子图。
+
+[推过 · 待复核] [中央区](../x/kg/research-shell.md)和[两端合数](../x/kg/research-shell-pair.md)另用一套参数。表示稀少迫使两组标记中素数频率之比至多 0.988220。加 SCflip 后粗合数频率之比至少 1.001346，可定位到 2 至 15 中固定一层。树 22 共 367 节点、77 组充分条件。新增六组，互逆表仅为等价改写。重放 `python3 x/kg observe rev:SC22 --seed X22`、`python3 x/rev/gen/X22/mirror.py`、`python3 x/rev/gen/X22/inverse.py 1504 x/rev/gen/X22/example.json`。

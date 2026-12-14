@@ -36,3 +36,4 @@
 {"id":"M51","offers":["joint-action","exit-intervention"],"needs":["marked-factor","joint-action"],"guard":"每个掩码在同一个 N 的一个地址 x 上。合并多张空表时固定同一 W 与同一逆元，补齐小素数和端点。"}
 {"id":"X21","offers":["rare-cofactor","positive-excess","exit-intervention"],"needs":["row-tail","weighted-transition"],"guard":"只对同一 w 的完整素数区间求平均，一切总和在单个 N 上。"}
 {"id":"rev:RFdual","offers":["joint-residual"],"needs":["rare-cofactor","positive-excess"],"guard":"给定 RFbase 和稀少表示，固定 1 的系数。"}
+{"id":"X22","offers":["marked-factor","joint-residual","weighted-transition"],"needs":["joint-action","row-tail"],"guard":"中央区与全区间分开。只允许同一个 N，重叠标记先合并，两个端点共用相同权。反模型没有固定和。"}

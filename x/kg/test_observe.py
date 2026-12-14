@@ -44,6 +44,15 @@ class Coverage(unittest.TestCase):
         with self.assertRaises(ValueError):
             research.plan(2,without=['typo'])
 
+    def test_x22_separate_scopes(self):
+        ctx = Context(*atlas.dataset())
+        target = 'rev:SC22'
+        self.assertEqual(survey(ctx,target)['paths'],6)
+        self.assertEqual(survey(ctx,target,['o:SCscreen'])['paths'],2)
+        self.assertEqual(survey(ctx,target,['o:SCdist'])['paths'],4)
+        self.assertEqual(survey(ctx,target,['o:SCbase','o:SCdist'])['paths'],0)
+        self.assertEqual(survey(ctx,target,['o:SCflip'])['paths'],5)
+
     def test_active_goal_and_conflicts(self):
         report = observe('rev:MK20',assume=['o:MKan7','o:MKlambda','o:MKmove'])
         self.assertTrue(report['routes']['active'])
