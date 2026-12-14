@@ -1,0 +1,13 @@
+{
+  "trigger": "7 groups, period 128, on offsets 514..544: all 16 chord intervals collapsed.",
+  "base": 33554432,
+  "offsets": [546, 576, 2],
+  "width": 7,
+  "threshold": 211,
+  "period": 128,
+  "padding": 8,
+  "variants": ["ladder", "rankladder", "opengrid"],
+  "controls": ["real", "right", "avoid"],
+  "operation": "rankladder uses the zero-based rank among X29 addresses after the fixed coprimality screen. opengrid uses rankladder but fills every cell with the first eight publicly both-open addresses instead of both-closed padding.",
+  "tests": "On 16 new sums, require rankladder to restore a nontrivial chord interval in all 16 real and rotated panels. opengrid must refuse the path decoder, keep every open capacity at least eight and show at least one strict gain over both the binary cut and strongest rectangle. Score retained marks versus ordinary reports, and again versus pooled survivors."
+}
