@@ -1,0 +1,24 @@
+{
+  "archive":"007aba2f80f7bf55a7427c2707ee8032c0969510",
+  "baseline":"a3f6dfc9e7b146848a88d73c24474528aa43a3e8",
+  "policy":"Diagnostic paraphrases written after seeing the documents. Search no later than baseline, never index this file. Separately replay verbatim old/new IL excluding all citations, reference codes and same-work rows.",
+  "earlier":[
+    ["all transversal histograms imply a unique signed table on zero hits in every dimension",["19787d","17ade5"]],
+    ["一组互不相交的窗口，每个位置在左右两端任选一端读数。怎样用张量反演判断所有窗口都能零配对？",["19787d","17ade5"]],
+    ["Can a ternary tensor basis recover the table of pair-free words from the one sided margins?",["19787d","17ade5"]]
+  ],
+  "probes":[
+    ["同一个偶数，小端全固定，两份上端周期报告单独都能避开，合起来却强迫出现素数对",["3422df","83dffa"],"fact:X30-orbit.join"],
+    ["Fix the lower-half labels and read two residue projections of the same upper vector. Is there still a joint zero assignment?",["3422df","83dffa"],"tool:X30-reflect"],
+    ["同余类里循环挪动一格，保留共同粗筛就够让两层筛子都合法的吗",["bdd940"],"fact:X32-order.shift"],
+    ["Does a rotation inside the common rough set preserve right eligibility under both sieves?",["bdd940"],"tool:X32-check"],
+    ["起点没有重复，为什么真实整数地址仍然有重复使用的代价",["dbfe2d","402c18"],"fact:M67-packing.sites"],
+    ["All starting indices distinct, disjoint windows and the same maximal average gap?",["dbfe2d","402c18"],"fact:M67-packing.sites"],
+    ["零命中的有符号逆表读出正值，就能检测到固定和吗",["3810ca"],"tool:M67-transfer"],
+    ["Does a positive score of the inverse distinguish a true fixed sum from a deranged control?",["3810ca"],"tool:M67-transfer"],
+    ["一个窗口能解出中心，许多窗口只交总和还可以解码吗",["41dd01"],"M64"],
+    ["Recover the anchor after pooling decodable counts from multiple words",["41dd01"],"M64"],
+    ["每次去掉一个位移计数都有无配对填法，目标还是两个普通向量的中点",["858b54"],"fact:M61-cube.mid"],
+    ["Fractional midpoint and integer gap after four directed lags but never on a proper subset",["858b54"],"fact:M61-cube.mid"]
+  ]
+}

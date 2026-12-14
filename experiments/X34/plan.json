@@ -1,0 +1,17 @@
+{
+  "base":"a3f6dfc9e7b146848a88d73c24474528aa43a3e8",
+  "role":"joint-periods",
+  "operators":["fact:X30-orbit.join","fact:X30-orbit.product","fact:M61-cube.mid","fact:M67-packing.sites","fact:X32-order.shift"],
+  "old":{"measured_frames":52,"complete":52,"tasks":50,"pair_joint":1,"alone":[0,0]},
+  "domain":"One public tile [w*i,w*(i+1)) in (sqrt(n), n/2) intersected with the X30 k=6 core. Use all surviving sites including boundaries of the outer interval. A tile is the entire universe of a test. Freeze lower primality. Reveal upper total and one upper total per public bit. Compare integer zero with its fractional relaxation in that same universe.",
+  "first":[15,16],
+  "test":[17,18,19,20],
+  "offsets":[2,6,14,20,36,42,48,62],
+  "tile":96,
+  "k":6,
+  "bits":[1,2,3],
+  "control":"rotate right labels within each nonempty mod 210 class in the entire core, same sites, recalculate observations and costs. Account for fixed points.",
+  "pilot":["Search distinct binary sites and doubled capacities, demand two. Enumerate 1..4 readings. Recover all inclusion minimal exclusions and their witnesses. Check smaller arities with arbitrary capacities by minors.","Synthesize the split from the powers 15 and 16. Predict transfer before evaluating the four larger grids."],
+  "read":"Charge the right total and one right-bit total per selected bit to both methods. Count full projection scan and preselection at identical left information. Charge the same preselection to the best direct enumeration before comparing computation.",
+  "abort":"A fractional assignment matching any strict subset alone does not count. Require the full fractional assignment, a joint exact obstruction, integer solutions after each deletion and at least one pair in the real tile."
+}
