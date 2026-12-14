@@ -113,9 +113,12 @@ def unpack(text):
 
 
 class Book:
-    def __init__(self,index,actions):
+    def __init__(self,index,actions,*,cascade=True):
         self.info,self.groups,self.rows,self.weights=index.catalog(actions)
         self.links=index.links
+        # A successor is itself a complete decision. Cycles remain indivisible.
+        self.support={k:briefing.closure([k],self.links) for k in self.rows
+                      if cascade and k not in self.groups}
         self.order=sorted(self.rows,key=lambda k:(self.rows[k][1],k))
         self.render={k:line(r) for k,r in self.rows.items()}
         self.prices={k:len(v.encode()) for k,v in self.render.items()}
@@ -145,11 +148,13 @@ class Book:
             raise ValueError('incomplete page')
         return frozenset(seen)
 
-    def residual(self,seen):
-        return {k:g-seen for k,g in self.groups.items() if k not in seen}
+    def residual(self,seen,support=False):
+        base=self.support if support else self.groups
+        return {k:g-seen for k,g in base.items() if k not in seen}
 
     def minimum(self,seen):
-        sizes=(sum(self.prices[t] for t in g) for g in self.residual(seen).values())
+        sizes=(sum(self.prices[t] for t in g) for extra in (False,True)
+               for g in self.residual(seen,extra).values())
         return len(self.prefix(seen).encode())+min(sizes,default=0)
 
     def page(self,budget=4096,after=None):
@@ -159,7 +164,13 @@ class Book:
         floor=self.minimum(seen)
         if type(budget) is not int or budget<floor:
             raise ValueError('next complete group requires at least '+str(floor)+' bytes')
-        result=briefing.choose(groups,self.prices,self.weights,budget-len(head.encode()))
+        limit=budget-len(head.encode())
+        result=briefing.choose(groups,self.prices,self.weights,limit)
+        if groups and not result:
+            # Only fall back once *every* remaining anchor exceeds this page.
+            # The prefix must therefore still contain all updates of each row.
+            extra=self.residual(seen,True)
+            result=briefing.choose(extra,self.prices,dict.fromkeys(extra,1),limit)
         text=head+''.join(self.render[k] for k in self.order if k in result)
         if (len(text.encode())>budget or (groups and not result) or result&seen
                 or self.validate(text)!=(seen|result)):

@@ -79,12 +79,12 @@ def census(idx):
     return dict(counts=counts,actions=len(active),examples=examples,full=full)
 
 
-def earlier(index,acts,goal,limit,walk):
+def earlier(index,acts,goal,limit,walk,*,cascade=False):
     plain=index.prepare(acts,limit)
     assert charge(plain)<=limit
     before={r[0] for r in plain['body']}
     assert briefing.closure(before,index.links)==before
-    b=pages.Book(index,acts)
+    b=pages.Book(index,acts,cascade=cascade)
     if goal is None:
         goal=set(b.groups)
     seen=set()

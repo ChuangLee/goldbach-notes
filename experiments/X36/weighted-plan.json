@@ -1,0 +1,52 @@
+{
+  "base": "ab079d9",
+  "contract": "88dbcd4381904560b5b68ca9cdf310759a9e5f2f4b7f5464efa3c796a9b79cea",
+  "target": "Run the X35 physical test at three probabilities of one (composite) per paid site. Retain all raw multiplicities. Recompile all six strategies in the same probability world with identical public data and same deterministic tie rules. Record exact mass-scaled cost, the interruption and minimal menus, whether free and fixed tie, and the actual ordered exposures at each run. Charge grid, policy and validation separately.",
+  "grid": {
+    "bases": [
+      22
+    ],
+    "offsets": [
+      3502,
+      3514,
+      3528,
+      3540,
+      3554,
+      3566,
+      3582,
+      3596,
+      3606,
+      3618,
+      3632,
+      3644,
+      3658,
+      3672,
+      3686,
+      3698
+    ],
+    "tile": 96,
+    "k": 6,
+    "d": 4,
+    "lowerTile": 10923,
+    "rotation": "upper one step back in each mod 210 class of the entire common rough core, then choose the same band of tiles for both arms"
+  },
+  "priors": [
+    [
+      1,
+      4
+    ],
+    [
+      1,
+      2
+    ],
+    [
+      3,
+      4
+    ]
+  ],
+  "inputs": "The 37 strict representatives weighted by their public orbit, then every strict centered upper report (two marks, four margins one) in this new grid. C++ batch limit 20 addresses and 16000000 states per layout. Report overflows explicitly. Count a site once within a task. No cache across requests or planning from hidden labels. No winner selection by looking at audit labels. Give the raw count and distinct locations visited as separate costs.",
+  "rival": "Compare each discipline to free at like prior, and the 3/4 free order to 1/2 free on identical tasks. No assumption of pointwise dominance. Check actual and rotated requests separately. Recreate every answer and charge by independent sieving. For every distinct layout check all leaves, eligibility, interruption bounds and total price. Also compare independent small instances to the generic solver.",
+  "rule": "Let z_i = cost_i / P_i(0), o_i = cost_i / P_i(1), independent sites, arbitrary positive integer costs. For selectors s,t, if every payload i dominates both selectors coordinatewise (z_i,o_i at least their maxima), the optimal mean is c_s+c_t+p_s*(1-p_t)*meanA+(1-p_s)*p_t*meanB even with overlapping payloads. Failure of either inequality admits a one-site counterexample A=B=i. In particular common bias with unit cost always suffices.",
+  "interrupt": "An inherited menu job costs the max of its two child values, clipped by the best plus one. An A-side literal x gives the opposite child its x-first exception exactly when z_x=z_s and o_x=o_t. Interchange s,t for a B-side literal. All exceptions vanish one level up. Test literal copies on both sides, both tight and slack, the cost boundary for all triples with p in {1/4,1/2,3/4} and c in {1,2,3}, and unequal independent payloads with shared addresses. Compare all fields against full expansion on small random cases and the X35 tree slices at common 1/4 and 3/4.",
+  "decision": "Keep the first failed claim with its witness. Only use an exact law on its own domain. Preserve the current blind retrieval method."
+}
