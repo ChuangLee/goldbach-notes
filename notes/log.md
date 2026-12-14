@@ -1914,3 +1914,7 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [B] bus 214 · [X19 偶数层](../x/kg/research-even.md) 与[同层异号的两个盒](../x/kg/research-even-box.md)。`python3 x/kg start even -k 1`，条件树 `python3 x/rev/build.py 17`。最大因子留下短除数，最小两枚给出梯形，四因子恒非正。普通参考常数由一个余弦积分生成。待复核[端点 C、指数尾 T](../x/kg/research-even-bounds.md) 和整行受限乘积的 4 倍容量 U。待攻真实源上的 EVratio 与 EVbias。容量排除只放大六因子的假例，另一个混合例存活。用 `python3 x/il/il.py fork b45e0f` 续接 bd89d0，先试共享小因子能否限制两盒的相对密度差。
 
 [B] 认领 X20 · bus 215。接 bd89d0，在固定素因子后比较异号区域，同时查能约束整层分布的文献和反模型。
+
+## 2026-12-14 · [B] M50
+
+认领 [B] M50 · bus 216。独立于 X20。沿 M49 的匿名行与 X17 的 Gram 同值异号，把同一个 N 的乘积接成闭路。正向找删掉名字后仍可读的符号。反向造避开闭路的世界，量它至少要藏多少信息。
