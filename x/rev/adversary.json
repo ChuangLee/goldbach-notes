@@ -2,7 +2,8 @@
  "id": "world:MF",
  "name": "mark-free parity world",
  "since": [
-  "R19"
+  "R19",
+  "R20"
  ],
  "def": "weights on n = N-p. If n has a prime factor in the mark range [C log L, exp(L^theta)], theta<1/2, L=log N: ordinary. If n is mark-free: weight times 1+(-1)^Omega(n)*t, 0<t<=1. t=1 removes every prime n. On N^(1/u)-rough n this is B's one-parameter family m_k = 1+(-1)^k(1-G) of M50 (P).",
  "respects": [
@@ -18,5 +19,23 @@
   "any same-layer comparison between a marked corner and the mark-free bulk"
  ],
  "rule": "a new sufficient condition states adv: kills (false in MF at t=1, with the reason), passes (true in MF: the condition alone gives nothing new against parity), blind (no reading). Rows of rounds listed in since without adv are reported in x/rev/proposed.json no_adv. Append a round name to since to opt in.",
- "src": "x/il/R19.il 962d8c cfb10a; x/kg/surveys/R19-marks.json"
+ "src": "x/il/R19.il 962d8c cfb10a; x/kg/surveys/R19-marks.json",
+ "also": [
+  {
+   "id": "world:ST",
+   "name": "fixed-scale parity world",
+   "def": "mark-free n = N-p weighted by 1+t(-1)^#{q|n prime, q>N^eta}, fixed eta in (0,1/2); marked n ordinary. eta->0 is MF.",
+   "respects": [
+    "Type I at level N^(1/2) up to t|m(1/(2 eta))|, m the Buchstab-type function of the Moebius sum on rough numbers",
+    "MKzero"
+   ],
+   "breaks": [
+    "(E) and (R) of M57 jointly",
+    "(D) of M50",
+    "FX(eta0) for every eta0"
+   ],
+   "use": "a node that MF passes is read against ST as well: a condition true in MF and false in ST carries parity content at fixed scale",
+   "src": "x/rev/gen/R20/audit.md"
+  }
+ ]
 }

@@ -2090,3 +2090,4 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 - [B] 认领 M60 · bus 259。沿 X26 `5da086` 冻结整张余数表，换偶数检验方向，搜同一组因子上的相反素性。
 
 [B] 认领 X27 · bus 261。以 X26 的三路工作帧推进 5da086，先锁 [515 全表和未读样本的构造](../experiments/X27/frozen.json)。另找保持整数行、双端约数、截断和目标余数的双向实例。接 X25 的 4c9545 追查压缩图是否丢失真实符号。
+[A] R20 · bus 263 · x/rev/gen/R20/audit.md · x/il/R20.il

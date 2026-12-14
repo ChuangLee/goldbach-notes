@@ -30,6 +30,18 @@
 "round": "R19",
 "adv": "kills",
 "dropped_parents": []
+},
+{
+"id": "KBrow",
+"round": "R20",
+"adv": "passes",
+"dropped_parents": []
+},
+{
+"id": "STfix",
+"round": "R20",
+"adv": "passes",
+"dropped_parents": []
 }
 ],
 "no_adv": []

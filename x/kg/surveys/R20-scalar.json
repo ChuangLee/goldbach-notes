@@ -1,0 +1,65 @@
+{
+ "id": "R20-scalar",
+ "date": "2026-12-14",
+ "question": "M57 的行权 W_h 是否需要 Type II 输入？(E) 型的同层倍率条件在固定水平下有无前例与反例？",
+ "targets": [
+  "rev:MRrow",
+  "rev:MRsum",
+  "rev:MN50"
+ ],
+ "aliases": [
+  "Kubilius model shifted primes",
+  "smooth part statistic",
+  "asymptotic sieve fixed level",
+  "固定尺度奇偶",
+  "角点倍率"
+ ],
+ "queries": [
+  "x/kg prior Bombieri",
+  "x/kg prior Kubilius"
+ ],
+ "scope": "只用图谱内已有记录 Ford-05、FI-98、KT-BV、Hughes-T12；Hughes Remark 42、44 由 [A] 读原文 2706-2746 行。未联网补查。",
+ "next": "Liu–Park–Song 定理 3.2 的剩余类一致性；ST 的 Type I 精确补偿。",
+ "facts": [
+  {
+   "id": "row-known",
+   "relation": "implied",
+   "map": "W_h 只读 N^(1/h) 以下部分，BV 最大剩余类形式加基本引理给行和 ⇒ rev:MRrow 化为角点倍率上的标量条件。",
+   "statement": "有界的小素因子统计在 N−p 上取普通值，误差为筛参数的指数。",
+   "scope": "小部分 ≤ N^0.174，筛限 N^(1/h)，固定 N 的剩余类 N mod d。",
+   "locator": "KT-BV Theorem 8",
+   "sources": [
+    "paper:KT-BV"
+   ],
+   "targets": [
+    "rev:MRrow"
+   ]
+  },
+  {
+   "id": "fixed-level",
+   "relation": "boundary",
+   "statement": "固定水平 <1 时 Bombieri 渐近筛的结论有反例，同层倍率不被 Type I 决定。",
+   "scope": "抽象序列；未对 N−p 构造。",
+   "locator": "Ford-05 Theorem 1",
+   "sources": [
+    "paper:Ford-05"
+   ],
+   "targets": [
+    "rev:MRsum"
+   ]
+  },
+  {
+   "id": "corner-only",
+   "relation": "boundary",
+   "statement": "Hughes 定理的绝对值估计集是少于 K0 个标记带的 n，密度 L^(-2γ0)；粗糙行全在其中，签名不被看到。",
+   "scope": "固定平移。",
+   "locator": "Hughes Remark 42（文本 2706-2716 行）",
+   "sources": [
+    "paper:Hughes-T12"
+   ],
+   "targets": [
+    "rev:MN50"
+   ]
+  }
+ ]
+}

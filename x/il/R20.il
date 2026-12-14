@@ -1,0 +1,8 @@
+> R20 rev:MRrow row side is unconditional : W_h reads only the part of n below N^(1/h) , size <= N^.174 , BV + fundamental lemma , error U^-400 | why:(R) <=> a linear condition on corner multipliers m_k , equal to |E(2h)-E(h)| << U^-c | src:x/rev/gen/R20/audit.md | dep:experiments/M57/transfer.md
+x R20 transfer of W_h from marked quotients to the unmarked row (7db69c) : nothing to transfer , the row sum is known and the unknowns are scalars | by:A x/rev/gen/R20/audit.md#1
+> R20 rev:MRsum and rev:MRrow carry parity content at every fixed scale : world ST_eta passes Type I and MKzero and falsifies them | why:corner multipliers of ST_eta are not of parity form above k = 1/(2 eta) | src:x/rev/gen/R20/audit.md | dep:x/rev/adversary.json
+> R20 FX(eta0) => ( (E) <=> m_k = 1 for all k < 1/eta0 ) : (E) and fixed-exponent Type II point in opposite directions | why:FX freezes C_k(u)-A_k(u) for u > 1/eta0 while A_k(u) grows like u log^(k-1) u | src:x/rev/gen/R20/audit.md | dep:experiments/M57/transfer.md
+> R20 X25 research-rectangle-cut.md section 1 holds : exceptions << S(N) N / L^3 | why:each of the three steps checked , ranges r < N^(11/288) and p <= N^eta < r consistent | src:x/rev/gen/R20/audit.md | dep:x/kg/research-rectangle-cut.md
++8 R20 [B] confirm Liu-Park-Song Thm 3.2 has max over residues : SCdist uses the class N mod d
++9 R20 push zero bias upward from >= K0 marked bands to fewer marks : first target rows with exactly K0-1 marked bands , same layer , signed
+?1 R20 rev:MRsum : gets a proof that leaves m_2 undetermined | smell:every tool that controls small fixed exponents proves ordinariness there , not persistence of a bias | settle:a B round deriving (E) from inputs that hold in some world with m_2 != 1 other than MF , or B retiring MRsum
