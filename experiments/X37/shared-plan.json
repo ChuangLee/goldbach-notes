@@ -1,0 +1,36 @@
+{
+  "first": "private.json",
+  "retry": "only the three private-cut cases, unchanged observations",
+  "source": "experiments/M39/loom.py:56-119, on a new domain with the lower half fixed and upper positions screened and classified by residue",
+  "repair": "cancel equal words within class first. Match remaining losses to unused non-target words with small Hamming distance in the same class. Correct the net channel vector using same-class nontarget exchanges that affect exactly one channel each. Mark failures as unresolved.",
+  "fresh": {
+    "base": 19,
+    "offsets": [
+      310,
+      312,
+      314,
+      316,
+      318,
+      320,
+      322,
+      324
+    ],
+    "d": "same 21 shifts as baseline",
+    "q": 30,
+    "k": 6,
+    "arms": [
+      "total",
+      "colored"
+    ],
+    "worlds": [
+      "prime",
+      "rotation"
+    ]
+  },
+  "probe": {
+    "n": 261976,
+    "d": 2,
+    "arm": "colored",
+    "question": "Does adding this shift distinguish the particular assignments? Does the family admit a new zero after adding it? Count newly required coordinates."
+  }
+}
