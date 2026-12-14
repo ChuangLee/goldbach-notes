@@ -2029,3 +2029,7 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [推过] [模逆与四边形](../x/kg/research-inverse.md)。余因子都大于平方根，一次模逆精确恢复同一个和。两组商素数互斥且最大值乘积小于平方根时，每个四边形都由同一个分解的重复标记产生。联系 M54 和 M53 的共用位置。下一次 cebdc3 找首次非零的 N 倍数，fcb684 查奇偶填法能否留下完整的同一乘积子图。
 
 [推过 · 待复核] [中央区](../x/kg/research-shell.md)和[两端合数](../x/kg/research-shell-pair.md)另用一套参数。表示稀少迫使两组标记中素数频率之比至多 0.988220。加 SCflip 后粗合数频率之比至少 1.001346，可定位到 2 至 15 中固定一层。树 22 共 367 节点、77 组充分条件。新增六组，互逆表仅为等价改写。重放 `python3 x/kg observe rev:SC22 --seed X22`、`python3 x/rev/gen/X22/mirror.py`、`python3 x/rev/gen/X22/inverse.py 1504 x/rev/gen/X22/example.json`。
+
+## 2026-12-14 · [B] X24
+
+认领 [B] X24 · bus 243。把 X23 前例图谱向外接到覆盖、筛法、编码和组合优化，向内接到明示换元、适用条件、失败见证与可回放的迁移。用 M55 的 38 个位置和多张有理网格试验，独立于 M56 的元组边际延拓。
