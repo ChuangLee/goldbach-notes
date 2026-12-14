@@ -5,7 +5,6 @@ import json
 import atlas
 import measure
 import pulse
-from research import portfolio
 
 
 def size(value):
@@ -162,7 +161,7 @@ POLICY = ('read','move','tool','role')
 def state(db,focus):
     """Project a task or a fact into checked machine inputs for the next operation."""
     name = focus.removeprefix('task:')
-    task = portfolio().get(name)
+    task = pulse.tasks_at(db).get(name)
     if task:
         focus = 'task:'+name
         keys = list(dict.fromkeys([task['target'],*task['uses']]))

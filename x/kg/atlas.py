@@ -77,8 +77,16 @@ def il_parser():
     return parser
 
 
-def il_graph():
+def il_graph(db=None):
     parser = il_parser()
+    if db is not None:
+        # Insertion order is the parser's file/line order, including repeated
+        # claims. A file appended after connect() belongs to the next snapshot.
+        rows = []
+        for raw,path in db.execute("select body,path from node where kind='il' order by rowid"):
+            name,number = path.rsplit('#L',1)
+            rows.append(dict(parser.parse(raw),file=Path(name).name,n=int(number)))
+        return parser.graph(rows)
     return parser.graph(list(parser.lines(parser.files([]))))
 
 

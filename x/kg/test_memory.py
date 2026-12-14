@@ -58,6 +58,22 @@ class WorkingState(unittest.TestCase):
         self.assertEqual(v['header']['observations'],['fact:M62-cross.rotate'])
         self.assertTrue(v['header']['moves'])
 
+    def test_concurrent_append(self):
+        # An open graph has its own IL and task universe. Simulate a second
+        # writer changing the source files after that connection was opened.
+        db = self.db
+        self.assertEqual(atlas.il_graph(db),atlas.il_graph())
+        self.assertEqual(pulse.tasks_at(db),pulse.portfolio())
+        before = pulse.frame(db,'sector-shift','forward')
+        snapshot = memory.state(db,'sector-shift')
+        parser = atlas.il_parser()
+        with patch.object(atlas,'il_parser',return_value=parser), \
+             patch.object(parser,'lines',side_effect=AssertionError('reopened IL')), \
+             patch('research.records',side_effect=AssertionError('reopened tasks')):
+            after = pulse.frame(db,'sector-shift','forward')
+            self.assertEqual(before['cards'],after['cards'])
+            self.assertEqual(snapshot,memory.state(db,'sector-shift'))
+
     def test_projected_readings(self):
         s = memory.state(self.db,'screen-control')
         keys = s['header']['observations']

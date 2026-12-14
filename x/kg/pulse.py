@@ -53,9 +53,16 @@ def active(bus):
     return sorted(([h,r,i] for (h,r),i in pending.items()), key=lambda x:-x[2])
 
 
-def agenda():
+def tasks_at(db):
+    def records(kind):
+        return [json.loads(raw) for raw, in db.execute(
+            'select body from node where kind=? order by rowid',(kind,))]
+    return portfolio(events=records('event'),projects=records('project'))
+
+
+def agenda(graph=None):
     parser = atlas.il_parser()
-    rows = list(parser.lines(parser.files([])))
+    rows = list(parser.lines(parser.files([]))) if graph is None else list(graph['nodes'].values())
     bets, _, due = parser.due(rows)
     cuts = Counter(c[0] for c in atlas.records('x/rev/cuts.jsonl'))
     last = max(cuts)
@@ -135,7 +142,7 @@ def support(keys):
     return dict(goal=goal, routes=len(routes), first=sorted(ranked[0]) if ranked else None)
 
 
-def lanes(db, seeds, question, readings):
+def lanes(db, seeds, question, readings, g=None):
     # Independent candidates. A correction replaces its predecessor even when
     # only the predecessor is mentioned in the task.
     ordered = dict.fromkeys(seeds)
@@ -171,7 +178,8 @@ def lanes(db, seeds, question, readings):
     for k in facts:
         if json.loads(_node(db,k)[2])['relation'] in ('boundary','rejected'):
             negative[k] = None
-    g = atlas.il_graph()
+    if g is None:
+        g = atlas.il_graph(db)
     mem = Memory(g,atlas.records('x/bus.jsonl'))
     related = [a for a,rel,b in g['edges'] if b in ordered and a not in mem.closed]
     related = list(dict.fromkeys([k for k in ordered if k in mem.rows and k not in mem.closed]+related))
@@ -227,7 +235,7 @@ class FrameTooSmall(ValueError):
 def layout(db, focus=None, role='lead', limit=4096):
     if role not in ('lead',*ROLES) or type(limit)!=int or not 1<=limit<=1000000:
         raise ValueError('invalid role or byte limit')
-    tasks = portfolio()
+    tasks = tasks_at(db)
     if not focus:
         choices = plan(1)['next']
         focus = choices[0]['id'] if choices else 'rev:R0'
@@ -242,10 +250,11 @@ def layout(db, focus=None, role='lead', limit=4096):
         question = _node(db,focus)[1]
     readings = relay.status(db)
     world = atlas.obj('x/rev/adversary.json')['id']
-    streams, stale = lanes(db,keys,question,readings)
+    graph = atlas.il_graph(db)
+    streams, stale = lanes(db,keys,question,readings,graph)
     if focus in stale:
         raise ValueError('该判断已有勘误，请沿 supersedes 读取 '+focus)
-    info = agenda()
+    info = agenda(graph)
     header = dict(v=VERSION, role=role, limit=limit, focus=focus, target=keys[0],
                   brief=question, agenda=info, world=world, goal=ROLES.get(role,'合并三路并选下一次变异'))
     if task:
