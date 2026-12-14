@@ -1,7 +1,6 @@
 """Visit only purchased lower bits. Reveal and check all labels afterwards."""
 from collections import Counter,defaultdict
 from itertools import groupby
-from operator import itemgetter
 
 from policies import read,emit,policy
 import schedule

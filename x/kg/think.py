@@ -98,6 +98,10 @@ def board(db,graph):
                        'think match term:inverse','think run term:root','think run term:refine',
                        'think run term:branch-summary','think run term:now','think run term:tree-state',
                        'think run term:paid','think run term:branch-question','think run term:branch-cost',
+                       'think prepare --compact term:physical term:head-exception term:hierarchy',
+                       'think prepare --after PAGE','think prepare --after LAST --adjacent',
+                       'think cues term:physical term:head-exception','think run term:reader-keys',
+                       'think run term:low-priority','think run term:borrow','think run term:query',
                        'state action-equivalence','think audit'])
 
 

@@ -42,6 +42,7 @@ def verify(entries,nodes):
     orbit=catalog()[0]
     assert {r['u'] for r in entries[:37]}==set(orbit)
     for number,row in enumerate(entries):
+        priority=[1<<'12356'.index(q) for q in row.get('priority','16325')]
         counts=row['counts']
         start=mask(counts)
         double=mask(counts,2)
@@ -87,7 +88,7 @@ def verify(entries,nodes):
                         if live&old:
                             assert m==old
                         if mode==3:
-                            assert m==next(b for b in (1,16,4,2) if live&b)
+                            assert m==next(b for b in priority if live&b)
                         old=m
                     steps+=1
                     stack.append((no,positive,active if dup&w else active^w,dup&~w,old,len_+1,weight*(d-u)))

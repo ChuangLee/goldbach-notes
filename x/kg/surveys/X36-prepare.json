@@ -1,0 +1,350 @@
+{
+  "id": "X36-prepare",
+  "date": "2026-12-15",
+  "question": "已知即将执行的动作，怎样只读一次相应前例且不遗漏已登记的反驳？",
+  "targets": [
+    "X36",
+    "tool:X36-brief",
+    "tool:X36-cue",
+    "tool:X36-pages"
+  ],
+  "aliases": [
+    "共同操作",
+    "极小生成元",
+    "闭项集",
+    "反例",
+    "知识修订",
+    "研究记忆",
+    "minimal generators",
+    "action-conditioned retrieval",
+    "closure",
+    "counterevidence",
+    "claim tracing"
+  ],
+  "queries": [
+    "site:arxiv.org action conditioned episodic memory retrieval tool use execution feedback agent mistakes task 2026",
+    "site:arxiv.org evidence retrieval scientific claims counter evidence scope citation retrieval graph prior work 2026",
+    "site:arxiv.org \"minimal generators\" \"closure\" itemsets formal concept analysis identification transactions",
+    "\"minimal generators\" closure exact association rules mining Zaki Pasquier Bastide closed itemsets"
+  ],
+  "scope": "时间外推按提交逐窗。遮住任务时容许同一时刻的其他记录。按字节统计每行及其更正。原表的缺引和未登记勘误另计。",
+  "next": "在下一次真实推进前只给程序名，冻结当时的页面。把后来实际改变实验选择的记录映射回来，分开首次发现和事后引用。",
+  "facts": [
+    {
+      "id": "generator",
+      "grade": "推过",
+      "relation": "component",
+      "statement": "给定一组操作，保留相容任务等于击中每个被排除任务所缺的操作。只保留共同结论时可跳过含全部共同结论的竞争任务。",
+      "scope": "正观测，原相容集合非空。兼保可能结论则再排除带集合外答案的任务。",
+      "locator": "cue.compile_table，Zaki §4.3.1 对应保留原支持集",
+      "sources": [
+        "il:4c6ba1",
+        "term:recover-task",
+        "tool:X36-cue",
+        "paper:X36-Generator",
+        "paper:M64-reduct"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-decode.bound",
+          "kind": "translate",
+          "move": "把旧敌手改成多读一行会改变结果的任务。",
+          "guard": "各列只断言已知出现，不拿缺记作否定。"
+        }
+      ]
+    },
+    {
+      "id": "prior",
+      "grade": "灵感",
+      "relation": "component",
+      "statement": "读到命题先找其规范形式、可定位证据、反例和后续。可按动作记录定位这些关系。",
+      "scope": "摘要比较。项目中的边来自明确引用和结算。",
+      "locator": "ClaimFlow 等摘要，briefing.Index.links",
+      "sources": [
+        "il:026cf9",
+        "tool:X36-brief",
+        "paper:X36-Verify",
+        "paper:X36-Normalize",
+        "paper:X36-Flow",
+        "paper:X36-Structured",
+        "paper:X36-Citation"
+      ],
+      "steps": []
+    },
+    {
+      "id": "keys",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "6035 个出现过的非空组合共 31961 项，保留相容任务只需 6036 项。另有 11127 对没有共同任务。",
+      "scope": "旧快照中 152 个已分配操作。每个组合按其最短子集计价。",
+      "locator": "cues.json counts",
+      "sources": [
+        "il:4c6ba1",
+        "term:library",
+        "term:recover-task"
+      ],
+      "steps": [
+        {
+          "from": "fact:X36-prepare.generator",
+          "kind": "test",
+          "move": "遍历已观测子集和全体二元组。",
+          "guard": "不支持的组合单列。"
+        }
+      ],
+      "measure": {
+        "metric": "inputs",
+        "target": {
+          "goal": "matching tasks"
+        },
+        "domain": {
+          "slice": "d19c958 assigned subsets"
+        },
+        "file": "experiments/X36/cues.json",
+        "sha256": "f654ab0ae87db5f2c4f101ada3c09be8945dbb90afb37a3c2f81ce104c0f6c63",
+        "at": [
+          "counts",
+          "identify"
+        ],
+        "value": 6036
+      }
+    },
+    {
+      "id": "empty",
+      "grade": "数值",
+      "relation": "rejected",
+      "statement": "删光操作后取回全库会污染未分配的操作。201 项受影响的候选记录次数从 35386 降至 734。",
+      "scope": "同一快照，仍取直接证据。",
+      "locator": "empty.py，change.json exposures",
+      "sources": [
+        "il:e6f70b",
+        "il:055ad5",
+        "tool:X36-brief"
+      ],
+      "steps": [
+        {
+          "from": "fact:X36-prepare.keys",
+          "kind": "break",
+          "move": "把未分配的单操作也加入检查。",
+          "guard": "空支持只能解释冲突，不能给出相关证据。"
+        }
+      ]
+    },
+    {
+      "id": "first",
+      "grade": "数值",
+      "relation": "boundary",
+      "statement": "102 个首次跨轮目标，文本前五中 32 个，先猜操作再选降到 26。13 个有旧操作名的目标原中 5 个，明给中 7 个。",
+      "scope": "36 次相邻版本变化。只预报未来引用中历史已有的条目，明给操作单列。",
+      "locator": "temporal-active.json counts / report.supplied",
+      "sources": [
+        "il:56e138",
+        "il:9bbb50",
+        "term:reader-keys"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-address.fact",
+          "kind": "test",
+          "move": "按旧版本真实可达性重算目标，保持原有文本读法作对照。",
+          "guard": "猜到和明给分列。"
+        }
+      ],
+      "measure": {
+        "metric": "top5",
+        "target": {
+          "goal": "blind action"
+        },
+        "domain": {
+          "slice": "96 queries, 102 first targets"
+        },
+        "file": "experiments/X36/temporal-active.json",
+        "sha256": "84233b436cd632bc1d0fdfc468434d53b55752d41ec4475e0e74c530788e92c3",
+        "at": [
+          "counts",
+          "blind"
+        ],
+        "value": 26
+      }
+    },
+    {
+      "id": "chain",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "每次 4096 字节，完整判断由 34 增至 42，缺更正的行由 338 次降到零。",
+      "scope": "同一文本排序，原子为已有判断和已登记的定向勘误闭包。",
+      "locator": "temporal-active.json report.all.text.budget",
+      "sources": [
+        "il:529c8c",
+        "tool:X36-pages",
+        "tool:X36-brief"
+      ],
+      "steps": [
+        {
+          "from": "fact:X36-prepare.first",
+          "kind": "repair",
+          "move": "在既有排序上按并集收取字节。",
+          "guard": "统计完整判断和缺更正的行。"
+        }
+      ],
+      "measure": {
+        "metric": "complete",
+        "target": {
+          "goal": "first targets"
+        },
+        "domain": {
+          "slice": "flat text then closure, 4096 bytes"
+        },
+        "file": "experiments/X36/temporal-active.json",
+        "sha256": "84233b436cd632bc1d0fdfc468434d53b55752d41ec4475e0e74c530788e92c3",
+        "at": [
+          "report",
+          "all",
+          "text",
+          "budget",
+          "4096-closed",
+          "complete"
+        ],
+        "value": 42
+      }
+    },
+    {
+      "id": "pilot",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "给定三个动作，X35 开工用过的四条判断及更正，原长帧收全零条，JSON 页三条，共享字段页四条。",
+      "scope": "已知漏项。原帧 9914 字节，JSON 3905，紧凑页 4078。单独给任务的三角色帧也能取到读数。",
+      "locator": "roles.json，pilot.json，packing-active.json pilot",
+      "sources": [
+        "il:b90a1a",
+        "il:1115fc",
+        "term:paid",
+        "term:branch-cost",
+        "term:branch-question",
+        "tool:X36-pages"
+      ],
+      "steps": [
+        {
+          "from": "fact:X35-interrupt.entry",
+          "kind": "repair",
+          "move": "以已选操作代替任务名定位相容前例。",
+          "guard": "只在开工前的图上查。"
+        }
+      ]
+    },
+    {
+      "id": "held",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "依次去掉 25 个任务，119 次目标引用，首页完整命中 63 到 77，全读 109，加一步明确邻接 119。",
+      "scope": "设计用的横截面，首页 4096 字节。正文全读 59 页，另取 49 页。",
+      "locator": "packing-active.json budgets.4096.stats.heldout，adjacent.json stats",
+      "sources": [
+        "il:055ad5",
+        "il:a859ba",
+        "il:0d162c",
+        "tool:X36-pages"
+      ],
+      "steps": [
+        {
+          "from": "fact:X36-prepare.pilot",
+          "kind": "test",
+          "move": "按任务留一，再沿已读判断多查一步。",
+          "guard": "只有集合中的完整判断才得分。"
+        }
+      ],
+      "measure": {
+        "metric": "complete",
+        "target": {
+          "goal": "task references"
+        },
+        "domain": {
+          "slice": "d19c958 hide one task, 4096 bytes"
+        },
+        "file": "experiments/X36/packing-active.json",
+        "sha256": "4cadc10af353e115857b6cff00f57bfa73536cdf229865a621ebec0c1b9066b0",
+        "at": [
+          "budgets",
+          "4096",
+          "stats",
+          "heldout",
+          "after"
+        ],
+        "value": 77
+      }
+    },
+    {
+      "id": "scan",
+      "grade": "灵感",
+      "relation": "lead",
+      "statement": "闭集、生成元与个性化检索另存线索，几个同名的数学对象与无关任务已区分。",
+      "scope": "仅检索片段。",
+      "locator": "逐卡 locator / gap",
+      "sources": [
+        "tool:X36-cue",
+        "paper:X36-Off4",
+        "paper:X36-Park",
+        "paper:X36-Off8",
+        "paper:X36-Off9",
+        "paper:X36-Other0",
+        "paper:X36-Other2",
+        "paper:X36-Other3",
+        "paper:X36-Other4",
+        "paper:X36-Other5",
+        "paper:X36-Chap12",
+        "paper:X36-Approx",
+        "paper:X36-LePage",
+        "paper:X36-CoMine",
+        "paper:X36-Chap9",
+        "paper:X36-IGB",
+        "paper:X36-Titanic",
+        "paper:X36-Closed",
+        "paper:X36-Index",
+        "paper:X36-Survey",
+        "paper:X36-Compact",
+        "paper:X36-FCA",
+        "paper:X36-Multi",
+        "paper:X36-Mirage",
+        "paper:X36-Bases"
+      ],
+      "steps": []
+    }
+  ],
+  "reading_log": {
+    "read": [
+      "paper:X36-Approx",
+      "paper:X36-Bases",
+      "paper:X36-Chap12",
+      "paper:X36-Chap9",
+      "paper:X36-Citation",
+      "paper:X36-Closed",
+      "paper:X36-CoMine",
+      "paper:X36-Compact",
+      "paper:X36-FCA",
+      "paper:X36-Flow",
+      "paper:X36-Generator",
+      "paper:X36-IGB",
+      "paper:X36-Index",
+      "paper:X36-LePage",
+      "paper:X36-Mirage",
+      "paper:X36-Multi",
+      "paper:X36-Normalize",
+      "paper:X36-Off4",
+      "paper:X36-Off8",
+      "paper:X36-Off9",
+      "paper:X36-Other0",
+      "paper:X36-Other2",
+      "paper:X36-Other3",
+      "paper:X36-Other4",
+      "paper:X36-Other5",
+      "paper:X36-Park",
+      "paper:X36-Structured",
+      "paper:X36-Survey",
+      "paper:X36-Titanic",
+      "paper:X36-Verify"
+    ],
+    "reused": [
+      "paper:M64-reduct"
+    ],
+    "pending": []
+  }
+}

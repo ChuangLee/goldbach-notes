@@ -34,8 +34,9 @@ struct Price {
 };
 
 template<typename T> T best(const T *p,int n) { return *std::min_element(p,p+n); }
+std::array<int,5> order{0,4,2,1,3};
 int first(B live) {
-    for(int j:{0,4,2,1}) if(live>>j&1) return j;
+    for(int j:order) if(live>>j&1) return j;
     return -1;
 }
 U includes(int j) {
@@ -237,7 +238,12 @@ int main(int argc,char **argv) {
     std::ios::sync_with_stdio(false);
     try {
         bool orders=argc==2 && std::string(argv[1])=="--orders";
-        if(argc>1 && !orders) throw std::runtime_error("optional --orders");
+        if(argc==3 && std::string(argv[1])=="--priority") {
+            std::string text=argv[2], sorted=text;
+            std::sort(sorted.begin(),sorted.end());
+            if(sorted!="12356") throw std::runtime_error("expected permutation of 12356");
+            for(U i=0;i<5;i++) order[i]=std::string("12356").find(text[i]);
+        } else if(argc>1 && !orders) throw std::runtime_error("optional --orders or --priority PERM");
         std::vector<B> truth(ALL);
         for(U i=0;i<ALL;i++) {
             U t;

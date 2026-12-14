@@ -26,5 +26,7 @@ def contract():
 
 
 if __name__=='__main__':
+    table=snap(read('plan')['base']).index().task_rows
+    emit('library',{k:[sorted(a),sorted(b)] for k,(a,b) in table.items()})
     emit('transfer-entry',recover())
     print(contract())

@@ -174,3 +174,10 @@
 {"id":"X35-advance","verdict":"combo","from":"多重地址、短路测试、前缀查询","does":"按公开布局和已付费转录交出下一地址或三个尺度的答案。","src":"x/kg/schedule.py"}
 {"id":"X35-obstruction","verdict":"combo","from":"单调真值、子立方限制、坐标置换","does":"用任一受阻子问题生成必要候选，再把其他首位和所有平局补齐。","src":"experiments/X35/six.py"}
 {"id":"X35-profile","verdict":"combo","from":"最优树、条件化、单点例外","does":"按受托目标逐项取最大值合成中断次数，均价作仿射变换。共同位可跨分支。","src":"x/kg/schedule.py"}
+{"id":"X36-cue","verdict":"combo","from":"极小生成元、超图对偶","does":"对输入集合分别保留相容行、共同答案、共同与可能答案，拒绝无依据的合并。","src":"x/kg/cue.py"}
+{"id":"X36-brief","verdict":"combo","from":"按操作定位、结算与勘误","does":"从选定的操作找直接依据、共同判断和竞争路线。判断带全部已登记的更正。","src":"x/kg/briefing.py"}
+{"id":"X36-pages","verdict":"combo","from":"可逆字段、集合并的字节价格","does":"按字节交付带完整更正的连续页。可从已读全集再向前后多查一步。","src":"x/kg/pages.py"}
+{"id":"X36-options","verdict":"combo","from":"多值决策表、极小冲突","does":"每组只需一个可行操作。反复用冲突产生必要的观测，给出全部极小选择和删除证人。","src":"x/kg/options.py"}
+{"id":"X36-weighted","verdict":"combo","from":"指派测试、AND 与 OR 单价","does":"以读到零和一的单位代价约束选择位，按方向处理共享首位。","src":"x/kg/schedule.py"}
+{"id":"X36-orbit","verdict":"combo","from":"条件化、带动作的对称约化","does":"按四坐标置换与翻转合并中间状态，在真实地址次序下重建所有最优顺序和六种程序。","src":"experiments/X36/residual.cpp"}
+{"id":"X36-screen","verdict":"combo","from":"剩余类排除、可行动作交","does":"用小素数排除不可能出现的重复模式，按规范化重数选最优问题次序。","src":"experiments/X36/dispatch.py"}

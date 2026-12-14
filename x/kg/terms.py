@@ -406,6 +406,8 @@ def revision(db,key):
             modules.add('schedule')
         if t[1]=='cues':
             modules.add('cue')
+        if t[1] in ('options','lookup'):
+            modules.add('options')
         for a in t[2]:
             include(a)
     include(key)

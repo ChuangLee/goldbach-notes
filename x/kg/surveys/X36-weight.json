@@ -1,0 +1,376 @@
+{
+  "id": "X36-weight",
+  "date": "2026-12-15",
+  "question": "哪些位价允许先做分支选择，再在各分支的摘要上合成最优均价和最坏中断？",
+  "targets": [
+    "X36",
+    "tool:X36-weighted",
+    "tool:X36-orbit",
+    "tool:X35-schedule",
+    "tool:X35-profile"
+  ],
+  "aliases": [
+    "独立价",
+    "条件化",
+    "同态",
+    "深搜",
+    "选择位",
+    "adaptivity gap",
+    "independent leaves",
+    "DIR",
+    "SBFE",
+    "AND OR",
+    "cost ratio",
+    "k of n",
+    "Salloum",
+    "Ben-Dov",
+    "ROBDD",
+    "MDP symmetry"
+  ],
+  "queries": [
+    "stochastic boolean function evaluation independent Bernoulli adaptivity gap multiple outputs non uniform tests monotone cost queries depth first AND OR trees 2025 2026",
+    "optimal depth-first decision tree evaluation non-identical product distribution AND OR trees bias iid cost optimal algorithms adaptivity depth first lower bound",
+    "\"stochastic boolean\" cost ratio c_i AND OR optimal evaluation verification order series-parallel systems 1-p_i",
+    "evaluating majority composition stochastic decision tree optimal adaptive threshold unit costs AND OR ratio test ordering k out of n systems Salloum Ben Dov optimal strategy",
+    "symmetry reduction Markov decision process automorphism quotient optimal policy lifting state action homomorphism Ravindran dynamic programming"
+  ],
+  "scope": "各原位独立，给定正价与严格居中的有理概率。两支同一组单调问题，可共享载荷。先极小化期望，再极小化路径最坏中断。",
+  "next": "改变独立性，用观测后的条件价寻找只在当前子树有效的复合条件。",
+  "facts": [
+    {
+      "id": "ratio",
+      "grade": "推过",
+      "relation": "component",
+      "statement": "单个且门按每个零的代价排，或门按每个一的代价排。一个方向不够控制同时问多个目标的选择位。",
+      "scope": "独立两值，有正成本，问出答案即停。DIR 另限顺序与深搜。",
+      "locator": "X32-Sym PDF §3，Salloum–Breuer–Ben-Dov 段之前的 AND/OR 排序。Independent §2。",
+      "sources": [
+        "il:5e24b5",
+        "tool:X36-weighted",
+        "paper:X32-Sym",
+        "paper:X36-Independent",
+        "paper:X35-Uniform",
+        "paper:X35-Depth",
+        "paper:X32-DHL",
+        "paper:X32-Gap",
+        "paper:X32-KofN",
+        "paper:X36-MinSum"
+      ],
+      "steps": [
+        {
+          "from": "fact:X35-interrupt.price",
+          "kind": "branch",
+          "move": "把平均一次的价格拆为按零、按一的两个比值。",
+          "guard": "只在乘积测度独立揭示时换算。"
+        }
+      ]
+    },
+    {
+      "id": "bound",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "对任意载荷都能先付两选择位再按混合态概率付分支最优均价，当且仅当每个载荷位的两种比价均不低于任一选择位。",
+      "scope": "新鲜选择位，00 全零、10 左、01 右、11 全一。两支各分量非常数单调，允许重叠。必要性对全体载荷而言。",
+      "locator": "RESULTS.md 双价合成，weighted.py small",
+      "sources": [
+        "il:4096f0",
+        "tool:X36-weighted",
+        "term:borrow"
+      ],
+      "steps": [
+        {
+          "from": "fact:X36-weight.ratio",
+          "kind": "derive",
+          "move": "在两个极端态分别按观察零和一的期望次数抵付跳过选择位的收益。",
+          "guard": "每次读一个此前未知的独立位。"
+        }
+      ],
+      "form": [
+        "price",
+        [
+          "selector",
+          "$s",
+          "$t",
+          "$A",
+          "$B"
+        ],
+        [
+          "floor",
+          "$A",
+          "$B"
+        ]
+      ]
+    },
+    {
+      "id": "tight",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "左分支全题复制 x 时，右侧可借 x 作免费最优首读的条件是 x 的零价与首选择位相等，一价与次选择位相等。右复制则对调。",
+      "scope": "双价界内，先求最优均价再计中断，借读指免换题，位价照付。同位要在另一支有最优首读。",
+      "locator": "RESULTS.md 定向等号，schedule.combine",
+      "sources": [
+        "il:4096f0",
+        "term:borrow",
+        "term:reverse-price"
+      ],
+      "steps": [
+        {
+          "from": "fact:X35-interrupt.literal",
+          "kind": "derive",
+          "move": "在 00 和 11 的免读上分别取等。",
+          "guard": "把承接条件和均价同时传递。"
+        }
+      ]
+    },
+    {
+      "id": "trials",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "729 组三位价中 134 组达界，余下 595 组都能省。18 例复制有两例可借。324 组异价重叠及嵌套都与原地址重算相同。",
+      "scope": "正概率取四分之一、二分之一、四分之三，三位试验每价 1 至 3。",
+      "locator": "weighted.json triples / copies / overlap",
+      "sources": [
+        "il:bc7354",
+        "term:reprice",
+        "tool:X36-weighted"
+      ],
+      "steps": [
+        {
+          "from": "fact:X36-weight.bound",
+          "kind": "test",
+          "move": "左右同时复制同一地址，独立枚举三个首位。",
+          "guard": "另用每个原始地址求精确最优。"
+        }
+      ],
+      "measure": {
+        "metric": "cheaper",
+        "target": {
+          "goal": "triple"
+        },
+        "domain": {
+          "slice": "729 price triples"
+        },
+        "file": "experiments/X36/weighted.json",
+        "sha256": "96d95fcbbc78c829d5c31cd9771bc2b655f6bd35ede1951430737d4ebbdf035d",
+        "at": [
+          "triples",
+          "totals",
+          "lower"
+        ],
+        "value": 595
+      }
+    },
+    {
+      "id": "tree",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "树 36 的 14093 个限制，在两种偏置上各有 170 处交换时须中断，加入且、或后各为零。",
+      "scope": "四分之一和四分之三，沿用同一支撑限制。",
+      "locator": "weighted.json trees",
+      "sources": [
+        "il:bc7354",
+        "term:head-swap",
+        "tool:X36-weighted"
+      ],
+      "steps": [
+        {
+          "from": "fact:X35-interrupt.tree",
+          "kind": "test",
+          "move": "保持原始地址，对两种偏置分别重算。",
+          "guard": "双分支外再用两位同价的选择。"
+        }
+      ]
+    },
+    {
+      "id": "state",
+      "grade": "数值",
+      "relation": "boundary",
+      "statement": "只按同名剩余布尔图合并，在 N=4197900 第 13296 段仍超六百万状态。",
+      "scope": "试验中变量序固定。约简图唯一性只解决同名等价。",
+      "locator": "d77ca27，Bryant 定理 1，policies.py",
+      "sources": [
+        "il:3871e4",
+        "tool:X36-orbit",
+        "paper:X36-BDD",
+        "paper:X34-Diagram"
+      ],
+      "steps": [
+        {
+          "from": "fact:X35-interrupt.orbit",
+          "kind": "break",
+          "move": "允许重复地址，给同名剩余图同一预算。",
+          "guard": "保留超限的第一个输入。"
+        }
+      ]
+    },
+    {
+      "id": "orbit",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "185 个布局各自枚举共 838598589 状态，局部按群合并后 2875417。另核对 81 个旧布局的公平策略及平局。",
+      "scope": "四列置换和翻转，回到原址选平局。各位同价同概率，状态数分母为各自笛卡尔积之和。",
+      "locator": "policies.json sections.extended，RTDP §2 定义 1–3",
+      "sources": [
+        "il:69aca9",
+        "il:d41221",
+        "tool:X36-orbit",
+        "paper:X36-Symmetry",
+        "paper:X36-RTDP"
+      ],
+      "steps": [
+        {
+          "from": "fact:X36-weight.state",
+          "kind": "repair",
+          "move": "每次读完一位再把剩余坐标和动作一起规范化。",
+          "guard": "重复位的剩余次数参与规范化。"
+        }
+      ],
+      "measure": {
+        "metric": "states",
+        "target": {
+          "goal": "partial grids"
+        },
+        "domain": {
+          "slice": "185 layouts shared states"
+        },
+        "file": "experiments/X36/policies.json",
+        "sha256": "0ca1ec7f6d5d2c4e51589900321cdd3f143b3b229db24bfeaaab1c56d1b6bbaf",
+        "at": [
+          "sections",
+          "extended",
+          2
+        ],
+        "value": 2875417
+      }
+    },
+    {
+      "id": "scan",
+      "grade": "灵感",
+      "relation": "lead",
+      "statement": "保留近似求值、单根、自适应与模型商的检索线索和同词误中。",
+      "scope": "摘要与片段分卡，不据此推双价界。",
+      "locator": "原卡与 mirrors",
+      "sources": [
+        "tool:X36-orbit",
+        "tool:X36-weighted",
+        "paper:X34-SBFEWeb",
+        "paper:X35-DNF",
+        "paper:X34-Approx",
+        "paper:X36-Probe",
+        "paper:X36-Incomplete",
+        "paper:X36-Product",
+        "paper:X36-Totally",
+        "paper:X36-Opt",
+        "paper:X36-LearnTree",
+        "paper:X36-DepthFit",
+        "paper:X36-Monotone",
+        "paper:X36-Wiki",
+        "paper:X36-Score",
+        "paper:X36-Test",
+        "paper:X36-Series",
+        "paper:X36-Cover",
+        "paper:X36-Inspect",
+        "paper:X36-IndexDec",
+        "paper:X36-ApproxHom",
+        "paper:X36-Gradient",
+        "paper:X36-Welde",
+        "paper:X36-Background",
+        "paper:X36-SMDP",
+        "paper:X36-Hidden",
+        "paper:X36-Similar",
+        "paper:X36-Minimal",
+        "paper:X36-Off15",
+        "paper:X36-Off16"
+      ],
+      "steps": []
+    }
+  ],
+  "mirrors": {
+    "X32-KofN": [
+      "https://arxiv.org/abs/2507.05877",
+      "https://findresearcher.sdu.dk/ws/portalfiles/portal/298381128/LIPIcs.APPROX-RANDOM.2025.26.pdf#page=2"
+    ],
+    "X32-Gap": [
+      "https://arxiv.org/abs/2208.03810",
+      "https://par.nsf.gov/servlets/purl/10435780#page=1",
+      "https://par.nsf.gov/servlets/purl/10435780#page=7",
+      "https://www.alphaxiv.org/id/abs/2208.03810",
+      "https://par.nsf.gov/servlets/purl/10435780#page=3",
+      "https://www.researchgate.net/publication/362567254_Adaptivity_Gaps_for_the_Stochastic_Boolean_Function_Evaluation_Problem"
+    ],
+    "X35-Depth": [
+      "https://cdn.aaai.org/AAAI/2002/AAAI02-109.pdf#page=1",
+      "https://lacuna.tiptreesystems.com/work/optimal-depth-first-strategies-for-and-or-trees"
+    ],
+    "X34-Diagram": [
+      "https://arxiv.org/abs/2606.24672",
+      "https://tldr.takara.ai/p/2606.24672"
+    ],
+    "X34-SBFEWeb": [
+      "https://www.emergentmind.com/topics/stochastic-boolean-function-evaluation-sbfe",
+      "https://www.emergentmind.com/topics/stochastic-boolean-function-evaluation"
+    ],
+    "X32-Sym": [
+      "https://arxiv.org/pdf/2111.08793#page=1",
+      "https://www.researchgate.net/publication/356294362_The_Stochastic_Boolean_Function_Evaluation_Problem_for_Symmetric_Boolean_Functions",
+      "https://arxiv.org/pdf/2111.08793"
+    ],
+    "X35-DNF": [
+      "https://arxiv.org/abs/1310.3673"
+    ],
+    "X32-DHL": [
+      "https://arxiv.org/abs/1303.0726",
+      "https://www.cs.umd.edu/projects/reucaar/approx.pdf#page=15"
+    ],
+    "X34-Approx": [
+      "https://www.sciencedirect.com/science/article/pii/S0167637725001312"
+    ]
+  },
+  "reading_log": {
+    "read": [
+      "paper:X36-ApproxHom",
+      "paper:X36-BDD",
+      "paper:X36-Background",
+      "paper:X36-Cover",
+      "paper:X36-DepthFit",
+      "paper:X36-Gradient",
+      "paper:X36-Hidden",
+      "paper:X36-Incomplete",
+      "paper:X36-Independent",
+      "paper:X36-IndexDec",
+      "paper:X36-Inspect",
+      "paper:X36-LearnTree",
+      "paper:X36-MinSum",
+      "paper:X36-Minimal",
+      "paper:X36-Monotone",
+      "paper:X36-Off15",
+      "paper:X36-Off16",
+      "paper:X36-Opt",
+      "paper:X36-Probe",
+      "paper:X36-Product",
+      "paper:X36-RTDP",
+      "paper:X36-SMDP",
+      "paper:X36-Score",
+      "paper:X36-Series",
+      "paper:X36-Similar",
+      "paper:X36-Symmetry",
+      "paper:X36-Test",
+      "paper:X36-Totally",
+      "paper:X36-Welde",
+      "paper:X36-Wiki"
+    ],
+    "reused": [
+      "paper:X32-DHL",
+      "paper:X32-Gap",
+      "paper:X32-KofN",
+      "paper:X32-Sym",
+      "paper:X34-Approx",
+      "paper:X34-Diagram",
+      "paper:X34-SBFEWeb",
+      "paper:X35-DNF",
+      "paper:X35-Depth",
+      "paper:X35-Uniform"
+    ],
+    "pending": []
+  }
+}

@@ -1,0 +1,422 @@
+{
+  "id": "X36-priority",
+  "date": "2026-12-15",
+  "question": "从一组都可行的动作中挑一个，最少要读哪些条件？什么算术限制正好消掉冲突？",
+  "targets": [
+    "X36",
+    "tool:X36-options",
+    "tool:X36-screen",
+    "tool:X36-orbit"
+  ],
+  "aliases": [
+    "多值决策表",
+    "共同动作",
+    "支持约化",
+    "选择位",
+    "极小冲突",
+    "优先顺序",
+    "many-valued decisions",
+    "minimum support",
+    "common decision",
+    "reduct",
+    "wheel sieve",
+    "admissible tuples"
+  ],
+  "queries": [
+    "minimum support Boolean relation minimization minimum support non deterministic multiple output functions Boolean relation sets of allowed values logic synthesis",
+    "decision tables many valued decisions common decision attribute reduction non deterministic overlapping decisions reducts decision trees Moshkov",
+    "wheel sieve 2310 prime k tuples admissible residues Ford"
+  ],
+  "scope": "同组记录需要一个共同动作。取所有极小观测集，并保留删除证人。算术中观测公开布局，动作是问题的排列。给定概率时每个问题内部重新选位。",
+  "next": "固定全体优先级规则和原址程序，在新的一段连续偶数上自动寻找代价变化和首个反例。另查是否能完全移去规范化。",
+  "facts": [
+    {
+      "id": "common",
+      "grade": "推过",
+      "relation": "component",
+      "statement": "一组观测够用，当且仅当它分开所有没有共同动作的极小行集。两两相容不能代替全组相容。",
+      "scope": "有限多值决策表，逐组取一个动作。只需在遇到反例时生成该行集变动的列。",
+      "locator": "options.solve，Many PDF 页 4、6–7，Dispersed §2–3",
+      "sources": [
+        "il:d78391",
+        "tool:X36-options",
+        "paper:X36-Many",
+        "paper:X36-Dispersed",
+        "paper:M64-reduct"
+      ],
+      "steps": [
+        {
+          "from": "fact:X36-prepare.generator",
+          "kind": "derive",
+          "move": "允许同一行有多个正确动作，改用交为空的极小组。",
+          "guard": "列值按相等分块，行的许可集合非空。"
+        }
+      ],
+      "form": [
+        "separate",
+        [
+          "observed",
+          "$T"
+        ],
+        [
+          "empty-intersection",
+          "$T"
+        ]
+      ]
+    },
+    {
+      "id": "reader",
+      "grade": "数值",
+      "relation": "rejected",
+      "statement": "四个事前信号不能总选出最好读法。X27-target.hold 和 M63-cost.old 同信号异动作。三种读法各中 32、34、26，事后选中 37。",
+      "scope": "同 96 个查询，以首次命中计。信号为给定、两组名单有变、猜中操作。",
+      "locator": "decision.json readers，decide.research",
+      "sources": [
+        "il:b0b5db",
+        "term:reader-keys"
+      ],
+      "steps": [
+        {
+          "from": "fact:X36-prepare.first",
+          "kind": "test",
+          "move": "把每个查询的并列最佳读法都保留。",
+          "guard": "只允许结果揭晓前能看的四列。"
+        }
+      ]
+    },
+    {
+      "id": "addresses",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "16 个新偶数，115 份真实严格报告，1468 个候选位。其中六段由公开约束强迫配对，54 段有实际配对。错位 133 份有 19 段强迫。",
+      "scope": "四个二元边际各一，两个上端素数。含最初超限的两组 5、8 段。错位只核对模拟目标。",
+      "locator": "visits.json summary.extended",
+      "sources": [
+        "il:51de17",
+        "il:eb2252",
+        "tool:X36-orbit",
+        "term:dispatch"
+      ],
+      "steps": [
+        {
+          "from": "fact:X35-interrupt.grid",
+          "kind": "test",
+          "move": "下端移到从未用过的地址，按真实重数执行。",
+          "guard": "真实和模 210 轮转分开。"
+        }
+      ],
+      "measure": {
+        "metric": "forced",
+        "target": {
+          "goal": "real strict reports"
+        },
+        "domain": {
+          "slice": "16 new N, 115 real reports"
+        },
+        "file": "experiments/X36/visits.json",
+        "sha256": "b4e7ee32e08cfc77fc9bcc3f8ec4f9c76ca59af1b2d95f6189540328d0d0a37f",
+        "at": [
+          "summary",
+          "extended",
+          "real",
+          "counts",
+          "forced"
+        ],
+        "value": 6
+      }
+    },
+    {
+      "id": "miss",
+      "grade": "数值",
+      "relation": "rejected",
+      "statement": "按四分之三重编后，真实自由策略仍读 369 位。四分之一时读 375，原固定次序读 377。",
+      "scope": "每个位表示合数，独立同概率只用于规划，原址重放按读数计。",
+      "locator": "visits.json summary.extended.real.totals",
+      "sources": [
+        "il:d12cb1",
+        "il:eb2252",
+        "term:query"
+      ],
+      "steps": [
+        {
+          "from": "fact:X36-priority.addresses",
+          "kind": "test",
+          "move": "保持地址和公开资料，六种策略分别在三种先验下重编。",
+          "guard": "不给规划程序真实标签。"
+        }
+      ],
+      "measure": {
+        "metric": "paid",
+        "target": {
+          "goal": "public priority"
+        },
+        "domain": {
+          "slice": "115 real reports, p=1/4"
+        },
+        "file": "experiments/X36/deployed.json",
+        "sha256": "ed2151894dd77b67861bb7891e1bd83ed471d42634cca0b3ea0a4856bbc8bd1d",
+        "at": [
+          "totals",
+          "real",
+          0,
+          "before"
+        ],
+        "value": 377
+      }
+    },
+    {
+      "id": "small",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "555 个用例压成两个保留全部 32 个最优优先级。去一放回 21356 或 31256。",
+      "scope": "185 个布局乘三个偏置。保留 139 和 95 或 161 号在四分之一的约束。",
+      "locator": "orders.json cuts.extended",
+      "sources": [
+        "il:96e5aa",
+        "il:435c8e",
+        "tool:X36-cue"
+      ],
+      "steps": [
+        {
+          "from": "fact:X36-prepare.generator",
+          "kind": "translate",
+          "move": "把每个排列当一行，把每个通过的条件当观测。",
+          "guard": "目标为保留所有排列。"
+        }
+      ]
+    },
+    {
+      "id": "wheel",
+      "grade": "数值",
+      "relation": "boundary",
+      "statement": "在 2310 的 38976 个严格相位中，23156 在二分之一与四分之三各失两次。改成十五种字时用 51236 则两轮都通过。",
+      "scope": "210 及 2310 的完整 96 格小素数筛。只测这三种偏置。",
+      "locator": "period.json，X30-Wheel PDF 页 5，M60-Ford PDF 页 7，M66-primorial 沿用旧卡",
+      "sources": [
+        "il:96d4e8",
+        "il:7f34ce",
+        "tool:X36-screen",
+        "paper:X30-Wheel",
+        "paper:M60-Ford",
+        "paper:M66-primorial"
+      ],
+      "steps": [
+        {
+          "from": "fact:X36-priority.small",
+          "kind": "break",
+          "move": "改用全轮的每一种相位。",
+          "guard": "每个偶数和段首相位须同时保留。"
+        }
+      ]
+    },
+    {
+      "id": "wide",
+      "grade": "数值",
+      "relation": "boundary",
+      "statement": "10149888 个严格重数布局里，十五字规则在半数和四分之三偏置下失 37536、30720 处。2880 个布局无跨偏置的共同优先级。",
+      "scope": "四列二元字，每字至多两个地址，先验取三值。暂去小素数筛。",
+      "locator": "envelope.json，decision.json all_conflicts",
+      "sources": [
+        "il:0aa4c2",
+        "term:collision-keys"
+      ],
+      "steps": [
+        {
+          "from": "fact:X36-priority.wheel",
+          "kind": "break",
+          "move": "把每字的一、二重数全部放开。",
+          "guard": "同一布局上对三个最优集合取交。"
+        }
+      ],
+      "measure": {
+        "metric": "no_common",
+        "target": {
+          "goal": "priority"
+        },
+        "domain": {
+          "slice": "three priors, all binary multiplicities on strict support"
+        },
+        "file": "experiments/X36/decision.json",
+        "sha256": "5c92fbcce667b72c25a1bc50b57697f49ed110ad8e05f944072f9ab30ba47a2d",
+        "at": [
+          "uncertain"
+        ],
+        "value": 2880
+      }
+    },
+    {
+      "id": "low",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "全部严格重数布局只需知道先验是否四分之一。是则取 23156，否则取 12356，均能达到自由最优均价。",
+      "scope": "优先级在五个问题的 120 种排列中选。题内按实际先验另求最优探针。",
+      "locator": "decision.json choice，envelope.json test",
+      "sources": [
+        "il:4d0766",
+        "il:8ba8ee",
+        "term:low-priority",
+        "term:other-priority"
+      ],
+      "steps": [
+        {
+          "from": "fact:X36-priority.wide",
+          "kind": "repair",
+          "move": "加入低概率一列并求全部极小列组。",
+          "guard": "先验在三点上。"
+        }
+      ]
+    },
+    {
+      "id": "sieve",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "下端避开 2、3、5、7、11 的倍数已经排除九类冲突。逐级排除的有标号布局数为 192、1920、768。",
+      "scope": "96 格对齐，奇地址按低四个可变位成字。上端和进一步删去的地址任意。",
+      "locator": "screen.py cover / coarse，screen.json counts",
+      "sources": [
+        "il:fe116e",
+        "il:3363a2",
+        "tool:X36-screen"
+      ],
+      "steps": [
+        {
+          "from": "fact:X36-priority.wide",
+          "kind": "repair",
+          "move": "对每类冲突枚举坐标变换、字内选择与缺失余类，独立枚举 385 个上界核对。",
+          "guard": "每个后续布局要包含于同一个容量上界。"
+        }
+      ]
+    },
+    {
+      "id": "public",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "小素数筛的 6560448 个严格子布局中，没有通用的一个排列。23156 和 51236 足够。两个例外支撑分别需读 2、5 个规范重数位。",
+      "scope": "同三点，限这一对排列，规范化已完成。单问内部仍用先验。",
+      "locator": "dispatch.json rules / keys / hits",
+      "sources": [
+        "il:09f54d",
+        "term:key15869",
+        "term:key16381",
+        "tool:X36-screen"
+      ],
+      "steps": [
+        {
+          "from": "fact:X36-priority.sieve",
+          "kind": "derive",
+          "move": "在全部相容子布局上重算共同动作，按规范支撑分组。",
+          "guard": "只给两种排列，先剔除任意选都能通过的行。"
+        }
+      ],
+      "measure": {
+        "metric": "covered",
+        "target": {
+          "goal": "public priority"
+        },
+        "domain": {
+          "slice": "strict downward closure mod 2310"
+        },
+        "file": "experiments/X36/dispatch.json",
+        "sha256": "f167ac45a8f632d82cfdbbc4d3d9a83254c77b59e2c9ff61fe4bebd7057dfc15",
+        "at": [
+          "layouts"
+        ],
+        "value": 6560448
+      }
+    },
+    {
+      "id": "replay",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "改用公开选择，四分之一偏置的真实付费读数 377 降为 375。另两种仍各 369。轮转各 474、467、467。",
+      "scope": "同批地址，规则事后构造。编译和规范化另计。",
+      "locator": "deployed.json totals 与 first",
+      "sources": [
+        "il:656d8c",
+        "term:dispatch",
+        "term:query"
+      ],
+      "steps": [
+        {
+          "from": "fact:X36-priority.miss",
+          "kind": "repair",
+          "move": "给原策略和公开策略同一批原始地址。",
+          "guard": "冻结题内的平局规则。"
+        }
+      ],
+      "measure": {
+        "metric": "paid",
+        "target": {
+          "goal": "public priority"
+        },
+        "domain": {
+          "slice": "115 real reports, p=1/4"
+        },
+        "file": "experiments/X36/deployed.json",
+        "sha256": "ed2151894dd77b67861bb7891e1bd83ed471d42634cca0b3ea0a4856bbc8bd1d",
+        "at": [
+          "totals",
+          "real",
+          0,
+          "after"
+        ],
+        "value": 375
+      }
+    },
+    {
+      "id": "scan",
+      "grade": "灵感",
+      "relation": "lead",
+      "statement": "整理决策表、非确定树与电路化简的其他检索入口。",
+      "scope": "逐卡区分片段与正文。",
+      "locator": "原卡定位",
+      "sources": [
+        "tool:X36-options",
+        "paper:X36-Depth",
+        "paper:X36-Class",
+        "paper:X36-Conventional",
+        "paper:X36-Logic",
+        "paper:X36-Lower",
+        "paper:X36-Azad",
+        "paper:X36-Tables",
+        "paper:X36-MD",
+        "paper:X36-Stages",
+        "paper:X36-Book",
+        "paper:X36-Strong",
+        "paper:X36-Horizontal",
+        "paper:X36-DBLP",
+        "paper:X36-QBF",
+        "paper:X36-Logic18"
+      ],
+      "steps": []
+    }
+  ],
+  "reading_log": {
+    "read": [
+      "paper:X36-Azad",
+      "paper:X36-Book",
+      "paper:X36-Class",
+      "paper:X36-Conventional",
+      "paper:X36-DBLP",
+      "paper:X36-Depth",
+      "paper:X36-Dispersed",
+      "paper:X36-Horizontal",
+      "paper:X36-Logic",
+      "paper:X36-Logic18",
+      "paper:X36-Lower",
+      "paper:X36-MD",
+      "paper:X36-Many",
+      "paper:X36-QBF",
+      "paper:X36-Stages",
+      "paper:X36-Strong",
+      "paper:X36-Tables"
+    ],
+    "reused": [
+      "paper:M60-Ford",
+      "paper:M64-reduct",
+      "paper:M66-primorial",
+      "paper:X30-Wheel"
+    ],
+    "pending": []
+  }
+}

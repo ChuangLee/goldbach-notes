@@ -327,3 +327,7 @@ python3 x/kg think audit
 ## X35 · 将提问和中断也作为研究对象
 
 [五个操作及输入例](research-X35.md) · [同址测试、最小反例和选择器合成](../../experiments/X35/RESULTS.md)。`python3 x/kg state interrupt` 取数值和条件。`python3 x/kg think run term:first-site` 给下一地址，`term:break6` 给出做完再切换的额外代价，`term:hierarchy` 直接在两份子问题摘要上计算 64 层。
+
+## X36 · 按已选操作补齐前例和后继
+
+[输入与重放](research-X36.md) · [完整试验](../../experiments/X36/RESULTS.md)。有明确操作时用 `python3 x/kg think prepare --compact term:query`，完整块分次取，原页从 `think unpack` 解码。正观测取 `think cues`，共同决策取 `think run term:reader-keys`。全图判断包随主干增长，使用 `--tokens 128000 --literal-claims` 保留 IL 和 fact 的判断原句，超限会写出实测长度。
