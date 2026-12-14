@@ -1,0 +1,176 @@
+{
+  "id": "X22-mirror",
+  "date": "2026-12-14",
+  "question": "同一偶数的合数反射能否排除奇偶反向填法，哪些逆元和与乘法图的结果可直接使用？",
+  "targets": [
+    "X22",
+    "rev:SCdist",
+    "rev:SCparity",
+    "rev:SCinverse",
+    "rev:SCrect",
+    "rev:SCbalanced"
+  ],
+  "aliases": [
+    "multiplicative Sidon",
+    "Kloosterman fractions",
+    "modular hyperbolas",
+    "restricted prime product BV",
+    "奇偶筛",
+    "模逆",
+    "四边形",
+    "同权反射"
+  ],
+  "queries": [
+    "Goldbach almost prime parity switching asymptotic sieve",
+    "restricted products of distinct primes Bombieri Vinogradov Theorem 3.2",
+    "modular inverses small intervals trilinear Kloosterman fractions primes",
+    "multiplicative Sidon C4 free bipartite graph",
+    "rev:SCinverse",
+    "parity"
+  ],
+  "scope": "复用素数和互异素数乘积的 BV、线性筛及奇偶反模型。对照逆元和、乘法 Sidon 图，核对固定和及大分子限制。未从所查陈述取得同一 N 两次商素性带符号和的单边常数。",
+  "next": "固定两个不同的左乘积，查四边形的首次非零 N 倍数与逆元窗口。保留完整重复标记，单独记录去掉一端素数限制后的效果。",
+  "facts": [
+    {
+      "id": "prod",
+      "relation": "component",
+      "statement": "受限区间的互异素数乘积在模数至 N^(1/2−ε) 的范围有 BV 型平均误差。",
+      "scope": "取 u=1，固定格，主项先保留互素条件。网格逼近、权和反射筛仍要单独审计。",
+      "locator": "Liu–Park–Song Theorem 3.2, maximal residue, fixed exponents.",
+      "sources": [
+        "paper:BV-products",
+        "paper:KT-BV",
+        "paper:MS-switch",
+        "paper:Fan-rough"
+      ],
+      "targets": [
+        "rev:SCdist",
+        "rev:SCflip",
+        "rev:SCscreen"
+      ]
+    },
+    {
+      "id": "parity",
+      "relation": "boundary",
+      "statement": "用 1±λ 夹逼单端筛读数。把形状乘积减去奇偶带符号质量的外积，可以保留单端筛上、下界而消掉素数对。",
+      "scope": "前半是经典部件。后半是本地反模型，所有形状格非负，未强制相加为 N。",
+      "locator": "Ford pp. 8,46 和 research-mirror.md 假世界。",
+      "sources": [
+        "paper:Ford-parity",
+        "paper:Ford-Maynard",
+        "kg:research-mirror",
+        "il:bb0f52"
+      ],
+      "targets": [
+        "rev:SCparity",
+        "rev:SCdist"
+      ]
+    },
+    {
+      "id": "quantifier",
+      "relation": "boundary",
+      "statement": "素数前驱 Ω 为偶数的无穷存在性、陈氏型至多两因子下界均未给这里的双向合数读数。",
+      "scope": "复用 X23-primes 的量词判断。这里每一个大偶数固定，且要保留两端标记的符号。",
+      "locator": "X23-primes.parity, WZS-26 Theorem 1.1.",
+      "sources": [
+        "paper:OAI-PP-even",
+        "paper:WZS-26"
+      ],
+      "targets": [
+        "rev:SCbalanced",
+        "rev:SCboth"
+      ]
+    },
+    {
+      "id": "inv",
+      "relation": "analogy",
+      "statement": "从模双曲线或线性方程转到逆元相位。合数余因子固定时，只剩一个逆元的分数部分决定两枚商。",
+      "scope": "只复用变量表示。等式需要 uv>N、互素、两边不越界，两个商测试不在一般平滑分布输入内。",
+      "locator": "Shparlinski, Bettin–Chandee 摘要及 research-inverse.md (I)。",
+      "sources": [
+        "paper:IS-inverse",
+        "paper:BC-inverse",
+        "kg:research-inverse"
+      ],
+      "targets": [
+        "rev:SCinverse"
+      ]
+    },
+    {
+      "id": "small",
+      "relation": "rejected",
+      "statement": "直接展开 x={N u⁻¹/v} 的频率时，首个非零分子为 N，超出 DRZ 摘要列出的小分子假设。",
+      "scope": "排除直接代入。若有新的换元或分解，可以重开。",
+      "locator": "Dong–Robles–Zeindler abstract a≪X^(1/10), X=max(M,N) in their notation.",
+      "sources": [
+        "paper:DRZ-inverse"
+      ],
+      "targets": [
+        "rev:SCinverse"
+      ]
+    },
+    {
+      "id": "spectrum",
+      "relation": "lead",
+      "statement": "逆元双线性和的谱方法可能控制去掉素数条件后的窗口。",
+      "scope": "仅核摘要。需另查固定大分子、窗口长度和不可分离的素数商条件。",
+      "locator": "Pascadi abstract.",
+      "sources": [
+        "paper:Pascadi-inverse"
+      ],
+      "targets": [
+        "rev:SCinverse",
+        "rev:SCbalanced"
+      ]
+    },
+    {
+      "id": "sidon",
+      "relation": "analogy",
+      "statement": "用二分图中的四边形读乘积相等。",
+      "scope": "乘法 Sidon 图禁止重复乘积，这里允许同一个整数分解的重复标记，必须保留其完整子图。",
+      "locator": "Liu–Pach auxiliary graph p. 7.",
+      "sources": [
+        "paper:LP-Sidon"
+      ],
+      "targets": [
+        "rev:SCrect"
+      ]
+    },
+    {
+      "id": "lift",
+      "relation": "local",
+      "statement": "[推过] 两张互逆表的平方迹等于调整截断后的反射和。分离素数集的最大值乘积低于平方根时，每个四边形由同一分解生成。",
+      "scope": "任一结论都没有给反射下界。商集重叠或乘积过大时单独标出例外。",
+      "locator": "research-inverse.md, inverse.py, test_x22.py Joint.",
+      "sources": [
+        "kg:research-inverse",
+        "il:d0506a",
+        "il:a0165e"
+      ],
+      "targets": [
+        "X22",
+        "rev:SCinverse",
+        "rev:SCrect",
+        "il:fcb684"
+      ]
+    },
+    {
+      "id": "transfer",
+      "relation": "local",
+      "statement": "[推过 · 待复核] 以窄带做源，两端同权转移的候选误差为 0.001258 和 0.003340。",
+      "scope": "给定 SCdist。参数 24、12、10^-6，正负合并，误差单位为奇异级数乘 N/log²N。",
+      "locator": "research-mirror.md (3)–(5), mirror.py.",
+      "sources": [
+        "kg:research-mirror",
+        "il:ce1804",
+        "il:12d2b4"
+      ],
+      "targets": [
+        "X22",
+        "rev:SCdist",
+        "rev:SCraw",
+        "rev:SCbalanced"
+      ]
+    }
+  ]
+}
