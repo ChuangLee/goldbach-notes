@@ -48,3 +48,5 @@
 {"id":"X22-shell","verdict":"combo","from":"X21 least prime factor, two linear sieves and signed contrasts","does":"在同一枚素因子上核算缺口，对照两组非最小标记的命中率与反射层。","src":"x/rev/gen/X22/shell.py"}
 {"id":"X22-mirror","verdict":"combo","from":"polarization under reflection, fixed product boxes, one-sided sieve and parity coupling","does":"两端同权的反射差、窄带换端、有理误差上界、保留非负子格的奇偶填法。","src":"x/rev/gen/X22/mirror.py"}
 {"id":"X22-inverse","verdict":"combo","from":"reciprocity of modular inverses and multiplicative Sidon graphs","does":"同一对余因子恢复两枚商，逐对核对反射积、平方迹和四边形中重复标记的数量。","src":"x/rev/gen/X22/inverse.py"}
+{"id":"M56-ring","verdict":"combo","from":"M54-cube + AK-bags + CGLMP Eq.(5) + VC-2233 Table I","does":"沿共用位置的四边形变换单端读数。用 12 条二分界定最小整数层，给有符号配对逐行定价。","src":"experiments/M56/ring.py"}
+{"id":"M56-glue","verdict":"combo","from":"M56-ring + M54-cuts + equal-frequency swaps + M52-blind","does":"只动出边的等频字母，保留每条边的无名分布，逐一交付拼接或越界见证。比较改名与合并的顺序。","src":"experiments/M56/glue.py"}

@@ -1,0 +1,187 @@
+{
+  "id": "M56-reads",
+  "date": "2026-12-14",
+  "question": "回查 M52 的数量与信息量换算、M54 的最少坐标。哪些部件已有前例？",
+  "targets": [
+    "M52",
+    "M54",
+    "M56",
+    "il:86c006",
+    "il:20c26e"
+  ],
+  "aliases": [
+    "PENG Bo",
+    "知乎",
+    "降阶乘",
+    "下降阶乘",
+    "升维",
+    "进位",
+    "Krawtchouk",
+    "算术张量几何",
+    "碰撞概率",
+    "Rényi",
+    "Renyi",
+    "数量和信息论",
+    "共同填法",
+    "certificate complexity",
+    "block sensitivity",
+    "hitting set",
+    "修补支撑",
+    "最小坐标"
+  ],
+  "queries": [
+    "PENG Bo 2115475267883906488 下降阶乘 进位 算术张量几何",
+    "OpenAI math 0a7d702 ERH shared indices digit carry",
+    "certificate complexity block sensitivity minimal certificate hitting sets sensitive blocks bs survey fractional certificates hitting set hypergraph sensitive blocks boolean function Nisan",
+    "site:people.eecs.berkeley.edu Ingber Courtade Weissman ISIT2013 \"Rényi\" order 2 collision",
+    "site:math.uci.edu kaplancodingnotes Krawtchouk polynomial theorem 45"
+  ],
+  "scope": "回填 M52/METHOD.md、RESULTS.md、BLIND.md 的原阅读记录，重新核对碰撞熵与正交多项式的出处。以固定输入的证书复杂度对照 M54 与 M56。",
+  "next": "查非布尔允许输入下的分数证书，比较问单项、问带符号和、传送一组方向的成本。",
+  "facts": [
+    {
+      "id": "power",
+      "relation": "analogy",
+      "statement": "同一张幂表换下降阶乘基后，对角线乘积与点对差乘积都是 12。M52 由此把同一计算分两条路径观察。",
+      "scope": "0,1,2,3。区分原帖联想与预印本中的具体动作。",
+      "locator": "experiments/M52/METHOD.md 的 PENG Bo 段。",
+      "sources": [
+        "paper:PB-powers",
+        "M52"
+      ],
+      "targets": [
+        "M52",
+        "M56"
+      ]
+    },
+    {
+      "id": "versions",
+      "relation": "boundary",
+      "statement": "abc 稿比较高度与不同素因子的乘积，Schanuel 稿用路径积分。M52 采用的数位例来自 ERH 稿。",
+      "scope": "固定 0a7d702 的历史记录。",
+      "locator": "experiments/M52/METHOD.md 的手稿链接。",
+      "sources": [
+        "paper:OAI-history52",
+        "paper:OAI-abc52",
+        "paper:OAI-Schanuel52",
+        "paper:OAI-ERH52"
+      ],
+      "targets": [
+        "M52"
+      ]
+    },
+    {
+      "id": "digits",
+      "relation": "component",
+      "statement": "固定低位时给高位 v 与给 v−b mod q 具有相同字母数，独立的 b 仍能留下 q 个高位选择。共享标记需考察条件增量。",
+      "scope": "b 自由取遍余数。附加位、进位成本、项目中整数可填性分别记录。",
+      "locator": "ERH L763–814 和 L6974–7014，ATG 引言，M52/METHOD.md。",
+      "sources": [
+        "paper:OAI-ERH52",
+        "paper:ATG382",
+        "paper:Eto-52"
+      ],
+      "targets": [
+        "M52",
+        "tool:M52-carry"
+      ]
+    },
+    {
+      "id": "kraw",
+      "relation": "same",
+      "statement": "13 位符号三项积的和为 [z³](1−z)^h(1+z)^(13−h)。",
+      "scope": "h 为 1 的个数。",
+      "locator": "Kaplan pp. 44–46，M52/RESULTS.md 换基。",
+      "sources": [
+        "paper:Kaplan-Kraw",
+        "M52"
+      ],
+      "targets": [
+        "M52",
+        "il:a6f1af"
+      ],
+      "map": "字母数 2，长度 13，次数 3。每个 1 贡献 −z，每个 0 贡献 z。"
+    },
+    {
+      "id": "reflection",
+      "relation": "local",
+      "statement": "[推过] 奇模 d 的反射偶部恰为 286[d 整除 m]，三位合计已经混入目标。",
+      "scope": "成对读 m 和 −m，沿用同一行权。",
+      "locator": "experiments/M52/carry.py，RESULTS.md。",
+      "sources": [
+        "il:a6f1af",
+        "M52"
+      ],
+      "targets": [
+        "M52",
+        "tool:M52-carry"
+      ]
+    },
+    {
+      "id": "collision",
+      "relation": "same",
+      "statement": "碰撞概率 E/T²，二阶 Rényi 熵对应的有效组合数为 T²/E。",
+      "scope": "T>0，独立有放回抽票。",
+      "locator": "ICW p. 2，experiments/M52/BLIND.md。",
+      "sources": [
+        "paper:ICW-collision",
+        "il:05b7c6"
+      ],
+      "targets": [
+        "M52",
+        "tool:M52-blind"
+      ],
+      "map": "X 为地址票的左右位置组合，概率 c_ij/T。平方求和得 E/T²。"
+    },
+    {
+      "id": "threshold",
+      "relation": "local",
+      "statement": "[推过] 六对位置中若有一个统一配法完全避开，至少空六格。Cauchy 给 T²≤30E。",
+      "scope": "左右使用共同地址，配法对所有地址固定。",
+      "locator": "experiments/M52/BLIND.md 和 blind.py。",
+      "sources": [
+        "il:86c006",
+        "M52"
+      ],
+      "targets": [
+        "M52",
+        "il:86c006"
+      ]
+    },
+    {
+      "id": "hitting",
+      "relation": "same",
+      "statement": "固定输入下的最少坐标等于所有反向填法改动支撑的命中数。互不相交支撑的最大数给出下界，对应 block sensitivity。",
+      "scope": "只可读取单坐标，重填限制由允许的反向集合定义。对整数输入只移用集合系统这一步。",
+      "locator": "BHT p. 5，experiments/M54/cuts.json，experiments/M56/glue.json。",
+      "sources": [
+        "paper:BHT-hitting",
+        "il:20c26e",
+        "il:107591"
+      ],
+      "targets": [
+        "M54",
+        "M56",
+        "il:20c26e",
+        "tool:M54-cuts"
+      ],
+      "map": "反向可行表 y 对实际读数 x 的差异集就是一个超边。查询集能排除全部 y 当且仅当它与每条超边相交。"
+    },
+    {
+      "id": "switch-cost",
+      "relation": "local",
+      "statement": "[推过] 固定四个开关，0000 需要询问全部 4 个坐标才能排除所有可填接法。",
+      "scope": "单比特读取，每个单位改动都有共同填法。",
+      "locator": "experiments/M56/glue.json。",
+      "sources": [
+        "M56",
+        "il:107591"
+      ],
+      "targets": [
+        "M54",
+        "M56",
+        "tool:M56-glue"
+      ]
+    }
+  ]
+}

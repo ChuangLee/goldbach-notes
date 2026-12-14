@@ -1,0 +1,140 @@
+{
+  "id": "M56-glue",
+  "date": "2026-12-14",
+  "question": "所有单点和单边的熵保持相同，能否只改变字母对应便让冲突消失？",
+  "targets": [
+    "M52",
+    "M54",
+    "M56",
+    "il:107591",
+    "il:6c8f9a",
+    "tool:M56-glue"
+  ],
+  "aliases": [
+    "共同填法",
+    "等频换名",
+    "共享标签",
+    "开关",
+    "边际熵",
+    "先合并",
+    "先对齐",
+    "holonomy",
+    "entropy vector",
+    "contextual fraction",
+    "nonlocality",
+    "entropic inequalities",
+    "Shannon",
+    "Rényi",
+    "CGLMP",
+    "CHSH",
+    "2233"
+  ],
+  "queries": [
+    "Abramsky Barbosa Mansfield contextual fraction normalized Bell inequality violation upper bound arxiv theorem contextual fraction nonnegative models",
+    "CGLMP CHSH local fraction bell inequalities minimum nonlocal fraction negative probability measure L1 norm signed distributions context",
+    "entropic Bell inequalities nonlocal same entropy vector local model PR box relabelling marginals Fritz Chaves Shannon entropic indistinguishable cyclic scenario",
+    "contextuality holonomy outcome permutations cycle obstruction Bell inequalities identical marginals bundle nontrivial holonomy contextuality",
+    "\"2233\" \"entropic\" limitations Vilasini Bell CHSH CGLMP conjecture arxiv inequalities 2 3",
+    "site:arxiv.org \"Limitations of entropic inequalities\" Vilasini Colbeck 7425 17 extremal I2233"
+  ],
+  "scope": "查询原始局部熵、混合再测、上下文分数、沿闭环换名。区分各边原有多重集及跨边配对信息。",
+  "next": "保留每组的单点计数，事先规定怎样挑方向，测未读边表。查对齐方向能否由顶点边缘或模类规则替代。",
+  "facts": [
+    {
+      "id": "spectrum",
+      "relation": "component",
+      "statement": "已有局部与非局部模型具有同一熵向量的例子。",
+      "scope": "固定读数。允许混合或局部后处理再算熵会改变辨识力。",
+      "locator": "Fritz–Chaves、Chaves–Fritz、Chaves 摘要，VC pp. 5–8。",
+      "sources": [
+        "paper:FC-entropy",
+        "paper:CF-realism",
+        "paper:Chaves-PR",
+        "paper:VC-2233"
+      ],
+      "targets": [
+        "M56",
+        "tool:M56-glue"
+      ]
+    },
+    {
+      "id": "switch",
+      "relation": "local",
+      "statement": "[数值] 等频换名只交换出边的两个等频字母。16 种接法顶点计数相同，边概率多重集相同。12 种整数可填，3 种有二分冲突，1 种只由三分类检出。",
+      "scope": "N=4194304 的五行，变换后的 LRD 表，未更换算术真值。全部四个单独开关都能消去原接法的冲突。",
+      "locator": "experiments/M56/glue.py 及 glue.json，0000 与 1000。",
+      "sources": [
+        "il:107591",
+        "M56"
+      ],
+      "targets": [
+        "M56",
+        "M52",
+        "il:107591",
+        "tool:M56-glue"
+      ]
+    },
+    {
+      "id": "holonomy",
+      "relation": "lead",
+      "statement": "可从纤维与全局截面语言查换名的环路作用。",
+      "scope": "需另核重数字母及重复等频类如何定义运输。",
+      "locator": "Montanhano 摘要。",
+      "sources": [
+        "paper:Montanhano-bundle"
+      ],
+      "targets": [
+        "M56",
+        "il:a9d3c9"
+      ]
+    },
+    {
+      "id": "fraction",
+      "relation": "analogy",
+      "statement": "归一化的越界与上下文分数下界有关。",
+      "scope": "本地 P 在 J 下带负号，一行未必是非负概率模型，不能直接把分数当配对比例。",
+      "locator": "ABM Theorem 1，experiments/M56/pool.py price()。",
+      "sources": [
+        "paper:ABM-fraction",
+        "il:dc7891"
+      ],
+      "targets": [
+        "M56",
+        "il:dc7891"
+      ]
+    },
+    {
+      "id": "pool",
+      "relation": "local",
+      "statement": "[数值] 同一批 30 行，先合并存在零配对填法。六组先对齐再合并得到 78>60，强迫六对，实际六对。",
+      "scope": "N=67108864，120 个互异位置，方向和组均经边表筛选。",
+      "locator": "experiments/M56/pool.json，scan.json，replay.sh。",
+      "sources": [
+        "M56",
+        "il:6c8f9a"
+      ],
+      "targets": [
+        "M56",
+        "M52",
+        "il:6c8f9a",
+        "tool:M56-glue"
+      ]
+    },
+    {
+      "id": "scan",
+      "relation": "local",
+      "statement": "[数值] 3209560 个五行块中有 9 个非负、全二分可填且三态越界，均对应 VC 表 I。",
+      "scope": "六个二次幂、2016 对步长、每对贪取不同行，每 5 行一块。",
+      "locator": "experiments/M56/scan.json 的 VC_table_I、rows、permutation。",
+      "sources": [
+        "M56",
+        "il:29bddf",
+        "paper:VC-2233"
+      ],
+      "targets": [
+        "M56",
+        "il:65bc04"
+      ]
+    }
+  ]
+}

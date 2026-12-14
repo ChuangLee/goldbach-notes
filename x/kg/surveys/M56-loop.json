@@ -1,0 +1,253 @@
+{
+  "id": "M56-loop",
+  "date": "2026-12-14",
+  "question": "共同填法在什么形状会失败，五行整数冲突是否已经包含在别的分类中？",
+  "targets": [
+    "M54",
+    "M56",
+    "il:3261a1",
+    "il:cb2f7f",
+    "il:6d42fa",
+    "tool:M56-ring"
+  ],
+  "aliases": [
+    "共同填法",
+    "边际延拓",
+    "整数拼表",
+    "闭环",
+    "bag consistency",
+    "join tree",
+    "transportation property",
+    "marginal semigroup",
+    "marginal problem",
+    "Bell 2233",
+    "CGLMP",
+    "CHSH",
+    "I2233",
+    "I3",
+    "binary coarse graining",
+    "三态",
+    "二分类",
+    "最小分母",
+    "Vilasini Colbeck",
+    "表 I"
+  ],
+  "queries": [
+    "consistency bags relational databases local global consistency acyclic join tree Atserias Kolaitis bags integer multiplicity",
+    "marginal problem integer marginal semigroup graph models binary cycle inequalities Sullivant contextual marginals Vorob'ev coupling",
+    "Bell inequalities 2233 facets CHSH CGLMP bipartite 2 3 outcomes all facets Collins Gisin 2004 3 outcomes inequivalent inequality",
+    "Bell polytope 2233 CHSH CGLMP inequivalent facets 1116 Gill arXiv",
+    "non-normal ternary 4 cycle C4 marginal semigroup 3 3 3 3 Sullivant normality hierarchical models integer holes examples",
+    "Bell inequality CGLMP arithmetic progressions primes Goldbach common marginal joint consistency cycle combinatorics",
+    "Bell inequalities 2233 CHSH \"CGLMP\" \"binary\" outcome coarse grainings genuine ternary contextual binning 3 measurement 2.5 polytope",
+    "Bell inequalities 2233 violating CGLMP but not CHSH maximum 2.5 2 settings 3 outcomes all binnings post-processing local",
+    "\"CGLMP\" \"8/3\" \"CHSH\" saturation qutrit no signaling polytope CHSH local all binary coarse grainings",
+    "\"2233\" \"CGLMP\" denominator outcomes binary binnings 5 minimal no signalling CHSH local polytope vertices",
+    "\"Goldbach\" \"CGLMP\" prime pairs Bell inequality joint marginals Goldbach representation prime patterns",
+    "Vilasini Colbeck 7425 17 extremal I2233 2233 vertices Table I"
+  ],
+  "scope": "从整数多重表、二值图模型、局部模型与三态 Bell 面四条路径查到闭环的分类，逐格比对 VC 表 I。检索了 Goldbach、prime pairs 与 Bell 的组合，命中的同余类文献另列。",
+  "next": "沿表 I 的其余五个越界顶点检验分母 6 与 9。再查整点生成、整数洞与真实 J 像的区别。核对新版本只需重算 five.py 的摘要。",
+  "facts": [
+    {
+      "id": "tree",
+      "relation": "implied",
+      "statement": "无环整数表族的交集投影逐值相同即可得到共同填法。四边去任意边就够。",
+      "scope": "允许重数，边表非负，顶点共享相同计数。",
+      "locator": "AK Lemma 2, Theorem 2。experiments/M56/ring.py path()。",
+      "sources": [
+        "paper:AK-bags",
+        "M56"
+      ],
+      "targets": [
+        "M54",
+        "M56",
+        "il:cb2f7f",
+        "il:3261a1"
+      ],
+      "map": "属性为顶点，元组为相邻字母，重数为 Z 的格数。删一条边得到路径，沿树逐份配对。"
+    },
+    {
+      "id": "weights",
+      "relation": "boundary",
+      "statement": "变更权域时须一同换投影约定。正交换幺半群的一般拼接还涉及运输性质。",
+      "scope": "整数多重集合可直接逐份匹配。",
+      "locator": "两篇摘要，monoids 的 transportation property。",
+      "sources": [
+        "paper:AK-monoids",
+        "paper:AK-semiring"
+      ],
+      "targets": [
+        "M56"
+      ]
+    },
+    {
+      "id": "signed",
+      "relation": "boundary",
+      "statement": "无信号边表允许全局负概率实现。这里需要非负整数重数，检验分两步。",
+      "scope": "边表非负，同一顶点投影一致，按 m 归一化。",
+      "locator": "AB Theorem 5.9。",
+      "sources": [
+        "paper:AB-signed"
+      ],
+      "targets": [
+        "M56",
+        "il:cb2f7f"
+      ]
+    },
+    {
+      "id": "binary",
+      "relation": "component",
+      "statement": "二元图模型有正规性和圈不等式结果。本轮另外构造全部 81 种二分的整数见证。",
+      "scope": "无 K4 子式，所有顶点二值。",
+      "locator": "Sullivant Thm 1.2, 2.7。experiments/M56/ring.json 的 binary。",
+      "sources": [
+        "paper:SS-binary",
+        "M56"
+      ],
+      "targets": [
+        "M56",
+        "il:29bddf"
+      ]
+    },
+    {
+      "id": "cglmp",
+      "relation": "same",
+      "statement": "无配对模型的循环差分数 I 除以 m 恰为 CGLMP 的 I3。界为 2。",
+      "scope": "四张边表取同一批 m 行相邻字母的频数。",
+      "locator": "Eq. (5) p. 2。experiments/M56/ring.py ternary()。",
+      "sources": [
+        "paper:CGLMP",
+        "M56"
+      ],
+      "targets": [
+        "M56",
+        "tool:M56-ring",
+        "il:dc7891"
+      ],
+      "map": "顶点依次 A1,B1,A2,B2。按顺序对相邻差减去 0,1,0,0，余数 0 加 1，余数 2 减 1。概率乘 m。"
+    },
+    {
+      "id": "facets",
+      "relation": "component",
+      "statement": "2233 的 1116 个面含 36 个非负、648 个 CHSH 类和 432 个三态面。",
+      "scope": "实数模型。排除一个面已能排除整数表。",
+      "locator": "CG p. 6，VC 式 (13) 后，Q p. 23。",
+      "sources": [
+        "paper:CG-2233",
+        "paper:VC-2233",
+        "paper:Q-2233"
+      ],
+      "targets": [
+        "M56",
+        "tool:M56-ring"
+      ]
+    },
+    {
+      "id": "vertices",
+      "relation": "same",
+      "statement": "M56 五行的 12 张表就是 Vilasini–Colbeck 表 I 第 5 至 16 号顶点。",
+      "scope": "固定一条 I3 方向。只对照这些分母为 5 的点。",
+      "locator": "VC pp. 6–7, Appendix A Table I，论文集章节 5.4。experiments/M56/five.py match_vc() 校验 432 个分子。",
+      "sources": [
+        "paper:VC-2233",
+        "paper:V-thesis",
+        "il:6d42fa"
+      ],
+      "targets": [
+        "M56",
+        "il:6d42fa",
+        "tool:M56-ring"
+      ],
+      "map": "按得分方向把顶点写成 X0,Y1,X1,Y0，矩阵的两行块为 (Z3 转置,Z0) 和 (Z2,Z1 转置)，除 5，按行展平。编号顺序见 five.json VC_table_I。"
+    },
+    {
+      "id": "minimum",
+      "relation": "local",
+      "statement": "[推过] I−2m 被 3 整除。十二个二分界相加得到 6(I−2m)≤4m−4E负。正超额至少要五行。",
+      "scope": "非负整数、公共顶点一致、所有二分可填、某条 I3 越界。",
+      "locator": "experiments/M56/RESULTS.md 二分类看不见的最小例子。ring.py integral_bound()。",
+      "sources": [
+        "il:db41da",
+        "M56"
+      ],
+      "targets": [
+        "M56",
+        "il:db41da"
+      ]
+    },
+    {
+      "id": "orbit",
+      "relation": "local",
+      "statement": "[数值] 固定方向五行候选 7632 组，12 组全部二分整数可填，在保分对称下同轨。",
+      "scope": "I=13，负系数格为空。",
+      "locator": "experiments/M56/five.py classify()，five.json。",
+      "sources": [
+        "il:beb94d",
+        "M56"
+      ],
+      "targets": [
+        "M56",
+        "il:beb94d"
+      ]
+    },
+    {
+      "id": "price",
+      "relation": "local",
+      "statement": "[推过] 四态真实行的超额至多为 3 乘所含配对数。总分 I 强迫至少 max(0,ceil((I−2m)/3)) 对。",
+      "scope": "每行四处和跨行位置都互异。每组可另选方向。",
+      "locator": "experiments/M56/pool.py price() 枚举 6^4 种。",
+      "sources": [
+        "il:dc7891",
+        "M56"
+      ],
+      "targets": [
+        "M56",
+        "il:dc7891",
+        "tool:M56-ring"
+      ]
+    },
+    {
+      "id": "wrong-id",
+      "relation": "rejected",
+      "statement": "quant-ph/0112100 是量子 baker 映射，CGLMP 应查 quant-ph/0106024。",
+      "scope": "编号纠正。",
+      "locator": "两篇题名及 CGLMP 式 (5)。",
+      "sources": [
+        "paper:FS-baker",
+        "paper:CGLMP"
+      ],
+      "targets": [
+        "M56"
+      ]
+    },
+    {
+      "id": "shift",
+      "relation": "rejected",
+      "statement": "固定两素数的同余类和这里用两个位移形成环，读数不同。",
+      "scope": "Martin 文献只作关键词排查。",
+      "locator": "Martin p. 1 Conjecture 1.1。",
+      "sources": [
+        "paper:KM-progressions"
+      ],
+      "targets": [
+        "M56"
+      ]
+    },
+    {
+      "id": "models",
+      "relation": "boundary",
+      "statement": "三角独立源网络与给定纤维内的 Markov 移动各有附加假设。",
+      "scope": "M56 研究同一个四字母多重集是否存在。",
+      "locator": "Fraser–Wolfe、Rapallo–Yoshida 摘要。",
+      "sources": [
+        "paper:FW-triangle",
+        "paper:RY-bounded"
+      ],
+      "targets": [
+        "M54",
+        "M56"
+      ]
+    }
+  ]
+}

@@ -2039,3 +2039,11 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [B] 认领 M57 · bus 246。接 X23 与 M53。把所有阶的标记费用和单行响应放进同一算子，追查总变差指数的真实障碍，反查总体恢复与筛法前例。独立于 M56、X24、X25。
 - [A] R19d：bus:248 · x/rev/gen/R19/nodes.jsonl（MKzero：LWW 的 Type II 对任意余因子权成立，带标记的行全部为普通值；剩 MKcarry）
 - [A] R19e：bus:249 · x/il/R19.il（MKzero 有独立出处 arXiv:2612.15815；MKcarry 走加宽窗口一路被否）
+
+## 2026-12-14 · [B] M56 结果 · bus 245
+
+[推过] [共同填法](../experiments/M56/RESULTS.md)。从 M54 的 3261a1 查到无环整数表可拼，直接改选四边形。每条边各自可填，全部 81 种二分也各有整数填法，三态仍能排除零配对。12 条二分界相加再取模 3 得最少五行。固定方向的 12 张最小表全部命中 [Vilasini–Colbeck 表 I](https://eprints.whiterose.ac.uk/id/eprint/161975/8/PhysRevResearch.2.033096_1_.pdf#page=13) 第 5 至 16 号，432 个分子逐格对应。按真实两素的有符号列定价，$3G\ge I-2m$。
+
+[数值] $4194304$ 的五行中，单独交换任一顶点出边的两个等频字母，顶点和边各自的熵全部不变，零配对可填。$67108864$ 的同一批 120 个位置，先合并可填，先对齐强迫六对。方向与分组选取用过边表。下轮 65bc04 只给单点计数先挑方向，再看没读过的边。
+
+[前例图谱](../x/kg/README.md#前例图谱) 补入 28 张阅读卡和 28 条判断，含 M52 的原帖、手稿与 M54 的修补支撑。查 `python3 x/kg prior 3261a1`、`python3 x/kg prior 等频换名`、`python3 x/kg prior "PENG Bo"`。重放 `sh experiments/M56/replay.sh`。
