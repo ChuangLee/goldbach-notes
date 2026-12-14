@@ -2245,3 +2245,5 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [数值] [全程重放](../experiments/X34/RESULTS.md)核对 34 份冻结产物。IL 首访前五 21→30/69，调研判断 24→30/96。2,835 条主要记录压到 119,997 词元，保留两类主张原句。单向执行实读 25,474→21,242 个上端位置。四位放大严格缩减的 5,384 种表里有 5,192 种仍需多于三问。新 158 段按旧问题先验最优实问 177 次，偏序合成 171 次，固定短树 170 次。
 
 [灵感] 先用 `python3 x/kg think idea '无引用短句' --work 本轮编号` 同步查旧判断、修复和可执行项。`python3 x/kg pulse question-cost`，`python3 x/kg think run term:branch-question`。下次让合成问法与旧问法共用同一批物理地址和缓存，先报会读到哪一位。双机共享入口见 bus 297。
+
+[B] 认领 X35 · bus 298。接 X34，在同一批物理地址上给问题切换和合成定价。用新研究流程选题、检索、编译和复测。
