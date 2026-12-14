@@ -65,7 +65,7 @@ struct Strategy {
         return mass+sum/d;
     }
     Strategy(const Graph &graph,int yes,int den,bool orders):g(graph),table(orders?0:g.rows.size()),u(yes),d(den),mass(1) {
-        for(U i=0;i<g.width;i++) mass*=d; // 24 * 4^25 < 2^55
+        if(!orders) for(U i=0;i<g.width;i++) mass*=d; // 24 * 4^25 < 2^55
         for(U i=0;i<table.size();i++) solve(i);
     }
     void solve(U k) {
@@ -135,14 +135,21 @@ struct Strategy {
         } while(std::next_permutation(order.begin(),order.end()));
         assert(i==120);
         std::vector<Orders> result(g.rows.size());
-        std::vector<W> cost(g.rows.size(),0);
+        // The full duplicate envelope includes 30 sites. Its value times
+        // 4^30 can exceed 64 bits. Every conditional subcube divides exactly.
+        using Wide=__uint128_t;
+        const int shift=d==4?2:1;
+        Wide base=Wide(1)<<(shift*g.width);
+        std::vector<Wide> cost(g.rows.size(),0);
         for(U k=0;k<g.rows.size();k++) {
             auto &v=g.rows[k];
             if(!v.live) { result[k].set(); continue; }
-            cost[k]=INF;
+            cost[k]=~Wide(0);
             for(U t=v.start;t<v.end;t++) {
                 auto &m=g.edges[t];
-                W price=fee(cost[m.a],cost[m.b]);
+                Wide sum=(d-u)*cost[m.a]+u*cost[m.b];
+                assert(!(sum&(d-1)));
+                Wide price=base+(sum>>shift);
                 if(price<cost[k]) {
                     cost[k]=price;
                     result[k].reset();
@@ -248,7 +255,7 @@ int main(int argc,char **argv) {
             if(!(std::cin>>pair) || !active || active>=ALL || (pair&~active))
                 throw std::runtime_error("invalid mask");
             Position p{active,0,pair};
-            if(p.width()>24) throw std::runtime_error("too many addresses");
+            if(p.width()>(orders?32:24)) throw std::runtime_error("too many addresses");
             g.width=std::max(g.width,U(p.width()));
             requests.push_back(p);
             roots.push_back(g.visit(p));

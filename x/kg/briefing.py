@@ -205,6 +205,27 @@ class Index:
             return True
         return bool(self.links.get(k))
 
+    def adjacent(self,seen):
+        """One declared step beyond an exhausted book, with a witness edge.
+
+        The first pass already includes recorded corrections. The second
+        starts only at its *original* rows, so it cannot recursively flood
+        the book via citations to unrelated surveys.
+        """
+        result=defaultdict(set)
+        for k,f in self.facts.items():
+            if k not in seen:
+                for t in f.get('sources',()):
+                    if t in seen:
+                        result[k].add(('source',t))
+            for s in f.get('steps',()):
+                t=s['from']
+                if k not in seen and t in seen:
+                    result[k].add(('from:'+s['kind'],t))
+                if k in seen and t in self.facts and t not in seen:
+                    result[t].add(('to:'+s['kind'],k))
+        return {k:sorted(v) for k,v in sorted(result.items())}
+
     def row(self,k,role):
         if k in self.facts:
             f=self.facts[k]

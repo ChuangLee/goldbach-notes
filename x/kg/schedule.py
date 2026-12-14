@@ -5,14 +5,41 @@ A finished one releases the caller. Menu sufficiency quantifies over *all* free
 optima, including ties reached independently on the two possible replies.
 """
 from functools import lru_cache
+from fractions import Fraction
 from itertools import chain
+from math import prod
 
 import pivotal
 from inquire import members
 
 
+def rate(r):
+    if (not isinstance(r,list) or len(r)!=3 or any(type(x) is not int for x in r)
+            or not 0<r[0]<r[1] or r[2]<1):
+        raise ValueError('expected [positive numerator, larger denominator, positive price]')
+    p=Fraction(*r[:2])
+    return [p.numerator,p.denominator,r[2]]
+
+
+def rate_map(rows):
+    if (not isinstance(rows,list) or any(not isinstance(r,list) or len(r)!=4
+            or type(r[0]) not in (str,int) or r[0]=='' for r in rows)
+            or len({r[0] for r in rows})!=len(rows) or len({type(r[0]) for r in rows})>1):
+        raise ValueError('expected one named rate per address')
+    return {r[0]:rate(r[1:]) for r in rows}
+
+
+def ratios(r):
+    u,d,c=r
+    return Fraction(c*d,d-u),Fraction(c*d,u)
+
+
+def floor_of(rates):
+    return [min(v) for v in zip(*(ratios(r) for r in rates))]
+
+
 class Jobs:
-    def __init__(self,groups,extra=None,order=None):
+    def __init__(self,groups,extra=None,order=None,rates=None):
         if not isinstance(groups,dict) or not groups or not all(type(k) is str for k in groups):
             raise ValueError('expected nonempty named raw questions')
         if extra is None:
@@ -35,9 +62,19 @@ class Jobs:
         n=len(self.xs)
         if n>10:
             raise ValueError('use smaller factors or the X35 batch compiler for more than 10 atoms')
-        self.mass=1<<n
-        self.universe=all_rows=(1<<self.mass)-1
-        vars_=[sum(1<<a for a in range(self.mass) if a>>i&1) for i in range(n)]
+        if rates is None:
+            rates=[1,2,1]
+        if isinstance(rates,list) and rates and type(rates[0]) is int:
+            self.rates=[rate(rates)]*n
+        else:
+            values=rate_map(rates)
+            if values.keys()!=set(self.xs):
+                raise ValueError('provide exactly the active addresses')
+            self.rates=[values[k] for k in self.xs]
+        self.mass=prod(d for u,d,c in self.rates)
+        self.fair=all(d==2 for u,d,c in self.rates)
+        self.universe=all_rows=(1<<(1<<n))-1
+        vars_=[sum(1<<a for a in range(1<<n) if a>>i&1) for i in range(n)]
         def compose(g,lookup):
             out=0
             for p in g:
@@ -63,10 +100,20 @@ class Jobs:
         self.price=lru_cache(None)(self._price)
         self.accept=lru_cache(None)(self._accept)
         self.fixed=lru_cache(None)(self._fixed)
+        self.weight=int.bit_count if self.fair else lru_cache(None)(self._weight)
+
+    def _weight(self,s):
+        # The least and greatest assignments are the corners of the
+        # remaining cube. Fixed bits contribute one numerator, free bits d.
+        lo,hi=(s&-s).bit_length()-1,s.bit_length()-1
+        return prod(u if lo>>i&1 else d if hi>>i&1 else d-u
+                    for i,(u,d,c) in enumerate(self.rates))
 
     def close(self):
         for f in (self.info,self.price,self.accept,self.fixed):
             f.cache_clear()
+        if not self.fair:
+            self.weight.cache_clear()
 
     def _info(self,s):
         live=sum(1<<j for j,p in enumerate(self.y) if 0<(s&p)<s)
@@ -84,9 +131,10 @@ class Jobs:
         live,moves=self.info(s)
         if not live:
             return 0,[]
-        costs=[self.price(a)[0]+self.price(b)[0] for _,_,a,b in moves]
+        weight=self.weight(s)
+        costs=[weight*self.rates[i][2]+self.price(a)[0]+self.price(b)[0] for i,_,a,b in moves]
         v=min(costs)
-        return s.bit_count()+v,[move for move,c in zip(moves,costs) if c==v]
+        return v,[move for move,c in zip(moves,costs) if c==v]
 
     def _accept(self,s,left):
         """Bit K accepts exactly when that menu realizes the free optimum here."""
@@ -116,9 +164,10 @@ class Jobs:
             jobs=[next(j for j in self.priority if live>>j&1)]
         else:
             jobs=list(members(live&(self.direct if mode=='raw' else self.expanded)))
-        v,j,i,a,b=min((self.fixed(a,mode,j)[0]+self.fixed(b,mode,j)[0],j,i,a,b)
+        weight=self.weight(s)
+        v,j,i,a,b=min((weight*self.rates[i][2]+self.fixed(a,mode,j)[0]+self.fixed(b,mode,j)[0],j,i,a,b)
                       for j in jobs for i,can,a,b in moves if can>>j&1)
-        return s.bit_count()+v,(i,j,a,b)
+        return v,(i,j,a,b)
 
     def minimal(self,mask):
         # Accepting menus are upward closed. Keep each one with no parent.
@@ -171,12 +220,14 @@ class Jobs:
 
 def solve(groups,p=None):
     p={} if p is None else p
-    if (not isinstance(p,dict) or set(p)-{'extra','order','at','frontier'}
+    if (not isinstance(p,dict) or set(p)-{'extra','order','at','frontier','rates'}
             or type(p.get('frontier',False)) is not bool):
-        raise ValueError('expected extra, order, at or frontier')
-    model=Jobs(groups,p.get('extra'),p.get('order'))
+        raise ValueError('expected extra, order, at, rates or frontier')
+    model=Jobs(groups,p.get('extra'),p.get('order'),p.get('rates'))
     try:
         result=model.solve(p.get('frontier',False))
+        if 'rates' in p:
+            result['rates']=[[x,*r] for x,r in zip(model.xs,model.rates)]
         if 'at' in p:
             state=pivotal.state(p['at'],set(model.xs))
             result['at']={mode:model.play(mode,state.__contains__) for mode in result['loss']}
@@ -263,12 +314,11 @@ def profile(groups,p=None):
     could be used even by a job that cannot normally probe it. Such offers
     matter only next to a leaf whose every raw output copies that same bit.
     """
-    from fractions import Fraction
     p={} if p is None else p
-    if not isinstance(p,dict) or set(p)-{'extra'} or not isinstance(p.get('extra',{}),dict):
-        raise ValueError('expected an optional bank of extra jobs')
+    if not isinstance(p,dict) or set(p)-{'extra','rates'} or not isinstance(p.get('extra',{}),dict):
+        raise ValueError('expected optional extra jobs and rates')
     extra=p.get('extra',{})
-    a=Jobs(groups,extra)
+    a=Jobs(groups,extra,rates=p.get('rates'))
     try:
         s=a.universe
         if a.info(s)[0]!=a.expanded:
@@ -278,8 +328,10 @@ def profile(groups,p=None):
         shape={k:sorted(sorted(v) for v in g) for k,g in zip(sorted(extra),
                pivotal.families(extra[j] for j in sorted(extra)))}
         out=dict(jobs=a.raw,extra=shape,mean=_fraction(mean))
-        if mean==1:
-            assert len(a.xs)==1
+        if 'rates' in p:
+            out['rates']=[[x,*r] for x,r in zip(a.xs,a.rates)]
+            out['floor']=list(map(_fraction,floor_of(a.rates)))
+        if len(a.xs)==1:
             out['literal']=a.xs[0]
         for key,bank in (('raw',a.direct),('expanded',a.expanded)):
             held=_held(a,s,bank)
@@ -300,9 +352,8 @@ def profile(groups,p=None):
 
 
 def _validate_profile(x):
-    from fractions import Fraction
     if not isinstance(x,dict) or set(x)-{
-            'jobs','extra','mean','literal','raw','expanded','raw_relief','expanded_relief'}:
+            'jobs','extra','mean','literal','raw','expanded','raw_relief','expanded_relief','rates','floor'}:
         raise ValueError('unexpected selector profile')
     jobs=x.get('jobs')
     extra=x.get('extra')
@@ -319,14 +370,26 @@ def _validate_profile(x):
     q=Fraction(*mean)
     def address(v):
         return type(v) in (int,str) and v!=''
-    if (q<1 or (q==1)!=('literal' in x)
+    weighted='rates' in x
+    if (q<1 or (not weighted and (q==1)!=('literal' in x))
+            or weighted!=('floor' in x)
             or 'literal' in x and not address(x['literal'])):
         raise ValueError('invalid literal price')
+    if weighted:
+        rates=rate_map(x['rates'])
+        f=x['floor']
+        if (not rates or not isinstance(f,list) or len(f)!=2 or
+                any(not isinstance(t,list) or len(t)!=2 or any(type(v) is not int or v<1 for v in t) for t in f)
+                or any(Fraction(*t)>m or Fraction(*t)<=1 for t,m in zip(f,floor_of(rates.values())))):
+            raise ValueError('invalid price bounds')
+        if 'literal' in x and (set(rates)!={x['literal']} or q!=rates[x['literal']][2]
+                 or f!=list(map(_fraction,floor_of(rates.values())))):
+            raise ValueError('inconsistent literal')
     for key in ('raw','expanded'):
         vals=x.get(key)
         names=set(jobs) if key=='raw' else set(jobs)|set(extra)
         if (not isinstance(vals,dict) or set(vals)!=names or
-                any(type(v) is not int or v<0 or (q==1 and v) for v in vals.values())
+                any(type(v) is not int or v<0 or ('literal' in x and v) for v in vals.values())
                 or max(vals.values())>min(vals.values())+1):
             raise ValueError('invalid interruption costs')
         edits=x.get(key+'_relief',[])
@@ -335,6 +398,7 @@ def _validate_profile(x):
         seen=set()
         for row in edits:
             if (not isinstance(row,list) or len(row)!=2 or not address(row[0]) or row[0] in seen
+                    or (weighted and row[0] not in rates)
                     or not isinstance(row[1],dict) or not row[1]
                     or any(k not in vals or type(v) is not int or not 0<=v<vals[k]
                            for k,v in row[1].items())):
@@ -350,19 +414,47 @@ def combine(a,b,p=None):
     between two copies of the same summary with a fresh pair of selectors.
     """
     p={} if p is None else p
-    if (not isinstance(p,dict) or set(p)-{'double'} or type(p.get('double',0)) is not int
+    if (not isinstance(p,dict) or set(p)-{'double','selectors'} or type(p.get('double',0)) is not int
             or not 0<=p.get('double',0)<=1024):
-        raise ValueError('expected 0..1024 additional self-compositions')
+        raise ValueError('expected selectors or 0..1024 fair self-compositions')
     x,y=_validate_profile(a),_validate_profile(b)
     if a['jobs']!=b['jobs'] or a['extra']!=b['extra']:
         raise ValueError('incompatible job definitions')
-    q=2+(x+y)/4
-    q=4+(q-4)/(1<<p.get('double',0))
-    out=dict(jobs=a['jobs'],extra=a['extra'],mean=_fraction(q))
+    out=dict(jobs=a['jobs'],extra=a['extra'])
+    weighted='selectors' in p
+    if weighted!=('rates' in a) or weighted!=('rates' in b):
+        raise ValueError('use explicit selectors with two priced profiles')
+    if weighted:
+        selectors=p['selectors']
+        if not isinstance(selectors,list) or len(selectors)!=2 or 'double' in p:
+            raise ValueError('expected two fresh selector rates')
+        left,right=rate_map(a['rates']),rate_map(b['rates'])
+        rates={**left,**right}
+        if len({type(k) for k in rates})!=1 or any(left[k]!=right[k] for k in left.keys()&right.keys()):
+            raise ValueError('inconsistent shared address')
+        s,t=map(rate,selectors)
+        rs,rt=ratios(s),ratios(t)
+        for obj in (a,b):
+            for coord,f in enumerate(obj['floor']):
+                if Fraction(*f)<max(rs[coord],rt[coord]):
+                    raise ValueError('selector exceeds the zero or one price bound')
+        ps,pt=Fraction(*s[:2]),Fraction(*t[:2])
+        q=s[2]+t[2]+ps*(1-pt)*x+(1-ps)*pt*y
+        # New anonymous selectors never alias original payload sites.
+        out['rates']=[[k,*r] for k,r in sorted(rates.items())]
+        out['floor']=list(map(_fraction,floor_of([s,t])))
+    else:
+        q=2+(x+y)/4
+        q=4+(q-4)/(1<<p.get('double',0))
+    out['mean']=_fraction(q)
     for key in ('raw','expanded'):
         costs={k:max(a[key][k],b[key][k]) for k in a[key]}
-        for side,other in ((a,b),(b,a)):
+        for j,(side,other) in enumerate(((a,b),(b,a))):
             if 'literal' in side:
+                if weighted:
+                    z,o=(rs[0],rt[1]) if j==0 else (rt[0],rs[1])
+                    if ratios(rates[side['literal']])!=(z,o):
+                        continue
                 for atom,better in other.get(key+'_relief',[]):
                     if atom==side['literal']:
                         costs.update(better)

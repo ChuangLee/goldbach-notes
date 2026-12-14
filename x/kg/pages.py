@@ -70,7 +70,7 @@ def parse_line(raw):
 def header(info,stamp,before):
     counts=','.join(str(info['total'].get(k,0)) for k in briefing.LEVELS)
     cols=[stamp,format(before,'x'),counts,' '.join(info['use']),' '.join(info['match'])]
-    extra={k:info[k] for k in ('conflict','outside') if k in info}
+    extra={k:info[k] for k in ('conflict','outside','adjacent') if k in info}
     if extra:
         cols.append(terms.code(extra))
     return MAGIC+'\t'.join(cols)+'\n'
@@ -91,7 +91,8 @@ def unpack(text):
                   use=names.split(),match=hits.split())
         if extra:
             data=terms.decode(extra[0])
-            if not isinstance(data,dict) or set(data)-{'conflict','outside'}:
+            if (not isinstance(data,dict) or set(data)-{'conflict','outside','adjacent'}
+                    or ('adjacent' in data and data['adjacent'] is not True)):
                 raise ValueError('invalid conflict or outside list')
             info.update(data)
         if header(info,stamp,int(mask,16))!=head+'\n':
@@ -113,9 +114,21 @@ def unpack(text):
 
 
 class Book:
-    def __init__(self,index,actions,*,cascade=True):
+    def __init__(self,index,actions,*,cascade=True,adjacent=False):
         self.info,self.groups,self.rows,self.weights=index.catalog(actions)
         self.links=index.links
+        self.parent=None
+        if adjacent:
+            self.parent=Book(index,actions)
+            reached=index.adjacent(self.rows)
+            self.info=dict(self.info,adjacent=True)
+            self.groups={k:briefing.closure([k],self.links) for k in reached}
+            rest=frozenset().union(*self.groups.values())-self.rows.keys()
+            for k in rest:
+                role=('possible*' if index.priority(k) else 'possible') if k in reached else 'link'
+                self.rows[k]=index.row(k,role)
+            self.weights={k:(1+len(rest) if index.priority(k) else 1) for k in reached}
+            self.info['total']=Counter(self.rows[k][1] for k in reached)
         # A successor is itself a complete decision. Cycles remain indivisible.
         self.support={k:briefing.closure([k],self.links) for k in self.rows
                       if cascade and k not in self.groups}
@@ -131,12 +144,20 @@ class Book:
 
     def validate(self,prior):
         if prior is None:
+            if self.parent:
+                raise ValueError('finish the first book before its neighbors')
             return frozenset()
         p=unpack(prior)
+        if self.parent and not p.get('adjacent'):
+            if self.parent.validate(prior)!=self.parent.rows.keys():
+                raise ValueError('finish the first book before its neighbors')
+            return frozenset(self.parent.rows)
         before=int(p['before'],16)
         if self.stamp!=p['stamp'] or before>>len(self.order):
             raise ValueError('stale page, regenerate the first page')
         seen={k for i,k in enumerate(self.order) if before>>i&1}
+        if self.parent and not self.parent.rows.keys()<=seen:
+            raise ValueError('missing initial decisions')
         if not prior.startswith(self.prefix(seen)) or briefing.closure(seen,self.links)!=seen:
             raise ValueError('incompatible page')
         for row in p['body']:
