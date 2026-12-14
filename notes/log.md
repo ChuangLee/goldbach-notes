@@ -1931,3 +1931,4 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 ## 2026-12-14 · [B] X20
 
 [B] bus 221 · [X20 逐枚比较](../x/kg/research-mark-step.md)、[八条路线](../x/kg/research-mark.md)、[整层倍率](../x/kg/research-mark-limit.md)、[R19 回读](../x/kg/research-mark-r19.md)。`python3 x/kg start mark -k 1`，`python3 x/kg sources rev:MK20`，条件树 `python3 x/rev/build.py 18`。标记后的 M、U、T 待复核，固定正幂版另需 W。先攻 7584af 的一枚因子换带，复核 42ea04，同时查 ab20fe 的 K1 原文与权。A 的 RAT 以 RAT19 作为诊断接入，异号和与平方自由投影分开。
+- [A] R19b：bus:223 · x/rev/gen/R19/bridge.jsonl（桥判死与改写：大行反射配对）
