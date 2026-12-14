@@ -158,7 +158,11 @@ def inspect(p,only=None,at=None,mix=None,mod=None,minimum=False):
     return out
 
 
-def query(db,key=None,**kwargs):
+def load_panel(db,key):
+    return query(db,key,_panel=True)
+
+
+def query(db,key=None,_panel=False,**kwargs):
     available = {}
     for k,raw,location in db.execute("select id,body,path from node where kind='fiber' order by id"):
         meta = json.loads(raw)
@@ -171,6 +175,9 @@ def query(db,key=None,**kwargs):
         p = json.loads(data)
         check_sources(p)
         if key:
+            if _panel:
+                validate(p)
+                return p,meta['sha256']
             return inspect(p,**kwargs)
         available[k] = dict(samples=meta['n'],target=meta['target'],reads=meta['reads'])
     if key:

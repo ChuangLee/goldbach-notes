@@ -1,0 +1,259 @@
+{
+  "id": "M67-zero",
+  "date": "2026-12-14",
+  "question": "所有单侧直方图能否来自一张完全无同址配对的表？哪些阶数保证正下界？",
+  "targets": [
+    "M67",
+    "M64",
+    "rev:M67null",
+    "rev:M67floor",
+    "tool:M67-trade",
+    "task:site-trade"
+  ],
+  "aliases": [
+    "零配对",
+    "zero hits",
+    "反演",
+    "disjointness",
+    "signed extension",
+    "transversal",
+    "结构零",
+    "Möbius",
+    "四阶",
+    "Bell",
+    "structural zeros"
+  ],
+  "queries": [
+    "set disjointness same marginals all transversal projections binary strings locally indistinguishable distributions",
+    "Bell polytope signed local extension uniqueness marginal",
+    "binary contingency tables structural zeros fixed margins trades",
+    "integer programming minimum cell bounds contingency tables gaps"
+  ],
+  "scope": "N=65580，步长 210，710 行。每一份报告独立提供，底层字对允许任意重数。",
+  "next": "冻结原位四阶价格，用同一多项式比较新偶数及循环对照。",
+  "reading_log": {
+    "read": [
+      "paper:M67-bell",
+      "paper:M67-adiabatic",
+      "paper:M67-sat",
+      "paper:M67-gaps",
+      "paper:M67-dimension",
+      "paper:M67-sampling"
+    ],
+    "reused": [
+      "paper:AB-signed",
+      "paper:MIT-LP-dual"
+    ],
+    "pending": []
+  },
+  "facts": [
+    {
+      "id": "related",
+      "relation": "component",
+      "statement": "[推过] 相容边际的有符号延拓已有一般框架。此处限制每个位置禁用双一，三列构成整基。",
+      "scope": "全选择子二值报告。",
+      "locator": "AB-signed 定理 5.9 与新读摘要。",
+      "sources": [
+        "paper:AB-signed",
+        "paper:M67-bell",
+        "paper:M67-adiabatic",
+        "paper:M67-sat"
+      ],
+      "targets": [
+        "rev:M67null"
+      ],
+      "steps": [
+        {
+          "from": "fact:M64-price.space",
+          "kind": "translate",
+          "move": "将对手限定为零配对支持。",
+          "guard": "只引用有符号框架，量子谱隙文献为编号误命中。"
+        }
+      ]
+    },
+    {
+      "id": "invert",
+      "relation": "local",
+      "statement": "[证过] 任意维下，所有选择子的共用边际一致时，零配对支持有唯一有符号表。整数报告给出整数表。非负恰好判定自由重填。",
+      "scope": "输入是完整的各投影直方图，不限地址。",
+      "locator": "RESULTS.md 反演，trade.invert。",
+      "sources": [
+        "il:c9e18e",
+        "proc:M67-decode",
+        "tool:M67-trade"
+      ],
+      "targets": [
+        "rev:M67null"
+      ],
+      "steps": [
+        {
+          "from": "fact:M67-zero.related",
+          "kind": "derive",
+          "move": "先提取不重叠矩，再按三元偏序逐位置反演。",
+          "guard": "要求投影完整且相容，额外支持限制须另验。"
+        }
+      ]
+    },
+    {
+      "id": "fraction",
+      "relation": "local",
+      "statement": "[证过] 若一组配对为零，另一组至少 2^-d 的窗口也为零。对角与反对角的均匀分布取等。",
+      "scope": "任意两组等长，d 位全部投影逐份相同。",
+      "locator": "RESULTS.md 普适界。",
+      "sources": [
+        "il:f08eab",
+        "tool:M67-trade"
+      ],
+      "targets": [
+        "rev:M67null"
+      ],
+      "steps": [
+        {
+          "from": "fact:M67-zero.invert",
+          "kind": "derive",
+          "move": "跨选择子合计全零格。",
+          "guard": "各个无配对窗口至少贡献一次。"
+        }
+      ]
+    },
+    {
+      "id": "ten",
+      "relation": "local",
+      "statement": "[数值] 原位零配对对照下，另一组含配对的窗口比例至多 9/10，平均配对次数至多 7/6。两上界分别有地址全异的证人。",
+      "scope": "原位，165 个字对，B 组 G 恒为零。",
+      "locator": "zero.json real，verify.zero。",
+      "sources": [
+        "proc:M67-zero",
+        "proc:M67-decode",
+        "tool:M67-replay",
+        "il:8fc6db"
+      ],
+      "targets": [
+        "rev:M67null"
+      ],
+      "steps": [
+        {
+          "from": "fact:M67-zero.fraction",
+          "kind": "test",
+          "move": "对支持上的含配对指示和总次数分别做上包络。",
+          "guard": "两项各有独立分组。"
+        }
+      ]
+    },
+    {
+      "id": "degree",
+      "relation": "component",
+      "statement": "[推过] 四阶完整报告可用 81 个单侧矩表达。取其线性组合逐字压在 G 下方，即得不依赖跨表行号的下界。",
+      "scope": "N=65580，步长 210，710 行。每一份报告独立提供，底层字对允许任意重数。",
+      "locator": "verify.floors 与 RESULTS.md 正向。",
+      "sources": [
+        "paper:M67-gaps",
+        "paper:M67-dimension",
+        "paper:M67-sampling",
+        "paper:MIT-LP-dual",
+        "tool:M67-replay"
+      ],
+      "targets": [
+        "rev:M67floor"
+      ],
+      "steps": [
+        {
+          "from": "fact:M67-zero.invert",
+          "kind": "repair",
+          "move": "将负格障碍转为适用于全部字的价格。",
+          "guard": "负质量本身不等于配对次数。"
+        }
+      ]
+    },
+    {
+      "id": "real",
+      "relation": "local",
+      "statement": "[数值] 原位按一至四阶累计的最小配对次数为 0、0、3、24。反演的负质量为 26。",
+      "scope": "N=65580，步长 210，710 行。每一份报告独立提供，底层字对允许任意重数。原位。",
+      "locator": "profile.json floors.real，programs.json negative-real。",
+      "sources": [
+        "proc:M67-real-null",
+        "tool:M67-replay",
+        "il:624e85"
+      ],
+      "targets": [
+        "rev:M67floor"
+      ],
+      "steps": [
+        {
+          "from": "fact:M67-zero.degree",
+          "kind": "test",
+          "move": "逐阶核验 256 条计价不等式和达到表。",
+          "guard": "每个起点读四个位置，窗口重复贡献。"
+        }
+      ],
+      "measure": {
+        "metric": "min_pair_total",
+        "target": {
+          "N": 65580,
+          "d": 4,
+          "step": 210,
+          "roll": 0
+        },
+        "domain": {
+          "allow": "all words",
+          "order": 4,
+          "rows": 710
+        },
+        "file": "experiments/M67/profile.json",
+        "sha256": "2ebe82a8ddd4b766ce1ed8adaed34c6bf45c08fd369e9bf295994e2621394a4e",
+        "at": [
+          "floors",
+          "real",
+          3
+        ],
+        "value": 24
+      }
+    },
+    {
+      "id": "rolled",
+      "relation": "boundary",
+      "statement": "[数值] 循环错位按一至四阶累计的最小配对次数为 0、0、3、9。反演的负质量为 9。",
+      "scope": "N=65580，步长 210，710 行。每一份报告独立提供，底层字对允许任意重数。右字循环错位一行。",
+      "locator": "profile.json floors.rolled，programs.json negative-roll。",
+      "sources": [
+        "proc:M67-roll-null",
+        "tool:M67-replay",
+        "il:e9a7b0"
+      ],
+      "targets": [
+        "rev:M67floor"
+      ],
+      "steps": [
+        {
+          "from": "fact:M67-zero.degree",
+          "kind": "test",
+          "move": "单独求错位的逐阶价格并给出达到表。",
+          "guard": "错位的配对不代表目标偶数的分拆。"
+        }
+      ],
+      "measure": {
+        "metric": "min_pair_total",
+        "target": {
+          "N": 65580,
+          "d": 4,
+          "step": 210,
+          "roll": 1
+        },
+        "domain": {
+          "allow": "all words",
+          "order": 4,
+          "rows": 710
+        },
+        "file": "experiments/M67/profile.json",
+        "sha256": "2ebe82a8ddd4b766ce1ed8adaed34c6bf45c08fd369e9bf295994e2621394a4e",
+        "at": [
+          "floors",
+          "rolled",
+          3
+        ],
+        "value": 9
+      }
+    }
+  ]
+}

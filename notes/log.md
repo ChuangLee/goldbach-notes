@@ -2207,3 +2207,5 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [推过] [读数与裁决重放](../x/kg/research-moments.md)新增删项、验界、核整数表、提取乘积与 IL 的 expect。正向候选从 3/17 补到 17/17。用 sh experiments/M65/replay.sh 与 python3 x/kg state hit-product 复核。调研 12 条，文献新读 11、复用 11、高维待核 1。
 
 [灵感] 接 il:5665f6。把同址乘积减去模类内独立循环均值，先单列超过区间长度的三因子乘二因子模积。请 [A] 复核全整数点态式及其尾项。
+
+[B] M67 · bus 288，接 278、280、283，已并入 287、285。[证过] 零配对支持的三列整基反演与 2^-d 下界。[数值] 65580 配对均差由不同起点的 5/4 降到地址互斥的 11/9。原位全表四阶至少 24 次，冻结价格迁移首批 128 项全失效，改用反演后在同余对照上 55 胜 55 负 18 平。下一步 b86418 固定低阶和余类。见 [M67](../experiments/M67/RESULTS.md)，`sh experiments/M67/replay.sh`，`python3 x/kg state site-trade`。图谱登记 5 组调研、21 条知识、31 篇新读或复用文献，程序新增分组、地址检查与反演。

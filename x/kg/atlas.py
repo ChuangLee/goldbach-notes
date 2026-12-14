@@ -385,6 +385,18 @@ def populate(db, fingerprint):
         node(key,'project',row['question'],row,'x/kg/projects.jsonl')
         link(key,'uses',*row['uses'])
         link(key,'target',row['target'])
+    # Only explicitly selected task inputs may form a comparison set.
+    inputs = {t['id']:set(t['uses']) for t in records('x/kg/projects.jsonl')}
+    grouped = set()
+    for row in records('x/kg/controls.jsonl'):
+        name,controls = row['task'],row['ids']
+        if (name in grouped or name not in inputs or not isinstance(controls,list)
+                or len(controls)<2 or not all(isinstance(k,str) and k.startswith(('fiber:','case:','proc:'))
+                                          and k in inputs[name] for k in controls)
+                or len(set(controls))!=len(controls)):
+            raise ValueError('invalid comparison group '+name)
+        grouped.add(name)
+        link('task:'+name,'control',*controls)
     for i, row in enumerate(records('x/kg/events.jsonl'),1):
         key = 'event:'+str(i)
         node(key,'event',row['event'],row,'x/kg/events.jsonl')
@@ -472,6 +484,16 @@ def populate(db, fingerprint):
 
 
 def connect(force=False, cache=None):
+    # Staging new research changes the tracked document list. Recompute a fresh
+    # snapshot once on concurrent edits. Schema and data errors still propagate.
+    for _ in range(2):
+        db = _snapshot(force,cache)
+        if db is not None:
+            return db
+    raise ValueError('索引输入在两次构建期间均有变化，请重试')
+
+
+def _snapshot(force,cache):
     cache = Path(cache or HOME / '.cache')
     cache.mkdir(exist_ok=True,parents=True)
     path = cache / 'atlas.db'
@@ -490,7 +512,7 @@ def connect(force=False, cache=None):
         finally:
             db.close()
         if key != digest():
-            raise ValueError('索引输入在构建期间变化，请重试')
+            return None
         os.replace(tmp,path)
     finally:
         Path(tmp).unlink(missing_ok=True)

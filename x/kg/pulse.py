@@ -304,6 +304,9 @@ def frame(db, focus=None, role='lead', limit=4096):
             if m is not None:
                 rows[k] = measure.check(m)
     import memory
+    checks = memory.controls(db,header['focus'],direct)
+    if checks:
+        header['controls'] = checks
     spec = memory.request(header,order,direct,list(rows))
     return memory.project(spec,lambda k:evidence(db,k),rows)
 
@@ -392,7 +395,8 @@ def fuse(db, answers):
                 state = {k:v for k,v in h['agenda'].items() if k not in ('active','carried')}
                 return dict(h,agenda=state)
             def current(k):
-                if 'measurement_base' in view['header'] and k.startswith('fact:'):
+                if (k in view['header'].get('controls',{}).get('ids',[]) or
+                        'measurement_base' in view['header'] and k.startswith('fact:')):
                     # A projected measurement is usable only in its exact scope.
                     return live['cards'].get(k)
                 return evidence(db,k)

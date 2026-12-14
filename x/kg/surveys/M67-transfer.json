@@ -1,0 +1,133 @@
+{
+  "id": "M67-transfer",
+  "date": "2026-12-14",
+  "question": "更换偶数后，固定价格与零配对反演可以识别固定和吗？",
+  "targets": [
+    "M67",
+    "task:site-trade",
+    "tool:M67-transfer",
+    "rev:M67floor"
+  ],
+  "aliases": [
+    "保同余",
+    "无不动点置换",
+    "移植",
+    "fixed witness",
+    "prime patterns",
+    "conditional permutation"
+  ],
+  "queries": [
+    "fixed coefficients Bell inequalities transfer sample correlation witness",
+    "prime tuple singular series local factor average",
+    "conditional permutation exchangeability blocks"
+  ],
+  "scope": "N=65580+210j 或再加二，固定步长 210，窗口随 N 同比例截取。",
+  "next": "固定模 210 和所有低阶投影，寻找允许的右字循环中最小四阶缺口。",
+  "reading_log": {
+    "read": [
+      "paper:M67-local",
+      "paper:M67-witness",
+      "paper:M67-permutation"
+    ],
+    "reused": [
+      "paper:X29-Cond"
+    ],
+    "pending": []
+  },
+  "facts": [
+    {
+      "id": "fixed",
+      "relation": "rejected",
+      "statement": "[数值] 把 65580 的四阶下界直接用于首批 128 个新偶数。原位最高原始分为 −7 和 −27，没有正值。",
+      "scope": "N=65580+210j 或再加二，固定步长 210，窗口随 N 同比例截取。j 为 1 至 64。",
+      "locator": "transfer.json 0、2。",
+      "sources": [
+        "paper:M67-local",
+        "paper:M67-witness",
+        "il:c90432",
+        "tool:M67-transfer"
+      ],
+      "targets": [
+        "task:site-trade"
+      ],
+      "steps": [
+        {
+          "from": "fact:M67-zero.real",
+          "kind": "test",
+          "move": "将对偶价格写成十六个直方图上的定权函数。",
+          "guard": "固定系数，未在新表重拟合。"
+        }
+      ]
+    },
+    {
+      "id": "bank",
+      "relation": "local",
+      "statement": "[数值] 任一反演负格的绝对值给配对次数下界。第二批 128 个新偶数与循环错位全为正。",
+      "scope": "N=65580+210j 或再加二，固定步长 210，窗口随 N 同比例截取。j 为 65 至 128。",
+      "locator": "transfer.json next0 和 next2。",
+      "sources": [
+        "il:1c355c",
+        "tool:M67-trade",
+        "tool:M67-transfer"
+      ],
+      "targets": [
+        "task:site-trade"
+      ],
+      "steps": [
+        {
+          "from": "fact:M67-transfer.fixed",
+          "kind": "repair",
+          "move": "在 81 个预定下界中取最大，单个有配对的行对每格贡献至少 −1。",
+          "guard": "全零组对所有反演格贡献非负。"
+        }
+      ]
+    },
+    {
+      "id": "alias",
+      "relation": "boundary",
+      "statement": "[证过] 循环移一行时，除末行外全部配对和都是 N−2。",
+      "scope": "N=65580+210j 或再加二，固定步长 210，窗口随 N 同比例截取。",
+      "locator": "transfer.py score。",
+      "sources": [
+        "tool:M67-transfer",
+        "il:3810ca"
+      ],
+      "targets": [
+        "task:site-trade"
+      ],
+      "steps": [
+        {
+          "from": "fact:M67-transfer.bank",
+          "kind": "break",
+          "move": "写出循环置换后的左端点与右端点之和。",
+          "guard": "奇数起点连续，步长二。"
+        }
+      ]
+    },
+    {
+      "id": "block",
+      "relation": "boundary",
+      "statement": "[数值] 同余类内循环，第三批 128 个偶数原位 55 胜、55 负、18 平。原位 127 个为正，重排 128 个为正。",
+      "scope": "N=65580+210j 或再加二，固定步长 210，窗口随 N 同比例截取。j 为 129 至 192。",
+      "locator": "transfer.json block0、block2。",
+      "sources": [
+        "paper:X29-Cond",
+        "paper:M67-permutation",
+        "il:de178d",
+        "il:b86418",
+        "tool:M67-transfer"
+      ],
+      "targets": [
+        "task:site-trade"
+      ],
+      "steps": [
+        {
+          "from": "fact:M67-transfer.alias",
+          "kind": "repair",
+          "move": "按模 210 分组，把组内地址按摘要排成单循环。",
+          "guard": "重排完全消除目标固定和，保留两侧单字分布和地址余类。"
+        }
+      ]
+    }
+  ]
+}

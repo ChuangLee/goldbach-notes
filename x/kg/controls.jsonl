@@ -1,0 +1,5 @@
+{"task":"support-price","ids":["case:M64-real","case:M64-rolled","fiber:M64-real","fiber:M64-rolled"]}
+{"task":"rough-cover","ids":["case:X28-cover-bound","case:X28-cover-minimum","case:X28-cover-empty"]}
+{"task":"signed-margins","ids":["case:X28-next","case:X28-edge","case:X28-chain","case:X28-dense"]}
+{"task":"screen-control","ids":["proc:X29-real","proc:X29-right","proc:X29-avoid"]}
+{"task":"site-trade","ids":["proc:M67-real-null","proc:M67-roll-null"]}

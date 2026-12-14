@@ -105,6 +105,26 @@ class Graph(unittest.TestCase):
                 self.assertEqual(atlas.stats(db)['hash'],'new')
                 db.close()
 
+    def test_staging_during_rebuild(self):
+        def build(db,key):
+            db.execute('create table meta(hash text)')
+            db.execute('insert into meta values(?)',(key,))
+            db.commit()
+
+        with tempfile.TemporaryDirectory() as tmp, patch('atlas.populate',side_effect=build) as p:
+            with patch('atlas.digest',side_effect=['a','b','b','b']):
+                db = atlas.connect(cache=tmp)
+                self.assertEqual(db.execute('select hash from meta').fetchone(),('b',))
+                db.close()
+            self.assertEqual(p.call_count,2)
+            with patch('atlas.digest',side_effect=['c','d','d','e']):
+                with self.assertRaisesRegex(ValueError,'两次构建'):
+                    atlas.connect(cache=tmp)
+            with patch('atlas.digest',return_value='b'):
+                atlas.connect(cache=tmp).close()
+            self.assertEqual(p.call_count,4)
+            self.assertEqual([f.name for f in Path(tmp).iterdir()],['atlas.db'])
+
     def test_namespaces_and_paths(self):
         ids = {x for x, in self.db.execute('select id from node')}
         self.assertTrue({'C6','cut:C6','N05','src:N5','M10','src:M10','X05'}<=ids)

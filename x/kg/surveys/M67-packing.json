@@ -1,0 +1,146 @@
+{
+  "id": "M67-packing",
+  "date": "2026-12-14",
+  "question": "同目标分组从允许重复改成起点全异，再改成底层整数全异，锐界如何变化？",
+  "targets": [
+    "M67",
+    "M64",
+    "rev:M67pack",
+    "task:support-price",
+    "tool:M67-replay"
+  ],
+  "aliases": [
+    "容量",
+    "bounded contingency tables",
+    "trade",
+    "distinct starts",
+    "overlap",
+    "packing arithmetic progressions"
+  ],
+  "queries": [
+    "trade balanced disjoint margins arithmetic progressions Steiner",
+    "bounded multiset trades Markov bases binary marginal cells",
+    "exact mixed integer programming certificates VIPR safe cuts"
+  ],
+  "scope": "N=65580，全部 710 个奇起点，步长 210，16 份投影直方图分开相等。",
+  "next": "将同类容量条件用于更长窗口，先从禁止重叠的地址集合开始。",
+  "reading_log": {
+    "read": [
+      "paper:M67-ap",
+      "paper:M67-steiner",
+      "paper:M67-VIPR",
+      "paper:M67-cuts"
+    ],
+    "reused": [
+      "paper:RY-bounded",
+      "paper:BO-Graver",
+      "paper:GKKK-trades",
+      "paper:Krotov-gaps",
+      "paper:MIT-LP-dual",
+      "paper:SCIP-exact"
+    ],
+    "pending": []
+  },
+  "facts": [
+    {
+      "id": "relation",
+      "relation": "component",
+      "statement": "[推过] 固定边际的有界列联表和区组交易提供了素材。地址会同时出现在不同的字中，单字容量不能表达这一约束。",
+      "scope": "N=65580，全部 710 个奇起点，步长 210，16 份投影直方图分开相等。",
+      "locator": "文献摘要与 RESULTS.md 抽两组。",
+      "sources": [
+        "paper:M67-ap",
+        "paper:M67-steiner",
+        "paper:RY-bounded",
+        "paper:BO-Graver",
+        "paper:GKKK-trades",
+        "paper:Krotov-gaps"
+      ],
+      "targets": [
+        "rev:M67pack"
+      ],
+      "steps": [
+        {
+          "from": "fact:M64-price.capacity",
+          "kind": "translate",
+          "move": "把重数分解到实际起点。",
+          "guard": "保留字对映射及每个窗口的底层地址。"
+        }
+      ]
+    },
+    {
+      "id": "interval",
+      "relation": "local",
+      "statement": "[证过] 组长是半个差向量一范数到半个总容量减去一半奇余量之间的所有整数。",
+      "scope": "N=65580，全部 710 个奇起点，步长 210，16 份投影直方图分开相等。",
+      "locator": "RESULTS.md 未用容量公式。",
+      "sources": [
+        "il:c4f572",
+        "tool:M67-replay"
+      ],
+      "targets": [
+        "rev:M67pack"
+      ],
+      "steps": [
+        {
+          "from": "fact:M67-packing.relation",
+          "kind": "derive",
+          "move": "以字对重数差为变量，在两臂各补一个同字起点。",
+          "guard": "只禁用重复起点。"
+        }
+      ]
+    },
+    {
+      "id": "price",
+      "relation": "local",
+      "statement": "[数值] 原位峰值 5/4 只在每组 20 项达到。对前 99 个组长，连续值取整高估 14 次。",
+      "scope": "N=65580，全部 710 个奇起点，步长 210，16 份投影直方图分开相等。",
+      "locator": "profile.json real 和 continuous。",
+      "sources": [
+        "proc:M67-start",
+        "il:23028f",
+        "il:e11c27",
+        "tool:M67-replay",
+        "paper:MIT-LP-dual",
+        "paper:SCIP-exact",
+        "paper:M67-VIPR",
+        "paper:M67-cuts"
+      ],
+      "targets": [
+        "rev:M67pack"
+      ],
+      "steps": [
+        {
+          "from": "fact:M67-packing.interval",
+          "kind": "test",
+          "move": "将每个整数分枝的用量和矩价格转为整数不等式。",
+          "guard": "每个组长均展开原始直方图。"
+        }
+      ]
+    },
+    {
+      "id": "sites",
+      "relation": "boundary",
+      "statement": "[数值] 每组 20 项证人的左侧地址重复计了 28 次。施加地址容量后锐界为 11/9，每组 18 项达到。",
+      "scope": "N=65580，全部 710 个奇起点，步长 210，16 份投影直方图分开相等。原位两臂共用地址容量。",
+      "locator": "profile.json disjoint 与 programs.json M67-overlap。",
+      "sources": [
+        "proc:M67-overlap",
+        "proc:M67-sites",
+        "il:dbfe2d",
+        "tool:M67-trade"
+      ],
+      "targets": [
+        "rev:M67pack"
+      ],
+      "steps": [
+        {
+          "from": "fact:M67-packing.price",
+          "kind": "break",
+          "move": "将分组差展开到每个地址，给每个共享位置加非负价格。",
+          "guard": "同一反射且两端区间分离。"
+        }
+      ]
+    }
+  ]
+}

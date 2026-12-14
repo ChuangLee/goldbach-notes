@@ -40,6 +40,12 @@ OPS = {
     'solve': ('table','reading',()),
     'fiber': ('start','samples',('id',)),
     'project': ('samples','samples',('columns',)),
+    'balance': ('samples','pool',()),
+    'span': ('pool','pool',('count','stride')),
+    'arms': ('pool','reading',('pair',)),
+    'invert': ('pool','reading',()),
+    'nohit': ('pool','reading',('columns',)),
+    'match': ('pool','reading',('count',)),
     'separate': ('samples','reading',()),
 }
 OPS.update(moments.OPS)
@@ -47,6 +53,9 @@ WORLDS = ('real','global','right','avoid')
 
 
 def accepts(kind,x):
+    if kind=='pair':
+        return (isinstance(x,list) and len(x)==2 and all(accepts('columns',a) for a in x)
+                and 0<len(x[0])==len(x[1]) and set(x[0]).isdisjoint(x[1]))
     if kind in moments.KINDS:
         return moments.accepts(kind,x)
     if kind=='thresholds':
@@ -67,7 +76,7 @@ def accepts(kind,x):
         return x in WORLDS
     if type(x)!=int:
         return False
-    return {'even':2**23<=x<=2**27 and x%2==0,'count':1<=x<=256,
+    return {'even':2**23<=x<=2**27 and x%2==0,'count':1<=x<=256,'stride':1<=x<=2**63,
             'bound':13<=x<=4095,'floor':x>=0,'eighths':1<=x<=7}[kind]
 
 
@@ -300,6 +309,22 @@ def execute(program,lib=None,panels=None,trace=True,specialize=True):
             if cols is not None and not set(args[0])<=set(cols):
                 raise ValueError('projection cannot restore erased columns')
             data = (name,args[0])
+        elif op=='balance':
+            from contextlib import closing
+            import atlas, fibers, trade
+            name,cols = data
+            with closing(atlas.connect()) as db:
+                panel,receipt['input'] = fibers.load_panel(db,name)
+            receipt['panel'] = panel['id']
+            data = trade.Pool(panel,cols)
+        elif op=='span':
+            data.restrict(*args)
+        elif op=='arms':
+            receipt['verified'] = data.check(args[0])
+        elif op in ('nohit','invert'):
+            receipt['verified'] = data.nohit(args[0] if args else list(data.rows))
+        elif op=='match':
+            receipt['verified'] = data.match(args[0])
         elif op=='separate':
             from contextlib import closing
             import atlas

@@ -1,0 +1,131 @@
+{
+  "id": "M67-memory",
+  "date": "2026-12-14",
+  "question": "有限预算下，角色视图能否同时恢复主例、对照、数值和下一次操作？",
+  "targets": [
+    "M67",
+    "X29",
+    "tool:M67-controls",
+    "tool:M67-trade",
+    "task:site-trade"
+  ],
+  "aliases": [
+    "对照原子组",
+    "set retrieval",
+    "context budget",
+    "conjunctive retrieval",
+    "role memory"
+  ],
+  "queries": [
+    "conjunctive evidence retrieval jointly sufficient sets RAG",
+    "evidence coverage retrieval token budget multi hop agent"
+  ],
+  "scope": "四个已有任务，各四个角色。按冻结的 UTF-8 字节成本回放。",
+  "next": "在下一次活任务上检验角色合并和超预算提示。",
+  "reading_log": {
+    "read": [
+      "paper:M67-sets",
+      "paper:M67-coverage",
+      "paper:M67-scan",
+      "paper:M67-missing"
+    ],
+    "reused": [
+      "paper:X29-AWM",
+      "paper:X29-BRIEF",
+      "paper:X29-Stitch"
+    ],
+    "pending": []
+  },
+  "facts": [
+    {
+      "id": "joint",
+      "relation": "component",
+      "statement": "[推过] 对照检索以整组覆盖为评估单位。缺证据与推理失败可以分开定位。",
+      "scope": "任务清单显式登记各组。",
+      "locator": "controls.jsonl，文献摘要。",
+      "sources": [
+        "paper:M67-sets",
+        "paper:M67-coverage",
+        "paper:M67-scan",
+        "paper:M67-missing",
+        "paper:X29-AWM",
+        "paper:X29-BRIEF",
+        "tool:M67-controls"
+      ],
+      "targets": [
+        "task:site-trade"
+      ],
+      "steps": [
+        {
+          "from": "fact:X29-screen.avoid",
+          "kind": "translate",
+          "move": "将必须成对读取的对照登记为图边。",
+          "guard": "衡量传输覆盖，不推断答案质量。"
+        }
+      ]
+    },
+    {
+      "id": "cost",
+      "relation": "local",
+      "statement": "[数值] 在 4096 字节，核心与所有对照同时到场的视图从 0/16 到整组策略 14/16，再到保留适用条件的压缩策略 16/16。3072 字节时为 6/16。",
+      "scope": "冻结四任务，包含发现用例。",
+      "locator": "frames.json，frames.py trial。",
+      "sources": [
+        "tool:M67-controls",
+        "il:33ccdd"
+      ],
+      "targets": [
+        "task:site-trade"
+      ],
+      "steps": [
+        {
+          "from": "fact:M67-memory.joint",
+          "kind": "test",
+          "move": "逐帧保持旧成本，分别打开组选择和公共条件提取。",
+          "guard": "这些帧参与策略修改。"
+        }
+      ],
+      "measure": {
+        "metric": "joint_complete",
+        "target": {
+          "tasks": 4,
+          "roles": 4
+        },
+        "domain": {
+          "budget": 4096,
+          "policy": "factored"
+        },
+        "file": "experiments/M67/frames.json",
+        "sha256": "58cefc6ae3ece3fd02b5b663f8497d8ea8f8d9344dd639629b59c477872d8187",
+        "at": [
+          "4096-factored",
+          "both"
+        ],
+        "value": 16
+      }
+    },
+    {
+      "id": "transfer",
+      "relation": "local",
+      "statement": "[数值] 在 X29 的 64 行上自动找同报告单行对，最大配对差 6417，地址为 33554760 的 real 与 avoid。",
+      "scope": "重排标签，九列各自相同。",
+      "locator": "programs.json M67-transfer。",
+      "sources": [
+        "proc:M67-transfer",
+        "tool:M67-trade",
+        "paper:X29-Stitch"
+      ],
+      "targets": [
+        "task:site-trade"
+      ],
+      "steps": [
+        {
+          "from": "fact:X29-screen.ambiguity",
+          "kind": "test",
+          "move": "让枚举器按直方图键找两组互斥样本。",
+          "guard": "返回离散最大值，超预算明确报错。"
+        }
+      ]
+    }
+  ]
+}

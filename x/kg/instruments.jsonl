@@ -127,3 +127,8 @@
 {"id":"M65-minimum","verdict":"combo","from":"M64 最小坐标与上下闭包","does":"用充分集的对偶和失败集的整数见证覆盖字典的幂集，要求每个子集恰属一类。","src":"experiments/M65/minimal.py"}
 {"id":"M65-expect","verdict":"combo","from":"IL 下注结算与 X29 程序包","does":"核对展开后的程序与批次，对有理数读数作全称或存在裁决，返回首个失败序号。","src":"x/il/expect.py"}
 {"id":"M65-middle","verdict":"combo","from":"M63 中段和 X29 错位报告","does":"生成保留两端小因子筛的真实表与模 210 类内右列循环表。","src":"x/kg/hitrows.py"}
+{"id":"M67-trade","verdict":"combo","from":"分组边际、整数地址、三元偏序反演","does":"校验等长分组，禁止地址重复，在小表精确寻优。仅凭各选择子的直方图反演唯一有符号零配对表。","src":"x/kg/trade.py"}
+{"id":"M67-replay","verdict":"combo","from":"有理对偶、整数二分、起点装填","does":"重建两张表，复核上下界、逐阶价格、强制全零对照与每个可行组长的证人。","src":"experiments/M67/verify.py"}
+{"id":"M67-syndrome","verdict":"combo","from":"三列基、模二张量、最小重量与分片列举","does":"按四片共享的校验值列出所有低重量遗漏，按目标奇偶性逐个验证价格覆盖。","src":"experiments/M67/syndrome.cpp"}
+{"id":"M67-controls","verdict":"combo","from":"X29 帧预算与整组证据","does":"将对照组按全有或全无投放，各项保留版本与复现选择子，提取公共适用条件。","src":"x/kg/memory.py"}
+{"id":"M67-transfer","verdict":"combo","from":"固定投影价格、三元反演、分层置换","does":"依次在三批新偶数上复查固定四阶下界、最大负格和同余类内的无不动点重排。","src":"experiments/M67/transfer.py"}

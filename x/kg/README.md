@@ -261,3 +261,30 @@ sh experiments/M66/replay.sh
 ## M65 · 交集矩和裁决重放
 
 从 [交集读数与可执行裁决](research-moments.md) 进入。用 `python3 x/kg state hit-product` 恢复问题，用 `python3 x/kg run @M65-one` 验算一个乘积和，用 `python3 x/il/il.py replay x/il/M65.il` 重放四条可执行裁决。
+
+### M67 · 按容量比较相同读数的两组
+
+`balance` 把 `fiber` 或 `project` 后的样本变成可分组的表。`arms` 接受两份等长、非空、互斥的样本编号。分别比较每列直方图。`span 4 210` 额外把十进制起点展开成四个相距 210 的整数，跨两组一起计容量。冲突时 `valid=false`，没有极差字段。反射区间是否重合由调用方的几何条件判定。小表 `match k` 精确搜索，空集合返回 null，超出枚举预算时报错。
+
+`invert` 对全部行、`nohit` 对指定行读取顺序为 `T0…T(2^d−1)` 的列，支持 1 至 8 位。只把各自的直方图交给反演器，不传目标标签。返回唯一有符号的零配对表与非负标记。适用范围是未指定地址的二进制字。推导与地址校验见 [M67](../../experiments/M67/RESULTS.md)。
+
+```sh
+python3 x/kg pulse site-trade --role opponent
+python3 x/kg state support-price
+python3 x/kg run @M67-start
+python3 x/kg run @M67-overlap
+python3 x/kg run @M67-sites
+python3 x/kg run @M67-zero
+python3 x/kg run @M67-decode
+python3 x/kg run @M67-real-null
+python3 x/kg run @M67-roll-null
+python3 x/kg run @M67-transfer
+python3 x/il/il.py replay x/il/M67.il
+sh experiments/M67/replay.sh
+```
+
+[对照组](controls.jsonl) 显式列出任务中必须一起传递的证书、程序或样本。`state` 和 `pulse` 读同一快照。检查 `header.controls.complete`，为假时按 `ids` 一起扩大预算。紧张时可复用同一适用条件 `control_scope`，保留每项版本和复现入口。观察值的完整性单独由 `observations` 给出。[集合召回](https://arxiv.org/abs/2607.24165)按整组覆盖计数。
+
+[数值] [冻结回放](../../experiments/M67/frames.json) 在 M67 开工版本的四个任务、四个角色上重放，覆盖包括核心、已登记数值、工具、动作和全组对照。4096 字节下旧分配完整 0/16，整组分配 14/16，再提取公共条件及缩短引用达到 16/16。3072 字节只能完整交付 6/16，十帧明确标缺。四个任务参与了策略调整。`frames.py --freeze` 输出当前快照的成本，保留原有 `costs.json` 可独立重放旧样本。`team.py` 在新增任务上分别复核正向价格、反向反演与对手置换，按当前证据合并。
+
+索引提交前会再核对输入摘要。若构建中途发生新文件暂存等变化，丢弃本次临时库并自动重建一次。连续两次变化会报错，旧快照保持可读。格式错误直接报告。

@@ -1,0 +1,149 @@
+{
+  "id": "M67-parity",
+  "date": "2026-12-14",
+  "question": "模二校验值能否精确预言两组最多用掉多少起点？",
+  "targets": [
+    "M67",
+    "rev:M67pack",
+    "tool:M67-syndrome"
+  ],
+  "aliases": [
+    "syndrome",
+    "cofilling",
+    "余量",
+    "低重量原像",
+    "最小遗漏",
+    "tensor code"
+  ],
+  "queries": [
+    "tensor product syndrome decoding minimum weight preimage punctured codes",
+    "cofilling shattering check erasures",
+    "local testability tensor products"
+  ],
+  "scope": "N=65580，全部 710 个奇起点，步长 210，16 份投影直方图分开相等。",
+  "next": "把有限掩码列举改成直接对共同校验值定价。",
+  "reading_log": {
+    "read": [
+      "paper:M67-robust",
+      "paper:M67-cofill",
+      "paper:M67-product"
+    ],
+    "reused": [],
+    "pending": []
+  },
+  "facts": [
+    {
+      "id": "xor",
+      "relation": "component",
+      "statement": "[推过] 在零、左、右三列基下双一列模二为三列异或。分四片后共同校验值决定最小遗漏数。",
+      "scope": "N=65580，全部 710 个奇起点，步长 210，16 份投影直方图分开相等。",
+      "locator": "syndrome.cpp update、Slice 与主循环。",
+      "sources": [
+        "paper:M67-robust",
+        "paper:M67-cofill",
+        "paper:M67-product",
+        "il:c4f572",
+        "tool:M67-syndrome"
+      ],
+      "targets": [
+        "rev:M67pack"
+      ],
+      "steps": [
+        {
+          "from": "fact:M67-packing.interval",
+          "kind": "derive",
+          "move": "在差向量模二等式中代入容量与遗漏。",
+          "guard": "遗漏重量给必要条件，另交整数证人。"
+        }
+      ]
+    },
+    {
+      "id": "real",
+      "relation": "local",
+      "statement": "[数值] 原位至少遗漏 20 项，恰有 3 个最低重量掩码。最大组长 345，此时最优差 70。",
+      "scope": "N=65580，全部 710 个奇起点，步长 210，16 份投影直方图分开相等。",
+      "locator": "tail-real.json histogram，profile.json real。",
+      "sources": [
+        "il:44e945",
+        "tool:M67-syndrome",
+        "tool:M67-replay",
+        "fiber:M64-real"
+      ],
+      "targets": [
+        "rev:M67pack"
+      ],
+      "steps": [
+        {
+          "from": "fact:M67-parity.xor",
+          "kind": "test",
+          "move": "对重量至 28 的全部遗漏掩码复核残差上界。",
+          "guard": "每个字对只取其可用起点。"
+        }
+      ],
+      "measure": {
+        "metric": "max_equal_arm_size",
+        "target": {
+          "N": 65580,
+          "d": 4,
+          "step": 210,
+          "roll": 0
+        },
+        "domain": {
+          "distinct": "starts",
+          "starts": 710
+        },
+        "file": "experiments/M67/profile.json",
+        "sha256": "2ebe82a8ddd4b766ce1ed8adaed34c6bf45c08fd369e9bf295994e2621394a4e",
+        "at": [
+          "real",
+          "feasible"
+        ],
+        "value": 345
+      }
+    },
+    {
+      "id": "rolled",
+      "relation": "local",
+      "statement": "[数值] 错位至少遗漏 40 项，有 102 个最低重量掩码。最大组长 335，此时最优差 15。峰值均差 2/3。",
+      "scope": "N=65580，全部 710 个奇起点，步长 210，16 份投影直方图分开相等。右字循环前移一行。",
+      "locator": "tail-rolled.json histogram，profile.json rolled。",
+      "sources": [
+        "proc:M67-roll",
+        "fiber:M64-rolled",
+        "tool:M67-replay",
+        "tool:M67-syndrome"
+      ],
+      "targets": [
+        "rev:M67pack"
+      ],
+      "steps": [
+        {
+          "from": "fact:M67-parity.xor",
+          "kind": "test",
+          "move": "在右字循环置换后重建支持和每个校验值。",
+          "guard": "保留单端字分布，改变固定和。"
+        }
+      ],
+      "measure": {
+        "metric": "max_equal_arm_size",
+        "target": {
+          "N": 65580,
+          "d": 4,
+          "step": 210,
+          "roll": 1
+        },
+        "domain": {
+          "distinct": "starts",
+          "starts": 710
+        },
+        "file": "experiments/M67/profile.json",
+        "sha256": "2ebe82a8ddd4b766ce1ed8adaed34c6bf45c08fd369e9bf295994e2621394a4e",
+        "at": [
+          "rolled",
+          "feasible"
+        ],
+        "value": 335
+      }
+    }
+  ]
+}

@@ -16,6 +16,13 @@ def cost(k,card):
     return size({k:card})-2
 
 
+def controls(db,focus,keys):
+    selected = {k for k, in db.execute("select b from edge where a=? and rel='control'",(focus,))}
+    if not selected.issubset(keys):
+        raise ValueError('stale or missing comparison input for '+focus)
+    return list(dict.fromkeys(k for k in keys if k in selected))
+
+
 def request(header,order,direct,readings):
     role = header['role']
     core = [header['target']]
@@ -51,6 +58,12 @@ def choose(spec,charge,policy):
         sequence = ['core','read']
     else:
         sequence = ['core',*policy]
+    checks = h.get('controls',[])
+    if checks:
+        h = dict(h,controls=dict(ids=checks,complete=True))
+        if not sequence:
+            sequence = ['core','move','tool']
+        sequence.insert(sequence.index('role') if 'role' in sequence else len(sequence),'controls')
     atomic = policy not in ('legacy','first') and bool(readings)
     if atomic:
         h = dict(h,observations={'count':len(readings),'complete':True})
@@ -68,15 +81,20 @@ def choose(spec,charge,policy):
                 remaining -= bill
                 chosen.update(dict.fromkeys(pending))
         for group in sequence:
+            if group=='controls':
+                if header['controls']['complete']:
+                    insert(checks)
+                continue
             if group=='read' and omit:
                 continue
             if group=='read' and atomic:
                 insert(readings)
             else:
                 for k in groups[group]:
-                    insert([k])
+                    if k not in checks:
+                        insert([k])
         for k in spec['order']:
-            if k not in chosen and not (atomic and k in readings):
+            if k not in chosen and k not in checks and not (atomic and k in readings):
                 insert([k])
             if remaining<41:
                 break
@@ -85,6 +103,13 @@ def choose(spec,charge,policy):
     if atomic and not set(readings)<=set(keys):
         h = dict(h,observations={'count':len(readings),'complete':False,'missing':readings})
         keys = pack(h,True)
+    if checks and not set(checks)<=set(keys):
+        h = dict(h,controls=dict(ids=checks,complete=False))
+        keys = pack(h,atomic and not h['observations']['complete'])
+        # The wire encoding of false costs one extra byte. Recheck the boundary.
+        if atomic and h['observations']['complete'] and not set(readings)<=set(keys):
+            h = dict(h,observations={'count':len(readings),'complete':False,'missing':readings})
+            keys = pack(h,True)
     return h,keys
 
 
@@ -101,30 +126,58 @@ def allocate(spec,fetch):
     return out
 
 
+def control_card(k,card,shared):
+    """Retain version, replay selector and scope. Only identical guards can be factored."""
+    rev,_,payload = card
+    if k.startswith('proc:'):
+        return [rev,'run @'+k[5:],None if shared else payload[1]]
+    if k.startswith('case:'):
+        return [rev,payload[-1],payload[1:4]]
+    if k.startswith('fiber:'):
+        return [rev,payload[-1],payload[1]]
+    raise ValueError('unknown comparison input '+k)
+
+
+def common_guard(ids,fetch):
+    if ids and all(k.startswith('proc:') for k in ids):
+        scopes = {fetch(k)[2][1] for k in ids}
+        if len(scopes)==1:
+            return scopes.pop()
+
+
 def project(spec,fetch,rows):
     """Factor equal input fields once. A numeric projection only cites the measurement."""
     full = allocate(spec,fetch)
-    if not rows:
+    checks = spec['header'].get('controls',[])
+    if not rows and not checks:
         return full
     g = spec['groups']
-    required = set(g['core']+g['read']+g['move']+g['tool'])
+    required = set(g['core']+g['read']+g['move']+g['tool']+spec['header'].get('controls',[]))
     if required<=full['cards'].keys():
         return full
     # Keep the original full statement in the graph. Include scope verbatim even in
     # the smaller projection. Missing is different from any scalar, including zero.
     common = {}
-    for area in ('target','domain'):
+    shared = common_guard(checks,fetch)
+    for area in (('target','domain') if rows else ()):
         sample = next(iter(rows.values()))[area]
         common[area] = {k:x for k,x in sample.items() if all(
             k in m[area] and pulse.encode(m[area][k])==pulse.encode(x) for m in rows.values())}
     def typed(k):
         card = fetch(k)
+        if k in checks:
+            return control_card(k,card,shared)
         if k not in rows:
             return card
         m = rows[k]
         delta = [{a:b for a,b in m[z].items() if a not in common[z]} for z in ('target','domain')]
         return [card[0],card[1],[m['metric'],m['value'],*delta,card[2][3]]]
-    small = dict(spec,header=dict(spec['header'],measurement_base=common))
+    h = dict(spec['header'])
+    if common:
+        h['measurement_base'] = common
+    if shared:
+        h['control_scope'] = shared
+    small = dict(spec,header=h)
     try:
         view = allocate(small,typed)
     except pulse.FrameTooSmall:
@@ -214,6 +267,9 @@ def state(db,focus):
     h = dict(v=1,role='state',focus=focus,target=keys[0],observations=facts,
              compare=contrasts,moves=moves)
     if task:
+        group = controls(db,focus,keys)
+        if group:
+            h['controls'] = dict(ids=group,complete=True)
         h.update(question=task['question'],stop=task['stop'],success=task['success'],
                  reopen=task.get('reopen'),status=task['state'])
     return envelope(h,cards)
