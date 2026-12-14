@@ -1,0 +1,116 @@
+{
+  "id": "X23-primes",
+  "date": "2026-12-14",
+  "question": "现有素因子分拆或筛法结果能否直接隐含 M53 的联合标记变差界？",
+  "targets": [
+    "X23",
+    "rev:MN50",
+    "rev:MXpower",
+    "M53"
+  ],
+  "aliases": [
+    "Poisson–Dirichlet",
+    "prime predecessors",
+    "prime-producing sieves",
+    "素因子相关",
+    "联合标记",
+    "总变差",
+    "最小因子",
+    "分布水平"
+  ],
+  "queries": [
+    "prime predecessors prime factor parity Poisson Dirichlet p−1 factor counts",
+    "prime factors total variation small primes Kubilius Poisson Dirichlet marked",
+    "well-distributed sequences type I type II prime producing sieves",
+    "marked linear sieve prime factors total variation growth 1/8"
+  ],
+  "scope": "核对单序列分布、固定维极限、存在量词、Type I/II 和反模型的适用域。所查陈述没有同时交付同一行的全部低标记筛、整数最小门槛及无权层变差增长。",
+  "next": "对新结果先检查样本是 p−1 或 N−p，再核固定阶、稀少层相对精度、逐 N 一致性和联合门槛。未读正文的线索保留优先级。",
+  "facts": [
+    {
+      "id": "visible",
+      "relation": "boundary",
+      "statement": "σ well-distributed 序列的固定阶素因子相关在正坐标和小于 σ 的连续紧支撑测试下收敛到 PD 的相关。水平一另有完整极限。",
+      "scope": "原文的序列条件与尺度。没有直接下推到稀少层相对误差或总变差。",
+      "locator": "BR-PD-L8 pp. 5–6, Theorem 7, Lemma 8 (6)。此前 BR-PD 只录摘要。",
+      "sources": [
+        "paper:BR-PD-L8",
+        "paper:BR-PD"
+      ],
+      "targets": [
+        "rev:MXpower",
+        "rev:MN50"
+      ]
+    },
+    {
+      "id": "predecessors",
+      "relation": "boundary",
+      "statement": "均匀选素数 p 的 p−1 有序对数素因子计重数，固定有限维趋向 PD(1)。",
+      "scope": "这次核对公开摘要，沿用库内钉住版本的定理定位。固定移位的量词不能直接替换为随 N 移动的反射。",
+      "locator": "notes/11-missing-definition.md [PP] 指向版本 adc7f124、Theorem 1.1 p. 3。",
+      "sources": [
+        "paper:OAI-PP-PD",
+        "note:11-missing-definition"
+      ],
+      "targets": [
+        "rev:MN50",
+        "rev:MXpower"
+      ]
+    },
+    {
+      "id": "parity",
+      "relation": "boundary",
+      "statement": "存在无穷多素数 p，其前驱无平方因子且 Ω(p−1) 为偶数。",
+      "scope": "存在性。要移植还需逐 N 的统一分布。",
+      "locator": "OpenAI, build/main.tex lines 50–53，thm:main。",
+      "sources": [
+        "paper:OAI-PP-even"
+      ],
+      "targets": [
+        "rev:MN50"
+      ]
+    },
+    {
+      "id": "sieve",
+      "relation": "component",
+      "statement": "Ford–Maynard 同时研究 Type I、Type II 输入下素数质量的界及反例。",
+      "scope": "需单独核对反例是否保持全部低标记与每层最小门槛。",
+      "locator": "On the theory of prime-producing sieves, p. 1 abstract。",
+      "sources": [
+        "paper:Ford-Maynard"
+      ],
+      "targets": [
+        "rev:MXpower",
+        "rev:MN50"
+      ]
+    },
+    {
+      "id": "collision",
+      "relation": "rejected",
+      "statement": "MathDB 2611.00118 和 arXiv 2611.00118 指向不同论文。后者为双曲四维多胞体。",
+      "scope": "仅排除同号合并。前者的条件性结果保留为线索。",
+      "locator": "MathDB 摘要与 arXiv PDF p. 1 题名比对。",
+      "sources": [
+        "paper:MathDB-PP-residues",
+        "paper:AX-2611-geometry"
+      ],
+      "targets": [
+        "rev:MN50"
+      ]
+    },
+    {
+      "id": "TV",
+      "relation": "lead",
+      "statement": "按标记、余因子与原数分开读取总变差，并对比小素数过程的误差方向。",
+      "scope": "检索层。ABT 版本正文乱码，未拿它作为定理输入。",
+      "locator": "Visible-weights v1 搜索摘要、ABT_AMS p. 16 文本检索。",
+      "sources": [
+        "paper:Visible-weights",
+        "paper:ABT-scale"
+      ],
+      "targets": [
+        "rev:MXpower"
+      ]
+    }
+  ]
+}

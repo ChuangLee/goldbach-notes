@@ -1,0 +1,154 @@
+{
+  "id": "X23-rank",
+  "date": "2026-12-14",
+  "question": "M53 先标一枚再排掉更小坐标。随机截断、生成函数、增长指数各有多大部分已被其他领域写出？",
+  "targets": [
+    "X23",
+    "M53",
+    "rev:MXpower",
+    "tool:M53-prefix",
+    "il:4abfd1",
+    "il:427510",
+    "il:f2cab7",
+    "task:escape"
+  ],
+  "aliases": [
+    "随机截断",
+    "随机深度容斥",
+    "二项混合",
+    "总体恢复",
+    "种类数估计",
+    "randomized truncation",
+    "population recovery",
+    "smoothed Good–Toulmin",
+    "Efron–Thisted",
+    "Bonferroni sums",
+    "binomial moments",
+    "Meixner",
+    "Laguerre",
+    "signed rank response",
+    "Poisson smoothing"
+  ],
+  "queries": [
+    "random truncation inclusion exclusion binomial smoothing unseen species Good Toulmin",
+    "lossy population recovery Poisson smoothing Laguerre truncated inverse",
+    "Meixner generating function DLMF",
+    "Bonferroni sums binomial moments Gumbel",
+    "linear sieve Poisson smoothed inclusion-exclusion Laguerre total variation exponent 1/8"
+  ],
+  "scope": "核对 PSW 论文 (89) 前后、OSW 第 5 节与两条 Meixner 公式。逐项区分响应、样本复杂度和同一联合测度的改动下界。所查原文中前两种表示有精确对应，仍需自行处理筛的深度上限、共同绝对门槛及整数最小因子表。",
+  "next": "复用 PSW 的一致界。优先找同时约束深度费用与有符号偏差的极值问题，补查有限支撑的总体恢复对偶，比较是否能提高 1/8。",
+  "facts": [
+    {
+      "id": "PSW",
+      "relation": "same",
+      "statement": "M53 的随机截断响应等于总体恢复式 (89) 中的 f(j)。任意独立非负整数深度均成立。",
+      "scope": "j≥1。j=0 时直接取 1。样本量定理的外因子 ε^j 不随之引入。",
+      "map": "L=m，j=同一行比首标更小的坐标数。∑ᵢ(−1)^i C(j,i) P(L≥i)=∑ᵢ(−1)^i C(j−1,i) P(L=i)。",
+      "locator": "PSW v3 pp. 24–25, (89) 及其后第一组等式。对照 research-escape.md 的 q(j)。",
+      "sources": [
+        "paper:PSW-recovery",
+        "il:4abfd1"
+      ],
+      "targets": [
+        "X23",
+        "M53",
+        "rev:MXpower",
+        "il:4abfd1",
+        "il:f2cab7",
+        "tool:M53-prefix"
+      ]
+    },
+    {
+      "id": "Meixner",
+      "relation": "implied",
+      "statement": "二项混合的秩响应恰为缩放的 Meixner 多项式。M53 的有理生成函数由自对偶直接给出。",
+      "scope": "M=K−2，c>1，j≥1。交换超几何式的两个非正整数上参数。",
+      "map": "p=c^(−2)，m~Bin(M,1−p)。q(j)=p^M M_M(j−1;1,p)=p^M M_(j−1)(M;1,p)。",
+      "locator": "DLMF 18.20.7、18.23.4，research-prior.md 第 1 节。",
+      "sources": [
+        "paper:DLMF-Meixner",
+        "paper:DLMF-Meixner-GF",
+        "il:4abfd1"
+      ],
+      "targets": [
+        "X23",
+        "M53",
+        "rev:MXpower",
+        "il:4abfd1",
+        "tool:M53-prefix"
+      ]
+    },
+    {
+      "id": "Laguerre",
+      "relation": "same",
+      "statement": "泊松平滑产生 q(j)=exp(−λ)L_(j−1)(λ)，对所有正秩同时有 |q(j)|≤exp(−λ/2)。",
+      "scope": "λ>0，j≥1。此式用完整泊松权，有限标记深度另需估尾。",
+      "map": "L~Poi(λ)，j−1 为 Laguerre 阶数。",
+      "locator": "PSW v3 p. 25，DLMF 18.14.8 的 α=0。",
+      "sources": [
+        "paper:PSW-recovery",
+        "paper:DLMF-Laguerre"
+      ],
+      "targets": [
+        "X23",
+        "M53",
+        "rev:MXpower",
+        "il:427510",
+        "il:f2cab7",
+        "tool:M53-prefix"
+      ]
+    },
+    {
+      "id": "cutoff",
+      "relation": "local",
+      "statement": "[推过] 最大附加深度 ceil(4 log U) 即足够。删掉固定层前缀后 ∑V_k(U) ≫ U^β/(log U)^2，0<β<1/8。",
+      "scope": "沿用 M50、M53 的联合测度及整数最小门槛，固定 a>0，先取 N 极限。只在估计响应时补全泊松尾。",
+      "locator": "research-prior.md 第 2 节，test_prior.py。",
+      "sources": [
+        "kg:research-prior",
+        "kg:research-escape",
+        "paper:PSW-recovery",
+        "il:427510"
+      ],
+      "targets": [
+        "X23",
+        "M53",
+        "rev:MXpower",
+        "il:f2cab7",
+        "il:427510",
+        "tool:M53-prefix"
+      ]
+    },
+    {
+      "id": "smoothing",
+      "relation": "component",
+      "statement": "Smoothed Good–Toulmin 用随机截断的尾概率加权各阶，二项平滑包括 Efron–Thisted 的选取。",
+      "scope": "借用加权操作。未见种类数估计和筛测度变差采用不同损失函数。",
+      "locator": "OSW v3 sections 5.2–5.4，期刊题名见 OSW-PNAS。",
+      "sources": [
+        "paper:OSW-SGT",
+        "paper:OSW-PNAS"
+      ],
+      "targets": [
+        "tool:M53-prefix",
+        "il:4abfd1"
+      ]
+    },
+    {
+      "id": "dual",
+      "relation": "lead",
+      "statement": "总体恢复的局部逆、LP 对偶与复分析给出优化截断的候选路径。",
+      "scope": "摘要与索引线索。需比对有符号偏差和最大使用阶的代价。",
+      "locator": "Moitra–Saks abstract，Hoppe–Seneta Wiley abstract excerpt。",
+      "sources": [
+        "paper:MS-recovery",
+        "paper:HS-Bonferroni"
+      ],
+      "targets": [
+        "tool:M53-prefix",
+        "il:f2cab7"
+      ]
+    }
+  ]
+}

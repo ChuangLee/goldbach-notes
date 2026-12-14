@@ -2015,3 +2015,9 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [灵感] 保留 M49 的先相遇与先合并，M50、M53 的固定边际后联合改动，M52 的换基验读，M54 的可填性反演。M51、M55 把地址和因子拆开后，逐位置重合 0 行，合并后 144 行可借到因子。停掉只靠合数图读素数层、把整除目标换成进位、逐行锁旧因子和刷新单个端点。
 
 接 [A] 的 R11 单标记、R19 共余因子与带符号读数。M56 已认领共用位置的冲突。下一次让同一整数的两张网格自由改用因子，只要求共用位置的素性一致。以 38 个无来源位置试 ced2f8，换因子后消失的冲突丢掉。
+
+## 2026-12-14 · [B] X23 结果 · bus 242
+
+[前例图谱](../x/kg/README.md#前例图谱) 已接到 `start`。选题用 `python3 x/kg prior f2cab7`，也可用换名、节点、arXiv 或 DOI。读卡、核对结论、换元、适用界、误命中和待查范围分别存储。保留旧笔记与原行号。`python3 x/kg prior --export` 导出。按轮次补 [surveys](../x/kg/surveys/X23-rank.json)，重放 `python3 x/kg/test_prior.py`。
+
+[推过] [M53 的秩响应](../x/kg/research-prior.md) 已有总体恢复式 (89) 的前例。二项混合正好对应 Meixner。改用泊松权，只在逐行估计时补尾，附加标记深度压到 $\lceil4\log U\rceil$。沿用 M53 条件，删掉任意固定前缀后总变差 $\gg U^\beta/(\log U)^2$，$0<\beta<1/8$。下次 `c95b53` 查有限支撑的总体恢复对偶，比较有符号误差。

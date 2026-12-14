@@ -1,0 +1,96 @@
+{
+  "id": "X23-trade",
+  "date": "2026-12-14",
+  "question": "M53 的 24 行隐藏一比特，哪些步骤是现成的置换结构？",
+  "targets": [
+    "X23",
+    "M53",
+    "rev:MXtrade",
+    "tool:M53-trade",
+    "il:49ce15",
+    "il:864a55"
+  ],
+  "aliases": [
+    "偶置换",
+    "二重传递",
+    "A4",
+    "permutation trade",
+    "t-wise uniform permutations",
+    "secret sharing",
+    "门限秘密共享",
+    "同一行联读"
+  ],
+  "queries": [
+    "t-wise independent uniform permutations alternating group Kuperberg Lovett Peled",
+    "permutation designs multiply transitive sets of permutations trade",
+    "Shamir threshold scheme two shares"
+  ],
+  "scope": "比对两位置边缘、距离矩、同一行合读及算术嵌入。",
+  "next": "检查多份置换能否在更小合并模数上泄露信息，再查相应最小置换交易量。",
+  "facts": [
+    {
+      "id": "pair",
+      "relation": "implied",
+      "statement": "偶置换群 A4 及其奇陪集各为两位置均匀投影。任意有序两列赋值在每色各出现一次。",
+      "scope": "四个不同列，两位置固定后其余两列交换正好改变奇偶。",
+      "map": "n=4，t=2。角色为位置，选择的素数编号为列。奇陪集由固定换位得到。",
+      "locator": "KLP v1 p. 3 与 M53/RESULTS.md 的 24 行。",
+      "sources": [
+        "paper:KLP-uniform",
+        "M53"
+      ],
+      "targets": [
+        "X23",
+        "M53",
+        "rev:MXtrade",
+        "tool:M53-trade",
+        "il:49ce15"
+      ]
+    },
+    {
+      "id": "bit",
+      "relation": "analogy",
+      "statement": "单读 q₁q₂ 或 q₃ 各泄露零比特，同一行联读恢复一比特，满足二份门限的保密与恢复性质。",
+      "scope": "24 行均匀抽样。两次读数必须联结在同一行。",
+      "locator": "Shamir p. 612，M53/RESULTS.md 同一个偶数上的 24 行。",
+      "sources": [
+        "paper:Shamir-threshold",
+        "il:49ce15"
+      ],
+      "targets": [
+        "rev:MXtrade",
+        "tool:M53-trade",
+        "il:49ce15"
+      ]
+    },
+    {
+      "id": "prime",
+      "relation": "local",
+      "statement": "[数值] N=1578082940 的 259 个非空 (d,P⁻) 格逐色相等，反射端素数计数为 12 与 0。",
+      "scope": "固定 33 与四组素数，d≤39725，无反射权。需验证每格至多读取两处及全部反射整数的分解。",
+      "locator": "experiments/M53/trade.json，test_m53.py。",
+      "sources": [
+        "M53",
+        "il:864a55"
+      ],
+      "targets": [
+        "rev:MXtrade",
+        "tool:M53-trade",
+        "il:864a55"
+      ]
+    },
+    {
+      "id": "distance",
+      "relation": "boundary",
+      "statement": "距离分布矩是置换设计的另一种表述。",
+      "scope": "应用到此处需落实到逐对有序投影。",
+      "locator": "Shi–Li–Solé v3 Definition 1。",
+      "sources": [
+        "paper:SLS-design"
+      ],
+      "targets": [
+        "rev:MXtrade"
+      ]
+    }
+  ]
+}

@@ -43,3 +43,5 @@
 {"id":"M54-cuts","verdict":"combo","from":"M54-cube + disjoint repair supports","does":"一侧合并负格缩小需读坐标集，另一侧用互不相交的修复给出匹配的查询下界。","src":"experiments/M54/cuts.py"}
 {"id":"M55-window","verdict":"combo","from":"M51-step + OHP firsts + paired Jacobsthal + MD-cover53","does":"将中心改写为 t=3x−as，拆开三个 N mod 6，在同一 W 上同时给端点和内点覆盖。逐一和分开选余数的结果比较。","src":"experiments/M55/cover.cpp"}
 {"id":"M55-reuse","verdict":"combo","from":"M51-step + elimination of x + coprime packing","does":"把旧行乘积选成两两互素的一组，按最小素因子下界给换步长后的保留数定上限，再让全部旧行的因子跨位置移动。","src":"experiments/M55/reuse.py"}
+{"id":"X23-prior","verdict":"combo","from":"source cards + typed comparisons + versioned locators","does":"按论文、公式别名、IL 或树节点回收前例、限定条件、查证进度与下次缺口。","src":"x/kg/prior.py"}
+{"id":"X23-poisson","verdict":"combo","from":"PSW (89) + M53-prefix + integer layer tails","does":"筛只读截断泊松权，估响应时才恢复全尾。用对数阶的附加标记保留 1/8 下界。","src":"x/kg/research-prior.md"}

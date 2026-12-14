@@ -61,6 +61,27 @@ python3 x/rev/gen/X21/relay.py
 
 用 `python3 x/kg sources rev:MK20` 先列出默认环境下的各条最小待补路径，再沿每项前提给出资料和适用缺口。`without_paper` 指本表尚未登记资料的前提。直接查询 `rev:MKjump` 这类诊断节点也可以。资料表在 [literature.jsonl](literature.jsonl)，按 `input`、`method`、`countermodel`、`limit`、`lead` 区分已用部件、借用方法、对照模型、适用限制与待查线索。`access` 记录查到的材料层级。每篇的 `gap` 记录还缺什么。引用边不会自动满足条件树的前提。
 
+## 前例图谱
+
+每次选出最想做的点，先读 `start` 的 `prior`，再用关键词、公式别名、任务、树节点、IL 行号或论文标识查同一对象。并行查原领域、别的领域改名后的操作、可推出它的强定理和反例。已有原文定位与适用条件可直接复用。对新版本、不同量词、缺页或尚未覆盖的路径补查。把这次范围和下一次值得查的差额写回。
+
+```sh
+python3 x/kg start escape -k 4
+python3 x/kg prior '随机截断'
+python3 x/kg prior 'Meixner'
+python3 x/kg prior arXiv:1702.05574
+python3 x/kg prior f2cab7
+python3 x/kg prior rev:MXpower
+python3 x/kg prior survey:X23-trade -k 12
+python3 x/kg prior
+python3 x/kg prior --export > /tmp/goldbach-prior.json
+```
+
+1. **按来源找回。** `work` 保留规范键、原始拼写和逐行引用。arXiv 版本、摘要、PDF、10.48550 DOI 共用键。外站的同号记录分开。普通 URL 保留路径与业务参数，合并页内锚点，原锚点仍在 `traces`。论文、代码、索引、讲义都会进来源层。单有链接只表示出现过。`local` 复用旧来源表、查证笔记、`findings`、推导和 IL 的原记录及路径。
+2. **记录读到哪里。** 逐一登记实际调研的文献，包括只读摘要、未采用、重复发表和误命中。已有卡保留，再次使用直接引用 `paper:编号`。新读到的版本或不同深度在 [literature.jsonl](literature.jsonl) 追加一行，复制相近行填写 `id,title,url,locator,access,borrow,gap,links`。`access` 取 `text / preprint / abstract / secondary`。已确认同一原稿的异站地址可放 `aliases` 数组。源站同号或标题接近不足以合并。
+3. **存可复用的判断。** 每个主题一份 [surveys/轮次-主题.json](surveys/X23-rank.json)。给出 `id,date,question,targets,aliases,queries,scope,next,facts`。每条知识记录 `id,statement,scope,locator,sources,targets,relation`。关系 `same / implied` 必须附 `map` 指明变量和方向，`component / analogy` 记部件和类比，`boundary / rejected` 记边界与排除，`lead` 记未核原文的线索，`local` 记本地推导、状态和重放路径。未找到直接前例时把查过的范围记入 `scope`，把核实的相邻结论或待查缺口写成一条记录。更正时另写新记录，`supersedes` 指向旧 `fact:主题.条目`。旧记录保留并标记继任者。
+4. **重建和交接。** `python3 x/kg build` 验日期、必填字段、图中引用、换元与勘误链。`python3 x/kg/test_prior.py` 离线重放。[X23](research-prior.md) 展示从判定同一公式到改进截断深度。`sources` 列出每个前提的 `comparisons`，`prior` 按类别各给前 `-k` 项。`mode` 区分编号、全部分词、部分分词、空结果。部分分词只作邻近提示。`--export` 给出整库的来源与位置、阅读卡、调研、知识、旧判断和边，索引缓存无需提交。调研边只提供证据，证明规则仍由 `logic.program` 管理。
+
 ## 研究调度
 
 1. `next` 返回建议、正在处理的任务、搁置理由、最近 [B] 自检和此后的未闭合认领。`start <id>` 合并任务、原始路径、文献编号、结构迁移候选与目标邻域。用 `find src:M9` 读来源，用 `find bus:150` 看另一台机器的复核。
@@ -107,4 +128,4 @@ python3 x/kg band --r 5 --q 3 --s 7 --h 2 --rows 1 11 41 51 --target 136
 
 `build` 重建，`stats` 检查内容哈希并在变化后自动重建。`find` 采用 [GraphRAG 的局部检索思路](https://microsoft.github.io/graphrag/query/overview/)，中文双字、英文词和公式词通过 FTS5/BM25 召回，按有类型的边扩展 0 到 3 跳。`via` 中 `^` 表示逆向，分数只用来决定上下文顺序。`bridges` 将 [ports.jsonl](ports.jsonl) 登记的输出与需求配对，默认跳过已有直接卡片关联，`--linked` 可包含它们。保留两端的适用条件，匹配本身只生成问题。
 
-SQLite 中的 node、edge、ft、meta 可直接查询。规则本身也是节点，以 requires、concludes 表示合取超边。卡片正文以 [index.jsonl](../ideas/index.jsonl) 为准，修改后先用原有 vault 工具更新。资料包括卡片、树、文献、研究笔记、证明、M 轮结果、交接总线和上游清单。上游清单只索引已冻结的元数据与提交链接。历史原始日志、大型二进制、未登记的全文和外部服务均不参与。`atlas.py` 中的 PATTERNS 给出缓存输入，`.cache` 和 Python 缓存不提交。没有调用外部大模型、向量嵌入或云端图数据库。
+SQLite 中的 node、edge、ft、meta 可直接查询。规则本身也是节点，以 requires、concludes 表示合取超边。卡片正文以 [index.jsonl](../ideas/index.jsonl) 为准，修改后先用原有 vault 工具更新。资料包括卡片、树、文献、研究笔记、证明、M 轮结果、交接总线和上游清单。上游清单只索引已冻结的元数据与提交链接。前例索引另扫 Git 跟踪的研究文本及当前调研单，忽略通信配置。大型二进制、外部服务和未入库的历史资料不参与。`atlas.py` 的 PATTERNS 与 `prior.documents` 共同给出缓存输入，`.cache` 和 Python 缓存不提交。没有调用外部大模型、向量嵌入或云端图数据库。

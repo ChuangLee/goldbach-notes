@@ -10,6 +10,7 @@ from collections import Counter, defaultdict
 from pathlib import Path
 
 from logic import program
+import prior
 
 HOME = Path(__file__).resolve().parent
 ROOT = HOME.parents[1]
@@ -40,12 +41,10 @@ def dump(value):
 
 def digest():
     h = hashlib.sha256()
-    for pat in PATTERNS:
-        for p in sorted(ROOT.glob(pat)):
-            if p.name == 'log.md':
-                continue
-            h.update(str(p.relative_to(ROOT)).encode() + b'\0')
-            h.update(hashlib.sha256(p.read_bytes()).digest())
+    paths = {p for pat in PATTERNS for p in ROOT.glob(pat)}
+    for p in sorted(paths.union(prior.documents(ROOT))):
+        h.update(str(p.relative_to(ROOT)).encode() + b'\0')
+        h.update(hashlib.sha256(p.read_bytes()).digest())
     return h.hexdigest()
 
 
@@ -290,6 +289,11 @@ def populate(db, fingerprint):
     link('rev:LDpp','related','rev:DHL','rev:RFplain','rev:EVratio')
     link('rev:RFinterval','related','rev:MKcenter','rev:MKtail','rev:ZP')
     link('rev:RFfit','related','rev:RFdual','rev:MNinfo')
+    precedent = 'x/kg/research-prior.md'
+    node('X23','construction','X23 · 秩响应与有限标记的泊松平滑',read(precedent),precedent)
+    link('X23','detail','kg:research-prior')
+    link('X23','uses','M53','bus:233','bus:238','tool:X23-prior','tool:X23-poisson')
+    link('X23','related','rev:MXpower','rev:MXtrade')
     for i, (head, tail) in enumerate(program(model, rev)):
         name = 'rule:'+str(i)
         loc = 'x/rev/tree.jsonl' if head.startswith('rev:') else 'x/kg/model.json'
@@ -375,6 +379,7 @@ def populate(db, fingerprint):
     for name, kind, ref in bus_links:
         if ref in ids:
             link(name,kind,ref)
+    prior.index(db,ROOT,node,link)
     invalid = {x for a,_,b in edges for x in (a,b) if x not in ids}
     if invalid:
         raise ValueError('图中缺少节点 '+str(sorted(invalid)))
@@ -430,7 +435,11 @@ def source_map(db, key):
             hits.append(dict(paper=pid,role=rel.split(':',1)[1]))
             papers[pid] = {k:v for k,v in row.items() if k not in ('links','id')}
         evidence[target] = hits
+    comparisons = {t:[v for v, in db.execute(
+        "select b from edge where a=? and rel in ('compares','surveyed') order by b",(t,))]
+        for t in sorted(targets)}
     return dict(goal=key, missing_routes=routes, evidence=evidence, papers=papers,
+                comparisons={t:v for t,v in comparisons.items() if v},
                 without_paper=sorted(t for t in targets-{key} if not evidence[t]))
 
 

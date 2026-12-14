@@ -3,6 +3,7 @@ import argparse
 import json
 import sqlite3
 import sys
+import prior
 
 from atlas import connect, dataset, obj, records, retrieve, source_map, stats
 from logic import Context, EGraph
@@ -19,6 +20,10 @@ def arguments():
     for command in ('build','stats','audit','equiv'):
         cmds.add_parser(command)
     cmds.add_parser('sources').add_argument('key')
+    sub = cmds.add_parser('prior',help='查前例、同构、结论边界与历史引用')
+    sub.add_argument('query',nargs='?')
+    sub.add_argument('-k','--limit',type=int,default=5)
+    sub.add_argument('--export',action='store_true',help='导出来源、引用位置、知识、调研与关系')
     for command in ('find','bridges','next','start'):
         sub = cmds.add_parser(command)
         sub.add_argument('-k','--limit',type=int,default=3 if command=='next' else 8)
@@ -153,6 +158,10 @@ def run(a):
             return stats(db)
         if a.cmd=='sources':
             return source_map(db,a.key)
+        if a.cmd=='prior':
+            if a.export:
+                return prior.export(db)
+            return prior.lookup(db,a.query,a.limit) if a.query else prior.counts(db)
         if a.cmd=='find':
             return retrieve(db,a.query,a.limit,a.hops)
         if a.cmd=='bridges':
@@ -171,7 +180,7 @@ def run(a):
                           (b['src'] in seeds and b['dst'] in seeds)]
             cites = sorted({v[0] for k in seeds for v in db.execute(
                 "select b from edge where a=? and rel='cites'",(k,))})
-            return dict(task=task,attention=brief(db,task,a.limit),
+            return dict(task=task,prior=prior.brief(db,task,a.limit),attention=brief(db,task,a.limit),
                         parallel=[t['id'] for t in board['next'] if t['id']!=task['id']],
                         inputs=paths,
                         citations=cites,transfers=interfaces[:a.limit],
