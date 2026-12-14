@@ -1,0 +1,59 @@
+[
+  {
+    "N": 65528,
+    "even": {
+      "count": 2729,
+      "positive": 2009,
+      "sum": 489778835,
+      "erased": -1290397735,
+      "erased_positive": 0,
+      "aligned_gain": 1780176570
+    },
+    "wheel": {
+      "count": 26,
+      "positive": 26,
+      "sum": 9916806,
+      "erased": -1157266,
+      "erased_positive": 0,
+      "aligned_gain": 11074072
+    }
+  },
+  {
+    "N": 65536,
+    "even": {
+      "count": 2729,
+      "positive": 2078,
+      "sum": 521455639,
+      "erased": -1309501664,
+      "erased_positive": 0,
+      "aligned_gain": 1830957303
+    },
+    "wheel": {
+      "count": 26,
+      "positive": 26,
+      "sum": 10097402,
+      "erased": -1221275,
+      "erased_positive": 0,
+      "aligned_gain": 11318677
+    }
+  },
+  {
+    "N": 65542,
+    "even": {
+      "count": 2729,
+      "positive": 2100,
+      "sum": 521995918,
+      "erased": -1303071161,
+      "erased_positive": 0,
+      "aligned_gain": 1825067079
+    },
+    "wheel": {
+      "count": 26,
+      "positive": 25,
+      "sum": 9679242,
+      "erased": -1469213,
+      "erased_positive": 0,
+      "aligned_gain": 11148455
+    }
+  }
+]

@@ -38,3 +38,6 @@
 {"id":"M53-fill","verdict":"new","from":"M50-shadow + shared minimum fibres","does":"固定每层最小因子，逐点消掉单、双标记超额。分开输出联合密度和整数筛界夹逼。","src":"experiments/M53/repair.py"}
 {"id":"M53-prefix","verdict":"new","from":"M50-min + binomial truncation","does":"先标一枚，再以随机深度排除更小坐标。常模圆上的系数界和使用各深度的概率把代价转成无权总变差。","src":"experiments/M53/escape.py"}
 {"id":"M53-trade","verdict":"new","from":"M49 + M50-ring + alternating permutations","does":"固定四组素数，枚举偶数使一色反射端全素、另一色全合。单读低除数与商的最小因子逐格同值，联读恢复一比特。","src":"experiments/M53/find.py"}
+{"id":"M54-gram","verdict":"combo","from":"M52-blind + Gram inertia + integer assignment","does":"同一批远步长，在左合和右素上分开读二阶矩。负方向计数，另对两列完整直方图定价。","src":"experiments/M54/ghost.py"}
+{"id":"M54-cube","verdict":"combo","from":"M52 + M53-trade + tensor product","does":"按粗筛位置取不重叠的元组，一处只读一端。三态逆变换给出无配对填法，或负格与逐项删除见证。","src":"experiments/M54/cube.py"}
+{"id":"M54-cuts","verdict":"combo","from":"M54-cube + disjoint repair supports","does":"一侧合并负格缩小需读坐标集，另一侧用互不相交的修复给出匹配的查询下界。","src":"experiments/M54/cuts.py"}
