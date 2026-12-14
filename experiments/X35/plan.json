@@ -1,0 +1,47 @@
+{
+  "base": "7a87256",
+  "task": "question-cost",
+  "draft": "把三个倍数的回答下沉到物理地址，允许查询中途改换目标能省下多少次读位",
+  "entry": "At launch on X34, the first unaided sentence for X35. Log recommendation handles, proposed code and the independently selected source cards, before reading any new arithmetic grid. No work IDs or references in draft.",
+  "target": "Exact simultaneous truth at scales 1,2,3 on a centered four-bit tile. Hidden bit at x means x is composite. A word is usable if any of its sites is usable. Public addresses, upper mark count two and four margins one are free and the same for all policies. The upper mark identities are withheld; other lower answers, prime pairs and policy audits are not free observations.",
+  "cost": "Count one physical x per queried bit. No duplicate site access, no cached prior answers across tiles. During policy generation sites are IID fair bits. Optimize exact expected number of reads over all assignments, then replay on actual labels and upper-rotations separately. Save policy generation CPU separately. Report ties and counterexamples to pointwise dominance. A strategy may condition its later choice on every bit it has bought.",
+  "actions": {
+    "free": "No constraint on probe order. End as soon as all original outputs are determined.",
+    "raw": "Select any unresolved original output and finish it using only currently relevant raw bits of that output. Choose the next unresolved output freely. Cache across outputs. Optimize globally, even within a chosen question.",
+    "expanded": "Same, add the intersection and union of outputs 2 and 3 as questions 5 and 6. Still pay per raw probe.",
+    "short": "Order 1,6,3,2, skip questions determined by paid bits. Optimize each choice of physical site for overall cost, just as in raw and expanded.",
+    "interrupt": "Over all strategies attaining free expected cost, minimize the worst number of goal switches before the current question was resolved. Also find which submenus with no interruptions can realize a free optimum. Count only essential raw bits in each unfinished question."
+  },
+  "domain": "All 37 strict representatives with one site per word, weight by public orbit size. Original 132042 tile 234, 526132 tiles 1548 and 2318, and 264020 tile 1015 as previous controls with all physical duplicates. New grid includes every strict centered tile with all surviving lower addresses including duplicates.",
+  "grid": {
+    "bases": [
+      17,
+      18,
+      19,
+      20
+    ],
+    "offsets": [
+      2202,
+      2214,
+      2228,
+      2240,
+      2254,
+      2266,
+      2282,
+      2296,
+      2306,
+      2318,
+      2332,
+      2344,
+      2358,
+      2372,
+      2386,
+      2398
+    ],
+    "tile": 96,
+    "k": 6,
+    "d": 4,
+    "rotation": "upper labels rotate by one in each mod 210 bucket over the whole core, as X34"
+  },
+  "generalize": "Test the scheduler independently of arithmetic on all unordered pairs of nonconstant monotone functions through three variables and on restricted slices of tree 36. Retain counterexamples. The point of the transfer is to expose what is special to the arithmetic supports."
+}
