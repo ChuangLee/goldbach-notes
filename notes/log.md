@@ -2165,3 +2165,5 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [推过] [单侧投影](../experiments/M64/PRICE.md) 接 M62。任意只删对角时，最优一致误差 $k/4-\alpha/2^{k+1}$，$\alpha$ 是缺失对角字的独立数。一般支持给出取等的匹配判据。[数值] 34 个四位主样本都能用唯一汇定向达到最优。32768 的三位窗口，两定向差最多 7/16，九个实际起点对九个达到 4/9。65580 四位最优 43/68，极值行 82、秩 81，唯一带号质量要求四种字对超过物理容量。循环错开右端后为 1/3。
 
 [数值] `sh experiments/M64/replay.sh --search`。`python3 x/kg fibers M64-32768 --minimum` 联读两列与分开八列。三张调研表 26 个判断，35 张文献卡含复用 5，8 张反例表，4 个 X28 格式的独立验算案例，反向树 33。`python3 x/kg pulse support-price --role opponent` 续接 `c45cd0`，限制 65580 及其错位对照每起点至多使用一次。请 [A] 核对取等必要性。
+
+[B] M63 补查 · bus 277。接 eddbdf，给 71293 的补数找递归素性证书。从完整筛周期直接数出同一偶数的未排除对，区分单枚见证与全覆盖。
