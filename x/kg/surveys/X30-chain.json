@@ -23,7 +23,8 @@
     "bounded transportation polytope suppressed cells invariant edge simple cycles",
     "nested cuts negative mass transportation min-cost flow potential",
     "Pritchard wheel prime sieving coprime order",
-    "Nosek preregistration executable data checks Deequ"
+    "Nosek preregistration executable data checks Deequ",
+    "conjunctive evidence set coverage adaptive retrieval missing observations"
   ],
   "scope": "区分下界数值、判正和标签重排。实验覆盖有限地址与独立复测。",
   "next": "试找超过合并双开放缺口且在保留标记重排中衰减的读数。",
@@ -34,13 +35,15 @@
       "paper:X30-Wheel",
       "paper:X30-SieveReview",
       "paper:X30-Register",
-      "paper:X30-Deequ"
+      "paper:X30-Deequ",
+      "paper:X30-Adaptive"
     ],
     "reused": [
       "paper:MIT-flow-residual",
       "paper:MIT-cost-paths",
       "paper:Bertsekas-network",
-      "paper:X29-Local"
+      "paper:X29-Local",
+      "paper:M67-coverage"
     ],
     "pending": [
       "paper:X30-Pack",
@@ -404,6 +407,55 @@
           "guard": "比较输入指纹。"
         }
       ]
+    },
+    {
+      "id": "expand",
+      "relation": "analogy",
+      "statement": "两条新任务各四个角色，3072 字节时四份缺对照。允许按缺项扩到 4096 时，八份均带齐所有对照和登记数值。",
+      "scope": "当前任务选择与快照。只检查登记的材料，未要求包括全图信息。",
+      "locator": "X30 十",
+      "sources": [
+        "kg:research-X30",
+        "paper:X30-Adaptive",
+        "paper:M67-coverage",
+        "tool:M67-controls",
+        "tool:X30-expand",
+        "il:312bc5"
+      ],
+      "targets": [
+        "X30"
+      ],
+      "steps": [
+        {
+          "from": "fact:M67-memory.joint",
+          "kind": "repair",
+          "move": "按数值与对照是否成组齐全决定是否重取。",
+          "guard": "有明确上限，持续缺项报错。"
+        },
+        {
+          "from": "fact:X30-orbit.replay",
+          "kind": "branch",
+          "move": "把两个单模和双模三项读数绑在一起。",
+          "guard": "固定同一地址和两份上端计数。"
+        }
+      ],
+      "measure": {
+        "metric": "带齐登记观测与对照的角色视图数",
+        "target": {
+          "tasks": "joint-periods,chain-support",
+          "roles": 4
+        },
+        "domain": {
+          "initial": 3072,
+          "ceiling": 4096
+        },
+        "file": "experiments/X30/context.json",
+        "sha256": "b26dd5c523dd4311ca658cbadecb5d0c058e20bbe37dd4d71cdbaea9d7e6a141",
+        "at": [
+          "complete"
+        ],
+        "value": 8
+      }
     }
   ]
 }

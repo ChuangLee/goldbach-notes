@@ -296,3 +296,5 @@ sh experiments/M67/replay.sh
 普通边际用 M66 的 `layers`。有公开标记时可从 `panel` 接 `ladder`、`rankladder` 或 `opengrid`，再接 `relabel`、`seal` 和 `levels`。相邻形状可用 `chord`。撤去标记用 `shed`，后接 `cut8`。见 `python3 x/kg run @X30-primary` 和 `@X30-shed`。
 
 `python3 x/il/il.py judge X30` 核对实验计划、问句、整数条件和裁决。`python3 x/il/il.py replay x/il/X30.il` 重新执行绑定了 expect 的程序。用 `sh experiments/X30/replay.sh` 重建算术读数并与保存的结果逐项比较。
+
+在 M67 的整组对照上需要自动补齐时，用 `python3 x/kg pulse joint-periods --bytes 3072 --expand-to 4096`。只在已登记的数值或对照不齐时增加预算，每次至多翻倍。达到上限仍有缺项则报告编号。省略 `--expand-to` 仍严格使用初始上限。

@@ -30,6 +30,28 @@ class Pulse(unittest.TestCase):
         self.assertTrue(view['header']['observations']['complete'])
         self.assertTrue(set(names)<=view['cards'].keys())
 
+    def test_expand_to_complete_readings(self):
+        base=pulse.frame(self.db,'joint-periods','forward')
+        self.assertEqual(base,pulse.complete_frame(self.db,'joint-periods','forward',4096,8192))
+        self.assertTrue(base['header']['controls']['complete'])
+        self.assertTrue(base['header']['observations']['complete'])
+        self.assertTrue(set(base['header']['controls']['ids'])<=base['cards'].keys())
+        with self.assertRaisesRegex(ValueError,'invalid reading budgets'):
+            pulse.complete_frame(self.db,'joint-periods','forward',4096,4095)
+        with self.assertRaises(pulse.FrameTooSmall):
+            pulse.complete_frame(self.db,'joint-periods','forward',1,2)
+
+    def test_missing_sets_are_distinct(self):
+        def view(group,key):
+            field='ids' if group=='controls' else 'missing'
+            return dict(header={'focus':'task:joint-periods',group:{field:[key],'complete':False}})
+        a=view('controls','proc:first')
+        b=view('observations','fact:second')
+        with patch.object(pulse,'frame',side_effect=[a,b]) as build:
+            with self.assertRaisesRegex(ValueError,'fact:second'):
+                pulse.complete_frame(self.db,None,'lead',3000,4096)
+            self.assertEqual(build.call_args.args[1:4],('task:joint-periods','lead',4096))
+
     def test_rewrite(self):
         status = relay.status(self.db)
         self.assertEqual(status['adv:R19:RAT'],['rev:RAT19','blind','rewritten'])

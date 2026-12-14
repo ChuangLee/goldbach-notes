@@ -187,3 +187,9 @@ python3 x/kg run @X30-independent
 python3 x/il/il.py replay x/il/X30.il
 python3 x/kg state chain-support
 ```
+
+### 十　用两条新任务检验 M67 的成组交接
+
+[数值] 把模 312、模 468 与合读的三个同址程序绑在一组，把五层主例、保标记轮换、同格避开绑在另一组。四个角色各读取两个任务，3072 字节下 4/8 缺对照。`python3 x/kg pulse joint-periods --bytes 3072 --expand-to 4096` 在缺少登记数值或对照时扩容，每次最多加倍，达到上限仍缺则报告编号。默认的固定预算行为保持原样。复用 [M67 的整组覆盖](https://arxiv.org/abs/2607.24165)，按需投入思路对照 [Adaptive-RAG](https://aclanthology.org/2024.naacl-long.389/)。
+
+[首次快照](../../experiments/X30/context.json) 的八次读取中四次扩容、四次原样返回。全部带齐对照与登记观测。`python3 -B experiments/X30/context.py` 在当前图谱上复查，并对扩容后的差分做往返校验。图谱继续增长后实际占用可变。

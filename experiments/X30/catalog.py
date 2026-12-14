@@ -55,6 +55,12 @@ def catalog():
                    '固定小端与共同粗核外全部位置。',['tool:X30-reflect'])
     yield item('collision','单模标签碰撞',[['fiber','X30-orbits'],['separate']],
                '摘要作相等键，另有直方图逐项校验。',['fiber:X30-orbits','tool:X30-reflect'])
+    yield item('right','同址保留右侧标记的轮换',code(33554882,5,128,'right'),
+               '五组，公开标记，原始容量至少八。',refs)
+    for q in (312,468):
+        yield item('single-'+str(q),'单独读模 '+str(q),
+                   [['reflect',1048608,6],['residues',q],['endpoints']],
+                   '固定 N=1048608 的完整小端、区间与共同粗核。',['tool:X30-reflect'])
     yield item('cuts','按行割重算首个新偶数的全部周期',
                [['reflect',1048636,6],['periodcuts',6,1146,6]],
                '先检查单模，再找单行缺口。仅判正。',['tool:X30-reflect','il:98f84c'])

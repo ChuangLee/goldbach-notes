@@ -353,6 +353,23 @@ def frame_for_reads(db, focus, role, reads, limit=4096, ceiling=32768):
     if not (isinstance(reads,(list,tuple)) and reads and
             all(isinstance(k,str) and k for k in reads)):
         raise ValueError('expected nonempty evidence ids')
+    return _fit(db,focus,role,limit,ceiling,lambda v:set(reads)-v['cards'].keys())
+
+
+def complete_frame(db,focus,role,limit,ceiling):
+    """Opt in to larger views only for declared observations and control groups."""
+    def missing(v):
+        h=v['header']
+        absent=set()
+        for group,field in (('controls','ids'),('observations','missing')):
+            info=h.get(group)
+            if info and not info['complete']:
+                absent.update(info.get(field) or [group])
+        return absent
+    return _fit(db,focus,role,limit,ceiling,missing)
+
+
+def _fit(db,focus,role,limit,ceiling,missing_ids):
     if type(limit)!=int or type(ceiling)!=int or not 1<=limit<=ceiling<=1000000:
         raise ValueError('invalid reading budgets')
     while True:
@@ -362,7 +379,10 @@ def frame_for_reads(db, focus, role, reads, limit=4096, ceiling=32768):
             if limit==ceiling:
                 raise
         else:
-            missing=set(reads)-v['cards'].keys()
+            missing=missing_ids(v)
+            # Keep the same resolved task when the first call picked it automatically.
+            if not focus:
+                focus=v['header']['focus']
             if not missing:
                 return v
             if limit==ceiling:

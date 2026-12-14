@@ -136,3 +136,4 @@
 {"id":"X30-address","verdict":"combo","from":"相邻分组、顺序编号与已知合数","does":"先固定地址、标记与可动容量，交给求解器的报告中删掉配对位与逐格缺口。","src":"x/kg/adjacent.py"}
 {"id":"X30-reflect","verdict":"combo","from":"同一向量的反射与两行运输表","does":"固定小端与共同粗核外的位，单周期或同时两周期约束上端，在原整数上构造达到下界的赋值。","src":"x/kg/reflection.py"}
 {"id":"X30-judge","verdict":"combo","from":"预登记和可执行的整数判据","does":"核对 IL 问句、计划摘要、判定域和原始观测。未满足前提跳过，手工裁决冲突则报错。","src":"x/il/judge.py"}
+{"id":"X30-expand","verdict":"incremental","from":"M67 成组对照和已有的按需扩大读数范围","does":"在指定上限内补齐当前角色缺少的登记观测和对照。保留原有固定预算入口。","src":"x/kg/pulse.py"}

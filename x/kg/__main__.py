@@ -54,6 +54,7 @@ def arguments():
     sub.add_argument('focus',nargs='?')
     sub.add_argument('--role',choices=['lead',*pulse.ROLES],default='lead')
     sub.add_argument('--bytes',type=int,default=4096)
+    sub.add_argument('--expand-to',type=int,help='数值或对照组不完整时自动扩容到指定字节上限，仍缺项则报错')
     sub.add_argument('--since',help='与旧帧的差分')
     sub = cmds.add_parser('state',help='按任务或事实读可核验的数值、条件、比较和后继操作')
     sub.add_argument('focus')
@@ -249,7 +250,8 @@ def run(a):
         if a.cmd=='adversary':
             return relay.status(db)
         if a.cmd=='pulse':
-            result = pulse.frame(db,a.focus,a.role,a.bytes)
+            result = (pulse.frame(db,a.focus,a.role,a.bytes) if a.expand_to is None else
+                      pulse.complete_frame(db,a.focus,a.role,a.bytes,a.expand_to))
             return pulse.delta(pulse.load(a.since),result) if a.since else result
         if a.cmd=='fuse':
             return pulse.fuse(db,[pulse.load(p) for p in a.answers])

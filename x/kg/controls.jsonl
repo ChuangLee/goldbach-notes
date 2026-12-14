@@ -3,3 +3,5 @@
 {"task":"signed-margins","ids":["case:X28-next","case:X28-edge","case:X28-chain","case:X28-dense"]}
 {"task":"screen-control","ids":["proc:X29-real","proc:X29-right","proc:X29-avoid"]}
 {"task":"site-trade","ids":["proc:M67-real-null","proc:M67-roll-null"]}
+{"task":"joint-periods","ids":["proc:X30-single-312","proc:X30-single-468","proc:X30-join"]}
+{"task":"chain-support","ids":["proc:X30-primary","proc:X30-right","proc:X30-avoid"]}
