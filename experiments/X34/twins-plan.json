@@ -1,0 +1,12 @@
+{
+  "after":["lift.json","verified.json","laws.json"],
+  "target":"Same N, tile, eight distinct available addresses with eight distinct 5-bit words, same total and upper xor. Two bijective affine recodings fixed by the lower data, preserving all-ones difference, both give centered margins. At scaled demand three, change the cost of forbidding any repeated physical address.",
+  "first":"star d=5 plus extras of weights 2,3",
+  "second":"cyclic intervals of length 3 on 5 coordinates plus singleton words 1 and 2",
+  "k":6,"tile":96,"bits":[1,2,3,4,5],
+  "bases":[18,19,20,21],
+  "offsets":[302,308,316,324,336,342,350,364,374,380,392,402,418,424,432,446],
+  "control":"core-internal right rotation within x mod 210 on the same addresses",
+  "baseline":"same information, total and when it is two, address xor. Enumerate all distinct safe pairs directly. Separate raw xor zero, which cannot become a centered report under any invertible map.",
+  "check":"Reconstruct both maps before reading the true hit count. First verify all direct claims for the finite supports, then independently replay the live instances. Counterfactual demand is 3 copies of the original reports. A once-only cap constrains physical addresses at this larger demand, not the actual pair count."
+}

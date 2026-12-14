@@ -12,3 +12,9 @@
 ~ X34 : 575 of 81736 selected by the lower labels and no missed triples across the independent check | was:f46270 | outcome:hit | src:experiments/X34/test.json
 ~ X34 : 17 rotated triples and zero eligibility violations | was:87b075 | outcome:hit | src:experiments/X34/test.json
 ~ X34 : 14 real centered four-bit instances admit signed and half solutions but no integral zero after all four reads | was:3e8a51 | outcome:hit | src:experiments/X34/test.json
+~ X34 : 5 sorted-map examples on 64 new real inputs, scales 3 and 4 generate every feasible copy count | was:904589 | outcome:hit | src:experiments/X34/lift.json experiments/X34/verified.json
+~ X34 : 60 union vs 5 sorted at 9271 right bits each, equality with direct xor at the same interface | was:5cd2ad | outcome:hit | src:experiments/X34/lift.json experiments/X34/verified.json
+~ X34 : 43 rotated union examples with zero violations | was:f4f55e | outcome:hit | src:experiments/X34/verified.json
++9 X34 compare families with every dilation answer equal, but incompatible reuse cost at fixed physical addresses | via:ccec8b dbfe2d | src:experiments/X34/twins-plan.json
+?8 X34 : the same physical right xor chooses two centered recodings with opposite unit-cap answers at triple demand | if:new real tile set, exactly eight safe sites | settle:one certified complete physical witness for both changes of coordinates | src:experiments/X34/twins-plan.json
+?7 X34 : twin recoding on fixed sites survives right rotation | if:all 64 fresh sums with no moved sieve violations | settle:one certified rotated occurrence using the same lower map family | src:experiments/X34/twins-plan.json
