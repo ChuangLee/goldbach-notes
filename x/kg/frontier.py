@@ -78,6 +78,26 @@ class Order:
         return cls(list(itertools.product(*values)),
                    lambda a,b: all(f(x,y) for f,x,y in zip(funcs,a,b)))
 
+    def binary_border(self, bits):
+        """Unique minimum teaching set for the middle level with binary replies.
+
+        The possible positive sets are all order-convex subsets. Flipping one
+        point is legal exactly at a positive endpoint, a nearest exterior
+        point, or an incomparable point. Return the indices by cause.
+        """
+        if len(bits)!=len(self.points) or any(x not in (0,1) for x in bits):
+            raise ValueError('one binary label per point')
+        inside = sum(1 << i for i,x in enumerate(bits) if x)
+        above = sum(1 << i for i,d in enumerate(self.down) if d & inside)
+        below = sum(1 << i for i,u in enumerate(self.up) if u & inside)
+        if above & below != inside:
+            raise ValueError('not order-convex')
+        def ends(mask, cones):
+            return [i for i in indices(mask) if mask & cones[i] == 1 << i]
+        endpoints = set(ends(inside,self.up)) | set(ends(inside,self.down))
+        return dict(positive=sorted(endpoints),higher=ends(above ^ inside,self.down),
+                    lower=ends(below ^ inside,self.up),unrelated=list(indices(self.all ^ (above|below))))
+
     def border(self, field, height):
         """Mandatory points for this field under the order alone."""
         if len(field) != len(self.points):
@@ -222,11 +242,41 @@ class Minimum:
         return best
 
 
-def replay(spec):
+def replay(spec, next_only=False):
+    """Take a prefix of whole replies; return the next point without querying it."""
     order = Order.grid(spec['axes'])
     h = spec.get('height', 2)
-    result = decode(order, spec['tape'], spec['policy'], h)
-    return dict(points=list(zip(order.points,result)), mandatory=order.border(result,h))
+    policy, tape = spec['policy'], spec.get('tape','')
+    if not next_only:
+        result = decode(order,tape,policy,h)
+        out = dict(points=list(zip(order.points,result)), mandatory=order.border(result,h))
+        if h == 2:
+            out['binary_border'] = order.binary_border([int(y==1) for y in result])
+        return out
+    m = Memory(order,h)
+    cursor = 0
+    out = {}
+    class Pending(Exception):
+        pass
+    def read(i):
+        nonlocal cursor
+        lo, hi = m.bounds(i)
+        words = ('0','1') if hi-lo==1 else ('0','10','11')
+        if cursor == len(tape):
+            out.update(point=order.points[i], append=dict(enumerate(words,lo)))
+            raise Pending
+        for y, word in enumerate(words,lo):
+            if tape.startswith(word,cursor):
+                cursor += len(word)
+                return y
+        raise ValueError('expected whole replies')
+    try:
+        m.solve(read,policy)
+    except Pending:
+        pass
+    if cursor != len(tape):
+        raise ValueError('extra replies')
+    return dict(asked=len(m.trace),remaining=(m.free[1]|m.free[-1]).bit_count(),**out)
 
 
 if __name__ == '__main__':

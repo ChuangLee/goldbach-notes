@@ -31,6 +31,9 @@ def arguments():
     mode = sub.add_mutually_exclusive_group()
     mode.add_argument('--check',help='重放并核对已有回执')
     mode.add_argument('--learn',action='store_true',help='从完整程序数组提取可重用的连续操作')
+    sub = cmds.add_parser('frontier',help='按细化关系恢复回答，或返回下一个候选观测点')
+    sub.add_argument('input',type=argparse.FileType('r',encoding='utf-8'),help='含有序轴、策略和已读答复的 JSON')
+    sub.add_argument('--next',action='store_true',help='未完成时返回下一个查询点和各答复的编码')
     sub = cmds.add_parser('weigh',help='核对左权和二元读数相乘后的同址项，求可行权重与合计上界')
     sub.add_argument('input',type=argparse.FileType('r',encoding='utf-8'),help='JSON 规格，- 读标准输入')
     mode = sub.add_mutually_exclusive_group()
@@ -162,6 +165,10 @@ def run(a):
     if a.cmd=='run':
         import procedure
         return procedure.command(a.source,a.check,a.learn,a.index)
+    if a.cmd=='frontier':
+        import frontier
+        with a.input as f:
+            return frontier.replay(json.load(f),a.next)
     if a.cmd=='weigh':
         with a.input as f:
             d = json.load(f)

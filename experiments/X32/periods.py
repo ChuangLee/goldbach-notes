@@ -45,11 +45,12 @@ class Sample:
             raise ValueError('crossed sieves')
         left, right = src.prime[x], src.prime[n-x]
         self.failed = None
+        self.invalid_count = 0
         if control:
             # Keep the original intervention and record its first illegal address.
             key = x%210+210*keep
             invalid = np.zeros(len(x),dtype=bool)
-            for prime in range(2,100):
+            for prime in range(2,len(src.prime)):
                 if prime**6 > n:
                     break
                 if src.prime[prime]:
@@ -62,7 +63,8 @@ class Sample:
                 self.failed['first'] = [int(x[i]),n-int(x[i]),int(x[old[i]]),n-int(x[old[i]])]
             new = rotate(key+420*invalid)
             right = right[new]
-            if np.any(right & invalid):
+            self.invalid_count = int(np.count_nonzero(right & invalid))
+            if self.invalid_count:
                 raise ValueError('moved a right label to an excluded complement')
 
         if np.any(left & right & ~keep):

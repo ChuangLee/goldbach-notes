@@ -1,0 +1,145 @@
+{
+  "version": 1,
+  "files": {
+    "plan.json": "00d5edaf85eac9f17ccf8a1b4554237398fe4f98ad45a32fb59afc13399327f6",
+    "model.json": "ed2c18014e4352999fa2278b0a706a2cf8e7ac35ca07513f466d0aabbaf13f66",
+    "static.json": "9a22ae16983a03fa8f7090f5a8e6f539d6d2a4589292f4a9fa84b3c8f42b0a22",
+    "repair-plan.json": "e95e550e467586ab2ca824e7e4c342ef88ff28ea72c476bc9c691e9ffb271fd8",
+    "trial.json": "0d78524608e3e52dbfa9c7a942fcbeb3ba6c790615fce1dfa4a18c0b658811c8",
+    "holdout.json": "8f5dd548baaa7f704700733ca6b5aedbeba6cf213a6c7df3f188fb4d1b34edd6"
+  },
+  "rules": [
+    {
+      "id": "0ba9d5",
+      "bet": "9afde702340f4fa5cb3e7f9408d677424500b41ee6b09c4c8f505b74852c5dfe",
+      "plan": "plan.json",
+      "data": "decisions.json",
+      "path": [],
+      "guard": [
+        [
+          [
+            "known"
+          ],
+          "=",
+          8192
+        ]
+      ],
+      "expect": [
+        [
+          [
+            "individual"
+          ],
+          "<",
+          4096
+        ]
+      ]
+    },
+    {
+      "id": "3dca46",
+      "bet": "a1e79c183795d5cefcd59e28f9206f0136e6400f82b25dbdad890a49374b541d",
+      "plan": "plan.json",
+      "data": "decisions.json",
+      "path": [],
+      "guard": [
+        [
+          [
+            "known"
+          ],
+          "=",
+          8192
+        ]
+      ],
+      "expect": [
+        [
+          [
+            "forward_minus_selected"
+          ],
+          ">",
+          0
+        ],
+        [
+          [
+            "reverse_minus_selected"
+          ],
+          ">",
+          0
+        ]
+      ]
+    },
+    {
+      "id": "fa50eb",
+      "bet": "be23c8f6889f152f46f20fc276a9f0759418d44da5b5f896ec03d59f9c347f79",
+      "plan": "plan.json",
+      "data": "decisions.json",
+      "path": [],
+      "guard": [
+        [
+          [
+            "known"
+          ],
+          "=",
+          8192
+        ]
+      ],
+      "expect": [
+        [
+          [
+            "individual_minus_twice_minimum"
+          ],
+          ">",
+          0
+        ]
+      ]
+    },
+    {
+      "id": "c40afe",
+      "bet": "801dfa796aa35006bde057b29b97329df70809b82d9bb28e3c41a8cc584a4b81",
+      "plan": "repair-plan.json",
+      "data": "decisions.json",
+      "path": [],
+      "guard": [
+        [
+          [
+            "real"
+          ],
+          "=",
+          8192
+        ]
+      ],
+      "expect": [
+        [
+          [
+            "static"
+          ],
+          "<",
+          4096
+        ]
+      ]
+    },
+    {
+      "id": "c56ec4",
+      "bet": "0dda132fec2c79d89318324a0a2259ae0b7931536b090647966bbea0bd28d354",
+      "plan": "repair-plan.json",
+      "data": "decisions.json",
+      "path": [],
+      "guard": [
+        [
+          [
+            "control"
+          ],
+          "=",
+          8192
+        ]
+      ],
+      "expect": [
+        [
+          [
+            "illegal"
+          ],
+          "=",
+          0
+        ]
+      ]
+    }
+  ]
+}
