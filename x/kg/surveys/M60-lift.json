@@ -1,0 +1,256 @@
+{
+  "id": "M60-lift",
+  "date": "2026-12-14",
+  "question": "能否让同一个参数上的因子轴为素，并使全部字各有一个实现平移？",
+  "targets": [
+    "M60",
+    "rev:M60lift",
+    "tool:M60-words",
+    "M53"
+  ],
+  "aliases": [
+    "Maynard clusters",
+    "MTW",
+    "polynomial patterns",
+    "shifted primes",
+    "CRT satellites",
+    "prescribed prime composite patterns",
+    "双端联合直方图"
+  ],
+  "queries": [
+    "polynomial patterns primes Tao Ziegler fixed parameter typical shifts",
+    "2405.12190 theorem 1.3 average absolute error",
+    "Maynard dense clusters linear forms hypothesis 1",
+    "Ford theorem 2.5 k tuples discriminant upper bound",
+    "forcing congruence classes of primes with admissible tuples CRT covering all but one residue primes gaps"
+  ],
+  "scope": "固定维数，先取轴，逐字选平移。任意固定平方自由模数可并入剩余类。",
+  "next": "对同一个 N 试两份反色副本加一条跨副本因子链。",
+  "reading_log": {
+    "read": [
+      "paper:M60-TZ",
+      "paper:M60-MTW",
+      "paper:M60-shift",
+      "paper:M60-progressions",
+      "paper:M60-SW",
+      "paper:M60-GT",
+      "paper:M60-AP",
+      "paper:M60-Maynard",
+      "paper:M60-Ford",
+      "paper:M60-Dickson",
+      "paper:M60-frangible",
+      "paper:M60-index0",
+      "paper:M60-index1",
+      "paper:M60-index2",
+      "paper:M60-index5",
+      "paper:M60-index6",
+      "paper:M60-index7",
+      "paper:M60-index9",
+      "paper:M60-index10",
+      "paper:M60-index11",
+      "paper:M60-index12",
+      "paper:M60-index13",
+      "paper:M60-index14",
+      "paper:M60-index15",
+      "paper:M60-index16",
+      "paper:M60-index17"
+    ],
+    "reused": [
+      "paper:FI-98"
+    ],
+    "pending": []
+  },
+  "facts": [
+    {
+      "id": "cluster",
+      "relation": "component",
+      "statement": "取 K 条固定可容许线性式，K 充分大时有至少常数倍 x/log^K x 个参数能选到 2k 个素数。",
+      "scope": "形式为 a_i Q t+a_i+1，系数均固定，取全部整数、全部素数和分布指数 1/3。",
+      "locator": "Maynard Thm 3.1 及 Hypothesis 1。",
+      "sources": [
+        "paper:M60-Maynard"
+      ],
+      "targets": [
+        "rev:M60lift"
+      ],
+      "steps": [
+        {
+          "from": "fact:M60-cube.words",
+          "kind": "branch",
+          "move": "把每个轴改成一对可选择的线性式。",
+          "guard": "先有足量候选，再固定下标子列。"
+        }
+      ]
+    },
+    {
+      "id": "exception",
+      "relation": "component",
+      "statement": "MTW 对步长参数的绝对值均值允许任意固定对数幂节省，按所有下标和字取有限并后仍保留素数簇。",
+      "scope": "所有最高次项互异，次数 k+1，使用第一式。v3 对另一方向补的次数条件也满足。",
+      "locator": "v3 Thm 1.3(2), (1.5) 及 November note。",
+      "sources": [
+        "paper:M60-MTW",
+        "M60"
+      ],
+      "targets": [
+        "rev:M60lift"
+      ],
+      "steps": [
+        {
+          "from": "fact:M60-lift.cluster",
+          "kind": "derive",
+          "move": "取 E=K+2，先删异常参数再逐字选 u。",
+          "guard": "多项式列表固定，总数有限，先对全体步长用估计。"
+        }
+      ]
+    },
+    {
+      "id": "pin",
+      "relation": "local",
+      "statement": "添加互异首项的多项式，在每个目标素数处把 N 的禁类填到只剩一类，其他小素数处重复星号行的禁类。",
+      "scope": "约束 WQ 平方自由，Q 足够大，m 取 1 模 Q。",
+      "locator": "lift.md 第二步，local.py 和 local.json 的 255 式局部重放。",
+      "sources": [
+        "M60"
+      ],
+      "targets": [
+        "rev:M60lift"
+      ],
+      "steps": [
+        {
+          "from": "fact:M60-cube.same",
+          "kind": "translate",
+          "move": "把同时同余编码成额外的全素数条件。",
+          "guard": "新的式子在未指定的小素数处不多禁任何类。"
+        }
+      ]
+    },
+    {
+      "id": "delete",
+      "relation": "component",
+      "statement": "再多一个素数的解总量小一阶，逐位置删除后保留每个字的指定素合性。",
+      "scope": "固定式子数，差积非零且至多为尺度的固定幂。不可容许时直接排除。",
+      "locator": "Ford Thm 2.5，lift.md 第四步。",
+      "sources": [
+        "paper:M60-Ford",
+        "M60"
+      ],
+      "targets": [
+        "rev:M60lift"
+      ],
+      "steps": [
+        {
+          "from": "fact:M60-lift.exception",
+          "kind": "derive",
+          "move": "先去掉高次素数幂，再对额外同素取上筛。",
+          "guard": "上筛只用在额外一位上，主项来自绝对误差均值。"
+        }
+      ]
+    },
+    {
+      "id": "pool",
+      "relation": "local",
+      "statement": "给同一个 N 上的两份副本指定相反方向，平移后合并的双端联合余数表逐格不变。3 的真值可另行指定。",
+      "scope": "只汇总指定两份阵列，同一 ε 留下一行，固定的 g 由所选轴定义。",
+      "locator": "lift.md 同一个 N 的后果。",
+      "sources": [
+        "il:26de7b",
+        "M60"
+      ],
+      "targets": [
+        "coord:M60",
+        "rev:M60lift"
+      ],
+      "steps": [
+        {
+          "from": "fact:M60-lift.pin",
+          "kind": "derive",
+          "move": "令 B_j(1) 与 j 无关，固定相应端点的余数。",
+          "guard": "按副本合并，计单位权。"
+        },
+        {
+          "from": "fact:M60-lift.delete",
+          "kind": "derive",
+          "move": "同一个字内两份填反色。",
+          "guard": "星号位置留在两份之外。"
+        }
+      ]
+    },
+    {
+      "id": "compare",
+      "relation": "boundary",
+      "statement": "多项式进程存在性、单一平移素步长、双变量同时平均和仿射线性系统各有不同的参数控制。",
+      "scope": "这里需要在密度可低至负对数幂的一组参数中找共同的好步长。",
+      "locator": "Tao–Ziegler Thm 1.4，Polynomial configurations Thm 4，其他摘要。",
+      "sources": [
+        "paper:M60-TZ",
+        "paper:M60-shift",
+        "paper:M60-progressions",
+        "paper:M60-SW",
+        "paper:M60-GT"
+      ],
+      "targets": [
+        "rev:M60lift"
+      ],
+      "steps": []
+    },
+    {
+      "id": "sieve",
+      "relation": "boundary",
+      "statement": "FI 的额外双线性条件、级数小素数、Dickson 元组密度与间隔内的最小因子控制均未用作全字下界。",
+      "scope": "只在多一个素数时用上筛。",
+      "locator": "FI-98 和三篇摘要。",
+      "sources": [
+        "paper:FI-98",
+        "paper:M60-AP",
+        "paper:M60-Dickson",
+        "paper:M60-frangible"
+      ],
+      "targets": [
+        "M60"
+      ],
+      "steps": []
+    },
+    {
+      "id": "index",
+      "relation": "analogy",
+      "statement": "检索可容许组及覆盖类时看到有界素数间隙、剩余类模式和预筛的相邻工具。",
+      "scope": "仅阅读检索片段。未使用其定量结论。",
+      "locator": "CRT 检索记录。",
+      "sources": [
+        "paper:M60-index0",
+        "paper:M60-index1",
+        "paper:M60-index2",
+        "paper:M60-index9",
+        "paper:M60-index10",
+        "paper:M60-index11",
+        "paper:M60-index12",
+        "paper:M60-index14",
+        "paper:M60-index15",
+        "paper:M60-index16"
+      ],
+      "targets": [
+        "M60"
+      ],
+      "steps": []
+    },
+    {
+      "id": "reject",
+      "relation": "rejected",
+      "statement": "有限域、孤独跑者、Chowla 声称和第二 Hardy–Littlewood 猜想为错配。",
+      "scope": "片段级排除。",
+      "locator": "CRT 检索记录。",
+      "sources": [
+        "paper:M60-index5",
+        "paper:M60-index6",
+        "paper:M60-index7",
+        "paper:M60-index13",
+        "paper:M60-index17"
+      ],
+      "targets": [
+        "M60"
+      ],
+      "steps": []
+    }
+  ]
+}

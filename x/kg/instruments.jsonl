@@ -72,3 +72,5 @@
 {"id":"M61-chain","verdict":"combo","from":"positive-lag counts, finite automaton and dynamic programming","does":"两计数的最少配对数，四计数在有界盒上取可达闭包并给每个漏报维度一份见证。","src":"experiments/M61/chain.py"}
 {"id":"M61-score","verdict":"combo","from":"M54 diagonal audit and the matching graph stable set ideal","does":"展开二步计数的平方，消去同位置乘积，比较两读数及单独的加权区间下界。","src":"experiments/M61/quadratic.py"}
 {"id":"M61-cube","verdict":"combo","from":"X23 joint bit and minimum-volume binary trades","does":"同一偶数一次选齐十六个不交窗口，保存全套三维联合频数一致的配对与无配对对照。","src":"experiments/M61/cube.py"}
+{"id":"M60-words","verdict":"combo","from":"X26-weave, binary trades, segmented AP sieves","does":"从冻结的二值表合成轴，按同一组偏移共用筛，找全部方向字，逐素数用阶验算。","src":"experiments/M60/words.py"}
+{"id":"M60-prefix","verdict":"combo","from":"trade projections, least common multiple, ordered prime prefixes","does":"穷举多条商前缀和除数的联合单元，以最小公倍数计价，核对首个奇偶差。","src":"experiments/M60/threshold.py"}

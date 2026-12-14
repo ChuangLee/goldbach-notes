@@ -137,6 +137,32 @@ def talk(rows, anchor=None):
     return [r for r in rows if r["id"] in seen]
 
 
+def boot_view(header, archive, live, limit=5999):
+    """Keep live rows ahead of archival context when the default view fills."""
+    full = header + archive + live
+    if limit is None or len(full.encode('utf-8')) <= limit:
+        return full
+    hint = "# full view: python3 x/il/il.py boot -k 12\n"
+    left = limit - len((header + hint).encode('utf-8'))
+    if left < 0:
+        raise ValueError("boot budget smaller than header")
+    current = live.splitlines(keepends=True)
+    history = archive.splitlines(keepends=True)
+    rows = history + current
+    # Reserve the section headings before individual bets. Never split an IL row.
+    keep = set()
+    def priority(i):
+        if i < len(history):
+            return 2
+        return 0 if rows[i].startswith('#') else 1
+    for i in sorted(range(len(rows)), key=priority):
+        size = len(rows[i].encode('utf-8'))
+        if size <= left:
+            left -= size
+            keep.add(i)
+    return header + hint + ''.join(line for i,line in enumerate(rows) if i in keep)
+
+
 def main(a):
     if a[:1] == ["grow"]:
         from cover import grow
@@ -238,12 +264,16 @@ def main(a):
             h = json.loads(hp.read_text(encoding="utf-8")); o = [r for r in rows if r["g"] == "?" and r["id"] not in done and by[r["id"]] is r]
             print("# holes suff=%d unread=%d G-noN=%d N-noG=%d nofork=%d open-nopred=%d routes-missing=%d open-bets=%d far=%d" % (h["sufficient"]["n"], len(h["sufficient"]["unread_reading"]), len(h["pairing"]["G_without_countermodel"]), len(h["pairing"]["N_without_condition"]), len(h["sufficient"]["not_in_fork"]), h["tree"]["open_without_pred"], len(h["routes"]["tree_missing"]), len(o), sum(1 for r in o if "scale" in r["kv"])))
     elif cmd == "boot":
+        from contextlib import redirect_stdout
+        from io import StringIO
         st = D / "state.il"
         selected = json.loads((ROOT/'x/rev/final.json').read_text(encoding='utf-8'))
         cuts = [json.loads(s)[0] for s in (ROOT/'x/rev/cuts.jsonl').read_text().splitlines() if s.strip()]
-        print("# live R%d cuts=%d | state.il selection R%d cuts=%d | python3 x/kg pulse" %
-              (max(cuts), cuts.count(max(cuts)), selected["round"], len(selected["cuts"])))
-        if st.exists(): print(st.read_text(encoding="utf-8").rstrip())
-        main(["holes"]); main(["due", "-k", "6"]); print("# open bets"); main(["open", "-k", str(k)])
+        header = "# live R%d cuts=%d | state.il selection R%d cuts=%d | python3 x/kg pulse\n" % (
+            max(cuts), cuts.count(max(cuts)), selected["round"], len(selected["cuts"]))
+        archive = st.read_text(encoding="utf-8").rstrip()+"\n" if st.exists() else ""
+        with redirect_stdout(StringIO()) as live:
+            main(["holes"]); main(["due", "-k", "6"]); print("# open bets"); main(["open", "-k", str(k)])
+        sys.stdout.write(boot_view(header, archive, live.getvalue(), None if "-k" in a else 5999))
     else: print(__doc__)
 if __name__ == "__main__": main(sys.argv[1:])

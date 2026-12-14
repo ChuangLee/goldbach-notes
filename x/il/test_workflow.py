@@ -16,6 +16,18 @@ def row(s, name="trial.il", n=1):
 
 
 class Transfer(unittest.TestCase):
+    def test_boot_whole_rows(self):
+        header = "# live\n"
+        archive = "> " + "旧"*100 + "\n"
+        live = "# due\n关键行\n# open bets\n" + "长"*100 + "\n"
+        short = il.boot_view(header, archive, live, 100)
+        self.assertLessEqual(len(short.encode()), 100)
+        self.assertIn("boot -k 12", short)
+        self.assertTrue(short.endswith("# due\n关键行\n# open bets\n"))
+        full = header + archive + live
+        for limit in (None, len(full.encode())):
+            self.assertEqual(il.boot_view(header, archive, live, limit), full)
+
     def test_order_independent_settlement(self):
         bet = row("?7 G15 :: root", "z.il")
         answer = row("> G15 :: root | why:old | was:" + bet["id"], "a.il")

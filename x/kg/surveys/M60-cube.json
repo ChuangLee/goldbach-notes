@@ -1,0 +1,179 @@
+{
+  "id": "M60-cube",
+  "date": "2026-12-14",
+  "question": "固定 X26 的表后，相同因子行与相同偶数余数还能翻转素性方向吗？",
+  "targets": [
+    "M60",
+    "X26",
+    "M53",
+    "M61",
+    "tool:M60-prefix",
+    "rev:MXtrade",
+    "rev:M60words"
+  ],
+  "aliases": [
+    "orientation",
+    "binary trade",
+    "奇偶方盒",
+    "LCM cost",
+    "residual prefix",
+    "方向锚",
+    "515 196",
+    "同余平移"
+  ],
+  "queries": [
+    "binary t trades disjoint affine subcube Krotov volume",
+    "least prime factor divisor prefix parity trade",
+    "consecutive almost primes parity CRT prime tuples",
+    "Goldbach complementary factors odd girth"
+  ],
+  "scope": "按整数、低除数和商前缀计单位重数。第九位的 3 独立于八行。",
+  "next": "固定读数后，先试字 54、310，再破坏两个副本间的互换。",
+  "reading_log": {
+    "read": [
+      "paper:M60-subspace",
+      "paper:M60-gap",
+      "paper:M60-consecutive",
+      "paper:M60-perfect"
+    ],
+    "reused": [
+      "paper:GKKK-trades",
+      "paper:Krotov-gaps"
+    ],
+    "pending": []
+  },
+  "facts": [
+    {
+      "id": "trade",
+      "relation": "implied",
+      "statement": "k 对二选一槽的奇偶分拆在每个真子集投影上等量。",
+      "scope": "不加除数大小和商前缀时的组合部分。",
+      "locator": "Krotov Proposition 1 p.6，GKKK Lemma 4。",
+      "sources": [
+        "paper:GKKK-trades",
+        "paper:Krotov-gaps",
+        "M61"
+      ],
+      "targets": [
+        "M60",
+        "rev:MXtrade"
+      ],
+      "steps": [],
+      "map": "每个轴对应一对素数的二元交换，支持集两两不交。取 t=k−1，任一漏掉的轴作用为反色对合。"
+    },
+    {
+      "id": "price",
+      "relation": "local",
+      "statement": "联合观察成本为指定除数的最小公倍数，商的素因子前缀总长至多 r。首个非零单元成本为 min(P_k,C P_{k-r})。",
+      "scope": "C 的全部素因子先于分离的可变轴，前缀按重数递增。",
+      "locator": "lift.md 精确的除数代价，threshold.json。",
+      "sources": [
+        "M60",
+        "il:3a191f"
+      ],
+      "targets": [
+        "tool:M60-prefix",
+        "rev:M60price"
+      ],
+      "steps": [
+        {
+          "from": "fact:M60-cube.trade",
+          "kind": "derive",
+          "move": "扣掉同时读到的共因子，按未锁轴个数求最小公倍数。",
+          "guard": "每个未读轴均能单独翻转。"
+        }
+      ]
+    },
+    {
+      "id": "freeze",
+      "relation": "local",
+      "statement": "原模 515 表给 72 个分拆统一行色。N=22166441717900 与 N+2 上真素性逐行相反，86 个低除数与双前缀单元计数不变。",
+      "scope": "先按表和局部条件选数组，后搜平移。新图模 515 可二分，模 196 有长度五的奇环。",
+      "locator": "frozen.json, certificate.json, fusion.json。",
+      "sources": [
+        "M60",
+        "il:17de28"
+      ],
+      "targets": [
+        "tool:X26-weave",
+        "rev:M60words"
+      ],
+      "steps": [
+        {
+          "from": "il:5da086",
+          "kind": "test",
+          "move": "固定 X26 表，在新的三轴整数组上只平移偶数。",
+          "guard": "所有分拆检验同一个函数。"
+        },
+        {
+          "from": "fact:X26-weave.flip",
+          "kind": "branch",
+          "move": "区分编码固定与图本身只许一种颜色。",
+          "guard": "奇环属于对应的余数商图。"
+        }
+      ]
+    },
+    {
+      "id": "words",
+      "relation": "local",
+      "statement": "同一阵列加 3，512 个字全部实现，偏移 2 后九位全反。均匀选字时，给定八位和模 210 后 3 这一位的条件熵为 1 比特。",
+      "scope": "每个字有自己的 N，均取 200 模 210。均匀分布指定在证书记录上。",
+      "locator": "words.json, verify_words.py, verification.json。",
+      "sources": [
+        "M60",
+        "il:fd570d"
+      ],
+      "targets": [
+        "tool:M60-words"
+      ],
+      "steps": [
+        {
+          "from": "fact:M60-cube.freeze",
+          "kind": "test",
+          "move": "共用十八条筛表，把全反方向扩展到任意字。",
+          "guard": "素数逐个验单位群阶，合数给真因子。"
+        }
+      ]
+    },
+    {
+      "id": "same",
+      "relation": "local",
+      "statement": "模 21630 余数 14060 实现两色与两种锚位的四个组合。字 54 与 310 模 302820 同余，八行素性全部相同，3 的分拆真值相反。",
+      "scope": "第一组双前缀同数。第二组固定 196、515 和 210。",
+      "locator": "locked.json, words.json, test_cube.py。",
+      "sources": [
+        "M60",
+        "il:f372d4"
+      ],
+      "targets": [
+        "coord:M60",
+        "rev:M60words"
+      ],
+      "steps": [
+        {
+          "from": "fact:M60-cube.words",
+          "kind": "break",
+          "move": "把 N 本身的剩余类也作为输入。",
+          "guard": "余数含冻结编码模数。"
+        }
+      ]
+    },
+    {
+      "id": "near",
+      "relation": "boundary",
+      "statement": "子空间 trade 和码邻域的 trade 用不同的关联算子。相邻几乎素数及连续素数元组给出相邻整数上的相关问题。",
+      "scope": "这些摘要未给出这里全部指定行真值的推论。",
+      "locator": "四篇摘要。",
+      "sources": [
+        "paper:M60-subspace",
+        "paper:M60-gap",
+        "paper:M60-consecutive",
+        "paper:M60-perfect"
+      ],
+      "targets": [
+        "M60"
+      ],
+      "steps": []
+    }
+  ]
+}

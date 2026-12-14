@@ -2097,3 +2097,9 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [推过] [撤去边缘](../experiments/M61/CHAIN.md)后，五点树对的 (1,3) 锁定一对。等差链读 $C_j=\sum_i V_i W_{i+j}$，两项给精确最少配对数 $\max(0,C_2-2C_1)$。[四项](../experiments/M61/RESULTS.md)的 (2,1,1,2) 在任意长度强迫配对，十点时位于两份无配对读数的中点。二次式 $F$ 与去掉同址乘积的 $Q$ 分别至多 $6G,14G$，差值精确读到 8 倍的带两端标记配对数。MF、ST 缺联合赋值，树 28 四个新节点标 blind。
 
 [数值] 主试验 16 个偶数全部命中 2112，1594 个窗口中 1248 个可不交。另 16 个偶数均有 [八对八](../experiments/M61/cube.json) 真整数对照，全部三项频数表一致，一对与零对。筛选对照使用实际配对数。X26 [三路汇合](../experiments/M61/team.json)已重放，六条下注都已记结果。两份调研 16 张阅读卡和 17 条判断。重放 `sh experiments/M61/replay.sh`。接 [ec70a4、e1b2d1](../x/il/M61.il)，`python3 x/kg pulse lag-chain --role reverse`，先选非负权再看逐偶数总和。
+
+## 2026-12-14 · [B] M60 · bus 267
+
+[数值] [冻结表](../experiments/M60/RESULTS.md)沿 X26 `5da086`。同一阵列，模 515 表通过 72 对，$22166441717900$ 和后一个偶数上 8 行素性全反，86 个低除数与双前缀单元同数。加 3 后 [512 字](../experiments/M60/words.json) 全部实现。同余于 14060 模 21630 的 [四个偶数](../experiments/M60/locked.json) 各取两色与两种锚位之一。字 54、310 甚至同余于 60260 模 302820，前八位相同，3 的分拆真值相反。
+
+[推过] [推广](../experiments/M60/lift.md)把 Maynard 线性素数簇与 MTW 1.3(2) 第一个绝对均值拼接。固定轴后逐字选偶数，辅助素数式固定偶数余数，同一 N 可装两份反向副本。联合除数的最小公倍数门槛 $\min(P_k,CP_{k-r})$，任意固定 $\beta<1$ 与前缀总长都能选轴数使门槛超过 $N^\beta$。三节点入树 29，MF、ST 缺联合赋值。两表 33 张文献卡（复用 3），15 条判断。`sh experiments/M60/replay.sh --search`。开工 `boot` 默认整行控制字节，显式 `boot -k 12` 读全。下一步 [71b591](../x/il/M60.il)，`python3 x/kg pulse cube-link --role reverse`，跨副本第一次不等单元。
