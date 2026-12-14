@@ -1,0 +1,132 @@
+{
+ "id": "R19-marks",
+ "date": "2026-12-13",
+ "question": "带小素因子标记的 N−p 行，对任意余因子权是否已有渐近？标记尺度能否推到 N 的固定幂？",
+ "targets": [
+  "rev:LDpp",
+  "X20",
+  "rev:MN50"
+ ],
+ "aliases": [
+  "dilation by primes",
+  "Type II at small dilation",
+  "marked prime factor",
+  "Ramaré identity",
+  "Hardy–Littlewood–Chowla",
+  "p+ν=aq",
+  "dilation–spectral certificate",
+  "mixing time",
+  "去标记",
+  "标记行"
+ ],
+ "queries": [
+  "Hardy–Littlewood–Chowla dilation primes Type II arbitrary coefficients",
+  "Lambda(n) mu(n+h) saving log power shifted primes 2026",
+  "Goldbach N = p + q r asymptotic marked small prime factor",
+  "dilation spectral certificate limitation exp sqrt log x"
+ ],
+ "scope": "2026-10 至 12-13 的预印本。LWW 正文由 [A] 读 §2、§4.1、Prop 4.2 陈述、§5.3，其余由子代理读并给行号。Lichtman、Hughes、Wang 由子代理读全文。未查 Hu–Lü–Wang–Wu 的 Σ d_k(p+h)。",
+ "next": "查平移 ν 与 x 同阶（N−ah 形式）的一致版本；查 SL2 根对非幂模的等分布；查「少指定剩余类」的替代证书。",
+ "facts": [
+  {
+   "id": "cofactor-free",
+   "relation": "same",
+   "map": "LWW: n+2=ah, c(h)=μ(h)ρ^{ω(h)} → 任意 |c|≤1；Hughes Thm 12: ξ(a) 任意，h 侧取绝对值。两者给同一命题 rev:MKzero，方向为文献 ⇒ MKzero（固定平移）。",
+   "statement": "带状素数乘积 a 上平均后，Λ 的 Type II 部分对任意有界余因子权无贡献，带标记的和等于 Type I 值，节省 L^{-A}。",
+   "scope": "固定平移 ν。a=x^{o(1)}，带在 [C log L, exp(L^{ϑ})]，ϑ<1/2。 对应 x/rev/gen/R19/nodes.jsonl 的 MKzero / MKcarry（尚未进树）。",
+   "locator": "LWW (4.6), Prop 4.2, Prop 5.3；Hughes Thm 12, Thm 36",
+   "sources": [
+    "paper:LWW-proof",
+    "paper:Hughes-T12",
+    "paper:LWW-P42"
+   ],
+   "targets": [
+    "X20"
+   ]
+  },
+  {
+   "id": "shift-gap",
+   "relation": "boundary",
+   "statement": "平移与 x 同阶（哥德巴赫的 N−p）只有 LWW Remark 3 的一句声称，条件为 Dirichlet L 的拟 RH，无证明。",
+   "scope": "LWW 的 (4.13) 用 |bmn−ars|≪Y。Hughes Remark 44 未做 |ν|≤L^C。 对应 x/rev/gen/R19/nodes.jsonl 的 MKzero / MKcarry（尚未进树）。",
+   "locator": "LWW Remark 3；Hughes Remark 44",
+   "sources": [
+    "paper:LWW-proof",
+    "paper:Hughes-T12",
+    "paper:LWW"
+   ],
+   "targets": [
+    "rev:HLCN"
+   ]
+  },
+  {
+   "id": "half-ceiling",
+   "relation": "boundary",
+   "statement": "标记尺度的对数指数不过 1/2：LWW 架构的 Hölder 损失、Hughes 的混合时间 R·L^ϑ≪L、Wang 对算子范数证书的 exp(C√log x) 上限。",
+   "scope": "膨胀–算子方法类。Wang 的定理未经独立核对。 对应 x/rev/gen/R19/nodes.jsonl 的 MKzero / MKcarry（尚未进树）。",
+   "locator": "LWW l.2098, l.2429 (本地抽取行号)；Hughes Remark 41；Wang Cor 6.11",
+   "sources": [
+    "paper:LWW-proof",
+    "paper:Hughes-T12",
+    "paper:Wang-ceiling"
+   ],
+   "targets": [
+    "rev:LDpp",
+    "rev:MN50"
+   ]
+  },
+  {
+   "id": "one-over-log",
+   "relation": "boundary",
+   "statement": "存在 f=±1 使 Σ μ(n)f(n+ν) ≫ x/L，对任意 f 一致的节省不超过 1/L。",
+   "scope": "固定 ν。 对应 x/rev/gen/R19/nodes.jsonl 的 MKzero / MKcarry（尚未进树）。",
+   "locator": "Hughes Prop 4",
+   "sources": [
+    "paper:Hughes-T12"
+   ],
+   "targets": [
+    "rev:HLCN"
+   ]
+  },
+  {
+   "id": "half-vs-one",
+   "relation": "component",
+   "statement": "素数的指数 1/2 与 μ·μ 的 1 之差来自无标记整数密度计一次或两次，素数自身不带标记。",
+   "scope": "Lichtman §2，Hughes Remark 41–42。",
+   "locator": "Lichtman p.2–5；Hughes Remark 42",
+   "sources": [
+    "paper:Lichtman-chowla",
+    "paper:Hughes-T12"
+   ],
+   "targets": [
+    "rev:HLCN"
+   ]
+  },
+  {
+   "id": "marking-lead",
+   "relation": "lead",
+   "statement": "Arneth 的摘要给出未筛标记和的 BV 渐近，带符号相关留作展开，与 X20 的 M 同型。",
+   "scope": "只读摘要。",
+   "locator": "abstract",
+   "sources": [
+    "paper:Arneth-marking"
+   ],
+   "targets": [
+    "X20"
+   ]
+  },
+  {
+   "id": "carry-local",
+   "relation": "local",
+   "statement": "MKzero + (D) + MKcarry ⇒ R0。MKcarry 为同层倍率在标记角与 N^{1/u}-粗主体相等，精度 o(1)。",
+   "scope": "[A] 推过。il 962d8c–634781，cfb10a。 对应 x/rev/gen/R19/nodes.jsonl 的 MKzero / MKcarry（尚未进树）。",
+   "locator": "x/rev/gen/R19/nodes.jsonl",
+   "sources": [
+    "paper:LWW-proof"
+   ],
+   "targets": [
+    "rev:MN50"
+   ]
+  }
+ ]
+}
