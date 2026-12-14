@@ -50,3 +50,7 @@
 {"id":"X22-inverse","verdict":"combo","from":"reciprocity of modular inverses and multiplicative Sidon graphs","does":"同一对余因子恢复两枚商，逐对核对反射积、平方迹和四边形中重复标记的数量。","src":"x/rev/gen/X22/inverse.py"}
 {"id":"M56-ring","verdict":"combo","from":"M54-cube + AK-bags + CGLMP Eq.(5) + VC-2233 Table I","does":"沿共用位置的四边形变换单端读数。用 12 条二分界定最小整数层，给有符号配对逐行定价。","src":"experiments/M56/ring.py"}
 {"id":"M56-glue","verdict":"combo","from":"M56-ring + M54-cuts + equal-frequency swaps + M52-blind","does":"只动出边的等频字母，保留每条边的无名分布，逐一交付拼接或越界见证。比较改名与合并的顺序。","src":"experiments/M56/glue.py"}
+{"id":"M57-price","verdict":"combo","from":"X23-poisson + Dyer–Owen","does":"把全部生存概率权的指数和还原成两个独立泊松变量的比较概率，区分先按深度和先按阶取绝对值。","src":"experiments/M57/rank.py"}
+{"id":"M57-cap","verdict":"combo","from":"PSW (89) + DLMF 18.23.7 + two constants","does":"深度圆周和秩响应直线同时定价，共轭极点的原函数产生权和这一费用下的精确极限。","src":"experiments/M57/rank.py"}
+{"id":"M57-rank","verdict":"combo","from":"M53-prefix + Parseval + Sason Prop. 3","does":"按同一行的有序坐标读一个二值事件，把偏差定位到层号及从大端数的名次。","src":"experiments/M57/rank.py"}
+{"id":"M57-row","verdict":"combo","from":"M50 Borel + marked sieves + signed rank weights","does":"跨层只校准总和。用一个确定的有界行权，经过包围异常点的复轮廓将门槛误差压回可求和。","src":"experiments/M57/probe.py"}

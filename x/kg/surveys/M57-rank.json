@@ -1,0 +1,164 @@
+{
+  "id": "M57-rank",
+  "date": "2026-12-14",
+  "question": "M53、X23 的 1/8 来自筛还是估计方式？把深度混合换成实权后，哪些指数可以达到，单条读数还剩什么？",
+  "targets": [
+    "M57",
+    "rev:MRbit",
+    "rev:MRdual",
+    "rev:MRinfo",
+    "rev:MXpower",
+    "tool:M57-cap",
+    "il:c95b53",
+    "il:f2cab7",
+    "il:40146a"
+  ],
+  "aliases": [
+    "Poisson smoothing",
+    "Skellam",
+    "有符号深度",
+    "order statistic",
+    "秩响应",
+    "Meixner–Pollaczek",
+    "population recovery",
+    "two constants",
+    "harmonic measure",
+    "圆弓形",
+    "共轭极点",
+    "conditional information",
+    "Jensen–Shannon"
+  ],
+  "queries": [
+    "Skellam probability two Poisson correct ordering Chernoff",
+    "population recovery smoothing Hadamard three lines Möbius optimal bias finite support signed coefficients",
+    "Meixner Pollaczek generating function arctan DLMF",
+    "two constants theorem harmonic measure circular segment analytic recovery",
+    "Jensen Shannon total variation best bound Sason",
+    "signed binomial transform optimal Poisson smoothing moments price"
+  ],
+  "scope": "沿用 X23-rank 的原文定位。查过泊松排序、总体恢复解析极值、共轭幂函数、边界二常数问题和二值信息界。所查原文分别给概率不等式、变换和边界方法。M57 成本的早期系数约束、有限秩传回整条弦及筛上应用分开记。",
+  "next": "先合并同阶再取绝对值，允许系数绝对值之和指数大，查 (π/(3√3), log 2] 内的解和层尾能否同时控制。",
+  "facts": [
+    {
+      "id": "skellam",
+      "relation": "implied",
+      "statement": "全部阶的生存概率权按指数级数加权，正好等于两个独立泊松变量的比较概率乘归一化因子。单用泊松可把 1/8 提到 1/2。",
+      "scope": "c<1 固定，ξ 充分小。截断只削减非负费用，秩响应另用 PSW。",
+      "map": "λ=(1+ξ)X，ν=cX。∑λ^r/r! P(L≥r)=e^λ P(Poi(λ)≤L)。",
+      "locator": "Dyer–Owen Lemma 1，PSW (89)，RESULTS.md 式 (3) 后。",
+      "sources": [
+        "paper:DO-Skellam",
+        "paper:PSW-recovery",
+        "il:0f448c"
+      ],
+      "targets": [
+        "M57",
+        "rev:MXpower",
+        "rev:MRbit",
+        "il:c95b53",
+        "tool:M57-price"
+      ]
+    },
+    {
+      "id": "MP",
+      "relation": "same",
+      "statement": "M57 在乘平滑因子前的指数核等于 Meixner–Pollaczek 生成函数的 λ→0 形式极限乘常数。",
+      "scope": "幂级数恒等，未用参数端点的正交测度。",
+      "map": "z=w/R，cos φ=1/(2R)，x=γXP/(2d)，λ→0，最后乘 exp(−2β_s X)/(2−w)。",
+      "locator": "DLMF 18.23.7，dual.md 最后一节。",
+      "sources": [
+        "paper:DLMF-MP",
+        "il:41f7d9"
+      ],
+      "targets": [
+        "M57",
+        "rev:MRbit",
+        "rev:MRdual",
+        "tool:M57-cap"
+      ]
+    },
+    {
+      "id": "cost",
+      "relation": "local",
+      "statement": "[推过] 深度费用趋零时，前 J_X 个正秩的统一压低指数上确界为 π/(3√3)，J_X/X→∞。净阶费用趋零且绝对权和次指数大时同样成立。",
+      "scope": "零秩归一。对所有有符号权只约束净阶费用，已得上界 log 2。",
+      "locator": "dual.md 式 (8)、(9)，rank.py 两侧递推。",
+      "sources": [
+        "il:4d21a6",
+        "il:05a88b",
+        "M57"
+      ],
+      "targets": [
+        "M57",
+        "rev:MRdual",
+        "il:c95b53",
+        "il:40146a",
+        "tool:M57-price"
+      ]
+    },
+    {
+      "id": "bit",
+      "relation": "local",
+      "statement": "[推过] 共同重排时，单个指定名次落在同一带内的质量差可达到指数 π/(3√3) 的下界。",
+      "scope": "M50 临界族与 M53 全部共同输入。先固定 U 取 N 极限，名次随表和 U 选。",
+      "locator": "RESULTS.md (1)、(2)、(7)。",
+      "sources": [
+        "il:41f7d9",
+        "M57",
+        "kg:research-escape"
+      ],
+      "targets": [
+        "rev:MXpower",
+        "rev:MRbit",
+        "il:f2cab7",
+        "tool:M57-rank"
+      ]
+    },
+    {
+      "id": "JS",
+      "relation": "implied",
+      "statement": "质量乘一位条件互信息的增长指数下限为 2π/(3√3)−1。",
+      "scope": "等概率选表，条件为层数与最小分箱，两表条件分布的混合权相同。单行互信息至多 log 2。",
+      "map": "TV=|v_j|/W，等先验互信息=C/2，C≥TV²。",
+      "locator": "Sason Definition 6, Proposition 3；RESULTS.md 的信息下界。",
+      "sources": [
+        "paper:Sason-JS",
+        "il:34677a"
+      ],
+      "targets": [
+        "rev:MRinfo",
+        "tool:M57-rank"
+      ]
+    },
+    {
+      "id": "arc",
+      "relation": "component",
+      "statement": "总体恢复的 Möbius 换元与三线法，以及二常数定理的边界插值，能移到本次圆弓形。",
+      "scope": "内切圆盘估值和弦与圆弧两个边界的价格不相同。另需有限秩的 Schwarz 传递及单位圆内系数下界。",
+      "locator": "PSW p. 14 (39)，De–O’Donnell–Servedio Theorem 4.1，Akopyan 摘要。",
+      "sources": [
+        "paper:PSW-recovery",
+        "paper:DOS-Sharp",
+        "paper:Akopyan-two"
+      ],
+      "targets": [
+        "rev:MRdual",
+        "il:40146a",
+        "tool:M57-cap"
+      ]
+    },
+    {
+      "id": "near",
+      "relation": "rejected",
+      "statement": "局部检索 harmonic measure 也命中勾股三元组递归论文，核对题名后排除为本次边界插值的直接出处。",
+      "scope": "只排除此项用途。",
+      "locator": "arXiv 2508.09778 摘要。",
+      "sources": [
+        "paper:FM-PT"
+      ],
+      "targets": [
+        "rev:MRdual"
+      ]
+    }
+  ]
+}

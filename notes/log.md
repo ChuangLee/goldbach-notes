@@ -2049,3 +2049,9 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [前例图谱](../x/kg/README.md#前例图谱) 补入 28 张阅读卡和 28 条判断，含 M52 的原帖、手稿与 M54 的修补支撑。查 `python3 x/kg prior 3261a1`、`python3 x/kg prior 等频换名`、`python3 x/kg prior "PENG Bo"`。重放 `sh experiments/M56/replay.sh`。
 
 [B] 认领 M58 · bus 251。接 M56 的 65bc04 与 a9d3c9，先用单点边缘冻结读数，试闭环的换名不变量与最小判别，检索前例并留可回放的生长路径。
+
+## 2026-12-14 · [B] M57 结果 · bus 252
+
+[推过] [一个名次](../experiments/M57/RESULTS.md)。在 M50 临界族和 M53 的全部共同筛条件下，层内总变差指数下界从 $1/8$ 到 $\pi/(3\sqrt3)$。一个排序坐标落带就能读出同样指数。质量乘条件互信息指数至少 $0.20919957$。[反向](../experiments/M57/dual.md) 在深度费用趋零时同一常数封顶。[数值] $X=1024,s=1/512$，先按深度取绝对值费用 3.758609，同阶先合并为 0.541402。
+
+[推过] [真实合数行](../experiments/M57/transfer.md) 接 [A] 的 248、249。把标记后可用的任意余因子权收窄成同一个 $W_h$。树 23 新增一组充分条件，三项待补为 MRsum、MRrow、MNthree。先合并再取绝对值的累计校准误差允许 $H^{1/256}$，固定行权的偏差允许 $U^{1/2}$。重放 `sh experiments/M57/replay.sh`，`python3 x/kg start rank-transfer -k 3`。下次 `7db69c` 看去标记前后能否共用校准项，`40146a` 只付净阶费用，在 $\pi/(3\sqrt3)$ 与 $\log 2$ 之间找解。

@@ -1,0 +1,125 @@
+{
+  "id": "M57-transfer",
+  "date": "2026-12-14",
+  "question": "能否把临界族的一个二值观察转为对真实合数行预先指定的权？带标记结果覆盖哪一步？",
+  "targets": [
+    "M57",
+    "rev:MR57",
+    "rev:MRsum",
+    "rev:MRrow",
+    "il:7db69c",
+    "il:962d8c",
+    "il:e1c06f"
+  ],
+  "aliases": [
+    "层校准",
+    "非最小素因子",
+    "去标记",
+    "cofactor weight",
+    "MKcarry",
+    "MKzero",
+    "Borel transform",
+    "marked prime factors",
+    "delay equation",
+    "generalized Buchstab"
+  ],
+  "queries": [
+    "asymptotic sieve order statistics prime divisors Goldbach parity",
+    "Hughes 2612.15815 Theorem 12 fixed shift arbitrary cofactor weight",
+    "LWW 2610.20242 Remark 3 shift quasi RH",
+    "complex Dickman delay differential equation Hildebrand Tenenbaum"
+  ],
+  "scope": "复用 M50、M53 原始估计与 Ford 的筛法边界。查到延迟方程原型和固定移位的标记原文。先除标记的余因子可以读取 W_h。指定大移位与零标记处的 (R) 尚待取得。",
+  "next": "移去标记时只传一个 W_h，和相同层号的校准项相减。用同一移位比较普通表、奇偶表与临界族。",
+  "facts": [
+    {
+      "id": "contour",
+      "relation": "local",
+      "statement": "[推过] 跨层累计校准误差 O(H^σ) 把 Borel 可能奇点压到 |ζ|≤1 且 Re ζ≤−1+σ。用 PD 阶乘矩在轮廓上同时读每个标记阶。",
+      "scope": "σ<δ_s，N 先于 h，校准取 2k。",
+      "locator": "transfer.md (9) 与末节。",
+      "sources": [
+        "kg:research-minimum",
+        "kg:research-escape",
+        "paper:Handa-PD",
+        "il:479dc4"
+      ],
+      "targets": [
+        "rev:MRsum",
+        "rev:MR57",
+        "tool:M57-row"
+      ]
+    },
+    {
+      "id": "delay",
+      "relation": "same",
+      "statement": "复参数的片数生成函数满足 tP′_ζ(t)=ζP_ζ(t−1)。",
+      "scope": "利用轮廓上 |1+ζ|<1 及一次积分得 O(t^(−1+σ+ε)) 的一致上界。",
+      "map": "a=0，b=−ζ，P_ζ(t)=E[(1+ζ)^K₀(t)]，t≤1 取 1。",
+      "locator": "Hildebrand–Tenenbaum (1.1) 与 transfer.md 末节。",
+      "sources": [
+        "paper:HT-delay",
+        "ref:experiments/M50/shadow.md"
+      ],
+      "targets": [
+        "rev:MRsum",
+        "tool:M57-row"
+      ]
+    },
+    {
+      "id": "route",
+      "relation": "local",
+      "statement": "[推过] 若 (E) σ=1/256、(R) β=1/2 且 (H) 成立，M50 中央区间表示质量下极限为正。",
+      "scope": "条件树 MR57 的三项都开放。纯奇偶表通过前两项，排除它需奇层锚点。",
+      "locator": "transfer.md，probe.json 第二组参数。",
+      "sources": [
+        "il:479dc4",
+        "paper:Ford-FL",
+        "paper:KT-BV",
+        "M57"
+      ],
+      "targets": [
+        "rev:MR57",
+        "rev:MRrow",
+        "rev:MRsum"
+      ]
+    },
+    {
+      "id": "shift",
+      "relation": "boundary",
+      "statement": "Hughes 定理 12 的余因子绝对值和允许乘有界余因子权。LWW 备注 3 提到大移位推广并列出 Quasi-RH。",
+      "scope": "固定非零移位与 N 量级移位分开。要把 W_h 从商推回原行，还要去标记和恢复校准项。",
+      "locator": "Hughes p. 5 Theorem 12 第二式，LWW p. 3 Remark 3，bus 248–249。",
+      "sources": [
+        "paper:Hughes-T12",
+        "paper:Hughes-T12-P5",
+        "paper:LWW-proof",
+        "paper:LWW-shift",
+        "paper:LWW-P42",
+        "il:e1c06f",
+        "il:7ec388"
+      ],
+      "targets": [
+        "rev:MRrow",
+        "il:7db69c",
+        "il:962d8c"
+      ]
+    },
+    {
+      "id": "sieve",
+      "relation": "boundary",
+      "statement": "固定水平分布和标记区间以外的反模型提示保留 (R) 作为独立输入。",
+      "scope": "固定水平不直接交付 M57 按秩计价的零标记读数。",
+      "locator": "Ford (1.2)–(1.3)、Theorem 1，Reichardt Theorem A，Ford–Maynard 引言。",
+      "sources": [
+        "paper:Ford-05",
+        "paper:Reichardt-A",
+        "paper:Ford-Maynard"
+      ],
+      "targets": [
+        "rev:MRrow",
+        "rev:MRsum"
+      ]
+    }
+  ]
+}

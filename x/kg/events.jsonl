@@ -7,3 +7,4 @@
 {"id":"price","event":"park","evidence":"bus:168","reason":"R11 指定两世界的差额里，T 只解释约 4%，保留判别器转向 D 的上界。"}
 {"id":"pair","event":"open","evidence":"bus:168","reason":"据 R11 改向单标记与共同筛选，保留 1/4 和 6/25 的不同量词。"}
 {"id":"pair","event":"open","evidence":"M46","reason":"[A] R11 把主差额定位到粗筛拆分。M46 保持两边各自的整份分布和平方根以内每个整除总量，仍能把粗筛后的 M−D 从 579 改到 −63。追问能独立限制同拍读数的输入。"}
+{"id":"escape","event":"finish","evidence":"il:41f7d9","reason":"M57 用一个共同名次把指数下界从 1/8 提到 π/(3√3)。后续独立追查净阶价格和真实行上的校准转移。"}

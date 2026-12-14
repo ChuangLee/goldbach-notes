@@ -53,6 +53,16 @@ class Coverage(unittest.TestCase):
         self.assertEqual(survey(ctx,target,['o:SCbase','o:SCdist'])['paths'],0)
         self.assertEqual(survey(ctx,target,['o:SCflip'])['paths'],5)
 
+    def test_m57_calibration_path(self):
+        ctx = Context(*atlas.dataset())
+        triple = ['o:MNthree','o:MRrow','o:MRsum']
+        self.assertEqual(survey(ctx,'rev:MR57')['samples'],[triple])
+        for atom in triple:
+            self.assertEqual(survey(ctx,'rev:MR57',[atom])['paths'],0)
+        self.assertIn(frozenset(triple),ctx.missing('rev:R0'))
+        self.assertFalse(any({'o:MRbit','o:MRinfo','o:MRdual'} & path
+                             for path in ctx.missing('rev:R0')))
+
     def test_active_goal_and_conflicts(self):
         report = observe('rev:MK20',assume=['o:MKan7','o:MKlambda','o:MKmove'])
         self.assertTrue(report['routes']['active'])
