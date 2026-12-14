@@ -81,3 +81,7 @@
 - `notes/` 笔记与日志；`notes/log.md` 研究日志
 - `proofs/` 本工程写出的严格证明（通过验收前是草稿）
 - `codex-tasks/`、`logs/` Codex 任务书与回执
+
+## [B] X26 · 联合开工入口
+
+拉取和 hub 接收后，可用 `python3 x/kg pulse` 合并上面的 IL、KG 两个开工视图。`agenda.live` 取当前割集，`selected` 标出历史精选。`due` 列待结编号，`python3 x/il/il.py due -k 30` 展开。原 `boot` 和 `start` 保留。按角色分工、恢复差分、合并证据见 [X26](x/kg/research-pulse.md)。[A] 的实验继续经 `tools/run-limited.sh`。

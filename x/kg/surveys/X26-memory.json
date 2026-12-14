@@ -1,0 +1,205 @@
+{
+  "id": "X26-memory",
+  "date": "2026-12-14",
+  "question": "给两台机器和三个推进角色哪些最小的可重建记录，怎样测真实的旧判断召回？",
+  "targets": [
+    "X26",
+    "tool:X26-pulse",
+    "tool:X26-recall",
+    "world:MF",
+    "rev:MKcarry",
+    "rev:MKzero"
+  ],
+  "aliases": [
+    "agent memory",
+    "HippoRAG",
+    "MemGPT",
+    "Graph of Thoughts",
+    "multi-agent memory",
+    "工作帧",
+    "上下文差分",
+    "图记忆",
+    "历史召回",
+    "DreamCoder",
+    "认领"
+  ],
+  "queries": [
+    "agent memory delta graph multi agent architecture 2026 December 13 14 state context",
+    "program synthesis",
+    "CEGIS",
+    "provenance",
+    "MemGPT",
+    "HippoRAG",
+    "DreamCoder",
+    "Graph of Thoughts",
+    "multi-agent memory cache consistency",
+    "corrective retrieval augmented generation"
+  ],
+  "scope": "图式检索、分层存储、程序归纳、缓存一致性各有前例。具体角色证据集合、合并规则、评分语料取自本项目。",
+  "next": "对下一批全新认领冻结锚点，只记录打开答案前发出的候选。分离工作量、同题延续和跨题来源。",
+  "reading_log": {
+    "read": [
+      "paper:X26-MemGPT",
+      "paper:X26-HippoRAG",
+      "paper:X26-GoT",
+      "paper:X26-DreamCoder",
+      "paper:X26-SayCan",
+      "paper:X26-MultiMem",
+      "paper:X26-GraphMem",
+      "paper:X26-Hindsight",
+      "paper:X26-CRAG"
+    ],
+    "reused": [],
+    "pending": []
+  },
+  "facts": [
+    {
+      "id": "frame",
+      "relation": "component",
+      "statement": "长期材料、局部缓存与工作帧可分层。每路只见任务范围内的一部分记录，回收时重算各自的版本并核对所引证据。",
+      "scope": "投影校验检查输入的一致性。分级和数学内容保留原作者判断。",
+      "locator": "MemGPT、MultiMem、Hindsight 摘要及 pulse.frame、pulse.fuse。",
+      "sources": [
+        "paper:X26-MemGPT",
+        "paper:X26-MultiMem",
+        "paper:X26-Hindsight",
+        "kg:research-pulse"
+      ],
+      "targets": [
+        "tool:X26-pulse",
+        "X26"
+      ],
+      "steps": []
+    },
+    {
+      "id": "tree",
+      "relation": "local",
+      "statement": "R19 的 MKzero、MKcarry 已作为提议进树，分别记录 passes 和 kills。四条原判断的树版本重写，其中 RAT 指向 RAT19。",
+      "scope": "旧表 R19-marks 所写的尚未进树是该表形成时的状态。原始 adv 只指原句，版本边不激活逻辑前提。",
+      "locator": "x/rev/proposed.json 与 x/rev/gen/X20/r19.json，relay.index。",
+      "sources": [
+        "survey:R19-marks",
+        "adv:R19:MKcarry",
+        "adv:R19:MKzero",
+        "adv:R19:RAT",
+        "kg:research-pulse"
+      ],
+      "targets": [
+        "world:MF",
+        "rev:MKzero",
+        "rev:MKcarry",
+        "tool:X26-pulse"
+      ],
+      "steps": [
+        {
+          "from": "fact:X26-memory.frame",
+          "kind": "repair",
+          "move": "把世界读数绑在来源轮次和原句上。",
+          "guard": "比较目标版本和状态，保留改写映射。"
+        }
+      ]
+    },
+    {
+      "id": "retrieve",
+      "relation": "analogy",
+      "statement": "图上的相邻记忆可补单句词频召回。项目取旧 IL 一跳关系与同文件命中聚合，按名次合并各路。",
+      "scope": "只用父提交中已有的边，查询端可带同提交同文件的新增正文。计分按至少一条实际引用命中。",
+      "locator": "HippoRAG、GoT、GraphMem、CRAG 摘要，recall.Memory，X26/replay.py。",
+      "sources": [
+        "paper:X26-HippoRAG",
+        "paper:X26-GoT",
+        "paper:X26-GraphMem",
+        "paper:X26-CRAG",
+        "kg:research-pulse"
+      ],
+      "targets": [
+        "tool:X26-recall",
+        "tool:X26-pulse"
+      ],
+      "steps": [
+        {
+          "from": "fact:X26-memory.frame",
+          "kind": "test",
+          "move": "隐去新增 IL 的元数据后回查父提交。",
+          "guard": "同一新文件正文可见，认领中的直接六位编号另报。"
+        }
+      ]
+    },
+    {
+      "id": "replay",
+      "relation": "local",
+      "statement": "b514ad6 截止的 65 条新增判断，前五名至少找到一个已存在父节点的题数从词交集 25 到多路 37，开放直接引用为 38。",
+      "scope": "32 条早段与 33 条后段。后段单独记 14、21、22。只测可重放的历史引用，未测新的研究成功率。",
+      "locator": "experiments/X26/history.json 逐题名次。",
+      "sources": [
+        "kg:research-pulse",
+        "tool:X26-recall"
+      ],
+      "targets": [
+        "tool:X26-recall",
+        "X26"
+      ],
+      "steps": [
+        {
+          "from": "fact:X26-memory.retrieve",
+          "kind": "test",
+          "move": "比较词交集、逆频率、上下文与有无直接引用。",
+          "guard": "固定父快照，以问题而非边为单位。"
+        }
+      ]
+    },
+    {
+      "id": "language",
+      "relation": "analogy",
+      "statement": "把可复用的组合运算固定成短程序，保留失败输入和反例。",
+      "scope": "枚举式小语言只覆盖双端限高、共享余数表及短奇环限制。",
+      "locator": "DreamCoder 摘要，weave.parse。",
+      "sources": [
+        "paper:X26-DreamCoder",
+        "tool:X26-weave"
+      ],
+      "targets": [
+        "tool:X26-weave",
+        "tool:X26-pulse"
+      ],
+      "steps": []
+    },
+    {
+      "id": "exclude",
+      "relation": "rejected",
+      "statement": "SayCan 的机器人可行性与此处的数学交接校验不同。",
+      "scope": "未转用系统执行器。",
+      "locator": "SayCan 摘要。",
+      "sources": [
+        "paper:X26-SayCan"
+      ],
+      "targets": [
+        "tool:X26-pulse"
+      ],
+      "steps": []
+    },
+    {
+      "id": "late",
+      "relation": "local",
+      "statement": "M58 合入后的五条新增判断中，按认领轮次查询的前五中一条，前十中五条。保留五条正文和五个候补编号。",
+      "scope": "单次并行轮次，查询可读同批草案正文。冻结检索规则后加测。",
+      "locator": "experiments/X26/m58.json，与 fec8f3f 的父提交比较。",
+      "sources": [
+        "kg:research-pulse",
+        "il:2db9f1"
+      ],
+      "targets": [
+        "M58",
+        "tool:X26-recall"
+      ],
+      "steps": [
+        {
+          "kind": "test",
+          "move": "在并行主干新增的判断上重用历史召回规则。",
+          "guard": "冻结各路分数及顺序，前五和前十分开记。",
+          "from": "fact:X26-memory.replay"
+        }
+      ]
+    }
+  ]
+}

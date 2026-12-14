@@ -5,6 +5,9 @@ import sqlite3
 import sys
 import prior
 import growth
+import pulse
+import relay
+import weave
 
 from atlas import connect, dataset, obj, records, retrieve, source_map, stats
 from logic import Context, EGraph
@@ -18,7 +21,26 @@ from research import response, transfer, audit, band, bridges, panel, plan, port
 def arguments():
     p = argparse.ArgumentParser(description=__doc__)
     cmds = p.add_subparsers(dest='cmd', required=True)
-    for command in ('build','stats','audit','equiv'):
+    sub = cmds.add_parser('weave',help='在无标签整数行上合成共同的二值余数读数')
+    sub.add_argument('word')
+    sub.add_argument('input',type=argparse.FileType('r',encoding='utf-8'))
+    sub.add_argument('--trace',action='store_true')
+    sub = cmds.add_parser('pulse',help='按角色生成有字节上限的工作上下文')
+    sub.add_argument('focus',nargs='?')
+    sub.add_argument('--role',choices=['lead',*pulse.ROLES],default='lead')
+    sub.add_argument('--bytes',type=int,default=4096)
+    sub.add_argument('--since',help='与旧帧的差分')
+    sub = cmds.add_parser('apply',help='在旧帧上重放差分')
+    sub.add_argument('base')
+    sub.add_argument('delta')
+    cmds.add_parser('fuse',help='重新核对并汇合三路交接').add_argument('answers',nargs=3)
+    sub = cmds.add_parser('recall',help='从草案召回历史 IL')
+    sub.add_argument('claim')
+    sub.add_argument('--work')
+    sub.add_argument('--reserve',type=int,default=5,help='额外候补只给编号，0 只返回正文列表')
+    sub.add_argument('--peer',action='append',default=[])
+    sub.add_argument('-k','--limit',type=int,default=5)
+    for command in ('build','stats','audit','equiv','adversary'):
         cmds.add_parser(command)
     cmds.add_parser('sources').add_argument('key')
     sub = cmds.add_parser('prior',help='查前例、同构、结论边界与历史引用')
@@ -101,6 +123,15 @@ def arguments():
 
 
 def run(a):
+    if a.cmd=='weave':
+        with a.input as f:
+            return weave.synthesize(json.load(f),a.word,a.trace)
+    if a.cmd=='apply':
+        return pulse.apply(pulse.load(a.base),pulse.load(a.delta))
+    if a.cmd=='recall':
+        if a.reserve<0:
+            raise ValueError('reserve must be nonnegative')
+        return pulse.recall(a.claim,a.work,a.limit,a.peer,a.reserve)
     if a.cmd=='observe':
         return observe(a.goal, a.without, a.at, a.limit, a.seed, a.world, a.assume)
     if a.cmd=='drift':
@@ -160,6 +191,13 @@ def run(a):
         return out
     db = connect(a.cmd=='build')
     try:
+        if a.cmd=='adversary':
+            return relay.status(db)
+        if a.cmd=='pulse':
+            result = pulse.frame(db,a.focus,a.role,a.bytes)
+            return pulse.delta(pulse.load(a.since),result) if a.since else result
+        if a.cmd=='fuse':
+            return pulse.fuse(db,[pulse.load(p) for p in a.answers])
         if a.cmd in ('build','stats'):
             return stats(db)
         if a.cmd=='sources':
@@ -201,6 +239,11 @@ def run(a):
 
 if __name__=='__main__':
     try:
-        print(json.dumps(run(arguments()),ensure_ascii=False,indent=2))
-    except (ValueError,KeyError,TypeError,sqlite3.Error) as error:
+        args = arguments()
+        result = run(args)
+        if args.cmd in ('pulse','apply'):
+            print(pulse.encode(result))
+        else:
+            print(json.dumps(result,ensure_ascii=False,indent=2))
+    except (ValueError,KeyError,TypeError,sqlite3.Error,OSError) as error:
         sys.exit(str(error))

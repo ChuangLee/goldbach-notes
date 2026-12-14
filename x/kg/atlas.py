@@ -11,6 +11,7 @@ from pathlib import Path
 
 from logic import program
 import prior
+import relay
 
 HOME = Path(__file__).resolve().parent
 ROOT = HOME.parents[1]
@@ -18,6 +19,8 @@ PATTERNS = (
     'x/kg/*.py', 'x/kg/*.json*', 'x/kg/*.md', 'x/bus.jsonl', 'x/goldbach-proofs.json',
     'x/ideas/index.jsonl', 'x/ideas/forks.json', 'x/ideas/SOURCES.md', 'x/ideas/notes/*.md',
     'x/rev/tree.jsonl', 'x/rev/laws.jsonl', 'x/rev/cuts.jsonl', 'x/rev/final.json',
+    'x/rev/adversary.json', 'x/rev/proposed.json', 'x/rev/gen/X20/r19.json',
+    'x/rev/gen/*/nodes.jsonl', 'x/rev/gen/*/graph.jsonl',
     'x/rev/gen/R11/x01*.json','x/rev/gen/R6/table.json','x/rev/kill.json', 'x/rev/meta.json', 'x/rev/worlds.json', 'x/rev/pred/worlds/cheap_*.json',
     'notes/*.md', 'proofs/*.md', 'experiments/M*/RESULTS.md', 'x/il/*.il', 'x/il/il.py',
 )
@@ -167,6 +170,7 @@ def populate(db, fingerprint):
         for m in re.findall(r'[\w.]+\.[\w.]+', row['src']):
             if 'up:'+m in ids:
                 link(name,'cites','up:'+m)
+    relay.index(ROOT,rev,node,link)
     for row in records('x/rev/laws.jsonl'):
         node('law:'+row['id'], 'law', row['kind'], row, 'x/rev/laws.jsonl')
     final = obj('x/rev/final.json')
@@ -381,6 +385,18 @@ def populate(db, fingerprint):
                 link(key,'judges',row['id'])
     coords = records('x/kg/coords.jsonl')
     for row in coords:
+        # Opt-in research anchors let a new experiment register without editing atlas.
+        if 'anchor' in row:
+            anchor = row['anchor']
+            name = row['id']
+            if not re.fullmatch(r'X\d+',name) or name in ids:
+                raise ValueError('invalid research anchor '+name)
+            doc = anchor['doc']
+            if not re.fullmatch(r'x/kg/research-[\w-]+\.md',doc):
+                raise ValueError('invalid research document '+doc)
+            node(name,'construction',row['form'],read(doc),doc)
+            link(name,'detail','kg:'+Path(doc).stem)
+            link(name,'uses',*anchor['uses'])
         key = 'coord:'+row['id']
         node(key,'coord',row.get('cls','')+' '+row['id'],row,'x/kg/coords.jsonl')
         if row['id'] in ids:

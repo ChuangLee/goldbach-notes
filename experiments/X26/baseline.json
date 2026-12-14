@@ -1,0 +1,26 @@
+{
+  "revision": "b514ad6",
+  "measure": "stdout, UTF-8 bytes including newline",
+  "commands": [
+    [
+      "python3 x/il/il.py boot",
+      5893,
+      "14437715a0e152f79b349ce54ef12dc4959e78e56f2d556556d85b1defaa55c8"
+    ],
+    [
+      "python3 x/kg start",
+      22885,
+      "981556f059abe9db89673c4c795894367aee46107831725bfdd59197177499f2"
+    ]
+  ],
+  "selected": [
+    8,
+    7
+  ],
+  "live": [
+    26,
+    79
+  ],
+  "readings": 21,
+  "graph_readings": 0
+}

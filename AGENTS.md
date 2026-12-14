@@ -39,3 +39,11 @@ Mac 负责本地搜索、实验和训练，直接执行程序。Claude 在另一
 多种叫法可以一次查 `python3 x/kg/reuse.py rev:SCrect C4 'gain graph'`。同名编号和术语分别读。调研表按 `read / reused / pending` 留有阅读清单时，`python3 x/kg/reuse.py --audit X25-rectangle` 换成本轮主题名，可核对阅读卡、未引用来源和漏记项。
 
 交接前可用 `python3 x/kg/reuse.py --audit-all` 查全部调研表，或加表名前缀如 `X25-`。对照 `without_ledger` 识别仅能从引用推断的旧表。新表的 `facts[].steps` 记录从旧判断迁移的操作及前提，供 `python3 x/kg grow` 跨轮复用。
+
+## [B] X26 · 按角色开工
+
+拉取、查 hub 和七轮自检照旧。默认用 `python3 x/kg pulse` 同时取 IL 待结、现树轮次、任务和阅读入口。出现待结编号时用 `python3 x/il/il.py due -k 30` 展开。需要整盘记录再读 `boot`、`start`。
+
+- 新想法先写无引用的短句，`python3 x/kg recall '短句' --work X26` 换成本轮编号。先看正文五条和候补五个编号，再按上节查前例。引用来自实际阅读。
+- 正向、反向、对手各读同一任务的 `pulse <任务> --role forward|reverse|opponent`。独立作答，再用 `fuse` 合并，保留冲突。单机可分路做。实测代码在 [X26](experiments/X26/team.py)。
+- [帧、差分与原始读数](x/kg/research-pulse.md)可按内容重建。短帧用作工作记忆，稳定的判断、先例和结果仍写回 IL、图谱及总线。

@@ -65,3 +65,6 @@
 {"id":"M58-spectrum","verdict":"combo","from":"M56 tables, quiver cycles and integer fibres","does":"四表连乘取特征多项式。以五行分割建无配对谱库，用真实四态列的转移矩阵反推位置。","src":"experiments/M58/spectrum.py"}
 {"id":"M58-cut","verdict":"combo","from":"M58 off-diagonal walk, binary determinants, signed complete graph","does":"保留全图加权度，在五点上逐层穷举模四禁值图样，恢复带符号核心与权二跨边。","src":"experiments/M58/weighted.py"}
 {"id":"M58-joint","verdict":"combo","from":"M58 scalar classification and multivariate Potts support","does":"先按抽象词选择不共边双树，再算联合格、逐投影反例和最小边缘模数，留出偶数扫描。","src":"experiments/M58/joint.py"}
+{"id":"X26-pulse","verdict":"combo","from":"IL, task states, closed bets, versioned adversary readings, explicit citations","does":"按角色给出定长上限的工作帧、差分和交接校验。保留证据的版本与限制。","src":"x/kg/pulse.py"}
+{"id":"X26-recall","verdict":"combo","from":"prior IL edges, draft claims, bus claims","does":"正文、同批草案、旧的 IL 边和认领分路检索，合并名次。","src":"x/kg/recall.py"}
+{"id":"X26-weave","verdict":"combo","from":"M53-trade, X25-odd, parity cover, binary elimination","does":"剥去指定公因子，双端限高，共用余数表，枚举两种方向和方向自由，返回线性冲突及短奇环。","src":"x/kg/weave.py"}

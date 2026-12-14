@@ -1,0 +1,165 @@
+{
+  "id": "X26-weave",
+  "date": "2026-12-14",
+  "question": "不读素性和置换标签，能从双端限高因子图恢复哪部分信息？",
+  "targets": [
+    "X26",
+    "M53",
+    "rev:MXtrade",
+    "rev:RXodd",
+    "tool:X26-weave"
+  ],
+  "aliases": [
+    "XOR games",
+    "signed graph",
+    "odd girth",
+    "shuffle parity",
+    "permutation sign",
+    "sign rank",
+    "二值余数表",
+    "奇围",
+    "方向翻转",
+    "无标签恢复"
+  ],
+  "queries": [
+    "XOR games bipartite graph frustrated cycles classical perfect permutation sign strategy",
+    "signature shuffle Laplace expansion complementary minors permutation sign",
+    "odd girth double cover",
+    "1-trade",
+    "binary nullspace",
+    "balanced signed graphs",
+    "1 bit threshold sharing"
+  ],
+  "scope": "从普通二元一致性和带符号图得到方向的障碍。新增实验要求同一张表同时作用于每个剥离因子的所有互补约数对。",
+  "next": "固定图和范围后预先选表，在不同偶数上测外推，加入独立的奇环符号锚。",
+  "reading_log": {
+    "read": [
+      "paper:X26-PermGame",
+      "paper:X26-GridGame",
+      "paper:X26-QProof",
+      "paper:X26-Uncertainty",
+      "paper:X26-NC-game",
+      "paper:X26-XOR-cap"
+    ],
+    "reused": [
+      "paper:Zas-sign",
+      "paper:KLP-uniform",
+      "paper:Shamir-threshold"
+    ],
+    "pending": []
+  },
+  "facts": [
+    {
+      "id": "cycle",
+      "relation": "implied",
+      "statement": "固定行色后，余数图上的每条边给出一个 XOR 约束，解存在等价于每条闭路上的行色异或为零。",
+      "scope": "自环要求行色为零，重边必须同色。",
+      "locator": "Permutation graphs and unique games Thm 1，Zaslavsky Thm 2.1。",
+      "sources": [
+        "paper:X26-PermGame",
+        "paper:Zas-sign",
+        "kg:research-pulse"
+      ],
+      "targets": [
+        "tool:X26-weave",
+        "rev:RXodd"
+      ],
+      "steps": [
+        {
+          "from": "fact:X25-rectangle.sign",
+          "kind": "translate",
+          "move": "把算术相等换成余数相等，把约数对读作一条异或边。",
+          "guard": "两端和所有公共因子共用同一个余数表。"
+        }
+      ],
+      "map": "边置换为 x ↦ x XOR z(n)。绕圈后有不动点等价于异或为零。按生成树从一点赋值可扩张到全图。"
+    },
+    {
+      "id": "hidden",
+      "relation": "component",
+      "statement": "原始端点各出现两次且单端同分布时，两行异色。M53 的 240 个配对只留下一个自由行色位。",
+      "scope": "排序后只提供 n 和上界。列号、素性、N 均未进入求解器。原始表的选取沿自有标签的 M53 实验。",
+      "locator": "X23-trade、M53 第 24 行实验，weave.blind。",
+      "sources": [
+        "paper:KLP-uniform",
+        "paper:Shamir-threshold",
+        "fact:X23-trade.bit",
+        "kg:research-pulse"
+      ],
+      "targets": [
+        "rev:MXtrade",
+        "tool:X26-weave"
+      ],
+      "steps": [
+        {
+          "from": "fact:X23-trade.bit",
+          "kind": "branch",
+          "move": "将联读两枚标签改成同时观察所有限高互补因子对。",
+          "guard": "单端的度必须为二，检查每个剥离因子的覆盖。"
+        }
+      ]
+    },
+    {
+      "id": "flip",
+      "relation": "local",
+      "statement": "同时剥离 3、11、33 三种情形。模 389 双向可行。排除长度小于七的奇闭路后，模 463 与 515 各强制一种相反方向。",
+      "scope": "方向取升序第一行的比特。两个模数只共享输入，没有共享同一余数域。绝对取向会随编码变化。",
+      "locator": "experiments/X26/readout.json 最后两项与 check.py。",
+      "sources": [
+        "kg:research-pulse",
+        "tool:X26-weave",
+        "M53"
+      ],
+      "targets": [
+        "tool:X26-weave",
+        "rev:MXtrade",
+        "X26"
+      ],
+      "steps": [
+        {
+          "from": "fact:X26-weave.cycle",
+          "kind": "test",
+          "move": "设全局反向，逐边异或 1，检查商图奇围。",
+          "guard": "可行方向之一存在后，反向也可行恰好要求商图二分。"
+        },
+        {
+          "from": "fact:X26-weave.hidden",
+          "kind": "break",
+          "move": "搜最早的强制位和最早的反向位。",
+          "guard": "同一张无标签表在所有输入下保持不动。"
+        }
+      ]
+    },
+    {
+      "id": "other",
+      "relation": "boundary",
+      "statement": "置换游戏、格上游戏和 XOR 容量研究给出相邻的相容性问题。",
+      "scope": "没有从这些摘要取得共用同一余数函数及算术限高的结论。",
+      "locator": "GridGame、XOR-cap、NC-game 摘要。",
+      "sources": [
+        "paper:X26-GridGame",
+        "paper:X26-NC-game",
+        "paper:X26-XOR-cap"
+      ],
+      "targets": [
+        "tool:X26-weave"
+      ],
+      "steps": []
+    },
+    {
+      "id": "reject",
+      "relation": "rejected",
+      "statement": "量子证明及不确定性关联为关键词误命中。",
+      "scope": "本问题的冲突证书仅用普通二元向量。",
+      "locator": "QProof、Uncertainty 摘要。",
+      "sources": [
+        "paper:X26-QProof",
+        "paper:X26-Uncertainty"
+      ],
+      "targets": [
+        "tool:X26-weave"
+      ],
+      "steps": []
+    }
+  ]
+}

@@ -1,0 +1,9 @@
+# [B] X26
+x rev:DHLs : the proposed GRH bound on G(it) -/> a saving at exact dilation resolution | was:7ae526 | outcome:miss | by:the specific large-sieve route withdrawn in 8a5aee, at t of order N | via:8a5aee | src:x/il/talk-R18.il
+> X16 : expanding the second moment counts pairs, a separate parity saving is unresolved | was:569a10 | outcome:mixed | why:the prime-pair expansion survives, the independent row fails the three tests of 173ac8, cf. a4106c | via:173ac8 a4106c 274163 | src:x/il/talk-R18.il
+~ X26 IL parent recall @65 drafts : hits in five = 25 25 31 37 38 with overlap, IDF, context, claim families, direct ids | tool:X26-recall | src:experiments/X26/history.json experiments/X26/replay.py
+~ X26 M58 @5 fresh drafts : anchor families recover 1 in five and 5 in ten | tool:X26-recall | src:experiments/X26/m58.json
+> X26 world:MF readings on rewritten statements -/> same readings on the current text | why:retain the source round and statement including R19 RAT versus RAT19 | src:x/kg/relay.py x/rev/gen/X20/r19.json | tool:X26-pulse
+> X26 rev:MXtrade : turning over a feasible coloring of every row <=> bipartite residue quotient | if:one binary table for both ends and all stripped factors, fixed modulus, single endpoint balances | why:the difference of the two tables must alternate on every edge | via:49ce15 | tool:X26-weave | src:x/kg/research-pulse.md
+~ X26 rev:MXtrade @real 1578082940 : all 240 pairs leave one free row bit ; modulus 389 permits both signs, 463 and 515 force opposite signs at odd girth seven | src:experiments/X26/readout.json experiments/X26/check.py | via:52ebcb | tool:X26-weave
++9 X26 fix the joint table before revealing a second integer array and change only N | need:an arithmetic odd-cycle anchor invariant under the allowed residue identifications | tool:X26-weave | src:x/kg/research-pulse.md

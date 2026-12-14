@@ -1,0 +1,354 @@
+"""Budgeted agent views. A frame is a projection, never a new evidence source."""
+from collections import Counter
+import hashlib
+import json
+from pathlib import Path
+
+import atlas
+import relay
+from logic import Context
+from recall import Memory
+from research import plan, portfolio
+
+
+ROLES = {
+    'forward':'变换同一对象，给出能重放的读数',
+    'reverse':'从缺失前提倒推必须联读的量',
+    'opponent':'保持已交读数，给出反模型或最小冲突',
+}
+VERSION = 1
+
+
+def encode(obj):
+    return json.dumps(obj, ensure_ascii=False, sort_keys=True, separators=(',',':'))
+
+
+def digest(obj):
+    return hashlib.sha256(encode(obj).encode()).hexdigest()[:24]
+
+
+def load(path):
+    return json.loads(Path(path).read_text(encoding='utf-8'))
+
+
+def recall(claim, work=None, limit=5, peers=(), reserve=0):
+    mem = Memory(atlas.il_graph(), atlas.records('x/bus.jsonl'))
+    keys = mem.rank(claim,'live' if work else 'anchored',peers,work)
+    hits = [dict(id=k, at=r['file']+'#'+str(r['n']), grade=r['g'], claim=r['claim'],
+                 closed=k in mem.closed) for k in keys[:limit] for r in [mem.rows[k]]]
+    if reserve:
+        return dict(hits=hits, reserve=keys[limit:limit+reserve])
+    return hits
+
+
+def active(bus):
+    # Hub numbers are reservations. Fold in append order, including late results.
+    pending = {}
+    for seq, host, kind, ref, body in bus:
+        if kind=='claim':
+            pending[host,ref] = seq
+        elif kind=='res':
+            pending.pop((host,ref), None)
+    return sorted(([h,r,i] for (h,r),i in pending.items()), key=lambda x:-x[2])
+
+
+def agenda():
+    parser = atlas.il_parser()
+    rows = list(parser.lines(parser.files([])))
+    bets, _, due = parser.due(rows)
+    cuts = Counter(c[0] for c in atlas.records('x/rev/cuts.jsonl'))
+    last = max(cuts)
+    archive = atlas.obj('x/rev/final.json')
+    bus = atlas.records('x/bus.jsonl')
+    review = next(b[0] for b in reversed(bus) if b[2]=='res' and b[3]=='review/B')
+    return dict(live=[last,cuts[last]], selected=[archive['round'],len(archive['cuts'])],
+                review=review, active=[a for a in active(bus) if a[-1]>review],
+                carried=[a[-1] for a in active(bus) if a[-1]<=review],
+                open=len(bets), due=due)
+
+
+def _node(db, key):
+    row = db.execute('select kind,title,body,path from node where id=?',(key,)).fetchone()
+    if not row:
+        raise ValueError('unknown node '+key)
+    return row
+
+
+def evidence(db, key):
+    kind, title, raw, path = _node(db,key)
+    if kind=='il':
+        title = raw
+    elif kind in ('knowledge','instrument','coord','reverse','paper','reading','adversary'):
+        d = json.loads(raw)
+        if kind=='knowledge':
+            title = [d['date'],d['relation'],d['statement'],d['scope'],d['sources']]
+        if kind=='instrument':
+            path, title = d.get('src',path), d.get('does',title)
+        if kind=='coord':
+            title = d.get('form',title)
+        if kind=='reverse':
+            title = [d['st'],d['stmt']]
+        if kind=='paper':
+            title = [d['access'], d['locator'], d['gap']]
+        if kind=='reading':
+            title = [d['target'],d['label'],d['state']]
+            if d['raw'].get('adv_reason'):
+                title.append(d['raw']['adv_reason'])
+        if kind=='adversary':
+            title = d['def']
+    # Preserve exact scopes of selected facts or omit the entire record.
+    revisions = db.execute("""select e.rel,e.a,n.body from edge e join node n on n.id=e.a
+                              where e.b=? and e.rel in ('settles','replies_to','supersedes')
+                              order by e.rel,e.a""",(key,)).fetchall()
+    # Fingerprint registered code in the checkout, never arbitrary paths from cards.
+    code = None
+    if kind=='instrument' and isinstance(path,str):
+        p = (atlas.ROOT/path).resolve()
+        prefixes = ('x/kg/','x/il/','x/rev/gen/','experiments/')
+        if (p.is_relative_to(atlas.ROOT) and path.startswith(prefixes)
+                and p.relative_to(atlas.ROOT).as_posix()==path and p.is_file()
+                and p.suffix in ('.py','.sh','.md','.gp','.cpp','.c')):
+            code = hashlib.sha256(p.read_bytes()).hexdigest()
+    return [digest([raw,path,revisions,code]),path,title]
+
+
+def support(keys):
+    ctx = Context(*atlas.dataset())
+    # A proposed/diagnostic observation is allowed to have no support yet.
+    goal = next((k for k in keys if ctx.labels.get(k)), keys[0])
+    if goal not in ctx.labels:
+        return dict(goal=goal,routes=0,first=None)
+    routes = ctx.missing(goal)
+    seeds = set(keys)
+    def priority(path):
+        return (-sum('rev:'+k.split(':')[-1] in seeds for k in path),len(path),sorted(path))
+    ranked = sorted(routes,key=priority)
+    return dict(goal=goal, routes=len(routes), first=sorted(ranked[0]) if ranked else None)
+
+
+def lanes(db, seeds, question, readings):
+    # Independent candidates. A correction replaces its predecessor even when
+    # only the predecessor is mentioned in the task.
+    ordered = dict.fromkeys(seeds)
+    facts, moves, negative, old = {}, {}, {}, set()
+    for key in ordered:
+        for rel, dst in db.execute("""select rel,b from edge where a=?
+                and (rel in ('compares','exit','uses','records','source:countermodel')
+                or rel like 'grow:%') order by rel,b""",(key,)):
+            if dst.startswith('fact:'):
+                facts[dst] = None
+            if rel.startswith('grow:') or dst.startswith(('coord:','tool:')):
+                moves[dst] = None
+            if rel=='source:countermodel':
+                negative[dst] = None
+        if key.startswith('fact:'):
+            facts[key] = None
+    queue = list(facts)
+    while queue:
+        key = queue.pop()
+        for dst, in db.execute("select a from edge where b=? and rel='supersedes' order by a",(key,)):
+            old.add(key)
+            if dst not in facts:
+                facts[dst] = None
+                queue.append(dst)
+    # Explicit inputs outrank the many incidental sheets attached to a whole round.
+    def relevance(k):
+        fact = json.loads(_node(db,k)[2])
+        return (k in ordered,len(set(fact['targets']) & ordered.keys()),
+                fact['relation'] not in ('rejected','lead'),fact['date'])
+    facts = sorted((k for k in facts if k not in old),key=relevance,reverse=True)
+    for k in facts:
+        if json.loads(_node(db,k)[2])['relation'] in ('boundary','rejected'):
+            negative[k] = None
+    g = atlas.il_graph()
+    mem = Memory(g,atlas.records('x/bus.jsonl'))
+    related = [a for a,rel,b in g['edges'] if b in ordered and a not in mem.closed]
+    related = list(dict.fromkeys([k for k in ordered if k in mem.rows and k not in mem.closed]+related))
+    peers = [mem.rows[k]['claim'] for k in related]
+    ranked = mem.rank(question,'anchored',peers)
+    positions = {k:i for i,k in enumerate(ranked)}
+    related.sort(key=lambda k:(k not in ordered,positions.get(k,len(ranked))))
+    for k in related:
+        r = mem.rows[k]
+        if r['g']=='x' or r['kv'].get('verdict')=='contest':
+            negative[k] = None
+    readings_here = [k for k,d in readings.items() if d[0] in ordered]
+    # An IL action can be the only link to its executable instrument.
+    for a,rel,b in g['edges']:
+        if rel=='uses' and b.startswith('tool:') and a in related:
+            if db.execute('select 1 from node where id=?',(b,)).fetchone():
+                moves[b] = None
+    # The world file names global control cases even for tasks with no local reading.
+    controls = control_cases(readings)
+    reverse = [k for k in ordered if k.startswith('rev:')]
+    reverse += [k for k in ordered if k not in reverse and k not in (old | mem.closed)]
+    tools = [k for k in ordered if k.startswith(('coord:','tool:'))]
+    tools.sort(key=lambda k:not k.startswith('tool:'))
+    return {
+        'forward': [tools, list(moves), [k for k in related if mem.rows[k]['g']=='+'],
+                    [k for k in ranked if k not in related and k not in mem.closed
+                     and mem.rows[k]['file']!='state.il'],facts,related],
+        'reverse': [reverse, facts, [k for k in related if mem.rows[k]['g'] in '>?'],tools,related],
+        'opponent': [readings_here,list(negative),controls,facts,reverse,related],
+    }, old
+
+
+def control_cases(readings):
+    """One marked pass and one failure. Additional proposals remain queryable."""
+    cases = {}
+    for k,(_,label,state) in readings.items():
+        if label in ('passes','kills') and state=='proposed':
+            cases.setdefault(label,k)
+    return list(cases.values())
+
+
+def interleave(streams):
+    for i in range(max(map(len,streams),default=0)):
+        for stream in streams:
+            if i<len(stream):
+                yield stream[i]
+
+
+def frame(db, focus=None, role='lead', limit=4096):
+    if role not in ('lead',*ROLES) or type(limit)!=int or not 1<=limit<=1000000:
+        raise ValueError('invalid role or byte limit')
+    tasks = portfolio()
+    if not focus:
+        choices = plan(1)['next']
+        focus = choices[0]['id'] if choices else 'rev:R0'
+    name = focus.removeprefix('task:')
+    task = tasks.get(name)
+    if task:
+        focus = 'task:'+name
+        keys = [task['target'],*task['uses']]
+        question = task['question']
+    else:
+        keys = [focus]
+        question = _node(db,focus)[1]
+    readings = relay.status(db)
+    world = atlas.obj('x/rev/adversary.json')['id']
+    streams, stale = lanes(db,keys,question,readings)
+    if focus in stale:
+        raise ValueError('该判断已有勘误，请沿 supersedes 读取 '+focus)
+    info = agenda()
+    header = dict(v=VERSION, role=role, limit=limit, focus=focus, target=keys[0],
+                  brief=question, agenda=info, world=world, goal=ROLES.get(role,'合并三路并选下一次变异'))
+    if task:
+        header.update(stop=task['stop'],success=task['success'],state=task['state'])
+    if role in ('reverse','lead'):
+        header['need'] = support(keys)
+    if role in ('opponent','lead'):
+        controls = control_cases(readings)
+        header['adv'] = {k:d for k,d in readings.items() if d[0] in keys or k in controls}
+        header['admissions'] = dict(Counter(d[2] for d in readings.values()))
+    # Hash the complete focus and standard world, even if they don't fit in the view.
+    header['scope'] = digest([evidence(db,k)[0] for k in [focus,world,keys[0]]])
+    cards = {}
+    out = dict(id='0'*24, header=header, cards=cards)
+    if len(encode(out).encode())+1>limit:
+        raise ValueError('byte limit below mandatory handoff, increase --bytes')
+    if role=='lead':
+        streams = [list(interleave(streams[r])) for r in ROLES]
+    else:
+        streams = streams[role]
+    fixed = [keys[0]]
+    if role in ('opponent','lead'):
+        fixed += [world]
+    if role=='reverse':
+        fixed += ['rev:'+p[2:] for p in header['need']['first'] or [] if p.startswith('o:')]
+    if role=='lead':
+        # Reserve one independent slot for evidence and one for a runnable move.
+        fixed += streams[0][:1]
+        fixed += [k for k in streams[1] if k.startswith('fact:')][:1]
+        fixed += [k for k in streams[0] if k.startswith('tool:')][:1]
+    # Account for the exact compact UTF-8 wire format, including its newline.
+    used = len(encode(out).encode())+1
+    for k in dict.fromkeys(fixed+list(interleave(streams))):
+        if k in stale:
+            continue
+        card = evidence(db,k)
+        cost = len(encode({k:card}).encode())-2+bool(cards)
+        if used+cost<=limit:
+            cards[k] = card
+            used += cost
+        if limit-used < 40:
+            break
+    out['id'] = digest([header,cards])
+    return out
+
+
+def verify(frame):
+    if (not isinstance(frame,dict) or set(frame)!={'id','header','cards'} or
+            not isinstance(frame['cards'],dict) or not isinstance(frame['header'],dict) or
+            frame['id']!=digest([frame['header'],frame['cards']])):
+        raise ValueError('invalid context or digest')
+
+
+def delta(before, after):
+    verify(before)
+    verify(after)
+    for k in ('v','role','focus'):
+        if before['header'][k]!=after['header'][k]:
+            raise ValueError('context mismatch '+k)
+    diff = dict(base=before['id'],id=after['id'])
+    if diff['base']!=diff['id']:
+        a,b = before['cards'],after['cards']
+        diff.update(drop=sorted(set(a)-set(b)),put={k:v for k,v in b.items() if a.get(k)!=v})
+        prev,now = before['header'],after['header']
+        diff['header'] = {k:v for k,v in now.items() if prev.get(k)!=v or k not in prev}
+        diff['unset'] = sorted(set(prev)-set(now))
+    return diff
+
+
+def apply(before, change):
+    verify(before)
+    if change['base']!=before['id']:
+        raise ValueError('wrong base')
+    cards = {k:v for k,v in before['cards'].items() if k not in change.get('drop',[])}
+    cards.update(change.get('put',{}))
+    header = {k:v for k,v in before['header'].items() if k not in change.get('unset',[])}
+    header.update(change.get('header',{}))
+    out = dict(id=change['id'],header=header,cards=cards)
+    if delta(before,out)!=change:
+        raise ValueError('noncanonical delta')
+    return out
+
+
+def fuse(db, answers):
+    """Rebuild each role view locally. Accept only evidence it actually saw."""
+    merged = {}
+    focus = None
+    for a in answers:
+        role = a['role']
+        if role not in ROLES or role in merged or not a['focus'] or (focus and focus!=a['focus']):
+            raise ValueError('duplicate role or mixed goals')
+        focus = a['focus']
+        live = frame(db,focus,role,a['limit'])
+        if (not isinstance(a['reads'],list) or not a['reads'] or
+                not all(isinstance(k,str) for k in a['reads'])):
+            raise ValueError('empty or invalid reads '+role)
+        if live['id']!=a['base']:
+            # A concurrent unrelated claim may have displaced a card. The
+            # original frame permits revalidation of just the declared read set.
+            if 'view' not in a:
+                raise ValueError('stale view '+role)
+            view = a['view']
+            verify(view)
+            def stable(h):
+                state = {k:v for k,v in h['agenda'].items() if k not in ('active','carried')}
+                return dict(h,agenda=state)
+            if (view['id']!=a['base'] or stable(view['header'])!=stable(live['header'])
+                    or any(view['cards'].get(k)!=evidence(db,k) for k in a['reads'])
+                    or any(db.execute("select 1 from edge where rel='supersedes' and b=?",
+                                      (k,)).fetchone() for k in a['reads'])):
+                raise ValueError('stale view '+role)
+        elif not set(a['reads'])<=live['cards'].keys():
+            raise ValueError('evidence outside role '+role)
+        if (a['grade'] not in ('灵感','数值','推过','证过') or
+                any(not isinstance(a[k],str) or not a[k].strip() for k in ('say','next'))):
+            raise ValueError('missing grade, result or next mutation')
+        merged[role] = {k:a[k] for k in ('base','reads','grade','say','next')}
+    if set(merged)!=ROLES.keys():
+        raise ValueError('missing roles')
+    common = set.intersection(*(set(a['reads']) for a in merged.values()))
+    return dict(focus=focus, proposals=merged, shared=sorted(common), write='review in IL')

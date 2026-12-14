@@ -158,3 +158,7 @@ python3 x/kg/test_growth.py
 `python3 x/kg/reuse.py --audit-all` 核对全部调研表，`python3 x/kg/reuse.py --audit-all X25-` 按表名前缀筛选。每张表独立核对后按文献卡编号去重，同一张卡按新读、复用、待查、仅由引用推断的顺序计一次。不同定位可对应同一篇文章。缺少独立清单的历史表列在 `without_ledger`，任何显式清单与依据不一致会在 `errors` 列出并返回非零退出码。核对不判定数学结论。
 
 可从 `python3 x/kg/reuse.py 'odd cycle' 'Max-Cut' rev:RXfreeze` 取原始引用与限制，再用 `python3 x/kg grow fact:X25-rectangle.sign --to fact:X25-cut.compress` 沿研究操作回放如何从精确赋号的反例走到同号压缩。
+
+## 工作帧与程序合成
+
+`python3 x/kg pulse` 用一帧读取两机状态。`python3 x/kg pulse orientation --role opponent` 单独取反例方向。`python3 x/kg adversary` 追原始对手判断，`python3 x/kg recall '共同秩权' --work M57` 召回 IL。用 `python3 x/kg weave '3&11&33/%1..600/^7' experiments/X26/rows.json` 合成同一张二值表与冲突证书。完整协议、字节预算、角色回收及离线重放见 [X26](research-pulse.md)。

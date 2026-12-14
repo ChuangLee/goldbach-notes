@@ -77,6 +77,18 @@ def settle(rows):
             if w in by and by[w] is not r and r["g"] in "~>!x": done[w] = r
     return by, done
 
+def due(rows):
+    by, done = settle(rows)
+    o = {r["id"]: r for r in rows if r["g"] == "?" and r["bet"] is not None and r["id"] not in done and by[r["id"]] is r}
+    rep_ = {}
+    for r in rows:
+        t = r["kv"].get("re")
+        if t in o: rep_.setdefault(t, []).append(r["kv"].get("verdict"))
+        for w in r["kv"].get("via", "").split():
+            if w in o and r["g"] in "x>!~": rep_.setdefault(w, []).append("via:" + r["g"])
+    out = sorted(rep_, key=lambda w: (-sum(v == "contest" or v == "via:x" for v in rep_[w]), -len(rep_[w])))
+    return o, rep_, out
+
 def graph(rows):
     """Keep claim ids as anchors, with a separate occurrence for each later judgment."""
     by, _ = settle(rows)
@@ -216,14 +228,7 @@ def main(a):
             if "scale" in r["kv"] and r["id"] not in done: print(r["id"], r["g"] + ("" if r["bet"] is None else str(r["bet"])), r["kv"]["scale"], r["claim"][:80])
     elif cmd == "due":
         # 未结算的下注里，已有回复或已被同一判断的后续行触及的，按回复立场列出。开工先清这张表。
-        o = {r["id"]: r for r in rows if r["g"] == "?" and r["bet"] is not None and r["id"] not in done and by[r["id"]] is r}
-        rep_ = {}
-        for r in rows:
-            t = r["kv"].get("re")
-            if t in o: rep_.setdefault(t, []).append(r["kv"].get("verdict"))
-            for w in r["kv"].get("via", "").split():
-                if w in o and r["g"] in "x>!~": rep_.setdefault(w, []).append("via:" + r["g"])
-        out = sorted(rep_, key=lambda w: (-sum(v == "contest" or v == "via:x" for v in rep_[w]), -len(rep_[w])))
+        o, rep_, out = due(rows)
         print("# bets open=%d settled=%d due=%d (due = open with a reply or a later line through via)" % (len(o), sum(1 for w in done if by[w]["g"] == "?" and by[w]["bet"] is not None), len(out)))
         for w in out[:k]:
             r = o[w]; print(w, "?%d" % r["bet"], ",".join(rep_[w]), "|", r["claim"][:110], "|", r["file"], "| settle:" + r["kv"].get("settle", "-"))
@@ -234,6 +239,10 @@ def main(a):
             print("# holes suff=%d unread=%d G-noN=%d N-noG=%d nofork=%d open-nopred=%d routes-missing=%d open-bets=%d far=%d" % (h["sufficient"]["n"], len(h["sufficient"]["unread_reading"]), len(h["pairing"]["G_without_countermodel"]), len(h["pairing"]["N_without_condition"]), len(h["sufficient"]["not_in_fork"]), h["tree"]["open_without_pred"], len(h["routes"]["tree_missing"]), len(o), sum(1 for r in o if "scale" in r["kv"])))
     elif cmd == "boot":
         st = D / "state.il"
+        selected = json.loads((ROOT/'x/rev/final.json').read_text(encoding='utf-8'))
+        cuts = [json.loads(s)[0] for s in (ROOT/'x/rev/cuts.jsonl').read_text().splitlines() if s.strip()]
+        print("# live R%d cuts=%d | state.il selection R%d cuts=%d | python3 x/kg pulse" %
+              (max(cuts), cuts.count(max(cuts)), selected["round"], len(selected["cuts"])))
         if st.exists(): print(st.read_text(encoding="utf-8").rstrip())
         main(["holes"]); main(["due", "-k", "6"]); print("# open bets"); main(["open", "-k", str(k)])
     else: print(__doc__)
