@@ -41,3 +41,5 @@
 {"id":"M54-gram","verdict":"combo","from":"M52-blind + Gram inertia + integer assignment","does":"同一批远步长，在左合和右素上分开读二阶矩。负方向计数，另对两列完整直方图定价。","src":"experiments/M54/ghost.py"}
 {"id":"M54-cube","verdict":"combo","from":"M52 + M53-trade + tensor product","does":"按粗筛位置取不重叠的元组，一处只读一端。三态逆变换给出无配对填法，或负格与逐项删除见证。","src":"experiments/M54/cube.py"}
 {"id":"M54-cuts","verdict":"combo","from":"M54-cube + disjoint repair supports","does":"一侧合并负格缩小需读坐标集，另一侧用互不相交的修复给出匹配的查询下界。","src":"experiments/M54/cuts.py"}
+{"id":"M55-window","verdict":"combo","from":"M51-step + OHP firsts + paired Jacobsthal + MD-cover53","does":"将中心改写为 t=3x−as，拆开三个 N mod 6，在同一 W 上同时给端点和内点覆盖。逐一和分开选余数的结果比较。","src":"experiments/M55/cover.cpp"}
+{"id":"M55-reuse","verdict":"combo","from":"M51-step + elimination of x + coprime packing","does":"把旧行乘积选成两两互素的一组，按最小素因子下界给换步长后的保留数定上限，再让全部旧行的因子跨位置移动。","src":"experiments/M55/reuse.py"}
