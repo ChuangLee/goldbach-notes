@@ -1,0 +1,345 @@
+{
+  "mode": "retrospective, present operators, historical records, no fitted probabilities",
+  "pre": {
+    "commit": "53b593f5cc5ffc5550bb1f7d3e0db434ab995ea5",
+    "top": [
+      [
+        "o:EVcenter",
+        4
+      ],
+      [
+        "o:EVtail",
+        3
+      ]
+    ],
+    "contacts": [
+      [
+        "R19",
+        "X18"
+      ],
+      [
+        "R19",
+        "findings"
+      ],
+      [
+        "R19",
+        "X17"
+      ],
+      [
+        "R19",
+        "talk-R18"
+      ],
+      [
+        "R19",
+        "X19"
+      ],
+      [
+        "R19",
+        "X16"
+      ],
+      [
+        "R19",
+        "pair"
+      ],
+      [
+        "R19",
+        "state"
+      ],
+      [
+        "R19",
+        "spectral"
+      ],
+      [
+        "M49",
+        "R19"
+      ],
+      [
+        "M47",
+        "R19"
+      ],
+      [
+        "R19",
+        "tcs-R16"
+      ],
+      [
+        "M48",
+        "R19"
+      ]
+    ],
+    "trials": {
+      "cap": 3,
+      "orders": [
+        {
+          "order": [
+            "mark",
+            "sf"
+          ],
+          "row": [
+            2,
+            0,
+            0
+          ],
+          "forward": [
+            1,
+            0,
+            0
+          ],
+          "reverse": null
+        },
+        {
+          "order": [
+            "mark",
+            "sign"
+          ],
+          "row": [
+            1,
+            0,
+            0
+          ],
+          "forward": [
+            0,
+            0,
+            0
+          ],
+          "reverse": null
+        },
+        {
+          "order": [
+            "mark",
+            "thin"
+          ],
+          "row": [
+            1,
+            0,
+            0
+          ],
+          "forward": [
+            0,
+            0,
+            0
+          ],
+          "reverse": null
+        }
+      ],
+      "pooled_collision": {
+        "rows": [
+          [
+            1,
+            0,
+            2
+          ],
+          [
+            2,
+            0,
+            1
+          ]
+        ],
+        "pooled": [
+          3,
+          2,
+          false,
+          true
+        ],
+        "outputs": [
+          null,
+          2
+        ]
+      },
+      "minimal_extensions": [
+        [
+          "outside-sf"
+        ],
+        [
+          "q-exponent"
+        ],
+        [
+          "q>=2"
+        ]
+      ],
+      "trials": 64,
+      "cross": [
+        {
+          "anchors": [
+            [
+              "X16",
+              "il:8c039e"
+            ],
+            [
+              "R19",
+              "il:881556"
+            ]
+          ],
+          "order": [
+            "mark",
+            "sf"
+          ],
+          "row": [
+            2,
+            0,
+            0
+          ],
+          "forward": [
+            1,
+            0,
+            0
+          ],
+          "reverse": null
+        },
+        {
+          "anchors": [
+            [
+              "X16",
+              "il:8c039e"
+            ],
+            [
+              "R19",
+              "il:e76d3d"
+            ]
+          ],
+          "order": [
+            "mark",
+            "sign"
+          ],
+          "row": [
+            1,
+            0,
+            0
+          ],
+          "forward": [
+            0,
+            0,
+            0
+          ],
+          "reverse": null
+        },
+        {
+          "anchors": [
+            [
+              "X16",
+              "il:8c039e"
+            ],
+            [
+              "R19",
+              "il:881556"
+            ]
+          ],
+          "order": [
+            "mark",
+            "thin"
+          ],
+          "row": [
+            1,
+            0,
+            0
+          ],
+          "forward": [
+            0,
+            0,
+            0
+          ],
+          "reverse": null
+        }
+      ]
+    },
+    "anchors": {
+      "degree": [
+        "R19",
+        "il:6aa444"
+      ],
+      "mark": [
+        "X16",
+        "il:8c039e"
+      ],
+      "sf": [
+        "R19",
+        "il:881556"
+      ]
+    }
+  },
+  "post": {
+    "commit": "b52a54b766037a432e3c6213ab1d8036f1b87a53",
+    "blocked": [
+      "o:MKcenter"
+    ],
+    "survivors": [
+      [
+        "o:MKan7",
+        "o:MKlambda",
+        "o:MKmove"
+      ]
+    ]
+  },
+  "later": {
+    "commit": "be4cc7e4a73fe5e54fe492a164c3c6adcb2d3ce3",
+    "contacts": [
+      {
+        "files": [
+          "M50",
+          "R19"
+        ],
+        "claims": [
+          "il:666d9e",
+          "il:0adc19"
+        ],
+        "shared": [
+          "degree",
+          "sign",
+          "translate"
+        ],
+        "vary": [
+          [],
+          [
+            "factor",
+            "joint"
+          ]
+        ]
+      },
+      {
+        "files": [
+          "R19",
+          "talk-R18"
+        ],
+        "claims": [
+          "il:0adc19",
+          "il:a3148d"
+        ],
+        "shared": [
+          "joint",
+          "sign",
+          "translate"
+        ],
+        "vary": [
+          [
+            "degree",
+            "factor"
+          ],
+          []
+        ]
+      },
+      {
+        "files": [
+          "R19",
+          "X20"
+        ],
+        "claims": [
+          "il:fca479",
+          "il:d5e03c"
+        ],
+        "shared": [
+          "sf",
+          "translate"
+        ],
+        "vary": [
+          [
+            "factor",
+            "sign",
+            "thin"
+          ],
+          [
+            "mark"
+          ]
+        ]
+      }
+    ]
+  }
+}

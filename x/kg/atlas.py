@@ -64,11 +64,16 @@ def dataset():
     return obj('x/kg/model.json'), rev, records('x/rev/cuts.jsonl')
 
 
-def il_graph():
+def il_parser():
     """Use the IL parser itself. Only the bundled parser is code, *.il stays data."""
     spec = importlib.util.spec_from_file_location("goldbach_il", ROOT / "x/il/il.py")
     parser = importlib.util.module_from_spec(spec)
     spec.loader.exec_module(parser)
+    return parser
+
+
+def il_graph():
+    parser = il_parser()
     return parser.graph(list(parser.lines(parser.files([]))))
 
 
@@ -276,6 +281,15 @@ def populate(db, fingerprint):
     link('rev:MKper','related','rev:EVbias','rev:EVtwobox')
     link('rev:MKlinear','related','rev:MKmove','rev:MKper','rev:MKabs')
     link('rev:MKwitness','related','rev:MKforced','rev:MKjump')
+    rows = 'x/kg/research-rows.md'
+    node('X21','construction','X21 · 最小因子、稀有余因子与短除数投影',read(rows),rows)
+    link('X21','detail','kg:research-rows','kg:research-rows-sieve','kg:research-interval')
+    link('X21','uses','X17','X19','X20','M46','M50','bus:221','bus:223','bus:226')
+    link('X21','proposes','rev:RF21')
+    link('X21','related','rev:LDpp','rev:RFdual','rev:RFrare','rev:RFinterval')
+    link('rev:LDpp','related','rev:DHL','rev:RFplain','rev:EVratio')
+    link('rev:RFinterval','related','rev:MKcenter','rev:MKtail','rev:ZP')
+    link('rev:RFfit','related','rev:RFdual','rev:MNinfo')
     for i, (head, tail) in enumerate(program(model, rev)):
         name = 'rule:'+str(i)
         loc = 'x/rev/tree.jsonl' if head.startswith('rev:') else 'x/kg/model.json'

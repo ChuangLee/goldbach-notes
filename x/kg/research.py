@@ -128,8 +128,10 @@ def bridges(db, key=None, include_linked=False):
                                      r['src'],r['dst']))
 
 
-def portfolio(events=None):
-    tasks = {row['id']:dict(row,state='open',history=[]) for row in records('x/kg/projects.jsonl')}
+def portfolio(events=None, projects=None):
+    if projects is None:
+        projects = records('x/kg/projects.jsonl')
+    tasks = {row['id']:dict(row,state='open',history=[]) for row in projects}
     if events is None:
         events = records('x/kg/events.jsonl')
     for event in events:
@@ -160,7 +162,7 @@ def record(db, event):
     return t
 
 
-def plan(limit, with_history=False):
+def plan(limit, with_history=False, without=()):
     tasks = list(portfolio().values())
     bus = records('x/bus.jsonl')
     last_review = next(b for b in reversed(bus) if b[3]=='review/B' and b[2]=='res')
@@ -172,6 +174,16 @@ def plan(limit, with_history=False):
             claims.pop((host,ref),None)
     live = [r for r in tasks if r['state']=='active']
     ready = [r for r in tasks if r['state']=='open']
+    from atlas import dataset
+    from logic import Context
+    from observe import priority_map
+    ctx = Context(*dataset())
+    if without:
+        unknown = set(without) - {x for r in ctx.missing('rev:R0') for x in r}
+        if unknown:
+            raise ValueError('根目标没有这些待补前提 ' + str(sorted(unknown)))
+    impacts = priority_map(ctx, ready, without)
+    ready.sort(key=lambda t: t['id'])
     selected = []
     while ready and len(selected)<limit:
         def priority(r):
@@ -179,14 +191,16 @@ def plan(limit, with_history=False):
             # Lexicographic coverage. Avoid an additive price for the leaves.
             return (r['lane'] not in {t['lane'] for t in other},
                     r['target'] not in {t['target'] for t in other},
-                    any(k.startswith('handoff:') for k in r['uses']),
+                    impacts.get(r['id'], [None,0])[1],
                     r['world'] not in {t['world'] for t in other},
+                    any(k.startswith('handoff:') for k in r['uses']),
                     r['world']=='both',r['world']=='negative')
         best = max(ready,key=priority)
         ready.remove(best)
         selected.append(best)
     notes = last_review[4][1]
-    return dict(next=selected,active=live,
+    return dict(next=selected,active=live,without=sorted(set(without)),
+                shared={t["id"]:impacts[t["id"]] for t in selected if t["id"] in impacts},
                 parked=[{k:r[k] for k in ('id','stop','reopen')} for r in tasks if r['state']=='parked'],
                 review={k:notes.get(k) for k in ('rounds','keep','stop','next','open','parked')},
                 review_seq=last_review[0],recent_claims=[(h,r,n) for (h,r),n in claims.items()

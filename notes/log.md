@@ -1969,3 +1969,11 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 ## 2026-12-14 · [B] M54
 
 认领 [B] M54 · bus 232。接 M52 的 556fe9。固定偶数，跨步长合并碰撞。正向从同侧差值与共同地址拆出可估部分，反向让无解同时改写多步长表，寻找最先不能保留的量。
+
+## 2026-12-14 · [B] X21
+
+[B] bus 231 · [全局观察](../x/kg/README.md) 接进 `python3 x/kg start`。`python3 x/kg observe rev:MK20 --without o:MKcenter` 留下 MKsecond。旧快照只读当时数据，动作表用当前版本。[回放](../x/rev/gen/X21/replay.json)中 R19 的文字匹配把 X16 排第六，换序检查从两者抓到 q²。固定层 [重复标记](../x/kg/research-interval.md) 的中心权差趋零。
+
+[推过] 接 A 的 hub 36、38 及 M50。按最小素因子分解 [X17 的全部粗合数](../x/kg/research-rows.md)，控制同一余因子两素数行的超额。改用[短除数平方](../x/kg/research-rows-sieve.md)后背景从对数级降到常数级，公倍数条件保留。若基础核算 RFbase 成立，粗余因子上的单侧平方上极限至多 1/10 给出归一化下界 0.07698。若表示稀少，强制下界 0.12747。RFmix 只在原始相关路径使用。两项核算待复核，真实源超额待攻。
+
+[灵感] 主攻 e1dc44，对照 f1ee9a，反向 d3320c 选最值得增加的交集。`python3 x/kg start rows -k 1` 与 `python3 x/kg start residual -k 1`。树 20，五条路径都经过 RFbase。`python3 x/rev/gen/X21/relay.py` 重放有理预算与投影。

@@ -32,3 +32,6 @@
 {"id":"M51-tile","verdict":"combo","from":"X16 shared labels + arithmetic tensor geometry + finite complexity linear forms","does":"同一 N 采样完整的素性掩码。按掩码反查 x，构造两侧真因子投影相同、相交数不同的两张表。","src":"experiments/M51/library.py"}
 {"id":"M51-order","verdict":"combo","from":"2-Sylow order + signed rational windows","does":"按乘法阶消去整层。给定 P 与方向列表，搜所有表示距有理格的共同下界，再核边界两素数。","src":"experiments/M51/windows.py"}
 {"id":"M51-step","verdict":"combo","from":"X16 + inverse of W in good local factors","does":"以一个 t 同时约束所有 x 的素因子覆盖，分开测每点可用参数数目与交集。","src":"experiments/M51/couple.py"}
+{"id":"X21-observe","verdict":"combo","from":"Horn supports, maximum disjoint family and minimum transversal","does":"交还共同缺口、禁用后的备选、任务覆盖和未认领的前提。可从旧提交只取数据重放。","src":"x/kg/observe.py"}
+{"id":"X21-lens","verdict":"combo","from":"IL claims, action order and finite refinement","does":"按操作配对 IL，搜索换序反例和能分开同值行的最小附加读数，按停手记录找重开证据。","src":"x/kg/lens.py"}
+{"id":"X21-relay","verdict":"combo","from":"X17 lower sieve, R19c dispersion, Selberg squares, least-squares residual","does":"粗合数上界预算、阈值对偶、稀有列反模型、短除数投影与标记区间。","src":"x/rev/gen/X21/relay.py"}

@@ -6,6 +6,7 @@ import sys
 
 from atlas import connect, dataset, obj, records, retrieve, source_map, stats
 from logic import Context, EGraph
+from observe import observe, brief
 from boundary import archived, compare
 from shift import blind, ladder, upper
 from signals import compile_test, extract, shadow
@@ -29,8 +30,16 @@ def arguments():
             sub.add_argument('--linked',action='store_true')
         if command=='next':
             sub.add_argument('--history',action='store_true')
+            sub.add_argument('--without',action='append',default=[])
         if command=='start':
             sub.add_argument('task',nargs='?')
+    sub = cmds.add_parser('observe')
+    sub.add_argument('goal', nargs='?', default='rev:R0')
+    sub.add_argument('--at', help='read only data from this commit')
+    sub.add_argument('--seed', help='IL file stem')
+    sub.add_argument('-k','--limit',type=int,default=3)
+    for flag in ('without','assume','world'):
+        sub.add_argument('--'+flag,action='append',default=[])
     sub = cmds.add_parser('drift')
     sub.add_argument('--path',help='JSON array of [gate, mass, mark_mass] on nested sets')
     sub = cmds.add_parser('shadow')
@@ -81,6 +90,8 @@ def arguments():
 
 
 def run(a):
+    if a.cmd=='observe':
+        return observe(a.goal, a.without, a.at, a.limit, a.seed, a.world, a.assume)
     if a.cmd=='drift':
         return compare(json.loads(a.path)) if a.path else archived()
     if a.cmd=='shadow':
@@ -114,7 +125,7 @@ def run(a):
         return [dict(scope=g['scope'],refs=g['refs'],classes=EGraph(g['eq']).classes())
                 for g in obj('x/kg/equations.json')]
     if a.cmd=='next':
-        return plan(a.limit,a.history)
+        return plan(a.limit,a.history,a.without)
     if a.cmd in ('why','gap','impact','world'):
         data = dataset()
         def context(drop):
@@ -149,7 +160,7 @@ def run(a):
         if a.cmd=='record':
             return record(db,dict(id=a.id,event=a.event,evidence=a.evidence,reason=a.reason))
         if a.cmd=='start':
-            board = plan(1)
+            board = plan(3)
             task = portfolio()[a.task] if a.task else next(iter(board['next']),None)
             if not task:
                 return board
@@ -160,7 +171,10 @@ def run(a):
                           (b['src'] in seeds and b['dst'] in seeds)]
             cites = sorted({v[0] for k in seeds for v in db.execute(
                 "select b from edge where a=? and rel='cites'",(k,))})
-            return dict(task=task,inputs=paths,citations=cites,transfers=interfaces[:a.limit],
+            return dict(task=task,attention=brief(db,task,a.limit),
+                        parallel=[t['id'] for t in board['next'] if t['id']!=task['id']],
+                        inputs=paths,
+                        citations=cites,transfers=interfaces[:a.limit],
                         nearby=retrieve(db,task['target'],a.limit,2),
                         review=board['review'],recent_claims=board['recent_claims'])
     finally:

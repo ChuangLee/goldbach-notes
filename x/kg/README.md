@@ -14,7 +14,7 @@ python3 x/kg audit
 python3 x/kg/test_atlas.py
 ```
 
-**第一问。** 收到 [A] 的 [R11](../rev/gen/R11/x01all.json) 后，主攻问题移到 [X14–X15](research-shift.md)。在同一批补数上，同时读最早被哪一段小素数删掉、带着多少枚中等素因子。要找到一个能限制两者联合变化的操作。X06 的逐目标响应经 X08 扩到容量约束，用补表把下界转成上界。原双标记修正保留在 X10。
+**历史入口。** 收到 [A] 的 [R11](../rev/gen/R11/x01all.json) 后，主攻问题移到 [X14–X15](research-shift.md)。在同一批补数上，同时读最早被哪一段小素数删掉、带着多少枚中等素因子。要找到一个能限制两者联合变化的操作。X06 的逐目标响应经 X08 扩到容量约束，用补表把下界转成上界。原双标记修正保留在 X10。
 
 ```sh
 python3 x/kg start pair
@@ -29,6 +29,34 @@ python3 -m unittest discover -s x/kg -p 'test_*.py'
 
 [探索记录与复用来源](research-shift.md)中，X07–X09 是三列绕数、整表擦除及四列临时格子，X10–X13 记录两条充分条件和一组反模型，X14–X15 区分历史读数与新门槛。`drift` 默认只读 R11。加 `--path` 时传入各阶段的 [名称,白票数,蓝票数] 数组。`erase` 的输入给三套边际和完整格子容量，不给原始权表。`--upper` 对补表运行。`start gates` 和 `start recipients` 分别给出正向工具和反例分支的下一问。
 
+## 全局观察与旧图回放
+
+```sh
+python3 x/kg observe
+python3 x/kg observe rev:MK20 --without o:MKcenter
+python3 x/kg next --without o:MKcenter
+python3 x/kg observe rev:EV19 --at 53b593f --seed R19
+python3 x/kg start rows -k 1
+python3 x/kg start residual -k 1
+python3 x/rev/gen/X21/replay.py
+python3 x/rev/gen/X21/relay.py
+```
+
+`start` 的 `attention` 把目标局部的待补路径与全图选题放在一起。`parallel` 给其他选题建议。用 `observe` 取完整证据。
+
+| 能力 | 机器入口与边界 |
+|---|---|
+| 共同障碍 | `routes.top` 按最小待补集合计数。`packing` 给一组最多的两两无共用前提路径，`hit` 给一个能阻断全部路径的最小前提集。两者分开求，只比较登记的叶名。 |
+| 操作检索 | `hypotheses.contacts` 在不同 IL 文件间找共享动作和变化项，排除直接回复或引用的行对。`--seed` 取 IL 文件去掉扩展名的名字。争议在 `contests` 单列。 |
+| 反事实 | `observe --without` 可重复，禁用指定的未补输入。`--assume` 和 `--world` 先决定环境。已满足时 `active=true,hit=null`，全部被挡时 `paths=0`。`next --without` 移除相应路线对选题的贡献，允许选择尚无充分路径的项目。 |
+| 共同结构 | `finite.cross` 给不同文件触发的换序试验，`pooled_collision` 给同值异果的两行，`minimal_extensions` 搜索预选坐标中最少还需增加几项。三素数指数取 0 到 3，丢行记 null，常数单项式记 [0,0,0]。 |
+| 旧题复活 | `hypotheses.revisit` 按重开条件里的动作匹配较晚的 IL 文件。时间取该文件对应轮次的首条结果，`park_ref` 可补早期共用交接名。重开仍需独立证据。 |
+| 偏差检查 | `bias` 给方向分布、未被开放项目直接点名的前提和禁用首要缺口前后的全图优先项。用 `other_root_focus` 检查本轮是否又选中同一族。 |
+
+[旧图回放](../rev/gen/X21/replay.json) 只从相应提交取模型、树、切集、任务、事件、总线及 IL 数据，使用当前的解析器、词表和算子。无需切换分支。53b593f 时 EVcenter 出现在 4/4，R19 的文字匹配把 X19、X16 排在第 5、6 位。补充的换序试验由 X16 的标记与 R19 的 μ 触发，最小见证是 q²。标记解释为删一枚指定因子，sf 为平方自由投影，sign 为保留偶次数，thin 为去掉含指定因子的行。算子解释由研究者提供。历史重放检验检索和组合能力，前瞻命中率留给没有读过答案的新轮次。b52a54b 时禁用 MKcenter 剩 MKsecond。be4cc7e 时 M50 和 R19 进入同一组候选。
+
+[本轮闭环](research-interval.md) 从保留素数名字得到布尔区间，再用固定层价格降低重复标记的优先级。另取 [X17 与 R19c 共用的列](research-rows.md)，按最小因子重排，正向产生两种二阶矩和上尾条件，反向给[短除数的正交残差](research-rows-sieve.md)。复核 `rev:RFbase` 时保留 X17 宽区间。把结果写回 IL、条件树、坐标和任务，再用 `observe` 查看共同输入。
+
 ## 按缺口反查文献
 
 用 `python3 x/kg sources rev:MK20` 先列出默认环境下的各条最小待补路径，再沿每项前提给出资料和适用缺口。`without_paper` 指本表尚未登记资料的前提。直接查询 `rev:MKjump` 这类诊断节点也可以。资料表在 [literature.jsonl](literature.jsonl)，按 `input`、`method`、`countermodel`、`limit`、`lead` 区分已用部件、借用方法、对照模型、适用限制与待查线索。`access` 记录查到的材料层级。每篇的 `gap` 记录还缺什么。引用边不会自动满足条件树的前提。
@@ -36,7 +64,7 @@ python3 -m unittest discover -s x/kg -p 'test_*.py'
 ## 研究调度
 
 1. `next` 返回建议、正在处理的任务、搁置理由、最近 [B] 自检和此后的未闭合认领。`start <id>` 合并任务、原始路径、文献编号、结构迁移候选与目标邻域。用 `find src:M9` 读来源，用 `find bus:150` 看另一台机器的复核。
-2. [projects.jsonl](projects.jsonl) 的每行有方向、世界、目标、输入、问题、成功信号、停止条件和重开条件。并行挑选按尚未覆盖的方向、目标、是否接到 H1/H2、未覆盖的世界、双世界及反例方向依次比较，同分沿用输入顺序。`next` 只给建议，保留直觉跳转。方法取自 [A] 的 [复盘](../rev/meta.json) 和 [MAP-Elites 的多样性思路](https://arxiv.org/abs/1504.04909)。当前在有限任务中选互补方向，未训练评分模型。
+2. [projects.jsonl](projects.jsonl) 的每行有方向、世界、目标、输入、问题、成功信号、停止条件和重开条件。并行挑选按尚未覆盖的方向、目标、直接点名的单个前提最多覆盖多少根路径、未覆盖的世界、是否接到 H1/H2、双世界及反例方向依次比较，同分按任务 id。`next` 只给建议，保留直觉跳转。方法取自 [A] 的 [复盘](../rev/meta.json) 和 [MAP-Elites 的多样性思路](https://arxiv.org/abs/1504.04909)。当前在有限任务中选互补方向，未训练评分模型。
 3. `record <id> claim|release|park|reopen|finish <证据节点> '理由'` 追加 [事件](events.jsonl)。支持从 open 认领、暂停或完成，从 active 释放、暂停或完成，重开暂停项须换一条证据。程序核对节点和状态，是否实质改变判断由研究者决定。与总线分工，记录项目内的选择，不代发双机认领。`next --history` 回放。新增任务直接追加 JSONL。当前暂停给 G15 加步数和扩写指定圈目录，保留各自重开条件。`slice` 已完成的分离例继续输入 `pair`。
 4. 做完一轮，优先保存**能改变哪一步选择**的证据。能否更换一个最小前提，使原来相同的两条路线分开？能否保持其他条件，把唯一失败移到另一位置？同一操作移到另一尺度还成立吗？旧表里没有分离见证时保留未知。沿用 [七轮自检](../../AGENTS.md)，这里的任务事件不占 M 轮。
 
