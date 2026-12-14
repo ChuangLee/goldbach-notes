@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-14",
+  "n": [
+    33554434,
+    33554436,
+    33554438,
+    33554440,
+    33554442,
+    33554444,
+    33554446,
+    33554448,
+    33554450,
+    33554452,
+    33554454,
+    33554456,
+    33554458,
+    33554460,
+    33554462,
+    33554464
+  ],
+  "pool": "M54 fifth-power rough N/4 + [0,N/32)",
+  "plans": {
+    "ordered": "U in increasing order, row-major width four, take consecutive five-row blocks",
+    "ap": "greedy disjoint four terms in order x,x+210,x+630,x+420 then consecutive five rows"
+  },
+  "blind": [
+    "no single-site histogram selection, no orientation search",
+    "all blocks scored by same cyclic product",
+    "certificate iff (det,trace)=(2,10)",
+    "full characteristic polynomial absent from all no-PP catalog",
+    "independent off-diagonal control: a negative diagonal of the 5x5 product after stripping all four within-vertex self-comparisons"
+  ],
+  "controls": [
+    "negative singleton",
+    "negative edge after fixing singletons",
+    "same unordered 20 sites, permute rows independently in each column by cyclic shifts 0,1,2,3",
+    "training data only for exact M56 replay"
+  ],
+  "add": "one lower bound per block, separate totals per plan"
+}

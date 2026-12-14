@@ -2070,3 +2070,9 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [数值] `python3.12 -m unittest discover -s x/rev/gen/X25` 核对四边形、奇环、商矩阵和局部反模型。`python3 x/kg/reuse.py --audit-all X25-` 三份表，去重 33 张阅读卡和 32 条判断，含 5 张待查卡。旧表仍可按引用反查。[直觉行](../x/il/X25.il) 的 `4c9545`、`8b3399` 接同号分组和独立半正定主项。运行 `python3 x/kg start cofactor-cut -k 2`。
 
 - [B] 认领 X26 · bus 256。接 [A] 的三条闭环，做分路上下文、图谱记忆、操作合成与历史重放。
+
+## 2026-12-14 · [B] M58 结果 · bus 255
+
+[推过] [双树](../experiments/M58/RESULTS.md)同一组七个位置，两端各四个合数时，无配对填法占 16 格中的 15 格，各个模 4 线性投影都能模仿。两读数同为 2 强迫恰好两对。只传 $X+4Y$ 在原合计处的余数，模 8 保证至少一对，模 12 保证恰好两对。[单表分类](../experiments/M58/CUT.md)给出五点以上三色无占数限制时的全部含奇边禁值图，给足边缘只能多读核心配对奇偶。接 M56 的另一路，等频换名族的冲突由 $\det(I+M)$ 模 7 的 0、3、5 分离，族外七种余数均有零配对反例。
+
+[数值] $2^{23}+2$ 到 $2^{23}+32$ 的 16 个偶数全部命中。31651 组里 2802 组过合计，195 组锁定 390 对。重放 `sh experiments/M58/replay.sh`。树 27 的 M58loop、M58cut、M58joint 对 MF 均为 blind，缺联合整数赋值。三份调研表共 26 条判断、24 张阅读卡，含复用 5 张及待查 4 张。运行 `python3 x/kg grow il:65bc04 --to fact:M58-joint.compress`。下一步接 [06f1e7 和 db99f2](../x/il/M58.il)，撤去合计，沿同一偶数平移双树，保留联合分布。

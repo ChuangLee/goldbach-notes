@@ -1,6 +1,24 @@
 {
-"round": 26,
+"round": 27,
 "proposed": [
+{
+"id": "M58loop",
+"round": "M58",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "M58cut",
+"round": "M58",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "M58joint",
+"round": "M58",
+"adv": "blind",
+"dropped_parents": []
+},
 {
 "id": "MKzero",
 "round": "R19",

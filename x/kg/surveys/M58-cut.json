@@ -1,0 +1,277 @@
+{
+  "id": "M58-cut",
+  "date": "2026-12-14",
+  "question": "保留不同位置的交叉项，只读一次模四和。哪些权重留下三色无法模仿的值，实际读回了什么？",
+  "targets": [
+    "M58",
+    "il:29dcf5",
+    "il:f32c27",
+    "rev:M58cut",
+    "tool:M58-cut"
+  ],
+  "aliases": [
+    "三色割",
+    "模四禁值",
+    "权二跨边",
+    "带符号完全图",
+    "三部图",
+    "奇偶信息",
+    "signed complete graph",
+    "modular cut spectrum",
+    "Cauchy-Binet",
+    "Eisenstein norm",
+    "rank two matroid",
+    "odd cover",
+    "cluster graph",
+    "P3-free"
+  ],
+  "queries": [
+    "cluster graphs P3-free disjoint union of cliques characterization cluster deletion induced paths three vertices critical cliques universal vertices",
+    "induced 3 path counting open wedges graph number of wedges minus 3 triangles Seshadhri wedge sampling transitivity clustering",
+    "binary adjacency matrix rank 2 over GF(2) rank 2 graphs complete tripartite isolated vertices symplectic graph graph 2-rank Brouwer Haemers",
+    "graphs 2-rank binary rank 2 bipartite tripartite complete vertex duplication Kotlov Lovasz rank gf(2) classification graph",
+    "rank-two matroids complete multipartite graphs loops bases parallel partition matroid rank 2 arxiv",
+    "site:arxiv.org odd covers of graphs adjacency bipartite covers rank two tripartite symmetric difference F2",
+    "site:arxiv.org rank two matroid parallel classes partition rank 2 matroids loopless parallel classes complete multipartite graph bases",
+    "site:arxiv.org cluster graph P3 free disjoint union cliques characterization induced path cluster graph recognition",
+    "number of edges in complete tripartite graphs consecutive possible numbers edges multipartite graph Eisenstein integers ab+bc+ca a+b+c=n representation arxiv",
+    "graph number different possible edge counts complete tripartite graph n vertices sums squares three nonnegative integers fixed sum arxiv distinct",
+    "integers represented by x^2 xy y^2 norms Eisenstein integers primes 2 mod 3 even exponent Loeschian numbers theorem",
+    "Cauchy Binet formula determinant sum squares minors Gram theorem orthogonal projection",
+    "graph possible cut sizes modulo 4 all residues number multicut edges three coloring cut spectrum parity cuts modulo 4 complete graphs Ising polynomial",
+    "\"cut sizes\" modulo four graph q-cuts sizes distribution Potts polynomial support interlace binary graph even mod 4 cut spectrum complete graph",
+    "graph 3-cut spectrum modulo 4 number bichromatic edges coloring chromatic Tutte polynomial distribution of number monochromatic edges",
+    "modular zero-sum Ramsey theorem weighted complete graph 3-coloring vertices bichromatic edges sum Z4 cut mod 4 weighted graph Potts support forbidden residues",
+    "graph weights modulo 4 cuts zero sum multipartite graph coloring of vertices weighted cut modulus constant switching Z4 imbalance polynomial",
+    "signed complete graphs triangles same sign switching equivalent Harary balance theorem friend enemy signed graph all triangles proof"
+  ],
+  "scope": "检索覆盖三部图、范数、奇覆盖、割生成函数和点换号。局部判据与公式可移用。五点保留全图度数的枚举和全局延伸分别记录。",
+  "next": "沿 M58-joint 并列保留两份读数。变更核心或占数限制时重新检查单表的量词。",
+  "reading_log": {
+    "read": [
+      "paper:LFK-cluster",
+      "paper:Rank2-ehrhart",
+      "paper:BC-odd",
+      "paper:GS-gram",
+      "paper:Zas-matrices"
+    ],
+    "reused": [
+      "paper:Zas-sign"
+    ],
+    "pending": [
+      "paper:Loeschian"
+    ]
+  },
+  "facts": [
+    {
+      "id": "det",
+      "relation": "local",
+      "statement": "[推过] 非对角行比较在模二下成为 1 加一个二元行列式。两素是零向量，其余三色的异色边恰好取 1。",
+      "scope": "保留整数 0 或 1 再作模四加法。只有异位置两端乘积。",
+      "locator": "CUT.md 从两端合数到三色，probes.py cross。",
+      "sources": [
+        "il:cb8705",
+        "M58"
+      ],
+      "targets": [
+        "tool:M58-cut"
+      ],
+      "steps": [
+        {
+          "from": "fact:M58-loop.extra",
+          "kind": "translate",
+          "move": "把每个额外比较先降到一位，再按物理位置连边。",
+          "guard": "两项交叉和在模二下读取。"
+        }
+      ]
+    },
+    {
+      "id": "rank",
+      "relation": "component",
+      "statement": "[推过] 删除零向量后，行列式支撑是至多三部的完全多部图。任意三点若恰有一条边，剩点必为两素。",
+      "scope": "无环元秩二情形给平行类，秩零和一时直接看全零边。",
+      "locator": "Rank2-ehrhart 引理 2.7 前，LFK 摘要，BC-odd 第 4、7 页。",
+      "sources": [
+        "paper:LFK-cluster",
+        "paper:Rank2-ehrhart",
+        "paper:BC-odd",
+        "il:cb8705"
+      ],
+      "targets": [
+        "M58"
+      ],
+      "steps": [
+        {
+          "from": "fact:M58-cut.det",
+          "kind": "derive",
+          "move": "换到补图看诱导三点路，再把颜色认作非零平行类。",
+          "guard": "F2² 只有三种非零向量。"
+        }
+      ]
+    },
+    {
+      "id": "norm",
+      "relation": "local",
+      "statement": "[推过] 无配对时 n²−3E 是 Eisenstein 范数，模四不为 2。故完全图的异色边数 E 在奇数点缺 1，偶数点缺 2。",
+      "scope": "等权全图，n 至少五。五点上完整 E 为 5 或 1 分别给一对或三对。",
+      "locator": "CUT.md 完全图，mod4.py 和 mod4.json。",
+      "sources": [
+        "paper:Loeschian",
+        "il:cb8705",
+        "M58"
+      ],
+      "targets": [
+        "rev:M58cut"
+      ],
+      "steps": [
+        {
+          "from": "fact:M58-cut.rank",
+          "kind": "derive",
+          "move": "按三类大小展开边数，用两类相对第三类的差作范数坐标。",
+          "guard": "给出缺值用模四，逆推数量另取完整边数。"
+        }
+      ]
+    },
+    {
+      "id": "gram",
+      "relation": "component",
+      "statement": "[推过] E=XY−Z²，Z=X+Y−n+G。已给 X,Y 时整数 E 完整恢复 G，E 模四只增添其奇偶。",
+      "scope": "X,Y 为两端合数个数。Z 为两端皆合数目，根号取非负。",
+      "locator": "Srinivasan 定理 2.2 式 (2.4)，CUT.md。",
+      "sources": [
+        "paper:GS-gram",
+        "il:f32c27"
+      ],
+      "targets": [
+        "M58"
+      ],
+      "steps": [
+        {
+          "from": "fact:M58-cut.norm",
+          "kind": "break",
+          "move": "逐条把二元行列式提升成整数子式平方，核对观测中目标的成本。",
+          "guard": "无权全图覆盖全部点对。"
+        }
+      ]
+    },
+    {
+      "id": "local5",
+      "relation": "local",
+      "statement": "[数值] 五点子图保留全局加权度后，缺 1 或 2 的有效局部图样分别剩 56、116 种，均为符号核心加权二跨边。",
+      "scope": "内部无孤立点、至少一条奇权边，度数非降。缺 3 取负处理。",
+      "locator": "weighted.json，test_m58.py independent 直接扫 243 种着色。",
+      "sources": [
+        "il:29dcf5",
+        "tool:M58-cut"
+      ],
+      "targets": [
+        "M58"
+      ],
+      "steps": [
+        {
+          "from": "fact:M58-cut.gram",
+          "kind": "branch",
+          "move": "允许任意权和删边，把图外点统一涂成背景色，记住全局度数。",
+          "guard": "删点只删边变量，保留外部余度。"
+        }
+      ]
+    },
+    {
+      "id": "switch",
+      "relation": "component",
+      "statement": "[推过] 完全图上三角形符号积为常数 η 时，边号可写 ηε_iε_j。",
+      "scope": "先以 η 归一，再在一个顶点定号。与余因子图的指定割分开存。",
+      "locator": "Zaslavsky 第 3 页和 Signed Graphs and Geometry 定理 2.1。",
+      "sources": [
+        "paper:Zas-matrices",
+        "paper:Zas-sign",
+        "il:29dcf5"
+      ],
+      "targets": [
+        "M58"
+      ],
+      "steps": [
+        {
+          "from": "fact:X25-rectangle.sign",
+          "kind": "translate",
+          "move": "改用三角形乘积检查同一个点换号能否实现全部奇边。",
+          "guard": "仅在完全核心上使用。"
+        }
+      ]
+    },
+    {
+      "id": "class",
+      "relation": "local",
+      "statement": "[推过] n≥5 个有效点且至少一条奇权边，三色和缺值当且仅当奇边构成带符号完全核心，跨边全为 2，外部内部为 0。最少 2n−3 条边。",
+      "scope": "无占数限制，允许颜色缺席。缺值为核心偶时 2、核心奇时 η。",
+      "locator": "CUT.md 必要性、从五点回到任意规模及充分性。",
+      "sources": [
+        "il:29dcf5",
+        "tool:M58-cut",
+        "M58"
+      ],
+      "targets": [
+        "rev:M58cut"
+      ],
+      "steps": [
+        {
+          "from": "fact:M58-cut.local5",
+          "kind": "derive",
+          "move": "排除不连通情形，锚定一条奇边，将路径和任意两点补成五点。",
+          "guard": "匹配分量另查三个边权的子集和。"
+        },
+        {
+          "from": "fact:M58-cut.switch",
+          "kind": "derive",
+          "move": "把五点间共有的三角形符号延伸到整个核心。",
+          "guard": "两点核心单独定号。"
+        }
+      ]
+    },
+    {
+      "id": "price",
+      "relation": "local",
+      "statement": "[推过] 给核心左右合计模四和外部点加负号核心点的向量和模二，整类缺值探测只新增核心配对奇偶。",
+      "scope": "仅对不限制占数仍缺值的单表分类，同一核心改变符号时需给对应的向量和。",
+      "locator": "CUT.md 充分性和价格，test_every_switch。",
+      "sources": [
+        "il:f32c27",
+        "tool:M58-cut"
+      ],
+      "targets": [
+        "rev:M58cut",
+        "tool:M58-joint"
+      ],
+      "steps": [
+        {
+          "from": "fact:M58-cut.class",
+          "kind": "break",
+          "move": "把换号全部挤到一个二倍行列式项，余下完全图改用 Gram 公式。",
+          "guard": "只比较同一核心和已交付的边缘。"
+        }
+      ]
+    },
+    {
+      "id": "sparse",
+      "relation": "local",
+      "statement": "[数值] 两点核心在 91193 个五点组中命中 11563 组，5129 组超过单点合计，命中保证前二至少一处且仅一处两素。",
+      "scope": "2^24 起后 16 个偶数，核心为每组首两点。各核心大小分开统计。",
+      "locator": "probes.py、probes.json，CUT.md 最稀疏的形式。",
+      "sources": [
+        "il:c1ba3a",
+        "M58"
+      ],
+      "targets": [
+        "rev:M58cut"
+      ],
+      "steps": [
+        {
+          "from": "fact:M58-cut.price",
+          "kind": "test",
+          "move": "选最小核心，把奇偶判据改成二选一定位。",
+          "guard": "核对 X+Y≥2 的子样本。"
+        }
+      ]
+    }
+  ]
+}

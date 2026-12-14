@@ -1,0 +1,15 @@
+# [B] M58
+> M58 no-pair labelling on a five by four block => product spectrum in a list of 1429, excluding trace 10 with determinant 2 | was:65bc04 | why:simultaneous relabelling acts by conjugation | src:experiments/M58/spectrum.py | tool:M58-spectrum
+~ M58 spectrum 10 -1 2 @consistent positive vertex counts five rows = 64 tables, every physical lift has one PP opposite the exceptional edge | via:6d42fa | src:experiments/M58/fiber.json | tool:M58-spectrum
+~ M58 37713 consecutive blocks @beyond nonnegative edges = 154 by full spectrum, another 1376 by off-diagonal row walks of which 1317 admit zero-pair table lifts | src:experiments/M58/audit.json | tool:M58-spectrum
+> M58 cross determinant mod two between sites <=> unequal nonzero colours, PP deletes every incident edge | via:107591 | src:experiments/M58/CUT.md | tool:M58-cut
+> M58 missing mod four value on all three-colourings <=> signed complete core plus weight two from every outside site to every core site | if:at least five active sites and an odd weight | why:five-vertex exhaustion retaining global degrees, then extend from an odd edge | src:experiments/M58/weighted.py experiments/M58/CUT.md | tool:M58-cut
+> M58 one such scalar given core margins and switching sum <=> parity of PP on the core | why:Gram determinant and switching | src:experiments/M58/CUT.md | tool:M58-cut
+~ M58 fixed first two of five @91193 blocks = 11563 forced singles, 5129 beyond core margins | src:experiments/M58/probes.json | tool:M58-cut
+> M58 X=Y=4 and two fixed spanning tree sums both 2 mod four => exactly two PP, every scalar projection has a zero-pair mimic | if:seven sites with edges in joint.py | why:1225 words, no-pair support 15 of 16 | src:experiments/M58/joint.py | tool:M58-joint
+~ M58 fixed disjoint seven-site trial @16 evens = 31651 blocks 2802 eligible 195 hits 390 forced | src:experiments/M58/joint.json | tool:M58-joint
+> M58 tree cell 22 with X+4Y at its value for 44 => positive G mod 8 rule, exactly two mod 12 rule | if:minimum modulus among one linear aggregate at the original target | src:experiments/M58/joint.json | tool:M58-joint
++9 M58 remove margin observations and keep a missing joint residue with zero-pair mimics of every scalar projection | need:two fixed edge sets, all three-colour words, compare PP parity as well | src:experiments/M58/RESULTS.md | tool:M58-joint
++8 M58 translate the same two trees along one N | need:keep two residues through summation and bound their joint support from below | src:experiments/M58/RESULTS.md | tool:M58-joint
+~ M58 nine blocks times sixteen equal-frequency switches = 30 PP-free only, 78 mixed, 27 PP forced, 9 no physical lift | via:a9d3c9 | src:experiments/M58/fiber.json | tool:M58-spectrum
+> M58 no zero-pair lift <=> det(I+M) mod seven in 0 3 5 | if:only the sixteen outgoing switches on the M56 orbit | why:ten spectra and direct table lifts, all smaller scalar moduli fail on linear combinations | via:a9d3c9 | src:experiments/M58/fiber.py | tool:M58-spectrum

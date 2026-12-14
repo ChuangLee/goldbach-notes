@@ -62,3 +62,6 @@
 {"id":"X24-orient","verdict":"combo","from":"X16 + LMMP-MaxSAT + OAI-Jac","does":"方向付费的两种最小化，放开素数前缀后逐个子进展计算自由平移下界。","src":"x/rev/gen/X24/orient.py"}
 {"id":"X25-odd","verdict":"combo","from":"X22 reciprocal recovery and X25 determinants","does":"相同余因子合并，重放三角形倍数、环长奇偶和同色分解，并生成固定奇数倍的模平方条件。","src":"x/rev/gen/X25/odd.py"}
 {"id":"X25-cut","verdict":"combo","from":"X25 cofactor sign threshold, weighted cuts, finite exchangeability","does":"给出有序反射、删除项、无向指定割、至多十二点的最大割和均衡抽样的局部边际。","src":"x/rev/gen/X25/cut.py"}
+{"id":"M58-spectrum","verdict":"combo","from":"M56 tables, quiver cycles and integer fibres","does":"四表连乘取特征多项式。以五行分割建无配对谱库，用真实四态列的转移矩阵反推位置。","src":"experiments/M58/spectrum.py"}
+{"id":"M58-cut","verdict":"combo","from":"M58 off-diagonal walk, binary determinants, signed complete graph","does":"保留全图加权度，在五点上逐层穷举模四禁值图样，恢复带符号核心与权二跨边。","src":"experiments/M58/weighted.py"}
+{"id":"M58-joint","verdict":"combo","from":"M58 scalar classification and multivariate Potts support","does":"先按抽象词选择不共边双树，再算联合格、逐投影反例和最小边缘模数，留出偶数扫描。","src":"experiments/M58/joint.py"}

@@ -1,0 +1,231 @@
+{
+  "id": "M58-joint",
+  "date": "2026-12-14",
+  "question": "每个线性投影都能找到无配对填法时，能否利用两棵树的联合余数迫使恰好两对？",
+  "targets": [
+    "M58",
+    "il:f5293f",
+    "il:9e1bf5",
+    "rev:M58joint",
+    "tool:M58-joint"
+  ],
+  "aliases": [
+    "双树",
+    "联合缺格",
+    "联合余数",
+    "逐投影伪装",
+    "边缘压缩",
+    "Potts",
+    "joint support",
+    "multivariate Tutte polynomial",
+    "two spanning trees",
+    "blocking set",
+    "X+4Y",
+    "mod 12"
+  ],
+  "queries": [
+    "graph weighted Potts multivariate Tutte polynomial edge weights 3 state spin configurations Sokal multivariate Tutte FK representation",
+    "projective line blocking sets affine plane ring Z4 intersects every line Z4 blocking sets Hjelmslev finite ring missing point projections",
+    "graph possible cut sizes modulo 4 all residues number multicut edges three coloring cut spectrum parity cuts modulo 4 complete graphs Ising polynomial",
+    "\"cut sizes\" modulo four graph q-cuts sizes distribution Potts polynomial support interlace binary graph even mod 4 cut spectrum complete graph",
+    "graph 3-cut spectrum modulo 4 number bichromatic edges coloring chromatic Tutte polynomial distribution of number monochromatic edges"
+  ],
+  "scope": "已有的多变量生成函数可编码联合分布。这里另限合数总量，比较模四联合格及其全部线性投影。新构造与算术出现次数分列。",
+  "next": "先试完全撤销 X,Y，再固定一对树按同一 N 平移。检索时连同负例、可用单表类和占数一起返回。",
+  "reading_log": {
+    "read": [
+      "paper:Sokal-Potts",
+      "paper:Dell-cut"
+    ],
+    "reused": [],
+    "pending": [
+      "paper:Hjelmslev-block"
+    ]
+  },
+  "facts": [
+    {
+      "id": "potts",
+      "relation": "component",
+      "statement": "[推过] 无配对的三色词给两棵树分别标上异色边变量，系数可由多变量 Potts 自旋和记录。",
+      "scope": "每棵树有六条边，等色计数取补，点变量另行标记 X,Y。有零字母时先删相邻边。",
+      "locator": "Sokal (2.7)、(2.10)，Dell 第 13–14 和 37–38 页。",
+      "sources": [
+        "paper:Sokal-Potts",
+        "paper:Dell-cut",
+        "il:f32c27"
+      ],
+      "targets": [
+        "tool:M58-joint"
+      ],
+      "steps": [
+        {
+          "from": "fact:M58-cut.price",
+          "kind": "repair",
+          "move": "不再把两组边先加到同一个数中，保留两个次数并对占数切片。",
+          "guard": "固定占数后，单表无约束分类不能直接套用。"
+        }
+      ]
+    },
+    {
+      "id": "cell",
+      "relation": "local",
+      "statement": "[推过] 两棵预选不共边树在 X=Y=4 下，零配对 140 个词覆盖 15 格，唯一遗漏 (2,2)。到该格的全部 78 个词都恰有两对。",
+      "scope": "七点，两个六边和模四。1225 个相容词，抽样种子 7 的第 47 号，从 0 计。",
+      "locator": "joint.py select 和 enumerate_words，joint.json by_pairs，test_two_trees。",
+      "sources": [
+        "il:f5293f",
+        "M58",
+        "tool:M58-joint"
+      ],
+      "targets": [
+        "rev:M58joint"
+      ],
+      "steps": [
+        {
+          "from": "fact:M58-joint.potts",
+          "kind": "test",
+          "move": "先在抽象词上搜索唯一缺格，再按配对数枚举该格的真实原像。",
+          "guard": "边集冻结后才读偶数。"
+        }
+      ]
+    },
+    {
+      "id": "project",
+      "relation": "local",
+      "statement": "[推过] 每个模四线性组合都能各自模仿目标值。任一线性映射的核至少有四个元素，去掉一个点不改像。",
+      "scope": "相同的 X=Y=4。逐组合的填法允许不同，非线性检测可直接输出一位。",
+      "locator": "joint.json scalar_imitation，16 种系数。",
+      "sources": [
+        "il:f5293f",
+        "M58"
+      ],
+      "targets": [
+        "rev:M58joint"
+      ],
+      "steps": [
+        {
+          "from": "fact:M58-joint.cell",
+          "kind": "derive",
+          "move": "逐条输出一个三色词作为模仿证据。",
+          "guard": "不许混用不同模数或不同观测算子。"
+        }
+      ]
+    },
+    {
+      "id": "geometry",
+      "relation": "lead",
+      "statement": "[灵感] 可按遗漏点集是否包含一整条线性映射的纤维来筛选下一个图对。",
+      "scope": "射影环平面线索，当前在仿射 (Z/4)² 内直接查核。",
+      "locator": "Hjelmslev-block 题名，joint.py witnesses。",
+      "sources": [
+        "paper:Hjelmslev-block",
+        "il:06f1e7"
+      ],
+      "targets": [
+        "M58"
+      ],
+      "steps": [
+        {
+          "from": "fact:M58-joint.project",
+          "kind": "branch",
+          "move": "允许多格同时缺失，检查每个目标的所有投影。",
+          "guard": "核大小随系数变化。"
+        }
+      ]
+    },
+    {
+      "id": "holdout",
+      "relation": "local",
+      "statement": "[数值] 31651 个不交七点组中 2802 个过合计，195 个命中，共 390 对。16 个偶数逐个都命中，最少 4 组。",
+      "scope": "2^23+2 至 2^23+32。组只在同一个偶数内不交，不能跨偶数并下界。",
+      "locator": "joint.py trial，joint.json trials。",
+      "sources": [
+        "il:7caec4",
+        "tool:M58-joint"
+      ],
+      "targets": [
+        "rev:M58joint"
+      ],
+      "steps": [
+        {
+          "from": "fact:M58-joint.cell",
+          "kind": "test",
+          "move": "冻结树和顺序，用未用于选树的连续偶数核对。",
+          "guard": "每个 N 独立分组，尾部舍去。"
+        }
+      ]
+    },
+    {
+      "id": "remove",
+      "relation": "local",
+      "statement": "[推过] 取消 X=Y=4 后有 60 个零配对词命中 (2,2)。只保留和为 8、两个偶性、左边为 4 时分别有 12、6、6 个。",
+      "scope": "全部 4^7 个词，目标格固定。",
+      "locator": "joint.json margins 及 free_no_pair_at_22。",
+      "sources": [
+        "il:9e1bf5",
+        "il:06f1e7"
+      ],
+      "targets": [
+        "rev:M58joint"
+      ],
+      "steps": [
+        {
+          "from": "fact:M58-joint.cell",
+          "kind": "break",
+          "move": "逐次撤掉边缘条件，回填到同一个目标格。",
+          "guard": "不许只在 1225 词里删标签。"
+        }
+      ]
+    },
+    {
+      "id": "compress",
+      "relation": "local",
+      "statement": "[推过] 目标格不变时，X+4Y≡4 mod 8 保证至少一对，X+4Y≡8 mod 12 保证恰好两对，分别达到最小模数。",
+      "scope": "只比较一个模 m 的线性边缘合计，目标值取 4a+4b。遍历全部系数，保留原 78 词。",
+      "locator": "joint.py price，test_m58.py test_compressed_margins。",
+      "sources": [
+        "il:9e1bf5",
+        "tool:M58-joint"
+      ],
+      "targets": [
+        "rev:M58joint"
+      ],
+      "steps": [
+        {
+          "from": "fact:M58-joint.remove",
+          "kind": "repair",
+          "move": "对每个坏词求边缘差，逐模数寻找同时不湮灭这些差的一个线性函数。",
+          "guard": "只限制固定目标格和原合计的像。"
+        }
+      ]
+    },
+    {
+      "id": "extra",
+      "relation": "local",
+      "statement": "[数值] 模八扩展在同一批偶数再检出 164 组，80 组超出单点合计，另 84 组由 X+Y<7 已知。",
+      "scope": "双树扫描后追加，原始列和扩展列不交，额外组只保证至少一对。",
+      "locator": "joint.json mod8_extra 和 mod8_extra_above_single。",
+      "sources": [
+        "il:9e1bf5",
+        "il:7caec4"
+      ],
+      "targets": [
+        "M58"
+      ],
+      "steps": [
+        {
+          "from": "fact:M58-joint.compress",
+          "kind": "test",
+          "move": "回到原样本单列追加检出。",
+          "guard": "不作为独立新样本。"
+        },
+        {
+          "from": "fact:M58-joint.holdout",
+          "kind": "branch",
+          "move": "保留原始命中索引，排除重复计数。",
+          "guard": "合计基线单列。"
+        }
+      ]
+    }
+  ]
+}
