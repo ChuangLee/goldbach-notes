@@ -1,6 +1,6 @@
 """il v3: 直觉行语言的工具。规格 x/il/spec.json。
   python3 x/il/il.py check [files]   |  ids <file>  |  open [-k n]  |  score  |  clash  |  graph  |  boot [-k n]
-  due [-k n] 该结算的下注  |  replay [files] 重放 expect 裁决  |  focus <任务名或关键词...> [-k n] 交接  |  score --explicit 只计明确裁决  |  add <file.il> '<line>' 先验后写，打印行 id
+  judge <轮次> 复算预判并比对已登记裁决  |  due [-k n] 该结算的下注  |  replay [files] 重放 expect 裁决  |  focus <任务名或关键词...> [-k n] 交接  |  score --explicit 只计明确裁决  |  add <file.il> '<line>' 先验后写，打印行 id
   grow ring K [--floor T] [--lift] [--detail] 构造双侧见证  |  fork <id> 追踪去向  |  deps  |  holes  |  far  |  tools
   talk [id] 跨文件的对谈，回复本身不改变裁决。不给文件时取 x/il/*.il 全部。"""
 import re, sys, json, hashlib, pathlib
@@ -174,6 +174,12 @@ def main(a):
         return
     cmd = a[0] if a else "help"; k = int(a[a.index("-k") + 1]) if "-k" in a else 12
     fs = files([x for x in a[1:] if x.endswith(".il")]); rows = list(lines(sorted(D.glob("*.il")))); by, done = settle(rows)
+    if cmd == "judge":
+        import judge
+        if len(a)!=2: sys.exit("il.py judge <round>")
+        try: print(json.dumps(judge.audit(ROOT,a[1],rows),ensure_ascii=False))
+        except (ValueError,KeyError,TypeError,OSError) as exc: sys.exit(str(exc))
+        return
     if cmd == "add":
         f = pathlib.Path(a[1]); line = a[2].strip()
         n, e = check(f, known(), by, candidate=line)

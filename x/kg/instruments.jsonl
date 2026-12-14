@@ -132,3 +132,7 @@
 {"id":"M67-syndrome","verdict":"combo","from":"三列基、模二张量、最小重量与分片列举","does":"按四片共享的校验值列出所有低重量遗漏，按目标奇偶性逐个验证价格覆盖。","src":"experiments/M67/syndrome.cpp"}
 {"id":"M67-controls","verdict":"combo","from":"X29 帧预算与整组证据","does":"将对照组按全有或全无投放，各项保留版本与复现选择子，提取公共适用条件。","src":"x/kg/memory.py"}
 {"id":"M67-transfer","verdict":"combo","from":"固定投影价格、三元反演、分层置换","does":"依次在三批新偶数上复查固定四阶下界、最大负格和同余类内的无不动点重排。","src":"experiments/M67/transfer.py"}
+{"id":"X30-levels","verdict":"combo","from":"有容量最小费用流和整数势的分层","does":"由边际生成整数解和严格嵌套的切分证书，独立验算并给出能动格及维数。","src":"x/kg/ladder.py"}
+{"id":"X30-address","verdict":"combo","from":"相邻分组、顺序编号与已知合数","does":"先固定地址、标记与可动容量，交给求解器的报告中删掉配对位与逐格缺口。","src":"x/kg/adjacent.py"}
+{"id":"X30-reflect","verdict":"combo","from":"同一向量的反射与两行运输表","does":"固定小端与共同粗核外的位，单周期或同时两周期约束上端，在原整数上构造达到下界的赋值。","src":"x/kg/reflection.py"}
+{"id":"X30-judge","verdict":"combo","from":"预登记和可执行的整数判据","does":"核对 IL 问句、计划摘要、判定域和原始观测。未满足前提跳过，手工裁决冲突则报错。","src":"x/il/judge.py"}

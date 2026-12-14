@@ -1,5 +1,5 @@
 {
-"round": 35,
+"round": 36,
 "proposed": [
 {
 "id": "M58loop",
@@ -244,6 +244,48 @@
 {
 "id": "XCchain",
 "round": "X28",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "XNprice",
+"round": "X30",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "XNchord",
+"round": "X30",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "XNloss",
+"round": "X30",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "XNorbit",
+"round": "X30",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "XNap",
+"round": "X30",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "XNjoin",
+"round": "X30",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "XNwide",
+"round": "X30",
 "adv": "blind",
 "dropped_parents": []
 }

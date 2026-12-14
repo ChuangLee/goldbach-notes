@@ -1,0 +1,378 @@
+{
+  "id": "X30-chain",
+  "date": "2026-12-14",
+  "question": "有已知合数位时，如何算两份边际的精确下界并辨认哪些格仍能动？",
+  "targets": [
+    "X30",
+    "X29",
+    "X28",
+    "rev:XNprice",
+    "rev:XNloss",
+    "tool:X30-judge"
+  ],
+  "aliases": [
+    "残量回路",
+    "嵌套切分",
+    "两份边际",
+    "signed margins",
+    "suppressed cells",
+    "wheel sieve",
+    "preregistration"
+  ],
+  "queries": [
+    "bounded transportation polytope suppressed cells invariant edge simple cycles",
+    "nested cuts negative mass transportation min-cost flow potential",
+    "Pritchard wheel prime sieving coprime order",
+    "Nosek preregistration executable data checks Deequ"
+  ],
+  "scope": "区分下界数值、判正和标签重排。实验覆盖有限地址与独立复测。",
+  "next": "试找超过合并双开放缺口且在保留标记重排中衰减的读数。",
+  "reading_log": {
+    "read": [
+      "paper:X30-Kao",
+      "paper:X30-Forest",
+      "paper:X30-Wheel",
+      "paper:X30-SieveReview",
+      "paper:X30-Register",
+      "paper:X30-Deequ"
+    ],
+    "reused": [
+      "paper:MIT-flow-residual",
+      "paper:MIT-cost-paths",
+      "paper:Bertsekas-network",
+      "paper:X29-Local"
+    ],
+    "pending": [
+      "paper:X30-Pack",
+      "paper:X30-Decomp",
+      "paper:X30-Disclosure",
+      "paper:X30-Tables",
+      "paper:X30-Dependence"
+    ]
+  },
+  "facts": [
+    {
+      "id": "levels",
+      "relation": "local",
+      "statement": "去掉强制项后，最少配对等于严格嵌套切分缺口之和减去跨层反向容量。",
+      "scope": "边际共同可行，单层足以判正。",
+      "locator": "X30 一",
+      "sources": [
+        "kg:research-X30",
+        "il:e73bce",
+        "tool:X30-levels",
+        "proc:X30-profile",
+        "paper:MIT-flow-residual",
+        "paper:MIT-cost-paths",
+        "paper:Bertsekas-network"
+      ],
+      "targets": [
+        "rev:XNprice"
+      ],
+      "steps": [
+        {
+          "from": "fact:X28-flow.flow",
+          "kind": "derive",
+          "move": "把整数势按高度拆开。",
+          "guard": "正反容量可不同。"
+        },
+        {
+          "from": "fact:X28-flow.sharp",
+          "kind": "translate",
+          "move": "从单个势的证书转成全层求值。",
+          "guard": "须有同价可行表。"
+        }
+      ]
+    },
+    {
+      "id": "moves",
+      "relation": "component",
+      "statement": "某格可改变恰当且仅当可沿使用不同格的残量回路调整。自由度由可动格图的圈秩给出。",
+      "scope": "排除原格反向弧。顶点无圈不足以推出整张表唯一。",
+      "locator": "X30 一",
+      "sources": [
+        "kg:research-X30",
+        "paper:X30-Kao",
+        "paper:X30-Forest",
+        "tool:X30-levels"
+      ],
+      "targets": [
+        "rev:XNchord"
+      ],
+      "steps": [
+        {
+          "from": "fact:X30-chain.levels",
+          "kind": "branch",
+          "move": "从最优表寻找任意可行调整。",
+          "guard": "可行回路无需保持最优。"
+        }
+      ]
+    },
+    {
+      "id": "loss",
+      "relation": "local",
+      "statement": "相邻分组加一条回边只剩一个整数参数。前缀差均不超过左端点且真实链接非正时损失为 (d-2)(t-L)。",
+      "scope": "所有对角均非负。32 个五组主例合计损失 12093。",
+      "locator": "X30 二",
+      "sources": [
+        "kg:research-X30",
+        "il:030d4b",
+        "il:bbc658",
+        "il:de4e55",
+        "proc:X30-primary",
+        "proc:X30-path"
+      ],
+      "targets": [
+        "rev:XNloss"
+      ],
+      "steps": [
+        {
+          "from": "fact:X28-flow.chain",
+          "kind": "derive",
+          "move": "用实际小因子标记制造相邻表。",
+          "guard": "扣除双标记位置。"
+        },
+        {
+          "from": "fact:X30-chain.moves",
+          "kind": "translate",
+          "move": "只留一个方向可动。",
+          "guard": "支持必须为相邻表加一回边。"
+        }
+      ],
+      "measure": {
+        "metric": "全表负部减报告价格",
+        "target": {
+          "sample": "2^25+450..512/2",
+          "world": "real"
+        },
+        "domain": {
+          "width": 5,
+          "period": 128
+        },
+        "file": "experiments/X30/stats.json",
+        "sha256": "c272c505a50ddf79b1fd9fdc4a5cb4dbe1ec024c83709e98dd9e43f1f2a95653",
+        "at": [
+          "5/128",
+          "real",
+          "loss"
+        ],
+        "value": 12093
+      }
+    },
+    {
+      "id": "control",
+      "relation": "boundary",
+      "statement": "五组多层在真实与保留标记错位各 32 例均超过单层，均未超过合并读数。",
+      "scope": "控制右位重排只保持其列号与标记。仍允许真实行报告改变。",
+      "locator": "X30 三",
+      "sources": [
+        "kg:research-X30",
+        "il:43a4fb",
+        "paper:X29-Local",
+        "proc:X30-avoid",
+        "proc:X30-shed"
+      ],
+      "targets": [
+        "rev:XNprice"
+      ],
+      "steps": [
+        {
+          "from": "fact:X29-screen.opposite",
+          "kind": "test",
+          "move": "改比单层与多层。",
+          "guard": "不能把多层数值增长视为素数相关性。"
+        },
+        {
+          "from": "fact:X30-chain.loss",
+          "kind": "test",
+          "move": "同一批地址撤去标记再计价。",
+          "guard": "强制项随信息一起撤销。"
+        }
+      ]
+    },
+    {
+      "id": "pin",
+      "relation": "boundary",
+      "statement": "七组的原地址与预筛共用因子三，空边把回路钉住。",
+      "scope": "独立复测原编号 0/16，原始容量下限仍为八。",
+      "locator": "X30 三",
+      "sources": [
+        "kg:research-X30",
+        "il:8d928e",
+        "tool:X30-address",
+        "paper:X30-Wheel",
+        "paper:X30-SieveReview"
+      ],
+      "targets": [
+        "rev:XNchord"
+      ],
+      "steps": [
+        {
+          "from": "fact:X30-chain.moves",
+          "kind": "break",
+          "move": "核查预筛后实际能改变的格。",
+          "guard": "原始容量不保证双开放容量。"
+        }
+      ],
+      "measure": {
+        "metric": "有回路的偶数数",
+        "target": {
+          "sample": "2^25+546..576/2",
+          "period": 128,
+          "width": 7,
+          "world": "real"
+        },
+        "domain": {
+          "address": "ladder"
+        },
+        "file": "experiments/X30/repair.json",
+        "sha256": "bcdc04de8de1cdf8fdb5e764287783a0a745ed978c7d05f32650b2846b3f1a26",
+        "at": [
+          "ladder",
+          "stats",
+          "real",
+          "movable"
+        ],
+        "value": 0
+      }
+    },
+    {
+      "id": "rank",
+      "relation": "local",
+      "statement": "相同新样本按预筛顺序编号，恢复真实和右端轮换各 16 个回路。",
+      "scope": "比较时地址规则改变，标记未变。",
+      "locator": "X30 三",
+      "sources": [
+        "kg:research-X30",
+        "il:6a2641",
+        "proc:X30-rank"
+      ],
+      "targets": [
+        "rev:XNchord"
+      ],
+      "steps": [
+        {
+          "from": "fact:X30-chain.pin",
+          "kind": "repair",
+          "move": "在存活位置上重新编号。",
+          "guard": "预先固定新段和序号。"
+        }
+      ],
+      "measure": {
+        "metric": "有回路的偶数数",
+        "target": {
+          "sample": "2^25+546..576/2",
+          "period": 128,
+          "width": 7,
+          "world": "real"
+        },
+        "domain": {
+          "address": "rankladder"
+        },
+        "file": "experiments/X30/repair.json",
+        "sha256": "bcdc04de8de1cdf8fdb5e764287783a0a745ed978c7d05f32650b2846b3f1a26",
+        "at": [
+          "rankladder",
+          "stats",
+          "real",
+          "movable"
+        ],
+        "value": 16
+      }
+    },
+    {
+      "id": "open",
+      "relation": "local",
+      "statement": "每格强制八个双开放位时，七组自由度 36，真实 9/16 超过单层与最强矩形，轮换 8/16。",
+      "scope": "原相邻形状不再成立，使用一般网络。",
+      "locator": "X30 三",
+      "sources": [
+        "kg:research-X30",
+        "il:6cb611",
+        "proc:X30-open"
+      ],
+      "targets": [
+        "rev:XNprice"
+      ],
+      "steps": [
+        {
+          "from": "fact:X30-chain.rank",
+          "kind": "branch",
+          "move": "改变填充位置的标记。",
+          "guard": "须拒绝相邻解码器。"
+        },
+        {
+          "from": "fact:X29-screen.flip",
+          "kind": "test",
+          "move": "用可动位替换纯填充。",
+          "guard": "保持原始合数排除。"
+        }
+      ],
+      "measure": {
+        "metric": "同时胜过单层和矩形的偶数数",
+        "target": {
+          "sample": "2^25+546..576/2",
+          "period": 128,
+          "width": 7,
+          "world": "real"
+        },
+        "domain": {
+          "address": "opengrid"
+        },
+        "file": "experiments/X30/repair.json",
+        "sha256": "bcdc04de8de1cdf8fdb5e764287783a0a745ed978c7d05f32650b2846b3f1a26",
+        "at": [
+          "opengrid",
+          "stats",
+          "real",
+          "wins"
+        ],
+        "value": 9
+      }
+    },
+    {
+      "id": "judge",
+      "relation": "analogy",
+      "statement": "冻结计划后为 IL 预测绑定整数条件，复算并比对手工记录。",
+      "scope": "前五条判据事后编码，最后两条判据随测试计划冻结。问句分数仍是主观判断。",
+      "locator": "X30 八",
+      "sources": [
+        "kg:research-X30",
+        "paper:X30-Register",
+        "paper:X30-Deequ",
+        "tool:X30-judge",
+        "il:df6245"
+      ],
+      "targets": [
+        "X30"
+      ],
+      "steps": [
+        {
+          "from": "fact:X29-memory.transfer",
+          "kind": "branch",
+          "move": "把可重放程序延伸到预判裁决。",
+          "guard": "输入缺失报错，前提不成立跳过。"
+        }
+      ]
+    },
+    {
+      "id": "pending",
+      "relation": "lead",
+      "statement": "后续查嵌套割与有界运输表的精确先例。",
+      "scope": "未核读条目不作论据。",
+      "locator": "X30 一",
+      "sources": [
+        "kg:research-X30",
+        "paper:X30-Pack",
+        "paper:X30-Decomp",
+        "paper:X30-Disclosure",
+        "paper:X30-Tables",
+        "paper:X30-Dependence"
+      ],
+      "targets": [
+        "rev:XNprice"
+      ],
+      "steps": []
+    }
+  ]
+}

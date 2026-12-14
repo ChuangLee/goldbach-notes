@@ -6,6 +6,8 @@ import json
 from pathlib import Path
 import sys
 
+import adjacent
+import reflection
 import price
 import weigh
 import moments
@@ -25,6 +27,8 @@ OPS = {
     'sectors': ('rows','sector_reports',('thresholds','preserve')),
     'binary': ('sector_reports','reading',('mask',)),
     'layers': ('eligible','reading',()),
+    **adjacent.OPS,
+    **reflection.OPS,
     'panel': ('start','rows',('even',)),
     'key': ('rows','groups',('count',)),
     'split': ('groups','marked',('bound','bound')),
@@ -67,6 +71,18 @@ def accepts(kind,x):
     if kind in ('sides','reserve','lag'):
         lo,hi = {'sides':(2,16),'reserve':(1,2**20),'lag':(0,2048)}[kind]
         return type(x)==int and lo<=x<=hi
+    if kind=='reflectionN':
+        return type(x)==int and 4096<=x<=2**25 and x%2==0
+    if kind=='roughness':
+        return type(x)==int and x in (6,8)
+    if kind=='crossbase':
+        return type(x)==int and 1<=x<=32768
+    if kind=='modulus':
+        return type(x)==int and 1<=x<=2**18
+    if kind=='width':
+        return type(x)==int and 3<=x<=12
+    if kind=='period':
+        return type(x)==int and 0<=x<=65536
     if kind=='columns':
         return (isinstance(x,list) and all(isinstance(k,str) and k for k in x)
                 and len(set(x))==len(x))
@@ -224,8 +240,14 @@ def execute(program,lib=None,panels=None,trace=True,specialize=True):
     # No step name or payload is interpreted as Python or as an arbitrary path.
     records = []
     screened = False
+    data = None
     for op,*args in code:
-        if op=='panel':
+        if op in reflection.OPS:
+            data = reflection.step(op,args,data,receipt)
+        elif op in adjacent.OPS:
+            data = adjacent.step(op,args,data,receipt,digest,trace)
+            screened = False
+        elif op=='panel':
             if panels is None:
                 import panels as module
                 panels = module.Source(args[0])

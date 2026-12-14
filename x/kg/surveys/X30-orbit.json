@@ -1,0 +1,495 @@
+{
+  "id": "X30-orbit",
+  "date": "2026-12-14",
+  "question": "固定完整小端时，两份各自允许零的上端余类报告能否合起来强迫配对？",
+  "targets": [
+    "X30",
+    "X28",
+    "rev:XNorbit",
+    "rev:XNap",
+    "rev:XNjoin",
+    "rev:XNwide"
+  ],
+  "aliases": [
+    "反射标签",
+    "两周期",
+    "同时可行",
+    "rough numbers",
+    "residue classes",
+    "transportation",
+    "Gale",
+    "fundamental lemma",
+    "product coupling",
+    "fixed sum"
+  ],
+  "queries": [
+    "Goldbach restricted sums arithmetic progressions local obstruction exceptional set",
+    "rough numbers primes products Bombieri Vinogradov divisor weights uniform endpoints",
+    "prescribed row column sums upper bounds Gale feasible demands",
+    "fundamental lemma sieve dimension two rough residue classes Ford",
+    "matrix rounding product of margins Hoffman Bacharach"
+  ],
+  "scope": "固定偶数和同一批地址。将有限标签可行性同渐近分布猜测分开。",
+  "next": "审核固定 k 的局部乘积与余量。找只能由两份报告合读检出的短切分。",
+  "reading_log": {
+    "read": [
+      "paper:X30-Margins",
+      "paper:X30-Maynard",
+      "paper:X30-BVnotes",
+      "paper:X30-Tao",
+      "paper:X30-Restricted",
+      "paper:X30-Exception",
+      "paper:X30-Quadratic",
+      "paper:X30-Gale",
+      "paper:X30-Bacharach",
+      "paper:X30-Ford"
+    ],
+    "reused": [
+      "paper:Kedlaya-AP",
+      "paper:KT-BV",
+      "paper:BV-products",
+      "paper:MS-switch",
+      "paper:Fan-rough",
+      "paper:Ford-parity",
+      "paper:Ford-Maynard",
+      "paper:Fulkerson-feasible"
+    ],
+    "pending": [
+      "paper:X30-APlead"
+    ]
+  },
+  "facts": [
+    {
+      "id": "lock",
+      "relation": "local",
+      "statement": "整条下半区固定时，各格先放小端标签为零的位置可达最小重叠，反序可达最大。",
+      "scope": "同一个向量，粗核外不动。合成赋值不能当作素数。",
+      "locator": "X30 四",
+      "sources": [
+        "kg:research-X30",
+        "paper:X30-Margins",
+        "il:55e7fb",
+        "proc:X30-orbits",
+        "fiber:X30-orbits"
+      ],
+      "targets": [
+        "rev:XNorbit"
+      ],
+      "steps": [
+        {
+          "from": "fact:X29-screen.avoid",
+          "kind": "repair",
+          "move": "固定完整小端，再按余类和区间避开。",
+          "guard": "只能改变粗核内的上端。"
+        },
+        {
+          "from": "fact:X28-cover.empty",
+          "kind": "branch",
+          "move": "在原整数位置重做标签对手。",
+          "guard": "小数端与中点另计。"
+        }
+      ],
+      "measure": {
+        "metric": "无序截断配对数",
+        "target": {
+          "N": 1048578,
+          "k": 6,
+          "q": 210
+        },
+        "domain": {
+          "world": "avoid"
+        },
+        "file": "experiments/X30/orbits.json",
+        "sha256": "45a9ffe2e6c9f0add23ec3505eef05ced1167089c08aedfeb1157769efc79055",
+        "at": [
+          "rows",
+          0,
+          "worlds",
+          "avoid",
+          "pairs"
+        ],
+        "value": 0
+      }
+    },
+    {
+      "id": "real",
+      "relation": "local",
+      "statement": "固定 N=1048578，三段、模 210、k=6，同资料可取零或 24007，实际 8412。",
+      "scope": "记录真实向量读数。",
+      "locator": "X30 四",
+      "sources": [
+        "kg:research-X30",
+        "proc:X30-collision",
+        "il:55e7fb"
+      ],
+      "targets": [
+        "rev:XNorbit"
+      ],
+      "steps": [
+        {
+          "from": "fact:X30-orbit.lock",
+          "kind": "test",
+          "move": "逐个检查高位直方图并计目标。",
+          "guard": "同一截断。"
+        }
+      ],
+      "measure": {
+        "metric": "无序截断配对数",
+        "target": {
+          "N": 1048578,
+          "k": 6,
+          "q": 210
+        },
+        "domain": {
+          "world": "real"
+        },
+        "file": "experiments/X30/orbits.json",
+        "sha256": "45a9ffe2e6c9f0add23ec3505eef05ced1167089c08aedfeb1157769efc79055",
+        "at": [
+          "rows",
+          0,
+          "worlds",
+          "real",
+          "pairs"
+        ],
+        "value": 8412
+      }
+    },
+    {
+      "id": "miss",
+      "relation": "boundary",
+      "statement": "八个新偶数模 2310 有两例强迫正数，预测至少三例落空。模 210 与 30030 各为零例、八例。",
+      "scope": "只验证嵌套细分。",
+      "locator": "X30 四",
+      "sources": [
+        "kg:research-X30",
+        "il:df6245",
+        "proc:X30-refine",
+        "tool:X30-judge"
+      ],
+      "targets": [
+        "rev:XNorbit"
+      ],
+      "steps": [
+        {
+          "from": "fact:X30-orbit.real",
+          "kind": "test",
+          "move": "另冻结八个更大偶数。",
+          "guard": "预测分母为八。"
+        }
+      ],
+      "measure": {
+        "metric": "强迫正数的偶数数",
+        "target": {
+          "sample": "2^21+2..16/2",
+          "k": 6
+        },
+        "domain": {
+          "q": 2310
+        },
+        "file": "experiments/X30/challenge-results.json",
+        "sha256": "41bbb408957c35cf82231fa1641e7c4db096eb0219889ed6ba1436b8d4c03f6a",
+        "at": [
+          "forced",
+          "2310"
+        ],
+        "value": 2
+      }
+    },
+    {
+      "id": "error",
+      "relation": "component",
+      "statement": "对 qd 合成模的最大误差带除数权求和，柯西与平凡上界吸收固定对数。",
+      "scope": "仍须核源端点、互素修正和二进区间例外。",
+      "locator": "X30 五",
+      "sources": [
+        "kg:research-X30",
+        "paper:X30-Maynard",
+        "paper:X30-BVnotes",
+        "paper:Kedlaya-AP",
+        "paper:KT-BV",
+        "paper:BV-products"
+      ],
+      "targets": [
+        "rev:XNap"
+      ],
+      "steps": [
+        {
+          "from": "fact:X22-mirror.prod",
+          "kind": "translate",
+          "move": "多加一个事先指定的余类。",
+          "guard": "筛模与余类模互素。"
+        }
+      ]
+    },
+    {
+      "id": "barrier",
+      "relation": "lead",
+      "statement": "待核的单周期障碍。余量等于右粗合数对左粗筛之数减左素数对右粗筛之数。k=6,8 的下界系数可能严格正。",
+      "scope": "每次一个周期。任意固定幂对数以内，或剔除例外后的幂区间。不是联合结论。",
+      "locator": "X30 五",
+      "sources": [
+        "kg:research-X30",
+        "paper:MS-switch",
+        "paper:Fan-rough",
+        "il:8e69f8"
+      ],
+      "targets": [
+        "rev:XNap"
+      ],
+      "steps": [
+        {
+          "from": "fact:X28-cover.screen",
+          "kind": "derive",
+          "move": "把两条单端筛界移入每一允许剩余类。",
+          "guard": "源端点与 BV 误差尚待核。"
+        },
+        {
+          "from": "fact:X30-orbit.error",
+          "kind": "derive",
+          "move": "按原模数分出例外集。",
+          "guard": "对每个固定偶数分别估计。"
+        },
+        {
+          "from": "fact:X30-orbit.lock",
+          "kind": "translate",
+          "move": "把正余量转成零解。",
+          "guard": "保留全部下半位。"
+        }
+      ]
+    },
+    {
+      "id": "scope",
+      "relation": "boundary",
+      "statement": "奇偶模型、限制表示和关于偶数的例外集不能直接给同一向量的多周期避开。",
+      "scope": "仅对照检索到的量词，预印本未独立审查。",
+      "locator": "X30 五",
+      "sources": [
+        "kg:research-X30",
+        "paper:X30-Tao",
+        "paper:X30-Restricted",
+        "paper:X30-Exception",
+        "paper:Ford-parity",
+        "paper:Ford-Maynard"
+      ],
+      "targets": [
+        "rev:XNap"
+      ],
+      "steps": [
+        {
+          "from": "fact:X28-cover.parity",
+          "kind": "test",
+          "move": "对照保留的观测。",
+          "guard": "只排除直接代入。"
+        }
+      ]
+    },
+    {
+      "id": "other",
+      "relation": "rejected",
+      "statement": "素数自变量的不可约二次多项式工作不能直接作为固定和所需输入。",
+      "scope": "检索误中。",
+      "locator": "X30 五",
+      "sources": [
+        "kg:research-X30",
+        "paper:X30-Quadratic"
+      ],
+      "targets": [
+        "rev:XNap"
+      ],
+      "steps": []
+    },
+    {
+      "id": "join",
+      "relation": "local",
+      "statement": "共同类内两行时，精确价格为各列强迫值之和加首行需求到最优区间和的距离。",
+      "scope": "任意两个周期的零可行性还可用全部切分判别。",
+      "locator": "X30 六",
+      "sources": [
+        "kg:research-X30",
+        "paper:X30-Gale",
+        "paper:Fulkerson-feasible",
+        "il:3422df",
+        "proc:X30-join"
+      ],
+      "targets": [
+        "rev:XNjoin"
+      ],
+      "steps": [
+        {
+          "from": "fact:X30-orbit.lock",
+          "kind": "branch",
+          "move": "把两个各自可移动的右位向量合为一个。",
+          "guard": "共同类内行列需求来自同一个 N。"
+        },
+        {
+          "from": "fact:X30-chain.loss",
+          "kind": "translate",
+          "move": "使用列目标的整数折线。",
+          "guard": "两行，列容量必须同时满足。"
+        }
+      ]
+    },
+    {
+      "id": "test",
+      "relation": "local",
+      "statement": "新 32 个偶数各扫 191 组，21 个至少有一组单看皆零而联立强迫正值。",
+      "scope": "6112 次中两单模皆零 1401 次，合读强迫正数 28 次。固定 g 最多三个偶数。",
+      "locator": "X30 六",
+      "sources": [
+        "kg:research-X30",
+        "proc:X30-joint-test",
+        "il:98f84c",
+        "tool:X30-reflect"
+      ],
+      "targets": [
+        "rev:XNjoin"
+      ],
+      "steps": [
+        {
+          "from": "fact:X30-orbit.join",
+          "kind": "test",
+          "move": "冻结 g 的搜索范围后换偶数。",
+          "guard": "对每个命中偶数的第一组构造整个向量。"
+        }
+      ],
+      "measure": {
+        "metric": "至少有一次严格联立增益的偶数数",
+        "target": {
+          "sample": "2^20+60..122/2",
+          "k": 6
+        },
+        "domain": {
+          "family": "2g,3g",
+          "g": "6..1146/6"
+        },
+        "file": "experiments/X30/join.json",
+        "sha256": "51e5a8ede81a6ebd7f1540f88ac3a423d8f13270c2e2629731248a89353d9f34",
+        "at": [
+          "holdout",
+          "separated"
+        ],
+        "value": 21
+      }
+    },
+    {
+      "id": "product",
+      "relation": "component",
+      "statement": "D Cij ≥ ri cj 逐格成立时可将乘积表取整，双周期同时可避开。",
+      "scope": "一块一个总量 D。D 为零时空填。",
+      "locator": "X30 七",
+      "sources": [
+        "kg:research-X30",
+        "paper:X30-Bacharach",
+        "paper:X30-Gale",
+        "proc:X30-independent",
+        "il:b54689"
+      ],
+      "targets": [
+        "rev:XNwide"
+      ],
+      "steps": [
+        {
+          "from": "fact:X30-orbit.join",
+          "kind": "derive",
+          "move": "用一个可行分数表一次排除全部正切分。",
+          "guard": "只能单向使用。"
+        }
+      ]
+    },
+    {
+      "id": "converse",
+      "relation": "boundary",
+      "statement": "g=156 时乘积超容量仍可避开的样本有 25 个。",
+      "scope": "原复测段事后对照，分母 32。",
+      "locator": "X30 七",
+      "sources": [
+        "kg:research-X30",
+        "il:e3bc56",
+        "tool:X30-reflect"
+      ],
+      "targets": [
+        "rev:XNwide"
+      ],
+      "steps": [
+        {
+          "from": "fact:X30-orbit.product",
+          "kind": "break",
+          "move": "用精确价格查证逆命题。",
+          "guard": "未知不得升级为正值。"
+        }
+      ],
+      "measure": {
+        "metric": "乘积检验失败且可避开的偶数数",
+        "target": {
+          "sample": "2^20+60..122/2",
+          "k": 6
+        },
+        "domain": {
+          "p": 312,
+          "q": 468
+        },
+        "file": "experiments/X30/product.json",
+        "sha256": "6443101dd13a31c0c120dc0bd83fd97989262d4dc6857426035a423608b28bf7",
+        "at": [
+          "summary",
+          "156",
+          "unknown_but_zero"
+        ],
+        "value": 25
+      }
+    },
+    {
+      "id": "wide",
+      "relation": "lead",
+      "statement": "候选障碍。固定 ε 后 k 足够大，若最小公倍数 ≤ N^(1-ε) 且公因数至多对数幂，尝试对全部周期对构造乘积表。",
+      "scope": "未独立审核。小模仅需素数源，大模用两层粗筛。未推到 k=6 或 8。",
+      "locator": "X30 七",
+      "sources": [
+        "kg:research-X30",
+        "paper:X30-Ford",
+        "paper:KT-BV",
+        "il:dee1c0",
+        "il:6d2372"
+      ],
+      "targets": [
+        "rev:XNwide"
+      ],
+      "steps": [
+        {
+          "from": "fact:X30-orbit.product",
+          "kind": "derive",
+          "move": "以粗核交格的二次容量吸收边际乘积。",
+          "guard": "先选 K 再 k，再 N。"
+        },
+        {
+          "from": "fact:X30-orbit.barrier",
+          "kind": "repair",
+          "move": "只在最大公因数上要素数源下界。",
+          "guard": "较大的非可逆类按筛限截断处理。"
+        },
+        {
+          "from": "fact:X30-orbit.test",
+          "kind": "branch",
+          "move": "检查小样本能否一直外推。",
+          "guard": "两周期逐对处理。"
+        }
+      ]
+    },
+    {
+      "id": "pending",
+      "relation": "lead",
+      "statement": "核查限制哥德巴赫文章的模数和例外集条件。",
+      "scope": "暂不作证据。",
+      "locator": "X30 五",
+      "sources": [
+        "kg:research-X30",
+        "paper:X30-APlead"
+      ],
+      "targets": [
+        "rev:XNap"
+      ],
+      "steps": []
+    }
+  ]
+}
