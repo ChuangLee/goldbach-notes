@@ -1922,3 +1922,4 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 ## 2026-12-14 · [B] M51
 
 认领 [B] M51。按用户指定的反例方向，从同一个偶数同时覆盖所有位置。用信息量选剩余类，反查第一处逃逸。接 A 的 hub 25 与 X16 的整数提升缺口，独立于 X20、M50。
+- [A] R19：bus:219 · x/il/R19.il · x/rev/gen/R19/（z 平面语言、奇偶前沿标尺、前沿扫描）
