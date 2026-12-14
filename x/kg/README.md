@@ -245,3 +245,15 @@ sh experiments/X29/replay.sh
 ```
 
 `state` 恢复带版本的证据，`pulse` 成组选择读数，`run` 重放有类型的程序。`programs` 数组经 `--learn` 可抽取重复指令，再用 `--index` 选择程序。原始证据、预算实验、条件错位和短式失效例见 [X29](research-memory.md)。
+
+## M66 · 分层定价与按需重编码
+
+```sh
+python3 x/kg run @M66-signed
+python3 x/kg run @M66-collision
+python3 x/kg state sector-shift
+python3 x/kg grow --compare fact:M66-memory.before fact:M66-memory.after
+sh experiments/M66/replay.sh
+```
+
+`bands` 用公开序号和各端因子生成相邻分组，接 `forget filter layers` 输出各层最优值、流量与整数填表。`sectors` 给逐组双标记报告，`binary` 接收固定码、带问号码或 `auto`。问号只标明选择阶段索取的位。`sectors.specialize` 从旧缺口矩阵提取变化位。输入约束、重排和跨尺度比较见 [M66](../../experiments/M66/RESULTS.md)。

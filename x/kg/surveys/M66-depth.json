@@ -1,0 +1,345 @@
+{
+  "id": "M66-depth",
+  "date": "2026-12-14",
+  "question": "只给同址的两份边际，哪一层开始多付配对？",
+  "targets": [
+    "M66",
+    "X28",
+    "X29",
+    "rev:M66depth",
+    "tool:M66-layers"
+  ],
+  "aliases": [
+    "嵌套割",
+    "层数",
+    "有符号边际",
+    "整数势",
+    "多级割",
+    "最优重填",
+    "条件错位",
+    "三行三列",
+    "nested cuts",
+    "height profile",
+    "Ishikawa",
+    "signed margins",
+    "contingency tables"
+  ],
+  "queries": [
+    "integer min cost circulation flow potentials spanning tree optimality lecture notes MIT",
+    "bounds negative entries in contingency tables transportation fixed marginals capacity sharp bounds cell sums Dobra Fienberg",
+    "Ishikawa exact optimization MRF ordered labels convex difference graph cut"
+  ],
+  "scope": "从 X28 的一般上下界出发，查有限表、价格势和有序标签割。",
+  "next": "把不稳定分组与双合数的直接读数分开，追踪标记移动后的缺口。",
+  "reading_log": {
+    "read": [
+      "paper:M66-Ishikawa",
+      "paper:M66-Slack",
+      "paper:M66-Cost",
+      "paper:M66-Cycle",
+      "paper:M66-Net",
+      "paper:M66-Dimacs",
+      "paper:M66-DF734",
+      "paper:M66-DFMulti",
+      "paper:M66-DFDec",
+      "paper:M66-TR116",
+      "paper:M66-WP83",
+      "paper:M66-Cond"
+    ],
+    "reused": [
+      "paper:MIT-LP-dual",
+      "paper:MIT-cost-paths",
+      "paper:Fulkerson-feasible",
+      "paper:X29-Local"
+    ],
+    "pending": []
+  },
+  "facts": [
+    {
+      "id": "literature",
+      "relation": "boundary",
+      "statement": "[推过] 固定非负边际的列联表单格界可作参照。本轮同时最小化所有有符号格的负部。",
+      "scope": "边际为有符号整数，条件频率未给出。",
+      "locator": "M66 第一节。",
+      "sources": [
+        "paper:M66-DF734",
+        "paper:M66-DFMulti",
+        "paper:M66-DFDec",
+        "paper:M66-TR116",
+        "paper:M66-WP83",
+        "paper:M66-Cond"
+      ],
+      "targets": [
+        "M66"
+      ],
+      "steps": []
+    },
+    {
+      "id": "network",
+      "relation": "local",
+      "statement": "[推过] 每层用边际作源汇容量，行到列付正向容量，高一层列到低一层行再付一次反向容量。",
+      "scope": "同一对行列索引，价差的折点为零与负一。",
+      "locator": "layers.py network 和 charge。",
+      "sources": [
+        "paper:M66-Ishikawa",
+        "paper:M66-Cost",
+        "paper:M66-Slack",
+        "paper:M66-Cycle",
+        "paper:MIT-LP-dual",
+        "paper:MIT-cost-paths",
+        "tool:M66-layers"
+      ],
+      "targets": [
+        "rev:M66depth"
+      ],
+      "steps": [
+        {
+          "from": "fact:X28-flow.compile",
+          "kind": "derive",
+          "move": "写成高度阈值变量，对每一层切分计费。",
+          "guard": "对角价格差只允许整数，按同一偏移取整。"
+        }
+      ]
+    },
+    {
+      "id": "format",
+      "relation": "local",
+      "statement": "[推过] 每层给一份整数流与同值割，整表再给整数填法。逐项检查不调用优化器。",
+      "scope": "只用已登记的容量、流量与势。",
+      "locator": "layers.py verify。",
+      "sources": [
+        "paper:M66-Net",
+        "paper:M66-Dimacs",
+        "paper:Fulkerson-feasible",
+        "tool:M66-layers",
+        "case:M66-first"
+      ],
+      "targets": [
+        "M66"
+      ],
+      "steps": [
+        {
+          "from": "fact:M66-depth.network",
+          "kind": "test",
+          "move": "先验每个受限高度，再验最后的原变量。",
+          "guard": "容量和流量都取整数。"
+        }
+      ]
+    },
+    {
+      "id": "curve",
+      "relation": "local",
+      "statement": "[推过] 邻层反向矩形的费用给出精确价格。高度收益递减，首次走平后停止，最晚到较短边减一。",
+      "scope": "联合可行且两边际各自非负。",
+      "locator": "RESULTS.md 第一节，exhaust.json。",
+      "sources": [
+        "il:db5994",
+        "tool:M66-layers",
+        "proc:M66-signed"
+      ],
+      "targets": [
+        "rev:M66depth"
+      ],
+      "steps": [
+        {
+          "from": "fact:M66-depth.network",
+          "kind": "derive",
+          "move": "删除不盈利的切分及相邻重复的集合。",
+          "guard": "用同一张可行表控制每个切分。"
+        },
+        {
+          "from": "fact:X28-flow.sharp",
+          "kind": "branch",
+          "move": "从一次切分的上界转成受限高度的精确值。",
+          "guard": "只在可行报告上求最小负部。"
+        }
+      ]
+    },
+    {
+      "id": "real",
+      "relation": "local",
+      "statement": "[数值] 同址三分 32 枚都超过每一格和全部二分，合计 105052。",
+      "scope": "逐偶数各自计价，按排序预留每格八行。",
+      "locator": "primary.json summary.real。",
+      "sources": [
+        "il:6e0593",
+        "proc:M66-depth",
+        "tool:M66-bands",
+        "case:M66-first"
+      ],
+      "targets": [
+        "M66"
+      ],
+      "steps": [
+        {
+          "from": "fact:X29-screen.flip",
+          "kind": "repair",
+          "move": "把两类分配交叠在三个相邻层级上。",
+          "guard": "每端只用自己的因子和公共次序。"
+        },
+        {
+          "from": "fact:M66-depth.curve",
+          "kind": "test",
+          "move": "用通用有理求解器和逐个切分复验。",
+          "guard": "保持容量及报告不变。"
+        }
+      ],
+      "measure": {
+        "metric": "N_above_single_and_binary",
+        "target": {
+          "base": 33554432,
+          "offset": "450..512 step 2",
+          "world": "real"
+        },
+        "domain": {
+          "side": 3,
+          "minimum": 8,
+          "bound": 211,
+          "lag": 0
+        },
+        "file": "experiments/M66/primary.json",
+        "sha256": "d0493ffbd0457a9351321525c519d47d83a875305cdf56cc68f786696c14d6fd",
+        "at": [
+          "summary",
+          "real",
+          "beats_both"
+        ],
+        "value": 32
+      }
+    },
+    {
+      "id": "right",
+      "relation": "local",
+      "statement": "[数值] 保留原右合数标记与公开列再错位，仍有 32 枚超过两道门槛。",
+      "scope": "右列层内确定轮转，合成标签。",
+      "locator": "primary.json summary.right。",
+      "sources": [
+        "paper:X29-Local",
+        "il:07342f",
+        "tool:M66-bands"
+      ],
+      "targets": [
+        "M66"
+      ],
+      "steps": [
+        {
+          "from": "fact:M66-depth.real",
+          "kind": "break",
+          "move": "分层改变配对。",
+          "guard": "保持真实右合数标记。"
+        }
+      ],
+      "measure": {
+        "metric": "N_above_single_and_binary",
+        "target": {
+          "base": 33554432,
+          "offset": "450..512 step 2",
+          "world": "right"
+        },
+        "domain": {
+          "side": 3,
+          "minimum": 8,
+          "bound": 211,
+          "lag": 0
+        },
+        "file": "experiments/M66/primary.json",
+        "sha256": "d0493ffbd0457a9351321525c519d47d83a875305cdf56cc68f786696c14d6fd",
+        "at": [
+          "summary",
+          "right",
+          "beats_both"
+        ],
+        "value": 32
+      }
+    },
+    {
+      "id": "remote",
+      "relation": "local",
+      "statement": "[数值] 将两端标记都移到中心以外，32 枚的下界全部归零。",
+      "scope": "平移 40×30030，中心素位和地址不动。",
+      "locator": "primary.json summary.remote。",
+      "sources": [
+        "il:9bfe71",
+        "tool:M66-bands"
+      ],
+      "targets": [
+        "M66"
+      ],
+      "steps": [
+        {
+          "from": "fact:M66-depth.real",
+          "kind": "break",
+          "move": "平移因子测试。",
+          "guard": "检查没有中心重叠。"
+        }
+      ],
+      "measure": {
+        "metric": "N_above_single_and_binary",
+        "target": {
+          "base": 33554432,
+          "offset": "450..512 step 2",
+          "world": "remote"
+        },
+        "domain": {
+          "side": 3,
+          "minimum": 8,
+          "bound": 211,
+          "lag": 40
+        },
+        "file": "experiments/M66/primary.json",
+        "sha256": "d0493ffbd0457a9351321525c519d47d83a875305cdf56cc68f786696c14d6fd",
+        "at": [
+          "summary",
+          "remote",
+          "beats_both"
+        ],
+        "value": 0
+      }
+    },
+    {
+      "id": "avoid",
+      "relation": "local",
+      "statement": "[数值] 保留九个容量和六个边际，同格避让使双素标签由 214370 减至 106394。",
+      "scope": "32 对实测与合成样本，配平表有一比特条件熵。",
+      "locator": "primary.json，M66-same。",
+      "sources": [
+        "proc:M66-collision",
+        "fiber:M66-same",
+        "tool:M66-bands"
+      ],
+      "targets": [
+        "M66"
+      ],
+      "steps": [
+        {
+          "from": "fact:X29-screen.ambiguity",
+          "kind": "test",
+          "move": "增加维度后逐列比对报告，检查同报告异目标。",
+          "guard": "区分算术样本和重排。"
+        }
+      ]
+    },
+    {
+      "id": "transfer",
+      "relation": "local",
+      "statement": "[数值] 分八类、每格至少 22 行的新样本中，32 枚都超过最强二分，只有 3 枚超过最强单格。",
+      "scope": "第二批 32 枚，约三十二分之一地址均匀预留。",
+      "locator": "transfer.json summary.wide8。",
+      "sources": [
+        "il:5a967e",
+        "tool:M66-bands"
+      ],
+      "targets": [
+        "M66"
+      ],
+      "steps": [
+        {
+          "from": "fact:M66-depth.real",
+          "kind": "branch",
+          "move": "增加公开类数与预留量。",
+          "guard": "每个方案单独统计。"
+        }
+      ]
+    }
+  ]
+}

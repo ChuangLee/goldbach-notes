@@ -116,3 +116,8 @@
 {"id":"X29-select","verdict":"combo","from":"角色工作帧、证据卡与离线策略选择","does":"只按候选次序、类型和实际字节数选择优先策略，再到未参与选择的任务计分。","src":"experiments/X29/frames.py"}
 {"id":"X29-search","verdict":"combo","from":"两端小因子与条件重排、两阶段冻结选择","does":"先固定候选和评分，在独立一批上选程序，封存训练文件后才读取留出段。","src":"experiments/X29/search.py"}
 {"id":"X29-flip","verdict":"combo","from":"M62 四容量割与 X29 的保留标记置换","does":"逐个翻转右标记的八个地址类，按原标记和新标记联合重排，检查单格、对角损失与短式反例。","src":"experiments/X29/flip.py"}
+{"id":"M66-layers","verdict":"combo","from":"X28 容量割、整数势与分层网络","does":"计算每层下界，附同价切分、流量和达到上界的整数填表。","src":"x/kg/layers.py"}
+{"id":"M66-bands","verdict":"combo","from":"X29 面板与相邻分组","does":"同址按各端标记给出多类报告，分别核真实、保标记错位、避让与远端。","src":"x/kg/bands.py"}
+{"id":"M66-sector","verdict":"combo","from":"X29 公开因子与分组重编码","does":"只让问号请求当前分组的符号，合并后用完整报告独立评价。","src":"x/kg/sectors.py"}
+{"id":"M66-repair","verdict":"combo","from":"X29 工作记忆与失效样本","does":"用出现冲突的旧样本重新确定掩码，在两个未参与选择的区间核对。","src":"experiments/M66/repair.py"}
+{"id":"M66-admit","verdict":"combo","from":"反向树提案导入和有向图可达性","does":"收齐两机提案再解析前向引用，记录被舍弃的环。","src":"x/rev/admit.py"}

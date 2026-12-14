@@ -1,0 +1,325 @@
+{
+  "id": "M66-memory",
+  "date": "2026-12-14",
+  "question": "什么时候多层表的增益可以压回二类？怎样只重读失效的位？",
+  "targets": [
+    "M66",
+    "X29",
+    "rev:M66sector",
+    "tool:M66-sector"
+  ],
+  "aliases": [
+    "原子分区",
+    "重编码",
+    "按需读取",
+    "选择位",
+    "跨尺度",
+    "符号翻转",
+    "部分求值",
+    "Blackwell order",
+    "coarse-graining",
+    "partial evaluation"
+  ],
+  "queries": [
+    "Blackwell information order coarse-graining sufficient statistics",
+    "Jones Sestoft partial evaluation automatic program generation static dynamic",
+    "按需取数，掩码，符号迁移，训练和反例",
+    "Fréchet 容量 二值重排 单格界"
+  ],
+  "scope": "固定同一组地址。对原始报告重新编码和仅合并当前表分开计价。",
+  "next": "在 90000016 一类接近变号的范围，按左端小因子分解右素落点数，比较远端预测和按规模预测。",
+  "reading_log": {
+    "read": [
+      "paper:M66-Blackwell",
+      "paper:M66-PE",
+      "paper:M66-MissRatio",
+      "paper:M66-MissFM"
+    ],
+    "reused": [
+      "paper:X29-AWM",
+      "paper:X29-Stitch",
+      "paper:M64-reduct",
+      "paper:Nelsen-FH"
+    ],
+    "pending": []
+  },
+  "facts": [
+    {
+      "id": "prior",
+      "relation": "rejected",
+      "statement": "[数值] 1409.4896 与 1703.04247 分别属于违约估算和点击率预测，排除编号误命中。",
+      "scope": "只核标题。",
+      "locator": "相应 arXiv 记录。",
+      "sources": [
+        "paper:M66-MissRatio",
+        "paper:M66-MissFM"
+      ],
+      "targets": [
+        "M66"
+      ],
+      "steps": []
+    },
+    {
+      "id": "same",
+      "relation": "local",
+      "statement": "[数值] 在完全相同的地址上直接保留两端原始标记，32 枚合计 106474，较三分价格高 1422，逐枚均高。",
+      "scope": "允许回到原始标记。这项输入超出固定三分表的后处理。",
+      "locator": "comparison.json same。",
+      "sources": [
+        "paper:M66-Blackwell",
+        "il:6f21c0",
+        "proc:M66-depth"
+      ],
+      "targets": [
+        "M66"
+      ],
+      "steps": [
+        {
+          "from": "fact:M66-depth.real",
+          "kind": "break",
+          "move": "保留首段所有地址并改用旧筛选。",
+          "guard": "核输入指纹与总位置数。"
+        }
+      ]
+    },
+    {
+      "id": "compiler",
+      "relation": "local",
+      "statement": "[推过] 在每组原始双标记表各自可零填时，把非正缺口的组送入中性格，二类表可达到正缺口之和。",
+      "scope": "允许读取分组报告，原子由公开组和两端标记构成。",
+      "locator": "RESULTS.md 第三节与 sectors.py。",
+      "sources": [
+        "il:db1315",
+        "tool:M66-sector",
+        "proc:M66-auto"
+      ],
+      "targets": [
+        "rev:M66sector"
+      ],
+      "steps": [
+        {
+          "from": "fact:X29-screen.reduce",
+          "kind": "derive",
+          "move": "保留正号组，其他组的两个边际抵消。",
+          "guard": "每个标记保证对应端是合数。"
+        },
+        {
+          "from": "fact:M66-memory.same",
+          "kind": "branch",
+          "move": "允许在公开组内改变阈值，再查可达上界。",
+          "guard": "不能按素位挑地址。"
+        }
+      ]
+    },
+    {
+      "id": "fixed",
+      "relation": "local",
+      "statement": "[数值] 训练掩码 0111 在第一批新样本只有 16/32 个达到逐组上界，损失 818。",
+      "scope": "分组按序号模四，训练与留出分块。",
+      "locator": "frozen.json，comparison.json。",
+      "sources": [
+        "il:37f6c0",
+        "proc:M66-fixed",
+        "paper:X29-AWM"
+      ],
+      "targets": [
+        "M66"
+      ],
+      "steps": [
+        {
+          "from": "fact:M66-memory.compiler",
+          "kind": "test",
+          "move": "将所有选择在训练后固定。",
+          "guard": "逐组核对，先封存掩码。"
+        }
+      ]
+    },
+    {
+      "id": "stress",
+      "relation": "local",
+      "statement": "[数值] 0?11 在邻近 32 枚全中，扩大尺度后全失，缺口损失 15921，变号阈值 127。",
+      "scope": "只按号请求选择信息，完整报告用于合并与评分。",
+      "locator": "adapt.json。",
+      "sources": [
+        "paper:M66-PE",
+        "il:274eb8",
+        "proc:M66-near",
+        "paper:X29-Stitch"
+      ],
+      "targets": [
+        "M66"
+      ],
+      "steps": [
+        {
+          "from": "fact:M66-memory.fixed",
+          "kind": "repair",
+          "move": "仅重新读取训练中出现两种符号的位。",
+          "guard": "符号稳定性需要另取新范围。"
+        }
+      ]
+    },
+    {
+      "id": "before",
+      "relation": "local",
+      "statement": "[数值] 旧版 0?11 在 2^27 以下另一个未用于修复的区间，32 枚均未达到上限。",
+      "scope": "修复评价同一批地址，查询阈值 89。",
+      "locator": "repair.json 134217600-real before。",
+      "sources": [
+        "il:5c19e2",
+        "proc:M66-near"
+      ],
+      "targets": [
+        "M66"
+      ],
+      "steps": [
+        {
+          "from": "fact:M66-memory.stress",
+          "kind": "test",
+          "move": "先保留冲突规则，再用未见报告重放。",
+          "guard": "不重复使用发现漂移的区间。"
+        }
+      ],
+      "measure": {
+        "metric": "N_exact_on_sector_ceiling",
+        "target": {
+          "base": 134217728,
+          "offset": "-128..-66 step 2",
+          "world": "real"
+        },
+        "domain": {
+          "thresholds": "59 89 127 211",
+          "group": "rank mod 4",
+          "samples": 32
+        },
+        "file": "experiments/M66/repair.json",
+        "sha256": "98b1d2454eb53dea303f80e574337d1507d683e0891c60dc8da70aa3ab0cf8e4",
+        "at": [
+          "data",
+          "134217600-real",
+          "before"
+        ],
+        "value": 0
+      }
+    },
+    {
+      "id": "after",
+      "relation": "local",
+      "statement": "[数值] 修复为 0??1 后同一批全中。第二尺度 32 枚也全中。",
+      "scope": "查询阈值 89、127。原始四组仍全量计分。",
+      "locator": "repair.json 134217600-real exact。",
+      "sources": [
+        "paper:M64-reduct",
+        "il:5c19e2",
+        "tool:M66-repair",
+        "proc:M66-repair"
+      ],
+      "targets": [
+        "M66"
+      ],
+      "steps": [
+        {
+          "from": "fact:M66-memory.before",
+          "kind": "repair",
+          "move": "把出现反号的固定选择改为重新读数。",
+          "guard": "保留原输入和查询日志。"
+        },
+        {
+          "from": "fact:X29-memory.learn",
+          "kind": "branch",
+          "move": "在动作复用之外记住哪些条件要重新求值。",
+          "guard": "独立保留去条件反例。"
+        }
+      ],
+      "measure": {
+        "metric": "N_exact_on_sector_ceiling",
+        "target": {
+          "base": 134217728,
+          "offset": "-128..-66 step 2",
+          "world": "real"
+        },
+        "domain": {
+          "thresholds": "59 89 127 211",
+          "group": "rank mod 4",
+          "samples": 32
+        },
+        "file": "experiments/M66/repair.json",
+        "sha256": "98b1d2454eb53dea303f80e574337d1507d683e0891c60dc8da70aa3ab0cf8e4",
+        "at": [
+          "data",
+          "134217600-real",
+          "exact"
+        ],
+        "value": 32
+      }
+    },
+    {
+      "id": "tree",
+      "relation": "local",
+      "statement": "[推过] 按目录顺序导入会丢弃对后面节点的引用。先收集再解析，保留已有导入和原先的反向引用，记录成环的候选边。",
+      "scope": "自动提出的节点，明确的人工导入优先。",
+      "locator": "x/rev/admit.py 与 test_admit.py。",
+      "sources": [
+        "rev:M66depth",
+        "rev:XCflow",
+        "tool:M66-admit"
+      ],
+      "targets": [
+        "M66"
+      ],
+      "steps": [
+        {
+          "from": "fact:X29-memory.state",
+          "kind": "repair",
+          "move": "对图中被遗漏的前向依赖补做解析。",
+          "guard": "避免闭环和误把同主题当逻辑前提。"
+        }
+      ]
+    },
+    {
+      "id": "boundary",
+      "relation": "local",
+      "statement": "[数值] 阈值 127 的选择位在 90000002 至 90000024 之间发生变号。旧码 11/12，新码 12/12。",
+      "scope": "同址对照保留右标记，错例换到 90000014。",
+      "locator": "boundary.json 与 IL 可执行裁决。",
+      "sources": [
+        "il:d69070",
+        "il:33a510",
+        "tool:M66-repair"
+      ],
+      "targets": [
+        "M66"
+      ],
+      "steps": [
+        {
+          "from": "fact:M66-memory.after",
+          "kind": "test",
+          "move": "用 M65 的 expect 重放完整程序列表和实际损失。",
+          "guard": "按程序展开后的摘要锁住全部十二枚。"
+        }
+      ]
+    },
+    {
+      "id": "threshold",
+      "relation": "local",
+      "statement": "[推过] 固定左素位、两标记及右素总数后，缺口为正恰好要求右素落在左标记行的数量小于 L00+R−m00。",
+      "scope": "右标记行没有右素位。可行区间只限制二值赋值。",
+      "locator": "witness.json，RESULTS.md 第五节。",
+      "sources": [
+        "paper:Nelsen-FH",
+        "il:b6971b",
+        "il:edbb87"
+      ],
+      "targets": [
+        "rev:M66sector"
+      ],
+      "steps": [
+        {
+          "from": "fact:M66-memory.boundary",
+          "kind": "derive",
+          "move": "把未标记格中的右素数改写为右素总数减去左侧有标记的右素数。",
+          "guard": "先锁定同一组与同一批地址。"
+        }
+      ]
+    }
+  ]
+}

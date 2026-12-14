@@ -1,0 +1,37 @@
+{
+  "base": 33554432,
+  "primary": [
+    450,
+    512,
+    2
+  ],
+  "transfer": [
+    514,
+    576,
+    2
+  ],
+  "wheel": 30030,
+  "source": "X29 panel addresses sorted by x",
+  "bound": 211,
+  "labels": "Reserve d^2*b first positions in cyclic cell order. Remaining rank k modulo d-1. Row=k+1-left_mark. Column=k+right_mark. Both marks use the same lag.",
+  "primary_d": 3,
+  "reserve": 8,
+  "worlds": [
+    "real",
+    "right",
+    "avoid",
+    "global"
+  ],
+  "shift": 40,
+  "comparison": "Eligible when every row and column report is nonnegative and minimum capacity >=8. Compare full against max single deficit and every binary cut. Conditionally rotate the right vector by one within column, right mark and actual small factor flag. For avoidance further condition on row; first fill non-left-prime positions.",
+  "transfer_d": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    8
+  ],
+  "transfer_b": "one fixed floor 8 and one floor max(8,nrows//(32*d*d)) per cell, no selection",
+  "ablation": "merge all active bands to a single two by two screen, compare its exact price with net band deficits. Exclude reserved addresses from this extra reading and name it separately."
+}

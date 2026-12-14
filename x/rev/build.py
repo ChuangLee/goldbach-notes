@@ -151,22 +151,16 @@ if rnd >= 26:
     with open(D + "/gen/X25/graph.jsonl", encoding="utf-8") as fh:
         EX.extend(json.loads(line) for line in fh if line.strip())
 # r25 admission: every gen/*/nodes.jsonl row not imported above enters as a proposed node (st "n", src prefixed "proposed;"),
-# parents restricted to ids already present, so either machine can cite rev:<id> at once. A hand import above still wins.
+# Resolve forward references after collecting the proposals. A hand import above still wins.
 # Each row may carry adv in {"kills","passes","blind"}: its reading against the standard adversary x/rev/adversary.json.
 PROP = []; NOADV = []
 if rnd >= 25:
     import glob
     have = {t[0] for t in T} | {n["id"] for n in EX}
-    for path in sorted(glob.glob(D + "/gen/*/nodes.jsonl")):
-        rd = os.path.basename(os.path.dirname(path))
-        with open(path, encoding="utf-8") as fh:
-            for row in (json.loads(line) for line in fh if line.strip()):
-                if row["id"] in have:
-                    continue
-                row = dict(row, st="n", src="proposed; " + row.get("src", ""), pred=None, worlds=[None] * 8)
-                PROP.append(dict(id=row["id"], round=rd, adv=row.get("adv"), dropped_parents=[x for x in row["parents"] if x not in have]))
-                row["parents"] = [x for x in row["parents"] if x in have]
-                have.add(row["id"]); EX.append(row)
+    from admit import proposals
+    for row,record in proposals(glob.glob(D + "/gen/*/nodes.jsonl"),have):
+        PROP.append(record)
+        EX.append(dict(row, st="n", src="proposed; " + row.get("src", ""), pred=None, worlds=[None] * 8))
     ADV0 = json.load(open(D + "/adversary.json", encoding="utf-8"))["since"]
     for path in sorted(glob.glob(D + "/gen/*/nodes.jsonl")):
         rd = os.path.basename(os.path.dirname(path))
