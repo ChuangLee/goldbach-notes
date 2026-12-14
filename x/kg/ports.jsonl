@@ -33,3 +33,4 @@
 {"id":"X19","offers":["layer-integral","row-tail"],"needs":["marked-factor","signed-ledger"],"guard":"对数折点放在余因子自己的中心。先求行内符号和再取绝对值。"}
 {"id":"X20","offers":["marked-factor","weighted-transition"],"needs":["layer-integral","row-tail","signed-ledger"],"guard":"前缀服从同一联合律。多对数带与固定正幂带须分开处理。"}
 {"id":"rev:MKjump","offers":["exit-intervention"],"needs":["marked-factor"],"guard":"只给深度表赋值。若要升级为实反射例子，须补全同余与稀少支撑条件。"}
+{"id":"M51","offers":["joint-action","exit-intervention"],"needs":["marked-factor","joint-action"],"guard":"每个掩码在同一个 N 的一个地址 x 上。合并多张空表时固定同一 W 与同一逆元，补齐小素数和端点。"}

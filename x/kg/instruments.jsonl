@@ -29,3 +29,6 @@
 {"id":"M50-shadow","verdict":"new","from":"M50-min + Poisson-Dirichlet factorial moments + Laguerre","does":"按指定增长率生成素数层为零、过未标记粗筛的正测度。固定 v=18 的标记测试给出维持最小坐标边际所需的条件信息。","src":"experiments/M50/shadow.py"}
 {"id":"M52-carry","verdict":"combo","from":"M46 + doubling carries + Krawtchouk","does":"改余数的方向，拆出统计量中直接复原整除标记的部分。固定余下部分搜索反号权。","src":"experiments/M52/carry.py"}
 {"id":"M52-blind","verdict":"combo","from":"M51 + Gram + Renyi-2","does":"隐藏左右位置对应，按共同地址抽组合。由同侧碰撞约束任意配法的命中数。","src":"experiments/M52/blind.py"}
+{"id":"M51-tile","verdict":"combo","from":"X16 shared labels + arithmetic tensor geometry + finite complexity linear forms","does":"同一 N 采样完整的素性掩码。按掩码反查 x，构造两侧真因子投影相同、相交数不同的两张表。","src":"experiments/M51/library.py"}
+{"id":"M51-order","verdict":"combo","from":"2-Sylow order + signed rational windows","does":"按乘法阶消去整层。给定 P 与方向列表，搜所有表示距有理格的共同下界，再核边界两素数。","src":"experiments/M51/windows.py"}
+{"id":"M51-step","verdict":"combo","from":"X16 + inverse of W in good local factors","does":"以一个 t 同时约束所有 x 的素因子覆盖，分开测每点可用参数数目与交集。","src":"experiments/M51/couple.py"}
