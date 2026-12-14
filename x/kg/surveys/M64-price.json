@@ -1,0 +1,490 @@
+{
+  "id": "M64-price",
+  "date": "2026-12-14",
+  "question": "一次只能在各位置选一端，可行支持如何决定所有单侧函数和的一致误差？",
+  "targets": [
+    "M64",
+    "M62",
+    "X27",
+    "rev:M64price",
+    "rev:M64circuit",
+    "tool:M64-price",
+    "tool:M64-exact",
+    "tool:M64-uso",
+    "task:support-price"
+  ],
+  "aliases": [
+    "同址乘积",
+    "缺失对角",
+    "独立数",
+    "König",
+    "uniform approximation",
+    "USO",
+    "唯一汇定向",
+    "Szabó–Welzl",
+    "circuit",
+    "八面体",
+    "支撑极小",
+    "重数"
+  ],
+  "queries": [
+    "best uniform approximation sums of functions closed paths Ismailov Chebyshev",
+    "dual polynomials minimax uniform approximation missing diagonal Boolean cube",
+    "König bipartite matching polytope fractional perfect matching Schrijver",
+    "exact rational linear programming primal dual signed certificates",
+    "unique sink orientations hypercube outmap Szabó Welzl condition xor bijective restriction",
+    "octahedron hierarchical model Graver basis binary marginal polytope unimodular Sullivant"
+  ],
+  "scope": "单侧投影分开作用后相加。实际支持按一个 N 内的全体奇起点定义。分组下界允许同一行重复计权。",
+  "next": "对 65580 的 165 个字对施加物理容量，直接算相同边际约束下最大的配对均值差。",
+  "reading_log": {
+    "read": [
+      "paper:Ismailov-paths",
+      "paper:GS-oracles",
+      "paper:Schrijver-matching",
+      "paper:SW-cube",
+      "paper:M64-phases",
+      "paper:BS-octahedron",
+      "paper:BO-Graver",
+      "paper:M64-tuza",
+      "paper:M64-terminal",
+      "paper:M64-biclique",
+      "paper:M64-dualdeg",
+      "paper:M64-comm",
+      "paper:M64-OR",
+      "paper:M64-covermap"
+    ],
+    "reused": [
+      "paper:Bun-Thaler-dual"
+    ],
+    "pending": []
+  },
+  "facts": [
+    {
+      "id": "space",
+      "relation": "component",
+      "statement": "[推过] 无同址单项的多项式限制恰等于任意混合投影的函数分别相加。对偶是各个投影具有相同分布的两组概率。",
+      "scope": "有限非空可行域。最优最大低估量允许估计器为负，恰为双侧误差两倍。",
+      "locator": "PRICE.md 首节及必要性，Bun–Thaler `2.2。",
+      "sources": [
+        "paper:Ismailov-paths",
+        "paper:GS-oracles",
+        "paper:Bun-Thaler-dual",
+        "fact:M62-weight.derivative",
+        "il:9108d0",
+        "tool:M64-exact"
+      ],
+      "targets": [
+        "rev:M64price"
+      ],
+      "steps": [
+        {
+          "from": "fact:M62-weight.derivative",
+          "kind": "translate",
+          "move": "将每个单项补全为选择一端的投影列，转为有限一致逼近。",
+          "guard": "保留地址后非线性联读可以跳出此空间。"
+        },
+        {
+          "from": "fact:M64-decoder.pay",
+          "kind": "branch",
+          "move": "把已经付费的同址系数全部排除，允许其余单项任意取权，改在真实可行的左右字对上问最优误差。",
+          "guard": "不允许多个投影在同一地址先联读后非线性处理。"
+        }
+      ]
+    },
+    {
+      "id": "upper",
+      "relation": "local",
+      "statement": "[推过] 缺失对角字独立数 α 给出 E≤k/4−α/2^(k+1)。",
+      "scope": "k 正，任意可行字集。",
+      "locator": "PRICE.md 上界及 support_price.py raw。",
+      "sources": [
+        "il:701464",
+        "tool:M64-price"
+      ],
+      "targets": [
+        "rev:M64price"
+      ],
+      "steps": [
+        {
+          "from": "fact:M64-price.space",
+          "kind": "derive",
+          "move": "在基准估计器上减去各混合投影落入独立集的平均值，再平移。",
+          "guard": "非零维子立方体至多一半被独立集占据。"
+        }
+      ]
+    },
+    {
+      "id": "sharp",
+      "relation": "local",
+      "statement": "[推过] 只删对角恒取等。一般有全反对角与 α 条互不交的双向可行边覆盖缺失对角时取等。α 小于半立方体时两条也必要。",
+      "scope": "按汉明距离一连边。α 达半只使用充分性。",
+      "locator": "PRICE.md 取等与必要性，Schrijver `3.2、3.5。",
+      "sources": [
+        "paper:Schrijver-matching",
+        "il:202162",
+        "tool:M64-price"
+      ],
+      "targets": [
+        "rev:M64price"
+      ],
+      "steps": [
+        {
+          "from": "fact:M64-price.upper",
+          "kind": "derive",
+          "move": "每轴找一条未接触独立集的边，迫使负侧分布沿轴不变。正侧成为饱和分数匹配。",
+          "guard": "整化须用二分匹配多面体的饱和面。"
+        }
+      ]
+    },
+    {
+      "id": "compare",
+      "relation": "rejected",
+      "statement": "[数值] 缺失量相同不足以定价。1048580 缺 7、11，价 15/16。1048620 缺 11、15，价 31/32。",
+      "scope": "四位步长 210，全体允许奇起点。",
+      "locator": "price.json data，test_m64.py 逐地址试除。",
+      "sources": [
+        "il:701464",
+        "tool:M64-price"
+      ],
+      "targets": [
+        "rev:M64price"
+      ],
+      "steps": [
+        {
+          "from": "fact:M64-price.sharp",
+          "kind": "test",
+          "move": "在相同缺失个数下改变两个缺失字之间的距离。",
+          "guard": "两例均有可行交换与全反对角。"
+        }
+      ]
+    },
+    {
+      "id": "count",
+      "relation": "local",
+      "statement": "[数值] 三位穷举全部 256 种只删对角情形。四位 34 个主窗口有 19 个匹配上界精确，另 15 个用整数表求出更小的最优值。",
+      "scope": "2^20 起连续 32 个偶数，加 2^22 与其后一个偶数。",
+      "locator": "price.json，exact.json 所有原始估计器及带符号质量。",
+      "sources": [
+        "tool:M64-price",
+        "tool:M64-exact",
+        "il:b252c0"
+      ],
+      "targets": [
+        "rev:M64price"
+      ],
+      "steps": [
+        {
+          "from": "fact:M64-price.sharp",
+          "kind": "test",
+          "move": "先验匹配，再对严格情形逐点逐投影验上下两张表。",
+          "guard": "每一可行字等权能否代表真实地址另问。"
+        }
+      ],
+      "measure": {
+        "metric": "sharp_by_matching",
+        "target": {
+          "function": "sum X_i Y_i",
+          "norm": "uniform",
+          "space": "sum f_T(z_T)"
+        },
+        "domain": {
+          "k": 4,
+          "step": 210,
+          "window": "floor N/4 + [0,floor N/32)",
+          "samples": 34
+        },
+        "file": "experiments/M64/price.json",
+        "sha256": "adf5e55e1cf4cf9f8e35432b6f6970c199c9375edda68d29ea7c923ac60cedc5",
+        "at": [
+          "exact"
+        ],
+        "value": 19
+      }
+    },
+    {
+      "id": "uso",
+      "relation": "implied",
+      "statement": "[推过] 令正侧为均匀 (x,p(x))，全部混合投影是排列恰对应唯一汇定向的出边映射。",
+      "scope": "完整二元立方体。",
+      "locator": "PRICE.md 定向，On Phases Lemma 5。",
+      "sources": [
+        "paper:SW-cube",
+        "paper:M64-phases",
+        "tool:M64-uso"
+      ],
+      "targets": [
+        "rev:M64circuit"
+      ],
+      "steps": [
+        {
+          "from": "fact:M64-price.sharp",
+          "kind": "translate",
+          "move": "两字没有同时区分输入和输出的位时能逐位拼出投影碰撞。",
+          "guard": "先检查相邻点，保证出边定义一致。"
+        }
+      ],
+      "map": "将 v 映为左字 x，O(v) 映为右字 p(x)，两处异或的按位与非零正是所有混合选择无碰撞。"
+    },
+    {
+      "id": "full",
+      "relation": "local",
+      "statement": "[数值] 34 个四位主窗口都存在最优的唯一汇定向对反对角证书，翻边数从零到四。",
+      "scope": "沿用上述 34 个窗口。",
+      "locator": "orient.json four_flips。",
+      "sources": [
+        "il:b252c0",
+        "tool:M64-uso",
+        "tool:M64-exact"
+      ],
+      "targets": [
+        "rev:M64circuit"
+      ],
+      "steps": [
+        {
+          "from": "fact:M64-price.uso",
+          "kind": "test",
+          "move": "检查最优正负原子是否各为均匀排列，并核对全部点对。",
+          "guard": "存在一种最优解满足，未要求所有最优解满足。"
+        }
+      ],
+      "measure": {
+        "metric": "strict_LP_certificates",
+        "target": {
+          "function": "sum X_i Y_i",
+          "norm": "uniform",
+          "space": "sum f_T(z_T)"
+        },
+        "domain": {
+          "k": 4,
+          "step": 210,
+          "window": "floor N/4 + [0,floor N/32)",
+          "samples": 34
+        },
+        "file": "experiments/M64/exact.json",
+        "sha256": "3ddacdd8080da0c6e785090f79b71673e41099e404aef1798beb7e1c93646e6d",
+        "at": [
+          "solved"
+        ],
+        "value": 15
+      }
+    },
+    {
+      "id": "cancel",
+      "relation": "local",
+      "statement": "[数值] 132272 固定反对角且不抵消时最优 9/16。两套定向消去公共质量后达到 7/12。",
+      "scope": "三位步长 210，共 60 种字。",
+      "locator": "orient.json three.132272。",
+      "sources": [
+        "tool:M64-uso",
+        "tool:M64-exact",
+        "fiber:M64-132272",
+        "case:M64-132272"
+      ],
+      "targets": [
+        "rev:M64circuit"
+      ],
+      "steps": [
+        {
+          "from": "fact:M64-price.full",
+          "kind": "branch",
+          "move": "让负侧也取一般定向，先约去相同物理字对。",
+          "guard": "额外检查给出的两张表抵消前也可行。"
+        }
+      ]
+    },
+    {
+      "id": "nine",
+      "relation": "boundary",
+      "statement": "[数值] 32768 上两定向差穷举最高 7/16。两组各九个不同起点具有相同的八张投影直方图，G 总数 12 和 4，精确误差 4/9。",
+      "scope": "三位窗口 302 个奇起点，44 种字。允许两定向的共同不可行行先抵消。",
+      "locator": "orient.json three.32768，PRICE.md，test_m64.py。",
+      "sources": [
+        "il:19d2d7",
+        "tool:M64-uso",
+        "tool:M64-exact",
+        "fiber:M64-32768",
+        "case:M64-32768"
+      ],
+      "targets": [
+        "rev:M64circuit"
+      ],
+      "steps": [
+        {
+          "from": "fact:M64-price.cancel",
+          "kind": "break",
+          "move": "穷举全部 744 个定向的有序对，另以 18 个带号行达到更大差值。",
+          "guard": "下界还要逐点上界匹配。两侧各 s 行取等要求 9 整除 s。"
+        }
+      ],
+      "measure": {
+        "metric": "circuit_rank",
+        "target": {
+          "function": "sum X_i Y_i",
+          "norm": "uniform",
+          "space": "sum f_T(z_T)"
+        },
+        "domain": {
+          "N": 32768,
+          "k": 3,
+          "h": 210
+        },
+        "file": "experiments/M64/orient.json",
+        "sha256": "9dbdb1c1fbe82804d6d68b9c6e1a7c18b45dd4782955cc602af640fb560bf309",
+        "at": [
+          "three",
+          "32768",
+          "rank"
+        ],
+        "value": 17
+      }
+    },
+    {
+      "id": "oct",
+      "relation": "component",
+      "statement": "[推过] 三位的最大合法单项构成八面体边界。两个实际支撑分别 18、12 行且秩 17、11，互素整数依赖均支撑极小。",
+      "scope": "以不重复的字对为矩阵列。",
+      "locator": "PRICE.md 末段，Bernstein–Sullivant 命题 4.1，Bernstein–O’Neill 定义 2.2 前。",
+      "sources": [
+        "paper:BS-octahedron",
+        "paper:BO-Graver",
+        "tool:M64-uso"
+      ],
+      "targets": [
+        "rev:M64circuit"
+      ],
+      "steps": [
+        {
+          "from": "fact:M64-price.nine",
+          "kind": "translate",
+          "move": "用每对选一端建立层次模型，再在具体列集上检验核维数。",
+          "guard": "非幺模本身不蕴含本问题的最优值。"
+        }
+      ]
+    },
+    {
+      "id": "capacity",
+      "relation": "boundary",
+      "statement": "[数值] 65580 真实支持 E=43/68。82 个极值字秩 81，唯一归一带号解的互素两侧各 34 项，配对 50 对 7。左字 4 各需四次，有四种字对超过物理起点容量。",
+      "scope": "四位 710 个奇起点，165 种字。允许同一个起点多次计权。",
+      "locator": "repeat.json real，PRICE.md 重复次数。",
+      "sources": [
+        "tool:M64-exact",
+        "fiber:M64-real",
+        "il:d6d663",
+        "fact:X28-price.lp",
+        "case:M64-real"
+      ],
+      "targets": [
+        "rev:M64circuit"
+      ],
+      "steps": [
+        {
+          "from": "fact:M64-price.oct",
+          "kind": "derive",
+          "move": "从某个最优估计器的所有取等行确定整个对偶面，再约去最大公因数。",
+          "guard": "核维一才允许把这份表的重复次数提升为所有最优整数表的限制。"
+        },
+        {
+          "from": "fact:X28-price.lp",
+          "kind": "test",
+          "move": "用无同址单项作单元，按共同分母将带号质量与上估计器导出为 X28 的 uniform 问题和原始对偶解。",
+          "guard": "只验证给定可行域。实际素性与起点容量由另一路检查。"
+        }
+      ],
+      "measure": {
+        "metric": "peak_left_in_recorded_primitive_arm",
+        "target": {
+          "function": "sum X_i Y_i",
+          "norm": "uniform",
+          "space": "sum f_T(z_T)"
+        },
+        "domain": {
+          "N": 65580,
+          "k": 4,
+          "h": 210,
+          "roll": 0
+        },
+        "file": "experiments/M64/repeat.json",
+        "sha256": "1b9c9d06531c0b75c2caecb6f4f363683b6c613fd567679f4d6383efc21ba94b",
+        "at": [
+          "real",
+          "peak"
+        ],
+        "value": 4
+      }
+    },
+    {
+      "id": "roll",
+      "relation": "boundary",
+      "statement": "[数值] 循环错开一个起点，两个整字各自的频数不变，联合支持 97 种，E=1/3，存在两组各三项的证书。",
+      "scope": "负对照改变配对地址，未固定跨端的混合投影。",
+      "locator": "repeat.json rolled。",
+      "sources": [
+        "tool:M64-exact",
+        "fiber:M64-rolled",
+        "il:c45cd0",
+        "case:M64-rolled"
+      ],
+      "targets": [
+        "rev:M64circuit"
+      ],
+      "steps": [
+        {
+          "from": "fact:M64-price.capacity",
+          "kind": "test",
+          "move": "把右端四位整体滚动一次，按相同规则核验误差。",
+          "guard": "只对照记录表的重复度，未主张错位解唯一。"
+        }
+      ],
+      "measure": {
+        "metric": "peak_left_in_recorded_primitive_arm",
+        "target": {
+          "function": "sum X_i Y_i",
+          "norm": "uniform",
+          "space": "sum f_T(z_T)"
+        },
+        "domain": {
+          "N": 65580,
+          "k": 4,
+          "h": 210,
+          "roll": 1
+        },
+        "file": "experiments/M64/repeat.json",
+        "sha256": "1b9c9d06531c0b75c2caecb6f4f363683b6c613fd567679f4d6383efc21ba94b",
+        "at": [
+          "rolled",
+          "peak"
+        ],
+        "value": 1
+      }
+    },
+    {
+      "id": "limits",
+      "relation": "rejected",
+      "statement": "[灵感] 归档近名检索。覆盖、三角打包、二分配路和低次对偶的模型与当前固定投影不同。",
+      "scope": "检索排除与线索，无数论迁移。",
+      "locator": "各题录和摘要，匹配用 Schrijver，有限对偶用 Bun–Thaler。",
+      "sources": [
+        "paper:M64-tuza",
+        "paper:M64-terminal",
+        "paper:M64-biclique",
+        "paper:M64-dualdeg",
+        "paper:M64-comm",
+        "paper:M64-OR",
+        "paper:M64-covermap"
+      ],
+      "targets": [
+        "rev:M64price"
+      ],
+      "steps": [
+        {
+          "from": "fact:M64-price.space",
+          "kind": "branch",
+          "move": "把普通次数限制与成对禁位分开检索。",
+          "guard": "不从检索片段推论。"
+        }
+      ]
+    }
+  ]
+}

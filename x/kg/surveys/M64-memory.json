@@ -1,0 +1,138 @@
+{
+  "id": "M64-memory",
+  "date": "2026-12-14",
+  "question": "将反例作为可重放的图节点，读数仍按地址对应吗？",
+  "targets": [
+    "M64",
+    "M60",
+    "M61",
+    "X27",
+    "task:support-price",
+    "tool:M64-fibers"
+  ],
+  "aliases": [
+    "粗糙集",
+    "最小约简",
+    "击中集",
+    "相对不可分辨",
+    "条件熵",
+    "marginal histograms",
+    "fiber"
+  ],
+  "queries": [
+    "relative indiscernibility attribute reduction decision table minimum reduct test cost rough sets",
+    "feature selection minimal hitting set test cover conditional entropy"
+  ],
+  "scope": "约简只对表内样本与指定列成立。计算条件熵时按行等权，不估计素数出现概率。",
+  "next": "在同一张表上允许完整保留部分列地址，余下各列只看分布，计算达到分辨的最小对应关系集合。",
+  "reading_log": {
+    "read": [
+      "paper:M64-reduct",
+      "paper:M64-cover",
+      "paper:M64-cost",
+      "paper:M64-rock"
+    ],
+    "reused": [
+      "paper:BHT-hitting"
+    ],
+    "pending": []
+  },
+  "facts": [
+    {
+      "id": "columns",
+      "relation": "component",
+      "statement": "[推过] 每对异标签行给一条差异列集合。保留列能确定标签恰等于击中每一条集合。限定样本时只与它配对。",
+      "scope": "所有列代价一，目标为整数，标签可多值。",
+      "locator": "fibers.py inspect，test_fibers.py 穷举校验。",
+      "sources": [
+        "paper:M64-reduct",
+        "paper:M64-cover",
+        "paper:M64-cost",
+        "paper:BHT-hitting",
+        "tool:M64-fibers"
+      ],
+      "targets": [
+        "tool:M64-fibers"
+      ],
+      "steps": [
+        {
+          "from": "il:d8bb6f",
+          "kind": "translate",
+          "move": "把删项模仿表收缩为极小差异集，每条留一对见证。",
+          "guard": "空边表示全部列也无解，无边表示目标恒定。"
+        }
+      ]
+    },
+    {
+      "id": "replay",
+      "relation": "local",
+      "statement": "[数值] M61 四列全必要，X27 同读数异号，五次表的模六和六次表的模十均能单值解码。",
+      "scope": "M61 取 256 行，X27 两个真实样本，M64 每表 512 行。",
+      "locator": "panels.py，test_fibers.py。",
+      "sources": [
+        "fiber:M61-corners",
+        "fiber:X27-clash",
+        "fiber:M64-five",
+        "fiber:M64-six",
+        "il:41dd01"
+      ],
+      "targets": [
+        "tool:M64-fibers"
+      ],
+      "steps": [
+        {
+          "from": "fact:M64-memory.columns",
+          "kind": "test",
+          "move": "同一查询重放删列、选一格和单变量解码。",
+          "guard": "校验输入摘要并从原 JSON 重新生成表。"
+        }
+      ]
+    },
+    {
+      "id": "contrast",
+      "relation": "boundary",
+      "statement": "[数值] M64-six 两组总和相同而各列频数不同，32768 两组各列频数相同而联合元组不同。保留地址时后者恰有四对互补列以最少两列解码。",
+      "scope": "同一表内的指定两组，可重复计权。",
+      "locator": "fibers.py contrast，test_fibers.py。",
+      "sources": [
+        "fiber:M64-six",
+        "fiber:M64-32768",
+        "fiber:M64-132272",
+        "fiber:M64-real",
+        "fiber:M64-rolled"
+      ],
+      "targets": [
+        "tool:M64-fibers"
+      ],
+      "steps": [
+        {
+          "from": "fact:M64-price.nine",
+          "kind": "repair",
+          "move": "按列总和、分列直方图、联合元组三种强度保存碰撞。",
+          "guard": "只有同分布才给独立列函数相加时的统一误差下界。"
+        }
+      ]
+    },
+    {
+      "id": "rock",
+      "relation": "rejected",
+      "statement": "[灵感] 将岩石力学粒化检索标为误命中，避免重复阅读。",
+      "scope": "检索清理。",
+      "locator": "0805.4560 摘要。",
+      "sources": [
+        "paper:M64-rock"
+      ],
+      "targets": [
+        "tool:M64-fibers"
+      ],
+      "steps": [
+        {
+          "from": "fact:M64-memory.columns",
+          "kind": "branch",
+          "move": "把主题误命中也与方法的检索入口关联。",
+          "guard": "无证明依赖。"
+        }
+      ]
+    }
+  ]
+}

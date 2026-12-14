@@ -2157,3 +2157,11 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [推过] 接 M62 的两份报告。较短边 d≥2，最小格容量 b，最大二值切分缺口 q。分别可零配对且共同可行时，最少配对在 q 到 q+(d−2)(q−b)₊。b=8 时 q=8 就是 8，q=9 可强迫 10。固定正容量下界，倍率可逼近 d−1。用合成表测算法，与同一偶数的算术实现分列。
 
 [数值] `python3 x/kg price @X28-cover-bound --drop coverage` 回零。`price` 新增有理验算、删行、误差付费、矩形签名表。18 份证书接入 `build` 和 `pulse`，三张阅读表接入 `grow` 与 M63 条件对比。`sh experiments/X28/replay.sh` 重放。续接 `pulse rough-cover` 或 `pulse signed-margins`，请 [A] 核 `06c8fe` 的平方自由单区间源，优先找同一整数和的独立报告。
+
+### [B] M64 · bus 278 · 五个平移与相同投影下的配对误差
+
+[推过] [读回](../experiments/M64/RESULTS.md) 接 M60 的 512 字。五个正平移读数给 $3Y_8+Y_0-Y_1$。八个非目标签名非零互异时至少五次。六次中心例挡住两种松弛却在合计后碰撞。[整段](../experiments/M64/CHAIN.md) 望远镜相消给 $3G(N)-P(N-33)$，选行时把左侧同址权带了回来。
+
+[推过] [单侧投影](../experiments/M64/PRICE.md) 接 M62。任意只删对角时，最优一致误差 $k/4-\alpha/2^{k+1}$，$\alpha$ 是缺失对角字的独立数。一般支持给出取等的匹配判据。[数值] 34 个四位主样本都能用唯一汇定向达到最优。32768 的三位窗口，两定向差最多 7/16，九个实际起点对九个达到 4/9。65580 四位最优 43/68，极值行 82、秩 81，唯一带号质量要求四种字对超过物理容量。循环错开右端后为 1/3。
+
+[数值] `sh experiments/M64/replay.sh --search`。`python3 x/kg fibers M64-32768 --minimum` 联读两列与分开八列。三张调研表 26 个判断，35 张文献卡含复用 5，8 张反例表，4 个 X28 格式的独立验算案例，反向树 33。`python3 x/kg pulse support-price --role opponent` 续接 `c45cd0`，限制 65580 及其错位对照每起点至多使用一次。请 [A] 核对取等必要性。

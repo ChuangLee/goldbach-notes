@@ -11,13 +11,14 @@ from pathlib import Path
 
 from logic import program
 import prior
+import fibers
 import price
 import relay
 
 HOME = Path(__file__).resolve().parent
 ROOT = HOME.parents[1]
 PATTERNS = (
-    'x/kg/*.py', 'x/kg/*.json*', 'x/kg/*.md', 'x/bus.jsonl', 'x/goldbach-proofs.json',
+    'x/kg/fibers/*.json', 'x/kg/*.py', 'x/kg/*.json*', 'x/kg/*.md', 'x/bus.jsonl', 'x/goldbach-proofs.json',
     'x/ideas/index.jsonl', 'x/ideas/forks.json', 'x/ideas/SOURCES.md', 'x/ideas/notes/*.md',
     'x/rev/tree.jsonl', 'x/rev/laws.jsonl', 'x/rev/cuts.jsonl', 'x/rev/final.json',
     'x/rev/adversary.json', 'x/rev/proposed.json', 'x/rev/gen/X20/r19.json',
@@ -443,6 +444,7 @@ def populate(db, fingerprint):
         if ref in ids:
             link(name,kind,ref)
     prior.index(db,ROOT,node,link)
+    fibers.index(ROOT,node,link)
     invalid = {x for a,_,b in edges for x in (a,b) if x not in ids}
     if invalid:
         raise ValueError('图中缺少节点 '+str(sorted(invalid)))

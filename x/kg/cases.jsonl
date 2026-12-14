@@ -16,3 +16,7 @@
 {"id":"X28-next","title":"最小格容量 8，单次切分 9","scope":"三行三列，最少需要 10 个负单位。","src":"experiments/X28/cases/next.json","uses":["tool:X28-price","fact:X28-flow.chain"],"targets":["X28","rev:XCchain"]}
 {"id":"X28-chain","title":"最小格容量 8，单次切分 32","scope":"三行三列，最少需要 40 个负单位。","src":"experiments/X28/cases/chain.json","uses":["tool:X28-price","fact:X28-flow.chain"],"targets":["X28","rev:XCchain"]}
 {"id":"X28-dense","title":"对角格各加一百万个双合数位置","scope":"单次切分降到 24，整体最少仍为 40。","src":"experiments/X28/cases/dense.json","uses":["tool:X28-price","fact:X28-flow.chain"],"targets":["X28","rev:XCchain"]}
+{"id":"M64-32768","title":"M64 · 32768 九起点两组","scope":"按可行字限制单侧投影函数和，允许同字重复计权。","src":"experiments/M64/cases/32768.json","uses":["tool:X28-price","tool:M64-exact","fiber:M64-32768"],"targets":["M64","fact:M64-price.nine"]}
+{"id":"M64-132272","title":"M64 · 132272 定向相消","scope":"按可行字限制单侧投影函数和，允许同字重复计权。","src":"experiments/M64/cases/132272.json","uses":["tool:X28-price","tool:M64-exact","fiber:M64-132272"],"targets":["M64","fact:M64-price.cancel"]}
+{"id":"M64-real","title":"M64 · 65580 真实窗口","scope":"按可行字限制单侧投影函数和，允许同字重复计权。","src":"experiments/M64/cases/real.json","uses":["tool:X28-price","tool:M64-exact","fiber:M64-real"],"targets":["M64","fact:M64-price.capacity"]}
+{"id":"M64-rolled","title":"M64 · 65580 循环错开","scope":"按可行字限制单侧投影函数和，允许同字重复计权。右端四位循环错开一个起点。","src":"experiments/M64/cases/rolled.json","uses":["tool:X28-price","tool:M64-exact","fiber:M64-rolled"],"targets":["M64","fact:M64-price.roll"]}

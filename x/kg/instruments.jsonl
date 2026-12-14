@@ -102,3 +102,8 @@
 {"id":"X28-price","verdict":"combo","from":"X27 的目标核、线性规划对偶、Bland 枢轴与 Charnes–Cooper 变换","does":"给带区间的非负表或任意维读数核求有理界。返回达到边界的点和行乘子，支持删观测、误差成本、无界和不可行证书。","src":"x/kg/price.py"}
 {"id":"X28-limits","verdict":"combo","from":"一维筛延迟方程、Buchstab 恒等式和向外取整的矩形积分","does":"固定阈值下包住单端质量和筛系数，编译反射表、覆盖率及单标记消去的误差。","src":"experiments/X28/limits.py"}
 {"id":"X28-parity","verdict":"combo","from":"Selberg 奇偶样本与 X22 两端共同形变","does":"在同一形状模型上检验单边筛和三条联合条件，分别保存无素数对、有少量和乘积表三组界。","src":"experiments/X28/parity.py"}
+{"id":"M64-shift","verdict":"combo","from":"M60-words 与解离列的三值差分","does":"按最大平移量搜素数掩码。验单列可辨识性、删列、最小读数数目与整数格模仿。","src":"experiments/M64/design.py"}
+{"id":"M64-price","verdict":"combo","from":"M62-weigh、独立集与二分图匹配","does":"从给定支持构造一致上界、反对角与相邻交换的对偶证书。","src":"experiments/M64/support_price.py"}
+{"id":"M64-exact","verdict":"combo","from":"带符号投影、单纯形表和整数验算","does":"用共享分母保存估计器与对偶原子。用全部混合投影独立复核最优值。","src":"experiments/M64/exact.py"}
+{"id":"M64-uso","verdict":"combo","from":"唯一汇定向、整数依赖秩与真实起点","does":"穷举三位定向对，先消共同质量再验可行性，比较最佳值与支撑极小依赖。","src":"experiments/M64/orient.py"}
+{"id":"M64-fibers","verdict":"combo","from":"最小击中集、条件熵、投影边际和 X26 角色帧","does":"把带标签实例作为图节点。重放删列、模数、异目标同值证人及相同边际不同合计的多行对照。","src":"x/kg/fibers.py"}

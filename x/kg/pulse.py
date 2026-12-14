@@ -78,6 +78,9 @@ def evidence(db, key):
     kind, title, raw, path = _node(db,key)
     if kind=='il':
         title = raw
+    elif kind=='fiber':
+        d = json.loads(raw)
+        title = [d['target'],d['scope'],d['n'],'python3 x/kg fibers '+d['id']+' --minimum']
     elif kind in ('knowledge','instrument','coord','reverse','paper','reading','adversary','certificate'):
         d = json.loads(raw)
         if kind=='knowledge':
@@ -132,16 +135,18 @@ def lanes(db, seeds, question, readings):
     # Independent candidates. A correction replaces its predecessor even when
     # only the predecessor is mentioned in the task.
     ordered = dict.fromkeys(seeds)
-    facts, moves, negative, old = {}, {}, {}, set()
+    # Keep the task's own falsification tables ahead of incidental neighbors.
+    negative = dict.fromkeys(k for k in ordered if k.startswith('fiber:'))
+    facts, moves, old = {}, {}, set()
     for key in ordered:
         for rel, dst in db.execute("""select rel,b from edge where a=?
-                and (rel in ('compares','exit','uses','records','source:countermodel')
+                and (rel in ('compares','exit','uses','records','source:countermodel','replay')
                 or rel like 'grow:%') order by rel,b""",(key,)):
             if dst.startswith('fact:'):
                 facts[dst] = None
             if rel.startswith('grow:') or dst.startswith(('coord:','tool:')):
                 moves[dst] = None
-            if rel=='source:countermodel':
+            if rel in ('source:countermodel','replay'):
                 negative[dst] = None
         if key.startswith('fact:'):
             facts[key] = None

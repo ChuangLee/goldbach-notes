@@ -213,3 +213,22 @@ echo '{"mode":"margins","m":[[33,8,8],[25,33,8],[8,25,33]],"row":[33,8,8],"col":
 这个三组例子最少 10 对，任何单次切分至多给 9。详见 [X28 第七节](research-X28.md)。`certificate` 节点只核输入表的有限结论，数论前提单列在 `fact` 和 IL 中。`grow --check-values` 另查测量文件与字段，`grow --compare` 在筛限不同时保留差异并不给出增量。
 
 图谱增长后，历史阅读卡可能离开原来的 4096 字节窗口。回放时可用 `pulse.frame_for_reads(db, focus, role, reads)`，按需扩至 8192、16384、32768 字节。可指定上限。只接受该角色在新窗口内实际取到的卡，缺项时列出编号。合并仍逐份核对窗口与引用。
+
+### M64 · 有标签的反例与分开的投影
+
+```sh
+python3 x/kg fibers
+python3 x/kg fibers X27-clash --minimum
+python3 x/kg fibers M61-corners --only A B C
+python3 x/kg fibers M64-six --at 54 --minimum
+python3 x/kg fibers M64-five --mix 1 -2 -1 1 1 --mod 6
+python3 x/kg fibers M64-32768 --minimum
+python3 x/kg fibers M64-real
+python3 x/kg fibers M64-rolled
+```
+
+`fibers/*.json` 各记一张表。`rows` 每行是样本名、整数目标、按 `reads` 排列的整数读数。`refs` 指向图中来源，`sources` 记实验 JSON 相对路径及 SHA-256。查询时核对输入摘要，索引不执行实验程序。`python3 experiments/M64/panels.py` 复核八张表内容，更新数据后加 `--write` 重建。新表通过 `replay` 边进入 `pulse` 的对手视图。
+
+`ambiguous` 计目标不同且联合读数无法区分的样本总数。`conditional_bits` 用表内行等权计算目标在联合读数下的条件熵。`--at` 限定该样本所在格，求最小列集时仍与全表的异目标行比较。`--minimum` 把每对异目标行的可区分列作为一条边，删除含有更小边的边，再枚举最小基数击中集和每条保留边的一对证人。返回 `null` 表示全部列也不够，零表示目标恒定。最坏时间随列数指数增长。`--mix` 按指定顺序先线性合并，`--mod` 再逐列取余。求最小列集只用原列。
+
+可选 `contrast` 指定两个等长非空样本名列表，允许重复计数。未指定 `--at` 时同时报告各列总和、各列直方图、联合元组直方图是否相同。若各列直方图相同，`additive_lower` 是两组目标均值之差绝对值的一半，约束各读数分别作用任意函数后相加的最坏误差。重新混合会改变可用函数类。表的适用范围见 `scope`，全域结论另见 [M64](../../experiments/M64/PRICE.md)。

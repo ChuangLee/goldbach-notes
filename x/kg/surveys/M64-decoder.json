@@ -1,0 +1,369 @@
+{
+  "id": "M64-decoder",
+  "date": "2026-12-14",
+  "question": "保留右端物理地址，只读若干异位素数配对合计，可以锁定某个指定位置吗？",
+  "targets": [
+    "M64",
+    "M60",
+    "M61",
+    "tool:M64-shift",
+    "rev:M64read",
+    "il:71b591"
+  ],
+  "aliases": [
+    "有向割",
+    "交叉集合对",
+    "dissociated set",
+    "bounded subset sum",
+    "单列称重",
+    "平移配对",
+    "Goldbach",
+    "整数缺格"
+  ],
+  "queries": [
+    "directed cuts cover consecutive arcs characteristic sets Sperner digraph",
+    "cross intersecting set pairs disjoint Bollobas supersaturation",
+    "dissociated bases ternary differences detection matrix spring scale coin weighing hypercube",
+    "affine semigroup holes nonnormal edge polytopes odd cycle condition",
+    "shifted Goldbach representations weighted difference telescoping inverse Goldbach Cesàro"
+  ],
+  "scope": "区分弧存在、整数计数、完整字和聚合后整数。有限搜索上下界按掩码限制登记。",
+  "next": "限制左端只能用公共的固定小因子标记，核算加权后每一个同址系数。",
+  "reading_log": {
+    "read": [
+      "paper:Krone-cuts",
+      "paper:FG-setpairs",
+      "paper:M64-disjoint",
+      "paper:M64-diss",
+      "paper:M64-Sanders",
+      "paper:M64-dim",
+      "paper:M64-spring",
+      "paper:M64-bridge",
+      "paper:OH-edges",
+      "paper:KLRY-holes",
+      "paper:M64-inverse",
+      "paper:M64-Cesaro"
+    ],
+    "reused": [
+      "paper:SS-binary",
+      "paper:Stonek-SNF",
+      "paper:Nelson-GR"
+    ],
+    "pending": []
+  },
+  "facts": [
+    {
+      "id": "cuts",
+      "relation": "same",
+      "statement": "[推过] 零对角配对可行恰等于有向割覆盖数不超过副本数。",
+      "scope": "只给正弧，允许其他弧任意，二元抽象副本。",
+      "locator": "CHAIN.md 第一节，Krone p.1。",
+      "sources": [
+        "paper:Krone-cuts",
+        "M64"
+      ],
+      "targets": [
+        "rev:M64read"
+      ],
+      "steps": [
+        {
+          "from": "il:71b591",
+          "kind": "translate",
+          "move": "把每条弧的副本号作为颜色。",
+          "guard": "相邻弧同色意味着同址出现两端。"
+        }
+      ],
+      "map": "i→j 对应左集合 A_i 与右集合 B_j 的交。副本号对应割的编号，零配对要求 A_i 与 B_i 不交。"
+    },
+    {
+      "id": "cost",
+      "relation": "local",
+      "statement": "[推过] 全部双向都要求正，b 是中间层大小。超过 b 个顶点后，最低同址重合数 n−b+1。",
+      "scope": "k≥2，允许不同顶点有同型集合，按交集大小计。",
+      "locator": "CHAIN.md 反链等号与删一集构造。",
+      "sources": [
+        "paper:FG-setpairs",
+        "paper:M64-disjoint",
+        "M64"
+      ],
+      "targets": [
+        "rev:M64read"
+      ],
+      "steps": [
+        {
+          "from": "fact:M64-decoder.cuts",
+          "kind": "derive",
+          "move": "用无重合顶点的最大反链逼出多付的一单位。",
+          "guard": "当恰取满中间层时额外顶点至少重合两次。"
+        }
+      ]
+    },
+    {
+      "id": "five",
+      "relation": "local",
+      "statement": "[推过] 五次平移计数的整数线性组合等于 3Y8+Y0−Y1，阈值二精确恢复唯一普遍可解码位。",
+      "scope": "M60 八行加 3，每字一个自己的偶数。只查九行，非完整分拆总数。",
+      "locator": "RESULTS.md 五次读回，check.json five。",
+      "sources": [
+        "paper:M64-diss",
+        "paper:M64-Sanders",
+        "paper:M64-dim",
+        "paper:M64-spring",
+        "paper:M64-bridge",
+        "M60",
+        "tool:M64-shift",
+        "il:cac87f",
+        "fiber:M64-five"
+      ],
+      "targets": [
+        "rev:M64read"
+      ],
+      "steps": [
+        {
+          "from": "il:71b591",
+          "kind": "test",
+          "move": "只排除改变目标位的三值差，再由真实左端素性合成各行。",
+          "guard": "读数中仍包含目标右端的素性。"
+        }
+      ],
+      "measure": {
+        "metric": "joint_cells",
+        "target": {
+          "sites": 9,
+          "words": 512,
+          "origin": "M60",
+          "target": 8
+        },
+        "domain": {
+          "design": "five",
+          "max_shift": 4558
+        },
+        "file": "experiments/M64/check.json",
+        "sha256": "97ee0844788ef7b65774cc706482ae4ef193306d15f814bf13d1ae4c06e4f3ac",
+        "at": [
+          "five",
+          "cells"
+        ],
+        "value": 354
+      }
+    },
+    {
+      "id": "four",
+      "relation": "boundary",
+      "statement": "[数值] 八个非目标签名均非零且互异时，四行的全部 6435 种列集都覆盖每一种目标列的三值差，五次最少。",
+      "scope": "四次下界允许任意行宽，少于四行时非零签名不足。",
+      "locator": "design.py four_bound，design.json four。",
+      "sources": [
+        "tool:M64-shift",
+        "il:cac87f"
+      ],
+      "targets": [
+        "rev:M64read"
+      ],
+      "steps": [
+        {
+          "from": "fact:M64-decoder.five",
+          "kind": "derive",
+          "move": "转列集并枚举所有三值差，利用 18 进制避免进位混淆。",
+          "guard": "去掉互异非零限制后不能沿用下界。"
+        }
+      ],
+      "measure": {
+        "metric": "column_sets",
+        "target": {
+          "sites": 9,
+          "words": 512,
+          "origin": "M60",
+          "target": 8
+        },
+        "domain": {
+          "reads": 4,
+          "distinct_nonzero": true
+        },
+        "file": "experiments/M64/design.json",
+        "sha256": "b7ed39da32754dec32b9475113f2fe8f012026fb7f5afa52ebf288622d492e05",
+        "at": [
+          "four"
+        ],
+        "value": 6435
+      }
+    },
+    {
+      "id": "center",
+      "relation": "local",
+      "statement": "[数值] 六次平移在字 54 读到六个 2。强制末位零时有全半解和有符号整数解，无二值解。删任意一次均有真实模仿。",
+      "scope": "假解须同时满足格和逐变量上下界。",
+      "locator": "check.json six.signed 与 drop，RESULTS.md 六次。",
+      "sources": [
+        "paper:OH-edges",
+        "paper:KLRY-holes",
+        "paper:SS-binary",
+        "paper:Stonek-SNF",
+        "fiber:M64-six",
+        "il:adb61d"
+      ],
+      "targets": [
+        "rev:M64read"
+      ],
+      "steps": [
+        {
+          "from": "fact:M64-decoder.five",
+          "kind": "branch",
+          "move": "把无目标分数模仿钉在正中心，同时寻找整数提升和删项模仿。",
+          "guard": "上界一不可去掉，图边多面体与无界半群判据不能直接代入。"
+        }
+      ],
+      "measure": {
+        "metric": "joint_cells",
+        "target": {
+          "sites": 9,
+          "words": 512,
+          "origin": "M60",
+          "target": 8
+        },
+        "domain": {
+          "design": "six",
+          "max_shift": 23800
+        },
+        "file": "experiments/M64/check.json",
+        "sha256": "97ee0844788ef7b65774cc706482ae4ef193306d15f814bf13d1ae4c06e4f3ac",
+        "at": [
+          "six",
+          "cells"
+        ],
+        "value": 496
+      }
+    },
+    {
+      "id": "mincenter",
+      "relation": "boundary",
+      "statement": "[数值] 中心条件的 2598960 个五行组合中 16968 个能解码，保留八个互异非零非目标签名后为零。",
+      "scope": "每行选四个非目标地址，固定字 54，全部读二。",
+      "locator": "design.json centered。",
+      "sources": [
+        "tool:M64-shift",
+        "fiber:M64-six"
+      ],
+      "targets": [
+        "rev:M64read"
+      ],
+      "steps": [
+        {
+          "from": "fact:M64-decoder.center",
+          "kind": "test",
+          "move": "对所有行掩码按字 54 和行宽筛选，再逐五元子集验列。",
+          "guard": "极小性依赖中心输入及行宽。"
+        }
+      ],
+      "measure": {
+        "metric": "decodable_clean_sets",
+        "target": {
+          "sites": 9,
+          "words": 512,
+          "origin": "M60",
+          "target": 8
+        },
+        "domain": {
+          "word": 54,
+          "reads": 5,
+          "nuisance_width": 4,
+          "distinct_nonzero": true
+        },
+        "file": "experiments/M64/design.json",
+        "sha256": "b7ed39da32754dec32b9475113f2fe8f012026fb7f5afa52ebf288622d492e05",
+        "at": [
+          "centered",
+          "clean"
+        ],
+        "value": 0
+      }
+    },
+    {
+      "id": "pool",
+      "relation": "rejected",
+      "statement": "[数值] 单字可辨不保证相加后目标和可辨。两对实际字的六列之和完全相同，第九位总数分别为二和零。",
+      "scope": "字 0、54 对 329、384，各字使用自己的偶数。",
+      "locator": "check.json six.two_panel。",
+      "sources": [
+        "il:41dd01",
+        "fiber:M64-six"
+      ],
+      "targets": [
+        "rev:M64read"
+      ],
+      "steps": [
+        {
+          "from": "fact:M64-decoder.center",
+          "kind": "break",
+          "move": "先合计两份实际读数，再寻异目标同值对。",
+          "guard": "各列总和相同弱于各列分布相同。"
+        }
+      ]
+    },
+    {
+      "id": "chain",
+      "relation": "local",
+      "statement": "[推过] 左侧素性选平移后，整段五个计数合并得 3G(N)−P(N−33)，每一项属于不同于 N 的和。",
+      "scope": "N≥6 偶。按 t 和九行计重，正偶平移可切换备用。",
+      "locator": "CHAIN.md 整段，chain.json。",
+      "sources": [
+        "paper:M64-inverse",
+        "paper:M64-Cesaro",
+        "paper:Nelson-GR",
+        "il:b02ee3",
+        "M64"
+      ],
+      "targets": [
+        "rev:M64read"
+      ],
+      "steps": [
+        {
+          "from": "fact:M64-decoder.five",
+          "kind": "derive",
+          "move": "让非目标差成为相邻奇地址的望远镜差。",
+          "guard": "左侧选行已用到 3+t 的素性。"
+        }
+      ],
+      "measure": {
+        "metric": "verified_even_inputs",
+        "target": {
+          "object": "ordered pairs",
+          "step": 2
+        },
+        "domain": {
+          "menu": "chain",
+          "audit": "integer coefficients"
+        },
+        "file": "experiments/M64/chain.json",
+        "sha256": "c99b13592799eea1466bf6023ebfa425bd966f63ff8b5e1147089df7064b1a55",
+        "at": [
+          "checked"
+        ],
+        "value": 133
+      }
+    },
+    {
+      "id": "pay",
+      "relation": "boundary",
+      "statement": "[推过] 对任意右字，统一误差区间宽度小于目标倍数时，同一合并权只能服务同一个左字。",
+      "scope": "不加截距。逐左字可加截距时用对称差宽度界。",
+      "locator": "CHAIN.md 误差的精确定价。",
+      "sources": [
+        "il:b02ee3",
+        "M64",
+        "fact:M62-weight.derivative"
+      ],
+      "targets": [
+        "rev:M64price"
+      ],
+      "steps": [
+        {
+          "from": "fact:M64-decoder.chain",
+          "kind": "break",
+          "move": "左右差集各取一次指示向量，找出必须重新带入的左位。",
+          "guard": "该界用自由右端，真实算术支持需重算。"
+        }
+      ]
+    }
+  ]
+}

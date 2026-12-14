@@ -8,6 +8,7 @@ import growth
 import pulse
 import relay
 import weave
+import fibers
 import weigh
 import price
 
@@ -28,6 +29,13 @@ def arguments():
     mode = sub.add_mutually_exclusive_group()
     mode.add_argument('--expand',action='store_true',help='列出指定权重乘积的各项和无配对约束下的展开')
     mode.add_argument('--margins',action='store_true',help='从两行两列的容量与两份边际和求最少配对')
+    sub = cmds.add_parser('fibers',help='重放真实样本，找异目标同读数的证人和最少观测')
+    sub.add_argument('panel',nargs='?')
+    sub.add_argument('--at',help='只检查给定样本所在的格')
+    sub.add_argument('--only',nargs='*',help='只读指定列，空列表表示不读')
+    sub.add_argument('--mix',nargs='+',type=int,help='按列顺序取一个整数线性组合')
+    sub.add_argument('--mod',type=int)
+    sub.add_argument('--minimum',action='store_true',help='枚举所有最小列集和必要约束')
     sub = cmds.add_parser('price', help='精确求解小型观测表，或独立验算保存的证书')
     sub.add_argument('source', help='问题 JSON 路径、- 或 @案例名')
     sub.add_argument('--check', nargs='?', const='', help='证书文件，省略文件时验证入库案例')
@@ -210,6 +218,10 @@ def run(a):
         return out
     db = connect(a.cmd=='build')
     try:
+        if a.cmd=='fibers':
+            if not a.panel and (a.only is not None or a.mix or a.mod is not None or a.at is not None or a.minimum):
+                raise ValueError('supply a panel id')
+            return fibers.query(db,a.panel,only=a.only,at=a.at,mix=a.mix,mod=a.mod,minimum=a.minimum)
         if a.cmd=='adversary':
             return relay.status(db)
         if a.cmd=='pulse':
