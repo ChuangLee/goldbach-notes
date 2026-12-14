@@ -50,7 +50,9 @@ def arguments():
     sub = cmds.add_parser('grow',help='跨题待查来源，或从给定节点沿有条件的操作向前走')
     sub.add_argument('seed',nargs='?')
     sub.add_argument('--to',dest='goal')
-    sub.add_argument('--depth',type=int,default=16,choices=range(1,33))
+    sub.add_argument('--depth',type=int,help='默认向前展开 16 步，指定 --to 则自动查到目标。仅给 --to 时回溯起点。')
+    sub.add_argument('--compare',nargs=2,metavar=('LEFT','RIGHT'),help='核对两份实验数值、任务和搜索条件')
+    sub.add_argument('--check-values',action='store_true',help='核对登记实验的 JSON、SHA-256 和实际取值')
     sub.add_argument('-k','--limit',type=int,default=6)
     for command in ('find','bridges','next','start'):
         sub = cmds.add_parser(command)
@@ -203,6 +205,14 @@ def run(a):
         if a.cmd=='sources':
             return source_map(db,a.key)
         if a.cmd=='grow':
+            if a.compare or a.check_values:
+                import measure
+                if (a.compare and a.check_values) or a.seed or a.goal or a.depth is not None:
+                    raise ValueError('choose one of a route, --compare or --check-values')
+                return measure.compare(db,*a.compare) if a.compare else measure.audit(db)
+            if (a.depth is not None and a.depth<1) or a.limit<1:
+                raise ValueError('depth and limit must be positive')
+            if a.goal and not a.seed:return growth.origins(db,a.goal,a.depth,a.limit)
             return growth.explore(db,a.seed,a.goal,a.depth,a.limit)
         if a.cmd=='prior':
             if a.export:

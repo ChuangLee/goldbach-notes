@@ -73,9 +73,8 @@ def entries(db,seeds):
         group by a order by count(*) desc,a""") if k in starts]
 
 
-def explore(db,seed=None,goal=None,depth=16,limit=6):
-    if goal and not seed:
-        raise ValueError('--to needs a starting node')
+def graph(db):
+    """Keep only declared moves, excluding both endpoints of a retired step."""
     retired={r for r, in db.execute("select b from edge where rel='supersedes'")}
     facts={}
     moves=defaultdict(list)
@@ -87,34 +86,97 @@ def explore(db,seed=None,goal=None,depth=16,limit=6):
             if step['from'] in retired:continue
             moves[step['from']].append((fid,step))
             kinds[step['kind']]+=1
+    return retired,facts,moves,kinds
+
+
+def _check(db,retired,*keys):
+    for key in keys:
+        if key is not None and not db.execute("select 1 from node where id=?",(key,)).fetchone():
+            raise ValueError('unknown node '+str(key))
+        if key in retired:
+            raise ValueError('superseded node, check prior '+key)
+
+
+def _bfs(moves,start):
+    """One predecessor for replay, all shortest path counts. Cycles never add length."""
+    distance={start:0}
+    ways={start:1}
+    first={}
+    todo=deque([start])
+    while todo:
+        k=todo.popleft()
+        for dst,step in moves.get(k,()):
+            if dst not in distance:
+                distance[dst]=distance[k]+1
+                first[dst]=(k,step)
+                ways[dst]=0
+                todo.append(dst)
+            if distance[dst]==distance[k]+1:
+                ways[dst]+=ways[k]
+    return distance,ways,first
+
+
+def _reverse(moves):
+    back=defaultdict(list)
+    for k,nexts in moves.items():
+        for dst,step in nexts:
+            back[dst].append((k,step))
+    return back
+
+
+def origins(db,goal,depth=None,limit=6):
+    """Walk back to active sources. No invented source for a rootless cycle."""
+    retired,_,moves,_=graph(db)
+    _check(db,retired,goal)
+    back=_reverse(moves)
+    distances,ways,_=_bfs(back,goal)
+    roots=sorted((d,k) for k,d in distances.items() if k not in back and k!=goal)
+    shown=[dict(seed=k,distance=d,shortest=ways[k]) for d,k in roots
+           if depth is None or d<=depth]
+    return dict(goal=goal,ancestors=len(distances)-1,roots=len(roots),within_depth=len(shown),
+                origins=shown[:limit],scope='只沿有效的研究操作回溯。选择起点后用 grow 起点 --to 终点查看逐步前提。')
+
+
+def explore(db,seed=None,goal=None,depth=None,limit=6):
+    if goal and not seed:
+        raise ValueError('--to needs a starting node')
+    retired,facts,moves,kinds=graph(db)
     if not seed:
         pending=frontier(db)
         return dict(active_facts=len(facts),steps=sum(kinds.values()),by_kind=dict(kinds),
                     origins=sorted(k for k in moves if k not in facts),
                     pending_works=len(pending),candidates=pending[:limit],
                     scope='同一来源跨两处以上，尚无阅读卡。按记录分组，待查是否同一操作。')
-    for key in (seed,goal):
-        if key and not db.execute("select 1 from node where id=?",(key,)).fetchone():
-            raise ValueError('unknown node '+key)
-        if key in retired:
-            raise ValueError('superseded node, check prior '+key)
-    # First visit fixes a shortest path. Reusing the same fact never lengthens it.
-    todo=deque([seed])
-    paths={seed:[]}
-    while todo:
-        key=todo.popleft()
-        if len(paths[key])>=depth:continue
-        for fid,step in moves.get(key,()):
-            if fid in paths:continue
-            f=facts[fid]
-            hop=dict(step,to=fid,relation=f['relation'],statement=f['statement'],
-                     scope=f['scope'],sources=f['sources'],locator=f['locator'])
-            paths[fid]=paths[key]+[hop]
-            todo.append(fid)
+    _check(db,retired,seed,goal)
+    if depth is None and goal is None:depth=16
+    distances,ways,first=_bfs(moves,seed)
+    visible={k for k,d in distances.items() if depth is None or d<=depth}
+
+    def replay(k):
+        steps=[]
+        while k!=seed:
+            f=facts[k]
+            prev,step=first[k]
+            steps.append(dict(step,to=k,relation=f['relation'],statement=f['statement'],
+                              scope=f['scope'],sources=f['sources'],locator=f['locator']))
+            k=prev
+        return steps[::-1]
+
+    info={}
     if goal:
-        ends=[goal] if goal in paths else []
+        ends=[goal] if goal in visible else []
+        status='found' if ends else ('depth_limit' if goal in distances else 'unreachable')
+        shared=[]
+        if ends:
+            back,counts,_=_bfs(_reverse(moves),goal)
+            # A node is on every shortest path iff the product of the number of
+            # shortest prefixes and suffixes equals the total for this pair.
+            shared=[k for k,d in distances.items() if k not in (seed,goal) and k in back
+                    and d+back[k]==distances[goal] and ways[k]*counts[k]==ways[goal]]
+        info=dict(status=status,distance=distances.get(goal),shortest=ways.get(goal,0),
+                  shared_shortest=shared)
     else:
-        ends=sorted((k for k in paths if k!=seed),key=lambda k:(bool(moves.get(k)),-len(paths[k]),k))
-    return dict(seed=seed,goal=goal,depth=depth,reached=len(paths)-1,
-                paths=[dict(end=k,steps=paths[k]) for k in ends[:limit]],
+        ends=sorted(visible-{seed},key=lambda k:(bool(moves.get(k)),-distances[k],k))
+    return dict(seed=seed,goal=goal,depth=depth,reached=len(visible)-1,**info,
+                paths=[dict(end=k,steps=replay(k)) for k in ends[:limit]],
                 scope='操作路线。每一步需逐项满足 guard，类比、线索和反例只供选题。')
