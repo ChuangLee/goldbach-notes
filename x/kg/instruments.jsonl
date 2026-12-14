@@ -159,3 +159,8 @@
 {"id":"X34-address","verdict":"combo","from":"对数损失、共享权重、已使用的证据地址","does":"给文字、上下文、来源和时间等 17 种读法分别定价，在一行全部打分后用真实首次访问更新权重。","src":"x/kg/address.py"}
 {"id":"X34-read","verdict":"combo","from":"引用预测、实际文字成本、定向后继","does":"把首次访问、直接原句、异语种证据和已有勘误同时交回，文字不足就保留地址并标记缺额。","src":"x/kg/reading.py"}
 {"id":"X34-mind","verdict":"combo","from":"按列编码、IL 内容地址、短引用","does":"把七类记录的判断、条件、边界及内部来源和步骤一次打包，逐字段还原再检查摘要。","src":"x/kg/kernel.py"}
+{"id":"X34-revise","verdict":"combo","from":"剩余语言、最小割、按元收费","does":"比较两组状态，给出使目标首次不同的撤回数和动作。按分块直方图编码并直接更新。","src":"x/kg/pivotal.py"}
+{"id":"X34-balance","verdict":"combo","from":"保号整核、基本平行多面体","does":"从一到四个二值边际产生全部中心放大问题的不可分多重集和最小支持。","src":"x/kg/balance.py"}
+{"id":"X34-recover","verdict":"combo","from":"割的并与区分延续","does":"用已知问题恢复目标的全部追加回答，或给出任何追加都区分不开的两个输入。","src":"x/kg/pivotal.py"}
+{"id":"X34-layer","verdict":"combo","from":"并封闭族的基、反链分层、按结果选问","does":"从多组单调问题合成保持相同未来区分的最少问题种类，分开计算当场读数。","src":"x/kg/observer.py"}
+{"id":"X34-union","verdict":"combo","from":"集合族决策图、生成集、单点撤回","does":"从允许缺项的割生成全部状态上界，按图精确计数、编码并从编码继续操作。","src":"x/kg/unioncode.py"}

@@ -32,6 +32,9 @@
     "twins":"p=m>=3 -> two binary supports with equal spectra and unequal reuse thresholds",
     "future":"{states:{id:[value,{action:[cost,id]}]},pairs:[[id,id]]}, p=null or enabled action list -> quotient and shortest distinguishing operations",
     "inquire":"{rows,labels,weights?,prices?} -> optimal adaptive tree by weighted loss, then worst cost, then column id, or a collision",
+    "branches":"rev:R0 -> per-child contributions to surviving minimal routes with a joint feasibility check",
+    "layer":"named or ordered support families -> minimum monotone probes preserving all future distinctions in both directions. p=summary, null for program, {at:[...],t?} for class maximum and answers, {now:[...]} for adaptive current reads",
+    "encode":"support families, p={t?,single?,start?|packet?,ops?} -> ZDD class count and width, or incremental encoded answers. single=true takes one predicate with factored cuts. Erasing consumes one unit",
     "balance":"p=1..4 -> complete finite primitive degrees for all centered scales, each active word usable q times",
     "revise":"monotone minimal supports, p=null -> all budgets. p={left,right?,t?} -> equivalence and least paid distinction. p={start|packet,t?,ops?} -> encoded trace. Each operation [add|erase,atom], t is an initial erasure budget.",
     "recover":"list of monotone support families and a target family -> union recipe for all future additions, or a pair of states inseparable by any old addition but differing at the target",
@@ -55,6 +58,9 @@
     ["term:edge-sites","term:stop"],
     ["term:root","term:revision","term:levels"],
     ["term:four-atoms","term:unit-menu","term:all-from-one"],
+    ["term:rules36","term:routes36","term:dormant","term:opened"],
+    ["term:branches","term:branch-summary","term:branch-state","term:now"],
+    ["term:unit","term:twice","term:thrice","term:scale-layer"],
     ["term:partial-menu","term:partial-two","term:isolated"]
   ]
 }
