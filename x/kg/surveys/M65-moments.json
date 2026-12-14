@@ -1,0 +1,501 @@
+{
+  "id": "M65-moments",
+  "date": "2026-12-14",
+  "question": "哪些低阶交集能确定零命中数的正性，单次乘积能否跨尺度复用？",
+  "targets": [
+    "M65",
+    "M63",
+    "X28",
+    "X29",
+    "task:rough-joint-count",
+    "task:hit-product"
+  ],
+  "aliases": [
+    "binomial moments",
+    "bivariate Bonferroni",
+    "整数零表",
+    "Prouhet",
+    "格枚举",
+    "低秩",
+    "crossed moments",
+    "秩一",
+    "同址乘积",
+    "部分聚合"
+  ],
+  "queries": [
+    "prior Bonferroni, discrete moment, Prouhet, volume trades, short vector enumeration",
+    "prior minimal keys, hitting set, rank one, feature selection, separable cost",
+    "bivariate discrete moment higher univariate moments Mádi-Nagy Prékopa min algorithm",
+    "height one vanishing at 1, norm, Prouhet, exact Fincke Pohst enumeration"
+  ],
+  "scope": "筛后中段的命中数表。分开有理松弛、整数重排和真实物理地址。",
+  "next": "估计真实加权乘积相对公开类内独立重排的偏差，先分开模积超长的项。",
+  "reading_log": {
+    "read": [
+      "paper:M65-DMP",
+      "paper:M65-Multi",
+      "paper:M65-Biv",
+      "paper:M65-Min",
+      "paper:M65-Agg",
+      "paper:M65-Uni",
+      "paper:M65-Shape",
+      "paper:M65-PTE",
+      "paper:M65-CR",
+      "paper:M65-Enum",
+      "paper:M65-FP"
+    ],
+    "reused": [
+      "paper:HS-Bonferroni",
+      "paper:RY-bounded",
+      "paper:GKKK-trades",
+      "paper:Krotov-gaps",
+      "paper:M64-cost",
+      "paper:M64-reduct",
+      "paper:BHT-hitting",
+      "paper:X29-Stitch",
+      "paper:X29-AWM",
+      "paper:Nelsen-FH",
+      "paper:Ford-FL"
+    ],
+    "pending": [
+      "paper:M65-Higher"
+    ]
+  },
+  "facts": [
+    {
+      "id": "prior",
+      "relation": "component",
+      "statement": "二族事件计数上的逐点多项式界给出二元矩界，允许另加更高阶边际。",
+      "scope": "非负质量。容许概率分布的结果不自动给整数实现。",
+      "locator": "Mádi-Nagy 与 Prékopa 定理 2.3、第 4 节和 2004 年论文 pp.229–230",
+      "sources": [
+        "paper:M65-DMP",
+        "paper:M65-Multi",
+        "paper:M65-Biv",
+        "paper:M65-Min",
+        "paper:M65-Agg",
+        "paper:HS-Bonferroni",
+        "paper:Ford-FL"
+      ],
+      "targets": [
+        "M65",
+        "M63",
+        "X28",
+        "tool:M65-moments"
+      ],
+      "steps": [
+        {
+          "from": "fact:M63-proof.joint",
+          "kind": "translate",
+          "move": "取两个端点的大素因子整除事件，按其发生数聚合。",
+          "guard": "同址计数，次数按不同素因子。"
+        }
+      ]
+    },
+    {
+      "id": "shape",
+      "relation": "rejected",
+      "statement": "两份单峰资料额外约束分布，第三族的推广待查。",
+      "scope": "本轮允许所有匹配报告的表。",
+      "locator": "两份单峰论文摘要与 RRR 15-2007 式 (1.2)，高维论文摘要入口",
+      "sources": [
+        "paper:M65-Uni",
+        "paper:M65-Shape",
+        "paper:M65-Higher"
+      ],
+      "targets": [
+        "M65",
+        "X28"
+      ],
+      "steps": [
+        {
+          "from": "fact:M65-moments.prior",
+          "kind": "branch",
+          "move": "将形状假设单列。",
+          "guard": "没有额外单峰输入时删除。"
+        }
+      ]
+    },
+    {
+      "id": "lattice",
+      "relation": "local",
+      "statement": "[证过] 命中数在 0 到 14，知道至十二、十三阶时，首次整数歧义的表长分别为 1716、8192。保留全边际及对应混合项也达到。",
+      "scope": "任意整数表，尚未把最短表嵌到固定 N。",
+      "locator": "lattice.py 的 shortest、lift 与 RESULTS.md",
+      "sources": [
+        "paper:M65-PTE",
+        "paper:M65-CR",
+        "paper:M65-Enum",
+        "paper:M65-FP",
+        "paper:GKKK-trades",
+        "paper:Krotov-gaps",
+        "tool:M65-lattice"
+      ],
+      "targets": [
+        "M65",
+        "il:344635",
+        "il:50d43e"
+      ],
+      "steps": [
+        {
+          "from": "fact:M65-moments.prior",
+          "kind": "derive",
+          "move": "把在一处消失的阶数变成等矩整数核，对正负质量求最短。",
+          "guard": "固定次数，整数系数可大于一，二元提升另核对。"
+        }
+      ]
+    },
+    {
+      "id": "windows",
+      "relation": "local",
+      "statement": "[证过] 同一个 N 的两段三行窗口保持完整边际与二阶交集，分别有零对和一对。",
+      "scope": "N=33554434，真实连续过筛地址。",
+      "locator": "panels.json windows 与 sample.py check_windows",
+      "sources": [
+        "paper:RY-bounded",
+        "tool:M65-middle"
+      ],
+      "targets": [
+        "M65",
+        "il:3faeb5"
+      ],
+      "steps": [
+        {
+          "from": "fact:M65-moments.lattice",
+          "kind": "test",
+          "move": "把抽象差表改为同一偶数上的短窗，逐素数复核。",
+          "guard": "每窗列出全部连续过筛地址。"
+        }
+      ]
+    },
+    {
+      "id": "four",
+      "relation": "boundary",
+      "statement": "[数值] 保留边际和至四阶混合项后，27 枚有整数零表，另 5 枚有严格正下界。",
+      "scope": "32 个实测中段。第一处失败 33554508 的整数下界达到 2062。",
+      "locator": "panels.json dual4、results.json 第六个留出报告",
+      "sources": [
+        "tool:M65-moments",
+        "tool:M65-expect",
+        "proc:M65-fails"
+      ],
+      "targets": [
+        "M65",
+        "il:31f5a3",
+        "il:2b2186"
+      ],
+      "steps": [
+        {
+          "from": "fact:M65-moments.windows",
+          "kind": "test",
+          "move": "保存完整边际，比较对偶证书与整数原表。",
+          "guard": "能重排命中标签不代表新表符合定和。"
+        }
+      ],
+      "measure": {
+        "file": "experiments/M65/results.json",
+        "sha256": "aaa04a179723a641aa7b0b46e205db3dd8b1a0ab0c0bf205b4fe9741568ca7c3",
+        "target": {
+          "base": 33554432,
+          "offset": "66..128 step 2",
+          "z": 7,
+          "world": "actual"
+        },
+        "domain": {
+          "N": 33554508,
+          "family": "mixed",
+          "degree": 4
+        },
+        "metric": "first_integer_minimum",
+        "at": [
+          "tests",
+          5,
+          "int4_upper"
+        ],
+        "value": 2062
+      }
+    },
+    {
+      "id": "five",
+      "relation": "local",
+      "statement": "[证过] 固定五次下多项式在整数支撑上有效。留出 32 枚全部判正，普通五阶容斥通过 0 枚。",
+      "scope": "零次至五次总二项矩。",
+      "locator": "RESULTS.md 五次式，results.json holdout",
+      "sources": [
+        "paper:M65-Biv",
+        "tool:M65-middle",
+        "proc:M65-five",
+        "proc:M65-raw"
+      ],
+      "targets": [
+        "M65",
+        "il:2185f7"
+      ],
+      "steps": [
+        {
+          "from": "fact:M65-moments.prior",
+          "kind": "derive",
+          "move": "锁定相邻整数根对，取前向差分。",
+          "guard": "按同一张表的总次数求和。"
+        }
+      ],
+      "measure": {
+        "file": "experiments/M65/results.json",
+        "sha256": "aaa04a179723a641aa7b0b46e205db3dd8b1a0ab0c0bf205b4fe9741568ca7c3",
+        "target": {
+          "base": 33554432,
+          "offset": "66..128 step 2",
+          "z": 7,
+          "world": "actual"
+        },
+        "domain": {
+          "formula": "1,3,4,6,7",
+          "family": "total"
+        },
+        "metric": "positive_count",
+        "at": [
+          "holdout",
+          "actual",
+          "lower",
+          2
+        ],
+        "value": 32
+      }
+    },
+    {
+      "id": "minimum",
+      "relation": "local",
+      "statement": "[证过] 两端分布另给时，从十个五阶以内交叉项择取，32 张表通用的最小项数为六。",
+      "scope": "只许逐项选择。7 个极小成功集和 13 个极大失败集覆盖全部子集。",
+      "locator": "minimal.py verify 和 proofs.json",
+      "sources": [
+        "paper:M64-cost",
+        "paper:M64-reduct",
+        "paper:BHT-hitting",
+        "tool:M65-minimum"
+      ],
+      "targets": [
+        "M65",
+        "M64",
+        "il:f9d7fb"
+      ],
+      "steps": [
+        {
+          "from": "fact:M65-moments.four",
+          "kind": "branch",
+          "move": "把固定四阶的成败拆开，允许取五阶字典中任意坐标。",
+          "guard": "保留相同的两端直方图、偶数组和过筛范围。"
+        },
+        {
+          "from": "fact:M64-memory.columns",
+          "kind": "derive",
+          "move": "把见证对换成同报告整数零表，正面使用有理不等式。",
+          "guard": "每个超集保留原读数。所有极大失败集都需有整数实现。"
+        }
+      ],
+      "measure": {
+        "file": "experiments/M65/minimum.json",
+        "sha256": "77d908879a29bb2c400e9c94ad2bdd885b797ace0da0f5088e75a31f7b9a71ef",
+        "target": {
+          "base": 33554432,
+          "offset": "66..128 step 2",
+          "z": 7,
+          "world": "actual"
+        },
+        "domain": {
+          "keys": 10,
+          "free": "margins"
+        },
+        "metric": "min_cross_terms",
+        "at": [
+          "minimum"
+        ],
+        "value": 6
+      }
+    },
+    {
+      "id": "fold",
+      "relation": "local",
+      "statement": "[证过] 435 号公式的交叉块秩一。剥出两端后，一个同址乘积和给出所有非负整数次数上的下界。",
+      "scope": "多项式 A、B 与单边尾项。代数压缩不消除估计乘积的难度。",
+      "locator": "RESULTS.md 的全整数证明，fold.py",
+      "sources": [
+        "paper:Nelsen-FH",
+        "tool:M65-fold",
+        "proc:M65-one",
+        "proc:M65-six"
+      ],
+      "targets": [
+        "M65",
+        "il:a4fc24",
+        "il:29b649"
+      ],
+      "steps": [
+        {
+          "from": "fact:M65-moments.minimum",
+          "kind": "translate",
+          "move": "去掉单端项，分解交叉块并把两端逐项抬到约束边界。",
+          "guard": "要核验每格和所有交叉系数。只有一个乘积的结论要求秩一。"
+        }
+      ]
+    },
+    {
+      "id": "frozen",
+      "relation": "boundary",
+      "statement": "[数值] 翻倍留出后，冻结的 63 与 691 通过 0 枚，119 与 435 各通过 32 枚。",
+      "scope": "同一阈值，新的 32 枚。移位报告也可判正。",
+      "locator": "transfer.py 指纹和 transfer.json",
+      "sources": [
+        "proc:M65-next",
+        "proc:M65-shift",
+        "tool:M65-expect",
+        "paper:X29-Stitch",
+        "paper:X29-AWM"
+      ],
+      "targets": [
+        "M65",
+        "il:d52d97",
+        "il:4c6711",
+        "il:9be0f2"
+      ],
+      "steps": [
+        {
+          "from": "fact:M65-moments.minimum",
+          "kind": "break",
+          "move": "先冻结展开程序再换输入规模，对每个结果计通过数。",
+          "guard": "保留所有冻结公式与首个失败样本。"
+        }
+      ],
+      "measure": {
+        "file": "experiments/M65/transfer.json",
+        "sha256": "39dc7724d0a0b3684d653adb8d89f434e99cfb5850b2e9b9c3da4b45b8bf5b89",
+        "target": {
+          "base": 67108864,
+          "offset": "2..64 step 2",
+          "z": 7,
+          "world": "actual"
+        },
+        "domain": {
+          "mask": 63,
+          "rule": "frozen"
+        },
+        "metric": "positive_count",
+        "at": [
+          "actual",
+          "63",
+          "positive"
+        ],
+        "value": 0
+      }
+    },
+    {
+      "id": "reopen",
+      "relation": "local",
+      "statement": "[证过] 63 和 691 的失败中，各有 31 例允许整数零表。67108912 能更换系数救回。",
+      "scope": "定下两侧边际和六个交叉项。",
+      "locator": "reopen.py 与 reopen.json",
+      "sources": [
+        "tool:M65-moments",
+        "tool:M65-minimum"
+      ],
+      "targets": [
+        "M65",
+        "il:d0b676"
+      ],
+      "steps": [
+        {
+          "from": "fact:M65-moments.frozen",
+          "kind": "repair",
+          "move": "固定报告，换最优系数并保存可模仿的整数表。",
+          "guard": "只给实际读到的六项和完整边际。"
+        }
+      ]
+    },
+    {
+      "id": "before",
+      "relation": "boundary",
+      "statement": "[数值] 正向候选只有每个任务的首个程序，预算放宽后仍缺其余 14 个。",
+      "scope": "三项直接引用程序的任务，考察候选列表。单帧实际装载量另计。",
+      "locator": "experiments/M65/before.json totals 和 frames",
+      "sources": [
+        "paper:X29-AWM",
+        "paper:X29-Stitch",
+        "tool:X29-run"
+      ],
+      "targets": [
+        "M65",
+        "X29",
+        "il:e18e13"
+      ],
+      "steps": [
+        {
+          "from": "fact:M65-moments.fold",
+          "kind": "test",
+          "move": "用角色实际引用的两份公式取帧。",
+          "guard": "保持旧的测量分组、首项优先级和字节预算。"
+        }
+      ],
+      "measure": {
+        "file": "experiments/M65/before.json",
+        "sha256": "ec868e87f3269276a5ef7a881d2a5617f06e768a186ee0dccdaa0a93f2fc66e3",
+        "at": [
+          "totals",
+          "ranked"
+        ],
+        "value": 3,
+        "metric": "declared_programs_ranked",
+        "target": {
+          "tasks": "screen-control sector-shift hit-product",
+          "role": "forward"
+        },
+        "domain": {
+          "declared": 17,
+          "limit": 4096
+        }
+      }
+    },
+    {
+      "id": "after",
+      "relation": "local",
+      "statement": "[数值] 补入独立程序序列后，17 个显式程序全部进入候选，三个 4096 字节帧均保留旧尺寸。",
+      "scope": "三项直接引用程序的任务，考察候选列表。单帧实际装载量另计。",
+      "locator": "experiments/M65/after.json totals 和 frames",
+      "sources": [
+        "paper:X29-AWM",
+        "paper:X29-Stitch",
+        "tool:X29-run"
+      ],
+      "targets": [
+        "M65",
+        "X29",
+        "il:e18e13"
+      ],
+      "steps": [
+        {
+          "from": "fact:M65-moments.before",
+          "kind": "repair",
+          "move": "把程序加到正向的交错候选中。",
+          "guard": "保持旧的测量分组、首项优先级和字节预算。"
+        }
+      ],
+      "measure": {
+        "file": "experiments/M65/after.json",
+        "sha256": "e56ac16a6409b878df88aaac660cec940f9c859e3cc9bf483e076c83eaa4bf2c",
+        "at": [
+          "totals",
+          "ranked"
+        ],
+        "value": 17,
+        "metric": "declared_programs_ranked",
+        "target": {
+          "tasks": "screen-control sector-shift hit-product",
+          "role": "forward"
+        },
+        "domain": {
+          "declared": 17,
+          "limit": 4096
+        }
+      }
+    }
+  ]
+}

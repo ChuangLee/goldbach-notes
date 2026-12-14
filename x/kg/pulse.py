@@ -203,10 +203,13 @@ def lanes(db, seeds, question, readings, g=None):
     reverse += [k for k in ordered if k not in reverse and k not in (old | mem.closed)]
     tools = [k for k in ordered if k.startswith(('coord:','tool:'))]
     tools.sort(key=lambda k:not k.startswith('tool:'))
+    # layout reserves one procedure. Keep the rest reachable when a forward
+    # reader widens its budget, even with a long list of incidental IL matches.
+    programs = [k for k in ordered if k.startswith('proc:')]
     return {
         'forward': [tools, list(moves), [k for k in related if mem.rows[k]['g']=='+'],
                     [k for k in ranked if k not in related and k not in mem.closed
-                     and mem.rows[k]['file']!='state.il'],facts,related],
+                     and mem.rows[k]['file']!='state.il'],facts,related,programs],
         'reverse': [reverse, facts, [k for k in related if mem.rows[k]['g'] in '>?'],tools,related],
         'opponent': [readings_here,list(negative),controls,facts,reverse,related],
     }, old

@@ -121,3 +121,9 @@
 {"id":"M66-sector","verdict":"combo","from":"X29 公开因子与分组重编码","does":"只让问号请求当前分组的符号，合并后用完整报告独立评价。","src":"x/kg/sectors.py"}
 {"id":"M66-repair","verdict":"combo","from":"X29 工作记忆与失效样本","does":"用出现冲突的旧样本重新确定掩码，在两个未参与选择的区间核对。","src":"experiments/M66/repair.py"}
 {"id":"M66-admit","verdict":"combo","from":"反向树提案导入和有向图可达性","does":"收齐两机提案再解析前向引用，记录被舍弃的环。","src":"x/rev/admit.py"}
+{"id":"M65-moments","verdict":"combo","from":"X28 有理表与 X29 观测程序","does":"截断二项矩并删除单项。验算普通界、二元界与相同读数的整数表。","src":"x/kg/moments.py"}
+{"id":"M65-fold","verdict":"combo","from":"二元矩对偶、秩一分解","does":"剥去两端边际后检查矩阵秩，保留一个乘积和，逐行逐列收紧单边代价。","src":"x/kg/fold.py"}
+{"id":"M65-lattice","verdict":"combo","from":"等幂和与短向量枚举","does":"固定最大命中数，从两个同读数直方图求首次整数歧义的质量。","src":"experiments/M65/lattice.py"}
+{"id":"M65-minimum","verdict":"combo","from":"M64 最小坐标与上下闭包","does":"用充分集的对偶和失败集的整数见证覆盖字典的幂集，要求每个子集恰属一类。","src":"experiments/M65/minimal.py"}
+{"id":"M65-expect","verdict":"combo","from":"IL 下注结算与 X29 程序包","does":"核对展开后的程序与批次，对有理数读数作全称或存在裁决，返回首个失败序号。","src":"x/il/expect.py"}
+{"id":"M65-middle","verdict":"combo","from":"M63 中段和 X29 错位报告","does":"生成保留两端小因子筛的真实表与模 210 类内右列循环表。","src":"x/kg/hitrows.py"}

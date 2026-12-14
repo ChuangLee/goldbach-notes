@@ -223,7 +223,7 @@ def challenge(r,other):
 
 
 def run(code,digest,trace):
-    receipt=dict(world='synthetic',program=digest(code))
+    receipt=dict(world='recorded',program=digest(code))
     for op,*args in code:
         if op=='hitgrid':
             data=args[0]

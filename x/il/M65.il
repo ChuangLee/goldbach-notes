@@ -20,3 +20,5 @@
 ?7 M65 failure at mask 63 and 691 => no positive lower bound remains even after reoptimizing on 67108866 | if:retain both histograms and the six crossed coordinates of each mask, z=7 | settle:produce a zero integer alternative or exact positive dual independently for both masks | via:4c6711 d52d97
 ! M65 lost six-term masks => zero is possible for both on 67108866 and on 30 more inputs, fresh dual succeeds only on 67108912 | was:c853e6 | outcome:hit | src:experiments/M65/reopen.json experiments/M65/reopen.py
 ! M65 global product lower bound = (1-A/6)(1-B/2) minus positive tails | via:a4fc24 | why:A=i(i^2-8i+19)/2 is at least six for positive integers, B=j(5-j)/2 never exceeds three | src:experiments/M65/programs.py
++9 M65 product deviation := true C minus the mean over right rotations inside the public residue classes | via:29b649 9be0f2 | need:control divisor products exceeding the length before averaging, retain N and compare same-residue shifts
+~ M65 forward declared procedures = 3 of 17 ranked before and 17 of 17 after, same three frame sizes | via:a4fc24 | src:experiments/M65/before.json experiments/M65/after.json experiments/M65/frames.py

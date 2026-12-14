@@ -257,3 +257,7 @@ sh experiments/M66/replay.sh
 ```
 
 `bands` 用公开序号和各端因子生成相邻分组，接 `forget filter layers` 输出各层最优值、流量与整数填表。`sectors` 给逐组双标记报告，`binary` 接收固定码、带问号码或 `auto`。问号只标明选择阶段索取的位。`sectors.specialize` 从旧缺口矩阵提取变化位。输入约束、重排和跨尺度比较见 [M66](../../experiments/M66/RESULTS.md)。
+
+## M65 · 交集矩和裁决重放
+
+从 [交集读数与可执行裁决](research-moments.md) 进入。用 `python3 x/kg state hit-product` 恢复问题，用 `python3 x/kg run @M65-one` 验算一个乘积和，用 `python3 x/il/il.py replay x/il/M65.il` 重放四条可执行裁决。

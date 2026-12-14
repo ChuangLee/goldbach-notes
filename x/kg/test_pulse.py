@@ -20,6 +20,16 @@ class Pulse(unittest.TestCase):
     def tearDownClass(cls):
         cls.db.close()
 
+    def test_forward_can_recover_secondary_procedures(self):
+        _,order,direct = pulse.layout(self.db,'hit-product','forward')
+        names = [k for k in direct if k.startswith('proc:')]
+        self.assertGreater(len(names),1)
+        self.assertTrue(set(names)<=set(order))
+        view = pulse.frame_for_reads(self.db,'hit-product','forward',names)
+        pulse.verify(view)
+        self.assertTrue(view['header']['observations']['complete'])
+        self.assertTrue(set(names)<=view['cards'].keys())
+
     def test_rewrite(self):
         status = relay.status(self.db)
         self.assertEqual(status['adv:R19:RAT'],['rev:RAT19','blind','rewritten'])
