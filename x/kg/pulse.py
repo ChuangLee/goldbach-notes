@@ -211,6 +211,10 @@ def interleave(streams):
                 yield stream[i]
 
 
+class FrameTooSmall(ValueError):
+    """Even the mandatory header exceeds the selected byte limit."""
+
+
 def frame(db, focus=None, role='lead', limit=4096):
     if role not in ('lead',*ROLES) or type(limit)!=int or not 1<=limit<=1000000:
         raise ValueError('invalid role or byte limit')
@@ -248,7 +252,7 @@ def frame(db, focus=None, role='lead', limit=4096):
     cards = {}
     out = dict(id='0'*24, header=header, cards=cards)
     if len(encode(out).encode())+1>limit:
-        raise ValueError('byte limit below mandatory handoff, increase --bytes')
+        raise FrameTooSmall('byte limit below mandatory handoff, increase --bytes')
     if role=='lead':
         streams = [list(interleave(streams[r])) for r in ROLES]
     else:
@@ -315,6 +319,29 @@ def apply(before, change):
     if delta(before,out)!=change:
         raise ValueError('noncanonical delta')
     return out
+
+
+def frame_for_reads(db, focus, role, reads, limit=4096, ceiling=32768):
+    """Replay a known reading list. Widen the role view only if a card was displaced."""
+    if not (isinstance(reads,(list,tuple)) and reads and
+            all(isinstance(k,str) and k for k in reads)):
+        raise ValueError('expected nonempty evidence ids')
+    if type(limit)!=int or type(ceiling)!=int or not 1<=limit<=ceiling<=1000000:
+        raise ValueError('invalid reading budgets')
+    while True:
+        try:
+            v=frame(db,focus,role,limit)
+        except FrameTooSmall:
+            if limit==ceiling:
+                raise
+        else:
+            missing=set(reads)-v['cards'].keys()
+            if not missing:
+                return v
+            if limit==ceiling:
+                raise ValueError('evidence unavailable to '+role+' at '+str(limit)+
+                                 ' bytes: '+', '.join(sorted(missing)))
+        limit=min(ceiling,2*limit)
 
 
 def fuse(db, answers):

@@ -162,6 +162,17 @@ class Price(unittest.TestCase):
                 self.assertIn(out['result']['value'],pulse.encode(v))
             self.assertEqual(db.execute("select count(*) from edge where a='rev:XC65' and rel='checks' and b='case:X28-cover-bound'").fetchone()[0],1)
 
+    def test_displaced_readings(self):
+        def view(db,focus,role,limit):
+            return dict(cards={'known':1} if limit>=6000 else {},limit=limit)
+        with patch.object(pulse,'frame',side_effect=view):
+            self.assertEqual(pulse.frame_for_reads(None,'t','opponent',['known'])['limit'],8192)
+            self.assertEqual(pulse.frame_for_reads(None,'t','opponent',['known'],ceiling=6500)['limit'],6500)
+            with self.assertRaisesRegex(ValueError,'missing'):
+                pulse.frame_for_reads(None,'t','opponent',['missing'],ceiling=7000)
+            with self.assertRaises(ValueError):
+                pulse.frame_for_reads(None,'t','opponent',[],ceiling=7000)
+
     def test_file_round_trip(self):
         with tempfile.TemporaryDirectory() as path:
             p=Path(path)/'input.json'
