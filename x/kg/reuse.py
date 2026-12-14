@@ -103,8 +103,20 @@ def audit_all(db,prefix=''):
     for stage in ('read','reused','pending','inferred'):
         counts[stage]=len(group[stage]-seen)
         seen.update(group[stage])
-    return dict(ok=not errors,sheets=len(keys),knowledge=count,coverage=coverage,distinct_cards=len(seen),
+    result=dict(sheets=len(keys),knowledge=count,coverage=coverage,distinct_cards=len(seen),
                 by_stage=counts,without_ledger=inferred,errors=errors)
+    # Early notes can cite a paper directly from a route or a tool. Never turn
+    # these into inferred readings of a survey that did not exist at the time.
+    if not prefix:
+        library={k for k, in db.execute("select id from node where kind='paper'")}
+        outside={}
+        for p in sorted(library-seen):
+            use=db.execute("select a,rel from edge where b=? and rel like 'source:%' order by a,rel",(p,))
+            outside[p]=[[a,rel[7:]] for a,rel in use]
+            if not outside[p]:
+                errors[p]='no survey or direct source link'
+        result.update(library=len(library),outside_surveys=outside)
+    return dict(ok=not errors,**result)
 
 
 def batch(db,queries,limit=5):

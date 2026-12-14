@@ -84,10 +84,11 @@ def stats(c):
     return [[k,v] for k,v in sorted(c.items())]
 
 
-def evaluate(groups):
+def evaluate(groups,spec=None):
     from tiles import sites,margins
     import numpy as np
-    spec=read('decode-plan')['grid']
+    if spec is None:
+        spec=read('decode-plan')['grid']
     data={}
     for name,control in [('real',False),('rotation',True)]:
         totals=Counter()

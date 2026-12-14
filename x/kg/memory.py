@@ -177,7 +177,9 @@ def project(spec,fetch,rows):
         return [card[0],card[1],[m['metric'],m['value'],*delta,card[2][3]]]
     h = dict(spec['header'])
     if common:
-        h['measurement_base'] = common
+        # Empty shared fields cost bytes with no information. Presence of the
+        # base, including {}, still marks the projected numeric representation.
+        h['measurement_base'] = {k:v for k,v in common.items() if v}
     if shared:
         h['control_scope'] = shared
     small = dict(spec,header=h)
@@ -204,7 +206,7 @@ def readings(view):
             continue
         metric,value,target,domain,scope = card
         out[k] = dict(metric=metric,value=value,scope=scope,
-                      target={**base['target'],**target},domain={**base['domain'],**domain})
+                      target={**base.get('target',{}),**target},domain={**base.get('domain',{}),**domain})
     if len(out)!=h['observations']['count']:
         raise ValueError('missing projected measurements')
     return out

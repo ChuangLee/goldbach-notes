@@ -167,3 +167,6 @@
 {"id":"X34-idea","verdict":"combo","from":"首访、统一项、别名与显式后继","does":"同一短句给出实际先例和反例、条件、可执行项及原文，按实际字节上限返回。","src":"x/kg/idea.py"}
 {"id":"X34-minimax","verdict":"combo","from":"坐标打包、对手下界与决策树","does":"对每次搜索产生正确的提问树或失败证书。用能分裂所有旧证书的下一问继续。","src":"x/kg/minimax.py"}
 {"id":"X34-decode","verdict":"combo","from":"未命中的割、最坏深度搜索","does":"把同一套未命中签名转置成隐状态和可用的追加，再由最少问题种类恢复当天答案，交出最坏读取与下界。","src":"x/kg/decode.py"}
+{"id":"X34-pop","verdict":"combo","from":"支持超图的独立分块与按位或","does":"由原子等权先验得到多条分支的联合输出及精确重数。","src":"x/kg/ordered.py"}
+{"id":"X34-order","verdict":"combo","from":"序理想、受限码长、二元前缀码","does":"按联合输出直接合成单调测试，算出给定最坏深度的最低平均回答位。一次只交下一问。","src":"x/kg/ordered.py"}
+{"id":"X34-color","verdict":"combo","from":"部分布尔函数与冲突着色","does":"只在实际可到的输入上约束问题，给固定有向问答树合并问题种类，返回冲突团。","src":"x/kg/ordered.py"}

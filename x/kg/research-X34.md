@@ -125,3 +125,31 @@ python3 x/kg think unpack term:tree-state < x/kg/.cache/session.txt
 [数值] 研究动作和数学构造见 [实验记录](../../experiments/X34/RESULTS.md)。[首访](surveys/X34-address.json)、[单向读数](surveys/X34-wire.json)、[撤回](surveys/X34-revise.json)、[合成问题](surveys/X34-observer.json)各有独立读过的来源与适用边界。按值追溯用 `python3 x/kg grow --check-values`。
 
 [灵感] 下一轮从 `first-contact` 与 `future-memory` 进入。用已有脚本冻结首访排序和实际开销。第一次短句命中旧反例或同形算子时，先让它生成一个改变决策的见证，再考虑扩大资料量。
+
+### 只交出下一问
+
+[推过] `population` 从极小支持计算可达的联合回答及其权重，默认独立公平位。`order` 也接受明确的 `labels,weights`。`cap` 限制最坏调用数，`direct` 只用原问，`uniform` 给每个可达标签相同权重，`share` 让不同位置复用问题，`summary` 只取成本。`reply` 接收同一份输入，只发下一问。单步跟随时，原目标名由 `order` 字段给出。`any_of` 的外层是或，内层是与。出现 `direct` 时可直接查这一项。
+
+```sh
+python3 x/kg pulse question-cost
+python3 x/kg state fact:X34-decode.grid
+python3 x/kg think run term:paid
+python3 x/kg think run term:paid-order
+python3 x/kg think run term:branch-cost
+python3 x/kg think run term:branch-question
+```
+
+[数值] 例中 `term:paid-question` 第一次给出一倍。把一次实际答复送回，不必暴露其他输出。下面的答复一来自该段 `term:paid` 对隐藏安全字集合求出的实测值。若改为零则走反事实的下支。换输入、改策略或改变可实现标签时只在 `book` 相同的情况下沿用旧轨迹。
+
+```sh
+python3 x/kg think run term:paid-question | python3 -c '
+import json,sys
+book=json.load(sys.stdin)["value"]["book"]
+p={"options":{"share":True},"book":book,"bits":[1]}
+print(json.dumps([["term:continue","reply",["term:paid-pop"],"one bit per scale",p,"changed book",["il:c1c37e"]]]))
+' | python3 x/kg think run term:continue --program -
+```
+
+[推过] 在 4,096 字节视图内，一组读数必须全取或列全缺项。`question-cost` 中五个实测不共享目标和参数，序列化空的公共字段时完整读数恰超出四个字节。省略空共同项后与旧格式同时可读，目标和参数逐项还原。整包中末尾引用用角色加一组或多组三位槽号，字母行表示千位，`edge_runs` 标出长得像引用的普通字段。`context.py --tokens` 把两类判断首字段的变化计在 `changed_claims`，词典解码后再核全部字段和边。实测结果见 [第八、九节](../../experiments/X34/RESULTS.md#8--压缩以后还原答案) 和 [来源表](surveys/X34-decode.json)。
+
+[数值] `python3 x/kg/reuse.py --audit-all` 另从整个文献库反查。X34 时 729 张卡，720 张在调研表内。其余 9 张早期卡在 `outside_surveys` 中保留到旧路线、工具或工作编号的原始关系。既无调研表也无直连使用处的卡触发报错。旧卡的候选线索、摘要和正文仍按原阅读状态区分。

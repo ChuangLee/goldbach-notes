@@ -11,6 +11,18 @@ import terms
 
 
 class Lexicon(unittest.TestCase):
+    def test_run_fields(self):
+        codes=lexicon.addresses()
+        roles=codes[0]
+        fields=''.join(r+str(k) for r in roles for k in (0,1,99,999,1000,1003,1999,2000,3001))
+        src='0~ value\tN268435456\n1+8 b\t@'+fields+'\n2x text\t@\n'
+        a=lexicon.recode(src)
+        b='\n'.join(h+v+lexicon.run_field(t) for h,v,t in map(lexicon.split,a.split('\n')))
+        self.assertNotEqual(a,b)
+        self.assertEqual(a,lexicon.unrun(b,[0]))
+        self.assertNotEqual(a,lexicon.unrun(b,[]))
+        self.assertEqual(src,lexicon.recode(lexicon.unrun(b,[0]),True))
+
     def test_addresses(self):
         roles=sorted(kernel.STEPS.values())
         fields=''.join(r+str(k) for r in roles for k in [0,13,392,999,1000,1786,2000,3210,3999])

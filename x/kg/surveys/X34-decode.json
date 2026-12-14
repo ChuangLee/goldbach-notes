@@ -1,0 +1,463 @@
+{
+  "id": "X34-decode",
+  "date": "2026-12-15",
+  "question": "从更少种类的规律恢复旧回答要付多少次询问，合成问法如何影响真实成本？",
+  "targets": [
+    "X34",
+    "tool:X34-decode",
+    "tool:X34-minimax",
+    "tool:X34-order",
+    "tool:X34-pop",
+    "tool:X34-color"
+  ],
+  "aliases": [
+    "单调决策树",
+    "自适应询问",
+    "决策树深度",
+    "序理想",
+    "前缀码",
+    "不可兼容图",
+    "monotone decision tree",
+    "subcube partition",
+    "alphabetic code",
+    "package-merge",
+    "Curtis decomposition",
+    "incompatibility graph"
+  ],
+  "queries": [
+    "computing boolean functions \"monotone\" \"OR queries\" decision trees minimum depth monotone AND trees 2026",
+    "\"subcube\" monochromatic rectangle lower bounds decision tree depth binary tests group identification optimal test cover decision tree 2026",
+    "\"Power of Decision Trees with Monotone Queries\" monotone decision tree arxiv 2026 restricted queries",
+    "site:arxiv.org optimal alphabetic binary codes optimal alphabetic trees prefix order lower bounds lengths coding 2026",
+    "site:arxiv.org \"package-merge\" length-limited Huffman coding 2n-2 exact min binary code lengths",
+    "site:arxiv.org incompletely specified Boolean functions graph coloring compatibility constraints partial function decomposition incompatibility 2026",
+    "\"incompatibility graph\" \"functional decomposition\" boolean functions coloring columns don't cares"
+  ],
+  "scope": "有限二元问题。先限种类保留所有后续，另开一条只计即时答案。固定输出序，按可达类计数，覆盖 37 轨道和两批新网格。检索镜像写在同卡 also。",
+  "next": "把每个合成问题下沉到物理地址，向原三个问题也开放同样的中间状态、缓存和停读。",
+  "facts": [
+    {
+      "id": "bound",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "任意首问都无法同时切开若干深度至少 d 的难集时，其并集需要至少 d+1 次回答。共同未命中的割把追加和初态变成同一表的行列。",
+      "scope": "每个问题在同一隐状态的新副本上追加一次，保留方向和输出。",
+      "locator": "minimax.Solver / decode.Table / check_decode.lower",
+      "sources": [
+        "tool:X34-minimax",
+        "tool:X34-decode",
+        "il:d7a94b",
+        "paper:BHT-hitting",
+        "paper:X34-Diagram",
+        "paper:X34-QBiNC",
+        "paper:X34-QBlock",
+        "paper:X34-QSize",
+        "paper:X34-QDraft",
+        "paper:X34-QLec",
+        "paper:X34-QSpec",
+        "paper:X34-QSeparate",
+        "paper:X34-QZooD",
+        "paper:X34-QZooSP",
+        "paper:X34-QGraph",
+        "paper:X34-QFool",
+        "paper:X34-QLang",
+        "paper:X34-QThresh"
+      ],
+      "steps": [
+        {
+          "from": "fact:M56-reads.hitting",
+          "kind": "derive",
+          "move": "固定输入的互不相交改动推广为在问题列上不相交的分歧掩码。",
+          "guard": "不同输出才要求击中，再以所有首问递推。"
+        },
+        {
+          "from": "fact:X34-observer.cost",
+          "kind": "repair",
+          "move": "取最坏深度，要求每个负结论带可复核的难集。",
+          "guard": "同一层序和免费追加。"
+        }
+      ]
+    },
+    {
+      "id": "six",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "63367 的固定还原需 30 位。保留原来两种问题，按回答选下一问，最坏恰为六。规范代表 7934 的下界只用 43 个隐藏状态。",
+      "scope": "N 为 132042 的第 234 段。所有子集同一策略。",
+      "locator": "decode-check.json#cases[19]",
+      "sources": [
+        "il:de4611",
+        "term:paid",
+        "term:paid-tree"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-decode.bound",
+          "kind": "test",
+          "move": "变换公共四位坐标并逐态代入。",
+          "guard": "问题层和标签随置换运输。"
+        }
+      ],
+      "measure": {
+        "metric": "最坏回答位数",
+        "target": {
+          "u": 7934
+        },
+        "domain": {
+          "mask": 63367,
+          "layers": 2
+        },
+        "file": "experiments/X34/decode-check.json",
+        "sha256": "6fa333bc2ac0b18b7d8f3eacb4a4573b3ac68fef2c000857e428f84387d93095",
+        "at": [
+          "cases",
+          19,
+          1
+        ],
+        "value": 6
+      }
+    },
+    {
+      "id": "depth",
+      "grade": "数值",
+      "relation": "boundary",
+      "statement": "5384 个缩成两种的字母表中 5192 个仍要超过三次回答。新网格 148 段，固定读 5072，最坏深度最优树实读 774，原问全读 444，先问一倍并适时停止为 202，加入六倍为 183。",
+      "scope": "保留第一份达到最小最坏深度的树。样本代价另计。",
+      "locator": "decode-check.json#summary / grid",
+      "sources": [
+        "il:15ed80",
+        "il:1f67ea",
+        "il:c8195e",
+        "term:paid-fixed"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-decode.six",
+          "kind": "break",
+          "move": "遍历全部轨道，给每种树深下界并读新地址。",
+          "guard": "固定问题种类的最深路径与样本均值分开。"
+        }
+      ],
+      "measure": {
+        "metric": "实际读数",
+        "target": {
+          "goal": "scales",
+          "mode": "real"
+        },
+        "domain": {
+          "grid": "decode",
+          "strict": 148
+        },
+        "file": "experiments/X34/decode-check.json",
+        "sha256": "6fa333bc2ac0b18b7d8f3eacb4a4573b3ac68fef2c000857e428f84387d93095",
+        "at": [
+          "grid",
+          "real",
+          "adaptive"
+        ],
+        "value": 774
+      }
+    },
+    {
+      "id": "ideal",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "任何单调询问在可达标签上把零支切成序理想，反之取一支的向上闭包即可。整棵树叶序是偏序的线性扩张。",
+      "scope": "旧问题的单调组合每次付一位。与一个布尔输出任取单调询问的交替数定理分开。",
+      "locator": "ordered.Labels / check_prefix.ordered_bound",
+      "sources": [
+        "il:0f38ba",
+        "tool:X34-order",
+        "paper:X34-QMono",
+        "paper:X34-QSci",
+        "paper:X34-QIIT",
+        "paper:X34-QECCC",
+        "paper:X34-QAnnual",
+        "paper:X34-QThesis",
+        "paper:X34-QSpar",
+        "paper:X34-QAlpha",
+        "paper:X34-QAlpha2"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-decode.depth",
+          "kind": "branch",
+          "move": "把保持未来的字母压缩改为按当前输出重新合成，允许原问题。",
+          "guard": "即时问题须能执行。"
+        }
+      ]
+    },
+    {
+      "id": "limit",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "最坏深度上限 h 下，单个叶从层一到自身深度各付一次权重，全部叶的币值和为 n−1。成对打包给出任何有序分裂的前缀成本下界。",
+      "scope": "满二叉树，每问同价。独立复核枚举每层变成叶的槽数。",
+      "locator": "Baer 页 3 / ordered.bounded / check_prefix.binary",
+      "sources": [
+        "tool:X34-order",
+        "term:branch-order",
+        "paper:X34-Huffman",
+        "paper:X34-QOnes",
+        "paper:X34-QExp",
+        "paper:X34-QInfinite",
+        "paper:X34-QRatio",
+        "paper:X34-QUnequal",
+        "paper:X34-QCorrect",
+        "paper:X34-QLength",
+        "paper:X34-QPackage",
+        "paper:X34-QTwenty"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-decode.ideal",
+          "kind": "derive",
+          "move": "对两支分别忽略顺序求下界，只向可改进者递归。",
+          "guard": "只剪不优于已有结果的分裂。"
+        }
+      ]
+    },
+    {
+      "id": "share",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "同一问题可复用的充要条件为不存在 x≤y 使一处对 x 必须答一，另一处对 y 必须答零。最少问题种类等于冲突图的色数。",
+      "scope": "固定树和左右方向。每个节点只约束仍然可达的输入。",
+      "locator": "ordered.share / check_prefix.check",
+      "sources": [
+        "il:115e0b",
+        "tool:X34-color",
+        "paper:X34-Fraction",
+        "paper:X34-QAdj",
+        "paper:X34-QQuant",
+        "paper:X34-QPoly",
+        "paper:X34-QBinary",
+        "paper:X34-QSql",
+        "paper:X34-QStruct",
+        "paper:X34-QDesign",
+        "paper:X34-QCurtis",
+        "paper:X34-QDriven",
+        "paper:X34-QMulti",
+        "paper:X34-QMerge",
+        "paper:X34-QConcept",
+        "paper:X34-QKnow",
+        "paper:X34-QNeural",
+        "paper:X34-QFascicles",
+        "paper:X34-QCompat",
+        "paper:X34-QAlgo",
+        "paper:X34-QMux"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-decode.ideal",
+          "kind": "derive",
+          "move": "对所有同色节点合并正例并取向上闭包。",
+          "guard": "跨节点冲突也检查标签偏序。"
+        }
+      ]
+    },
+    {
+      "id": "scale",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "四位严格缩减组的五个非平凡上闭集全是实际倍数。按公开字子集等权，最坏三次和无上限两种情况都达到任意二元码的下界。",
+      "scope": "每个公开字掩码单独编译。以 37 个代表的 141184 个状态核查。",
+      "locator": "prefix-check.json#totals",
+      "sources": [
+        "il:c1c37e",
+        "term:paid-order",
+        "term:paid-pop"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-decode.limit",
+          "kind": "test",
+          "move": "遍历所有标签并用原倍数填法查询。",
+          "guard": "每个公开字可独立改变。"
+        },
+        {
+          "from": "fact:X34-observer.scale",
+          "kind": "translate",
+          "move": "把二倍三倍的交与并译成五倍六倍。",
+          "guard": "四位，中心边际。"
+        }
+      ],
+      "measure": {
+        "metric": "实际读数",
+        "target": {
+          "goal": "scales",
+          "mode": "all"
+        },
+        "domain": {
+          "states": 10149888
+        },
+        "file": "experiments/X34/prefix-check.json",
+        "sha256": "cc41df524521807b347f56977d50fcd6518790521289d074913c20247b0b507a",
+        "at": [
+          "totals",
+          "free"
+        ],
+        "value": 13321032
+      }
+    },
+    {
+      "id": "grid",
+      "grade": "数值",
+      "relation": "boundary",
+      "statement": "新网格实测 158 段，三种原问按先验最优次序共 177 位，自造 171，固定短策略 170。错位同样 158 段，分别为 200、185、185。",
+      "scope": "先验只用于选树。功耗及地址访问另计。",
+      "locator": "prefix-grid.json#real / rotation",
+      "sources": [
+        "il:9bf28f",
+        "il:b03953",
+        "term:paid-question"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-decode.scale",
+          "kind": "break",
+          "move": "冻结策略后保持逐次询问记录。",
+          "guard": "优劣对照包含手写四问。"
+        }
+      ],
+      "measure": {
+        "metric": "实际读数",
+        "target": {
+          "goal": "scales",
+          "mode": "real"
+        },
+        "domain": {
+          "grid": "prefix",
+          "strict": 158
+        },
+        "file": "experiments/X34/prefix-check.json",
+        "sha256": "cc41df524521807b347f56977d50fcd6518790521289d074913c20247b0b507a",
+        "at": [
+          "grid",
+          "real",
+          "paid",
+          "free"
+        ],
+        "value": 171
+      }
+    },
+    {
+      "id": "transfer",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "树 36 六分支 51 个可选原子等权时，直接询问均值 4.315。上限六时单调合成 3.710，问法种类 16 降至 13。取消上限均值 3.286，尾深 20。标签等权时两路均为五。",
+      "scope": "合成先验，独立计数。权重集中在内部标签时单调成本 30，任意二元码 22。",
+      "locator": "prefix.json#research / interior",
+      "sources": [
+        "il:a80e0c",
+        "il:66bfb6",
+        "term:branch-pop",
+        "term:branch-raw",
+        "term:branch-question",
+        "term:branch-cost",
+        "term:branch-free",
+        "tool:X34-pop"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-observer.price",
+          "kind": "branch",
+          "move": "取共享原子的六分支块，局部枚举后按位或卷积，再以容斥核验。",
+          "guard": "分支代表现存最小路线的贡献。"
+        },
+        {
+          "from": "fact:X34-decode.share",
+          "kind": "test",
+          "move": "为已合成的有向树同时交付冲突团与同成本重编码。",
+          "guard": "只对固定树宣称种类最少。"
+        },
+        {
+          "from": "fact:X34-decode.limit",
+          "kind": "test",
+          "move": "分别用独立前缀代价和全体序理想的区间下界测试。",
+          "guard": "最大深度相同。"
+        }
+      ],
+      "measure": {
+        "metric": "总回答位数",
+        "target": {
+          "goal": "six branches"
+        },
+        "domain": {
+          "tree": 36,
+          "atoms": 51,
+          "cap": 6
+        },
+        "file": "experiments/X34/prefix.json",
+        "sha256": "bd1c676984341eb5dc597675d48f9713811603cfcebe54d9af3807c4e31f776c",
+        "at": [
+          "research",
+          "plans",
+          "cap6",
+          "loss"
+        ],
+        "value": 8354195230261248
+      }
+    }
+  ],
+  "reading_log": {
+    "read": [
+      "paper:X34-QAdj",
+      "paper:X34-QAlgo",
+      "paper:X34-QAlpha",
+      "paper:X34-QAlpha2",
+      "paper:X34-QAnnual",
+      "paper:X34-QBiNC",
+      "paper:X34-QBinary",
+      "paper:X34-QBlock",
+      "paper:X34-QCompat",
+      "paper:X34-QConcept",
+      "paper:X34-QCorrect",
+      "paper:X34-QCurtis",
+      "paper:X34-QDesign",
+      "paper:X34-QDraft",
+      "paper:X34-QDriven",
+      "paper:X34-QECCC",
+      "paper:X34-QExp",
+      "paper:X34-QFascicles",
+      "paper:X34-QFool",
+      "paper:X34-QGraph",
+      "paper:X34-QIIT",
+      "paper:X34-QInfinite",
+      "paper:X34-QKnow",
+      "paper:X34-QLang",
+      "paper:X34-QLec",
+      "paper:X34-QLength",
+      "paper:X34-QMerge",
+      "paper:X34-QMono",
+      "paper:X34-QMulti",
+      "paper:X34-QMux",
+      "paper:X34-QNeural",
+      "paper:X34-QOnes",
+      "paper:X34-QPackage",
+      "paper:X34-QPoly",
+      "paper:X34-QQuant",
+      "paper:X34-QRatio",
+      "paper:X34-QSci",
+      "paper:X34-QSeparate",
+      "paper:X34-QSize",
+      "paper:X34-QSpar",
+      "paper:X34-QSpec",
+      "paper:X34-QSql",
+      "paper:X34-QStruct",
+      "paper:X34-QThesis",
+      "paper:X34-QThresh",
+      "paper:X34-QTwenty",
+      "paper:X34-QUnequal",
+      "paper:X34-QZooD",
+      "paper:X34-QZooSP"
+    ],
+    "reused": [
+      "paper:BHT-hitting",
+      "paper:X34-Diagram",
+      "paper:X34-Fraction",
+      "paper:X34-Huffman"
+    ],
+    "pending": []
+  }
+}

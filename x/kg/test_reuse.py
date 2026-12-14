@@ -48,9 +48,15 @@ class Reuse(unittest.TestCase):
 
     def test_ledger_coverage(self):
         full=reuse.audit_all(self.db)
+        self.assertEqual(full['library'],full['distinct_cards']+len(full['outside_surveys']))
+        for paper,links in full['outside_surveys'].items():
+            self.assertTrue(links)
+            for key,rel in links:
+                self.assertIn(paper,reuse.linked(self.db,key,'source:'+rel))
         self.assertTrue(full['ok'],full['errors'])
         self.assertIn('survey:X22-mirror',full['without_ledger'])
         x=reuse.audit_all(self.db,'X25-')
+        self.assertNotIn('outside_surveys',x)
         self.assertEqual(x['without_ledger'],[])
         self.assertEqual(x['distinct_cards'],sum(x['by_stage'].values()))
         self.assertGreaterEqual(x['knowledge'],32)

@@ -184,9 +184,11 @@ def classify(rows):
     return catalog,cases,dict(totals=totals,worst=fmt(summary),costs=fmt(hist))
 
 
-def grid(catalog):
-    spec=read('decode-plan')['grid']
-    old=read('decode-grid')
+def grid(catalog,spec=None,old=None):
+    if spec is None:
+        spec=read('decode-plan')['grid']
+    if old is None:
+        old=read('decode-grid')
     out={}
     for name in ('real','rotation'):
         c=Counter()

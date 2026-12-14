@@ -104,6 +104,16 @@ class WorkingState(unittest.TestCase):
         with self.assertRaises(ValueError):
             memory.readings(stale)
 
+    def test_heterogeneous_measurements(self):
+        values={'fact:a':['m',0,{'kind':'a'},{'n':2},'u'],
+                'fact:b':['m',4,{'kind':'b'},{'n':3},'v']}
+        cards={k:['id','path',v] for k,v in values.items()}
+        for shared in ({},{'target':{},'domain':{}}):
+            h=dict(measurement_base=shared,observations={'count':2})
+            m=memory.readings(memory.envelope(h,cards))
+            for k,(metric,value,target,domain,scope) in values.items():
+                self.assertEqual(m[k],dict(metric=metric,value=value,target=target,domain=domain,scope=scope))
+
 
 if __name__=='__main__':
     unittest.main()

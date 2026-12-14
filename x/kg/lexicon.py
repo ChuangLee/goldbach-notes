@@ -38,6 +38,44 @@ def recode(data,decode=False):
     return '\n'.join(lines)
 
 
+def run_field(tail):
+    """A token for TAB+role, then one three-digit token per target."""
+    if not tail or tail=='\t@':
+        return tail
+    out=['\t']
+    last=None
+    for role,num in re.findall('([a-zA-Z])([0-9]+)',tail[2:]):
+        if role!=last:
+            out.append(role)
+            last=role
+        out.append(num.zfill(3))
+    return ''.join(out)
+
+
+def run_pattern():
+    return re.compile(r'\t(?:['+''.join(addresses())+r'](?:[0-9]{3})+)+$')
+
+
+def unrun(body,skip):
+    """Exceptions point to ordinary final fields resembling a packed edge."""
+    if not isinstance(skip,list) or not all(type(k) is int and k>=0 for k in skip):
+        raise ValueError('bad edge exceptions')
+    pattern=run_pattern()
+    low=addresses()[0]
+    ignore=set(skip)
+    def plain(line,i):
+        m=pattern.search(line)
+        if not m or i in ignore:
+            return line
+        out=[line[:m.start()],'\t@']
+        for r,nums in re.findall(r'([a-zA-Z])([0-9]+)',m.group()):
+            for j in range(0,len(nums),3):
+                s=nums[j:j+3]
+                out.append(r+(str(int(s)) if r in low else s))
+        return ''.join(out)
+    return '\n'.join(plain(row,i) for i,row in enumerate(body.split('\n')))
+
+
 def split(line):
     """Never reassign a slot, edit an address prefix or hide an edge list."""
     head,space,body=line.partition(' ')
@@ -98,7 +136,7 @@ def segments(lines,protect):
         yield a,v,b
 
 
-def train(data,tok,mode='glyph',protect=False,edges=False):
+def train(data,tok,mode='glyph',protect=False,edges=False,runs=False):
     """Fit a non-overlapping dictionary on this input, charging its own wire size."""
     lines=(recode(data) if edges else data).split('\n')
     parts=list(segments(lines,protect))
@@ -156,12 +194,18 @@ def train(data,tok,mode='glyph',protect=False,edges=False):
             for i,j in applied:
                 del replacements[i][j]
                 occupied[i][j:j+n]=bytes(n)
-    body='\n'.join(a+render(i)+b for i,(a,v,b) in enumerate(parts))
+    if runs and not edges:
+        raise ValueError('edge runs need short addresses')
+    body='\n'.join(a+render(i)+(run_field(b) if runs else b) for i,(a,v,b) in enumerate(parts))
     head=dict(format='mind-dict/1',size=len(table),width=1 if mode=='glyph' else 4,
               decode='Replace first width chars of each dictionary row in packet by remainder. One pass.',
               sha256=hashlib.sha256(data.encode()).hexdigest())
     if edges:
         head.update(edge_k=addresses(),edge_rule='At @ edges letter column gives original role in row 0, row index adds thousands to slot.')
+    if runs:
+        pattern=run_pattern()
+        skip=[i for i,(a,v,b) in enumerate(parts) if not b and pattern.search(lines[i])]
+        head.update(edge_runs=skip,edge_rule='Last TAB field matching (letter (3 digits)+)+ except body lines edge_runs (0-based). Each group repeats role from row 0, letter row adds thousands to each slot.')
     packed='!'+terms.code(head)+'\n'+''.join(c+s+'\n' for c,s in table)+body
     if expand(packed)!=data:
         raise ValueError('dictionary failed roundtrip')
@@ -206,6 +250,8 @@ def expand(text):
     if 'edge_k' in meta:
         if meta['edge_k']!=addresses():
             raise ValueError('invalid address map')
+        if 'edge_runs' in meta:
+            body=unrun(body,meta['edge_runs'])
         body=recode(body,True)
     if hashlib.sha256(body.encode()).hexdigest()!=meta['sha256']:
         raise ValueError('dictionary changed decoded data')
@@ -244,7 +290,7 @@ def fit(source,tok,tokens,budget=600000,protect=False):
     tried=[]
     for fixed in ([True] if protect else [True,False]):
         use_edges=1000<=len(source.split('\n'))<1000*len(addresses())
-        full=train(source,tok,'glyph',fixed,use_edges)
+        full=train(source,tok,'glyph',fixed,use_edges,runs=use_edges)
         tried.append([len(tok.encode_ordinary(full)),len(full.encode())])
         if not fits(full):
             continue

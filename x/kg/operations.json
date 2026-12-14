@@ -33,6 +33,9 @@
     "future":"{states:{id:[value,{action:[cost,id]}]},pairs:[[id,id]]}, p=null or enabled action list -> quotient and shortest distinguishing operations",
     "inquire":"{rows,labels,weights?,prices?} -> optimal adaptive tree by weighted loss, then worst cost, then column id, or a collision",
     "decode":"as layer, <=16 active addresses, fresh copies, one bit per masked layer call -> optimal worst-case tree and lower certificate. Optional {at:addresses,summary:true}",
+    "population":"support families, p=null or list of output names -> exact distribution of <=64 feasible vectors over fair independent active atoms",
+    "order":"binary labels and positive integer weights -> expected-optimal monotone queries. p={cap?:max depth,direct?:only old queries,uniform?:equal labels,share?:minimum types in this oriented tree,summary?:omit trees}",
+    "reply":"same as order. p={options?:order parameters,bits?:binary answers,book?:required after first answer} -> known outputs, remaining count and next question as an OR of ANDs",
     "branches":"rev:R0 -> per-child contributions to surviving minimal routes with a joint feasibility check",
     "layer":"named or ordered support families -> minimum monotone probes preserving all future distinctions in both directions. p=summary, null for program, {at:[...],t?} for class maximum and answers, {now:[...]} for adaptive current reads",
     "encode":"support families, p={t?,single?,start?|packet?,ops?} -> ZDD class count and width, or incremental encoded answers. single=true takes one predicate with factored cuts. Erasing consumes one unit",
@@ -63,6 +66,8 @@
     ["term:branches","term:branch-summary","term:branch-state","term:now"],
     ["term:unit","term:twice","term:thrice","term:scale-layer"],
     ["term:partial-menu","term:partial-two","term:isolated"],
-    ["term:paid-menu","term:paid-fixed","term:paid-tree","term:paid"]
+    ["term:paid-menu","term:paid-fixed","term:paid-tree","term:paid"],
+    ["term:paid-menu","term:paid-pop","term:paid-order"],
+    ["term:branches","term:branch-pop","term:branch-raw","term:branch-order","term:branch-free"]
   ]
 }

@@ -94,6 +94,7 @@ def board(db,graph):
                        'think read DRAFT --work ROUND','think follow ID','think search DRAFT --work ROUND --peer PRIOR','think get ID --raw','think compare ID ID',
                        'think match term:inverse','think run term:root','think run term:refine',
                        'think run term:branch-summary','think run term:now','think run term:tree-state',
+                       'think run term:paid','think run term:branch-question','think run term:branch-cost',
                        'state action-equivalence','think audit'])
 
 
