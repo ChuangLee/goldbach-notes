@@ -154,3 +154,5 @@
 {"id":"X34-spectrum","verdict":"combo","from":"二元边际的可行倍数","does":"从生成元造二元表，比较每个倍数相同而重用峰值不同的两个族。","src":"x/kg/spectrum.py"}
 {"id":"X34-inquire","verdict":"combo","from":"最优决策树、动作标签与查询价格","does":"按已给候选频数求最小平均、再最小最坏价格的无误询问，保留同读数异标签冲突。","src":"x/kg/inquire.py"}
 {"id":"X34-circuit","verdict":"combo","from":"固定问题集的所有可达子集","does":"编译一次，批量替换目标与权重，发出新的完整动作树。","src":"x/kg/circuit.py"}
+{"id":"X34-channel","verdict":"combo","from":"单向确定通信、按行等价、Huffman 编码","does":"从每个接收方可能采取的动作生成最少类别、代表行和最小加权前缀码。","src":"x/kg/channel.py"}
+{"id":"X34-stop","verdict":"combo","from":"可能成功的地址对、Bernoulli 询问","does":"从动作生成物理读取顺序，未见正例先按图递推，第一个正例之后按未读邻居数确定两组的顺序。","src":"x/kg/channel.py"}

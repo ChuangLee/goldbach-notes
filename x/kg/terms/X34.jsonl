@@ -50,3 +50,7 @@
 ["term:held-row","literal",[],"six bits, two labels, corner plus one extra",[[8,1,1,1,2,4,5]],"same seven tests at six coordinates",["il:e7fe7a"]]
 ["term:extrapolate","challenge",["term:compress","term:held-row"],"six bits, two labels, corner plus one extra",null,"verify independently at scale three",["term:six-actual"]]
 ["term:failure","join",["term:extrapolate","term:six-actual","term:collision","term:repair"],"first failure, same-arity collision, one extra reading",null,"further transfer must preserve the missing common bit",["fact:X34-scale.collision"]]
+["term:receivers","literal",[],"each sender state may meet either receiver",{"rows":[[0,0],[0,1],[1,0],[0,0],[1,0]],"weights":[7,1,2,3,2]},null,["il:bc1527"]]
+["term:send","channel",["term:receivers"],"all input pairs possible",null,"side information constraining possible pairs changes the codes",["tool:X34-channel"]]
+["term:edge-sites","literal",[],"six sites, two of them marked",{"edges":[2,5,10,20,8,0],"bits":[0,0,1,1,0,0]},null,["il:bc1527"]]
+["term:stop","stop",["term:edge-sites"],"iid fair sites, the only requested output is the edge or failure",null,"requiring the precise total forces every read",["tool:X34-stop"]]

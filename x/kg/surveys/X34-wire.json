@@ -1,0 +1,320 @@
+{
+  "id": "X34-wire",
+  "date": "2026-12-15",
+  "question": "把输入划分直接变成一次单向回复和上端物理停读动作，能省多少信息和读取？",
+  "targets": [
+    "X34",
+    "tool:X34-channel",
+    "tool:X34-stop"
+  ],
+  "aliases": [
+    "单向通信",
+    "不同的行",
+    "特征图",
+    "编码",
+    "询问顺序",
+    "最优停止",
+    "one-way deterministic communication",
+    "side information",
+    "Huffman",
+    "SBFE",
+    "adaptive probing",
+    "graph collision"
+  ],
+  "queries": [
+    "site:arxiv.org one-way deterministic communication complexity number distinct rows exact one message",
+    "site:arxiv.org graph entropy coding computing functions side information Orlitsky characteristic graph complete support zero error",
+    "Huffman 1952 minimum redundancy codes original expected prefix coding pdf",
+    "site:arxiv.org one way communication function compression variable length receiver side information graph coloring 2026",
+    "site:arxiv.org Stochastic Boolean Function Evaluation graph functions exactly two restriction queries symmetric weights optimal strategy threshold",
+    "site:arxiv.org optimal decision tree graph induced edges query vertex graph collision monotone 2 DNF SBFE",
+    "\"stochastic boolean function evaluation\" \"graph\" \"exactly\" optimal inspection edge query adaptive"
+  ],
+  "scope": "全支撑的上位串乘下端配置。上端只知道激活及公有地址，下端知道自己的配置。完整计数、动作两种接口分别成本化。",
+  "next": "在读档环节测量下一动作区分能力。并分离公共准备、选址、计数、回复与复核。",
+  "facts": [
+    {
+      "id": "rows",
+      "grade": "推过",
+      "relation": "component",
+      "statement": "所有接收列同时可行时，逐次确定性单向消息的最少种类为输出表的相异行数。频重相加后对类做 Huffman 编码。",
+      "scope": "每列与每行可共同出现。每个激活区间一条二元前缀码，公用码表。",
+      "locator": "channel.book / partition",
+      "sources": [
+        "term:send",
+        "il:bc1527",
+        "paper:X34-Rows",
+        "paper:X34-Columns",
+        "paper:X34-Huffman",
+        "paper:X34-CodeLecture",
+        "paper:X34-Network",
+        "paper:X34-PairSide",
+        "paper:X34-Theta",
+        "paper:X34-Fraction",
+        "paper:X34-Index",
+        "paper:X34-Entropy"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-action.cost",
+          "kind": "branch",
+          "move": "将固定接收方时的标记扩展成每个可能接收方一列。",
+          "guard": "缺乏全支撑时相异行也可能共享消息。"
+        }
+      ]
+    },
+    {
+      "id": "live",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "公有图把至少被一种接收方接受的物理二址连边。未决当且仅当还有未读位，且存在一条边覆盖已读正位并避开已读负位。",
+      "scope": "上端所有位串都允许。输出仅是存在或成功时的具体非零差。",
+      "locator": "channel.live / inspect，wire.families",
+      "sources": [
+        "term:stop",
+        "il:bc1527",
+        "paper:X34-Moving",
+        "paper:X34-BitTree",
+        "paper:X34-Connect",
+        "paper:X34-SBFEWeb",
+        "paper:X32-Gap",
+        "paper:X32-Sym"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-action.xor",
+          "kind": "derive",
+          "move": "枚举双平面和外点，在所有可行配置上取成功差的并。",
+          "guard": "同一字可以对应多个物理地址，零差不能成功。"
+        }
+      ]
+    },
+    {
+      "id": "order",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "第一个正位之后，a 个可配未读邻居应连续询问。若 2(1−p)^a 大于 1 就先问它们，反之放在最后。首正位前按全零前缀的剩余集递推。",
+      "scope": "顶点位独立同分布，0<p<1，单位代价，要求正确输出。a=0 时立即失败。",
+      "locator": "channel.after_one，order.cpp，RESULTS.md",
+      "sources": [
+        "il:6fddaf",
+        "term:stop"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-wire.live",
+          "kind": "derive",
+          "move": "固定末邻居位置，移其余邻居到紧挨它的最晚位置，再取两端之一。",
+          "guard": "独立位且命中恰为二。"
+        }
+      ]
+    },
+    {
+      "id": "raw",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "相同顺序，直接检查总数二且异或非零，在剩余位已无可能时立即停，实测 25474 次上位读取。",
+      "scope": "不要求精确总数。均给同样公有地址，激活和下位采集另计。",
+      "locator": "wire.json#real.total.raw_nonzero",
+      "sources": [
+        "il:803b80",
+        "il:493f73"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-wire.order",
+          "kind": "test",
+          "move": "相同顺序，直接检查总数二且异或非零，在剩余位已无可能时立即停",
+          "guard": "预先固定 64 个输入。"
+        }
+      ],
+      "measure": {
+        "metric": "上位读取数",
+        "target": {
+          "output": "action"
+        },
+        "domain": {
+          "k": 6,
+          "N": 64,
+          "selected": 3128,
+          "arm": "real",
+          "tile": 96
+        },
+        "file": "experiments/X34/wire.json",
+        "sha256": "ff0bedbe7747d30af8acb96eb8165991b4abd4e6806ee61903f85215f6d6ab62",
+        "at": [
+          "real",
+          "total",
+          "raw_nonzero"
+        ],
+        "value": 25474
+      }
+    },
+    {
+      "id": "ordered",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "相同顺序，在所有可行接收方都不再可能成功时立即停，实测 22673 次上位读取。",
+      "scope": "不要求精确总数。均给同样公有地址，激活和下位采集另计。",
+      "locator": "wire.json#real.total.ordered",
+      "sources": [
+        "il:803b80",
+        "il:493f73"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-wire.order",
+          "kind": "test",
+          "move": "相同顺序，在所有可行接收方都不再可能成功时立即停",
+          "guard": "预先固定 64 个输入。"
+        }
+      ],
+      "measure": {
+        "metric": "上位读取数",
+        "target": {
+          "output": "action"
+        },
+        "domain": {
+          "k": 6,
+          "N": 64,
+          "selected": 3128,
+          "arm": "real",
+          "tile": 96
+        },
+        "file": "experiments/X34/wire.json",
+        "sha256": "ff0bedbe7747d30af8acb96eb8165991b4abd4e6806ee61903f85215f6d6ab62",
+        "at": [
+          "real",
+          "total",
+          "ordered"
+        ],
+        "value": 22673
+      }
+    },
+    {
+      "id": "adaptive",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "按公平独立位的期望最优顺序问，遇到首正位后换序，实测 21242 次上位读取。",
+      "scope": "不要求精确总数。均给同样公有地址，激活和下位采集另计。",
+      "locator": "wire.json#real.total.optimal",
+      "sources": [
+        "il:803b80",
+        "il:493f73"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-wire.order",
+          "kind": "test",
+          "move": "按公平独立位的期望最优顺序问，遇到首正位后换序",
+          "guard": "预先固定 64 个输入。"
+        }
+      ],
+      "measure": {
+        "metric": "上位读取数",
+        "target": {
+          "output": "action"
+        },
+        "domain": {
+          "k": 6,
+          "N": 64,
+          "selected": 3128,
+          "arm": "real",
+          "tile": 96
+        },
+        "file": "experiments/X34/wire.json",
+        "sha256": "ff0bedbe7747d30af8acb96eb8165991b4abd4e6806ee61903f85215f6d6ab62",
+        "at": [
+          "real",
+          "total",
+          "optimal"
+        ],
+        "value": 21242
+      }
+    },
+    {
+      "id": "cost",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "要求精确总数时共读 40418 位。349 个 D=2 区间的原差和具体动作按频重编码花 1647 和 1126 位。加总数为 14741 和 14220 位。",
+      "scope": "实测。每次再加 1 激活位得 17869 和 17348。若按全部非空区间发启用位图，合计 178470 和 177949。",
+      "locator": "wire.json#real.total，check_wire.py",
+      "sources": [
+        "il:aa53d3",
+        "term:send"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-wire.rows",
+          "kind": "test",
+          "move": "枚举同一物理区间的所有二址，用出现次数计权。",
+          "guard": "接收方保留具体配置，发送方只见激活。"
+        }
+      ],
+      "measure": {
+        "metric": "二址回复位",
+        "target": {
+          "output": "map",
+          "D": 2
+        },
+        "domain": {
+          "k": 6,
+          "N": 64,
+          "selected": 3128,
+          "arm": "real",
+          "tile": 96
+        },
+        "file": "experiments/X34/wire.json",
+        "sha256": "ff0bedbe7747d30af8acb96eb8165991b4abd4e6806ee61903f85215f6d6ab62",
+        "at": [
+          "real",
+          "total",
+          "pair.map.prefix"
+        ],
+        "value": 1126
+      }
+    },
+    {
+      "id": "negative",
+      "grade": "数值",
+      "relation": "boundary",
+      "statement": "重排在实测 440 个区间更贵，第一处 N=131782、块 623，从 4 次增到 6 次。实测和错位各触发 50 和 54 个区间。",
+      "scope": "错位在共同粗核内按模 210 分组轮换。保留所有未选地址与独立真值。",
+      "locator": "wire.json#real.first，wire-check.json",
+      "sources": [
+        "il:493f73"
+      ],
+      "steps": [
+        {
+          "from": "fact:X34-wire.order",
+          "kind": "test",
+          "move": "保留首败和逐例消长。",
+          "guard": "按假定分布最优与单次表现分开。"
+        }
+      ]
+    }
+  ],
+  "reading_log": {
+    "read": [
+      "paper:X34-BitTree",
+      "paper:X34-CodeLecture",
+      "paper:X34-Columns",
+      "paper:X34-Connect",
+      "paper:X34-Entropy",
+      "paper:X34-Fraction",
+      "paper:X34-Huffman",
+      "paper:X34-Index",
+      "paper:X34-Moving",
+      "paper:X34-Network",
+      "paper:X34-PairSide",
+      "paper:X34-Rows",
+      "paper:X34-SBFEWeb",
+      "paper:X34-Theta"
+    ],
+    "reused": [
+      "paper:X32-Gap",
+      "paper:X32-Sym"
+    ],
+    "pending": []
+  }
+}

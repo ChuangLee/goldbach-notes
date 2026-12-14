@@ -14,7 +14,7 @@ import delta
 import dilate
 
 KEYS = ('id','op','inputs','domain','out','rival','evidence')
-ARITY = {'circuit':1,'inquire':1,'future':1,'challenge':2,'twins':0,'json':0,'learn':2,'predict':2,'spectrum':1,'fill':1,'basis':1,'literal':0,'assert':0,'reject':0,'ask':0,'bits':0,'take':1,'join':None,
+ARITY = {'channel':1,'stop':1,'circuit':1,'inquire':1,'future':1,'challenge':2,'twins':0,'json':0,'learn':2,'predict':2,'spectrum':1,'fill':1,'basis':1,'literal':0,'assert':0,'reject':0,'ask':0,'bits':0,'take':1,'join':None,
          'dilate':1,'minus':2,'dual':1,'effects':2,'separate':2,'distinguish':1,
          'transpose':1,'missing':1,'project':1,'canon':1,'call':1,'edits':1}
 
@@ -198,6 +198,9 @@ def run_op(t, xs, db):
     name,op,inputs,domain,p,rival,via=t
     if op in ('literal','assert','ask','reject'):
         return p
+    if op in ('channel','stop'):
+        import channel
+        return channel.partition(xs[0]) if op=='channel' else channel.policy(xs[0])
     if op=='circuit':
         import circuit
         return circuit.solve(xs[0])

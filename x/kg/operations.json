@@ -32,6 +32,8 @@
     "twins":"p=m>=3 -> two binary supports with equal spectra and unequal reuse thresholds",
     "future":"{states:{id:[value,{action:[cost,id]}]},pairs:[[id,id]]}, p=null or enabled action list -> quotient and shortest distinguishing operations",
     "inquire":"{rows,labels,weights?,prices?} -> optimal adaptive tree by weighted loss, then worst cost, then column id, or a collision",
+    "channel":"{rows,weights?} with one column per receiver -> one-way action classes, representatives, fixed width and minimum expected prefix code, all pairs possible",
+    "stop":"{edges,bits?} one neighbor mask per site -> fair optimal order until first one, optional adaptive trace and successful pair, exactly two marked sites forming an edge, n<=17",
     "circuit":"{rows,instances:[{labels,weights?}]} -> one tree per task over shared distinct binary rows with unit test price, NumPy"
   },
   "example":[
@@ -45,6 +47,8 @@
     ["term:compress","term:extrapolate","term:failure"],
     ["term:twins","term:coarse","term:refine"],
     ["term:menu","term:policies","term:map-policy"],
-    ["proc:X30-join","term:old-joint","term:old-answer"]
+    ["proc:X30-join","term:old-joint","term:old-answer"],
+    ["term:receivers","term:send"],
+    ["term:edge-sites","term:stop"]
   ]
 }
