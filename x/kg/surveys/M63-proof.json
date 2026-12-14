@@ -1,0 +1,232 @@
+{
+  "id": "M63-proof",
+  "date": "2026-12-14",
+  "question": "946 位偶数如何用一份可验证分拆结案，又如何一次估计整体筛后的存量？",
+  "targets": [
+    "M63",
+    "X28",
+    "task:boundary-trade",
+    "tool:M63-partition",
+    "tool:M63-blocks",
+    "tool:M63-audit_blocks"
+  ],
+  "aliases": [
+    "ECPP",
+    "primecert",
+    "Atkin-Morain",
+    "素性证书",
+    "Pocklington",
+    "Pratt",
+    "Brun–Hooley",
+    "paired Jacobsthal",
+    "大素因子交集",
+    "粗数对",
+    "71293"
+  ],
+  "queries": [
+    "prior ECPP, primality certificate, Pocklington, paired Jacobsthal, primorial",
+    "prior Bonferroni, Brun sieve, Rosser Schoenfeld, fundamental lemma, rough-cover",
+    "PARI primecert arithmetic functions stable, Homebrew pari, EFD short Weierstrass Jacobian",
+    "Rosser Schoenfeld explicit reciprocal prime bounds (3.17) (3.18)",
+    "Brun sieve fundamental lemma partition primes into intervals inclusion exclusion Bonferroni Ford"
+  ],
+  "scope": "区分一枚数上的最小分拆、完整周期计数和整个数量级的显式不等式。",
+  "next": "在留存的同一对上，能否用少数几个大素因子交集总量确定没有命中的行数？",
+  "reading_log": {
+    "read": [
+      "paper:PARI-ecpp",
+      "paper:PARI-build",
+      "paper:EFD-jac",
+      "paper:RS-1962-explicit",
+      "paper:Ford-Brun-Hooley",
+      "paper:ECPP-AM-index"
+    ],
+    "reused": [
+      "paper:AFP-Pratt",
+      "paper:OHP-first",
+      "paper:Weisstein-FLT",
+      "paper:ZM-paired",
+      "paper:FKMPT-sieved",
+      "paper:Ford-FL",
+      "paper:HS-Bonferroni"
+    ],
+    "pending": []
+  },
+  "facts": [
+    {
+      "id": "prime",
+      "relation": "local",
+      "statement": "[证过] 空白字 N−71293 是素数。115 层椭圆曲线降到 4374486019366112257，再用六条阶证书。",
+      "scope": "输入来自单枚 N。Atkin–Morain 定理 5.2 与推论 5.1 给出判据，数据采用 PARI 格式。",
+      "locator": "CERTIFICATE.md 单枚见证，partition.py check_curve",
+      "sources": [
+        "tool:M63-partition",
+        "paper:PARI-ecpp",
+        "paper:PARI-build",
+        "paper:EFD-jac",
+        "paper:ECPP-AM-index",
+        "paper:AFP-Pratt"
+      ],
+      "targets": [
+        "M63",
+        "il:7e9d99"
+      ],
+      "steps": [
+        {
+          "from": "fact:M63-boundary.single",
+          "kind": "test",
+          "move": "把首个未排除补数送入 ECPP。",
+          "guard": "逐层分母对模数可逆，最小节点核对精确阶。"
+        }
+      ]
+    },
+    {
+      "id": "minimum",
+      "relation": "local",
+      "statement": "[证过] 71293 是这枚偶数的最小素数加数。",
+      "scope": "6823 个真因子与 234 个费马不等式排尽较小素数。",
+      "locator": "pair.json，partition.py check_minimum",
+      "sources": [
+        "tool:M63-partition",
+        "tool:M63-single",
+        "paper:Weisstein-FLT",
+        "paper:OHP-first"
+      ],
+      "targets": [
+        "M63",
+        "il:7e9d99"
+      ],
+      "steps": [
+        {
+          "from": "fact:M63-proof.prime",
+          "kind": "derive",
+          "move": "合并正见证和此前缀的每个合数证据。",
+          "guard": "N 与旧样本、首项与前次停止点逐项相同。"
+        }
+      ],
+      "measure": {
+        "metric": "least_prime_summand",
+        "target": {
+          "population": "M63 boundary.blank.N00"
+        },
+        "domain": {
+          "scope": "all prime summands",
+          "proof": "integer certificate"
+        },
+        "file": "experiments/M63/pair.json",
+        "sha256": "19b99a4930b1a38f4b5080700ce47f9567dcd90be2ae742d19dd8c087cd8935a",
+        "at": [
+          "p"
+        ],
+        "value": 71293
+      }
+    },
+    {
+      "id": "period",
+      "relation": "local",
+      "statement": "[证过] 整周期直接数出超过 3.32×10^943 对两端不含 2162 以内素因子的加数。",
+      "scope": "M63 单枚 N，3≤a<N/2。",
+      "locator": "blocks.json period",
+      "sources": [
+        "tool:M63-blocks",
+        "tool:M63-audit_blocks",
+        "paper:ZM-paired",
+        "paper:FKMPT-sieved"
+      ],
+      "targets": [
+        "M63",
+        "il:11aa4e"
+      ],
+      "steps": [
+        {
+          "from": "fact:M63-boundary.cut",
+          "kind": "branch",
+          "move": "从有限小素数端点改看所有整数行，沿完整 CRT 周期相乘。",
+          "guard": "只读双端无小因子的行，单独考虑端点等于筛素数。"
+        }
+      ]
+    },
+    {
+      "id": "rough",
+      "relation": "local",
+      "statement": "[推过] 任意 946 位偶数在中间段有超过 3×10^938 对避开 10^119 及以下的素因子。",
+      "scope": "截断阶和八个端点固定，使用显式余项。每端至多七个素因子，按重数计。",
+      "locator": "CERTIFICATE.md 分段筛，blocks.json rough119",
+      "sources": [
+        "tool:M63-blocks",
+        "tool:M63-audit_blocks",
+        "paper:Ford-Brun-Hooley",
+        "paper:RS-1962-explicit",
+        "paper:Ford-FL"
+      ],
+      "targets": [
+        "M63",
+        "il:50a437"
+      ],
+      "steps": [
+        {
+          "from": "fact:M63-proof.period",
+          "kind": "translate",
+          "move": "完整周期太大时，分段做偶阶截断并扣掉一段升阶的损失。",
+          "guard": "每个指定同余组误差按 1 计，先查累计损失小于一。"
+        }
+      ]
+    },
+    {
+      "id": "double",
+      "relation": "local",
+      "statement": "[推过] 每个 946 位偶数都留下超过 10^931 对两端为合数且无 10^100 以内素因子的加数。",
+      "scope": "在中间段给两端各强制一枚不同素数，至多重复 81 次。",
+      "locator": "blocks.json per_label100，audit_blocks.py audit",
+      "sources": [
+        "paper:RS-1962-explicit",
+        "tool:M63-blocks",
+        "tool:M63-audit_blocks",
+        "paper:Ford-Brun-Hooley"
+      ],
+      "targets": [
+        "M63",
+        "il:dbab28",
+        "X28"
+      ],
+      "steps": [
+        {
+          "from": "fact:M63-proof.rough",
+          "kind": "branch",
+          "move": "把两个强制素因子先写入进展，再给商的地址应用八段筛。",
+          "guard": "筛限降至 10^100，强制因子在该筛限与两倍筛限间，重算可用长度。"
+        }
+      ]
+    },
+    {
+      "id": "joint",
+      "relation": "boundary",
+      "statement": "[灵感] 中间段筛到 10^119 后，两端的后续命中次数合计至多十四。用同址二项矩判零。",
+      "scope": "计数限于两端都大于平方根的中间段。交集估计仍待解决。",
+      "locator": "CERTIFICATE.md 下一步与复核",
+      "sources": [
+        "tool:M63-blocks",
+        "paper:HS-Bonferroni"
+      ],
+      "targets": [
+        "M63",
+        "X28",
+        "il:50a437"
+      ],
+      "steps": [
+        {
+          "from": "fact:M63-proof.rough",
+          "kind": "derive",
+          "move": "数每端命中平方根以内的大因子次数，合计后截断。",
+          "guard": "同一素因子在两端出现算两次。"
+        },
+        {
+          "from": "fact:X28-cover.erase",
+          "kind": "branch",
+          "move": "用二项矩保留恰有一次命中以外的交集。",
+          "guard": "需要同一组整数位置，另计中间以外和小素数端。"
+        }
+      ]
+    }
+  ]
+}

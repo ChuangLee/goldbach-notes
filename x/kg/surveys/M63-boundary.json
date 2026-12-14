@@ -168,7 +168,7 @@
       "id": "single",
       "relation": "local",
       "statement": "[证过] 一枚 946 位偶数上排除到 71287。小因子 6823 行，费马见证 234 行。与内窗合计 18185 个奇数对。",
-      "scope": "blank.N00，71293 对应的补数通过底数 2 检查，素性未定。",
+      "scope": "blank.N00，此项只记底数 2 检查的停止点。补数的素性见 M63-proof.minimum。",
       "locator": "single.json、single.py、BOUNDARY.md 第三节",
       "sources": [
         "tool:M63-single",

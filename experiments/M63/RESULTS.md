@@ -58,3 +58,5 @@ $$
 |2162|3142|2179、2203|
 
 [数值] 入口为 [replay.sh](replay.sh)。[floor.json](floor.json) 中 samples.old987 是保留旧表的另一枚 946 位十进制偶数。还有 $N/4-1-11139$ 对奇数加数没有被这些窗口检查，十六进制数在 remaining00。开头的边界实验用 [single.json](single.json) 中的 N。尚未构造出整枚哥德巴赫反例。
+
+[证过] [B] M63 补查 · bus 279。[证书与分段筛](CERTIFICATE.md)确认了当时的首个未判补数为素数，最小加数是 71293。[十进制分拆](pair.json) 和独立验证器已入库。

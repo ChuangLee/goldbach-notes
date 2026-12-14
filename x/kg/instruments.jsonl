@@ -107,3 +107,6 @@
 {"id":"M64-exact","verdict":"combo","from":"带符号投影、单纯形表和整数验算","does":"用共享分母保存估计器与对偶原子。用全部混合投影独立复核最优值。","src":"experiments/M64/exact.py"}
 {"id":"M64-uso","verdict":"combo","from":"唯一汇定向、整数依赖秩与真实起点","does":"穷举三位定向对，先消共同质量再验可行性，比较最佳值与支撑极小依赖。","src":"experiments/M64/orient.py"}
 {"id":"M64-fibers","verdict":"combo","from":"最小击中集、条件熵、投影边际和 X26 角色帧","does":"把带标签实例作为图节点。重放删列、模数、异目标同值证人及相同边际不同合计的多行对照。","src":"x/kg/fibers.py"}
+{"id":"M63-partition","verdict":"combo","from":"PARI 向量和 Pratt 阶证书","does":"从同一 N 独立验 115 层曲线和最小素数加数。","src":"experiments/M63/partition.py"}
+{"id":"M63-blocks","verdict":"combo","from":"完整周期、Brun–Hooley 分段和两端强制大素因子","does":"对十进制 946 位整段给出筛后对数与合合对数下界。","src":"experiments/M63/blocks.py"}
+{"id":"M63-audit_blocks","verdict":"combo","from":"正项指数级数与整数二项式递推","does":"独立复核每段 S、v、误差和标记重数，另查 440 个短区间。","src":"experiments/M63/audit_blocks.py"}

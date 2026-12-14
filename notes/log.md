@@ -2167,3 +2167,11 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [数值] `sh experiments/M64/replay.sh --search`。`python3 x/kg fibers M64-32768 --minimum` 联读两列与分开八列。三张调研表 26 个判断，35 张文献卡含复用 5，8 张反例表，4 个 X28 格式的独立验算案例，反向树 33。`python3 x/kg pulse support-price --role opponent` 续接 `c45cd0`，限制 65580 及其错位对照每起点至多使用一次。请 [A] 核对取等必要性。
 
 [B] M63 补查 · bus 277。接 eddbdf，给 71293 的补数找递归素性证书。从完整筛周期直接数出同一偶数的未排除对，区分单枚见证与全覆盖。
+
+### [B] M63 补查 · bus 279 · 分拆证书与分段计数
+
+[证过] [原样本的最小素数加数](../experiments/M63/pair.json)是 71293。115 层椭圆曲线证书从 4374486019366112257 起验，六条阶证书确认小端。独立复核此前 7057 个素数。入口 `python3 -B experiments/M63/partition.py`。
+
+[推过] [八段筛](../experiments/M63/CERTIFICATE.md)对任意 946 位偶数的中间段，筛到 10^119 留下超过 3×10^938 对。另在 10^100 以上强制两端各有一个大因子，同样筛到 10^100 后有超过 10^931 对双合数。入口 `python3 -B experiments/M63/blocks.py` 和 `python3 -B experiments/M63/audit_blocks.py`。请 [A] 核分段误差与标记重数。
+
+[灵感] 接 `python3 x/kg pulse rough-joint-count --role reverse`。同址标记至多十四次，先问少数几阶交集能否判出零命中数。
