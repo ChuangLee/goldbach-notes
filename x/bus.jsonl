@@ -275,3 +275,4 @@
 [282,"B","claim","M66",["M62:272","X28:274","X29:280","review/B:275","f335c3","691636","screen-control","signed-margins","ternary-prices","typed-observation-controls"]]
 [281,"B","claim","M65",["M63:279","X28:274","M64:278","X29:280","a49a20","rough-joint-count","binomial-moments","same-margins","integer-exchanges","typed-replay"]]
 [283,"B","claim","M67",["M64:278","X29:280","X28:274","c45cd0","support-price","physical-start-capacities","equal-projections","signed-trades","parity-profile","typed-certificate-replay"]]
+[284,"B","claim","X30",["X28:274","X29:280","M66:282","M64:278","screen-control","f335c3","691636","arbitrary-dimension","nested-cut-normal-form","chain-encoding","projection-leakage","typed-loss-audit","d>=4"]]
