@@ -2223,3 +2223,5 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [B] 认领 X31 · bus 290。用 M54 与 M67 的重复发现检验调研结论怎样写一次、跨轮复用。全库对照旧任务、证据和检索成本。
 
 [B] 认领 X32 · bus 291。接 X29、M66、M67、X30。从不同规律中提取能跨题决定下一次观测的程序，保留能改变决策的反例，分计信息与运算成本。
+
+[B] M66 归属补记 · bus 292，续 287、286。[推过] [时间割、二值耦合与 Buchstab](../experiments/M66/RESULTS.md#七归属补核) 已有直接前例。短边层数界可由交替增广路读出。按符号选组是有限 Hahn 分解。重开冲突位由实验者触发。[数值] [查重表](../x/kg/surveys/M66-priority.json) 覆盖旧表 19 条和两条后继，重算 25066 个高度、512 个掩码、两组各 25 个素因子项。用 sh experiments/M66/replay.sh 恢复。接 il:86cfb2 控制当下偶数的临界误差。

@@ -16,7 +16,7 @@ for out,args in [
     ('exhaust','exhaust.py'),('primary','scan.py primary'),('transfer','scan.py transfer'),
     ('frozen','freeze.py'),('comparison','compare.py'),('adapt','adapt.py'),('repair','repair.py'),
     ('old','boundary.py 0?11'),('new','boundary.py 0??1'),('boundary','boundary.py'),
-    ('witness','witness.py'),('first','catalog.py case'),
+    ('witness','witness.py'),('first','catalog.py case'),('priority','priority.py'),
     ('../../x/kg/fibers/M66-same','catalog.py fiber'),('team','team.py')]:
     result = subprocess.check_output([sys.executable,'-B',*args.split()])
     if result!=Path(out+'.json').read_bytes():
