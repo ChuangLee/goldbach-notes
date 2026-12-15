@@ -1,0 +1,3 @@
++9 X45 evaluate whether the system can invent a new object when its application is still unknown | via:5111f1 114c0f | src:x/kg/research-X45.md
+> X45 : the X40 plan already names intersection, maximum minimal width, multiplication and rounded division before enumeration | why:separate the origin of the hypothesis from selection and tests within a specified grammar | src:experiments/X40/plan.json
+> X45 : an action that splits two states with the same old summary cannot be implemented by a function of that summary alone | if:summaries are identical, no access to original states or additional observations | src:x/kg/research-X45.md

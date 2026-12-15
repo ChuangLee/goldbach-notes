@@ -1,0 +1,122 @@
+{
+  "id": "X45-invention",
+  "date": "2026-12-15",
+  "question": "如何判断体系能发现不同规律间的共同规律，乃至改造产生规律的操作？",
+  "targets": [
+    "X45",
+    "X35",
+    "X40",
+    "X42",
+    "F13",
+    "F15"
+  ],
+  "aliases": [
+    "高阶规律",
+    "寻找规律的方法",
+    "新工具",
+    "算术张量几何",
+    "arithmetic tensor geometry",
+    "simultaneous approximations",
+    "field trace",
+    "two-error bound",
+    "analogical retrieval"
+  ],
+  "queries": [
+    "openai/math December 12 2026 arithmetic tensor geometry family 382",
+    "Euclidean geometry in the asymptotic spectrum of tensors",
+    "Adelic comparison for tensors and Hodge filtrations",
+    "Monodromy and algebraic relations among periods",
+    "Schanuel conjecture OpenAI",
+    "项目旧例 F13 F15 M50 M51 M52 X35 X40 X42"
+  ],
+  "scope": "外部手稿说明对象在不同问题间怎样变形，区分来源、推理与历史事后解释。最初检索到的移位素数、单位分数与调和分母等题名不支持关于研究过程的判断，按 314 停止定向应用。",
+  "next": "在未来自然出现的独立问题中找会反过来改变原方法的例子。未知工作流程及优先权不从手稿依赖推断。",
+  "facts": [
+    {
+      "id": "source",
+      "grade": "灵感",
+      "relation": "lead",
+      "statement": "原来的精确网络下界遇到取域迹所需的两种同时误差，扩充后的数学对象进入一组超越数论手稿。",
+      "scope": "2026-12-12 发布记录，分清论文的数学敍述与内部选题过程。",
+      "locator": "Euclidean 摘要，ATG 109–123、234–274，比较与周期两篇引言，Schanuel 172–214",
+      "sources": [
+        "term:turn-invention",
+        "X45",
+        "F13",
+        "F15",
+        "paper:X45-euc",
+        "paper:X45-atg",
+        "paper:X45-adele",
+        "paper:X45-mono",
+        "paper:ATG382",
+        "paper:OAI-Schanuel52",
+        "paper:OAI-history52",
+        "paper:OAI-share"
+      ],
+      "steps": []
+    },
+    {
+      "id": "design",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "X40 事前的假说已给出胜出的操作。给定语法的筛选实验不能单独测出语法的发明能力。若只见同值摘要，对该摘要反复作用仍无法分开原对象。",
+      "scope": "既有实验与单一输入上的函数合成。新材料和新观测能破除同值。",
+      "locator": "experiments/X40/plan.json hypothesis 与 discovery.json synthesis，research-X45.md",
+      "sources": [
+        "il:fc0473",
+        "il:3e4791",
+        "term:turn-invention"
+      ],
+      "steps": [
+        {
+          "from": "fact:X40-higher.algorithm",
+          "kind": "branch",
+          "move": "检查实际观察发生前已写入计划的想法。",
+          "guard": "分开提出、检验、推广的时间。"
+        }
+      ]
+    },
+    {
+      "id": "method",
+      "grade": "灵感",
+      "relation": "local",
+      "statement": "可以对不同规律作同一变换，再找它们在变化中的共同点。将此法自身用于研究分路，询问共用表示是否让各路排除了同一种反例。",
+      "scope": "多条路是否有共同遗漏待检验。压缩只报告资源效率。",
+      "locator": "research-X45.md，review.json",
+      "sources": [
+        "il:8df3e4",
+        "term:turn-invention",
+        "X35",
+        "X40",
+        "X42",
+        "paper:X40-analogy",
+        "paper:X40-novel"
+      ],
+      "steps": [
+        {
+          "from": "fact:X40-higher.sharing",
+          "kind": "branch",
+          "move": "把可独立改变的输入还原为共用来源，再比较组合结果。",
+          "guard": "对多路意见只提出问题，独立性不从角色名推出。"
+        }
+      ]
+    }
+  ],
+  "reading_log": {
+    "read": [
+      "paper:X45-adele",
+      "paper:X45-atg",
+      "paper:X45-euc",
+      "paper:X45-mono"
+    ],
+    "reused": [
+      "paper:ATG382",
+      "paper:OAI-Schanuel52",
+      "paper:OAI-history52",
+      "paper:OAI-share",
+      "paper:X40-analogy",
+      "paper:X40-novel"
+    ],
+    "pending": []
+  }
+}

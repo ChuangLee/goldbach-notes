@@ -1,0 +1,51 @@
+{
+  "scope": "研究体系回顾。撤回总线 313 的定向移植，见 314。没有新增数论实验。",
+  "base": "154849e",
+  "observations": [
+    {
+      "from": "experiments/X40/plan.json",
+      "at": [
+        "hypothesis"
+      ],
+      "revision": "801a7bf",
+      "kind": "before"
+    },
+    {
+      "from": "experiments/X40/discovery.json",
+      "at": [
+        "synthesis"
+      ],
+      "kind": "selection",
+      "initial": 144,
+      "final": 1
+    },
+    {
+      "from": "experiments/X40/transfer.json",
+      "at": [
+        "alignment",
+        0
+      ],
+      "kind": "same individual possibilities, different coupling",
+      "free": 4,
+      "same": 7
+    },
+    {
+      "from": "experiments/X42/insight.md",
+      "kind": "changed question after counterexample",
+      "grade": "推过"
+    }
+  ],
+  "hypothesis": {
+    "from": [
+      "experiments/X35/RESULTS.md",
+      "experiments/X40/transfer.json"
+    ],
+    "vary": "对各局部规律保持可见输入不变，改变哪些选择可同时实现，比较组合前后可观察的差异。",
+    "apply_to": "多路研究共同继承的问题表示和无法提出的反例",
+    "prediction": "从同一原始材料独立重建观察方式可能产生多份旧报告都遗漏的新检验",
+    "against": "给旧表示相同材料和投入后也能提出同一检验，或换表示只得重述。",
+    "status": "灵感",
+    "test": "未来原本独立提出的问题。旧提交截断只诊断提示有无泄露。"
+  },
+  "next": "留意改变别的分支、又因该分支的失败而改变自己的操作。它本身也可和别的操作比较。"
+}
