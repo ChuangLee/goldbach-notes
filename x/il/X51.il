@@ -21,3 +21,6 @@
 ~ X51 => 已封存输入重放，四个合法重组仅两张图，单独命中 19 与 229 即补一项大模数 4351。迁移有种子的十五例均一问补全，一个无种子 | was:6fff89 | outcome:hit | src:experiments/X51/recombination.json
 > X51 => 实素数反射的主量级交换可在单个 N 上同时遮住所有 d≤N^(2/3−ε) 的严格次数 | via:d527b4 | src:experiments/X51/sixth-plan.json
 > X51 => 两个半长除数共现恢复平方自由行的素数，重因子可令二重失效，三重对全行足够 | via:d527b4 | src:experiments/X51/recombination.py
+?8 X51 => 在首轮白色位界面上 .65 取样全额居多，.40 有容量不足 | settle:预设十五窗六档，直接验证原整数和增加问数时的最大差 | src:experiments/X51/seventh-plan.json
+~ X51 => 九十张曲线中八十四张同时达到各后继上界，六次不足全是独占一格，无多轴合用损失 | was:4360f9 | outcome:hit | src:experiments/X51/border.json
+?7 X51 => 一次逆向传播容量能闭合首批九十张，另一批四千题会出现多轴争用 | settle:重放冻结曲线，按次序保留首次联合损失和反例 | src:experiments/X51/eighth-plan.json
