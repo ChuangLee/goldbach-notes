@@ -1,0 +1,13 @@
+{"round":"R23","by":"A","date":"2026-12-15","scope":"commits 7c94a63..663ee1c, rounds X46-X73","tree":36,
+ "verdict":"parity atom of R22 unchanged; no node of tree 36 changed state",
+ "keep":[
+  {"id":"X50","what":"G >= max(3.487489-H2, 5.965621-H3); MF world H2=4,H3=6.073; real 2.81,4.04; right piece H2<=2.10 vs real 1.80-1.88","grade":"推过","use":"quantified target; bilinear sum over p+q*r=N, q>N^.146"},
+  {"id":"X57-X65","what":"per-centre joint law of (n,N-n) under Dirichlet GRH + JD auxiliary estimates; N=a*p+b*q with a,b<N^eps","grade":"推过","limit":"weighted by group size; prime rows are singletons of mass o(1) (experiments/X59/FIBRE.md L61)"},
+  {"id":"X54","what":"full-window d|N-p counts cost Theta(S(N)X/log^3 X) queries","grade":"推过","use":"closes a class of strategies"}
+ ],
+ "dead":[
+  {"id":"X53-GAP","why":"with g free the feasibility of 5Q>2D is the original problem"},
+  {"id":"X34-X38,X45-X49,X51,X71,X73","why":"research-system, query-complexity, quantum-sampling and CSP-testing output; no integer centre"}
+ ],
+ "new_direction":{"what":"X59 reflect-and-amplify (Q->jQ) as the written moving-centre step that rev 7ec388 lacks","test":"X60: first end a true prime; target sum_p mu(N-p) << pi(N) L^(-c) for every even N","undelivered":["X55","X56","X60","X61","X67","X69","X75"]}
+}
