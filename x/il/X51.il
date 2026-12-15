@@ -39,3 +39,5 @@
 ?9 X51 => 所有遗漏的因子数直方图恰由共同格多项式及其平移张成 | settle:冻结双权全投影，对 2304 组计算投影子空间并比较有理张成 | src:experiments/X51/thirteenth-plan.json
 ~ X51 => 2304 组全部通过，核的直方图投影与公因式倍数空间一致。百万标号例只需 t³−t，七标号两表连模六各类计数也相同 | was:268561 | outcome:hit | src:experiments/X51/contents.json
 ?7 X51 => 有限个周期问在未来总会失败，任意长黑色游走看不见某些不同真值，再读全白游走小例大多能解 | settle:冻结操作语法，分开核对首个延迟失效，分两段逐偶数试至 1200 | src:experiments/X51/fourteenth-plan.json
+~ X51 => 首败在 k=11，k=1..5 与 7..11 同余数直方图。黑游走有 159/581 个永远失败，叠加白游走后剩 37 个，N=212 两袋首次同读数。 | was:88f4b3 | outcome:mixed | src:experiments/X51/walk.json
+?8 X51 => 同一白二点分量上的根同态只见有界阶黑度矩，能遮住真单行子集之间的素数差，开同址两步门则精确 | settle:前后两段独立生成根和真冲突，求全矩最大差，另核典型容量 | src:experiments/X51/fifteenth-plan.json

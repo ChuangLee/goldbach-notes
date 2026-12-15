@@ -11,7 +11,7 @@ import withdraw
 
 PUBLIC={'reach','gap','examine','repair','respond','quotient','cheapest','guard',
         'support','withdraw','survival','joint','closure','retest','resolution','freedom','mixtures',
-        'tilings','sensor','histogram'}
+        'tilings','sensor','histogram','continuation'}
 
 
 def run(data):
@@ -122,6 +122,15 @@ def desk(db):
             run='term:reopen51')
         out['validation']['larger_domain']=dict(m=area['m'],missing=area['dimension'],
             generator=area['generator'],run=['term:tilings51','term:histogram51'])
+    if db.execute("select 1 from node where id='term:allwalks51'").fetchone():
+        period=terms.evaluate(db,'term:eventual51')['value']
+        plus=terms.evaluate(db,'term:offset51')['value']
+        rival=terms.evaluate(db,'term:allwalks51')['value']
+        out['language']['all_words']=dict(rank=period['rank'],
+            first=period['first_failure'],new_formula=plus['decision']['formula'],
+            run=['term:eventual51','term:offset51'])
+        out['validation']['all_depths']=dict(N=212,rank=rival['rank'],
+            rivals=rival['decision']['cuts'][-1],run='term:allwalks51')
     out['inventory_only']={k:inv.get(k,0) for k in (
         'knowledge','rule','reverse','term','procedure','instrument','il','world','certificate')}
     out['scope']='按声明的接口和世界检验。库存计数不计入已测能力。'
