@@ -1,0 +1,13 @@
+{
+  "base": "d19c958",
+  "source": "../X36/packing-active.json#/budgets/4096",
+  "arms": [
+    "single",
+    "tasks",
+    "heldout"
+  ],
+  "goal": "Exclude an old boundary or rejection while keeping the same number of recognized anchors per role, displayed row count and budget, all directed corrections, identical references for each of the 25 hidden tasks. Test all X36 examples at 4096 bytes.",
+  "eligible": "A current anchor of its original page whose removal does not orphan any exposed dependencies. Replace only with a shorter or equal row from the same book, in the identical role, with all corrections already present. Never drop a hidden task reference or add a new one on the 25. On single and tasks X36 counted all visible anchors.",
+  "adverse": "fact.rejected, fact.boundary, or IL x. Record coverage before as well as effect. Keep witnesses. Every replacement must pass Book.validate and the original budget. If blocked by the closure keep the result. Separately stress the stronger question whether the *range of available programs* discovers a method from another area.",
+  "decision": "If the exact measured projection survives any such deletion, change start-up from sole reliance on exposure to asking what unresolved distinction a move can settle and make older procedures reachable. Provide evidence with the new result from another family."
+}

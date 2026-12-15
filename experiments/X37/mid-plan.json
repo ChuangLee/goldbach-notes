@@ -1,0 +1,31 @@
+{
+  "control": "hold the lower prime oracle fixed, include the midpoint once even when composite",
+  "midpoints": [
+    136891,
+    145157,
+    154433,
+    164009,
+    176399,
+    186623,
+    194477,
+    205193
+  ],
+  "d": [
+    2,
+    4,
+    6,
+    8
+  ],
+  "worlds": [
+    "prime",
+    "rotation"
+  ],
+  "arms": [
+    "total",
+    "colored"
+  ],
+  "q": 30,
+  "k": 6,
+  "method": "words",
+  "verify": "all 32 centers by the full convolution and by the mandatory nonunit cells, report any failure. Add the uncorrected objective as a control."
+}

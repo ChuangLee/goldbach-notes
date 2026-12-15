@@ -86,8 +86,8 @@ def distribute(loss,required,remove,add,private):
 
 
 def solve(data,p=None):
-    if p is not None:
-        raise ValueError('exchange takes no parameters')
+    if p not in (None,{'method':'words'}):
+        raise ValueError('expected no parameters or method=words')
     before=report(data,{})
     room=Counter()
     slack=Counter()
@@ -127,9 +127,11 @@ def solve(data,p=None):
                 if w<n:
                     add[a]+=n-w
                     sites['+',a,None].append((k,n-w))
-    flow,cut=distribute(loss,required,remove,add,private)
     out=dict(before=before[2],pins=pins,lower=minimum,removed=sum(required.values()),
              lost=sum(loss.values()),channels=len(loss))
+    if p:
+        return words(data,before,edits,out)
+    flow,cut=distribute(loss,required,remove,add,private)
     if cut is not None:
         return dict(out,status='private-cut',cut=cut)
     def use(group,need,sgn=1):
@@ -150,5 +152,90 @@ def solve(data,p=None):
             use(('-',a,None),-n,-1)
     after=report(data,edits)
     assert after==before[:2]+[minimum]
+    return dict(out,status='attained',edits=dict(sorted(edits.items())),
+                changed=sum(map(abs,edits.values())),after=after[2])
+
+
+def words(data,before,edits,out):
+    """Use the whole incidence word, then repair its difference one bit at a time.
+
+    Only net changes survive. The procedure may fail even on feasible inputs.
+    """
+    cells=defaultdict(list)
+    free=Counter()
+    used=Counter()
+    wants=Counter()
+    vocab=defaultdict(list)
+    for k,a,links,n,w,t in data:
+        key=a,frozenset(links)
+        if t:
+            wants[key]-=edits.get(k,0)
+        else:
+            if key not in cells:
+                vocab[a].append(key)
+            cells[key].append((k,n,w))
+            free[key]+=n-w
+            used[key]+=w
+    def move(key,n):
+        used[key]+=n
+        free[key]-=n
+    # Cancel exact matches before spending anything on a near match.
+    direct=0
+    for k,v in wants.items():
+        u=min(v,free[k])
+        wants[k]-=u
+        move(k,u)
+        direct+=u
+    out.update(direct=direct)
+    missing=Counter()
+    distance=0
+    for (a,bits),v in wants.items():
+        while v:
+            options=(k for k in vocab[a] if free[k])
+            k=min(options,key=lambda k:(len(bits^k[1]),-free[k]),default=None)
+            if k is None:
+                return dict(out,status='unresolved',cut=dict(group=a,short=v))
+            u=min(v,free[k])
+            v-=u
+            move(k,u)
+            for j in bits-k[1]:
+                missing[j]+=u
+            for j in k[1]-bits:
+                missing[j]-=u
+            distance+=len(bits^k[1])*u
+    # When two different words have a common neighbor its room is shared.
+    # Recheck it after every move. A failed greedy repair is not a dual bound.
+    pairs=defaultdict(list)
+    for hi in cells:
+        a,bits=hi
+        for j in sorted(bits):
+            lo=a,bits-{j}
+            if lo in cells and missing[j]:
+                pairs[j].append((lo,hi) if missing[j]>0 else (hi,lo))
+    def capacity(pair):
+        return min(used[pair[0]],free[pair[1]])
+    out.update(distance=distance,repairs=sum(map(abs,missing.values())))
+    for j in sorted(missing,key=lambda j:(sum(map(capacity,pairs[j]))-abs(missing[j]),j)):
+        v=abs(missing[j])
+        while v:
+            pair=max(pairs[j],key=capacity,default=None)
+            if pair is None or not capacity(pair):
+                return dict(out,status='unresolved',cut=dict(channel=j,short=v))
+            u=min(v,capacity(pair))
+            v-=u
+            move(pair[0],-u)
+            move(pair[1],u)
+    for k,block in cells.items():
+        delta=used[k]-sum(w for _,_,w in block)
+        for name,n,w in block:
+            if not delta:
+                break
+            z=max(-w,min(n-w,delta))
+            if z:
+                edits[name]=z
+            delta-=z
+        assert delta==0
+    after=report(data,edits)
+    assert after==before[:2]+[out['lower']]
     return dict(out,status='attained',edits=dict(sorted(edits.items())),
                 changed=sum(map(abs,edits.values())),after=after[2])

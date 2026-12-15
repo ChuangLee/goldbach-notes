@@ -62,7 +62,7 @@ def digest(bits):
     return sha256(np.packbits(bits,bitorder='little').tobytes()).hexdigest()
 
 
-def build(spec):
+def build(spec,*,legacy_diagonal=False):
     n,k,q,D=(spec[k] for k in ('n','k','q','d'))
     assert n%2==0 and all(d%2==0 and 0<d<=n//4 for d in D) and len(D)<=50
     m=q if spec['arm']=='colored' else 1
@@ -76,7 +76,9 @@ def build(spec):
         for r in np.unique(c):
             where=c==r
             h[where]=np.roll(h[where],1)
-    targets=flags[x]
+    # The diagonal pairs the selected bit with itself. It has no fixed
+    # lower prime partner, even when N/2 happened to be composite.
+    targets=flags[x] if legacy_diagonal else flags[x] | (y==n//2)
     imp=targets&h
     visible=np.zeros(len(y),dtype='bool')
     word=np.zeros(len(y),dtype=np.int64)
