@@ -1,0 +1,84 @@
+{
+  "base": "33a74e1",
+  "intent": "Represent a move by the set of answer vectors still executable on one object. Generate independent unit changes from a reset, compose them, then turn failure of a reset into a new problem of forcing a hit. A proposal may be rejected by a feasible opposite or left undecided. No truth inferred from a search failure.",
+  "model": "Even X. E is all even s in [X,5X/4]. All bits <X/2 are prime, upper choices X/2..floor(5X/4)-2 are z-rough (z=X^(1/k)). Preserve the actual count in every declared primary class. Pay the diagonal once. Unknown support common to all s. Query a panel of s with or without residue information. Never tune a panel on the upper prime positions.",
+  "forward": "Choose a common baseline in the old observation class that has independently adjustable coordinates. Candidate controls come from one-site letters of the quadratic experiment and the absence of cross terms. A target-free comparison keeps public class totals but clears the other cells at once.",
+  "reverse": "For an arbitrary hidden subset of known size derive a lower bound using the neutral capacity and all observations at once. Synthesize sets of candidate sums by composing congruence rules from public supports. Recheck the selected panel against every admissible upper label assignment by an explicit counting certificate.",
+  "opponent": "Resynthesise the upper support after each new question. Failure to construct a common reset need not imply a forced hit. Synthetic shifted screens, capital costs, quantifiers, diagonal terms, and the full unordered sums checked separately.",
+  "law": [
+    "small fixed eta=1/k. For every family of <=c log X/loglog X centers, all unit outputs by larger endpoint mod Q form an attainable box up to their actual values (or a fixed larger multiple) above the disclosed floors. Include upper-upper interactions and fixed small-prime pins. One upper support, classes Q polylog or GRH power range.",
+    "For any fixed 0<eta<1/2, keeping just one upper count, the least number of even centers that force any pair is Theta_eta(log X/loglog X). Lower by removal, upper by a primorial with at most one prime removed (Landau-Page and Shiu Lemma 4.2), selecting a batch without access to upper prime bits."
+  ],
+  "box": {
+    "design": [
+      262346,
+      524602
+    ],
+    "heldout": [
+      18,
+      19,
+      20,
+      21
+    ],
+    "offsets": [
+      430,
+      814,
+      1378
+    ],
+    "Q": 30,
+    "k": 6,
+    "centers": [
+      [
+        0,
+        2,
+        4
+      ],
+      [
+        0,
+        2,
+        4,
+        6,
+        8
+      ],
+      [
+        0,
+        6,
+        12,
+        18,
+        24
+      ]
+    ],
+    "endpoints": "every point in box between disclosed floor and actual vector, check zero, original counts, a hole at each center with others fixed, interior, and all edited sites independently. Count blocked controls, and unresolved too."
+  },
+  "probe": {
+    "design": [
+      14,
+      16,
+      18
+    ],
+    "heldout": [
+      17,
+      19,
+      20,
+      21
+    ],
+    "offsets": [
+      622,
+      1066,
+      1774
+    ],
+    "k": 5,
+    "counts": "one total only",
+    "arms": [
+      "consecutive",
+      "uniform",
+      "CRT-zero",
+      "learned",
+      "scrambled"
+    ],
+    "budget": "prefixes through 32 centers, charge masks consulted, plus histogram, preprocessing and verification costs separately. No upper bit except the one count used to choose. Record any actual center with no forced single hit and opposite common assignment. Replay unseen centered and displaced modular supports, private labels separate.",
+    "sources": "public allowed sites and fixed lower primes only. Learn a composable proposal by periodic projections of the two sets. CRT-zero is hand coded. Compare each shared query budget also with a uniform panel granted the same public histograms."
+  },
+  "independent": "Separate checker on original addresses. Compare the finite compiler with direct enumeration on small arbitrary quadratic bit systems and transfer to at least one non-arithmetic problem. Freeze the first observed failure before changing selection.",
+  "progress": "Record baseline, transformation, changed scope, surviving impossibility, verification address, unresolved proof obligation and a new counterexample. Preserve failure modes and distinguish any existence claim on a panel from a prescribed even integer."
+}
