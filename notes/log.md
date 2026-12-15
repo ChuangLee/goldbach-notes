@@ -2281,3 +2281,5 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [A] R20b · bus 320 · x/il/R20.il（X41 七列覆盖与独立半集模型一致；结算 b18466）
 
 [A] R21 · bus 321 · x/rev/gen/R21/carriers.json · x/il/R21.il
+
+[A] R21b · bus 322 · x/kg/surveys/R21-novelty.json（R20、R21 灵感的前例补查）
