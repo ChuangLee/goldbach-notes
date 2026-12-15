@@ -11,6 +11,9 @@
     "withdraw":"Global minimal supports grouped by branch -> optimal depths to find a unique path by one or multiple premise withdrawals, plus leaf checks for simultaneous paths.",
     "survival":"Withdrawal plan and [list of live branches,...survival bits] -> next withdrawal, one support or multiple. Bits are Booleans.",
     "joint":"Withdrawal plan -> challenge all singleton and pair unions of premise sets, including any third support enabled by a union.",
+    "closure":"{tags,edges,seeds,anchors?,depth?,order?} -> all row selections extending the shared rows with the same tag and edge histograms and degree multiset. Generate internal unlabeled graph counts and external co-occurrences without task labels.",
+    "retest":"closure and integer target by row -> compare seed, completed set, full edge-colored graph and external reads. Includes a relabeling witness on failure via the input closure.",
+    "resolution":"{order,caps,sites?} -> exact maximum missing mass at zero given powers 0..order. Rational capacities, increasing integer sites starting at zero. Returns two rivals and a matching affine estimator.",
     "quotient":"{columns,base,rows} [id,price,old row,new menu] -> minimal paid basis after calibration. Supply answers in p to recover an old kernel or two positive bags with different totals.",
     "support":"{columns,rows} without calibration and a list of row IDs. Verify decision sufficiency, including a rival program on failure. Optional p gives the paid answers.",
     "cheapest":"{columns,rows} -> minimum cost, then minimum number of rows to decide old-space membership. Enumerate disjoint flats. Optional p bounds states.",
@@ -87,6 +90,8 @@
   ],
   "paths":[
     ["term:branches","term:withdraw51","term:joint51"],
+    ["term:recombine51","term:closure51","term:retest51"],
+    ["term:caps51","term:resolution51"],
     ["term:irreversible51","term:repair51","term:respond51"],
     ["term:left51","term:right51","term:gap51","term:exam51","term:judge51"],
     ["term:irregular51","term:cheapest51","term:queries51","term:guard51"],

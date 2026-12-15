@@ -10,7 +10,7 @@ import terms
 import withdraw
 
 PUBLIC={'reach','gap','examine','repair','respond','quotient','cheapest','guard',
-        'support','withdraw','survival','joint'}
+        'support','withdraw','survival','joint','closure','retest','resolution'}
 
 
 def run(data):
@@ -89,6 +89,14 @@ def desk(db):
         audit=terms.evaluate(db,'term:guard51')['value']
         out['validation']=dict(existing=len(audit['checks']),predictable=audit['available'],
             run=['term:guard51','term:metagap51','term:pair51'])
+    if db.execute("select 1 from node where id='term:retest51'").fetchone():
+        retest=terms.evaluate(db,'term:retest51')['value']
+        out['validation']['recombination']=dict(seed=retest['seed']['query'],
+            admissible=len(retest['task']),graph_tie=retest['same_graph'],
+            external=retest['alone'].get('query'),run=['term:closure51','term:retest51'])
+        report=terms.evaluate(db,'term:resolution51')['value']
+        out['language']['moments']=dict(order=report['order'],diameter=report['diameter'],
+            error=report['radius'],run='term:resolution51')
     out['inventory_only']={k:inv.get(k,0) for k in (
         'knowledge','rule','reverse','term','procedure','instrument','il','world','certificate')}
     out['scope']='按声明的接口和世界检验。库存计数不计入已测能力。'

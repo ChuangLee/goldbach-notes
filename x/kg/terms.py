@@ -22,7 +22,8 @@ ARITY = {'branches':1,'layer':1,'encode':1,'revise':1,'balance':0,'recover':2,'c
          'transpose':1,'missing':1,'project':1,'canon':1,'call':1,'edits':1,
          'reach':1,'gap':2,'examine':None,'repair':1,'respond':2,
          'quotient':1,'support':2,'cheapest':1,'guard':2,
-         'withdraw':1,'survival':2,'joint':1}
+         'withdraw':1,'survival':2,'joint':1,
+         'closure':1,'retest':2,'resolution':1}
 
 
 def code(v):
@@ -205,8 +206,14 @@ def run_op(t, xs, db):
     name,op,inputs,domain,p,rival,via=t
     if op in ('literal','assert','ask','reject'):
         return p
-    if op in ('reach','repair','respond','withdraw','survival','joint') and p is not None:
+    if op in ('reach','repair','respond','withdraw','survival','joint','closure','retest','resolution') and p is not None:
         raise ValueError('unexpected parameter '+op)
+    if op in ('closure','retest'):
+        import recombine
+        return (recombine.generate if op=='closure' else recombine.evaluate)(*xs)
+    if op=='resolution':
+        import resolution
+        return resolution.solve(*xs)
     if op in ('reach','gap','examine'):
         import ability
         if op=='examine':
@@ -461,6 +468,10 @@ def revision(db,key):
             modules.update(['repair','panel'])
         if t[1] in ('withdraw','survival','joint'):
             modules.update(['withdraw','panel'])
+        if t[1] in ('closure','retest'):
+            modules.update(['ability','recombine','repair','panel'])
+        if t[1]=='resolution':
+            modules.update(['resolution','quotient'])
         if t[1] in ('cheapest','quotient','support','guard'):
             modules.add('quotient')
         if t[1] in ('missing','branches'):

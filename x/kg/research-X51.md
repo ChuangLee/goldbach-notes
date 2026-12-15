@@ -56,3 +56,15 @@ python3 -B experiments/X51/interview.py --check
 - `quotient` 吃有理数矩阵。旧列可稀疏。base 指已付费且张满旧空间的行。`support` 验证任意问单，不送初值。`cheapest` 在自由交易维数较小时枚举最省的问单。`guard` 把旧列和新列合起来，检查已经问过哪些相容条件、还能在哪些行上验证它们共同的假设。
 
 [数值] `think blind` 当前视图逐次读主树与程序输入，另重放固定的对象。库存数字单列。可执行程序并未对全部文献断言自动生成语义或判定真伪。真实行、隐藏程序、合成标签与抽象容量各有自己的适用域。
+
+### 由种子到整类，由“能否”到“差多少”
+
+- `closure` 给 `tags`（行名到标签数组）、`edges`（两端和边色）、`seeds`（两个等长行集）。固定公共行，在给定池内检验所有同样大小的补全。公开总标签频数、边色直方图和度的多重集。生成深度至多五条边的连通简单图嵌入数，另在每个外来地址 `anchors` 汇总同一行命中标签的二项式矩。`retest` 在这些题全部生成后再收逐行目标。重算种子、全补全、整张边着色图和外来问法的能力。图同构证书留在前一步。
+- `resolution` 只给非负有理格上限 `caps`、最高阶 `order`、可选递增非负整数位置 `sites`（首格零）。同一组 0 至最高阶幂矩还能容许多大零格差？返回上界公式及同矩两张表。把 `polynomial` 从低到高乘各个已读矩再加 `constant`，最坏误差正好是 `radius`。这里允许格内任意实质量。只许整数、另有共因子或地址约束时，要重新把两张表实现出来。
+
+```sh
+python3 x/kg think run term:closure51
+python3 x/kg think run term:retest51
+python3 x/kg think run term:resolution51
+echo '{"op":"resolution","args":[{"order":1,"caps":[1,"1/2",1]}]}' | python3 x/kg think blind -
+```

@@ -17,3 +17,7 @@
 > X51 => 最小标签逐对考题的全集可花 m-1 问，全组多一种标签只用 ceil(log2 m) 问 | via:39b3ed | src:experiments/X51/interview.py
 > X51 => 正容量可把 t 维任一非平凡 Graver 方向编码成 t+2 维仅有两表的纤维 | src:experiments/X51/reviews/audit-math.json
 > X51 => 同一小除数频次和全体公因子频次仍可差两枚真素数，同址二星可以分开 | src:experiments/X51/systems.json
+?8 X51 => 补齐两份真实种子允许的重组后，整张无标签顶点图仍会混淆，过半有种子的另窗能问外来地址一次解决 | settle:用已封存的六环构造对 16 个偶数逐个重放，未生成者单列，并重编短除数核 | src:experiments/X51/sixth-plan.json
+~ X51 => 已封存输入重放，四个合法重组仅两张图，单独命中 19 与 229 即补一项大模数 4351。迁移有种子的十五例均一问补全，一个无种子 | was:6fff89 | outcome:hit | src:experiments/X51/recombination.json
+> X51 => 实素数反射的主量级交换可在单个 N 上同时遮住所有 d≤N^(2/3−ε) 的严格次数 | via:d527b4 | src:experiments/X51/sixth-plan.json
+> X51 => 两个半长除数共现恢复平方自由行的素数，重因子可令二重失效，三重对全行足够 | via:d527b4 | src:experiments/X51/recombination.py
