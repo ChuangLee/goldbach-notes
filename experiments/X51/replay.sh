@@ -39,7 +39,7 @@ if [ "${1:-all}" != reviews ]; then
     if [ "${1:-all}" = quick ]; then exit; fi
     for name in answer zero extra failures group_test recombination border contend resolve \
                 permutation check_permutation synthesize tiles ten ten_check invent contents \
-                walk branches magnify proof isolate stimulate; do
+                walk branches magnify proof isolate stimulate bridge; do
         check "$name"
     done
 fi
@@ -49,6 +49,7 @@ if [ "${1:-all}" != core ]; then
         check "reviews/$name"
     done
     run_python "$dir/reviews/intrinsic.py" --scan --check
+    check reviews/scope-check
     for name in graph-attack airy-check; do table "reviews/$name"; done
     echo '== reviews/check-j'
     run_python "$dir/reviews/check-j.py" > "$tmp"

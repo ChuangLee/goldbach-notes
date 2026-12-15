@@ -1,0 +1,34 @@
+{
+  "version": "b4f3d36",
+  "source": "3ec7968",
+  "nodes": {
+    "QT54": {
+      "kind": "O",
+      "parents": [
+        "R0"
+      ],
+      "st": "n"
+    },
+    "QTsplit": {
+      "kind": "A",
+      "parents": [
+        "QT54"
+      ],
+      "st": "n"
+    },
+    "QTlinear": {
+      "kind": "L",
+      "parents": [
+        "QTsplit"
+      ],
+      "st": "n"
+    },
+    "QTnonzero": {
+      "kind": "L",
+      "parents": [
+        "QTsplit"
+      ],
+      "st": "n"
+    }
+  }
+}
