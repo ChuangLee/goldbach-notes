@@ -81,3 +81,7 @@
 ## 研究知识图谱与下一轮选题
 
 运行 `python3 x/kg start` 取得一个可接手的研究问题、输入、文献和停止条件。[x/kg](x/kg/README.md) 支持撤回前提、比较最小缺口、查找结构联系、按联合条件挑选反例模型。第一条接出的数学路线是[双标记、共享窗口和逐目标响应](x/kg/research.md)。
+
+## 全量图谱网页与十条突破路径
+
+[B] X43 的 [Goldbach Atlas](web/atlas/README.md) 提供全量网络、AND/OR 条件树、全文与源文件阅读，以及按全局证据排序的十条突破路径。运行 `python3 web/atlas/build.py` 更新，打开 [网页](web/atlas/index.html) 或 [独立离线版](web/atlas/atlas-standalone.html)。排名与下一实验保存在 [rankings.json](web/atlas/rankings.json)。

@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="color-scheme" content="dark light">
+  <meta name="description" content="哥德巴赫研究全量知识图谱、充分条件树与十条突破路径。">
+  <title>Goldbach Atlas · 研究图谱</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#graph"><span class="brand-mark">g<span>+</span></span><span>GOLDBACH <b>ATLAS</b><small>双机研究 · 全局观察站</small></span></a>
+  <nav aria-label="主导航">
+    <button data-view="graph" aria-current="page">研究图谱</button>
+    <button data-view="tree">条件树</button>
+    <button data-view="paths">突破路径 <span class="nav-count">10</span></button>
+    <button data-view="about">数据与脉络</button>
+  </nav>
+  <div class="header-end"><span id="snapshot-date" class="mono"></span><button id="theme" class="icon-btn" aria-label="切换浅色主题" title="切换主题">◐</button></div>
+</header>
+<main>
+  <section id="explorer" class="page">
+    <div class="intro">
+      <div><div class="eyebrow"><span class="live-dot"></span> THE STRUCTURE OF AN OPEN PROBLEM</div><h1>从一张图，找到下一步。</h1><p>沿着条件、反例与共同结构，接近每一个偶数上的正下界。</p></div>
+      <div class="stats" id="stats"></div>
+    </div>
+    <div class="workspace">
+      <aside class="sidebar">
+        <label class="search-wrap"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="搜索节点、术语、原文…" aria-label="搜索完整图谱"><kbd>/</kbd></label>
+        <div id="filter-block">
+          <div class="section-label">图层 <button id="all-layers" class="text-btn">显示全部</button></div>
+          <div id="layers"></div>
+          <label class="select-label">研究分级<select id="grade"><option value="">全部分级</option><option>灵感</option><option>数值</option><option>推过</option><option>证过</option><option>未标级</option></select></label>
+        </div>
+        <div id="tree-block" hidden>
+          <div class="section-label">逻辑结构</div>
+          <p class="small">子条件 → 父命题<br>AND 须同时满足；OR 任一条即可。</p>
+          <label class="select-label">显示深度<select id="depth"><option value="2">前 2 层</option><option value="3" selected>前 3 层</option><option value="4">前 4 层</option><option value="99">全部层级</option></select></label>
+          <label class="select-label">节点状态<select id="tree-status"><option value="">全部状态</option><option value="o">开放</option><option value="n">参数缺口 / 已提出</option><option value="c">条件已知</option><option value="k">已知</option><option value="x">已关闭</option><option value="e">等价于目标</option></select></label>
+          <label class="check-row"><input type="checkbox" id="only-ancestors">只看选中节点到根的链</label>
+        </div>
+        <div id="results-header" class="section-label">可浏览节点 <span id="result-count"></span></div>
+        <div id="results" class="results" aria-label="节点列表"></div>
+        <button id="more-results" class="text-btn" hidden>再显示 60 个</button>
+        <div class="sidebar-foot"><span class="live-dot"></span><span id="local-status">完整本地快照</span></div>
+      </aside>
+      <section class="map-panel" aria-label="交互图谱">
+        <div class="map-toolbar"><div><span id="map-title">全量知识网络</span><small id="visible-count" class="mono"></small></div><button id="fit" class="quiet-btn">适应画布 ↗</button></div>
+        <div id="canvas-wrap"><canvas id="map" aria-label="图谱画布。可通过左侧节点列表用键盘浏览相同数据。"></canvas><div id="tooltip" role="tooltip" hidden></div><div id="empty-map" hidden>当前筛选没有匹配节点。<button id="clear-filters">清除筛选</button></div></div>
+        <div class="map-bottom"><span id="map-hint">滚轮缩放 · 拖动平移 · 点击查看原文 · 双击展开邻域</span><div class="zoom-tools"><button id="zoom-out" aria-label="缩小">−</button><span id="zoom-value" class="mono">100%</span><button id="zoom-in" aria-label="放大">＋</button></div></div>
+      </section>
+      <aside id="detail" class="detail" aria-label="选中节点详情" aria-live="polite"></aside>
+    </div>
+    <div class="bottom-strip"><span>全图判断</span><p id="thesis"></p><button id="open-paths" class="text-btn">查看 10 条路径 →</button></div>
+  </section>
+  <section id="paths-page" class="page" hidden>
+    <div class="intro"><div><div class="eyebrow">TEN WAYS FORWARD · [B] X43</div><h1>最值得投入的十条路径。</h1><p>把已有的工具，接到真正会改变答案的缺口上。</p></div><span class="pill">灵感 · 全局研究判断</span></div>
+    <div class="path-thesis"><span class="large-arrow">↗</span><div><h2 id="path-thesis"></h2><p id="allocation"></p></div></div>
+    <div class="path-controls"><p>01–03 主攻　·　04–08 接力　·　09–10 变换问题</p><button id="download-ranks" class="quiet-btn">导出路径 JSON ↓</button></div>
+    <div id="path-list"></div>
+    <details class="method-box"><summary>排序依据与本轮取舍</summary><p id="ranking-method"></p><div id="deprioritized"></div></details>
+  </section>
+  <section id="about-page" class="page" hidden>
+    <div class="intro"><div><div class="eyebrow">SOURCES, MEMORY &amp; PROVENANCE</div><h1>每一条边，都能回到来源。</h1><p>保留全量记录，也保留纠正、条件与未完成的工作。</p></div><button id="download-data" class="quiet-btn">导出完整图谱 JSON ↓</button></div>
+    <div class="about-grid"><section class="about-card"><h2>这份快照</h2><dl id="metadata"></dl></section><section class="about-card"><h2>如何读这张图</h2><p>全图中的线表示原索引登记的关系。引用、类比、纠正与逻辑蕴含各有类型，节点详情列出方向。</p><p>条件树保留多父节点和 AND / OR。树节点的状态与研究分级分开显示。推荐路径是本轮组合建议，可在页面逐条查看它使用的已有节点。</p><p id="baseline"></p></section></div>
+    <div class="about-grid"><section class="about-card"><h2>全局缺口</h2><div id="bottlenecks"></div></section><section class="about-card"><h2>正在接续</h2><div id="active-work"></div></section></div>
+    <section class="about-card"><h2>可继续运算的研究体系</h2><div class="flow"><span>直觉短句<small>think / recall</small></span><b>→</b><span>前例与反例<small>prior / fact / IL</small></span><b>→</b><span>同址实验<small>run / 对照 / 重编</small></span><b>→</b><span>结算与入树<small>fuse / bus / review</small></span></div><p>网页只读导出的快照。回到研究工作区运行 <code>python3 web/atlas/build.py</code> 即可更新；原始研究记录保持在各自入口。</p></section>
+    <details class="about-card"><summary>来源文件清单与 SHA-256</summary><div id="manifest"></div></details>
+  </section>
+</main>
+<footer><span>GOLDBACH ATLAS <span class="muted">/ 双机研究 · [B]</span></span><span id="footer-hash" class="mono"></span></footer>
+<div id="toast" role="status" hidden></div>
+<dialog id="source-dialog"><div class="source-head"><div><div class="eyebrow">SOURCE SNAPSHOT</div><h2 id="source-title"></h2></div><button id="close-source" class="quiet-btn">关闭 ×</button></div><pre id="source-text"></pre></dialog>
+<noscript>此页面需要 JavaScript 来浏览图谱。原始机器数据保存在 data.js。</noscript>
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

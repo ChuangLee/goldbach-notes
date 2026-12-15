@@ -1,0 +1,19 @@
+{
+  "ok": true,
+  "counts": {
+    "nodes": 9968,
+    "edges": 23311,
+    "tree": 436
+  },
+  "checks": [
+    "all nodes and edges loaded",
+    "full-text search, selection and embedded source reader",
+    "empty state, grade and layer filters",
+    "ten paths, evidence subgraph, full AND/OR tree and ancestor traversal",
+    "machine-readable ranking export",
+    "390px responsive views and theme switch",
+    "320px minimum-width views",
+    "standalone file loads with zero external dependencies"
+  ],
+  "console_exceptions": 0
+}

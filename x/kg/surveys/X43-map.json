@@ -1,0 +1,16 @@
+{
+  "id":"X43-map",
+  "date":"2026-12-15",
+  "question":"全量图谱展示与十条突破路径排序时，哪些已读前例可以复用？",
+  "aliases":["全图网页","十条突破路径","研究可视化"],
+  "queries":["arXiv:2407.14368 abstract","arXiv:math/0111212 abstract","Liu Park Song Theorem 3.2 max residues"],
+  "targets":["rev:SCdist","rev:SC22","rev:RF21"],
+  "scope":"复读 Ford–Maynard 和 Goldston–Yıldırım 的 arXiv 摘要，以及 Liu–Park–Song 定理 3.2 的期刊全文。排序另记 web/atlas/rankings.json，分级灵感。",
+  "next":"沿推荐路径的独立估计与同址对照继续，先做条件偏差与双端合数有号和。",
+  "reading_log":{"read":[],"reused":["paper:Ford-Maynard","paper:X39-gy","paper:BV-products"],"pending":[]},
+  "facts":[
+    {"id":"sieve","grade":"推过","statement":"Ford–Maynard 的摘要同时描述 Type I/II 输入下的素数筛下界与匹配反例序列构造。复用为比较新联合输入与旧筛读数的前例。","relation":"component","locator":"arXiv:2407.14368，Abstract，2026-12-15 复读","sources":["paper:Ford-Maynard"]},
+    {"id":"truncation","grade":"推过","statement":"Goldston–Yıldırım 的摘要包含截断除数和的三重相关与混合素数相关。X39 的双端有号配对沿用已登记的截断和定义。","relation":"component","locator":"arXiv:math/0111212，Abstract，2026-12-15 复读；具体式沿 X39-gy 原阅读记录","sources":["paper:X39-gy"]},
+    {"id":"max","grade":"推过","statement":"Liu–Park–Song 定理 3.2 的模数求和内确有 max_(a,q)=1，因子限制在指定幂次区间。端点差与筛权仍按 X22 的具体模型处理。","relation":"component","locator":"期刊全文 Theorem 3.2，式中的剩余类最大值，2026-12-15 复读","sources":["paper:BV-products"]}
+  ]
+}

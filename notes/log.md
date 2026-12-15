@@ -2271,3 +2271,11 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [数值] [六组前例和全树取舍](../x/kg/research-X39.md)。上游 877763f2 缺口图增 47 项，其中 5 条新轨。读新卡 72、复用 4。X27 已核过 R20 所问的 Liu–Park–Song 3.2 剩余类极大值。入口 `python3 x/kg/reuse.py --audit-all X39`。
 
 [灵感] 首攻 RCI 接 X22 的同一 q 分组超额，目标 ≤.02。其次保留两端合数，按余因子公因子分层。[推过] 固定 9/20 时只需可见半素数对减全部异号项的归一下极限超过 1/10。大公因子可舍，小公因子逐格一次求逆。[数值] 真实与错位都过 16/16，只用短因子为 13/14、11/6（每组各 16）。N=840 删非互素漏 12/16 个异号项。下一次先估同一个 N 上的异号质量。入口 `python3 x/kg state fact:X39-pairs.inverse`。
+
+### [B] X43 · 全量图谱网页与十条突破路径，bus 309、310
+
+[数值] [Goldbach Atlas](../web/atlas/README.md) 导出现有索引的全部节点与关系，补入最新 X 轮文档，保留源文件文本、条件树的 AND/OR 与多父关系。全文检索、邻域、追到根、路径证据、JSON 导出及离线版经独立浏览器检查，320/390 像素布局通过。精确规模、提交与来源指纹见 [snapshot.json](../web/atlas/snapshot.json)，检查见 [verification.json](../web/atlas/verification.json)。
+
+[灵感] [十条路径](../web/atlas/rankings.json) 按全局证据排序。首攻同 q 的条件正超额与双端合数有号和，以 K₀−1 去标记检验真正新增的奇偶信息。其余依次为反射 Gram、共用标签的双周期、粗合数覆盖、余因子指定割、高阶同址乘积、共同目标及坏点伸缩传播。X36 的调度微调、MR57 行侧搬运与单纯增加短因子精度降级。
+
+[推过] [三条前例](../x/kg/surveys/X43-map.json) 复读入库，原文再次确认 Liu–Park–Song 定理 3.2 的剩余类最大值。复现 `python3 web/atlas/build.py`；下一次冻结 q 分组和折叠权，分计实测、同条件错位、异号损失与选择成本。
