@@ -11,7 +11,7 @@ import withdraw
 
 PUBLIC={'reach','gap','examine','repair','respond','quotient','cheapest','guard',
         'support','withdraw','survival','joint','closure','retest','resolution','freedom','mixtures',
-        'tilings','sensor','histogram','continuation','bounded'}
+        'tilings','sensor','histogram','continuation','bounded','tailspace'}
 
 
 def run(data):
@@ -136,6 +136,10 @@ def desk(db):
         out['validation']['no_repetition']=dict(N=212,diameter=single['diameter'],
             exit_histograms=single['worlds'],run='term:uniques51',
             next='experiments/X51/branches.py --check')
+    if db.execute("select 1 from node where id='term:density51'").fetchone():
+        menus=terms.evaluate(db,'term:density51')['value']
+        out['language']['density']=dict(primes=menus['primes'],comparison=menus['density'],
+            run='term:density51',scope='P2, 0/1, even N in the limit')
     out['inventory_only']={k:inv.get(k,0) for k in (
         'knowledge','rule','reverse','term','procedure','instrument','il','world','certificate')}
     out['scope']='按声明的接口和世界检验。库存计数不计入已测能力。'

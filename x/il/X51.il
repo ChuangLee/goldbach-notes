@@ -43,3 +43,5 @@
 ?8 X51 => 同一白二点分量上的根同态只见有界阶黑度矩，能遮住真单行子集之间的素数差，开同址两步门则精确 | settle:前后两段独立生成根和真冲突，求全矩最大差，另核典型容量 | src:experiments/X51/fifteenth-plan.json
 ~ X51 => 首个 K=1 真冲突 212 两组 73,101 与 71,83，K=2 首个 5128。1096 旧松弛 4/3，真差零。527838 个中心 p 的总度一判式全对 | was:6f742b | outcome:hit | src:experiments/X51/branches.json
 ?8 X51 => 有限有理可迭代语言的相对能力在真实二点分量上有可算有理密度，双门 68/105 同时失败，却仅 1/105 在能力上等价 | settle:独立枚举前段和晚块，核查固定哈希真容量池的全部成功配方，记录早期缺行 | src:experiments/X51/sixteenth-plan.json
+~ X51 => 105 格两路消元一致。失败密度 68/105，两语言等价 1/105。603024 个有限赋值无配方失效，40..1200 双门全解，首个双门真冲突却到 2546 且总计只有 33 次 | was:dc5c9a | outcome:hit | src:experiments/X51/density.json
+?7 X51 => 旧系统 581 连胜的双门会在四段同余平衡的大窗里由首段至多 10 次失手变成末段至少 50 次 | settle:冻结四段 105 个偶数，重建实际可用度类，逐项交真四行或缺项 | src:experiments/X51/seventeenth-plan.json

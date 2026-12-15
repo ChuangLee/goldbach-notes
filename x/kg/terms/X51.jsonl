@@ -66,3 +66,5 @@
 ["term:exitmoments51","take",["term:pairsites51"],"capacities and at most one black exit",[0],null,["il:6f742b"]]
 ["term:pairedgoal51","take",["term:pairsites51"],"zero exits on two-vertex components",[1],null,["il:6f742b"]]
 ["term:uniques51","bounded",["term:exitmoments51","term:pairedgoal51"],"one copy per center p",null,"increase the total exit budget",["il:6f742b"]]
+["term:gates51","json",[],"two aggregate filters on true two-point roots",{"file":"experiments/X51/gate-input.json","sha256":"41888163ff7eda3491a77059e2612d960cf6b52b379232ed0819702777e4299c"},null,["il:dc5c9a"]]
+["term:density51","tailspace",["term:gates51"],"asymptotic comparison at all even inputs",null,"rare classes can be absent in the finite pool",["il:dc5c9a"]]

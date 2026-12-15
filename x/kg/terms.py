@@ -24,7 +24,7 @@ ARITY = {'branches':1,'layer':1,'encode':1,'revise':1,'balance':0,'recover':2,'c
          'quotient':1,'support':2,'cheapest':1,'guard':2,
          'withdraw':1,'survival':2,'joint':1,
          'closure':1,'retest':2,'resolution':1,'freedom':1,'mixtures':2,
-         'tilings':1,'sensor':1,'histogram':1,'continuation':1,'bounded':2}
+         'tilings':1,'sensor':1,'histogram':1,'continuation':1,'bounded':2,'tailspace':1}
 
 
 def code(v):
@@ -208,8 +208,12 @@ def run_op(t, xs, db):
     if op in ('literal','assert','ask','reject'):
         return p
     if op in ('reach','repair','respond','withdraw','survival','joint','closure','retest',
-              'resolution','mixtures','tilings','sensor','histogram','continuation','bounded') and p is not None:
+              'resolution','mixtures','tilings','sensor','histogram','continuation','bounded',
+              'tailspace') and p is not None:
         raise ValueError('unexpected parameter '+op)
+    if op=='tailspace':
+        import tailspace
+        return tailspace.solve(*xs)
     if op=='bounded':
         import bounded
         return bounded.solve(*xs)
@@ -499,10 +503,10 @@ def revision(db,key):
             modules.update(['resolution','quotient'])
         if t[1]=='freedom':
             modules.update(['ability','independent'])
-        if t[1] in ('mixtures','continuation'):
+        if t[1] in ('mixtures','continuation','tailspace'):
             modules.update(['ability','mixtures','quotient','panel'])
-        if t[1]=='continuation':
-            modules.add('continuation')
+        if t[1] in ('continuation','tailspace'):
+            modules.update(['continuation',t[1]])
         if t[1]=='bounded':
             modules.update(['bounded','ability','quotient'])
         if t[1] in ('tilings','sensor','histogram'):

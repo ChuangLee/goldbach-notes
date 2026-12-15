@@ -1,0 +1,5588 @@
+{
+  "physical": [
+    {
+      "first": {
+        "a": [
+          80,
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        ],
+        "b": [
+          534,
+          [
+            [
+              0,
+              8
+            ],
+            [
+              4,
+              1
+            ]
+          ]
+        ],
+        "compare": [
+          80,
+          [
+            [
+              0,
+              1
+            ],
+            [
+              1,
+              1
+            ]
+          ]
+        ]
+      },
+      "stats": {
+        "a_observed": 137,
+        "a_permitted": 387,
+        "b_observed": 4,
+        "b_permitted": 564,
+        "both_observed": 0,
+        "both_permitted": 375,
+        "compare_observed": 141,
+        "compare_permitted": 576
+      },
+      "tested": 5706,
+      "window": [
+        40,
+        1200
+      ]
+    },
+    {
+      "first": {
+        "a": [
+          1202,
+          [
+            [
+              0,
+              4
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        ],
+        "b": [
+          1432,
+          [
+            [
+              0,
+              7
+            ],
+            [
+              4,
+              1
+            ]
+          ]
+        ],
+        "both": [
+          2546,
+          [
+            [
+              0,
+              13
+            ],
+            [
+              1,
+              2
+            ],
+            [
+              2,
+              1
+            ],
+            [
+              4,
+              1
+            ]
+          ]
+        ],
+        "compare": [
+          1202,
+          [
+            [
+              0,
+              4
+            ],
+            [
+              1,
+              2
+            ]
+          ]
+        ]
+      },
+      "stats": {
+        "a_observed": 2435,
+        "a_permitted": 2934,
+        "b_observed": 98,
+        "b_permitted": 4275,
+        "both_observed": 33,
+        "both_permitted": 2851,
+        "compare_observed": 2491,
+        "compare_permitted": 4358
+      },
+      "tested": 597318,
+      "window": [
+        1202,
+        10000
+      ]
+    }
+  ],
+  "plans": {
+    "a": {
+      "left": [
+        "total",
+        "a"
+      ],
+      "move": {
+        "0": {
+          "1": 1
+        },
+        "1": {
+          "2": 1
+        },
+        "2": {
+          "3": 1
+        },
+        "3": {
+          "4": 1
+        },
+        "pow": {
+          "pow": "1/2"
+        },
+        "total": {
+          "total": 1
+        }
+      },
+      "outputs": {
+        "a": {
+          "0": 1,
+          "1": 1
+        },
+        "b": {
+          "0": 1,
+          "4": 1
+        },
+        "goal": {
+          "0": 1
+        },
+        "pa": {
+          "0": 1,
+          "1": 1,
+          "pow": 1
+        },
+        "pb": {
+          "0": 1,
+          "4": 1,
+          "pow": 1
+        },
+        "pow": {
+          "pow": 1
+        },
+        "total": {
+          "total": 1
+        }
+      },
+      "right": [
+        "goal"
+      ],
+      "start": {
+        "0": 1,
+        "pow": 1,
+        "total": 1
+      }
+    },
+    "b": {
+      "left": [
+        "total",
+        "b"
+      ],
+      "move": {
+        "0": {
+          "1": 1
+        },
+        "1": {
+          "2": 1
+        },
+        "2": {
+          "3": 1
+        },
+        "3": {
+          "4": 1
+        },
+        "pow": {
+          "pow": "1/2"
+        },
+        "total": {
+          "total": 1
+        }
+      },
+      "outputs": {
+        "a": {
+          "0": 1,
+          "1": 1
+        },
+        "b": {
+          "0": 1,
+          "4": 1
+        },
+        "goal": {
+          "0": 1
+        },
+        "pa": {
+          "0": 1,
+          "1": 1,
+          "pow": 1
+        },
+        "pb": {
+          "0": 1,
+          "4": 1,
+          "pow": 1
+        },
+        "pow": {
+          "pow": 1
+        },
+        "total": {
+          "total": 1
+        }
+      },
+      "right": [
+        "goal"
+      ],
+      "start": {
+        "0": 1,
+        "pow": 1,
+        "total": 1
+      }
+    },
+    "both": {
+      "left": [
+        "total",
+        "a",
+        "b"
+      ],
+      "move": {
+        "0": {
+          "1": 1
+        },
+        "1": {
+          "2": 1
+        },
+        "2": {
+          "3": 1
+        },
+        "3": {
+          "4": 1
+        },
+        "pow": {
+          "pow": "1/2"
+        },
+        "total": {
+          "total": 1
+        }
+      },
+      "outputs": {
+        "a": {
+          "0": 1,
+          "1": 1
+        },
+        "b": {
+          "0": 1,
+          "4": 1
+        },
+        "goal": {
+          "0": 1
+        },
+        "pa": {
+          "0": 1,
+          "1": 1,
+          "pow": 1
+        },
+        "pb": {
+          "0": 1,
+          "4": 1,
+          "pow": 1
+        },
+        "pow": {
+          "pow": 1
+        },
+        "total": {
+          "total": 1
+        }
+      },
+      "right": [
+        "goal"
+      ],
+      "start": {
+        "0": 1,
+        "pow": 1,
+        "total": 1
+      }
+    },
+    "compare": {
+      "left": [
+        "total",
+        "a"
+      ],
+      "move": {
+        "0": {
+          "1": 1
+        },
+        "1": {
+          "2": 1
+        },
+        "2": {
+          "3": 1
+        },
+        "3": {
+          "4": 1
+        },
+        "pow": {
+          "pow": "1/2"
+        },
+        "total": {
+          "total": 1
+        }
+      },
+      "outputs": {
+        "a": {
+          "0": 1,
+          "1": 1
+        },
+        "b": {
+          "0": 1,
+          "4": 1
+        },
+        "goal": {
+          "0": 1
+        },
+        "pa": {
+          "0": 1,
+          "1": 1,
+          "pow": 1
+        },
+        "pb": {
+          "0": 1,
+          "4": 1,
+          "pow": 1
+        },
+        "pow": {
+          "pow": 1
+        },
+        "total": {
+          "total": 1
+        }
+      },
+      "right": [
+        "total",
+        "b"
+      ],
+      "start": {
+        "0": 1,
+        "pow": 1,
+        "total": 1
+      }
+    },
+    "dual": {
+      "left": [
+        "total",
+        "pa",
+        "pb"
+      ],
+      "move": {
+        "0": {
+          "1": 1
+        },
+        "1": {
+          "2": 1
+        },
+        "2": {
+          "3": 1
+        },
+        "3": {
+          "4": 1
+        },
+        "pow": {
+          "pow": "1/2"
+        },
+        "total": {
+          "total": 1
+        }
+      },
+      "outputs": {
+        "a": {
+          "0": 1,
+          "1": 1
+        },
+        "b": {
+          "0": 1,
+          "4": 1
+        },
+        "goal": {
+          "0": 1
+        },
+        "pa": {
+          "0": 1,
+          "1": 1,
+          "pow": 1
+        },
+        "pb": {
+          "0": 1,
+          "4": 1,
+          "pow": 1
+        },
+        "pow": {
+          "pow": 1
+        },
+        "total": {
+          "total": 1
+        }
+      },
+      "right": [
+        "goal"
+      ],
+      "start": {
+        "0": 1,
+        "pow": 1,
+        "total": 1
+      }
+    },
+    "noisy_a": {
+      "left": [
+        "total",
+        "pa"
+      ],
+      "move": {
+        "0": {
+          "1": 1
+        },
+        "1": {
+          "2": 1
+        },
+        "2": {
+          "3": 1
+        },
+        "3": {
+          "4": 1
+        },
+        "pow": {
+          "pow": "1/2"
+        },
+        "total": {
+          "total": 1
+        }
+      },
+      "outputs": {
+        "a": {
+          "0": 1,
+          "1": 1
+        },
+        "b": {
+          "0": 1,
+          "4": 1
+        },
+        "goal": {
+          "0": 1
+        },
+        "pa": {
+          "0": 1,
+          "1": 1,
+          "pow": 1
+        },
+        "pb": {
+          "0": 1,
+          "4": 1,
+          "pow": 1
+        },
+        "pow": {
+          "pow": 1
+        },
+        "total": {
+          "total": 1
+        }
+      },
+      "right": [
+        "goal"
+      ],
+      "start": {
+        "0": 1,
+        "pow": 1,
+        "total": 1
+      }
+    },
+    "noisy_b": {
+      "left": [
+        "total",
+        "pb"
+      ],
+      "move": {
+        "0": {
+          "1": 1
+        },
+        "1": {
+          "2": 1
+        },
+        "2": {
+          "3": 1
+        },
+        "3": {
+          "4": 1
+        },
+        "pow": {
+          "pow": "1/2"
+        },
+        "total": {
+          "total": 1
+        }
+      },
+      "outputs": {
+        "a": {
+          "0": 1,
+          "1": 1
+        },
+        "b": {
+          "0": 1,
+          "4": 1
+        },
+        "goal": {
+          "0": 1
+        },
+        "pa": {
+          "0": 1,
+          "1": 1,
+          "pow": 1
+        },
+        "pb": {
+          "0": 1,
+          "4": 1,
+          "pow": 1
+        },
+        "pow": {
+          "pow": 1
+        },
+        "total": {
+          "total": 1
+        }
+      },
+      "right": [
+        "goal"
+      ],
+      "start": {
+        "0": 1,
+        "pow": 1,
+        "total": 1
+      }
+    },
+    "prices": {
+      "cost": {
+        "pa": 2,
+        "pb": 1,
+        "pow": 1
+      },
+      "left": [
+        "total"
+      ],
+      "move": {
+        "0": {
+          "1": 1
+        },
+        "1": {
+          "2": 1
+        },
+        "2": {
+          "3": 1
+        },
+        "3": {
+          "4": 1
+        },
+        "pow": {
+          "pow": "1/2"
+        },
+        "total": {
+          "total": 1
+        }
+      },
+      "outputs": {
+        "a": {
+          "0": 1,
+          "1": 1
+        },
+        "b": {
+          "0": 1,
+          "4": 1
+        },
+        "goal": {
+          "0": 1
+        },
+        "pa": {
+          "0": 1,
+          "1": 1,
+          "pow": 1
+        },
+        "pb": {
+          "0": 1,
+          "4": 1,
+          "pow": 1
+        },
+        "pow": {
+          "pow": 1
+        },
+        "total": {
+          "total": 1
+        }
+      },
+      "right": [
+        "goal"
+      ],
+      "start": {
+        "0": 1,
+        "pow": 1,
+        "total": 1
+      }
+    },
+    "resolved_a": {
+      "left": [
+        "total",
+        "pa",
+        "pow"
+      ],
+      "move": {
+        "0": {
+          "1": 1
+        },
+        "1": {
+          "2": 1
+        },
+        "2": {
+          "3": 1
+        },
+        "3": {
+          "4": 1
+        },
+        "pow": {
+          "pow": "1/2"
+        },
+        "total": {
+          "total": 1
+        }
+      },
+      "outputs": {
+        "a": {
+          "0": 1,
+          "1": 1
+        },
+        "b": {
+          "0": 1,
+          "4": 1
+        },
+        "goal": {
+          "0": 1
+        },
+        "pa": {
+          "0": 1,
+          "1": 1,
+          "pow": 1
+        },
+        "pb": {
+          "0": 1,
+          "4": 1,
+          "pow": 1
+        },
+        "pow": {
+          "pow": 1
+        },
+        "total": {
+          "total": 1
+        }
+      },
+      "right": [
+        "goal"
+      ],
+      "start": {
+        "0": 1,
+        "pow": 1,
+        "total": 1
+      }
+    },
+    "resolved_b": {
+      "left": [
+        "total",
+        "pb",
+        "pow"
+      ],
+      "move": {
+        "0": {
+          "1": 1
+        },
+        "1": {
+          "2": 1
+        },
+        "2": {
+          "3": 1
+        },
+        "3": {
+          "4": 1
+        },
+        "pow": {
+          "pow": "1/2"
+        },
+        "total": {
+          "total": 1
+        }
+      },
+      "outputs": {
+        "a": {
+          "0": 1,
+          "1": 1
+        },
+        "b": {
+          "0": 1,
+          "4": 1
+        },
+        "goal": {
+          "0": 1
+        },
+        "pa": {
+          "0": 1,
+          "1": 1,
+          "pow": 1
+        },
+        "pb": {
+          "0": 1,
+          "4": 1,
+          "pow": 1
+        },
+        "pow": {
+          "pow": 1
+        },
+        "total": {
+          "total": 1
+        }
+      },
+      "right": [
+        "goal"
+      ],
+      "start": {
+        "0": 1,
+        "pow": 1,
+        "total": 1
+      }
+    },
+    "triple": {
+      "left": [
+        "total",
+        "pow",
+        "pa",
+        "pb"
+      ],
+      "move": {
+        "0": {
+          "1": 1
+        },
+        "1": {
+          "2": 1
+        },
+        "2": {
+          "3": 1
+        },
+        "3": {
+          "4": 1
+        },
+        "pow": {
+          "pow": "1/2"
+        },
+        "total": {
+          "total": 1
+        }
+      },
+      "outputs": {
+        "a": {
+          "0": 1,
+          "1": 1
+        },
+        "b": {
+          "0": 1,
+          "4": 1
+        },
+        "goal": {
+          "0": 1
+        },
+        "pa": {
+          "0": 1,
+          "1": 1,
+          "pow": 1
+        },
+        "pb": {
+          "0": 1,
+          "4": 1,
+          "pow": 1
+        },
+        "pow": {
+          "pow": 1
+        },
+        "total": {
+          "total": 1
+        }
+      },
+      "right": [
+        "goal"
+      ],
+      "start": {
+        "0": 1,
+        "pow": 1,
+        "total": 1
+      }
+    }
+  },
+  "reports": {
+    "a": {
+      "cells": [
+        {
+          "divides": [
+            [],
+            [
+              7
+            ]
+          ],
+          "early": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "kind": "incomparable",
+          "left_to_right": {
+            "possible": false,
+            "target": "goal",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "0": 1
+                },
+                {
+                  "1": 1
+                }
+              ]
+            }
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "1": 1
+                },
+                {}
+              ]
+            }
+          },
+          "weight": "8/15"
+        },
+        {
+          "divides": [
+            [
+              5
+            ]
+          ],
+          "early": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "kind": "incomparable",
+          "left_to_right": {
+            "possible": false,
+            "target": "goal",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "0": 1
+                },
+                {
+                  "1": 1
+                }
+              ]
+            }
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "1": 1
+                },
+                {}
+              ]
+            }
+          },
+          "weight": "4/35"
+        },
+        {
+          "divides": [
+            [
+              5,
+              7
+            ]
+          ],
+          "early": [
+            0,
+            1,
+            2
+          ],
+          "kind": "incomparable",
+          "left_to_right": {
+            "possible": false,
+            "target": "goal",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "0": 1
+                },
+                {
+                  "1": 1
+                }
+              ]
+            }
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "1": 1
+                },
+                {}
+              ]
+            }
+          },
+          "weight": "2/105"
+        },
+        {
+          "divides": [
+            [
+              3
+            ],
+            [
+              3,
+              7
+            ]
+          ],
+          "early": [
+            0,
+            3,
+            4
+          ],
+          "kind": "left",
+          "left_to_right": {
+            "formula": {
+              "goal": {
+                "a": "1"
+              }
+            },
+            "possible": true
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "3": 1
+                },
+                {}
+              ]
+            }
+          },
+          "weight": "4/15"
+        },
+        {
+          "divides": [
+            [
+              3,
+              5
+            ]
+          ],
+          "early": [
+            0,
+            4
+          ],
+          "kind": "left",
+          "left_to_right": {
+            "formula": {
+              "goal": {
+                "a": "1"
+              }
+            },
+            "possible": true
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "4": 1
+                },
+                {}
+              ]
+            }
+          },
+          "weight": "2/35"
+        },
+        {
+          "divides": [
+            [
+              3,
+              5,
+              7
+            ]
+          ],
+          "early": [
+            0
+          ],
+          "kind": "left",
+          "left_to_right": {
+            "formula": {
+              "goal": {
+                "a": "1"
+              }
+            },
+            "possible": true
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "5": 1
+                },
+                {}
+              ]
+            }
+          },
+          "weight": "1/105"
+        }
+      ],
+      "density": {
+        "equal": "0",
+        "incomparable": "2/3",
+        "left": "1/3",
+        "right": "0"
+      },
+      "price": {},
+      "primes": [
+        3,
+        5,
+        7
+      ],
+      "rank": 7,
+      "recurrence": [
+        [
+          5,
+          "-1/2"
+        ],
+        [
+          6,
+          "3/2"
+        ]
+      ],
+      "scope": "P2, independent 0/1 selections. Templates use the full abstract tail. Shift the basis to a populated block before constructing integer rivals.",
+      "support": [
+        [
+          1
+        ],
+        [
+          3
+        ],
+        [
+          3
+        ],
+        [
+          5
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "tail_block": 2,
+      "transient": 5
+    },
+    "b": {
+      "cells": [
+        {
+          "divides": [
+            [],
+            [
+              7
+            ]
+          ],
+          "early": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "kind": "incomparable",
+          "left_to_right": {
+            "possible": false,
+            "target": "goal",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "0": 1
+                },
+                {
+                  "4": 1
+                }
+              ]
+            }
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "1": 1
+                },
+                {}
+              ]
+            }
+          },
+          "weight": "8/15"
+        },
+        {
+          "divides": [
+            [
+              5
+            ]
+          ],
+          "early": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "kind": "incomparable",
+          "left_to_right": {
+            "possible": false,
+            "target": "goal",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "0": 1
+                },
+                {
+                  "4": 1
+                }
+              ]
+            }
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "1": 1
+                },
+                {}
+              ]
+            }
+          },
+          "weight": "4/35"
+        },
+        {
+          "divides": [
+            [
+              5,
+              7
+            ]
+          ],
+          "early": [
+            0,
+            1,
+            2
+          ],
+          "kind": "left",
+          "left_to_right": {
+            "formula": {
+              "goal": {
+                "b": "1"
+              }
+            },
+            "possible": true
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "1": 1
+                },
+                {}
+              ]
+            }
+          },
+          "weight": "2/105"
+        },
+        {
+          "divides": [
+            [
+              3
+            ],
+            [
+              3,
+              7
+            ]
+          ],
+          "early": [
+            0,
+            3,
+            4
+          ],
+          "kind": "incomparable",
+          "left_to_right": {
+            "possible": false,
+            "target": "goal",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "0": 1
+                },
+                {
+                  "4": 1
+                }
+              ]
+            }
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "3": 1
+                },
+                {}
+              ]
+            }
+          },
+          "weight": "4/15"
+        },
+        {
+          "divides": [
+            [
+              3,
+              5
+            ]
+          ],
+          "early": [
+            0,
+            4
+          ],
+          "kind": "incomparable",
+          "left_to_right": {
+            "possible": false,
+            "target": "goal",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "0": 1
+                },
+                {
+                  "4": 1
+                }
+              ]
+            }
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "4": 1
+                },
+                {}
+              ]
+            }
+          },
+          "weight": "2/35"
+        },
+        {
+          "divides": [
+            [
+              3,
+              5,
+              7
+            ]
+          ],
+          "early": [
+            0
+          ],
+          "kind": "left",
+          "left_to_right": {
+            "formula": {
+              "goal": {
+                "b": "1"
+              }
+            },
+            "possible": true
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "5": 1
+                },
+                {}
+              ]
+            }
+          },
+          "weight": "1/105"
+        }
+      ],
+      "density": {
+        "equal": "0",
+        "incomparable": "34/35",
+        "left": "1/35",
+        "right": "0"
+      },
+      "price": {},
+      "primes": [
+        3,
+        5,
+        7
+      ],
+      "rank": 7,
+      "recurrence": [
+        [
+          5,
+          "-1/2"
+        ],
+        [
+          6,
+          "3/2"
+        ]
+      ],
+      "scope": "P2, independent 0/1 selections. Templates use the full abstract tail. Shift the basis to a populated block before constructing integer rivals.",
+      "support": [
+        [
+          1
+        ],
+        [
+          3
+        ],
+        [
+          3
+        ],
+        [
+          5
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "tail_block": 2,
+      "transient": 5
+    },
+    "both": {
+      "cells": [
+        {
+          "divides": [
+            [],
+            [
+              7
+            ]
+          ],
+          "early": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "kind": "incomparable",
+          "left_to_right": {
+            "possible": false,
+            "target": "goal",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "0": 1,
+                  "2": 1
+                },
+                {
+                  "1": 1,
+                  "4": 1
+                }
+              ]
+            }
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "1": 1
+                },
+                {}
+              ]
+            }
+          },
+          "weight": "8/15"
+        },
+        {
+          "divides": [
+            [
+              5
+            ]
+          ],
+          "early": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "kind": "incomparable",
+          "left_to_right": {
+            "possible": false,
+            "target": "goal",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "0": 1,
+                  "2": 1
+                },
+                {
+                  "1": 1,
+                  "4": 1
+                }
+              ]
+            }
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "1": 1
+                },
+                {}
+              ]
+            }
+          },
+          "weight": "4/35"
+        },
+        {
+          "divides": [
+            [
+              5,
+              7
+            ]
+          ],
+          "early": [
+            0,
+            1,
+            2
+          ],
+          "kind": "left",
+          "left_to_right": {
+            "formula": {
+              "goal": {
+                "b": "1"
+              }
+            },
+            "possible": true
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "1": 1
+                },
+                {}
+              ]
+            }
+          },
+          "weight": "2/105"
+        },
+        {
+          "divides": [
+            [
+              3
+            ],
+            [
+              3,
+              7
+            ]
+          ],
+          "early": [
+            0,
+            3,
+            4
+          ],
+          "kind": "left",
+          "left_to_right": {
+            "formula": {
+              "goal": {
+                "a": "1"
+              }
+            },
+            "possible": true
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "3": 1
+                },
+                {}
+              ]
+            }
+          },
+          "weight": "4/15"
+        },
+        {
+          "divides": [
+            [
+              3,
+              5
+            ]
+          ],
+          "early": [
+            0,
+            4
+          ],
+          "kind": "left",
+          "left_to_right": {
+            "formula": {
+              "goal": {
+                "a": "1"
+              }
+            },
+            "possible": true
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "4": 1
+                },
+                {}
+              ]
+            }
+          },
+          "weight": "2/35"
+        },
+        {
+          "divides": [
+            [
+              3,
+              5,
+              7
+            ]
+          ],
+          "early": [
+            0
+          ],
+          "kind": "left",
+          "left_to_right": {
+            "formula": {
+              "goal": {
+                "a": "1"
+              }
+            },
+            "possible": true
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "5": 1
+                },
+                {}
+              ]
+            }
+          },
+          "weight": "1/105"
+        }
+      ],
+      "density": {
+        "equal": "0",
+        "incomparable": "68/105",
+        "left": "37/105",
+        "right": "0"
+      },
+      "price": {},
+      "primes": [
+        3,
+        5,
+        7
+      ],
+      "rank": 7,
+      "recurrence": [
+        [
+          5,
+          "-1/2"
+        ],
+        [
+          6,
+          "3/2"
+        ]
+      ],
+      "scope": "P2, independent 0/1 selections. Templates use the full abstract tail. Shift the basis to a populated block before constructing integer rivals.",
+      "support": [
+        [
+          1
+        ],
+        [
+          3
+        ],
+        [
+          3
+        ],
+        [
+          5
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "tail_block": 2,
+      "transient": 5
+    },
+    "compare": {
+      "cells": [
+        {
+          "divides": [
+            [],
+            [
+              7
+            ]
+          ],
+          "early": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "kind": "incomparable",
+          "left_to_right": {
+            "possible": false,
+            "target": "b",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "0": 1
+                },
+                {
+                  "1": 1
+                }
+              ]
+            }
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "a",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "1": 1
+                },
+                {
+                  "2": 1
+                }
+              ]
+            }
+          },
+          "weight": "8/15"
+        },
+        {
+          "divides": [
+            [
+              5
+            ]
+          ],
+          "early": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "kind": "incomparable",
+          "left_to_right": {
+            "possible": false,
+            "target": "b",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "0": 1
+                },
+                {
+                  "1": 1
+                }
+              ]
+            }
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "a",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "1": 1
+                },
+                {
+                  "2": 1
+                }
+              ]
+            }
+          },
+          "weight": "4/35"
+        },
+        {
+          "divides": [
+            [
+              5,
+              7
+            ]
+          ],
+          "early": [
+            0,
+            1,
+            2
+          ],
+          "kind": "incomparable",
+          "left_to_right": {
+            "possible": false,
+            "target": "b",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "0": 1
+                },
+                {
+                  "1": 1
+                }
+              ]
+            }
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "a",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "1": 1
+                },
+                {
+                  "2": 1
+                }
+              ]
+            }
+          },
+          "weight": "2/105"
+        },
+        {
+          "divides": [
+            [
+              3
+            ],
+            [
+              3,
+              7
+            ]
+          ],
+          "early": [
+            0,
+            3,
+            4
+          ],
+          "kind": "incomparable",
+          "left_to_right": {
+            "possible": false,
+            "target": "b",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "4": 1
+                },
+                {
+                  "3": 1
+                }
+              ]
+            }
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "a",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "0": 1
+                },
+                {
+                  "4": 1
+                }
+              ]
+            }
+          },
+          "weight": "4/15"
+        },
+        {
+          "divides": [
+            [
+              3,
+              5
+            ]
+          ],
+          "early": [
+            0,
+            4
+          ],
+          "kind": "incomparable",
+          "left_to_right": {
+            "possible": false,
+            "target": "b",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "4": 1
+                },
+                {
+                  "5": 1
+                }
+              ]
+            }
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "a",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "0": 1
+                },
+                {
+                  "4": 1
+                }
+              ]
+            }
+          },
+          "weight": "2/35"
+        },
+        {
+          "divides": [
+            [
+              3,
+              5,
+              7
+            ]
+          ],
+          "early": [
+            0
+          ],
+          "kind": "equal",
+          "left_to_right": {
+            "formula": {
+              "b": {
+                "a": "1"
+              },
+              "total": {
+                "total": "1"
+              }
+            },
+            "possible": true
+          },
+          "right_to_left": {
+            "formula": {
+              "a": {
+                "b": "1"
+              },
+              "total": {
+                "total": "1"
+              }
+            },
+            "possible": true
+          },
+          "weight": "1/105"
+        }
+      ],
+      "density": {
+        "equal": "1/105",
+        "incomparable": "104/105",
+        "left": "0",
+        "right": "0"
+      },
+      "price": {},
+      "primes": [
+        3,
+        5,
+        7
+      ],
+      "rank": 7,
+      "recurrence": [
+        [
+          5,
+          "-1/2"
+        ],
+        [
+          6,
+          "3/2"
+        ]
+      ],
+      "scope": "P2, independent 0/1 selections. Templates use the full abstract tail. Shift the basis to a populated block before constructing integer rivals.",
+      "support": [
+        [
+          1
+        ],
+        [
+          3
+        ],
+        [
+          3
+        ],
+        [
+          5
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "tail_block": 2,
+      "transient": 5
+    },
+    "dual": {
+      "cells": [
+        {
+          "divides": [
+            [],
+            [
+              7
+            ]
+          ],
+          "early": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "kind": "incomparable",
+          "left_to_right": {
+            "possible": false,
+            "target": "goal",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "0": 1,
+                  "3": 14
+                },
+                {
+                  "2": 15
+                }
+              ]
+            }
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "1": 1
+                },
+                {}
+              ]
+            }
+          },
+          "weight": "8/15"
+        },
+        {
+          "divides": [
+            [
+              5
+            ]
+          ],
+          "early": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "kind": "incomparable",
+          "left_to_right": {
+            "possible": false,
+            "target": "goal",
+            "template": {
+              "scores": [
+                "17",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "0": 17,
+                  "2": 39
+                },
+                {
+                  "1": 28,
+                  "4": 28
+                }
+              ]
+            }
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "1": 1
+                },
+                {}
+              ]
+            }
+          },
+          "weight": "4/35"
+        },
+        {
+          "divides": [
+            [
+              5,
+              7
+            ]
+          ],
+          "early": [
+            0,
+            1,
+            2
+          ],
+          "kind": "incomparable",
+          "left_to_right": {
+            "possible": false,
+            "target": "goal",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "0": 1,
+                  "5": 8
+                },
+                {
+                  "2": 9
+                }
+              ]
+            }
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "1": 1
+                },
+                {}
+              ]
+            }
+          },
+          "weight": "2/105"
+        },
+        {
+          "divides": [
+            [
+              3
+            ],
+            [
+              3,
+              7
+            ]
+          ],
+          "early": [
+            0,
+            3,
+            4
+          ],
+          "kind": "incomparable",
+          "left_to_right": {
+            "possible": false,
+            "target": "goal",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "0": 1,
+                  "5": 20
+                },
+                {
+                  "3": 21
+                }
+              ]
+            }
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "3": 1
+                },
+                {}
+              ]
+            }
+          },
+          "weight": "4/15"
+        },
+        {
+          "divides": [
+            [
+              3,
+              5
+            ]
+          ],
+          "early": [
+            0,
+            4
+          ],
+          "kind": "incomparable",
+          "left_to_right": {
+            "possible": false,
+            "target": "goal",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "0": 1,
+                  "6": 126
+                },
+                {
+                  "5": 127
+                }
+              ]
+            }
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "4": 1
+                },
+                {}
+              ]
+            }
+          },
+          "weight": "2/35"
+        },
+        {
+          "divides": [
+            [
+              3,
+              5,
+              7
+            ]
+          ],
+          "early": [
+            0
+          ],
+          "kind": "incomparable",
+          "left_to_right": {
+            "possible": false,
+            "target": "goal",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "0": 1,
+                  "6": 126
+                },
+                {
+                  "5": 127
+                }
+              ]
+            }
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "5": 1
+                },
+                {}
+              ]
+            }
+          },
+          "weight": "1/105"
+        }
+      ],
+      "density": {
+        "equal": "0",
+        "incomparable": "1",
+        "left": "0",
+        "right": "0"
+      },
+      "price": {},
+      "primes": [
+        3,
+        5,
+        7
+      ],
+      "rank": 7,
+      "recurrence": [
+        [
+          5,
+          "-1/2"
+        ],
+        [
+          6,
+          "3/2"
+        ]
+      ],
+      "scope": "P2, independent 0/1 selections. Templates use the full abstract tail. Shift the basis to a populated block before constructing integer rivals.",
+      "support": [
+        [
+          1
+        ],
+        [
+          3
+        ],
+        [
+          3
+        ],
+        [
+          5
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "tail_block": 2,
+      "transient": 5
+    },
+    "noisy_a": {
+      "cells": [
+        {
+          "divides": [
+            [],
+            [
+              7
+            ]
+          ],
+          "early": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "kind": "incomparable",
+          "left_to_right": {
+            "possible": false,
+            "target": "goal",
+            "template": {
+              "scores": [
+                "5",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "0": 5,
+                  "2": 2
+                },
+                {
+                  "1": 7
+                }
+              ]
+            }
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "1": 1
+                },
+                {}
+              ]
+            }
+          },
+          "weight": "8/15"
+        },
+        {
+          "divides": [
+            [
+              5
+            ]
+          ],
+          "early": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "kind": "incomparable",
+          "left_to_right": {
+            "possible": false,
+            "target": "goal",
+            "template": {
+              "scores": [
+                "5",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "0": 5,
+                  "2": 2
+                },
+                {
+                  "1": 7
+                }
+              ]
+            }
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "1": 1
+                },
+                {}
+              ]
+            }
+          },
+          "weight": "4/35"
+        },
+        {
+          "divides": [
+            [
+              5,
+              7
+            ]
+          ],
+          "early": [
+            0,
+            1,
+            2
+          ],
+          "kind": "incomparable",
+          "left_to_right": {
+            "possible": false,
+            "target": "goal",
+            "template": {
+              "scores": [
+                "5",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "0": 5,
+                  "2": 2
+                },
+                {
+                  "1": 7
+                }
+              ]
+            }
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "1": 1
+                },
+                {}
+              ]
+            }
+          },
+          "weight": "2/105"
+        },
+        {
+          "divides": [
+            [
+              3
+            ],
+            [
+              3,
+              7
+            ]
+          ],
+          "early": [
+            0,
+            3,
+            4
+          ],
+          "kind": "incomparable",
+          "left_to_right": {
+            "possible": false,
+            "target": "goal",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "0": 1,
+                  "4": 30
+                },
+                {
+                  "3": 31
+                }
+              ]
+            }
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "3": 1
+                },
+                {}
+              ]
+            }
+          },
+          "weight": "4/15"
+        },
+        {
+          "divides": [
+            [
+              3,
+              5
+            ]
+          ],
+          "early": [
+            0,
+            4
+          ],
+          "kind": "incomparable",
+          "left_to_right": {
+            "possible": false,
+            "target": "goal",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "0": 1,
+                  "5": 62
+                },
+                {
+                  "4": 63
+                }
+              ]
+            }
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "4": 1
+                },
+                {}
+              ]
+            }
+          },
+          "weight": "2/35"
+        },
+        {
+          "divides": [
+            [
+              3,
+              5,
+              7
+            ]
+          ],
+          "early": [
+            0
+          ],
+          "kind": "incomparable",
+          "left_to_right": {
+            "possible": false,
+            "target": "goal",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "0": 1,
+                  "6": 126
+                },
+                {
+                  "5": 127
+                }
+              ]
+            }
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "5": 1
+                },
+                {}
+              ]
+            }
+          },
+          "weight": "1/105"
+        }
+      ],
+      "density": {
+        "equal": "0",
+        "incomparable": "1",
+        "left": "0",
+        "right": "0"
+      },
+      "price": {},
+      "primes": [
+        3,
+        5,
+        7
+      ],
+      "rank": 7,
+      "recurrence": [
+        [
+          5,
+          "-1/2"
+        ],
+        [
+          6,
+          "3/2"
+        ]
+      ],
+      "scope": "P2, independent 0/1 selections. Templates use the full abstract tail. Shift the basis to a populated block before constructing integer rivals.",
+      "support": [
+        [
+          1
+        ],
+        [
+          3
+        ],
+        [
+          3
+        ],
+        [
+          5
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "tail_block": 2,
+      "transient": 5
+    },
+    "noisy_b": {
+      "cells": [
+        {
+          "divides": [
+            [],
+            [
+              7
+            ]
+          ],
+          "early": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "kind": "incomparable",
+          "left_to_right": {
+            "possible": false,
+            "target": "goal",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "0": 1,
+                  "2": 6
+                },
+                {
+                  "1": 7
+                }
+              ]
+            }
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "1": 1
+                },
+                {}
+              ]
+            }
+          },
+          "weight": "8/15"
+        },
+        {
+          "divides": [
+            [
+              5
+            ]
+          ],
+          "early": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "kind": "incomparable",
+          "left_to_right": {
+            "possible": false,
+            "target": "goal",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "0": 1,
+                  "2": 6
+                },
+                {
+                  "1": 7
+                }
+              ]
+            }
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "1": 1
+                },
+                {}
+              ]
+            }
+          },
+          "weight": "4/35"
+        },
+        {
+          "divides": [
+            [
+              5,
+              7
+            ]
+          ],
+          "early": [
+            0,
+            1,
+            2
+          ],
+          "kind": "incomparable",
+          "left_to_right": {
+            "possible": false,
+            "target": "goal",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "0": 1,
+                  "2": 6
+                },
+                {
+                  "1": 7
+                }
+              ]
+            }
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "1": 1
+                },
+                {}
+              ]
+            }
+          },
+          "weight": "2/105"
+        },
+        {
+          "divides": [
+            [
+              3
+            ],
+            [
+              3,
+              7
+            ]
+          ],
+          "early": [
+            0,
+            3,
+            4
+          ],
+          "kind": "incomparable",
+          "left_to_right": {
+            "possible": false,
+            "target": "goal",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "0": 1,
+                  "3": 1
+                },
+                {
+                  "4": 2
+                }
+              ]
+            }
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "3": 1
+                },
+                {}
+              ]
+            }
+          },
+          "weight": "4/15"
+        },
+        {
+          "divides": [
+            [
+              3,
+              5
+            ]
+          ],
+          "early": [
+            0,
+            4
+          ],
+          "kind": "incomparable",
+          "left_to_right": {
+            "possible": false,
+            "target": "goal",
+            "template": {
+              "scores": [
+                "11",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "0": 11,
+                  "5": 10
+                },
+                {
+                  "4": 21
+                }
+              ]
+            }
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "4": 1
+                },
+                {}
+              ]
+            }
+          },
+          "weight": "2/35"
+        },
+        {
+          "divides": [
+            [
+              3,
+              5,
+              7
+            ]
+          ],
+          "early": [
+            0
+          ],
+          "kind": "incomparable",
+          "left_to_right": {
+            "possible": false,
+            "target": "goal",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "0": 1,
+                  "6": 126
+                },
+                {
+                  "5": 127
+                }
+              ]
+            }
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "5": 1
+                },
+                {}
+              ]
+            }
+          },
+          "weight": "1/105"
+        }
+      ],
+      "density": {
+        "equal": "0",
+        "incomparable": "1",
+        "left": "0",
+        "right": "0"
+      },
+      "price": {},
+      "primes": [
+        3,
+        5,
+        7
+      ],
+      "rank": 7,
+      "recurrence": [
+        [
+          5,
+          "-1/2"
+        ],
+        [
+          6,
+          "3/2"
+        ]
+      ],
+      "scope": "P2, independent 0/1 selections. Templates use the full abstract tail. Shift the basis to a populated block before constructing integer rivals.",
+      "support": [
+        [
+          1
+        ],
+        [
+          3
+        ],
+        [
+          3
+        ],
+        [
+          5
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "tail_block": 2,
+      "transient": 5
+    },
+    "prices": {
+      "cells": [
+        {
+          "divides": [
+            [],
+            [
+              7
+            ]
+          ],
+          "early": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "kind": "incomparable",
+          "left_to_right": {
+            "possible": false,
+            "target": "goal",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "0": 1
+                },
+                {
+                  "1": 1
+                }
+              ]
+            }
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "1": 1
+                },
+                {}
+              ]
+            }
+          },
+          "upgrade": {
+            "cuts": [
+              {
+                "scores": [
+                  "1",
+                  "0"
+                ],
+                "separates": [
+                  "pa",
+                  "pb",
+                  "pow"
+                ],
+                "tried": [],
+                "worlds": [
+                  {
+                    "0": 1
+                  },
+                  {
+                    "1": 1
+                  }
+                ]
+              },
+              {
+                "scores": [
+                  "1",
+                  "0"
+                ],
+                "separates": [
+                  "pa",
+                  "pow"
+                ],
+                "tried": [
+                  "pb"
+                ],
+                "worlds": [
+                  {
+                    "0": 1,
+                    "2": 6
+                  },
+                  {
+                    "1": 7
+                  }
+                ]
+              },
+              {
+                "scores": [
+                  "1",
+                  "0"
+                ],
+                "separates": [
+                  "pa",
+                  "pb"
+                ],
+                "tried": [
+                  "pow"
+                ],
+                "worlds": [
+                  {
+                    "0": 1,
+                    "2": 2
+                  },
+                  {
+                    "1": 3
+                  }
+                ]
+              },
+              {
+                "scores": [
+                  "5",
+                  "0"
+                ],
+                "separates": [
+                  "pb",
+                  "pow"
+                ],
+                "tried": [
+                  "pa"
+                ],
+                "worlds": [
+                  {
+                    "0": 5,
+                    "2": 2
+                  },
+                  {
+                    "1": 7
+                  }
+                ]
+              },
+              {
+                "scores": [
+                  "4",
+                  "0"
+                ],
+                "separates": [
+                  "pa"
+                ],
+                "tried": [
+                  "pb",
+                  "pow"
+                ],
+                "worlds": [
+                  {
+                    "0": 4,
+                    "2": 15
+                  },
+                  {
+                    "1": 15,
+                    "4": 4
+                  }
+                ]
+              },
+              {
+                "scores": [
+                  "1",
+                  "0"
+                ],
+                "separates": [
+                  "pow"
+                ],
+                "tried": [
+                  "pa",
+                  "pb"
+                ],
+                "worlds": [
+                  {
+                    "0": 1,
+                    "3": 14
+                  },
+                  {
+                    "2": 15
+                  }
+                ]
+              },
+              {
+                "scores": [
+                  "1",
+                  "0"
+                ],
+                "separates": [
+                  "pb"
+                ],
+                "tried": [
+                  "pa",
+                  "pow"
+                ],
+                "worlds": [
+                  {
+                    "0": 1,
+                    "3": 4
+                  },
+                  {
+                    "1": 1,
+                    "2": 4
+                  }
+                ]
+              },
+              {
+                "scores": [
+                  "2",
+                  "0"
+                ],
+                "separates": [],
+                "tried": [
+                  "pa",
+                  "pb",
+                  "pow"
+                ],
+                "worlds": [
+                  {
+                    "0": 2,
+                    "3": 11
+                  },
+                  {
+                    "1": 2,
+                    "2": 9,
+                    "4": 2
+                  }
+                ]
+              }
+            ],
+            "possible": false,
+            "tests": 3
+          },
+          "weight": "8/15"
+        },
+        {
+          "divides": [
+            [
+              5
+            ]
+          ],
+          "early": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "kind": "incomparable",
+          "left_to_right": {
+            "possible": false,
+            "target": "goal",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "0": 1
+                },
+                {
+                  "1": 1
+                }
+              ]
+            }
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "1": 1
+                },
+                {}
+              ]
+            }
+          },
+          "upgrade": {
+            "cuts": [
+              {
+                "scores": [
+                  "1",
+                  "0"
+                ],
+                "separates": [
+                  "pa",
+                  "pb",
+                  "pow"
+                ],
+                "tried": [],
+                "worlds": [
+                  {
+                    "0": 1
+                  },
+                  {
+                    "1": 1
+                  }
+                ]
+              },
+              {
+                "scores": [
+                  "1",
+                  "0"
+                ],
+                "separates": [
+                  "pa",
+                  "pow"
+                ],
+                "tried": [
+                  "pb"
+                ],
+                "worlds": [
+                  {
+                    "0": 1,
+                    "2": 6
+                  },
+                  {
+                    "1": 7
+                  }
+                ]
+              },
+              {
+                "scores": [
+                  "1",
+                  "0"
+                ],
+                "separates": [
+                  "pa",
+                  "pb"
+                ],
+                "tried": [
+                  "pow"
+                ],
+                "worlds": [
+                  {
+                    "0": 1,
+                    "2": 2
+                  },
+                  {
+                    "1": 3
+                  }
+                ]
+              },
+              {
+                "scores": [
+                  "5",
+                  "0"
+                ],
+                "separates": [
+                  "pb",
+                  "pow"
+                ],
+                "tried": [
+                  "pa"
+                ],
+                "worlds": [
+                  {
+                    "0": 5,
+                    "2": 2
+                  },
+                  {
+                    "1": 7
+                  }
+                ]
+              },
+              {
+                "scores": [
+                  "4",
+                  "0"
+                ],
+                "separates": [
+                  "pa"
+                ],
+                "tried": [
+                  "pb",
+                  "pow"
+                ],
+                "worlds": [
+                  {
+                    "0": 4,
+                    "2": 15
+                  },
+                  {
+                    "1": 15,
+                    "4": 4
+                  }
+                ]
+              },
+              {
+                "scores": [
+                  "17",
+                  "0"
+                ],
+                "separates": [
+                  "pow"
+                ],
+                "tried": [
+                  "pa",
+                  "pb"
+                ],
+                "worlds": [
+                  {
+                    "0": 17,
+                    "2": 39
+                  },
+                  {
+                    "1": 28,
+                    "4": 28
+                  }
+                ]
+              },
+              {
+                "scores": [
+                  "3",
+                  "0"
+                ],
+                "separates": [
+                  "pb"
+                ],
+                "tried": [
+                  "pa",
+                  "pow"
+                ],
+                "worlds": [
+                  {
+                    "0": 3,
+                    "4": 8
+                  },
+                  {
+                    "1": 3,
+                    "2": 8
+                  }
+                ]
+              },
+              {
+                "scores": [
+                  "7",
+                  "0"
+                ],
+                "separates": [],
+                "tried": [
+                  "pa",
+                  "pb",
+                  "pow"
+                ],
+                "worlds": [
+                  {
+                    "0": 7,
+                    "5": 22
+                  },
+                  {
+                    "1": 7,
+                    "2": 15,
+                    "4": 7
+                  }
+                ]
+              }
+            ],
+            "possible": false,
+            "tests": 3
+          },
+          "weight": "4/35"
+        },
+        {
+          "divides": [
+            [
+              5,
+              7
+            ]
+          ],
+          "early": [
+            0,
+            1,
+            2
+          ],
+          "kind": "incomparable",
+          "left_to_right": {
+            "possible": false,
+            "target": "goal",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "0": 1
+                },
+                {
+                  "1": 1
+                }
+              ]
+            }
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "1": 1
+                },
+                {}
+              ]
+            }
+          },
+          "upgrade": {
+            "cover_states": 4,
+            "cuts": [
+              {
+                "scores": [
+                  "1",
+                  "0"
+                ],
+                "separates": [
+                  "pa",
+                  "pb",
+                  "pow"
+                ],
+                "tried": [],
+                "worlds": [
+                  {
+                    "0": 1
+                  },
+                  {
+                    "1": 1
+                  }
+                ]
+              },
+              {
+                "scores": [
+                  "1",
+                  "0"
+                ],
+                "separates": [
+                  "pa",
+                  "pow"
+                ],
+                "tried": [
+                  "pb"
+                ],
+                "worlds": [
+                  {
+                    "0": 1,
+                    "2": 6
+                  },
+                  {
+                    "1": 7
+                  }
+                ]
+              },
+              {
+                "scores": [
+                  "1",
+                  "0"
+                ],
+                "separates": [
+                  "pa",
+                  "pb"
+                ],
+                "tried": [
+                  "pow"
+                ],
+                "worlds": [
+                  {
+                    "0": 1,
+                    "2": 2
+                  },
+                  {
+                    "1": 3
+                  }
+                ]
+              },
+              {
+                "scores": [
+                  "5",
+                  "0"
+                ],
+                "separates": [
+                  "pb",
+                  "pow"
+                ],
+                "tried": [
+                  "pa"
+                ],
+                "worlds": [
+                  {
+                    "0": 5,
+                    "2": 2
+                  },
+                  {
+                    "1": 7
+                  }
+                ]
+              }
+            ],
+            "formula": {
+              "pb": "1",
+              "pow": "-1"
+            },
+            "load": 2,
+            "possible": true,
+            "query": [
+              "pb",
+              "pow"
+            ],
+            "rank": 3,
+            "tests": 3
+          },
+          "weight": "2/105"
+        },
+        {
+          "divides": [
+            [
+              3
+            ],
+            [
+              3,
+              7
+            ]
+          ],
+          "early": [
+            0,
+            3,
+            4
+          ],
+          "kind": "incomparable",
+          "left_to_right": {
+            "possible": false,
+            "target": "goal",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "0": 1
+                },
+                {
+                  "3": 1
+                }
+              ]
+            }
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "3": 1
+                },
+                {}
+              ]
+            }
+          },
+          "upgrade": {
+            "cover_states": 3,
+            "cuts": [
+              {
+                "scores": [
+                  "1",
+                  "0"
+                ],
+                "separates": [
+                  "pa",
+                  "pb",
+                  "pow"
+                ],
+                "tried": [],
+                "worlds": [
+                  {
+                    "0": 1
+                  },
+                  {
+                    "3": 1
+                  }
+                ]
+              },
+              {
+                "scores": [
+                  "1",
+                  "0"
+                ],
+                "separates": [
+                  "pa",
+                  "pow"
+                ],
+                "tried": [
+                  "pb"
+                ],
+                "worlds": [
+                  {
+                    "0": 1,
+                    "3": 1
+                  },
+                  {
+                    "4": 2
+                  }
+                ]
+              },
+              {
+                "scores": [
+                  "1",
+                  "0"
+                ],
+                "separates": [
+                  "pa",
+                  "pb"
+                ],
+                "tried": [
+                  "pow"
+                ],
+                "worlds": [
+                  {
+                    "0": 1,
+                    "4": 14
+                  },
+                  {
+                    "3": 15
+                  }
+                ]
+              },
+              {
+                "scores": [
+                  "1",
+                  "0"
+                ],
+                "separates": [
+                  "pb",
+                  "pow"
+                ],
+                "tried": [
+                  "pa"
+                ],
+                "worlds": [
+                  {
+                    "0": 1,
+                    "4": 30
+                  },
+                  {
+                    "3": 31
+                  }
+                ]
+              },
+              {
+                "scores": [
+                  "1",
+                  "0"
+                ],
+                "separates": [
+                  "pa"
+                ],
+                "tried": [
+                  "pb",
+                  "pow"
+                ],
+                "worlds": [
+                  {
+                    "0": 1,
+                    "5": 10
+                  },
+                  {
+                    "3": 10,
+                    "4": 1
+                  }
+                ]
+              },
+              {
+                "scores": [
+                  "1",
+                  "0"
+                ],
+                "separates": [
+                  "pow"
+                ],
+                "tried": [
+                  "pa",
+                  "pb"
+                ],
+                "worlds": [
+                  {
+                    "0": 1,
+                    "5": 20
+                  },
+                  {
+                    "3": 21
+                  }
+                ]
+              }
+            ],
+            "formula": {
+              "pa": "1",
+              "pow": "-1"
+            },
+            "load": 3,
+            "possible": true,
+            "query": [
+              "pa",
+              "pow"
+            ],
+            "rank": 3,
+            "tests": 3
+          },
+          "weight": "4/15"
+        },
+        {
+          "divides": [
+            [
+              3,
+              5
+            ]
+          ],
+          "early": [
+            0,
+            4
+          ],
+          "kind": "incomparable",
+          "left_to_right": {
+            "possible": false,
+            "target": "goal",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "0": 1
+                },
+                {
+                  "4": 1
+                }
+              ]
+            }
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "4": 1
+                },
+                {}
+              ]
+            }
+          },
+          "upgrade": {
+            "cover_states": 3,
+            "cuts": [
+              {
+                "scores": [
+                  "1",
+                  "0"
+                ],
+                "separates": [
+                  "pa",
+                  "pb",
+                  "pow"
+                ],
+                "tried": [],
+                "worlds": [
+                  {
+                    "0": 1
+                  },
+                  {
+                    "4": 1
+                  }
+                ]
+              },
+              {
+                "scores": [
+                  "11",
+                  "0"
+                ],
+                "separates": [
+                  "pa",
+                  "pow"
+                ],
+                "tried": [
+                  "pb"
+                ],
+                "worlds": [
+                  {
+                    "0": 11,
+                    "5": 10
+                  },
+                  {
+                    "4": 21
+                  }
+                ]
+              },
+              {
+                "scores": [
+                  "1",
+                  "0"
+                ],
+                "separates": [
+                  "pa",
+                  "pb"
+                ],
+                "tried": [
+                  "pow"
+                ],
+                "worlds": [
+                  {
+                    "0": 1,
+                    "5": 30
+                  },
+                  {
+                    "4": 31
+                  }
+                ]
+              },
+              {
+                "scores": [
+                  "1",
+                  "0"
+                ],
+                "separates": [
+                  "pb",
+                  "pow"
+                ],
+                "tried": [
+                  "pa"
+                ],
+                "worlds": [
+                  {
+                    "0": 1,
+                    "5": 62
+                  },
+                  {
+                    "4": 63
+                  }
+                ]
+              },
+              {
+                "scores": [
+                  "1",
+                  "0"
+                ],
+                "separates": [
+                  "pa"
+                ],
+                "tried": [
+                  "pb",
+                  "pow"
+                ],
+                "worlds": [
+                  {
+                    "0": 1,
+                    "6": 60
+                  },
+                  {
+                    "4": 1,
+                    "5": 60
+                  }
+                ]
+              },
+              {
+                "scores": [
+                  "1",
+                  "0"
+                ],
+                "separates": [
+                  "pow"
+                ],
+                "tried": [
+                  "pa",
+                  "pb"
+                ],
+                "worlds": [
+                  {
+                    "0": 1,
+                    "6": 126
+                  },
+                  {
+                    "5": 127
+                  }
+                ]
+              }
+            ],
+            "formula": {
+              "pa": "1",
+              "pow": "-1"
+            },
+            "load": 3,
+            "possible": true,
+            "query": [
+              "pa",
+              "pow"
+            ],
+            "rank": 3,
+            "tests": 3
+          },
+          "weight": "2/35"
+        },
+        {
+          "divides": [
+            [
+              3,
+              5,
+              7
+            ]
+          ],
+          "early": [
+            0
+          ],
+          "kind": "incomparable",
+          "left_to_right": {
+            "possible": false,
+            "target": "goal",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "0": 1
+                },
+                {
+                  "5": 1
+                }
+              ]
+            }
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "5": 1
+                },
+                {}
+              ]
+            }
+          },
+          "upgrade": {
+            "cover_states": 3,
+            "cuts": [
+              {
+                "scores": [
+                  "1",
+                  "0"
+                ],
+                "separates": [
+                  "pa",
+                  "pb",
+                  "pow"
+                ],
+                "tried": [],
+                "worlds": [
+                  {
+                    "0": 1
+                  },
+                  {
+                    "5": 1
+                  }
+                ]
+              },
+              {
+                "scores": [
+                  "1",
+                  "0"
+                ],
+                "separates": [
+                  "pow"
+                ],
+                "tried": [
+                  "pb"
+                ],
+                "worlds": [
+                  {
+                    "0": 1,
+                    "6": 126
+                  },
+                  {
+                    "5": 127
+                  }
+                ]
+              },
+              {
+                "scores": [
+                  "1",
+                  "0"
+                ],
+                "separates": [
+                  "pa",
+                  "pb"
+                ],
+                "tried": [
+                  "pow"
+                ],
+                "worlds": [
+                  {
+                    "0": 1,
+                    "6": 62
+                  },
+                  {
+                    "5": 63
+                  }
+                ]
+              }
+            ],
+            "formula": {
+              "pb": "1",
+              "pow": "-1"
+            },
+            "load": 2,
+            "possible": true,
+            "query": [
+              "pb",
+              "pow"
+            ],
+            "rank": 3,
+            "tests": 3
+          },
+          "weight": "1/105"
+        }
+      ],
+      "density": {
+        "equal": "0",
+        "incomparable": "1",
+        "left": "0",
+        "right": "0"
+      },
+      "price": {
+        "2/2": "1/35",
+        "2/3": "34/105",
+        "none": "68/105"
+      },
+      "primes": [
+        3,
+        5,
+        7
+      ],
+      "rank": 7,
+      "recurrence": [
+        [
+          5,
+          "-1/2"
+        ],
+        [
+          6,
+          "3/2"
+        ]
+      ],
+      "scope": "P2, independent 0/1 selections. Templates use the full abstract tail. Shift the basis to a populated block before constructing integer rivals.",
+      "support": [
+        [
+          1
+        ],
+        [
+          3
+        ],
+        [
+          3
+        ],
+        [
+          5
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "tail_block": 2,
+      "transient": 5
+    },
+    "resolved_a": {
+      "cells": [
+        {
+          "divides": [
+            [],
+            [
+              7
+            ]
+          ],
+          "early": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "kind": "incomparable",
+          "left_to_right": {
+            "possible": false,
+            "target": "goal",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "0": 1,
+                  "3": 4
+                },
+                {
+                  "1": 1,
+                  "2": 4
+                }
+              ]
+            }
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "1": 1
+                },
+                {}
+              ]
+            }
+          },
+          "weight": "8/15"
+        },
+        {
+          "divides": [
+            [
+              5
+            ]
+          ],
+          "early": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "kind": "incomparable",
+          "left_to_right": {
+            "possible": false,
+            "target": "goal",
+            "template": {
+              "scores": [
+                "3",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "0": 3,
+                  "4": 8
+                },
+                {
+                  "1": 3,
+                  "2": 8
+                }
+              ]
+            }
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "1": 1
+                },
+                {}
+              ]
+            }
+          },
+          "weight": "4/35"
+        },
+        {
+          "divides": [
+            [
+              5,
+              7
+            ]
+          ],
+          "early": [
+            0,
+            1,
+            2
+          ],
+          "kind": "incomparable",
+          "left_to_right": {
+            "possible": false,
+            "target": "goal",
+            "template": {
+              "scores": [
+                "7",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "0": 7,
+                  "5": 16
+                },
+                {
+                  "1": 7,
+                  "2": 16
+                }
+              ]
+            }
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "1": 1
+                },
+                {}
+              ]
+            }
+          },
+          "weight": "2/105"
+        },
+        {
+          "divides": [
+            [
+              3
+            ],
+            [
+              3,
+              7
+            ]
+          ],
+          "early": [
+            0,
+            3,
+            4
+          ],
+          "kind": "left",
+          "left_to_right": {
+            "formula": {
+              "goal": {
+                "pa": "1",
+                "pow": "-1"
+              }
+            },
+            "possible": true
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "3": 1
+                },
+                {}
+              ]
+            }
+          },
+          "weight": "4/15"
+        },
+        {
+          "divides": [
+            [
+              3,
+              5
+            ]
+          ],
+          "early": [
+            0,
+            4
+          ],
+          "kind": "left",
+          "left_to_right": {
+            "formula": {
+              "goal": {
+                "pa": "1",
+                "pow": "-1"
+              }
+            },
+            "possible": true
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "4": 1
+                },
+                {}
+              ]
+            }
+          },
+          "weight": "2/35"
+        },
+        {
+          "divides": [
+            [
+              3,
+              5,
+              7
+            ]
+          ],
+          "early": [
+            0
+          ],
+          "kind": "left",
+          "left_to_right": {
+            "formula": {
+              "goal": {
+                "pa": "1",
+                "pow": "-1"
+              }
+            },
+            "possible": true
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "5": 1
+                },
+                {}
+              ]
+            }
+          },
+          "weight": "1/105"
+        }
+      ],
+      "density": {
+        "equal": "0",
+        "incomparable": "2/3",
+        "left": "1/3",
+        "right": "0"
+      },
+      "price": {},
+      "primes": [
+        3,
+        5,
+        7
+      ],
+      "rank": 7,
+      "recurrence": [
+        [
+          5,
+          "-1/2"
+        ],
+        [
+          6,
+          "3/2"
+        ]
+      ],
+      "scope": "P2, independent 0/1 selections. Templates use the full abstract tail. Shift the basis to a populated block before constructing integer rivals.",
+      "support": [
+        [
+          1
+        ],
+        [
+          3
+        ],
+        [
+          3
+        ],
+        [
+          5
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "tail_block": 2,
+      "transient": 5
+    },
+    "resolved_b": {
+      "cells": [
+        {
+          "divides": [
+            [],
+            [
+              7
+            ]
+          ],
+          "early": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "kind": "incomparable",
+          "left_to_right": {
+            "possible": false,
+            "target": "goal",
+            "template": {
+              "scores": [
+                "4",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "0": 4,
+                  "2": 15
+                },
+                {
+                  "1": 15,
+                  "4": 4
+                }
+              ]
+            }
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "1": 1
+                },
+                {}
+              ]
+            }
+          },
+          "weight": "8/15"
+        },
+        {
+          "divides": [
+            [
+              5
+            ]
+          ],
+          "early": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "kind": "incomparable",
+          "left_to_right": {
+            "possible": false,
+            "target": "goal",
+            "template": {
+              "scores": [
+                "4",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "0": 4,
+                  "2": 15
+                },
+                {
+                  "1": 15,
+                  "4": 4
+                }
+              ]
+            }
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "1": 1
+                },
+                {}
+              ]
+            }
+          },
+          "weight": "4/35"
+        },
+        {
+          "divides": [
+            [
+              5,
+              7
+            ]
+          ],
+          "early": [
+            0,
+            1,
+            2
+          ],
+          "kind": "left",
+          "left_to_right": {
+            "formula": {
+              "goal": {
+                "pb": "1",
+                "pow": "-1"
+              }
+            },
+            "possible": true
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "1": 1
+                },
+                {}
+              ]
+            }
+          },
+          "weight": "2/105"
+        },
+        {
+          "divides": [
+            [
+              3
+            ],
+            [
+              3,
+              7
+            ]
+          ],
+          "early": [
+            0,
+            3,
+            4
+          ],
+          "kind": "incomparable",
+          "left_to_right": {
+            "possible": false,
+            "target": "goal",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "0": 1,
+                  "5": 10
+                },
+                {
+                  "3": 10,
+                  "4": 1
+                }
+              ]
+            }
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "3": 1
+                },
+                {}
+              ]
+            }
+          },
+          "weight": "4/15"
+        },
+        {
+          "divides": [
+            [
+              3,
+              5
+            ]
+          ],
+          "early": [
+            0,
+            4
+          ],
+          "kind": "incomparable",
+          "left_to_right": {
+            "possible": false,
+            "target": "goal",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "0": 1,
+                  "6": 60
+                },
+                {
+                  "4": 1,
+                  "5": 60
+                }
+              ]
+            }
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "4": 1
+                },
+                {}
+              ]
+            }
+          },
+          "weight": "2/35"
+        },
+        {
+          "divides": [
+            [
+              3,
+              5,
+              7
+            ]
+          ],
+          "early": [
+            0
+          ],
+          "kind": "left",
+          "left_to_right": {
+            "formula": {
+              "goal": {
+                "pb": "1",
+                "pow": "-1"
+              }
+            },
+            "possible": true
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "5": 1
+                },
+                {}
+              ]
+            }
+          },
+          "weight": "1/105"
+        }
+      ],
+      "density": {
+        "equal": "0",
+        "incomparable": "34/35",
+        "left": "1/35",
+        "right": "0"
+      },
+      "price": {},
+      "primes": [
+        3,
+        5,
+        7
+      ],
+      "rank": 7,
+      "recurrence": [
+        [
+          5,
+          "-1/2"
+        ],
+        [
+          6,
+          "3/2"
+        ]
+      ],
+      "scope": "P2, independent 0/1 selections. Templates use the full abstract tail. Shift the basis to a populated block before constructing integer rivals.",
+      "support": [
+        [
+          1
+        ],
+        [
+          3
+        ],
+        [
+          3
+        ],
+        [
+          5
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "tail_block": 2,
+      "transient": 5
+    },
+    "triple": {
+      "cells": [
+        {
+          "divides": [
+            [],
+            [
+              7
+            ]
+          ],
+          "early": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "kind": "incomparable",
+          "left_to_right": {
+            "possible": false,
+            "target": "goal",
+            "template": {
+              "scores": [
+                "2",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "0": 2,
+                  "3": 11
+                },
+                {
+                  "1": 2,
+                  "2": 9,
+                  "4": 2
+                }
+              ]
+            }
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "1": 1
+                },
+                {}
+              ]
+            }
+          },
+          "weight": "8/15"
+        },
+        {
+          "divides": [
+            [
+              5
+            ]
+          ],
+          "early": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "kind": "incomparable",
+          "left_to_right": {
+            "possible": false,
+            "target": "goal",
+            "template": {
+              "scores": [
+                "7",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "0": 7,
+                  "5": 22
+                },
+                {
+                  "1": 7,
+                  "2": 15,
+                  "4": 7
+                }
+              ]
+            }
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "1": 1
+                },
+                {}
+              ]
+            }
+          },
+          "weight": "4/35"
+        },
+        {
+          "divides": [
+            [
+              5,
+              7
+            ]
+          ],
+          "early": [
+            0,
+            1,
+            2
+          ],
+          "kind": "left",
+          "left_to_right": {
+            "formula": {
+              "goal": {
+                "pb": "1",
+                "pow": "-1"
+              }
+            },
+            "possible": true
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "1": 1
+                },
+                {}
+              ]
+            }
+          },
+          "weight": "2/105"
+        },
+        {
+          "divides": [
+            [
+              3
+            ],
+            [
+              3,
+              7
+            ]
+          ],
+          "early": [
+            0,
+            3,
+            4
+          ],
+          "kind": "left",
+          "left_to_right": {
+            "formula": {
+              "goal": {
+                "pa": "1",
+                "pow": "-1"
+              }
+            },
+            "possible": true
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "3": 1
+                },
+                {}
+              ]
+            }
+          },
+          "weight": "4/15"
+        },
+        {
+          "divides": [
+            [
+              3,
+              5
+            ]
+          ],
+          "early": [
+            0,
+            4
+          ],
+          "kind": "left",
+          "left_to_right": {
+            "formula": {
+              "goal": {
+                "pa": "1",
+                "pow": "-1"
+              }
+            },
+            "possible": true
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "4": 1
+                },
+                {}
+              ]
+            }
+          },
+          "weight": "2/35"
+        },
+        {
+          "divides": [
+            [
+              3,
+              5,
+              7
+            ]
+          ],
+          "early": [
+            0
+          ],
+          "kind": "left",
+          "left_to_right": {
+            "formula": {
+              "goal": {
+                "pa": "1",
+                "pow": "-1"
+              }
+            },
+            "possible": true
+          },
+          "right_to_left": {
+            "possible": false,
+            "target": "total",
+            "template": {
+              "scores": [
+                "1",
+                "0"
+              ],
+              "separates": [],
+              "tried": [],
+              "worlds": [
+                {
+                  "5": 1
+                },
+                {}
+              ]
+            }
+          },
+          "weight": "1/105"
+        }
+      ],
+      "density": {
+        "equal": "0",
+        "incomparable": "68/105",
+        "left": "37/105",
+        "right": "0"
+      },
+      "price": {},
+      "primes": [
+        3,
+        5,
+        7
+      ],
+      "rank": 7,
+      "recurrence": [
+        [
+          5,
+          "-1/2"
+        ],
+        [
+          6,
+          "3/2"
+        ]
+      ],
+      "scope": "P2, independent 0/1 selections. Templates use the full abstract tail. Shift the basis to a populated block before constructing integer rivals.",
+      "support": [
+        [
+          1
+        ],
+        [
+          3
+        ],
+        [
+          3
+        ],
+        [
+          5
+        ],
+        [
+          5,
+          7
+        ]
+      ],
+      "tail_block": 2,
+      "transient": 5
+    }
+  }
+}
