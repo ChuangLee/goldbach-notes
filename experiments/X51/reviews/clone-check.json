@@ -1,0 +1,431 @@
+{
+  "work": "X51",
+  "role": "[B] transfer/opponent",
+  "status": "推过",
+  "document": "clone-check.md",
+  "reviewed": [
+    "主机提出的绝对值分拆权与模数克隆",
+    "有向轮回的独立双色简化和变质量版本",
+    "合并锚的正有理标签及有界导数",
+    "锁定克隆后的最大度",
+    "主机的零和有理权上界及复权版",
+    "两个相反权的互补线端点、所有严格子指数及酉除数光滑估计"
+  ],
+  "local": {
+    "queries": [
+      "python3 -B x/kg recall '把标号分拆按二色置换合并，克隆编号模加产生无重短除数交易，长块位也平衡' --work X51",
+      "python3 -B x/kg prior 'partition lattice Möbius signed cycles cloning trades orthogonal arrays'",
+      "python3 -B x/kg prior 'Steiner trades'",
+      "python3 -B x/kg prior '二色 置换 轮回'",
+      "python3 -B x/kg prior 'sharp Möbius divisor sums complementary line'",
+      "python3 -B x/kg prior '酉因子 互补线'",
+      "python3 -B x/kg prior 'multiplication table divisor intervals'"
+    ],
+    "related": [
+      "X23-trade.distance",
+      "X26-weave.other",
+      "M60-cube",
+      "M60-subspace",
+      "GKKK-trades",
+      "Krotov-gaps",
+      "M67-packing.relation",
+      "M67-steiner",
+      "X23-trade.pair",
+      "paper:X41-fractional"
+    ],
+    "reused": [
+      "experiments/X51/reviews/permutation-prior.md §1 式 (1) 的异支持单项式版本",
+      "experiments/X51/reviews/permutation-check.md §§2–3 的局部模型、短网格、锁定上筛和贪心",
+      "experiments/X51/reviews/rankin-check.md §1 最大因子和 Rankin 分段",
+      "experiments/X50/RESULTS.md §4 筛两个线性式"
+    ]
+  },
+  "queries": [
+    "partition lattice Möbius function permutations cycles Stanley factorial partition lattice Rota signed Stirling",
+    "Ewens colors cycles coloured permutations bijection independent two permutations cycle generating function rising factorial",
+    "sieve parity phenomenon exact divisors equal counts positive negative anonymous subfamilies goldbach primes polygonal sieve optimality Ford Moreira",
+    "Goldbach sieve parity short divisor statistics nonnegative counterexample exact equality sieve asymptotic sieve refined prime factors",
+    "t-trades signed sets simple trades t-design hypercube Krotov orthogonal arrays",
+    "combinatorial trade signed permutations subset restriction cancellation coloured cycles partition lattice Möbius trade",
+    "Liouville function twisted sieve divisibility sums prime detection complementary divisor Vaughan Harman parity breaking asymptotic sieve weighted z omega FI logarithmic",
+    "weighted sieve z^{omega} asymptotic sieve parity Goldbach negative rational sieve divisor sums distribution level",
+    "Ford Maynard prime producing sieve parity obstruction weighted divisor sums type I exact convergence Goldbach twisted convolution",
+    "asymptotic sieve equality divisor sums parity-sensitive conditions products primes Fouvry Iwaniec Selberg Bombieri",
+    "mean absolute value truncated Mobius divisor sums n sum d|n d<=y mu(d) Hall Tenenbaum Hooley multiplication table",
+    "short divisor sum sum mu(d) d|n mean square truncation mean first moments Koukoulopoulos Green",
+    "truncated Möbius divisor sum mean value typical integer multiplication table Hooley Delta function",
+    "complementary line sieve parity Möbius Type I Möbius-twisted Goldbach primes",
+    "site:hexagonmath.org reflected primes sharp Möbius divisor sum",
+    "site:hexagonmath.org parity complementary line square root twisted level primes",
+    "Fractional moments of the sharp Möbius divisor sum"
+  ],
+  "sources": [
+    {
+      "id": "hexagon:2611.01251v1",
+      "title": "Wren Aquila, The least cap for removing primes below the square-root twisted level",
+      "url": "https://hexagonmath.org/pdf/2611.01251v1#page=11",
+      "location": "pp.1–2 definitions, p.3 (6), pp.11–12 Smooth divisor tests and the complementary line",
+      "read": "普通和带号除数读数沿互补线的光滑检验。固定有限相对上界下，从深度 γ、1−γ−h 获得含 h^D 与对数节省的界，接受所有严格子指数。经典互补分拆和指数 D 有直接先例。",
+      "difference": "该文讨论与常数基准或预筛反射基准的比较，读入含区间族误差。本文 §7 只给定任意两张同目标真实匿名子袋的整袋除数和，无区间查询。误差为每个 c<D 的 h^c，允许 h 随 N 降至 B loglog N/log N。"
+    },
+    {
+      "id": "paper:X41-fractional",
+      "title": "Wren Aquila, Fractional moments of the sharp Möbius divisor sum on integers and reflected primes",
+      "url": "https://hexagonmath.org/pdf/2611.01098v1#page=2",
+      "location": "p.1 definition M_R, B_s and δ. p.2 Fractional-moment theorem and Theorem 1 lines 116–139 in the text extraction",
+      "read": "普通锐截断 Möbius 除数和的一阶矩上界适用于每个偶数 N 和 2≤R≤N，含 D=0.08607133… 与 (1+loglog Y)^(-3/2) 节省。固定素因子集合及 Y≤N^(1/2−ε) 的限制适用于双侧结论。",
+      "difference": "对 paper:X41-fractional 应区分双侧结果与上界。在恰好互补的平方自由端点，Theorem 1 加互补公式已给更强的对数节省。§7 从任意宽 h 直接估计光滑差，容许酉因子和所有严格子指数。"
+    },
+    {
+      "id": "Ford-asymptotic-3.8",
+      "title": "Kevin Ford, On Bombieri's asymptotic sieve",
+      "url": "https://www.ford126.web.illinois.edu/wwwpapers/asymsieve.pdf#page=9",
+      "location": "Theorem 1 p.1665. §3, pp.1669–1671, equations (3.2), (3.3), (3.7), (3.8)",
+      "read": "连续权 f_α 按素因子对数分段，给部分分拆求和的消去方程。e_α=(−1)^{M+ℓ}/∏α_j，乘 perm(α)/ℓ! 后恰为轮回类型 α 的置换符号总和除 M!。普通轮回消去有直接先例。",
+      "difference": "R(ν) 型近似筛余项，Theorem 1 后也说明可取 0、1、2。这里所查结论未给同 N 反射窗口逐 d 精确等值的两张不重真子袋。"
+    },
+    {
+      "id": "Ford-Maynard-6.3",
+      "title": "Kevin Ford and James Maynard, On the theory of prime-producing sieves",
+      "url": "https://www.ford126.web.illinois.edu/wwwpapers/prime-producing-sieves.pdf#page=28",
+      "location": "p.14 discussion of bounded sequences and sampling. §6 pp.28–29 Theorem 6.3, (6.2).",
+      "read": "从函数族 F_η 构造有界序列并控制 Type I 和 Type II，调整素数权。作者亦说明可以随机抽样。",
+      "difference": "抽样与误差估计没有保持同一真实表每个短除数下的精确整数计数。"
+    },
+    {
+      "id": "Cameron-9.8",
+      "title": "Peter J. Cameron, Combinatorics 1. The Art of Counting, §9.3",
+      "url": "https://cameroncounts.wordpress.com/wp-content/uploads/2016/04/acnotes1.pdf#page=104",
+      "location": "Theorem 9.8, pp.104–105",
+      "read": "分拆格的 Möbius 底权等于各块 (r−1)! 的乘积乘整体符号，单点底到 π 后再乘 (−1)^m 即本稿 w₀。",
+      "difference": "该结论给底权。双色多数和锁定的长块位还要另外消去。"
+    },
+    {
+      "id": "NIST-DLMF-26.8",
+      "title": "DLMF §26.8 Set Partitions: Stirling Numbers",
+      "url": "https://dlmf.nist.gov/26.8#i",
+      "location": "§26.8(i), definition immediately preceding (26.8.1), and (26.8.3)",
+      "read": "第一类 Stirling 数计数带符号轮回。轮回数生成多项式可直接按插入新标号得到。",
+      "difference": "只作生成式及符号的核对。"
+    },
+    {
+      "id": "GKKK-trades",
+      "title": "E. Ghorbani, S. Kamali, G.B. Khosrovshahi and D.S. Krotov, On the volumes and affine types of trades",
+      "url": "https://arxiv.org/pdf/1810.02296#page=2",
+      "location": "Abstract and §1 pp.1–2",
+      "read": "[t]-trade 允许块大小不同。所有至多 t 元的子集在正负集合中出现相同次数。",
+      "difference": "本文允许的面由素数乘积、整块与指数质量组成，且额外观察长块和 ω 标签。固定基数的 [t]-trade 定义只覆盖部分组合语言。"
+    }
+  ],
+  "excluded": [
+    {
+      "url": "https://arxiv.org/pdf/2611.01251v1",
+      "reason": "同编号的 arXiv 论文研究装箱，与 Hexagon 2611.01251v1 无关。"
+    },
+    {
+      "url": "https://hexagonmath.org/pdf/2611.01203v1",
+      "reason": "p.1 摘要与 p.2 Theorem 1.1 研究 rough cofactor 的奇偶预测与重构，输入接口不同。"
+    },
+    {
+      "url": "https://hexagonmath.org/pdf/2612.00985v1",
+      "reason": "p.1 Theorem A 讨论反射素数的模类 Möbius、Liouville 和，非本文两组除数读数之间的估计。"
+    },
+    {
+      "url": "https://www.ams.org/tran/2006-358-01/S0002-9947-04-03623-2/S0002-9947-04-03623-2.pdf#page=5",
+      "reason": "搜索片段第 5 页涉及分拆格与轮回数。工具未能打开整篇，改用 Cameron 定理 9.8。"
+    },
+    {
+      "url": "https://www.ms.uky.edu/~readdy/Papers/exponential_Dowling.pdf#page=14",
+      "reason": "检索命中的是分拆块大小同余限制下 Möbius 值为零，条件不同。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1006.3474",
+      "reason": "检索命中的是两个长轮回之积的染色枚举，不是限制任意一个长块时的带符号补全。"
+    }
+  ],
+  "scope": [
+    "消去的底权已有直接前例。所读资料未见变质量多数、合并锚、逐 d 等值且无放回的同反射窗口联合陈述。",
+    "零和复权上界的文献检索范围较宽，未确认完全对应的先例。两个相反权 1、−1 的互补线在 §7 给出，更多位置的等号和超出正有理族的完整分类未在此稿定论。",
+    "有限程序只复演核的组合部分。合并锚检查中 checked[1] 同时包含合并块已锁且剩余仍有足够根的情况。"
+  ],
+  "replay": "python3 -B -c 'import json; d=json.load(open(\"experiments/X51/reviews/clone-check.json\")); exec(d[\"python\"]); assert run()==d[\"results\"]; print(d[\"results\"])'",
+  "python": "import itertools as I, math\nfrom collections import defaultdict\nfrom fractions import Fraction as F\n\ndef cycles(m):\n    for perm in I.permutations(range(m)):\n        used,parts=set(),[]\n        for start in range(m):\n            if start not in used:\n                c=[]\n                x=start\n                while x not in used:\n                    c.append(x)\n                    used.add(x)\n                    x=perm[x]\n                parts.append(tuple(c))\n        yield tuple(parts)\n\ndef subs(seq):\n    for r in range(len(seq)+1):\n        yield from I.combinations(seq,r)\n\ndef injective(rows):\n    rs=[frozenset(r) for r in rows]\n    for s in rs:\n        assert len({q-s for q in rs})==len(rs)\n    return len(rows)**2\n\ndef colored(m,masses=None):\n    if masses is None:masses=(1,)*m\n    total=sum(masses)\n    assert all(2*sum(masses[i] for i in S)!=total for S in subs(range(m)))\n    hmax=max(masses)\n    d=defaultdict(lambda:[0,0])\n    primes=0\n    rs=[]\n    parts=defaultdict(int)\n    for cs in cycles(m):\n        for colors in I.product(range(2),repeat=len(cs)):\n            row=tuple(zip(cs,colors))\n            rs.append(row)\n            z=sum(masses[i] for c,a in row for i in c if a==1)\n            maj=int(2*z>total)\n            sign=(-1)**len(cs)*(1 if colors[0]==maj else -1)\n            if len(cs)==1:primes+=sign\n            key=tuple(tuple(sorted(c)) for c in cs)\n            parts[key]+=(-1)**len(cs)*abs(total-2*z)\n            large=any(2*sum(masses[i] for i in c)>total for c in cs)\n            for s in subs(row):\n                d[s][0]+=sign\n                d[s][1]+=sign*large\n    assert len(rs)==math.factorial(m+1)\n    assert primes==-2*math.factorial(m-1)\n    for part,v in parts.items():\n        expected=math.prod(-math.factorial(len(c)-1) for c in part)*sum(abs(total-2*sum(masses[i] for c in S for i in c)) for S in subs(part))\n        assert v==expected\n    checked=[0,0]\n    fail=[None,None]\n    for s,(f,w) in d.items():\n        nums=sum(len(c) for c,_ in s)\n        mass=sum(masses[i] for c,_ in s for i in c)\n        if m-nums>=3:assert f==0;checked[0]+=1\n        if 2*(mass+2*hmax)<total:assert w==0;checked[1]+=1\n        for j,v in enumerate([f,w]):\n            if v and (fail[j] is None or nums<fail[j][0]):\n                fail[j]=[nums,v,[[list(c),a] for c,a in s]]\n    return dict(m=m,masses=list(masses),rows=len(rs),prime_balance=primes,partitions=len(parts),checked=checked,first_failure=fail,lock_pairs=injective(rs) if m<=5 else 0)\n\ndef blocks(g,b,colors):\n    # cycles in group i containing 0 are encoded together, everything else separately.\n    local=[tuple(zip(cs,color)) for cs in cycles(b) for color in I.product(range(colors),repeat=len(cs))]\n    for ls in I.product(local,repeat=g):\n        merged=tuple(s[0] for s in ls)\n        rest=tuple((i,c,a) for i,s in enumerate(ls) for c,a in s[1:])\n        yield ((-1,merged),)+rest\n\ndef anchor(g,b,colors,v,h):\n    z=F(v,colors)\n    table=defaultdict(lambda:[F(0),F(0)])\n    primes=0; rs=[]; m=g*b\n    for row in blocks(g,b,colors):\n        rs.append(row)\n        k=len(row)\n        sign=(-1)**(k+g-1)\n        if k==1:primes+=sign\n        W=2*sum(len(c) for c,_ in row[0][1])>m\n        a=sign*(k**h)*z**k\n        for s in subs(row):\n            table[s][0]+=a; table[s][1]+=a*W\n    assert primes==(-colors*math.factorial(b-1))**g\n    assert len(rs)==math.prod(range(colors,colors+b))**g\n    checked=[0,0]\n    for s,(a,w) in table.items():\n        locked=[set() for _ in range(g)]\n        merged=False\n        for x in s:\n            if x[0]==-1:\n                merged=True\n                for i,(c,_) in enumerate(x[1]):locked[i].update(c)\n            else:locked[x[0]].update(x[1])\n        ks=[b-len(x) for x in locked]\n        if sum(k>v for k in ks)>h:\n            assert a==0; checked[0]+=1\n            free_margin=sum(max(0,k-v) for k in ks)-sum(sorted([max(0,k-v) for k in ks],reverse=True)[:h])\n            if merged or 2*free_margin>m:\n                assert w==0; checked[1]+=1\n    return dict(g=g,b=b,colors=colors,z=str(z),h=h,rows=len(rs),prime_balance=primes,checked=checked,lock_pairs=injective(rs) if len(rs)<=750 else 0)\n\ndef modular():\n    m,M=3,12\n    table=defaultdict(int)\n    seen=set();primes=0\n    for cs in {tuple(tuple(sorted(c)) for c in row) for row in cycles(m)}:\n        w=math.prod(-math.factorial(len(c)-1) for c in cs)*sum(abs(m-2*sum(map(len,s))) for s in subs(cs))\n        assert abs(w)<=M\n        for a in I.product(*(range(M**len(c)) for c in cs)):\n            if sum(a)%M>=abs(w):continue\n            row=tuple(zip(cs,a))\n            assert row not in seen\n            seen.add(row)\n            for s in subs(row):table[s]+=1 if w>0 else -1\n            if len(row)==1:primes+=1 if w>0 else -1\n    assert table[()]==0 and primes==-2*math.factorial(m)*M**(m-1)\n    return dict(m=m,M=M,rows=len(seen),prime_balance=primes)\n\ndef unitary():\n    # Synthetic inputs to the coefficient identity. Repeated powers are kept intact.\n    cases=0\n    for w in [(1,1,-2),(1,-1),(1,1,1,-3)]:\n        for qs in [(3,),(9,),(5,7),(9,5,49),(3,5,7,11)]:\n            count=0\n            for places in I.product(range(len(w)),repeat=len(qs)):\n                count+=math.prod(w[j] for j in places)*sum(1 for j in places if j==0)\n            assert count==(w[0] if len(qs)==1 else 0)\n            cases+=1\n    return cases\n\ndef complementary():\n    def factors(n):\n        out={}\n        d=2\n        while d*d<=n:\n            while n%d==0:\n                n//=d\n                out[d]=out.get(d,0)+1\n            d+=1\n        if n>1:out[n]=out.get(n,0)+1\n        return out\n    def prime(n):\n        return n>1 and factors(n)=={n:1}\n    def mu(n):\n        a=factors(n)\n        return (-1)**len(a) if all(e==1 for e in a.values()) else 0\n    def sign(n):\n        return (-1)**len(factors(n))\n    def tau_div(n):\n        return [d for d in range(1,n+1) if n%d==0]\n    stats=dict(rows=0,nonsquarefree=0,prime_powers=0,unitary_projections=0,endpoint_splits=0,whole_bag_sums=0)\n    for N in [120,180,240,420,840,1020,1680]:\n        rows=[N-p for p in range(N//3+1,N//2) if prime(p)]\n        L=math.log(N)\n        for n in rows:\n            stats['rows']+=1\n            stats['nonsquarefree']+=int(mu(n)==0)\n            stats['prime_powers']+=int(len(factors(n))==1 and not prime(n))\n            div=tau_div(n)\n            usd=[d for d in div if math.gcd(d,n//d)==1]\n            for d in div:\n                v=sum(mu(f) for f in tau_div(d) if n%(d*f)==0)\n                assert v==int(d in usd)\n                stats['unitary_projections']+=1\n            for theta in [.28,.5,.71]:\n                u=math.log(n)/L\n                A=sum(sign(d)*max(0,theta-math.log(d)/L) for d in usd)\n                B=sum(sign(d)*max(0,1-theta-math.log(d)/L) for d in usd)\n                I=sum(sign(d)*max(0,1-theta-max(u-theta,math.log(d)/L)) for d in usd)\n                assert abs(A-sign(n)*B+sign(n)*I-u*(len(factors(n))==1))<1e-11\n                stats['endpoint_splits']+=1\n        for d in range(1,math.isqrt(N)+1):\n            for w in [lambda n:1,sign,mu,lambda n:(-1)**sum(factors(n).values())]:\n                lhs=sum(w(n) for n in rows if n%d==0 and mu(n)!=0)\n                rhs=sum(mu(f)*sum(w(n) for n in rows if n%math.lcm(d,f*f)==0) for f in range(1,math.isqrt(N)+1))\n                assert lhs==rhs\n                stats['whole_bag_sums']+=1\n    assert stats['nonsquarefree'] and stats['prime_powers']\n    return stats\n\ndef run():\n    return dict(original=modular(),colored=[colored(5),colored(7),colored(6,(11,10,10,10,10,10))],\n        anchor=[anchor(2,3,1,1,0),anchor(3,3,1,1,1),anchor(2,3,2,1,0),anchor(3,4,1,1,1)],unitary=unitary(),complementary=complementary())\n",
+  "results": {
+    "original": {
+      "m": 3,
+      "M": 12,
+      "rows": 6912,
+      "prime_balance": -1728
+    },
+    "colored": [
+      {
+        "m": 5,
+        "masses": [
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "rows": 720,
+        "prime_balance": -48,
+        "partitions": 52,
+        "checked": [
+          71,
+          1
+        ],
+        "first_failure": [
+          [
+            3,
+            -2,
+            [
+              [
+                [
+                  0
+                ],
+                0
+              ],
+              [
+                [
+                  1
+                ],
+                0
+              ],
+              [
+                [
+                  2
+                ],
+                0
+              ]
+            ]
+          ],
+          [
+            1,
+            -12,
+            [
+              [
+                [
+                  1
+                ],
+                0
+              ]
+            ]
+          ]
+        ],
+        "lock_pairs": 518400
+      },
+      {
+        "m": 7,
+        "masses": [
+          1,
+          1,
+          1,
+          1,
+          1,
+          1,
+          1
+        ],
+        "rows": 40320,
+        "prime_balance": -1440,
+        "partitions": 877,
+        "checked": [
+          5181,
+          15
+        ],
+        "first_failure": [
+          [
+            5,
+            -2,
+            [
+              [
+                [
+                  0
+                ],
+                0
+              ],
+              [
+                [
+                  1
+                ],
+                0
+              ],
+              [
+                [
+                  2
+                ],
+                0
+              ],
+              [
+                [
+                  3
+                ],
+                0
+              ],
+              [
+                [
+                  4
+                ],
+                0
+              ]
+            ]
+          ],
+          [
+            2,
+            48,
+            [
+              [
+                [
+                  1
+                ],
+                0
+              ],
+              [
+                [
+                  2
+                ],
+                0
+              ]
+            ]
+          ]
+        ],
+        "lock_pairs": 0
+      },
+      {
+        "m": 6,
+        "masses": [
+          11,
+          10,
+          10,
+          10,
+          10,
+          10
+        ],
+        "rows": 5040,
+        "prime_balance": -240,
+        "partitions": 203,
+        "checked": [
+          583,
+          1
+        ],
+        "first_failure": [
+          [
+            4,
+            2,
+            [
+              [
+                [
+                  0
+                ],
+                0
+              ],
+              [
+                [
+                  1
+                ],
+                0
+              ],
+              [
+                [
+                  2
+                ],
+                0
+              ],
+              [
+                [
+                  3
+                ],
+                0
+              ]
+            ]
+          ],
+          [
+            2,
+            12,
+            [
+              [
+                [
+                  1
+                ],
+                0
+              ],
+              [
+                [
+                  2
+                ],
+                0
+              ]
+            ]
+          ]
+        ],
+        "lock_pairs": 0
+      }
+    ],
+    "anchor": [
+      {
+        "g": 2,
+        "b": 3,
+        "colors": 1,
+        "z": "1",
+        "h": 0,
+        "rows": 36,
+        "prime_balance": 4,
+        "checked": [
+          42,
+          22
+        ],
+        "lock_pairs": 1296
+      },
+      {
+        "g": 3,
+        "b": 3,
+        "colors": 1,
+        "z": "1",
+        "h": 1,
+        "rows": 216,
+        "prime_balance": -8,
+        "checked": [
+          112,
+          31
+        ],
+        "lock_pairs": 46656
+      },
+      {
+        "g": 2,
+        "b": 3,
+        "colors": 2,
+        "z": "1/2",
+        "h": 0,
+        "rows": 576,
+        "prime_balance": 16,
+        "checked": [
+          233,
+          149
+        ],
+        "lock_pairs": 331776
+      },
+      {
+        "g": 3,
+        "b": 4,
+        "colors": 1,
+        "z": "1",
+        "h": 1,
+        "rows": 13824,
+        "prime_balance": -216,
+        "checked": [
+          9317,
+          6517
+        ],
+        "lock_pairs": 0
+      }
+    ],
+    "unitary": 15,
+    "complementary": {
+      "rows": 127,
+      "nonsquarefree": 5,
+      "prime_powers": 4,
+      "unitary_projections": 346,
+      "endpoint_splits": 381,
+      "whole_bag_sums": 628
+    }
+  }
+}

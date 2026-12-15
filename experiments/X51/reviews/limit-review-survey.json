@@ -1,0 +1,271 @@
+{
+  "id": "X51-limit",
+  "date": "2026-12-15",
+  "targets": [
+    "X51"
+  ],
+  "question": "Poisson 逐格容量的临界曲线是否有完整极限？有界 Airy 谱类、全局临界值与高斯权最小取范区间是否给出同一条极值函数？",
+  "aliases": [
+    "one-sided Airy transform",
+    "Airy-bandlimited",
+    "soft edge",
+    "Airy Hamiltonian",
+    "Airy Paley–Wiener",
+    "Vinberg comb",
+    "Laguerre–Pólya",
+    "Gaussian weighted Chebyshev",
+    "Freud weights",
+    "Mhaskar–Rakhmanov–Saff numbers",
+    "restricted range inequalities",
+    "半轴谱支撑",
+    "最小取范区间",
+    "交错点"
+  ],
+  "queries": [
+    "把 Bessel 正交对手的整个临界窗推到半轴 Airy 变换的有号测度，热核分离能否给出恰好满翻的截止",
+    "高斯权一致最优多项式的最右交错点与整条边界函数，从半轴 Airy 变换的有界谱类极值直接得到",
+    "\"Airy transform\" \"Airy kernel\" norm less than one strictly norm invertible operator half-line finite Airy projection invertible gap spectrum",
+    "\"Airy\" \"projection\" \"half-line\" operator norm strictly less than 1 Tracy Widom Airy kernel arxiv Airy transform",
+    "\"Airy\" \"heat kernel\" Airy Hamiltonian e-x integral product of two Airy functions exp Airy t^3/12 Gaussian equation spectral heat kernel",
+    "\"Airy\" inverse transform \"total variation\" Fourier TV measure minimization Airy transform propagation halfline extremal function concentration Wiener Bessel kernel kernel norm",
+    "\"Airy integral transform\" \"concentration\" maximal halfline bandlimited Airy Fourier transform extremal eigenvalues L1 Airy Bandlimited functions arxiv",
+    "arXiv Airy integral operator eigendecomposition Airy transform optimal concentration functions half line Shen Rokhlin",
+    "\"Airy\" \"kernel\" \"semigroup\" 12 Airy Hamiltonian Airy heat kernel Borodin Corwin Ferrari Quastel exact formula t cubed arxiv",
+    "\"Airy-bandlimited\" \"extremal\" \"uniform\" \"inequality\" L1 maximum bandlimited Airy transform interpolation C0",
+    "\"Airy transform\" \"total variation\" \"Airy-bandlimited\" bounded functions Airy prolate concentration amplitude half-axis Wiener extremal",
+    "\"Airy operator\" \"concentration\" Hankel transform prolate spheroidal L1 sharp Bernstein extremal inequality point concentration Chebyshev function",
+    "\"Airy-bandlimited\" \"uncertainty\" analytic extension sup norm f(t) extremal sharp bound Airy transform entire functions maxima",
+    "\"Soft-edge extremal theory for Fourier sign uncertainty\" \"Airy\" \"Cohn\" arxiv pdf Andrew Lewis",
+    "\"airy-edge-companion\" \"Airy\" linear programming proof uncertainty constrained extremal Airy radius positivity Lewis",
+    "site:arxiv.org soft edge Fourier sign uncertainty Cohn Elkies Airy extremal 2612",
+    "\"MacLane\" entire functions critical values ±1 Airy bounded extremal order 3/2 Vinberg Airy derivative real critical codomain comb",
+    "\"Airy\" \"equioscillation\" entire function \"critical values\" 3/2 optimal asymptotics special function extremal Chebyshev weighted entire Airy de Branges",
+    "\"Vinberg\" \"entire\" \"Airy\" Chebyshev halfline approximation maximal critical values alternating real zeros Laguerre Pólya comb function",
+    "\"Airy\" \"weighted Chebyshev\" entire exp x extremal functions edge scaling Laguerre supremum L∞ polynomial weighted norm Airy pointwise limit entirety",
+    "\"comb functions\" \"Airy\" \"weighted Chebyshev\" exponential polynomial real axis Vinberg approximation Eremenko Yuditskii 3/2 equioscillatory entire",
+    "\"entire function\" \"critical values\" \"one side\" \"alternating\" Eremenko Vinberg Laguerre Polya \"Airy\" Chebyshev asymptotic comb \"order 3/2\"",
+    "\"Airy\" \"one-sided\" \"comb\" Yuditskii \"Chebyshev\" functions equal heights only negative Vinberg comb entire asymptotics edge extremal",
+    "\"Airy\" \"weighted Chebyshev\" soft edge asymptotics weighted supremum norm strong asymptotics real line extremal Freud weight exponential Mhaskar Saff",
+    "\"Airy\" \"Vinberg\" comb Laguerre Pólya extremal entire function asymptotically exponential weight polynomials restricted range inequality extremal weighted Chebyshev",
+    "\"restricted range\" \"Chebyshev\" \"Airy\" exponential weights Mhaskar Saff exact endpoint asymptotic weighted minimax Freud polynomials",
+    "\"weighted Chebyshev\" \"soft edge\" \"Airy\" entire function exponential weighted supremum asymptotics infty polynomials uniform Freud Lubinsky equioscillation",
+    "entire function Airy de Branges \"extremal\" \"pointwise\" upper bound uniform norm weighted Airy polynomial approximation hard edge Ken Krein class",
+    "\"weighted Chebyshev polynomials\" \"largest\" \"Freud weights\" extreme point zeros asymptotic Lubinsky endpoint absolute weighted error",
+    "\"Freud\" \"largest\" \"alternation points\" weighted Chebyshev polynomial endpoint n^(-2/3) Mhaskar Saff Totik minimal deviation",
+    "\"Mhaskar\" \"largest\" \"equioscillation\" weighted polynomials interval extremal norm Lubinsky Gaussian Freud endpoint T_n",
+    "\"restricted range\" \"Chebyshev polynomials\" \"largest\" exponential Freud weighted polynomial infinite-finite range endpoint n^{2/3} optimal",
+    "\"weighted Chebyshev polynomials\" \"Lubinsky\" asymptotics exponential weights Mhaskar Freud Taffik Zinde Mantell",
+    "Freud weights weighted Chebyshev polynomial asymptotic error weighted polynomials Mhaskar Saff Nth Chebyshev number weight Lubinsky survey arxiv",
+    "\"range\" \"exponential weight\" \"weighted polynomials attain their norm\" Saff Freud x^2 extremal point maximum Mhaskar interval",
+    "\"weighted Chebyshev polynomials\" \"Gaussian weight\" whole real line uniform minimal polynomial exponential weight",
+    "\"Freud weights\" \"extreme\" \"alternation points\" weighted polynomials weighted best approximation entire real line Kroo",
+    "Airy spectral projection Hermite oscillator edge asymptotics universality Airy kernel operator strong resolvent convergence arxiv Bornemann universality weighted polynomials"
+  ],
+  "scope": "临界 t=(k−2λ)/λ^{1/3} 固定或紧集内移动，J≥⌈λ²⌉ 或无穷。B 为全轴 L∞ 函数且自反 Airy 变换支于非负半轴。完整证明在 experiments/X51/reviews/limit-review.md、limit-review-envelope.md、limit-review-gauss.md。各段保留实际查阅范围。",
+  "next": "数值比较高斯加权 Chebyshev 最右交错点与有限层阈值。查固定单侧梳形域的标准化位置、一般 Freud 权软边和 ℓ¹ 离散权下的更高阶展开。",
+  "reading_log": {
+    "read": [
+      "paper:X51-lim-SS",
+      "paper:X51-lim-LNR",
+      "paper:X51-lim-QR",
+      "paper:X51-lim-Lewis",
+      "paper:X51-lim-LewisC",
+      "paper:X51-lim-EY",
+      "paper:X51-lim-OST",
+      "paper:X51-lim-EYsign",
+      "paper:X51-lim-Born",
+      "paper:X51-lim-Lub",
+      "paper:X51-lim-Saff",
+      "paper:X51-lim-KP",
+      "paper:X51-lim-Kwak"
+    ],
+    "reused": [
+      "paper:X51-airy-BOO",
+      "paper:X51-airy-BGen",
+      "paper:X51-airy-AInt",
+      "paper:X51-airy-AZeros"
+    ],
+    "pending": []
+  },
+  "reading_notes": {
+    "prior": [
+      "Airy transform projection operator norm",
+      "Vinberg comb Airy Paley Wiener weighted Chebyshev",
+      "weighted Chebyshev polynomials restricted range Gaussian weight Hermite Freud Mhaskar"
+    ],
+    "recall": [
+      "il:09d881",
+      "il:60fb8f",
+      "il:5f177c",
+      "il:aabb97",
+      "il:3dce13"
+    ],
+    "failed": [
+      {
+        "url": "https://www.math.vanderbilt.edu/saffeb/texts/77.pdf",
+        "note": "网页入口未返回正文。查重未据此判断结论。"
+      },
+      {
+        "url": "https://www.math.vanderbilt.edu/saffeb/texts/81.pdf",
+        "note": "网页入口未返回正文。查重未据此判断结论。"
+      },
+      {
+        "url": "https://www.sciencedirect.com/science/article/pii/S0021904514000112",
+        "note": "网页入口未返回正文。查重未据此判断结论。"
+      }
+    ],
+    "scope": "只读摘要的 KP、LewisC、Kwak 不作证明输入。EYsign 只读 p.1。未以搜索结果的只言片语支持首创判断。"
+  },
+  "facts": [
+    {
+      "id": "gap",
+      "grade": "推过",
+      "relation": "component",
+      "statement": "Airy 频谱支撑在半轴时，在另一半轴上的 L² 能量极值由第一特征值平方给出，且严格小于 1。Bessel 极限的 Gram 核已有迹范数收敛。",
+      "locator": "Shen–Serkh (69)、Theorems 3.8、3.10。BOO Proposition 4.3。limit-review.md §4.1。",
+      "sources": [
+        "X51",
+        "paper:X51-lim-SS",
+        "paper:X51-airy-BOO"
+      ]
+    },
+    {
+      "id": "heat",
+      "grade": "推过",
+      "relation": "same",
+      "statement": "e^{-εx} 阻尼经 Airy 变换后为高斯热核，指数 ε³/12−ε(u+v)/2−(u−v)²/(4ε)。",
+      "locator": "LNR (34)，QR pp.10–11。limit-review.md (6)–(7)。",
+      "sources": [
+        "X51",
+        "paper:X51-lim-LNR",
+        "paper:X51-lim-QR"
+      ],
+      "map": {
+        "from": [
+          "paper:X51-lim-LNR"
+        ],
+        "via": "取其 t=ε、H=−Δ+x。利用 Airy 广义本征函数 Ai(u−x) 和 Schwartz 配对。"
+      }
+    },
+    {
+      "id": "limit",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "任意 k=2λ+tλ^{1/3}+o(λ^{1/3})，δ_{k,J}→F(t)，其中 F(t) 为支于非负半轴、在所有 u>t 使 ∫Ai(u−x)dμ=Ai(u) 的最小实有号总变差。",
+      "locator": "limit-review.md §§2–5。受限高频修补和对所有格点一致的 Fourier 测试。",
+      "sources": [
+        "X51",
+        "paper:X51-airy-BGen",
+        "paper:X51-airy-AInt",
+        "fact:X51-airy.sharp"
+      ]
+    },
+    {
+      "id": "flip",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "存在 β∈(a′₁,0)，k_flip=2λ+βλ^{1/3}+o(λ^{1/3})。每个 t<β 在离散有限表上最终恰好满翻；t>β 后 F 严格下降。",
+      "locator": "limit-review.md §§6–8，limit-review-gauss.md §4。",
+      "sources": [
+        "X51",
+        "paper:X51-airy-AZeros"
+      ]
+    },
+    {
+      "id": "class",
+      "grade": "推过",
+      "relation": "same",
+      "statement": "缩放后有界 Airy 谱类的可积部分是 Lewis Theorem A.32 对应的谱类。其原始优化是 Fourier 符号与 Cohn–Elkies 条件。",
+      "locator": "Lewis Appendix A.2.3。limit-review-envelope.md §§2、7。",
+      "sources": [
+        "X51",
+        "paper:X51-lim-Lewis"
+      ],
+      "map": {
+        "from": [
+          "paper:X51-lim-Lewis"
+        ],
+        "via": "取 κ=2^{2/3}，y=κu，d=κτ，Ai(y+d) 变 Ai(κ(u+τ))，保留单侧温和支撑。"
+      }
+    },
+    {
+      "id": "profile",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "F 是 B 全实轴单位球点评估的模。β 右边有固定唯一正向极值整函数 h，h′ 全部复零点都实单，节点 a_j 由 β 向左，h(a_j) 交错为 ±1。按 h′ 的节点可对 B 精确插值。",
+      "locator": "limit-review-envelope.md §§1–4，重点是 (8) 的除零闭性和 (11) 一次换点评估。",
+      "sources": [
+        "X51"
+      ]
+    },
+    {
+      "id": "measure",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "最优 μ_t 唯一。t≤β 为 δ₀。t>β 时原子在 t−a_j，质量 h′(t)/((t−a_j)h″(a_j))。绝对尾渐近 (2/π)|h′(t)|/√X，半阶矩对数发散。",
+      "locator": "limit-review-envelope.md (1)–(3)、(12)–(13)。",
+      "sources": [
+        "X51"
+      ]
+    },
+    {
+      "id": "comb",
+      "grade": "推过",
+      "relation": "component",
+      "statement": "h 是 Laguerre–Pólya 由临界值序列与渐近值决定的一个情形。右端值 0 和向左无限交替 ±1 给出 Vinberg 临界值数据，正轴渐近锁定正仿射变换。",
+      "locator": "EY Theorem 2 及 p.6 紧后说明，OST Theorem 4。limit-review-envelope.md §6。",
+      "sources": [
+        "X51",
+        "paper:X51-lim-EY",
+        "paper:X51-lim-OST"
+      ]
+    },
+    {
+      "id": "previous",
+      "grade": "推过",
+      "relation": "boundary",
+      "statement": "Hermite 谐振子的经典右端缩放给 Airy 核强收敛。指数权的取范区间、固定倍数向内收缩及外侧指数已知，割线外的 n 次根和零点分布亦已有结果。",
+      "locator": "Bornemann p.10，Lubinsky Theorems 6.2–6.5，Saff 综述 p.12。",
+      "sources": [
+        "X51",
+        "paper:X51-lim-Born",
+        "paper:X51-lim-Lub",
+        "paper:X51-lim-Saff"
+      ]
+    },
+    {
+      "id": "gauss",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "归一化高斯权 exp(−x²/2) 加权 Chebyshev 在 x=√(2n)+2^{−1/2}n^{−1/6}z 的复局部极限为 h，实点评估趋 F，最右取范点对应 β。Laguerre y^αexp(−y) 的 y=2m+(2m)^{1/3}z 有同一结论，0≤α=o(m^{1/3})。",
+      "locator": "limit-review-gauss.md (1)–(9)，光滑谱包的 Duhamel 估计和反射相加。",
+      "sources": [
+        "X51"
+      ]
+    },
+    {
+      "id": "exclude",
+      "grade": "推过",
+      "relation": "rejected",
+      "statement": "固定区间固定权的最小偏差，符号函数的两段一致逼近，模自举维数缺口和随机 Airy 算子四者各自改变了参数域或目标。",
+      "locator": "KP 摘要，EYsign 引言 p.1，LewisC 摘要，Kwak 摘要。",
+      "sources": [
+        "X51",
+        "paper:X51-lim-KP",
+        "paper:X51-lim-EYsign",
+        "paper:X51-lim-LewisC",
+        "paper:X51-lim-Kwak"
+      ]
+    },
+    {
+      "id": "check",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "λ=8 至 2048 的九个二次幂，用整数区间校验最后满翻阶及后一阶，适用于任意 J≥6λ。λ=2048 得 4086，4087 阶已无恰满。",
+      "locator": "limit-review.py --check、limit-review.json、limit-review-envelope.md §8。",
+      "sources": [
+        "X51"
+      ]
+    }
+  ]
+}

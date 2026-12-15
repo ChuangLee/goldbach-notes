@@ -1,0 +1,266 @@
+{
+  "id": "X51-walk-check",
+  "status": {
+    "finite": "证过",
+    "asymptotic": "推过",
+    "small_examples": "数值"
+  },
+  "source": [
+    "../walk.py: graph, synth, solve",
+    "delay-check.md §§1–4, §§5–6 for previous capacity method",
+    "delay-check.json original arithmetic readings",
+    "contents-check.md §5 for comparison of adaptive menu arguments"
+  ],
+  "local": {
+    "recall": "python3 -B x/kg recall '白图极小分量中任意根同态只测有限个黑末梢阶矩，光滑同伴可制造真实对手' --work X51",
+    "prior": [
+      "homomorphism counts",
+      "graph homomorphism",
+      "Lachand",
+      "Vandermonde"
+    ],
+    "hits": [
+      "il:88f4b3",
+      "il:09d881",
+      "work:arxiv:1609.08872",
+      "survey:M58-loop"
+    ],
+    "gaps": "Vandermonde search primarily returned unrelated interpolation and network coding uses."
+  },
+  "scope": "Fixed K, full X52 initial graph before bag selection, true prime p with N/3<p<N/2, n=N-p. Each readout sums root-preserving homomorphisms over an anonymous subset. Black incidences free only as terminal leaves, at most K per pattern. No named vertex or rootwise nonlinearity.",
+  "findings": [
+    {
+      "at": "§1 (2)",
+      "claim": "Exact integer minimax diameter equals maximum singleton coefficient under 0…K black-degree moments on the white K2 capacities. White rooted trees of height 2 suffice to extract these moments for any fixed N."
+    },
+    {
+      "at": "§2 (3)–(4)",
+      "claim": "beta=1-log 2. c_j=beta^j sum_s 1_{(s,N)=1} g_s |(1/(2s),2/(3s)) intersect (1/(2j+3),1/(2j+1))|. Fixed cells follow by complementing the mixed estimate."
+    },
+    {
+      "at": "§3 (5)",
+      "claim": "One fixed prime s>4(K+1) supplies K+1 positive j. Use R+1 disjoint families for R extra adaptive divisor filters with all pattern sums. Large d>sqrt(N) hits at most one useful row. Worst-case success for error o(ST) tends to zero for almost every even N, even randomized."
+    },
+    {
+      "at": "§4 (6)–(13)",
+      "claim": "Weighted l1 convergence with weight 1+j in absolute mean. For s<=log^3 X use four moments of truncated prime-log divisors and two moments of the top strip. Larger s use the additive large sieve and unique p for given N,Q."
+    },
+    {
+      "at": "§5 (14)",
+      "claim": "K=0 and K=1 give exact main terms in absolute mean. K=1 is a weighted median. The same polynomial model is a lower bound for each fixed K>1, without the reverse estimate."
+    },
+    {
+      "at": "§6 (15)",
+      "claim": "The model F_K has exponential rate beta by Meixner orthogonality. This rate does not establish a uniform arithmetic asymptotic as K grows."
+    }
+  ],
+  "boundaries": [
+    "No universal positive lower constant on almost all N. Fixed primorial classes suppress all small s.",
+    "Integer and continuous optima differ at N=30004, K=1.",
+    "Arbitrary per-root nonlinear functions or named black addresses have different information.",
+    "Unbounded divisor-budget upper bound assumes white-pattern filtering inside the divisor query."
+  ],
+  "queries": [
+    "homomorphism counts tree star degree moments Vandermonde interpolation graph profile root graph Lovasz vertex orbit",
+    "moment matching graph homomorphism counts stars degree distributions bounded leaves graph statistics rooted graphs",
+    "graph homomorphisms rooted graphs gluing algebra all tree counts color refinement degree interpolation Lovasz",
+    "smooth values in arithmetic progressions large modulus all numbers smooth exceptional residue classes variance higher moments composite Goldbach",
+    "smooth numbers in arithmetic progressions large modulus exceptional residue classes variance Barban Davenport Halberstam Harper",
+    "star homomorphism moments degree sequence homomorphisms stars graphons distribution",
+    "finite support moment matching polynomial approximation duality Wu Yang discrete moment LP support size distribution"
+  ],
+  "read": [
+    {
+      "title": "L. Lovász, Large Networks and Graph Limits",
+      "url": "https://lovasz.web.elte.hu/bookxx/hombook-almost.final.pdf#page=74",
+      "at": "Example 5.10",
+      "used": "Star homomorphism counts are degree power sums."
+    },
+    {
+      "title": "T. Gervens et al., The Complexity of Homomorphism Reconstruction",
+      "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol364-stacs2026/LIPIcs.STACS.2026.45/LIPIcs.STACS.2026.45.pdf#page=13",
+      "at": "STACS 2026 §5.1 Observations 18–19",
+      "used": "Rooted star hom and subgraph counts give powers and binomial coefficients."
+    },
+    {
+      "title": "H. Dell, M. Grohe, G. Rattan, Lovász Meets Weisfeiler and Leman",
+      "url": "https://arxiv.org/pdf/1802.08876#page=7",
+      "at": "§3.2 Lemma 7 and preceding definitions",
+      "used": "Rooted tree counts and tree unfoldings in color refinement."
+    },
+    {
+      "title": "Y. Wu and P. Yang, Chebyshev polynomials, moment matching, and optimal estimation of the unseen",
+      "url": "https://arxiv.org/pdf/1504.01227#page=21",
+      "at": "Appendix A following (54)",
+      "used": "Duality between moments, zero mass and polynomial approximation. Here capacities yield a weighted l1 objective."
+    },
+    {
+      "title": "A. Lachand, On the representation of friable integers by linear forms",
+      "url": "https://arxiv.org/pdf/1609.08872#page=3",
+      "at": "Theorem 1.1, PDF 3–4",
+      "used": "Fixed bounded coefficients, pairwise affine independence, bounded smoothness parameters. Mixed form directly reused from delay-check §4."
+    },
+    {
+      "title": "L. Matthiesen and M. Wang, Smooth numbers are orthogonal to nilsequences",
+      "url": "https://arxiv.org/pdf/2211.16892#page=5",
+      "at": "Previous work and discussion pp.5–6",
+      "used": "Context for Lachand, not used for a growing-form assertion."
+    },
+    {
+      "title": "NIST DLMF Meixner normalization",
+      "url": "https://dlmf.nist.gov/18.19.T1",
+      "at": "Table 18.19.1, Meixner row",
+      "used": "Squared norm for geometric weight."
+    },
+    {
+      "title": "NIST DLMF Meixner generating function",
+      "url": "https://dlmf.nist.gov/18.23.E4",
+      "at": "18.23.4",
+      "used": "Generating function at negative integer shifts."
+    }
+  ],
+  "unread": [
+    {
+      "title": "Smooth numbers in arithmetic progressions to large moduli",
+      "url": "https://arxiv.org/abs/2304.11696",
+      "why": "Search result only, no tail estimate imported."
+    },
+    {
+      "title": "Smooth numbers in simultaneous arithmetic progressions",
+      "url": "https://arxiv.org/abs/2611.01522",
+      "why": "Search result only, no uniform moment claim."
+    },
+    {
+      "title": "The discrete moment problem and linear programming",
+      "url": "https://www.sciencedirect.com/science/article/pii/0166218X9090068N",
+      "why": "Search result only. The finite box duality here is direct."
+    }
+  ],
+  "experiment": {
+    "replay": "python3 -B -c 'import json; d=json.load(open(\"experiments/X51/reviews/walk-check.json\")); exec(d[\"experiment\"][\"python\"])'",
+    "results": [
+      {
+        "N": 30004,
+        "probes": 525,
+        "K2": [
+          83,
+          6,
+          4,
+          1
+        ],
+        "D": 61,
+        "extracted_moments": [
+          94,
+          17,
+          31,
+          65
+        ],
+        "diameters": [
+          11,
+          3,
+          1,
+          0
+        ],
+        "continuous_diameter_k1": "7/2",
+        "columns": [
+          "p",
+          "n",
+          "s",
+          "Q"
+        ],
+        "positive": [
+          [
+            10007,
+            19997,
+            1,
+            19997
+          ],
+          [
+            12043,
+            17961,
+            3,
+            5987
+          ],
+          [
+            12451,
+            17553,
+            3,
+            5851
+          ],
+          [
+            12853,
+            17151,
+            3,
+            5717
+          ]
+        ],
+        "negative": [
+          [
+            10273,
+            19731,
+            3,
+            6577
+          ],
+          [
+            10867,
+            19137,
+            3,
+            6379
+          ],
+          [
+            10993,
+            19011,
+            3,
+            6337
+          ],
+          [
+            11789,
+            18215,
+            5,
+            3643
+          ]
+        ],
+        "graphs_and_patterns": [
+          772,
+          15907
+        ]
+      },
+      {
+        "N": 110332,
+        "probes": 1707,
+        "K2": [
+          205,
+          14,
+          13
+        ],
+        "D": 113,
+        "extracted_moments": [
+          232,
+          40,
+          66,
+          118
+        ]
+      },
+      {
+        "N": 490854,
+        "probes": 6684,
+        "K2": [
+          1988,
+          0,
+          0,
+          7,
+          1
+        ],
+        "D": 245,
+        "extracted_moments": [
+          1996,
+          25,
+          79,
+          253
+        ]
+      }
+    ],
+    "python": "import sys, json\nfrom math import isqrt, prod, factorial\nfrom itertools import product, combinations\nfrom collections import Counter, defaultdict\nfrom fractions import Fraction as F\nsys.path.insert(0,'experiments/X51')\nimport walk\n\ncases=[30004,110332,490854]\nmx=max(cases)\nlpf=[0]*(mx+1)\nfor q in range(2,mx+1):\n    if lpf[q]==0:\n        for y in range(q,mx+1,q):\n            lpf[y]=q\ndef roots(N):\n    _,A,b,probes=walk.graph(N)\n    assert probes==[p for p in range(N//3+1,N//2) if lpf[p]==p]\n    ans=defaultdict(list)\n    D=max([1]+[len(A[A[p][0]]) for p in probes if A[p]])\n    # Polynomial for extracting the companion's white degree 1.\n    h=[1]\n    for r in range(2,D+1):\n        h=[r*x-y for x,y in zip(h+[0],[0]+h)]\n    den=factorial(D-1)\n    assert all(sum(c*d**i for i,c in enumerate(h))==(den if d==1 else 0) for d in range(1,D+1))\n    H=[0]*4\n    for p in probes:\n        n=N-p\n        Q=lpf[n]\n        if Q*Q>N:\n            assert A[p]==[Q] and b[p]==0\n        else:\n            assert A[p]==[] and b[p]==1\n        full=Q*Q>N and all(y==p or lpf[y]**2<=N for y in range(N-Q,0,-2*Q))\n        assert full==bool(A[p] and len(A[A[p][0]])==1)\n        if full:\n            j=(N+Q-1)//(2*Q)-1\n            assert b[Q]==j and (j==0)==(lpf[n]==n)\n            ans[j].append((p,n,n//Q,Q))\n        for q in A[p]:\n            value=sum(c*len(A[q])**i for i,c in enumerate(h))\n            for k in range(4):\n                H[k]+=value*b[q]**k\n    assert H==[den*sum(j**k*len(rows) for j,rows in ans.items()) for k in range(4)]\n    return ans,dict(N=N,probes=len(probes),K2=[len(ans[j]) for j in range(max(ans)+1)],D=D,extracted_moments=[x//den for x in H])\n\ndef price(c,K):\n    best=0\n    for tail in product(*(range(-a,a+1) for a in c[1:])):\n        v=(-sum(tail),)+tail\n        if v[0]<=best or v[0]>c[0]:\n            continue\n        if all(sum(x*j**k for j,x in enumerate(v))==0 for k in range(K+1)):\n            best=v[0]\n    return best\n\ndef graphs():\n    # Directly test every rooted connected labelled simple graph up to 5 white vertices\n    # and every multiset of <=2 free black leaves on its white vertices.\n    ngraphs=patterns=0\n    for n in range(1,6):\n        E=list(combinations(range(n),2))\n        for mask in range(1<<len(E)):\n            edges=[e for i,e in enumerate(E) if mask>>i&1]\n            seen={0}\n            for _ in range(n):\n                for a,b in edges:\n                    if a in seen or b in seen:\n                        seen.update((a,b))\n            if len(seen)<n:\n                continue\n            ngraphs+=1\n            maps=[(0,)+w for w in product((0,1),repeat=n-1)\n                if all(((0,)+w)[a]!=((0,)+w)[b] for a,b in edges)]\n            assert len(maps)<=1\n            for leaves in product(range(3),repeat=n):\n                if sum(leaves)>2:\n                    continue\n                patterns+=1\n                counts=[sum(prod((j if h[i] else 0)**a for i,a in enumerate(leaves)) for h in maps)\n                    for j in range(4)]\n                assert sum(x*c for x,c in zip((1,-3,3,-1),counts))==0\n    return ngraphs,patterns\n\ndata=[]\nfor N in cases:\n    rows,d=roots(N)\n    if N==30004:\n        c=d['K2']\n        d['diameters']=[price(c,k) for k in range(4)]\n        d['continuous_diameter_k1']=str(min(sum(c[j]*abs(1-F(j,r)) for j in range(1,4)) for r in range(1,4)))\n        assert d['diameters']==[11,3,1,0] and d['continuous_diameter_k1']=='7/2'\n        plus=rows[0][:1]+rows[2][:3]\n        minus=rows[1][:3]+rows[3][:1]\n        assert len({w[0] for w in plus+minus})==8\n        assert sum(lpf[w[1]]==w[1] for w in plus)-sum(lpf[w[1]]==w[1] for w in minus)==1\n        d.update(columns=['p','n','s','Q'],positive=plus,negative=minus,graphs_and_patterns=graphs())\n    data.append(d)\nprint(json.dumps(data,separators=(',',':')))\n"
+  },
+  "next": "For K>=2, test weighted j^K tails separately before promoting the model lower bound to an arithmetic equality."
+}

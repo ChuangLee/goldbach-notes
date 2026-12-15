@@ -1,0 +1,1521 @@
+{
+  "id": "X51-proof-check",
+  "date": "2026-12-16",
+  "status": "证过",
+  "proof": "proof-check.md",
+  "question": "初始分支名单后，可重置撤回查询的最大同时撤去宽度、额外固定通道数与最坏单比特调用数。",
+  "scope": "支撑归属先筛后 OR，所有前提子集可选，活跃支撑取包含闭包。允许空世界。快照 proof-input.json。",
+  "local": [
+    "python3 -B x/kg recall '撤去少量前提后系统还成立能否恢复全部活跃证明，支撑遮挡取横截数' --work X51",
+    "python3 -B x/kg prior 'minimal path sets'",
+    "python3 -B x/kg prior 'hitting set'",
+    "python3 -B x/kg prior 'hypergraph reconstruction'",
+    "python3 -B x/kg prior 'selector'",
+    "python3 -B x/kg prior 'group testing'",
+    "python3 -B x/kg prior 'witness deletion'",
+    "python3 -B x/kg prior 'database causality'",
+    "python3 -B x/kg prior 'abduction'",
+    "python3 -B x/kg prior 'proof support'",
+    "python3 -B x/kg prior 'proof provenance'"
+  ],
+  "queries": [
+    "\"group testing\" unknown defective subsets hypergraph family arbitrary sets zero error identification generalized separation adaptive test cover Boolean OR graph constrained candidate sets",
+    "edge detecting queries hypergraph reconstruction known hypergraph induced unknown vertex subset reconstruct edges restricted membership tests group tests large query complements deletion vertices",
+    "database causality contingency minimum hitting set hypergraph witness deletion Boolean conjunctive query responsibility resilience lineage Freire Gatterbauer causality Meliou",
+    "fault tree diagnostic test cover isolating all multiple simultaneous faults diagnosis minimal cut set interventions active path identification reliability monotone Boolean systems",
+    "minimum test cover decision trees selecting tests separate pairs test sets distinguishing arbitrary hypotheses binary OR group testing generalized hidden hypergraph",
+    "monotone Boolean functions membership queries boundary of hypercube minimal true vectors identify support variables switching off minimal set sensitivity monotone learner minterms",
+    "site:arxiv.org \"hypergraph\" \"edge-detecting\" queries \"learning\" input constraints set size tests hidden hypergraph",
+    "minimum cost group testing unknown defective subsets arbitrary family exact identification separable hypergraph constrained group tests allowed tests cover free families OR",
+    "network tomography identifying simultaneous failures monitoring paths vertex cuts maximal identifiability disjoint probe full rank OR graphs separators Ma He",
+    "resilience responsibility database query alternate witness deletion propagation minimum hitting set causal responsibility DP primary sources Freire Meliou hypergraph witnesses",
+    "minimal intervention Boolean formula remove certain inputs retain witnesses positive answer query deletion propagation why-not provenance view side-effect witness preservation most responsible causes",
+    "Halpern Chockler responsibility boolean circuit minimum number variables change critical cause complexity exact formal actual causality degree responsibility",
+    "bin packing with individual capacity constraints smallest capacity member open end conflicts min class maximum item cardinality bin packing fragile objects unrelated placement",
+    "\"bin packing with fragile objects\" arxiv minimum fragility weights pdf theorem exact",
+    "\"Cover-free families on hypergraphs\" \"group testing\" hypergraph Sun OR query defective sets pdf arxiv",
+    "\"group testing\" \"hypergraph\" defective \"feasible\" graph adaptive known family hidden edge intersection query hypergraph priors 2025",
+    "\"unique-edge covering\" hidden hypergraphs edge-detecting queries learning bounds at least one",
+    "\"circuit\" \"responsibility\" monotone DNF hitting set contingencies causal witnesses actual cause query responsibility arxiv",
+    "\"minimal hitting\" \"contingency set\" query causality responsibility hypergraph Datalog diagnosis Bertossi arxiv",
+    "bin packing problem fragile objects weight minimum fragility Chan Epstein approximation algorithm DOI publisher pdf",
+    "site:arxiv.org \"From causes for database\" repairs hitting sets responsibility Salimi Bertossi",
+    "site:arxiv.org \"edge detecting queries\" \"non-adaptive\" dense hidden antichain identify edges restricted subset query",
+    "site:arxiv.org group testing graph constrained hypergraph arbitrary prior correlated defects optimal tests disjunct separating sets distinguishability"
+  ],
+  "read": [
+    {
+      "id": "X51-pc-arb",
+      "title": "A. De Bonis · Group Testing in Arbitrary Hypergraphs and Related Combinatorial Structures",
+      "url": "https://arxiv.org/pdf/2307.09608#page=5",
+      "locator": "PDF p.5 Definition 1，行 312–322",
+      "borrow": "允许任意指定的阳性集合族。非自适应唯一判别恰是矩阵按各允许集合取列 OR 后互异。",
+      "gap": "本题的自由测试行由撤去前提与归属过滤限制。",
+      "access": "preprint",
+      "links": {
+        "method": [
+          "X51"
+        ]
+      }
+    },
+    {
+      "id": "X51-pc-arb2",
+      "title": "A. De Bonis · Improved bounds for group testing in arbitrary hypergraphs",
+      "url": "https://arxiv.org/pdf/2404.18783#page=5",
+      "locator": "PDF p.5 Definition 1，行 213–225",
+      "borrow": "重复可分码基准，§5 方向是统一边大小的行数下界。",
+      "gap": "这里可行活跃族不同大小，且计撤去宽度。",
+      "access": "preprint",
+      "links": {
+        "method": [
+          "X51"
+        ]
+      }
+    },
+    {
+      "id": "X51-pc-h",
+      "title": "Balkanski, Hanguir & Wang · Learning Low Degree Hypergraphs",
+      "url": "https://arxiv.org/pdf/2202.09989#page=5",
+      "locator": "arXiv v3 PDF pp.1,5，§3.1 Definition 1，行 200–209",
+      "borrow": "边检测问题中的 unique-edge covering family 让每条边在某一询问内单独出现。",
+      "gap": "支撑全开后单条隔离正是这个条件。闭族识别的一般必要性不成立。",
+      "access": "preprint",
+      "links": {
+        "method": [
+          "X51"
+        ]
+      }
+    },
+    {
+      "id": "X51-pc-diag",
+      "title": "Bertossi & Salimi · From Causes for Database Queries to Repairs and Model-Based Diagnosis and Back",
+      "url": "https://arxiv.org/pdf/1507.00257#page=15",
+      "locator": "PDF pp.14–15，式 (6)、Proposition 6，行 590–613",
+      "borrow": "对布尔合取查询的并，原因和最小附带集对应极小横截，最有责任的原因对应最小横截。",
+      "gap": "这里每对世界还要指定必须保留的支撑，任务是全族恢复。",
+      "access": "preprint",
+      "links": {
+        "method": [
+          "X51"
+        ]
+      }
+    },
+    {
+      "id": "X51-pc-mel",
+      "title": "Meliou et al. · The Complexity of Causality and Responsibility for Query Answers and non-Answers",
+      "url": "https://www.vldb.org/pvldb/vol4/p34-meliou.pdf#page=3",
+      "locator": "PDF p.3，Definitions 2.1,2.3，行 255–265、372–378",
+      "borrow": "删除附带元组后让目标元组关键，最小附带数定义责任。",
+      "gap": "原题不以单个元组关键为目标。",
+      "access": "text",
+      "links": {
+        "method": [
+          "X51"
+        ]
+      }
+    },
+    {
+      "id": "X51-pc-res",
+      "title": "Freire et al. · The Complexity of Resilience and Responsibility for Self-Join-Free Conjunctive Queries",
+      "url": "https://people.cs.umass.edu/~immerman/pub/VLDB2016.pdf#page=2",
+      "locator": "PDF pp.1–2 摘要、Fig. 2 及行 363–392",
+      "borrow": "resilience 衡量令布尔查询无解的最少删除。",
+      "gap": "只灭一侧正是横截子问题，另一侧留活及多个观察通道须另处理。",
+      "access": "text",
+      "links": {
+        "method": [
+          "X51"
+        ]
+      }
+    },
+    {
+      "id": "X51-pc-cover",
+      "title": "De Bontridder et al. · Approximation algorithms for the test cover problem",
+      "url": "https://pure.tue.nl/ws/files/2021610/559540.pdf#page=3",
+      "locator": "2002 SPOR report，PDF p.3 摘要，行 51–60",
+      "borrow": "选最少二值测试，使每对对象在至少一个测试上相异。",
+      "gap": "给定宽度选通道时，每条通道打包多个 OR 测试，按其可分状态对并集作集合覆盖。",
+      "access": "text",
+      "links": {
+        "method": [
+          "X51"
+        ]
+      }
+    },
+    {
+      "id": "X51-pc-chan2",
+      "title": "Chan et al. · Online bin packing of fragile objects with application in cellular networks",
+      "url": "https://link.springer.com/article/10.1007/s10878-007-9043-y",
+      "locator": "Springer 摘要，行 36–39",
+      "borrow": "物品有重量及容限，每箱总重至多是箱中最小容限。",
+      "gap": "本文用离线装箱必要条件，不用在线竞争比。",
+      "access": "abstract",
+      "links": {
+        "method": [
+          "X51"
+        ]
+      }
+    },
+    {
+      "id": "X51-pc-model",
+      "title": "Lau, Scarlett & Sun · Model-Based and Graph-Based Priors for Group Testing",
+      "url": "https://arxiv.org/pdf/2205.11838#page=1",
+      "locator": "PDF p.1 摘要，行 4–13",
+      "borrow": "给定大小缺陷集合的一部分上取均匀先验，考察依赖关系的统计效益。",
+      "gap": "并非本稿零误差、所有闭状态、对手取最坏的指标。",
+      "access": "abstract",
+      "links": {
+        "method": [
+          "X51"
+        ]
+      }
+    },
+    {
+      "id": "X51-pc-gid",
+      "title": "Idalino & Moura · Cover-free families on hypergraphs and combinatorial group testing",
+      "url": "https://link.springer.com/article/10.1007/s10878-026-01429-0",
+      "locator": "Springer 引言行 71–76，Definitions 2.1、2.2 行 89–122",
+      "borrow": "区分按社区规定的超图与按允许阳性集规定的超图，也区分可分码与覆盖自由矩阵。",
+      "gap": "没有从覆盖自由推导本稿闭系统的必要条件。",
+      "access": "text",
+      "links": {
+        "method": [
+          "X51"
+        ]
+      }
+    }
+  ],
+  "pending": [
+    {
+      "id": "X51-pc-chan",
+      "title": "Chan et al.，作者 PDF",
+      "url": "https://kclpure.kcl.ac.uk/ws/files/8803589/Wun_Tat_Chan_Online_2007_7725889.pdf",
+      "access": "pending",
+      "locator": "直接打开未取得正文。替代来源已列 Springer 两篇。",
+      "borrow": "未作结论输入。",
+      "gap": "未核正文。"
+    },
+    {
+      "id": "X51-pc-chan3",
+      "title": "Chan et al.，RePEc 页面",
+      "url": "https://ideas.repec.org/a/spr/jcomop/v14y2007i4d10.1007_s10878-007-9043-y.html",
+      "access": "pending",
+      "locator": "直接打开未取得正文。替代来源已列 Springer 两篇。",
+      "borrow": "未作结论输入。",
+      "gap": "未核正文。"
+    },
+    {
+      "id": "X51-pc-bp",
+      "title": "Clautiaux et al. · Lower and upper bounds for the Bin Packing Problem with Fragile Objects，作者 PDF",
+      "url": "https://www.math.u-bordeaux.fr/~fclautia/publications/clautiaux_et_al_dam_bpfo.pdf",
+      "access": "pending",
+      "locator": "直接打开未取得正文。替代来源已列 Springer 两篇。",
+      "borrow": "未作结论输入。",
+      "gap": "未核正文。"
+    },
+    {
+      "id": "X51-pc-clau",
+      "title": "同一易碎物品装箱工作，期刊页",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0166218X12001692",
+      "access": "pending",
+      "locator": "直接打开未取得正文。替代来源已列 Springer 两篇。",
+      "borrow": "未作结论输入。",
+      "gap": "未核正文。"
+    },
+    {
+      "id": "X51-pc-hyper",
+      "title": "Idalino & Moura，PMC 镜像",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13265591/",
+      "access": "pending",
+      "locator": "直接打开未取得正文。替代来源已列 Springer 两篇。",
+      "borrow": "未作结论输入。",
+      "gap": "未核正文。"
+    }
+  ],
+  "reused": [
+    "survey:X34-revise",
+    "survey:X24-cover",
+    "survey:X38-learn",
+    "x/kg/intervene.py",
+    "x/kg/withdraw.py menu",
+    "experiments/X51/proof.py",
+    "experiments/X51/proof-input.json",
+    "experiments/X51/proof.json"
+  ],
+  "experiment": {
+    "status": "数值",
+    "method": "纯标准库独立穷举每个分量的前提子集。局部最小横截由递归分支求解。每个固定通道集合最少数用全活私有支撑的必要集合覆盖和所有非免费支撑可隔离的充分覆盖夹出。任意布尔选择器的最少数下界为手证，见 §2。",
+    "format": "worlds 为十进制字符串以免超过 JSON 双精度。private_cost_table 每行是 [全类横截数 w, 私有支撑最坏隔离价 m, 8+w−m, 达价编号]。schedule 行为 [保留的支撑编号, 通道, 同时撤去前提列表]。通道中加号表类并，逗号分隔同一支撑的准确归属。",
+    "original_check": "/opt/homebrew/bin/python3 -B experiments/X51/proof.py --check",
+    "original_version": "3.14.6",
+    "replay": "python3 -B -c 'import json;d=json.load(open(\"experiments/X51/reviews/proof-check.json\"));exec(d[\"experiment\"][\"python\"])'",
+    "python": "from collections import defaultdict, Counter\nfrom functools import lru_cache\nfrom itertools import combinations, product\nfrom pathlib import Path\nfrom math import prod\nimport json,hashlib\nP=Path(\"experiments/X51\")\nsrc=(P/\"proof-input.json\").read_bytes()\nG=json.loads(src)\nknown=json.loads((P/\"proof.json\").read_text())\ntable=defaultdict(set)\nfor branch,rows in G.items():\n    for supp in rows: table[frozenset(supp)].add(branch)\nS=sorted(table,key=lambda s:(len(s),sorted(s)))\nB=[frozenset(table[s]) for s in S]\nV=frozenset(range(len(S)))\nassert all(S) and all(not s<t for s in S for t in S)\ndef union(rows):return frozenset().union(*rows)\ndef atoms(I):return union(S[i] for i in I)\ndef flags(I):return union(B[i] for i in I)\ndef closed(I):\n    T=atoms(I)\n    return I=={i for i,s in enumerate(S) if s<=T}\nparts=[]\nfor i,s in enumerate(S):\n    merge=[t for t in parts if atoms(t)&s]\n    parts=[t for t in parts if t not in merge]+[union(merge)|{i}]\nstates=[]\npairs=0\nfor I in parts:\n    indices=sorted(I)\n    A=sorted(atoms(I))\n    M=[sum(1<<j for j,x in enumerate(A) if x in S[i]) for i in indices]\n    loc={tuple(i for i,t in zip(indices,M) if t&u==t) for u in range(1<<len(A))}\n    cnt=Counter(flags(V-I)|flags(X) for X in loc)\n    pairs+=sum(b*(b-1)//2 for b in cnt.values())\n    states.append(len(loc))\npriv={i for i in V if S[i]-atoms(V-{i})}\nfree={i for i in V if flags(V-{i})!=flags(V)}\nneed=V-free\neasy=need&priv\nassert V-priv=={29,37} and free<=priv\n@lru_cache(None)\ndef local(I,T):\n    if not I:return ()\n    i=min(I,key=lambda j:(len(S[j]-T),j))\n    ans=[tuple(sorted((x,)+local(frozenset(h for h in I if x not in S[h]),T))) for x in S[i]-T]\n    return min(ans,key=lambda q:(len(q),q))\n@lru_cache(None)\ndef drop(F,i):\n    T=frozenset() if i is None else S[i]\n    W=F-{i}\n    out=tuple(sorted(x for I in parts for x in local(I&W,T)))\n    assert all(not S[j].isdisjoint(out) for j in W)\n    assert T.isdisjoint(out)\n    return out\nsingles={b:frozenset(i for i in V if b in B[i]) for b in sorted(flags(V))}\ncells={','.join(b[4:] for b in sorted(pattern)):frozenset(i for i in V if B[i]==pattern) for pattern in set(B)}\nchannels={'root':{'root':V}}\nfor style in ['single','positive','signed','cells']:\n    Ch={'root':V,**singles}\n    if style in ['positive','signed']:\n        for a,b in combinations(singles,2):\n            Ch['both '+a+' '+b]=singles[a]&singles[b]\n            if style=='signed':\n                Ch[a+' except '+b]=singles[a]-singles[b]\n                Ch[b+' except '+a]=singles[b]-singles[a]\n    if style=='cells':Ch.update(cells)\n    channels[style]=Ch\nbins=[['HLp,W'],['W','GEN','GEN,LIO'],['LED','HC17'],['CV16','HUA','CAP'],['MK20','SC22'],['RF21','EV19','HLp,PAN,W','LIO'],['MN50','LIO,W','SH18']]\nchannels['any']={'+'.join(group):union(cells[k] for k in group) for group in bins}\ncaps={}\nfor name,I in sorted(cells.items()):\n    if not I&need: continue\n    w=len(drop(I,None))\n    c,e=max((len(drop(I,i)),i) for i in I&easy)\n    caps[name]=[w,c,8+w-c,e]\nassert sum(a[0] for a in caps.values())==47 and len(caps)==18\nassert all(a[2]<=9 for a in caps.values())\nassert [caps[k][:3] for k in ('MK20','RF21','SC22')]==[[2,6,4],[1,4,5],[2,4,6]]\nclash=[sorted((a,b)) for a,b in combinations(caps,2) if atoms(cells[a])&atoms(cells[b])]\nassert clash==[['CAP','HLp,W']]\nassert len(drop(cells['CAP']|cells['HLp,W'],caps['HLp,W'][3]))>8\n@lru_cache(None)\ndef mincov(U,cols):\n    if not U:return ()\n    j=min(U,key=lambda i:sum(i in c for c in cols))\n    choices=[]\n    for m,c in enumerate(cols):\n        if j in c:\n            choices.append((m,)+mincov(U-c,cols))\n    return min(choices,key=lambda x:(len(x),x))\nplan={}\nfor label,Ch in channels.items():\n    unique={}\n    for k,c in Ch.items():\n        if c:unique.setdefault(c,k)\n    w,wit=max((min(len(drop(c,i)) for c in unique if i in c),i) for i in easy)\n    lower=0\n    if label!='any':\n        def sets(J):\n            return tuple(frozenset(i for i in J&c if len(drop(c,i))<=w) for c in unique)\n        lower=len(mincov(easy,sets(easy)))\n        chosen=[list(unique.values())[i] for i in mincov(need,sets(need))]\n        assert len(chosen)==lower\n        if label!='root':\n            assert w==known[label]['summary']['minimum']\n            assert len(chosen)==len(known[label]['summary']['open'])\n    else:\n        lower=7\n        chosen=list(unique.values())\n    schedule=[]\n    for i in sorted(need):\n        p,k,D=min((len(drop(c,i)),k,drop(c,i)) for c,k in unique.items() if k in chosen and i in c)\n        assert p<=w and {j for j in Ch[k] if S[j].isdisjoint(D)}=={i}\n        schedule.append([i,k,list(D)])\n    plan[label]=dict(width=w,isolated_witness=wit,number_extra=lower-(label=='root'),channels=chosen,\n        calls=len(schedule),max_width=max(len(q[2]) for q in schedule))\n    if label=='any':plan[label]['schedule']=schedule\nbase=V-{29,51,37,36}\nstable=base-free\nassert len(stable)==69\nnine=[]\nfor a,b in product([set(),{29},{29,51}],[set(),{37},{37,36}]):\n    W=base|a|b\n    assert closed(W) and flags(W)==flags(V)\n    assert all(closed(W-{i}) and flags(W-{i})==flags(V) for i in stable)\n    nine.append(sorted(a|b))\nworlds=prod(states)\nassert (len(parts),worlds,pairs)==(49,399039967802485020557312,33547)\nassert all((len(parts),worlds,pairs)==tuple(s['summary'][k] for k in ('components','worlds','local_pairs')) for s in known.values())\nprint(json.dumps(dict(sha256=hashlib.sha256(src).hexdigest(),premises=len(atoms(V)),branch_rows=sum(map(len,G.values())),branches=len(G),nonempty=len(singles),supports=len(S),patterns=len(cells),components=len(parts),component_world_counts=sorted(states),worlds=str(worlds),local_pairs=pairs,free=sorted(free),nonprivate=sorted(V-priv),nine_extensions=nine,stable=len(stable),private_cost_table=caps,clashes=clash,proof=plan),sort_keys=True))",
+    "expected": {
+      "branch_rows": 97,
+      "branches": 64,
+      "clashes": [
+        [
+          "CAP",
+          "HLp,W"
+        ]
+      ],
+      "component_world_counts": [
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        4,
+        4,
+        4,
+        4,
+        8,
+        13,
+        16,
+        16,
+        26,
+        32,
+        256
+      ],
+      "components": 49,
+      "free": [
+        9,
+        10,
+        11,
+        16,
+        43,
+        49
+      ],
+      "local_pairs": 33547,
+      "nine_extensions": [
+        [],
+        [
+          37
+        ],
+        [
+          36,
+          37
+        ],
+        [
+          29
+        ],
+        [
+          29,
+          37
+        ],
+        [
+          29,
+          36,
+          37
+        ],
+        [
+          29,
+          51
+        ],
+        [
+          29,
+          37,
+          51
+        ],
+        [
+          29,
+          36,
+          37,
+          51
+        ]
+      ],
+      "nonempty": 22,
+      "nonprivate": [
+        29,
+        37
+      ],
+      "patterns": 24,
+      "premises": 134,
+      "private_cost_table": {
+        "CAP": [
+          4,
+          4,
+          8,
+          55
+        ],
+        "CV16": [
+          2,
+          1,
+          9,
+          31
+        ],
+        "EV19": [
+          1,
+          3,
+          6,
+          66
+        ],
+        "GEN": [
+          3,
+          2,
+          9,
+          34
+        ],
+        "GEN,LIO": [
+          1,
+          0,
+          9,
+          12
+        ],
+        "HC17": [
+          2,
+          1,
+          9,
+          6
+        ],
+        "HLp,PAN,W": [
+          2,
+          2,
+          8,
+          26
+        ],
+        "HLp,W": [
+          9,
+          8,
+          9,
+          78
+        ],
+        "HUA": [
+          2,
+          1,
+          9,
+          15
+        ],
+        "LED": [
+          6,
+          5,
+          9,
+          50
+        ],
+        "LIO": [
+          1,
+          1,
+          8,
+          77
+        ],
+        "LIO,W": [
+          1,
+          1,
+          8,
+          28
+        ],
+        "MK20": [
+          2,
+          6,
+          4,
+          73
+        ],
+        "MN50": [
+          2,
+          2,
+          8,
+          70
+        ],
+        "RF21": [
+          1,
+          4,
+          5,
+          60
+        ],
+        "SC22": [
+          2,
+          4,
+          6,
+          71
+        ],
+        "SH18": [
+          1,
+          1,
+          8,
+          65
+        ],
+        "W": [
+          5,
+          4,
+          9,
+          24
+        ]
+      },
+      "proof": {
+        "any": {
+          "calls": 73,
+          "channels": [
+            "HLp,W",
+            "W+GEN+GEN,LIO",
+            "LED+HC17",
+            "CV16+HUA+CAP",
+            "MK20+SC22",
+            "RF21+EV19+HLp,PAN,W+LIO",
+            "MN50+LIO,W+SH18"
+          ],
+          "isolated_witness": 78,
+          "max_width": 8,
+          "number_extra": 7,
+          "schedule": [
+            [
+              0,
+              "HLp,W",
+              [
+                "o:DM",
+                "o:FIB",
+                "o:M34a",
+                "o:MB41",
+                "o:RATc",
+                "o:SNc",
+                "o:SPEC",
+                "o:T2c11"
+              ]
+            ],
+            [
+              1,
+              "CV16+HUA+CAP",
+              [
+                "o:CN2r",
+                "o:CN3",
+                "o:CVoff",
+                "o:HUAd",
+                "o:I7",
+                "o:NA46",
+                "o:OLw"
+              ]
+            ],
+            [
+              2,
+              "HLp,W",
+              [
+                "o:BM44",
+                "o:FIB",
+                "o:M34a",
+                "o:MB41",
+                "o:RATc",
+                "o:SNc",
+                "o:SPEC",
+                "o:T2c11"
+              ]
+            ],
+            [
+              3,
+              "W+GEN+GEN,LIO",
+              [
+                "o:G1_03",
+                "o:G1_07",
+                "o:G1_11",
+                "o:LAY",
+                "o:OCI",
+                "o:THETA",
+                "o:Wd",
+                "o:Z"
+              ]
+            ],
+            [
+              4,
+              "W+GEN+GEN,LIO",
+              [
+                "o:Dg",
+                "o:G1_03",
+                "o:G1_07",
+                "o:LAY",
+                "o:OCI",
+                "o:THETA",
+                "o:Wd",
+                "o:Z"
+              ]
+            ],
+            [
+              5,
+              "LED+HC17",
+              [
+                "c:WZ3",
+                "o:CN3s",
+                "o:HCexcess",
+                "o:HLmu",
+                "o:ODDc",
+                "o:T1s",
+                "o:TSF"
+              ]
+            ],
+            [
+              6,
+              "LED+HC17",
+              [
+                "c:WZ3",
+                "o:CN3s",
+                "o:HCenergy",
+                "o:HLmu",
+                "o:ODDc",
+                "o:T1s",
+                "o:TSF"
+              ]
+            ],
+            [
+              7,
+              "LED+HC17",
+              [
+                "c:WZ3",
+                "o:CN3s",
+                "o:HCenergy",
+                "o:HCexcess",
+                "o:ODDc",
+                "o:T1s",
+                "o:TSF"
+              ]
+            ],
+            [
+              8,
+              "CV16+HUA+CAP",
+              [
+                "o:CN2r",
+                "o:CN3",
+                "o:CVmix",
+                "o:CVoff",
+                "o:I7",
+                "o:NA46",
+                "o:OLw"
+              ]
+            ],
+            [
+              12,
+              "W+GEN+GEN,LIO",
+              [
+                "o:Dg",
+                "o:G1_03",
+                "o:G1_07",
+                "o:G1_11",
+                "o:OCI",
+                "o:THETA",
+                "o:Wd",
+                "o:Z"
+              ]
+            ],
+            [
+              13,
+              "HLp,W",
+              [
+                "o:BM44",
+                "o:DM",
+                "o:FIB",
+                "o:MB41",
+                "o:RATc",
+                "o:SNc",
+                "o:SPEC",
+                "o:T2c11"
+              ]
+            ],
+            [
+              14,
+              "HLp,W",
+              [
+                "o:BM44",
+                "o:DM",
+                "o:FIB",
+                "o:M34a",
+                "o:RATc",
+                "o:SNc",
+                "o:SPEC",
+                "o:T2c11"
+              ]
+            ],
+            [
+              15,
+              "CV16+HUA+CAP",
+              [
+                "o:CN2r",
+                "o:CN3",
+                "o:CVmix",
+                "o:CVoff",
+                "o:HUAd",
+                "o:I7",
+                "o:OLw"
+              ]
+            ],
+            [
+              17,
+              "W+GEN+GEN,LIO",
+              [
+                "o:Dg",
+                "o:G1_03",
+                "o:G1_07",
+                "o:G1_11",
+                "o:LAY",
+                "o:THETA",
+                "o:Wd",
+                "o:Z"
+              ]
+            ],
+            [
+              18,
+              "RF21+EV19+HLp,PAN,W+LIO",
+              [
+                "c:CKp",
+                "o:EVcenter",
+                "o:RC3a",
+                "o:RFbase"
+              ]
+            ],
+            [
+              19,
+              "HLp,W",
+              [
+                "o:BM44",
+                "o:DM",
+                "o:FIB",
+                "o:M34a",
+                "o:MB41",
+                "o:SNc",
+                "o:SPEC",
+                "o:T2c11"
+              ]
+            ],
+            [
+              20,
+              "HLp,W",
+              [
+                "o:BM44",
+                "o:DM",
+                "o:FIB",
+                "o:M34a",
+                "o:MB41",
+                "o:RATc",
+                "o:SPEC",
+                "o:T2c11"
+              ]
+            ],
+            [
+              21,
+              "W+GEN+GEN,LIO",
+              [
+                "o:Dg",
+                "o:G1_03",
+                "o:G1_07",
+                "o:G1_11",
+                "o:LAY",
+                "o:OCI",
+                "o:Wd",
+                "o:Z"
+              ]
+            ],
+            [
+              22,
+              "LED+HC17",
+              [
+                "c:WZ3",
+                "o:CN3s",
+                "o:HCenergy",
+                "o:HCexcess",
+                "o:HLmu",
+                "o:ODDc",
+                "o:T1s"
+              ]
+            ],
+            [
+              23,
+              "W+GEN+GEN,LIO",
+              [
+                "o:Dg",
+                "o:G1_03",
+                "o:G1_07",
+                "o:G1_11",
+                "o:LAY",
+                "o:OCI",
+                "o:THETA",
+                "o:Z"
+              ]
+            ],
+            [
+              24,
+              "W+GEN+GEN,LIO",
+              [
+                "o:Dg",
+                "o:G1_03",
+                "o:G1_07",
+                "o:G1_11",
+                "o:LAY",
+                "o:OCI",
+                "o:THETA",
+                "o:Wd"
+              ]
+            ],
+            [
+              25,
+              "RF21+EV19+HLp,PAN,W+LIO",
+              [
+                "o:EHs",
+                "o:EVcenter",
+                "o:PANd",
+                "o:RC3a",
+                "o:RFbase"
+              ]
+            ],
+            [
+              26,
+              "RF21+EV19+HLp,PAN,W+LIO",
+              [
+                "o:Bq",
+                "o:EVcenter",
+                "o:PANd",
+                "o:RC3a",
+                "o:RFbase"
+              ]
+            ],
+            [
+              27,
+              "MN50+LIO,W+SH18",
+              [
+                "o:MNband",
+                "o:MNthree",
+                "o:OLd",
+                "o:SHmid"
+              ]
+            ],
+            [
+              28,
+              "MN50+LIO,W+SH18",
+              [
+                "o:MNband",
+                "o:MNthree",
+                "o:OLa",
+                "o:SHmid"
+              ]
+            ],
+            [
+              29,
+              "CV16+HUA+CAP",
+              [
+                "o:CN2r",
+                "o:CVmix",
+                "o:CVoff",
+                "o:HUAd",
+                "o:I7",
+                "o:NA46",
+                "o:OLw"
+              ]
+            ],
+            [
+              30,
+              "LED+HC17",
+              [
+                "c:WZ3",
+                "o:HCenergy",
+                "o:HCexcess",
+                "o:HLmu",
+                "o:ODDc",
+                "o:T1s",
+                "o:TSF"
+              ]
+            ],
+            [
+              31,
+              "CV16+HUA+CAP",
+              [
+                "o:CN2r",
+                "o:CN3",
+                "o:CVmix",
+                "o:HUAd",
+                "o:I7",
+                "o:NA46",
+                "o:OLw"
+              ]
+            ],
+            [
+              32,
+              "HLp,W",
+              [
+                "o:BM44",
+                "o:DM",
+                "o:M34a",
+                "o:MB41",
+                "o:RATc",
+                "o:SNc",
+                "o:SPEC",
+                "o:T2c11"
+              ]
+            ],
+            [
+              33,
+              "W+GEN+GEN,LIO",
+              [
+                "o:Dg",
+                "o:G1_07",
+                "o:G1_11",
+                "o:LAY",
+                "o:OCI",
+                "o:THETA",
+                "o:Wd",
+                "o:Z"
+              ]
+            ],
+            [
+              34,
+              "W+GEN+GEN,LIO",
+              [
+                "o:Dg",
+                "o:G1_03",
+                "o:G1_11",
+                "o:LAY",
+                "o:OCI",
+                "o:THETA",
+                "o:Wd",
+                "o:Z"
+              ]
+            ],
+            [
+              35,
+              "CV16+HUA+CAP",
+              [
+                "o:CN2",
+                "o:CN2r",
+                "o:CVmix",
+                "o:CVoff",
+                "o:HUAd",
+                "o:NA46",
+                "o:OLw",
+                "o:TW3"
+              ]
+            ],
+            [
+              36,
+              "MN50+LIO,W+SH18",
+              [
+                "c:WZS",
+                "o:MNthree",
+                "o:SHmid"
+              ]
+            ],
+            [
+              37,
+              "MN50+LIO,W+SH18",
+              [
+                "c:WZS",
+                "o:MNband",
+                "o:MNloose",
+                "o:MRrow",
+                "o:SHmid"
+              ]
+            ],
+            [
+              38,
+              "LED+HC17",
+              [
+                "c:WZ3",
+                "o:CN3s",
+                "o:HCenergy",
+                "o:HCexcess",
+                "o:HLmu",
+                "o:T1s",
+                "o:TSF"
+              ]
+            ],
+            [
+              39,
+              "CV16+HUA+CAP",
+              [
+                "o:CN2r",
+                "o:CN3",
+                "o:CVmix",
+                "o:CVoff",
+                "o:HUAd",
+                "o:I7",
+                "o:NA46"
+              ]
+            ],
+            [
+              40,
+              "RF21+EV19+HLp,PAN,W+LIO",
+              [
+                "c:CKp",
+                "o:EVcenter",
+                "o:PANd",
+                "o:RC3a",
+                "o:RFmix",
+                "o:RFrough",
+                "o:RFtail"
+              ]
+            ],
+            [
+              41,
+              "RF21+EV19+HLp,PAN,W+LIO",
+              [
+                "c:CKp",
+                "o:EVcenter",
+                "o:PANd",
+                "o:RC3a",
+                "o:RFfit",
+                "o:RFmix",
+                "o:RFtail"
+              ]
+            ],
+            [
+              42,
+              "RF21+EV19+HLp,PAN,W+LIO",
+              [
+                "c:CKp",
+                "o:EVcenter",
+                "o:PANd",
+                "o:RC3a",
+                "o:RFfit",
+                "o:RFmix",
+                "o:RFrough"
+              ]
+            ],
+            [
+              44,
+              "MK20+SC22",
+              [
+                "o:MKan7",
+                "o:MKcenter",
+                "o:RXfreeze",
+                "o:SCbase",
+                "o:SCraw"
+              ]
+            ],
+            [
+              45,
+              "MK20+SC22",
+              [
+                "o:MKan7",
+                "o:MKcenter",
+                "o:RXfreeze",
+                "o:SCbalanced",
+                "o:SCbase"
+              ]
+            ],
+            [
+              46,
+              "MN50+LIO,W+SH18",
+              [
+                "c:WZS",
+                "o:MNband",
+                "o:MNthree",
+                "o:SHJ"
+              ]
+            ],
+            [
+              47,
+              "HLp,W",
+              [
+                "o:BM44",
+                "o:DM",
+                "o:FIB",
+                "o:M34a",
+                "o:MB41",
+                "o:RATc",
+                "o:SNc",
+                "o:T2c11"
+              ]
+            ],
+            [
+              48,
+              "LED+HC17",
+              [
+                "c:WZ3",
+                "o:CN3s",
+                "o:HCenergy",
+                "o:HCexcess",
+                "o:HLmu",
+                "o:ODDc",
+                "o:TSF"
+              ]
+            ],
+            [
+              50,
+              "LED+HC17",
+              [
+                "o:CN3s",
+                "o:HCenergy",
+                "o:HCexcess",
+                "o:HLmu",
+                "o:ODDc",
+                "o:T1s",
+                "o:TSF"
+              ]
+            ],
+            [
+              51,
+              "CV16+HUA+CAP",
+              [
+                "o:CN2r",
+                "o:CVmix",
+                "o:CVoff",
+                "o:HUAd",
+                "o:NA46",
+                "o:OLw",
+                "o:TW3",
+                "o:TW4"
+              ]
+            ],
+            [
+              52,
+              "CV16+HUA+CAP",
+              [
+                "o:CN3",
+                "o:CVmix",
+                "o:CVoff",
+                "o:HUAd",
+                "o:I7",
+                "o:NA46",
+                "o:OLw"
+              ]
+            ],
+            [
+              53,
+              "RF21+EV19+HLp,PAN,W+LIO",
+              [
+                "c:CKp",
+                "o:EVtail",
+                "o:PANd",
+                "o:RC3a",
+                "o:RFbase"
+              ]
+            ],
+            [
+              54,
+              "RF21+EV19+HLp,PAN,W+LIO",
+              [
+                "c:CKp",
+                "o:EVbias",
+                "o:EVtwo",
+                "o:PANd",
+                "o:RC3a",
+                "o:RFbase"
+              ]
+            ],
+            [
+              55,
+              "CV16+HUA+CAP",
+              [
+                "o:CN2r",
+                "o:CN3",
+                "o:CVmix",
+                "o:CVoff",
+                "o:HUAd",
+                "o:NA46",
+                "o:OLw",
+                "o:TW4"
+              ]
+            ],
+            [
+              56,
+              "MK20+SC22",
+              [
+                "o:MKflat",
+                "o:MKlambda",
+                "o:MKupper",
+                "o:SCbase",
+                "o:SCdist"
+              ]
+            ],
+            [
+              57,
+              "MK20+SC22",
+              [
+                "o:MKcenter",
+                "o:SCbase",
+                "o:SCdist"
+              ]
+            ],
+            [
+              58,
+              "MN50+LIO,W+SH18",
+              [
+                "c:WZS",
+                "o:MNloose",
+                "o:MNrate",
+                "o:SHmid"
+              ]
+            ],
+            [
+              59,
+              "RF21+EV19+HLp,PAN,W+LIO",
+              [
+                "c:CKp",
+                "o:EVcenter",
+                "o:PANd",
+                "o:RC3a",
+                "o:RFfit",
+                "o:RFrough",
+                "o:RFtail",
+                "o:RFweighted"
+              ]
+            ],
+            [
+              60,
+              "RF21+EV19+HLp,PAN,W+LIO",
+              [
+                "c:CKp",
+                "o:EVcenter",
+                "o:PANd",
+                "o:RC3a",
+                "o:RFfit",
+                "o:RFplain",
+                "o:RFrough",
+                "o:RFtail"
+              ]
+            ],
+            [
+              61,
+              "MK20+SC22",
+              [
+                "o:MKan7",
+                "o:MKcenter",
+                "o:SCbalanced",
+                "o:SCbase",
+                "o:SCraw"
+              ]
+            ],
+            [
+              62,
+              "MK20+SC22",
+              [
+                "o:MKan7",
+                "o:MKcenter",
+                "o:SCboth",
+                "o:SCdist",
+                "o:SCratio",
+                "o:SCsame"
+              ]
+            ],
+            [
+              63,
+              "MK20+SC22",
+              [
+                "o:MKan7",
+                "o:MKcenter",
+                "o:SCboth",
+                "o:SCdist",
+                "o:SCore",
+                "o:SCsame"
+              ]
+            ],
+            [
+              64,
+              "MK20+SC22",
+              [
+                "o:MKan7",
+                "o:MKcenter",
+                "o:SCboth",
+                "o:SCdist",
+                "o:SCore",
+                "o:SCratio"
+              ]
+            ],
+            [
+              65,
+              "MN50+LIO,W+SH18",
+              [
+                "c:WZS",
+                "o:MNband",
+                "o:MNthree",
+                "o:SHY"
+              ]
+            ],
+            [
+              66,
+              "RF21+EV19+HLp,PAN,W+LIO",
+              [
+                "c:CKp",
+                "o:EVbias",
+                "o:EVhigh",
+                "o:EVvalues",
+                "o:PANd",
+                "o:RC3a",
+                "o:RFbase"
+              ]
+            ],
+            [
+              67,
+              "MK20+SC22",
+              [
+                "o:MKan1",
+                "o:MKan7",
+                "o:MKtail",
+                "o:SCbase",
+                "o:SCdist"
+              ]
+            ],
+            [
+              68,
+              "MK20+SC22",
+              [
+                "o:MKabs",
+                "o:MKan7",
+                "o:MKtail",
+                "o:SCbase",
+                "o:SCdist"
+              ]
+            ],
+            [
+              69,
+              "MK20+SC22",
+              [
+                "o:MKabs",
+                "o:MKan1",
+                "o:MKlambda",
+                "o:MKtail",
+                "o:MKtri",
+                "o:SCbase",
+                "o:SCdist"
+              ]
+            ],
+            [
+              70,
+              "MN50+LIO,W+SH18",
+              [
+                "c:WZS",
+                "o:MNrate",
+                "o:MRrow",
+                "o:SHmid"
+              ]
+            ],
+            [
+              71,
+              "MK20+SC22",
+              [
+                "o:MKan7",
+                "o:MKcenter",
+                "o:SCdist",
+                "o:SCore",
+                "o:SCratio",
+                "o:SCsame"
+              ]
+            ],
+            [
+              72,
+              "RF21+EV19+HLp,PAN,W+LIO",
+              [
+                "c:CKp",
+                "o:EVtwo",
+                "o:EVvalues",
+                "o:PANd",
+                "o:RC3a",
+                "o:RFbase"
+              ]
+            ],
+            [
+              73,
+              "MK20+SC22",
+              [
+                "o:MKan1",
+                "o:MKanchor",
+                "o:MKcost7",
+                "o:MKflat",
+                "o:MKlambda",
+                "o:MKtri",
+                "o:SCbase",
+                "o:SCdist"
+              ]
+            ],
+            [
+              74,
+              "MK20+SC22",
+              [
+                "o:MKabs",
+                "o:MKan1",
+                "o:MKan7",
+                "o:MKflat",
+                "o:SCbase",
+                "o:SCdist"
+              ]
+            ],
+            [
+              75,
+              "MK20+SC22",
+              [
+                "o:MKan7",
+                "o:MKupper",
+                "o:SCbase",
+                "o:SCdist"
+              ]
+            ],
+            [
+              76,
+              "RF21+EV19+HLp,PAN,W+LIO",
+              [
+                "c:CKp",
+                "o:EVcenter",
+                "o:MGCr",
+                "o:PANd",
+                "o:RFbase"
+              ]
+            ],
+            [
+              77,
+              "RF21+EV19+HLp,PAN,W+LIO",
+              [
+                "c:CKp",
+                "o:EVcenter",
+                "o:PANd",
+                "o:RFbase",
+                "o:RLd"
+              ]
+            ],
+            [
+              78,
+              "HLp,W",
+              [
+                "o:BM44",
+                "o:DM",
+                "o:FIB",
+                "o:M34a",
+                "o:MB41",
+                "o:RATc",
+                "o:SNc",
+                "o:SPEC"
+              ]
+            ]
+          ],
+          "width": 8
+        },
+        "cells": {
+          "calls": 73,
+          "channels": [
+            "HLp,W",
+            "rev:CV16",
+            "W",
+            "rev:HC17",
+            "rev:LED",
+            "rev:HUA",
+            "rev:PAN",
+            "rev:CAP",
+            "rev:MN50",
+            "rev:RF21",
+            "rev:SC22",
+            "rev:SH18",
+            "rev:EV19",
+            "rev:MK20",
+            "rev:GEN",
+            "rev:LIO"
+          ],
+          "isolated_witness": 78,
+          "max_width": 8,
+          "number_extra": 16,
+          "width": 8
+        },
+        "positive": {
+          "calls": 73,
+          "channels": [
+            "rev:CV16",
+            "rev:W",
+            "rev:GEN",
+            "rev:HC17",
+            "rev:LED",
+            "rev:HUA",
+            "rev:CAP",
+            "rev:MN50",
+            "rev:RF21",
+            "rev:SC22",
+            "rev:SH18",
+            "rev:EV19",
+            "rev:MK20",
+            "rev:LIO",
+            "rev:HLp"
+          ],
+          "isolated_witness": 24,
+          "max_width": 16,
+          "number_extra": 15,
+          "width": 16
+        },
+        "root": {
+          "calls": 73,
+          "channels": [
+            "root"
+          ],
+          "isolated_witness": 73,
+          "max_width": 56,
+          "number_extra": 0,
+          "width": 56
+        },
+        "signed": {
+          "calls": 73,
+          "channels": [
+            "rev:HLp except rev:PAN",
+            "rev:CV16",
+            "rev:W except rev:HLp",
+            "rev:HC17",
+            "rev:LED",
+            "rev:HUA",
+            "rev:PAN",
+            "rev:CAP",
+            "rev:MN50",
+            "rev:RF21",
+            "rev:SC22",
+            "rev:SH18",
+            "rev:EV19",
+            "rev:MK20",
+            "rev:GEN",
+            "rev:LIO"
+          ],
+          "isolated_witness": 78,
+          "max_width": 8,
+          "number_extra": 16,
+          "width": 8
+        },
+        "single": {
+          "calls": 73,
+          "channels": [
+            "rev:CV16",
+            "rev:W",
+            "rev:GEN",
+            "rev:HC17",
+            "rev:LED",
+            "rev:HUA",
+            "rev:LIO",
+            "rev:CAP",
+            "rev:MN50",
+            "rev:RF21",
+            "rev:SC22",
+            "rev:SH18",
+            "rev:EV19",
+            "rev:MK20",
+            "rev:HLp"
+          ],
+          "isolated_witness": 24,
+          "max_width": 16,
+          "number_extra": 15,
+          "width": 16
+        }
+      },
+      "sha256": "9543ac1e52ea03acc3708e90bb70063659df6b066d98cb3a23196bb0de53dc4a",
+      "stable": 69,
+      "supports": 79,
+      "worlds": "399039967802485020557312"
+    }
+  }
+}

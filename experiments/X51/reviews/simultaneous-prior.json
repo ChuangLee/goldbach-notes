@@ -1,0 +1,274 @@
+{
+  "id": "X51-simultaneous-prior",
+  "date": "2026-12-15",
+  "status": "推过",
+  "question": "真实反射素数子袋上，普通整除与交大素因子标记何时同时消去？",
+  "proof": "simultaneous-prior.md",
+  "inverse": "simultaneous-sharp.md",
+  "scope": "每固定 ε,A，除 O(X/log^A X) 个坏偶数。精确整窗与区间最大估计可同时成立。组合逆定理按锁定标签数计，不宣称全部整数输入上同等锐。",
+  "local": [
+    "python3 -B x/kg recall '置换克隆块把大素因子读数和全部整除读数同时相消，Type II in I 与 Ford Maynard 筛屏障真素数反射' --work X51",
+    "python3 -B x/kg prior 'Type II in I'",
+    "python3 -B x/kg prior 'Ford Maynard'",
+    "python3 -B x/kg prior FM-II17"
+  ],
+  "queries": [
+    "\"Type II-in-I\" sieve Harman prime parity largest prime factor Ford Maynard",
+    "sieve \"Type II\" \"in Type I\" Harman optimal limits Type I/II Ford Maynard 2026 prime-producing sieves gaps",
+    "\"Type II\" sieve Harman \"Type I\" \"parity problem\" counterexamples largest prime factor primes 2026",
+    "\"Ford\" \"Maynard\" \"prime producing sieves\" 2026 optimal sieve parity counterexamples unpublished new 2026",
+    "\"Type II\" \"parity problem\" \"sieve\" largest prime factor Ford Granville parity breaking 2026 arxiv",
+    "Ford \"Sieve\" counterexample truncated Linnik function parity weighted partitions exact divisor sums 2025 2026",
+    "\"Type II-in-I\" prime sieve",
+    "Harman \"Type II in Type I\" sieve",
+    "\"Type II within Type I\" Harman sieve Type II over Type I Goldbach greatest prime factor",
+    "\"Type II in\" Harman sieve larger prime parity Koukoulopoulos Friedlander Iwaniec asymmetric bilinear sums",
+    "\"largest prime factor\" \"Harman\" Type I Type II sieve weights bilinear sum level distribution prime detection breaking parity",
+    "\"Type I\" \"Type II\" Harman sieve limitation additional information prime weighted \"Ford\" Maynard Type II ranges 2026 preprint",
+    "Zhening Li sieve prime producing sieves Harman limitations Type I level distribution twisted parity asymptotic sieve prime factor",
+    "Harman prime detecting sieves pdf Type I/II Type Ij sums convolution Type I chapters 1 3 Type II information",
+    "\"Type I/II estimates\" \"Harman\" sieve Type Ij prime-detecting sieves Type I/II ranges convolution",
+    "site:arxiv.org Harman sieve limitations additional prime weighted Type I sums Type II parity largest prime factor sieve problem",
+    "\"largest prime factor\" multiplicative functions parity asymptotic sieve Ford counterexample weighted sums log divisor sum largest prime",
+    "\"On the parity\" Ford sieve asymptotic prime producing sieve Hooley limitations counterexample Type I parity 2026",
+    "\"Type II\" Type I sieves approximate constraints Hooley twisted \"prime\" hexagonmath Ford",
+    "\"partition\" \"prime-producing sieves\" \"Linnik\" Ford Maynard partitions convolution fragmentation Bell polynomial",
+    "Bell polynomial symmetric function quotient h_n e_n complete symmetric polynomial Newton power sums generating series Macdonald MIT lectures",
+    "\"absolute\" Banzhaf \"weighted voting\" absolute signed sum dictator identity sum Rademacher weights swing"
+  ],
+  "read": [
+    {
+      "id": "X51-sim-fm",
+      "source": "K. Ford–J. Maynard, On the theory of prime producing sieves, arXiv:2407.14368v1",
+      "url": "https://arxiv.org/pdf/2407.14368",
+      "locator": "§1 p.2 (I),(II), pp.3–4 Thms 2.1,2.2, §4.6 p.18",
+      "pages": [
+        "https://arxiv.org/pdf/2407.14368#page=2",
+        "https://arxiv.org/pdf/2407.14368#page=3",
+        "https://arxiv.org/pdf/2407.14368#page=4",
+        "https://arxiv.org/pdf/2407.14368#page=18"
+      ],
+      "result": "(I) 需要商区间最大且除数加权。(II) 可任意改变两端系数。2.1 对每个固定 γ<1、小 ν 给无素数例，2.2 在指定参数域有几何充要条件。4.6 另列结构化系数。",
+      "use": "触发短格加强。不存在直接覆盖本题的标记说明。",
+      "access": "fulltext-sections"
+    },
+    {
+      "id": "X51-sim-fm-comb",
+      "source": "Ford–Maynard, same",
+      "url": "https://arxiv.org/pdf/2407.14368",
+      "locator": "pp.20–21 Lemma 5.3, Lemma 5.4 (5.2), pp.28–29 Thms 6.3–6.4",
+      "pages": [
+        "https://arxiv.org/pdf/2407.14368#page=20",
+        "https://arxiv.org/pdf/2407.14368#page=21",
+        "https://arxiv.org/pdf/2407.14368#page=28",
+        "https://arxiv.org/pdf/2407.14368#page=29"
+      ],
+      "result": "单原子孤立时截断 Linnik 给 (−1)^(j+1)(j−1)!，本稿块因子每块差 (−1)^j，全分拆只差全局符号。幂 2 的消去覆盖普通无区别两色。积分关系 (6.2) 与碎分关系 (6.3) 等价。",
+      "use": "识别组合旧部分，长标记条件、整数克隆及单块恢复式另证。",
+      "access": "fulltext-sections"
+    },
+    {
+      "id": "X51-sim-fm-alt",
+      "source": "Ford–Maynard, author-hosted 107pp",
+      "url": "https://www.ford126.web.illinois.edu/wwwpapers/prime-producing-sieves.pdf",
+      "locator": "pp.4–5, 21, 28–29",
+      "pages": [
+        "https://www.ford126.web.illinois.edu/wwwpapers/prime-producing-sieves.pdf#page=4",
+        "https://www.ford126.web.illinois.edu/wwwpapers/prime-producing-sieves.pdf#page=5",
+        "https://www.ford126.web.illinois.edu/wwwpapers/prime-producing-sieves.pdf#page=21",
+        "https://www.ford126.web.illinois.edu/wwwpapers/prime-producing-sieves.pdf#page=28",
+        "https://www.ford126.web.illinois.edu/wwwpapers/prime-producing-sieves.pdf#page=29"
+      ],
+      "result": "与 arXiv 对照，重点为 6.3 支撑、6.4 碎分。",
+      "use": "同一文献，非独立证据。",
+      "access": "fulltext-sections"
+    },
+    {
+      "id": "X51-sim-fm-history",
+      "source": "Ford–Maynard arXiv record",
+      "url": "https://arxiv.org/abs/2407.14368",
+      "locator": "Version history",
+      "pages": [],
+      "result": "v1 July 2024",
+      "use": "定位版本",
+      "access": "metadata"
+    },
+    {
+      "id": "X51-sim-fm-list",
+      "source": "K. Ford, annotated publication list",
+      "url": "https://ford126.web.illinois.edu/papers-ann.html",
+      "locator": "item 96",
+      "pages": [],
+      "result": "作者书目本次列为 submitted August 2024。",
+      "use": "避免误标已刊。",
+      "access": "metadata"
+    },
+    {
+      "id": "X51-sim-h1",
+      "source": "G. Harman, Prime-Detecting Sieves, publisher extract",
+      "url": "https://pup-assets.imgix.net/onix/images/9780691124377/9780691202990.pdf?fm=pdf",
+      "locator": "Contents Ch.3 §§3.1–3.8 and Ch.1",
+      "pages": [],
+      "result": "目录有 alternative sieve 和 fundamental theorem，未覆盖书中第三章正文。",
+      "use": "只作书目，术语由 FM §4.6 和下项原公式对照。",
+      "access": "contents-first-chapter"
+    },
+    {
+      "id": "X51-sim-h2",
+      "source": "R. Li, Primes in arithmetic progressions to large moduli and refinements of Harman’s sieve",
+      "url": "https://runbolicarey.com/assets/downloads/Primes_in_arithmetic_progressions_to_large_moduli_and_refinements_of_Harman_s_sieve.pdf",
+      "locator": "p.1 Abstract, p.6 §2.1.3 Lemma 2.9",
+      "pages": [
+        "https://runbolicarey.com/assets/downloads/Primes_in_arithmetic_progressions_to_large_moduli_and_refinements_of_Harman_s_sieve.pdf#page=6"
+      ],
+      "result": "Type-I/II 例为三因子、一个区间或粗筛指标及具体支持条件。",
+      "use": "不等同于商端唯一固定大素因子指示。",
+      "access": "fulltext-sections"
+    },
+    {
+      "id": "X51-sim-ford",
+      "source": "Kevin Ford, On Bombieri’s asymptotic sieve, Trans. AMS 357 (2005), 1663–1674",
+      "url": "https://ford126.web.illinois.edu/wwwpapers/asymsieve.pdf",
+      "locator": "pp.1664–1666, Thms 1–2 and Hooley question",
+      "pages": [
+        "https://ford126.web.illinois.edu/wwwpapers/asymsieve.pdf#page=3",
+        "https://ford126.web.illinois.edu/wwwpapers/asymsieve.pdf#page=4"
+      ],
+      "result": "任 fixed ν<1 下 R(ν) 不强制广义素数和；全局 Möbius 平衡附加时 Thm2 的 k=1 正常。",
+      "use": "与有限整数权、带标记屏障比较。",
+      "access": "fulltext-sections"
+    },
+    {
+      "id": "X51-sim-hoo",
+      "source": "W. Aquila, Hooley’s twisted cancellation below level 4/15 does not force primes, Hexagon 2611.00798v1, preprint",
+      "url": "https://hexagonmath.org/pdf/2611.00798v1",
+      "locator": "pp.1–3, §1.2, Thms A–B",
+      "pages": [
+        "https://hexagonmath.org/pdf/2611.00798v1#page=3"
+      ],
+      "result": "γ=1/2 加短完整 Type II 和 µ(n) 扭转整除条件。",
+      "use": "本例 µ 读数直接区分。未把预印本当已验证输入。",
+      "access": "fulltext-sections"
+    },
+    {
+      "id": "X51-sim-mac",
+      "source": "I.G. Macdonald, Symmetric Functions and Hall Polynomials",
+      "url": "https://math.berkeley.edu/~corteel/MATH249/macdonald.pdf",
+      "locator": "Ch. I §2, printed pp.19,23, (2.10)–(2.11′), PDF pp.30,34",
+      "pages": [
+        "https://math.berkeley.edu/~corteel/MATH249/macdonald.pdf#page=30",
+        "https://math.berkeley.edu/~corteel/MATH249/macdonald.pdf#page=34"
+      ],
+      "result": "初等对称生成函数对数导数与幂和。",
+      "use": "sharp 式 (4) 的经典背景。",
+      "access": "fulltext-sections"
+    }
+  ],
+  "reused": [
+    "paper:Ford-Maynard",
+    "fact:X23-primes.sieve",
+    "fact:X43-map.sieve",
+    "il:efa4e4",
+    "il:d527b4",
+    "experiments/X50/RESULTS.md §1",
+    "permutation-referee.md §§2–5 及 permutation-referee.json 所列 KKL 8.1、Leng 7、TT 2.5、BV、Tao 筛上界来源",
+    "permutation-check.md §§2–3",
+    "permutation-prior.md §1, §5"
+  ],
+  "excluded": [
+    {
+      "url": "https://arxiv.org/abs/2611.00798",
+      "locator": "arXiv abstract",
+      "reason": "与 Hexagon 编号碰撞，arXiv 2611.00798 为凝聚态物理论文。"
+    }
+  ],
+  "pending": [
+    {
+      "url": "https://pup-assets.imgix.net/onix/images/9780691124377/9780691202990.pdf?fm=pdf",
+      "scope": "Harman 书第三章原文只见目录。Type II-in-I 精确拼写尚未定位成唯一标准名。实际比较按系数和求和域。"
+    },
+    {
+      "url": "https://ora.ox.ac.uk/objects/uuid%3A43fbe71b-3a58-453d-975b-76ebf5ca44eb/files/dq811kk458",
+      "scope": "Oxford 仓库 Beyond Type II information 片段，全文打开失败，未用于结论。"
+    }
+  ],
+  "results": [
+    "门槛以上任意商区间 Type I 负对数误差与整窗逐 d 相等并存。",
+    "任意预给有限指数附近有短的空支撑 Type II 区间。",
+    "互补长端 µ、短端 log 的一个双线性测试即可击穿。",
+    "标签模型中全部对称解由两色给出。t≥3 时锁余量 (3,t+3) 各自不能减一，且有两平均读数的恢复式。"
+  ],
+  "checks": {
+    "status": "数值",
+    "method": "按剩余标签的整数分拆类型计实际集合分拆数，直接计算每个合并形状上两色权，再与逆定理 (6),(7) 对照。m=3 到 17 的所有奇数，三类 F，m≥7 另变动中央值三次验恢复式。",
+    "source": "import math,itertools,json,collections,functools\nf=math.factorial\nprod=math.prod\n@functools.lru_cache(None)\ndef shapes(n,b=0):\n    if n==0:return [()]\n    return [(q,)+p for q in range(1,min(n,b or n)+1) for p in shapes(n-q,q)]\ndef multiplicity(p):\n    return f(sum(p))//prod(f(j)**n*f(n) for j,n in collections.Counter(p).items())\ndef C(p):return prod(-f(j-1) for j in p)\n@functools.lru_cache(None)\ndef weight(p,F):\n    m=sum(p)\n    a=[1]+[0]*m\n    for j in p:\n        for i in range(m,j-1,-1):a[i]+=a[i-j]\n    return C(p)*sum(a[j]*F[min(j,m-j)] for j in range(m+1))\ndef total(lam,F,marked):\n    t=len(F)-1\n    m=2*t+1\n    return sum(multiplicity(q)*weight(tuple(sorted(lam+q,reverse=True)),F) for q in shapes(m-sum(lam)) if not marked or max(lam+q)>t)\ndef explicit(lam,F):\n    t=len(F)-1\n    m=2*t+1\n    r=m-sum(lam)\n    U=[sum(x) for i in range(len(lam)+1) for x in itertools.combinations(lam,i)]\n    if r==t+2:return 2*C(lam)*f(r-2)*sum(F[s]+r*F[s+1] for s in U)\n    return 2*C(lam)*f(r-3)*sum((r-2)*F[s]-r*F[s+1] for s in U)\ncases=[]\nfor t in range(1,9):\n    m=2*t+1\n    F=tuple(m-2*i for i in range(t+1))\n    checks=0\n    for f0 in [F,F[:-1]+(37,),tuple((i+7)**3 for i in range(t+1))]:\n        for k in range(m-2):\n            for lam in shapes(k):\n                assert total(lam,f0,False)==0\n                checks+=1\n                if k<=t-1:\n                    a=total(lam,f0,True)\n                    assert a==explicit(lam,f0)\n                    if k<=t-2 and f0[:-1]==F[:-1]:assert a==0\n                    checks+=1\n    row={\"m\":m,\"checks\":checks}\n    if t>=3:\n        r=t+2\n        k=t-1\n        for last in [1,37,-13]:\n            g=F[:-1]+(last,)\n            star=weight((m,),g)\n            q1=(k,)\n            q2=(k-1,1)\n            z=total(q2,g,True)//C(q2)-total(q1,g,True)//C(q1)\n            assert f(m)*z==-2*f(r)*star\n        row.update(one_locked=total(q1,F,True),two_locked=total(q2,F,True),normalized_difference=z,star=star)\n    else:\n        G=(3,-1) if t==1 else (5,3,-5)\n        assert all(total(lam,G,True)==0 for k in range(t) for lam in shapes(k))\n        assert any(total(lam,G,True)!=0 for lam in shapes(t))\n        row[\"exception\"]=G\n    cases.append(row)\nprint(json.dumps(cases))",
+    "output": [
+      {
+        "m": 3,
+        "checks": 6,
+        "exception": [
+          3,
+          -1
+        ]
+      },
+      {
+        "m": 5,
+        "checks": 18,
+        "exception": [
+          5,
+          3,
+          -5
+        ]
+      },
+      {
+        "m": 7,
+        "checks": 48,
+        "one_locked": -480,
+        "two_locked": 960,
+        "normalized_difference": 480,
+        "star": -10080
+      },
+      {
+        "m": 9,
+        "checks": 111,
+        "one_locked": -5760,
+        "two_locked": 5760,
+        "normalized_difference": 2880,
+        "star": -725760
+      },
+      {
+        "m": 11,
+        "checks": 237,
+        "one_locked": -120960,
+        "two_locked": 80640,
+        "normalized_difference": 20160,
+        "star": -79833600
+      },
+      {
+        "m": 13,
+        "checks": 474,
+        "one_locked": -3870720,
+        "two_locked": 1935360,
+        "normalized_difference": 161280,
+        "star": -12454041600
+      },
+      {
+        "m": 15,
+        "checks": 906,
+        "one_locked": -174182400,
+        "two_locked": 69672960,
+        "normalized_difference": 1451520,
+        "star": -2615348736000
+      },
+      {
+        "m": 17,
+        "checks": 1659,
+        "one_locked": -10450944000,
+        "two_locked": 3483648000,
+        "normalized_difference": 14515200,
+        "star": -711374856192000
+      }
+    ],
+    "replay": "python3 -B -c 'import json;exec(json.load(open(\"experiments/X51/reviews/simultaneous-prior.json\"))[\"checks\"][\"source\"])'"
+  }
+}

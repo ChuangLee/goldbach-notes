@@ -1,0 +1,184 @@
+[
+  {
+    "id": "X51-lim-SS",
+    "title": "Shen & Serkh · On the Evaluation of the Eigendecomposition of the Airy Integral Operator",
+    "url": "https://arxiv.org/pdf/2104.12958#page=18",
+    "locator": "§§3.6–3.7，Definition 3.1 (69)，Theorem 3.8，Theorem 3.10 (80)–(81)",
+    "access": "preprint",
+    "borrow": "同一个半轴 Airy 谱支撑。全半轴 L² 能量比的最大值为第一特征值的平方，由第一特征函数取到。文中说明不能同时支撑在另一半轴。",
+    "gap": "该 L² 浓缩值直接给连续半轴投影间隙。本题还需全实轴一致范数和有号测度的 TV。",
+    "links": {
+      "method": [
+        "X51"
+      ]
+    }
+  },
+  {
+    "id": "X51-lim-LNR",
+    "title": "Liechty, Nguyen & Remenik · Airy process with wanderers, KPZ fluctuations, and a deformation of the Tracy–Widom GOE distribution",
+    "url": "https://arxiv.org/pdf/2009.07781#page=14",
+    "locator": "§3 p.14 (34)",
+    "access": "preprint",
+    "borrow": "H=−Δ+x，e^{−tH} 的积分核为 (4πt)^{-1/2}exp(−(x−y)²/(4t)−t(x+y)/2+t³/12)。",
+    "gap": "该公式用于核配对。H 无下界，不能把正时间指数当成全 L² 有界算子。",
+    "links": {
+      "method": [
+        "X51"
+      ]
+    }
+  },
+  {
+    "id": "X51-lim-QR",
+    "title": "Quastel & Remenik · Supremum of Airy₂ minus a parabola on a half line",
+    "url": "https://arxiv.org/pdf/1111.2565#page=10",
+    "locator": "pp.7–8 (2.1) 附近，pp.10–11 证明 (2.5) 的末段",
+    "access": "preprint",
+    "borrow": "Airy 广义本征函数与投影表示。pp.10–11 所列高斯式取 α=L=ε/2 即需要的指数。",
+    "gap": "通读段落按作者变量保留。只用对称代入，不引用不同 α,L 的式子作为通用恒等式。",
+    "links": {
+      "method": [
+        "X51"
+      ]
+    }
+  },
+  {
+    "id": "X51-lim-Lewis",
+    "title": "Lewis · Soft-edge extremal theory for Fourier sign uncertainty and the Cohn–Elkies bound",
+    "url": "https://hexagonmath.org/pdf/2612.00838v2#page=55",
+    "locator": "Hexagon v2，pp.2–3 (1.2)–(1.3)，Appendix A.2.3 p.55 Theorem A.32",
+    "access": "preprint",
+    "borrow": "可积 Airy 增长类 G 用扭转 Fourier 变换和半轴温和分布的 Ai(2^{2/3}(u+τ)) 叠加描述。其主问题是符号阈值与 Fourier 正性。",
+    "gap": "缩放后是本文有界谱类的可积部分。加入 L∞ 单位球做点值极值，目标量和原文的符号条件不同。本文独立证明不需其定理。",
+    "links": {
+      "method": [
+        "X51"
+      ]
+    }
+  },
+  {
+    "id": "X51-lim-LewisC",
+    "title": "Lewis · Spin does not close the gap: the Airy edge of the large-c modular bootstrap",
+    "url": "https://hexagonmath.org/pdf/2612.00849v1#page=1",
+    "locator": "Hexagon v1，p.1 摘要",
+    "access": "abstract",
+    "borrow": "Virasoro 谱正权下的维数缺口，次项由第一 Airy 零点决定。",
+    "gap": "只用摘要排除同尺度误命中，未读正文证明。",
+    "links": {
+      "method": [
+        "X51"
+      ]
+    }
+  },
+  {
+    "id": "X51-lim-EY",
+    "title": "Eremenko & Yuditskii · Comb functions",
+    "url": "https://www.math.purdue.edu/~eremenko/dvi/combs2.pdf#page=6",
+    "locator": "§2 pp.5–7，Theorem 2 与其后说明，V-combs 例",
+    "access": "text",
+    "borrow": "Vinberg 对 Laguerre–Pólya 函数的分类。临界值序列和存在的端点渐近值确定函数至正实仿射变换。",
+    "gap": "本文采用向左无穷、向右有末点、值 ±1 交替，正轴末端渐近值 0 的情形。需另证此函数等于谱类点评估。",
+    "links": {
+      "method": [
+        "X51"
+      ]
+    }
+  },
+  {
+    "id": "X51-lim-OST",
+    "title": "Ostrovskii’s work on entire functions",
+    "url": "https://www.math.purdue.edu/~eremenko/Pdf/ostr.pdf#page=9",
+    "locator": "pp.8–9，Theorem 4 前后、(6)",
+    "access": "text",
+    "borrow": "Vinberg 梳形域的构造和以临界值参数化 Laguerre–Pólya 函数。",
+    "gap": "作为 EY 临界值分类的第二个定位处。未给半轴 Airy 最小总变差。",
+    "links": {
+      "method": [
+        "X51"
+      ]
+    }
+  },
+  {
+    "id": "X51-lim-EYsign",
+    "title": "Eremenko & Yuditskii · Uniform approximation of sgn x by polynomials and entire functions",
+    "url": "https://www.math.purdue.edu/~eremenko/dvi/petia4.pdf#page=1",
+    "locator": "p.1 首段",
+    "access": "text",
+    "borrow": "考虑两段对称区间上符号函数的最佳一致逼近。",
+    "gap": "该几何与有界 Airy 谱半轴的点评估不同，只读引言排除。",
+    "links": {
+      "method": [
+        "X51"
+      ]
+    }
+  },
+  {
+    "id": "X51-lim-Born",
+    "title": "Bornemann · On the Scaling Limits of Determinantal Point Processes with Kernels Induced by Sturm–Liouville Operators",
+    "url": "https://arxiv.org/pdf/1104.0153#page=10",
+    "locator": "SIGMA 12 (2016) 083，pp.2–3 的方法，p.10 §3 Hermite polynomials 对 Theorem 1.3 的应用",
+    "access": "text",
+    "borrow": "Hermite 的二次势在右端平移 √(2n) 和长度 2^{-1/2}n^{-1/6} 下，投影算子强趋 Airy 核。",
+    "gap": "投影强收敛未覆盖一致范数下的加权 Chebyshev 及精确常数为 1 的最小取范区间。",
+    "links": {
+      "method": [
+        "X51"
+      ]
+    }
+  },
+  {
+    "id": "X51-lim-Lub",
+    "title": "Lubinsky · A Survey of Weighted Polynomial Approximation with Exponential Weights",
+    "url": "https://arxiv.org/pdf/math/0701099#page=42",
+    "locator": "§6 pp.42–43，Theorems 6.2 至 6.5，(6.10)–(6.12)",
+    "access": "preprint",
+    "borrow": "偶凸指数权的取范区间、区间外 3/2 指数、向内收缩 (nT(a_n))^{-2/3} 相对尺度且损失常数倍的比较。",
+    "gap": "高斯中 T=2。要固定比较常数为 1 并求最小区间的第二项，还须控制转折处的精确极值。",
+    "links": {
+      "method": [
+        "X51"
+      ]
+    }
+  },
+  {
+    "id": "X51-lim-Saff",
+    "title": "Lubinsky · Ed Saff at Three Score and Ten",
+    "url": "https://lubinsky.math.gatech.edu/Research%20papers/SaffResearchSurveyrevisedVn3June15.pdf#page=12",
+    "locator": "p.12，Theorem (I)–(III) 与其后对 1985 工作的说明",
+    "access": "text",
+    "borrow": "指数权极值误差、固定割线外 n 次根尺度的加权 Chebyshev 和零点渐近分布。",
+    "gap": "不取固定割线外点，考察距割线端点 n^{-2/3} 相对尺度的原函数值。",
+    "links": {
+      "method": [
+        "X51"
+      ]
+    }
+  },
+  {
+    "id": "X51-lim-KP",
+    "title": "Kroó & Peherstorfer · Asymptotic representation of weighted L∞- and L¹-minimal polynomials",
+    "url": "https://www.cambridge.org/core/journals/mathematical-proceedings-of-the-cambridge-philosophical-society/article/abs/asymptotic-representation-of-weighted-l-and-l1minimal-polynomials/91DD7566E4BAEC49814EC5E8F627FAEC",
+    "locator": "Cambridge Core，摘要",
+    "access": "abstract",
+    "borrow": "固定 [−1,1] 上对二阶导数满足 Lipschitz 型条件的权给最小偏差多项式渐近。",
+    "gap": "只读摘要。原实轴高斯权缩放为 n 变权，不能把固定权结论直接用到该问题。",
+    "links": {
+      "method": [
+        "X51"
+      ]
+    }
+  },
+  {
+    "id": "X51-lim-Kwak",
+    "title": "Kwak · Operator limits of random matrices: Edge universality and sharp approximations",
+    "url": "https://arxiv.org/pdf/2610.35808#page=1",
+    "locator": "p.1 摘要",
+    "access": "abstract",
+    "borrow": "Wigner 矩阵 Lanczos 三对角化的随机 Airy 算子极限。",
+    "gap": "只读摘要。随机半轴 Dirichlet 边界和本文确定性全轴的有界谱类不同。",
+    "links": {
+      "method": [
+        "X51"
+      ]
+    }
+  }
+]

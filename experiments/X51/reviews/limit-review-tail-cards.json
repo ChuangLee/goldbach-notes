@@ -1,0 +1,30 @@
+[
+  {
+    "id": "X51-end-CDQS",
+    "title": "Chirre, Dimitrov, Quesada-Herrera & Sousa · An extremal problem and inequalities for entire functions of exponential type",
+    "url": "https://arxiv.org/pdf/2304.05337#page=3",
+    "access": "preprint",
+    "locator": "§1.3 pp.3–4 开头与参考文献 [9]",
+    "borrow": "转述 Duffin–Schaeffer 的实指数型函数不等式。型不超过 π、实轴模至多 1 时，函数值平方与导数除 π 后的平方和至多 1。",
+    "gap": "适用于局部缩放后的实整函数。本文全阶展开用复扇区拼接，不需这条不等式。",
+    "links": {
+      "method": [
+        "X51"
+      ]
+    }
+  },
+  {
+    "id": "X51-end-Red",
+    "title": "Redheffer · On a theorem of Plancherel and Pólya",
+    "url": "https://msp.org/pjm/1953/3-4/pjm-v3-n4-p11-p.pdf#page=5",
+    "access": "text",
+    "locator": "p.826 Theorem 4",
+    "borrow": "转述 Duffin–Schaeffer 的余弦交点结论，涉及严格实轴界和复交点。",
+    "gap": "原式有严格实界，未用来判定临界值取等处的解。",
+    "links": {
+      "method": [
+        "X51"
+      ]
+    }
+  }
+]

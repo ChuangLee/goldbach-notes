@@ -1,0 +1,295 @@
+{
+  "id": "X51-jack-prior",
+  "date": "2026-12-16",
+  "status": "推过",
+  "question": "普通倍数与负有理 z^ω 倍数同时给定时，标签模型和真实匿名子袋的素数行门槛。",
+  "proof": "jack-prior.md",
+  "scope": "z=−a/b，互素正整数。θ,η∈[0,1]，一侧读到 1 时全表可逆。真实窗口 N/3<p<N/2。",
+  "local": [
+    "python3 -B x/kg recall 'Jack 矩形截断刻画单除数频数与负有理幂素因子数的共同奇偶阈值，匿名筛与对称函数零点' --work X51",
+    "python3 -B x/kg prior 'Jack polynomial'",
+    "python3 -B x/kg prior Hooley"
+  ],
+  "queries": [
+    "Ford asymptotic sieve Hooley condition twisted parity type I level sum exceeds 1 parity problem theorem primes 2025 2026",
+    "\"Hooley\" \"Type I\" \"parity\" \"twisted\" sieve level Ford Maynard asymptotic lower bound condition μ primes sum threshold 2026 site:arxiv.org OR site:hexagonmath.org",
+    "\"Hooley’s condition\" \"sieve\" twisted parity Ford Maynard arithmetic progressions type I prime producing sieve 2026",
+    "\"Stanley\" \"Theorem 5.4\" Jack symmetric functions p_n Jack characters long cycle rectangular partition rational zero",
+    "Richard Stanley Jack symmetric functions 1989 Theorem 5.4 pdf MIT Jack content evaluation",
+    "\"Jack\" \"power sum\" \"rectangle\" symmetric functions quotient elementary complete ideal Grassmannian Jack orthogonal 2026",
+    "\"Jack polynomials\" \"prime numbers\" sieve parity arithmetic functions power sums primes detection Ford Maynard",
+    "prime detecting asymptotic sieve \"parity bias\" arithmetic progression Hooley Ford new solutions 2026 lower bounds Carl Pomerance conjecture",
+    "\"parity problem\" sieve \"Möbius-weighted\" Type I parity arithmetic progressions 2026 asymptotic sieve exact prime detection condition",
+    "\"The least cap for removing primes\" \"Aquila\" signed level",
+    "\"Hooley’s\" sieve Aquila threshold signed data support arithmetic sieve \"level\" site:hexagonmath.org",
+    "\"Twin primes and the parity problem\" Murty Vatwani pdf Queen's level 1-theta sieves",
+    "\"Jack polynomials\" \"Grassmannian\" \"ideal\" \"rectangle\" elementary symmetric functions quotient rectangular dimension generalized homogeneous symmetric functions",
+    "\"Jack functions\" \"ideal\" \"rectangle\" \"quotient\" deformed symmetric functions fat hook rectangular partitions power sums",
+    "\"Jack polynomial\" cohomology of Grassmannians generalized complete symmetric functions zero power sum Chern",
+    "\"Jack symmetric functions\" long cycle Jack character rectangle rational Jack positive parameter zero cell content integral form power sums",
+    "\"Jack polynomials\" \"generalized complete\" quotient elementary generators e_{n+1} symmetric ideal complete homogeneous q deformation Grassmannian x_i",
+    "\"Jack polynomials\" fractional quantum Hall ideals Macdonald Grassmannian finite variable orthogonality λ1≤s rectangle power sums coefficient",
+    "\"signed\" \"twisted\" \"sieves\" \"Aquila\" powers multiplicative functions Möbius negative rational z^omega ordinary level prime detection site:hexagonmath.org",
+    "\"Bombieri\" \"sieve\" \"parity\" \"twisted\" multiplicative level powers z to omega Liouville general weighted thresholds site:arxiv.org OR site:hexagonmath.org",
+    "\"ordinary and signed\" \"Möbius\" \"asymptotic\" \"sieve\" complement published Hooley Aquila level 2026",
+    "\"Jack polynomials\" dynamical structure factor density operator power sums \"fat hook\" Calogero Sutherland rational Ha particle hole rectangular",
+    "\"Calogero-Sutherland\" \"Jack\" representation density operator selection rule q particles p holes finite number power sums long cycle",
+    "\"Jack polynomials\" \"power sums\" rational β cell hook selection rule Ha 1994 Calogero-Sutherland operator quasiparticles PDF",
+    "\"Jack polynomials\" \"fat hook\" partition rational power sums q p generalized discriminants ideals Sergeev Veselov paper theorem",
+    "\"Jack polynomials\" \"ideal\" \"complete\" rectangle quotient ring Grassmannian elementary Macdonald  Jack shift row bound e power sum",
+    "\"Jack\" \"rectangle\" \"rational\" cyclic coefficients p long cycle characters 1995 Ha selection rule Calogero Sutherland arxiv",
+    "\"Jack\" \"deformed cohomology\" Grassmannian Jack parameter generalized complete functions symmetric quotient ideal rational polynomial",
+    "\"Jack polynomial\" \"cohomology ring of the Grassmannian\" rectangle Jack Chern coefficients zeros partition polynomial",
+    "Etingof Gorsky Losev rational power series coefficients (1+u_2z^2)^(m/n) complete intersection rational Cherednik torus knot Grassmannian polynomial equation",
+    "\"Jack polynomials\" \"density\" \"p/q\" \"fat hook\" Calogero q rows p columns selection rule exact theorem power polynomial correlator rational coupling",
+    "\"Calogero-Sutherland\" power sum \"p/q\" \"Jack\" density correlation q rows p columns Ha selection rule λ partitions finite type arxiv",
+    "\"Jack\" density structure factor exact power sum p_n rational finite circular beta ensemble hook diagrams partition Jack measure Matsumoto"
+  ],
+  "read": [
+    {
+      "id": "X51-jk-stan",
+      "source": "R.P. Stanley, Some combinatorial properties of Jack symmetric functions, Adv. Math. 77 (1989), 76–115",
+      "url": "https://math.mit.edu/~rstan/pubs/pubfiles/73.pdf",
+      "locator": "(3), Thm 1.1 p.77, §2 (9), §3 Thm 3.3, Thm 5.4 p.93 and proof pp.94–95",
+      "pages": [
+        "https://math.mit.edu/~rstan/pubs/pubfiles/73.pdf#page=2",
+        "https://math.mit.edu/~rstan/pubs/pubfiles/73.pdf#page=6",
+        "https://math.mit.edu/~rstan/pubs/pubfiles/73.pdf#page=10",
+        "https://math.mit.edu/~rstan/pubs/pubfiles/73.pdf#page=18",
+        "https://math.mit.edu/~rstan/pubs/pubfiles/73.pdf#page=19",
+        "https://math.mit.edu/~rstan/pubs/pubfiles/73.pdf#page=20"
+      ],
+      "result": "Jack 正交三角基、幂和内积与全一特殊值的格子乘积。",
+      "use": "令全部 p_i=u 抽出 u 一次项，对应 p_m。正有理规范变化不影响零点。",
+      "access": "fulltext-sections"
+    },
+    {
+      "id": "X51-jk-ha",
+      "source": "Z.N.C. Ha, Exact Dynamical Correlation Functions of Calogero-Sutherland Model and One-Dimensional Fractional Statistics, cond-mat/9405063v1",
+      "url": "https://arxiv.org/pdf/cond-mat/9405063",
+      "locator": "pp.6–7 Eqs (11)–(13), definition of [0′]",
+      "pages": [
+        "https://arxiv.org/pdf/cond-mat/9405063#page=6",
+        "https://arxiv.org/pdf/cond-mat/9405063#page=7"
+      ],
+      "result": "幂和展开式 (12) 已含去掉左上格的乘积系数。",
+      "use": "判零规则有物理前例。应按式中禁格读取，p.7 口语表述若按总行数、总列数分开限制会错误。",
+      "access": "fulltext-sections"
+    },
+    {
+      "id": "X51-jk-sv",
+      "source": "Sergeev–Veselov, Generalised discriminants, deformed quantum Calogero-Moser system and Jack polynomials, math-ph/0307036v2",
+      "url": "https://arxiv.org/pdf/math-ph/0307036",
+      "locator": "pp.14–16, Thm 2",
+      "pages": [
+        "https://arxiv.org/pdf/math-ph/0307036#page=15"
+      ],
+      "result": "参数不是负有理数且不是零时，特化核由包含指定矩形的 Jack 标签张成。",
+      "use": "同样的钩形截断出现于另一映射，本稿两个理想另证。",
+      "access": "fulltext-sections"
+    },
+    {
+      "id": "X51-jk-sj",
+      "source": "Atai–Hallnäs–Langmann, Orthogonality of super-Jack polynomials and a Hilbert space interpretation of deformed Calogero–Moser–Sutherland operators",
+      "url": "https://arxiv.org/pdf/1802.02016",
+      "locator": "pp.2–3 (4)–(5)",
+      "pages": [
+        "https://arxiv.org/pdf/1802.02016#page=2",
+        "https://arxiv.org/pdf/1802.02016#page=3"
+      ],
+      "result": "钩形内另要求含矩形使范数严格正。",
+      "use": "与本题矩形内限制区分。",
+      "access": "fulltext-sections"
+    },
+    {
+      "id": "X51-jk-qh",
+      "source": "Single particle Green's function in the Calogero-Sutherland model for rational couplings β=p/q, hep-th/9508115v1",
+      "url": "https://arxiv.org/pdf/hep-th/9508115",
+      "locator": "p.3 (14)–(16)",
+      "pages": [
+        "https://arxiv.org/pdf/hep-th/9508115#page=3"
+      ],
+      "result": "乘积因子涉及 j−1−βi。",
+      "use": "移位不同的选择规则，未用于本题。",
+      "access": "fulltext-sections"
+    },
+    {
+      "id": "X51-jk-ford",
+      "source": "K. Ford, On Bombieri’s asymptotic sieve, Trans. AMS 357 (2005), 1663–1674",
+      "url": "https://ford126.web.illinois.edu/wwwpapers/asymsieve.pdf",
+      "locator": "pp.1665–1666, after Thm 2",
+      "pages": [
+        "https://ford126.web.illinois.edu/wwwpapers/asymsieve.pdf#page=3",
+        "https://ford126.web.illinois.edu/wwwpapers/asymsieve.pdf#page=4"
+      ],
+      "result": "Hooley 的 μ 加权倍数条件及 α+ν>1 的问题。",
+      "use": "普通与负一指数互补的直接先例。全局偏差与 d=1 的冲突需另验。",
+      "access": "fulltext-sections"
+    },
+    {
+      "id": "X51-jk-mv",
+      "source": "M.R. Murty–A. Vatwani, Twin primes and the parity problem, J. Number Theory 180 (2017), 643–659",
+      "url": "https://mrammurty-ai.github.io/TwinPrimes-Parity.pdf",
+      "locator": "p.646 (1.4), Thm 1.1",
+      "pages": [
+        "https://mrammurty-ai.github.io/TwinPrimes-Parity.pdf#page=4"
+      ],
+      "result": "固定非零偶 h，普通 EH(x^θ log^C x) 和 shifted EH_μ(x^(1−θ)) 给素数对条件结论。",
+      "use": "普通与扭转互补，输入比匿名整窗不同。",
+      "access": "fulltext-sections"
+    },
+    {
+      "id": "X51-jk-aq1",
+      "source": "W. Aquila, Hooley’s twisted cancellation below level 4/15 does not force primes, Hexagon 2611.00798v1",
+      "url": "https://hexagonmath.org/pdf/2611.00798v1",
+      "locator": "pp.2–3 Thms A and B",
+      "pages": [
+        "https://hexagonmath.org/pdf/2611.00798v1#page=3"
+      ],
+      "result": "普通 γ=1/2，另加短 Type II，扭转指数低于 4/15 的构造。",
+      "use": "对照模型，未作独立证明输入。",
+      "access": "fulltext-sections"
+    },
+    {
+      "id": "X51-jk-aq2",
+      "source": "W. Aquila, The least cap for removing primes below the square-root twisted level, Hexagon 2611.01251v1, 28 Nov 2026",
+      "url": "https://hexagonmath.org/pdf/2611.01251v1",
+      "locator": "pp.1–2 (2),(4), Thms 1–2, pp.9–11 Thm 6 and multiplication-table refinement, pp.11–12 Smooth divisor tests and the complementary line, A partial converse on the integers",
+      "pages": [
+        "https://hexagonmath.org/pdf/2611.01251v1#page=1",
+        "https://hexagonmath.org/pdf/2611.01251v1#page=2",
+        "https://hexagonmath.org/pdf/2611.01251v1#page=9",
+        "https://hexagonmath.org/pdf/2611.01251v1#page=10",
+        "https://hexagonmath.org/pdf/2611.01251v1#page=11",
+        "https://hexagonmath.org/pdf/2611.01251v1#page=12"
+      ],
+      "result": "区间最大读数、预筛反射基线、γ>1/2 近线 3/2−√2 次幂，以及更一般有限高度下互补线渐近与平坦反例。",
+      "use": "最贴近 z=−1 先例。借用平移二矩、反射收尾方向。读数与真实子袋输入逐项对照。未复核补充材料中的全部证明。",
+      "access": "fulltext-sections"
+    },
+    {
+      "id": "X51-jk-aq2meta",
+      "source": "Aquila 2611.01251v1 landing page",
+      "url": "https://hexagonmath.org/2611.01251v1",
+      "locator": "abstract and references",
+      "pages": [],
+      "result": "版本及补充材料目录。",
+      "use": "定位",
+      "access": "abstract"
+    },
+    {
+      "id": "X51-jk-reich",
+      "source": "J. Reichardt, Möbius cancellation in Bombieri’s asymptotic sieve, Hexagon 2612.01296v1",
+      "url": "https://hexagonmath.org/pdf/2612.01296v1",
+      "locator": "pp.1–2 summary, pp.4–7 §5 especially Prop B, p.9 references",
+      "pages": [
+        "https://hexagonmath.org/pdf/2612.01296v1#page=4",
+        "https://hexagonmath.org/pdf/2612.01296v1#page=5",
+        "https://hexagonmath.org/pdf/2612.01296v1#page=6",
+        "https://hexagonmath.org/pdf/2612.01296v1#page=7"
+      ],
+      "result": "普通全部严格次幂与一个固定扭转指数，或者在次幂扭转水平的反模型。",
+      "use": "经此找到 Aquila 2611.01251v1。强于只给一个普通固定指数的分布假设。",
+      "access": "fulltext-sections"
+    },
+    {
+      "id": "X51-jk-ford25",
+      "source": "K. Ford, Sieve methods, 2023 notes",
+      "url": "https://ford126.web.illinois.edu/sieve2023.pdf",
+      "locator": "§2.2.2 pp.19–20, Thm 2.5",
+      "pages": [
+        "https://ford126.web.illinois.edu/sieve2023.pdf#page=19",
+        "https://ford126.web.illinois.edu/sieve2023.pdf#page=20"
+      ],
+      "result": "容许线性素数元组的上界。",
+      "use": "取 Q 与 N−vQ，v 奇且与 N 互素。",
+      "access": "fulltext-sections"
+    },
+    {
+      "id": "X51-jk-mf",
+      "source": "K. Ford, A Hardy-Ramanujan type inequality for shifted primes and sifted sets, Lith. Math. J. 61 (2021), author’s version 19 March 2025",
+      "url": "https://www.ford126.web.illinois.edu/wwwpapers/HR_shift.pdf",
+      "locator": "pp.3–6, Thm 1, Lemma 1 and proof opening",
+      "pages": [
+        "https://www.ford126.web.illinois.edu/wwwpapers/HR_shift.pdf#page=3",
+        "https://www.ford126.web.illinois.edu/wwwpapers/HR_shift.pdf#page=5",
+        "https://www.ford126.web.illinois.edu/wwwpapers/HR_shift.pdf#page=6"
+      ],
+      "result": "最大素因子分解与 Rankin 上界。",
+      "use": "沿用 rankin-check 的分段，另补多色小幂局部估计。",
+      "access": "fulltext-sections"
+    }
+  ],
+  "reused": [
+    "il:d527b4",
+    "il:efa4e4",
+    "permutation-referee.md §§2–5",
+    "simultaneous-prior.md §§2–3",
+    "simultaneous-sharp.md §2",
+    "rankin-check.md §1",
+    "experiments/X50/RESULTS.md §§1,4"
+  ],
+  "results": [
+    "Jack 经典公式推出可行面积 rs−(r−b)_+(s−a)_+，通过全部标签重排也给必要性。",
+    "不均匀标签在 H≤1 时严格短锁已迫使单块为零。",
+    "θ,η<1 且 H>1 可在几乎所有真实偶目标构造主量级差。",
+    "H<1 上界 O(ST/log N)，H=1, a<2b 上界 o(ST)。",
+    "临界 b>a 直接指数 b−a，b≤a<2b 用二矩频率碰撞得 a/2+b−sqrt(a²+a)，允许对数幂损失。"
+  ],
+  "pending": [
+    "临界 H=1 且 a≥2b，本文二矩估计不能给正幂。",
+    "Aquila 2611.01251v1 所称较早未刊手稿及附加完整证明未独立复核。",
+    "Reichardt 落地页暂未打开，已读对应 PDF。",
+    "未把无关搜索摘要当作采纳来源。"
+  ],
+  "checks": {
+    "status": "数值",
+    "method": "直接在集合分拆的锁形系数矩阵上做无除法整数消元，核商维数及单块能否非零。m=1..8、7 组负有理参数、r,s=0..m，共 1988 例。按端点逐对计数验证 1..30 个频率的间隙指数。",
+    "source": "import json,math,collections,functools,itertools\nfrom math import factorial as f,prod,gcd\n@functools.lru_cache(None)\ndef partitions(n,M=0):\n    return [()] if n==0 else [(v,)+p for v in range(1,min(n,M or n)+1) for p in partitions(n-v,v)]\ndef mult(p):\n    return f(sum(p))//prod(f(j)**n*f(n) for j,n in collections.Counter(p).items())\ndef insert(B,v):\n    v=dict(v)\n    while v:\n        i=min(v)\n        if i not in B:\n            B[i]=v\n            return True\n        t=B[i]\n        g=gcd(t[i],v[i])\n        p,q=t[i]//g,v[i]//g\n        v={j:x for j in set(t)|set(v) if (x:=p*v.get(j,0)-q*t.get(j,0))}\n    return False\ndef locks(m,a,b):\n    I={p:i for i,p in enumerate(partitions(m))}\n    for j in range(m,0,-1):\n        for c in partitions(m-j):\n            yield j,{I[tuple(sorted(c+p,reverse=True))]:mult(p)*(-a)**len(p)*b**(j-len(p)) for p in partitions(j)}\nout=[]\nfor a,b in [(1,1),(1,2),(2,1),(2,3),(3,2),(5,3),(7,2)]:\n    checks=success=0\n    for m in range(1,9):\n        P=partitions(m)\n        i=P.index((m,))\n        B={}\n        A=list(locks(m,-1,1))\n        Z=list(locks(m,a,b))\n        for r in range(m,-1,-1):\n            for j,v in A:\n                if j==r+1:insert(B,v)\n            C=dict(B)\n            for s in range(m,-1,-1):\n                for j,v in Z:\n                    if j==s+1:insert(C,v)\n                dim=sum(len(p)<=r and p[0]<=s for p in P)\n                assert len(P)-len(C)==dim\n                ok=insert(dict(C),{i:1})\n                assert ok==(m<=r*s-max(0,r-b)*max(0,s-a)),(a,b,m,r,s)\n                checks+=1\n                success+=int(ok)\n    out.append(dict(a=a,b=b,checks=checks,singleton_possible=success))\nfor l in range(1,31):\n    count=[0]*(l-1)\n    for i,j in itertools.combinations(range(l),2):\n        count[i]+=1\n        count[j-1]+=1\n    assert all(v==l for v in count)\nprint(json.dumps(out))",
+    "output": [
+      {
+        "a": 1,
+        "b": 1,
+        "checks": 284,
+        "singleton_possible": 120
+      },
+      {
+        "a": 1,
+        "b": 2,
+        "checks": 284,
+        "singleton_possible": 142
+      },
+      {
+        "a": 2,
+        "b": 1,
+        "checks": 284,
+        "singleton_possible": 142
+      },
+      {
+        "a": 2,
+        "b": 3,
+        "checks": 284,
+        "singleton_possible": 147
+      },
+      {
+        "a": 3,
+        "b": 2,
+        "checks": 284,
+        "singleton_possible": 147
+      },
+      {
+        "a": 5,
+        "b": 3,
+        "checks": 284,
+        "singleton_possible": 147
+      },
+      {
+        "a": 7,
+        "b": 2,
+        "checks": 284,
+        "singleton_possible": 147
+      }
+    ],
+    "replay": "python3 -B -c 'import json;exec(json.load(open(\"experiments/X51/reviews/jack-prior.json\"))[\"checks\"][\"source\"])'"
+  }
+}

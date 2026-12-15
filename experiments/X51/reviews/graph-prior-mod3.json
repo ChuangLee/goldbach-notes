@@ -1,0 +1,12 @@
+{
+  "id": "X51-graph-prior-mod3",
+  "base": "graph-prior.json core.line",
+  "grade": "推过",
+  "claim": "R>3 且 R³>3N/4，所有 p>3。N≡1 mod3 时，对任意候选子集均有 α=τ。N≡2 mod3 时，半素数边只在同余类内部，等式未必成立。",
+  "proof": "每个 n=qr 对应素因子图中的边，素数与素数平方用私有叶边。N≡1 mod3 时 qr 不为 0 或 1 mod3，必为 −1，故 q 与 r 颜色相反，平方被排除。叶边延用二分着色。子集即保留一部分边，Kőnig 定理给匹配数和最小点覆盖数相等。若 N≡2，则 qr 必为 1 mod3。一般地，所有子集都有 α=τ 恰等价于底图二分，因为任意奇圈边集的匹配数比最小点覆盖数少一。",
+  "example": "[数值] N=34394≡2 mod3，R=151。筛余 44 项，41 个反射素数，余三项是 151·157、151·163、157·163，对应 p=10687、9781、8803。它们组成三角形，α=42、τ=43、I=41、c=42。",
+  "experiment": {
+    "python": "import json\nd=json.load(open(\"experiments/X51/reviews/graph-prior.json\"))\nexec(d[\"experiment\"][\"python\"].split(\"a,b=[probe\")[0])\nx=probe(34394,151)\nT=[(p,n,f) for p,n,f in zip(x['P'],x['A'],x['factors']) if not prime(n)]\nassert T==[(8803,25591,(157,163)),(9781,24613,(151,163)),(10687,23707,(151,157))]\nassert [x[k] for k in ['G','I','c','alpha','tau']]==[41,41,42,42,43]\nprint(T)",
+    "replay": "python3 -B -c 'import json;exec(json.load(open(\"experiments/X51/reviews/graph-prior-mod3.json\"))[\"experiment\"][\"python\"])'"
+  }
+}

@@ -1,0 +1,128 @@
+[
+  {
+    "id": "X51-g-IP",
+    "title": "Iranmanesh & Praeger · Bipartite divisor graphs for integer subsets",
+    "url": "https://arxiv.org/pdf/0910.5396#page=4",
+    "locator": "§1 pp.1–2 定义 Γ(X)、Δ(X)、B(X)，§3.1 p.4 Lemma 3.1(a)–(d)",
+    "access": "preprint",
+    "borrow": "任意正整数集合的公共因子图、素因子图、整除二部图。三图连通分量个数相等，同侧点的二部距离为投影图距离的两倍。",
+    "gap": "本文允许任意整数集合。反射素数所形成的稠密分量还需算术分布输入。",
+    "links": {
+      "method": [
+        "X51"
+      ]
+    }
+  },
+  {
+    "id": "X51-g-GFG",
+    "title": "Bożek · Exceptional autonomous components of Goldbach factorization graphs",
+    "url": "https://arxiv.org/pdf/1909.09900#page=5",
+    "locator": "pp.5–7 Definition 2.1、Definition 2.2、GFG Properties 1–3、Theorem 2.6，比 Bozek-GFG 多读分量及弧的约束",
+    "access": "preprint",
+    "borrow": "对偶数 n 取有向弧 s→t 当且仅当 s 是 n−t 的素因子，权为其赋值。把同一目标的入邻居保留后可投影为公共因子图。",
+    "gap": "原稿的自主分量是入度为零的强连通分量。经共同入邻居投影并限制目标后，普通连通分量不再是上述对象。",
+    "links": {
+      "method": [
+        "X51"
+      ]
+    }
+  },
+  {
+    "id": "X51-g-Seg",
+    "title": "Bahboui · Centered Prime Segments, Modular Covering, and the Remaining Goldbach Proof Barrier",
+    "url": "https://www.preprints.org/manuscript/202610.2486",
+    "locator": "v1 §§7–8、11，Proposition 7.1、Corollaries 7.2–7.3、Proposition 8.1、Proposition 11.1，比 Centered-segments 多读互素与乘积段",
+    "access": "preprint",
+    "borrow": "直接讨论 q_i=E−p_i 的两两 gcd、深筛后互素、剩余质因子的覆盖重数与全部合数时的乘积下界。",
+    "gap": "文章讨论窄窗 H≤筛界等条件。本题主区间宽 N/12，次幂以下筛界不满足该窄窗前提。",
+    "links": {
+      "method": [
+        "X51"
+      ]
+    }
+  },
+  {
+    "id": "X51-g-SieveCoprime",
+    "title": "Sieving by coprime numbers · Erdős Problem 783 note",
+    "url": "https://terrytao.wordpress.com/wp-content/uploads/2026/02/erdos783-2.pdf#page=2",
+    "locator": "p.2 Lemma 2.1 与证明",
+    "access": "preprint",
+    "borrow": "任意两两互素集合中不超过 x 的合数只有 O(√x) 个。证明对每个合数注入一个至多 √x 的素因子，直接给 π(√x) 界。",
+    "gap": "用于本题需先确认反射素数与其它反射数互素。该引理本身不生产大量两两互素的候选。",
+    "links": {
+      "method": [
+        "X51"
+      ]
+    }
+  },
+  {
+    "id": "X51-g-Fund",
+    "title": "Tao · 254A, Notes 4: Some sieve theory",
+    "url": "https://terrytao.wordpress.com/2015/01/21/254a-notes-4-some-sieve-theory/",
+    "locator": "§1，式 (22)、Lemma 17、Corollary 19，网页第 346–348、421–436 行，比 Tao-sieve-shifts 多读基本引理",
+    "access": "text",
+    "borrow": "在 Mertens 型乘积上界之下，以平方自由模余项绝对值之和控制筛余数。维一固定大筛比给桥的下界，维二给近平衡因子带的上界。",
+    "gap": "筛比固定足够大。若试图逼近维一 s=2 必须改用线性筛。",
+    "links": {
+      "method": [
+        "X51"
+      ]
+    }
+  },
+  {
+    "id": "X51-g-Linear",
+    "title": "Tao · 254A, Supplement 5: The linear sieve and Chen’s theorem",
+    "url": "https://terrytao.wordpress.com/2015/01/29/254a-supplement-5-the-linear-sieve-and-chens-theorem-optional/",
+    "locator": "开头式 (1)–(3)，Theorem 2 式 (13)，比 M66-tao 多读线性筛的假设和余项",
+    "access": "text",
+    "borrow": "g(r)=1/r+O(1/r²) 一致、g(r)≤1−c 时，固定 s>2 有正下界，显式支付 d≤D 的平方自由余项。",
+    "gap": "若直接把所有 r|N 的局部密度置零，则式 (1) 未必一致。对这些奇素数额外筛 p≡1 mod r，可在下界中修复。",
+    "links": {
+      "method": [
+        "X51"
+      ]
+    }
+  },
+  {
+    "id": "X51-g-Pillai",
+    "title": "Hajdu & Szikszai · Common factors in series of consecutive terms of associated Lucas and Lehmer sequences",
+    "url": "https://www.fq.math.ca/Papers1/53-3/HajduSzikszai02172015.pdf#page=1",
+    "locator": "p.1 摘要与引言中 Pillai 序列及其参数定义",
+    "access": "text",
+    "borrow": "寻找一个与其余所有项互素的元素，等价于公共因子图存在孤点。",
+    "gap": "文中对连续项区块讨论可否出现无孤点现象及 Lucas 和 Lehmer 序列，不是变动平移下区间素数的反射。",
+    "links": {
+      "method": [
+        "X51"
+      ]
+    }
+  },
+  {
+    "id": "X51-g-Li",
+    "title": "Eric Li · An Average-Order Theorem for a Shifted Pairwise-Coprime Extremal Problem",
+    "url": "https://arxiv.org/pdf/2606.17955#page=1",
+    "locator": "p.1 摘要和开头对 M(n) 的定义",
+    "access": "preprint",
+    "borrow": "平移与两两互素同时出现，目标是对互素集 A 取 Σ_{a∈A}1/(n−a) 的上确界并估平均。",
+    "gap": "没有限制 n−a 恰为这段区间中的素数，且目标为带权稽核而非固定 n 的无权个数。",
+    "links": {
+      "method": [
+        "X51"
+      ]
+    }
+  },
+  {
+    "id": "X51-g-MO",
+    "title": "MathOverflow · Greatest number of coprime numbers between two numbers",
+    "url": "https://mathoverflow.net/questions/219003/greatest-number-of-coprime-numbers-between-two-numbers",
+    "locator": "回答中以最小素因子定义映射 f 的段落，网页第 71–75 行",
+    "access": "secondary",
+    "borrow": "对区间互素集按最小素因子注入，并引出 Erdős 的区间极值 F(n,k)。",
+    "gap": "上界未针对反射素数集合，不能代替生成独立合数集的算术证明。",
+    "links": {
+      "method": [
+        "X51"
+      ]
+    }
+  }
+]

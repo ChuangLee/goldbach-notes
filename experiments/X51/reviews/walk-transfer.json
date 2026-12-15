@@ -1,0 +1,543 @@
+{
+  "id": "X51-walk-transfer",
+  "date": "2026-12-16",
+  "review": "walk-transfer.md",
+  "status": "推过",
+  "scope": "全图先定。每个 N 任意无放回中心真 p 子袋，可读任意个根连通白同态，每图附至多 K 个自由黑边末梢。",
+  "conclusions": [
+    "最大整数直径等价于 P₂ 中的离散容量矩问题。",
+    "固定 j 容量有绝对平均收敛和指数主项。极限松弛的指数 1−log2。",
+    "K/(X loglog X/log X)^(1/5)→∞ 时无条件典型 o(ST)。",
+    "实数松弛中任意慢 K→∞ 的充要尾条件见式 (7)。真整数表上该条件充分。",
+    "原始读数下是否真有该尾控制尚未确定。合成反例并非真实素数反例。",
+    "一次黑出口公平抽签的精确未抽中概率、逐步归一化返回、发散模数整除测试均改变可辨性。"
+  ],
+  "local": [
+    "experiments/X51/walk.py graph(N), solve(N)",
+    "experiments/X51/reviews/delay-check.md §§1–4, (7)–(11)",
+    "experiments/X51/reviews/delay-check.json",
+    "experiments/X50/RESULTS.md §4",
+    "python3 -B x/kg recall '白图伙伴只有一枚白邻边的稀有分量在大余因子处是否还能污染任意固定阶的黑出口矩' --work X51",
+    "python3 -B x/kg prior 'truncated moments exponential tail Carleman'",
+    "python3 -B x/kg prior '白图 退出 同态 黑色'"
+  ],
+  "local_prior": [
+    "survey:M65-moments",
+    "fact:M65-moments.reopen",
+    "fact:M65-moments.shape",
+    "survey:X36-weight"
+  ],
+  "queries": [
+    "longest arithmetic progressions smooth integers least upper bound smooth numbers prime factors consecutive linear forms progression length s square root smooth",
+    "smooth numbers in arithmetic progressions high moments AP variance exceptional residue classes q>x^{1/2} dense friable y=x^(1/2) equidistribution Harper Drappeau Lichtman",
+    "high moments Barban Davenport Halberstam error arithmetic progression primes higher moments residue class q large Kowalski Soundararajan Lamzouri",
+    "multiplication table all residue classes prime product of small prime and integer p almost all prime moduli exceptions sieve Teräväinen Mikawa Harman",
+    "large sieve prime moduli sparse Q²/log Q additive inequality Baier Zhao upper bound Farey fractions",
+    "Meixner polynomials orthogonality discrete negative binomial geometric generating function NIST DLMF 18.19 18.23",
+    "Graph homomorphism counts rooted weighted graphs recovering node functions interpolation automorphism Lovasz normalization random walks",
+    "discrete Stieltjes indeterminate moment problem exp(-n^alpha) 1/2 integer support Stoyanov perturbation discrete Hardy condition density polynomials",
+    "Hardy condition Stieltjes moment determinate square root exponential proof cos transform arxiv",
+    "approximate degree of OR Chebyshev symmetric Boolean functions Nisan Szegedy OR query roots weighted approximation finite moments"
+  ],
+  "sources": [
+    {
+      "url": "https://users.renyi.hu/~gharcos/large_sieve.pdf#page=1",
+      "at": "Harcos, Theorem 1, (1)",
+      "used": "对素数模非零既约频率以间距 ≥1/(4P²) 应用，与前稿不同处在一模一行。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/math/0512228#page=6",
+      "at": "Stephan Baier, On the large sieve with sparse sets of moduli, §3 (12)–(13)",
+      "used": "所列 Wolke 素模大筛。N=Q^(1+δ),0<δ<1，可用 Q² loglog Q/((1−δ)log Q) 的常数。只在 P≥X^.55 且 P≤X^(.6+o(1)) 用，序列长度约 X。"
+    },
+    {
+      "url": "https://dlmf.nist.gov/18.19#T1",
+      "at": "DLMF Table 18.19.1, Meixner",
+      "used": "取第一个参数 1，几何权 β^j 的平方范数 β^−i/(1−β)。计算式 (6) 用归一化核和。"
+    },
+    {
+      "url": "https://dlmf.nist.gov/18.23#E4",
+      "at": "DLMF (18.23.4)",
+      "used": "生成式在负整数 −J 的系数界。"
+    },
+    {
+      "url": "https://doi.org/10.1137/S0040585X9798631X",
+      "at": "J. Stoyanov and G. D. Lin, Hardy’s condition in the moment problem for probability distributions, abstract also indexed at https://www.mathnet.ru/php/archive.phtml?wshow=paper&jrnid=tvp&paperid=4485&option_lang=rus",
+      "used": "正半轴指数平方根的充分性和一般分布意义下的最佳指数为已有事实。本文写出非负整数支撑和原始矩也可见的证明。"
+    },
+    {
+      "url": "https://homepages.cwi.nl/~lex/files/hom-final.pdf#page=1",
+      "at": "Freedman, Lovász, Schrijver, Reflection positivity, rank connectivity, and homomorphism of graphs, abstract, §1",
+      "used": "固定加权图上的同态函数和分块计数背景。根在白双点分量时直接按二分着色计算。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1609.08872#page=3",
+      "at": "Lachand, On the representation of friable integers by linear forms, abstract and delay-check §4, (11)",
+      "used": "只经前稿复用固定式数混合估计，未将其推广到增长式数。"
+    }
+  ],
+  "excluded": [
+    {
+      "url": "https://hexagonmath.org/pdf/2612.00201v1#page=1",
+      "at": "Korsky, Long Runs of Square-Root-Smooth Integers, Thm 1.1",
+      "reason": "构造步长 1 的一列长光滑段。这里要求大素数步长、另有一个中心素数，且问总容量尾部。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2304.11696#page=1",
+      "at": "Pascadi, Smooth numbers in arithmetic progressions to large moduli, abstract",
+      "reason": "分布水平 66/107 的叙述未直接给出本文双点例外类所需的任意加权高阶界。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2301.07679#page=1",
+      "at": "Matomäki and Teräväinen, Products of primes in arithmetic progressions, abstract",
+      "reason": "覆盖模 q 的两素数、三素数积结果没有 y<N 且最大素数 >√N 的联合条件。"
+    },
+    {
+      "url": "https://cseweb.ucsd.edu/~paturi/myPapers/pubs/Paturi_1992_stoc.pdf#page=1",
+      "at": "Paturi, On the Degree of Polynomials that Approximate Symmetric Boolean Functions, abstract",
+      "reason": "对称布尔函数的一致逼近不带算术容量，这里只用显式 Chebyshev 多项式。"
+    }
+  ],
+  "data_notes": [
+    "-2 无白边，-1 有白边但伴点白度超过 1，非负 j 为 P₂ 伴点出口数。",
+    "宽度是所有 N 分别最大化的计数差之和。实数 LP、整数宽度、逐行绝对误差上界分列。",
+    "thinned 使用固定 β=1/3 的 Meixner 核，expected_return 在所有白边中心上求和。",
+    "每档前后编号是散列样本列表首尾。另试过等距样本，会过采某些同余类，正式样本按固定 SHA-256 取模并线性消除碰撞。",
+    "synthetic 的向量是合成 Lagrange 对手，和 true_batches 区分。"
+  ],
+  "replay": "python3 -B -c 'import json; d=json.load(open(\"experiments/X51/reviews/walk-transfer.json\")); exec(d[\"python\"]); assert run()==d[\"results\"]; print(\"ok\")'",
+  "python": "from bisect import bisect_left,bisect_right\nfrom collections import Counter\nfrom fractions import Fraction\nfrom itertools import combinations,product\nimport math\nimport sys\nimport hashlib,json\nfrom pathlib import Path\n\ndef arithmetic(max_n):\n    lp=[0]*(max_n+1); primes=[]\n    for i in range(2,max_n+1):\n        if not lp[i]:\n            primes.append(i)\n            for x in range(i,max_n+1,i): lp[x]=i\n    def row(N):\n        # Genuine p in the center, no trial selection by the truth label.\n        Y=math.isqrt(N); out={}; A=Counter()\n        for p in primes[bisect_right(primes,N//3):bisect_left(primes,N//2)]:\n            q=lp[N-p]\n            if q<=Y:\n                out[p]=-2\n                continue\n            assert N%q\n            cap=(N//q+1)//2\n            A[cap]+=1\n            assert (cap==1)==(q==N-p)\n            if all(N-a*q==p or lp[N-a*q]<=Y for a in range(1,N//q+1,2)):\n                out[p]=cap-1\n            else:out[p]=-1\n        return out,A\n    return row\n\ndef exact_real_width(C,K):\n    js=sorted(j for j in C if j>0)\n    if len(js)<=K:return Fraction()\n    def error(roots):\n        return sum(C[j]*abs(math.prod(Fraction(x-j,x) for x in roots)) for j in js)\n    return min(Fraction(C[0]),min(error(t) for t in combinations(js,K)))\n\ndef exact_integer_width(C,K,upper):\n    if K==0 or upper<1:return int(upper)\n    js=sorted(j for j in C if j>=0 and C[j])\n    bas,rest=js[:K+1],js[K+1:]\n    coeff=[[-math.prod(Fraction(j-u,i-u) for u in bas if u!=i) for j in rest] for i in bas]\n    target=int(upper)\n    best=0\n    den=math.lcm(*(c.denominator for a in coeff for c in a))\n    M=[[int(c*den) for c in a] for a in coeff]\n    for vv in product(*(range(C[j],-C[j]-1,-1) for j in rest)):\n        basic=[sum(c*q for c,q in zip(a,vv)) for a in M]\n        if basic[0]<=best*den:continue\n        if all(t%den==0 and abs(t)<=C[i]*den for i,t in zip(bas,basic)):\n            best=basic[0]//den\n            if best==target:break\n    return best\n\ndef meixner_kernel(j,K,beta=Fraction(1,3)):\n    # M_i(j;1,beta)=sum_t binom(j,t)binom(i,t)(1-1/beta)^t.\n    def M(i):\n        return sum(math.comb(i,t)*math.comb(j,t)*(1-1/beta)**t for t in range(1+min(i,j)))\n    return sum(beta**i*M(i) for i in range(K+1))/sum(beta**i for i in range(K+1))\n\ndef batch(row,bits=18,count=48):\n    lo=2**bits\n    Ns=[lo+2*(int.from_bytes(hashlib.sha256(('walk.'+str(bits)+'.'+str(i)).encode('ascii')).digest()[:6],'big')%(lo//2)) for i in range(count)]\n    used=set()\n    for i,n in enumerate(Ns):\n        while n in used:n=lo+(n-lo+2)%lo\n        Ns[i]=n\n        used.add(n)\n    assert len(set(Ns))==count\n    C=Counter();W=Counter(); data=[]\n    widths=[Fraction() for _ in range(7)]; iw=[0]*7\n    for N in Ns:\n        out,A=row(N)\n        c=Counter(out.values())\n        C.update(c);W.update(A)\n        data.append([N,sorted(c.items())])\n        for k in range(len(widths)):\n            ub=exact_real_width(c,k)\n            widths[k]+=ub\n            iw[k]+=exact_integer_width(c,k,ub)\n    digest=hashlib.sha256(json.dumps(data,separators=(',',':')).encode('ascii')).hexdigest()\n    return dict(bits=bits,count=count,first=Ns[0],last=Ns[-1],histogram={str(j):C[j] for j in sorted(C)},\n        checksum=digest,integer_width_totals_k0_to_6=iw,LP_width_totals_k0_to_6=[str(v) for v in widths],\n        binom_abs_errors_k0_to_6=[sum(v*math.comb(j-1,k) for j,v in C.items() if j>k) for k in range(7)],\n        thinned_kernel_abs_k0_to_6=[round(float(sum(Fraction(v,2**j)*abs(meixner_kernel(j,k)) for j,v in C.items() if j>=1)),6) for k in range(7)],\n        expected_return_abs_errors_k2_k4_k8=[round(sum(v/j**k for j,v in W.items() if j>1),6) for k in (2,4,8)],\n        high_j=sorted([[N,max(j for j,v in hist)] for N,hist in data],key=lambda a:(-a[1],a[0]))[:4])\n\ndef adverse(K):\n    d=3; B=max(32,K**2)\n    js=list(range(d+1))+[B**i for i in range(1,K-d+2)]\n    v=[math.prod(Fraction(-u,j-u) for u in js[1:] if u!=j)*(-1 if j else 1) for j in js]\n    assert v[0]==1\n    mult=math.lcm(*(a.denominator for a in v))\n    z=[int(a*mult) for a in v]\n    assert all(sum(x*j**k for j,x in zip(js,z))==0 for k in range(K+1))\n    assert all(abs(v[i])*j**3<=32 for i,j in enumerate(js) if i>d)\n    return dict(K=K,js=js,integer_delta=z,total=sum(x for x in z if x>0),difference=z[0])\n\ndef run():\n    assert all(meixner_kernel(0,k)==1 for k in range(7))\n    row=arithmetic(2**20)\n    sys.path.insert(0,str(Path('experiments/X51').resolve()))\n    import walk\n    cross=0\n    for N in range(40,402,2):\n        vals,A=row(N)\n        nodes,Y,b,roots=walk.graph(N)\n        truth={p:-2 if not Y[p] else -1 if len(Y[Y[p][0]])!=1 else b[Y[p][0]] for p in roots}\n        assert vals==truth\n        assert A==Counter(len(Y[q])+b[q] for p in roots for q in Y[p])\n        cross+=len(roots)\n    return dict(checked_roots=cross,true_batches=[batch(row,b) for b in [12,15,17,19]],synthetic=[adverse(i) for i in (3,4,5,6,8)])\n",
+  "results": {
+    "checked_roots": 1314,
+    "true_batches": [
+      {
+        "bits": 12,
+        "count": 48,
+        "first": 8036,
+        "last": 6004,
+        "histogram": {
+          "-2": 1601,
+          "-1": 3292,
+          "0": 1540,
+          "1": 69,
+          "2": 41,
+          "3": 3,
+          "4": 1
+        },
+        "checksum": "8d0e46be8109003ec77f24c31d194898ed1d9035d9e737541a459b7340a1199d",
+        "integer_width_totals_k0_to_6": [
+          114,
+          18,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "LP_width_totals_k0_to_6": [
+          "114",
+          "99/4",
+          "1/3",
+          "0",
+          "0",
+          "0",
+          "0"
+        ],
+        "binom_abs_errors_k0_to_6": [
+          114,
+          50,
+          6,
+          1,
+          0,
+          0,
+          0
+        ],
+        "thinned_kernel_abs_k0_to_6": [
+          45.1875,
+          17.5,
+          10.485577,
+          5.55,
+          2.72469,
+          1.277473,
+          0.571992
+        ],
+        "expected_return_abs_errors_k2_k4_k8": [
+          153.478247,
+          23.784772,
+          1.144687
+        ],
+        "high_j": [
+          [
+            7708,
+            4
+          ],
+          [
+            5694,
+            3
+          ],
+          [
+            7322,
+            3
+          ],
+          [
+            7406,
+            3
+          ]
+        ]
+      },
+      {
+        "bits": 15,
+        "count": 48,
+        "first": 35676,
+        "last": 34628,
+        "histogram": {
+          "-2": 10013,
+          "-1": 21253,
+          "0": 7171,
+          "1": 317,
+          "2": 229,
+          "3": 25,
+          "4": 9,
+          "5": 2,
+          "7": 1
+        },
+        "checksum": "819fe1c06f2c8724fc7f84a701e89fbea710f93fa0213a02bcf4fb7deb0d2144",
+        "integer_width_totals_k0_to_6": [
+          583,
+          159,
+          29,
+          0,
+          0,
+          0,
+          0
+        ],
+        "LP_width_totals_k0_to_6": [
+          "583",
+          "2035/12",
+          "3623/105",
+          "18/7",
+          "0",
+          "0",
+          "0"
+        ],
+        "binom_abs_errors_k0_to_6": [
+          583,
+          320,
+          79,
+          37,
+          17,
+          6,
+          1
+        ],
+        "thinned_kernel_abs_k0_to_6": [
+          219.507812,
+          81.488281,
+          51.150841,
+          27.758594,
+          13.907735,
+          6.672004,
+          3.045395
+        ],
+        "expected_return_abs_errors_k2_k4_k8": [
+          676.845081,
+          102.402765,
+          4.865733
+        ],
+        "high_j": [
+          [
+            59714,
+            7
+          ],
+          [
+            41582,
+            5
+          ],
+          [
+            50460,
+            5
+          ],
+          [
+            35952,
+            4
+          ]
+        ]
+      },
+      {
+        "bits": 17,
+        "count": 48,
+        "first": 168954,
+        "last": 240840,
+        "histogram": {
+          "-2": 34224,
+          "-1": 76411,
+          "0": 22635,
+          "1": 913,
+          "2": 632,
+          "3": 75,
+          "4": 18,
+          "5": 4,
+          "6": 1,
+          "7": 1
+        },
+        "checksum": "82120ade94a49fae21d4d3ae4bd73de0e424bcfac2d90083a0416e0605be9c21",
+        "integer_width_totals_k0_to_6": [
+          1644,
+          482,
+          94,
+          0,
+          0,
+          0,
+          0
+        ],
+        "LP_width_totals_k0_to_6": [
+          "1644",
+          "2963/6",
+          "2186/21",
+          "383/70",
+          "0",
+          "0",
+          "0"
+        ],
+        "binom_abs_errors_k0_to_6": [
+          1644,
+          863,
+          178,
+          64,
+          24,
+          7,
+          1
+        ],
+        "thinned_kernel_abs_k0_to_6": [
+          625.148438,
+          234.300781,
+          145.733774,
+          78.486719,
+          39.098722,
+          18.736221,
+          8.559276
+        ],
+        "expected_return_abs_errors_k2_k4_k8": [
+          2003.909639,
+          299.687612,
+          14.212
+        ],
+        "high_j": [
+          [
+            241948,
+            7
+          ],
+          [
+            234290,
+            6
+          ],
+          [
+            137656,
+            5
+          ],
+          [
+            215734,
+            5
+          ]
+        ]
+      },
+      {
+        "bits": 19,
+        "count": 48,
+        "first": 607536,
+        "last": 896834,
+        "histogram": {
+          "-2": 127927,
+          "-1": 289168,
+          "0": 74135,
+          "1": 3329,
+          "2": 2142,
+          "3": 331,
+          "4": 72,
+          "5": 14,
+          "6": 2,
+          "7": 1,
+          "8": 1
+        },
+        "checksum": "c4a4e85634f984981fb5c348624acb909c60f87178149832aaf2f005568ffc1f",
+        "integer_width_totals_k0_to_6": [
+          5892,
+          1832,
+          425,
+          36,
+          0,
+          0,
+          0
+        ],
+        "LP_width_totals_k0_to_6": [
+          "5892",
+          "22121/12",
+          "6397/15",
+          "401/7",
+          "27/10",
+          "0",
+          "0"
+        ],
+        "binom_abs_errors_k0_to_6": [
+          5892,
+          3099,
+          687,
+          203,
+          74,
+          29,
+          8
+        ],
+        "thinned_kernel_abs_k0_to_6": [
+          2246.355469,
+          858.1875,
+          524.80619,
+          278.829687,
+          137.893756,
+          66.177885,
+          30.326778
+        ],
+        "expected_return_abs_errors_k2_k4_k8": [
+          6760.827273,
+          1030.223806,
+          49.071667
+        ],
+        "high_j": [
+          [
+            1042202,
+            8
+          ],
+          [
+            879530,
+            7
+          ],
+          [
+            835154,
+            6
+          ],
+          [
+            969160,
+            6
+          ]
+        ]
+      }
+    ],
+    "synthetic": [
+      {
+        "K": 3,
+        "js": [
+          0,
+          1,
+          2,
+          3,
+          32
+        ],
+        "integer_delta": [
+          4495,
+          -13920,
+          14384,
+          -4960,
+          1
+        ],
+        "total": 18880,
+        "difference": 4495
+      },
+      {
+        "K": 4,
+        "js": [
+          0,
+          1,
+          2,
+          3,
+          32,
+          1024
+        ],
+        "integer_delta": [
+          799706668145,
+          -2478931804160,
+          2564069285888,
+          -885027799040,
+          183649312,
+          -145
+        ],
+        "total": 3363959603345,
+        "difference": 799706668145
+      },
+      {
+        "K": 5,
+        "js": [
+          0,
+          1,
+          2,
+          3,
+          32,
+          1024,
+          32768
+        ],
+        "integer_delta": [
+          401886074160036138774255,
+          -1245805011485686140764160,
+          1288630792493712074080256,
+          -444804236775641120243712,
+          92381682798214283264,
+          -75219168291360,
+          2161457
+        ],
+        "total": 1690609248336546429299232,
+        "difference": 401886074160036138774255
+      },
+      {
+        "K": 6,
+        "js": [
+          0,
+          1,
+          2,
+          3,
+          36,
+          1296,
+          46656,
+          1679616
+        ],
+        "integer_delta": [
+          31590287765806360497101737767017919876124375,
+          -97556024345967287729776924511541889034354688,
+          100505141675069065300530971484518818897920000,
+          -34544373565279767736098644887277495255040000,
+          4968472944417072271285580866816310956032,
+          -2572787446386364474304550471211968,
+          42357939059636861527816092,
+          -18916481852209843
+        ],
+        "total": 132100397913819842912261933892040416612816499,
+        "difference": 31590287765806360497101737767017919876124375
+      },
+      {
+        "K": 8,
+        "js": [
+          0,
+          1,
+          2,
+          3,
+          64,
+          4096,
+          262144,
+          16777216,
+          1073741824,
+          68719476736
+        ],
+        "integer_delta": [
+          371048445457014081902273926507750233510493874799576060469374222340736559062077971737620737243485338105964625,
+          -1131094838367377346634077618800603772662183143151190365341284252541407478880919181306015354012294963473154048,
+          1149623495845197632462584364322797785270397027292678386083875379546866269807545840848309448328346876248064000,
+          -389586597321578674055472309634261329762555258537776833423036903410982025016077930425255939929588187004928000,
+          9494387267599386823389927539361555118359307307865198184703666233972461697066545750139206451038057922560,
+          -523293062618523336741447922682407895999567946166712970514028271877319607606602280606337981218816,
+          486771013526253302343006561563563035188309574849232906667248703209878668546047402311680,
+          -7083290931459986319328894015060588096088362486871709130934801763870420762624,
+          1610160220817885945438681892060973021652443406903646545369117760,
+          -5631056368305767599846439324779326222486303317137
+        ],
+        "total": 1520681435689479313752168451771613633638352269571286095604508560567367926298961149487333610350475845183380625,
+        "difference": 371048445457014081902273926507750233510493874799576060469374222340736559062077971737620737243485338105964625
+      }
+    ]
+  }
+}

@@ -1,0 +1,1007 @@
+{
+  "id": "X51-walk-prior",
+  "date": "2026-12-16",
+  "proof": "walk-prior.md",
+  "status": "推过",
+  "question": "在由真实反射整数生成的图上，任意同根黑叶预算与更强的匿名输出何时有相同盲区？给定有限精度时，一般解析通道需多少位？",
+  "scope": "白图和全表类别先固定，随后任意无放回选择中心根。自由黑末梢无标签。模型允许所有目录标量并精确后处理，若限精度，舍入只在每个指定通道最终原始和处。所有密度均相对于 [X,2X] 偶数。",
+  "local": [
+    "python3 -B x/kg recall '允许任意连通白图的定根同态和有限黑边读数，先按地址后非线性判定有能力提升' --work X51",
+    {
+      "cmd": "python3 -B x/kg prior 'graph homomorphism'",
+      "result": "survey:M58-loop"
+    },
+    {
+      "cmd": "python3 -B x/kg prior 'Weisfeiler'",
+      "result": "无"
+    },
+    {
+      "cmd": "python3 -B x/kg prior 'graph neural networks'",
+      "result": "paper:X34-LongShort，非本题"
+    },
+    {
+      "cmd": "python3 -B x/kg prior 'homomorphism counting'",
+      "result": "survey:M58-loop"
+    },
+    {
+      "cmd": "python3 -B x/kg prior 'moment matching'",
+      "result": "il:812b8e"
+    },
+    {
+      "cmd": "python3 -B x/kg prior 'aggregate queries'",
+      "result": "X32, X29, X49"
+    },
+    {
+      "cmd": "python3 -B x/kg prior 'low degree polynomial'",
+      "result": "M62-weight"
+    },
+    {
+      "cmd": "python3 -B x/kg prior 'Blackwell'",
+      "result": "M66, X32, X34"
+    },
+    {
+      "cmd": "python3 -B x/kg prior 'Prouhet'",
+      "result": "survey:M65-moments"
+    },
+    {
+      "cmd": "python3 -B x/kg prior 'existential counting'",
+      "result": "M58, X34, M63"
+    }
+  ],
+  "queries": [
+    "graph polynomial homomorphism counts graph neural networks expressivity",
+    "\"homomorphism counts\" \"node features\" degree polynomial bounded source graphs activation weighted homomorphisms Weisfeiler leman GNN",
+    "polynomial GNN graph neural networks vertex features polynomial expressive power homomorphism counts graph signal equivariant polynomials arxiv",
+    "bounded degree graph homomorphism counts Weisfeiler Leman trees logic star degree moment WL expressiveness graph attributes marking graph neural networks",
+    "moments power sums symmetric polynomial multiset expressivity neural networks bounded degree cardinality injectivity Deep Sets Prouhet",
+    "aggregate query determinacy bag semantics count query views existential quantification graph homomorphism number of distinct answers arxiv",
+    "SQL squash zero test semiring aggregation homomorphism bag provenance DISTINCT expressible semiring algebra negative projection UCQ counting",
+    "homomorphism counts trees logic graph GNN expressivity color refinement tree counts bounded depth weighted labels Grohe Rattan arxiv",
+    "The logical expressiveness of graph neural networks graded modal logic counting classifiers ReLU theorem arxiv Barceló",
+    "polynomial approximation moment matching mass at origin support size estimator zero Wu Yang minimax moment problem polynomial approximation",
+    "Prouhet Tarry Escott signed bounded integer coefficients polynomials order vanishing at 1 equivalence multiplicity rational Letac Borwein Erdelyi lower bound",
+    "weighted homomorphisms graph neural networks continuous features rooted marked graphs polynomial moments bounded degree tree homomorphism variable message passing",
+    "Erdelyi zeros at 1 polynomials restricted coefficients l1 ratio multiplicity sqrt n log L Coppersmith Rivlin discrete pnorm lower bounds",
+    "arXiv multiplicity zeros at one restricted coefficients polynomial Erdelyi Coppersmith Rivlin Krylov bounded L1",
+    "SPES U-Semiring squash semantics SQL equivalence distinct arbitrary value positive polynomials bag natural numbers query languages",
+    "invariant theory symmetric group power sums multisymmetric polynomials characteristic zero polynomial generation theorem Vaccarino arxiv",
+    "homomorphism expressiveness graph polynomial activation ReLU unbounded constant depth exact non-uniform integer node classification logic universal embeddings arxiv",
+    "\"Graph neural networks with polynomial activations have limited expressivity\" multiset construction Prouhet star counting GNN paper graph theory",
+    "\"Prouhet\" graph neural networks expressivity tree power sums polynomial activations \"GNN\" arxiv",
+    "\"On the Power of Graph Neural Networks\" polynomial activations limitations constant node features trivial arxiv",
+    "rooted graphs homomorphism counting degree \"polynomial\" feature conditioning invariant neural graph polynomials Prouhet stars",
+    "longest arithmetic progression smooth numbers smoothness \"arithmetic progression\" large prime factor greatest prime factor arithmetic progression product Shorey Tijdeman",
+    "greatest prime factor product arithmetic progression length n lower bound n^(1+delta) Balasubramanian Shorey Ramachandra large prime factors arithmetic progressions",
+    "long arithmetic progressions of y-smooth numbers bounded step maximum gap rough numbers smooth in residue class prime modulus largest prime factor arithmetic progression composite square root number theory",
+    "prime in product set interval every residue modular inverse Kloosterman exponential sums over primes p^(1+epsilon) Iwaniec Garaev residues p equations small integers",
+    "graph neural networks polynomial moment power sums rooted trees expressiveness Barceló Lemma equal sums depth-two trees GNN degree counting logic",
+    "exponential sums inverses primes modulo prime q Kloosterman sums over primes bounds exponent 31/32 Fouvry Shparlinski Garaev Baker Korolev",
+    "site:arxiv.org Kloosterman sums over primes exponent 7/8 modulo prime reciprocal exponential sums Bourgain Baker Fouvry Irving",
+    "distribution of inverses of primes arithmetic progression rectangle all residues product x prime y small variable least big prime in arithmetic progressions Kloosterman",
+    "incomplete Kloosterman sums over primes X=q strongest exponent 2026 modular inverses power savings Type II estimates trace function arxiv",
+    "\"Kloosterman sums with prime\" Garaev 15/16 improvement Baker Shparlinski 2026 reciprocals primes 13/14 exponent bound",
+    "\"Kloosterman sums\" Garaev \"15/16\" sums of reciprocals prime bounds 2024 arxiv prime modulus prime variables improved reciprocal sum",
+    "\"p^{-1}\" \"Kloosterman sums with primes\" Bourgain Garaev Korolev 2025 2026 bound arxiv prime modular inverses 15/16",
+    "\"primes\" Shparlinski congruence px ≡ a modulo m small x prime p solutions restricted interval inverse primes products modular hyperbolas",
+    "least P2 number almost prime in arithmetic progression multiplicative representation every residue as product prime times small integers Walker Linnik Chen Rosser prime modulus exponent",
+    "\"additive divisor\" \"Fouvry and Shparlinski\" congruence \"Kloosterman sums\" Lemma x 15/16 quadratic form ternary primes p1p2 p2p3",
+    "\"largest prime factor\" \"arithmetic progression\" residue classes Kloosterman modular hyperbola Hooley exponent smooth numbers xy=q",
+    "\"greatest prime factor\" \"arithmetic progression\" Kloosterman sums product arithmetic progressions power lower bounds arxiv Luca Sylvester",
+    "\"largest prime divisor\" \"arithmetic progression\" Kloosterman sums N+aq primes Harman Baker Brun sieve short arithmetic progressions product power",
+    "\"Kloosterman\" \"greatest prime factor\" arithmetic progressions large prime factors linear polynomial Chebyshev Hooley short intervals gap smooth",
+    "\"sieve\" \"modular hyperbolas\" primes Kloosterman products Shparlinski Garaev short intervals residue classes distribution modular inverses sieve",
+    "\"large prime factors\" \"arithmetic progressions\" \"least\" modulo q x = a mod q P+(n) smoothness largest prime y Harman conjecture",
+    "Ford sieve methods upper bound Selberg sieve theorem 2023 lecture notes pdf sieve dimension one asymptotic sum of 1/phi",
+    "site:arxiv.org modular hyperbolas Shparlinski Theorem rectangle intervals distribution Kloosterman m exponent 1/2+o(1)",
+    "\"smooth numbers\" \"arithmetic progressions\" \"greatest\" \"Kloosterman\" exceptional sets long arithmetic progression numbers no large prime factors ratio modulus Pomerance",
+    "\"longest arithmetic progression\" \"smooth\" numbers y-smooth sequence prime gap largest prime factor smooth numbers smoothness consecutive multiples arithmetic progression smooth",
+    "\"Multiplicative functions in short arithmetic progressions\" uniform maximum residue class smooth numbers arxiv",
+    "\"largest prime factor\" \"Kloosterman\" \"arithmetic progressions\" power short intervals multiplication table Vinogradov Meurman Harman prime divisor linear polynomials product k members AP",
+    "site:arxiv.org divisor function arithmetic progressions breaking 2/3 barrier individual moduli prime 2026 Kloosterman bilinear terms prime q",
+    "site:arxiv.org individual prime moduli distribution modular hyperbola power savings Weil sums of Kloosterman short intervals individual moduli divisor function 2/3",
+    "site:arxiv.org incomplete Kloosterman sums prime moduli individual square root barrier divisor function prime q large 2025 best 2026 axiomatized",
+    "\"Selberg\" \"upper bound\" sieve weights \"Theorem\" dimension 1 2 log D notes pdf Terry Tao Kedlaya sieve Selberg small weights",
+    "Kleinbock Margulis nondegenerate manifolds simultaneous approximation extremal Veronese curve VWA Sprindzhuk theorem pdf arxiv",
+    "Banaszczyk transference theorem covering radius shortest dual lattice product n/2 proof Regev lattice lecture notes pdf",
+    "geometry of numbers covering radius successive minima dual lattice inequalities Jarnik non-homogeneous inhomogeneous transference theorem lattice shortest vector arxiv",
+    "\"power sums\" \"transcendental\" graph neural networks multiset injective powers rational nonlinear explicit precision one scalar sum neural networks injective discrete multiset",
+    "finite precision GNN graph neural networks logarithmic precision limitations sum pooling DeepSets moment injectivity stability graph learning arxiv",
+    "\"finite precision\" \"injectivity\" embeddings multiset Deep Sets neural moment graph arithmetic memory limitations aggregation GNN one neuron",
+    "single statistic sum of function values lossless countable set multisets arbitrary cardinality transcendental embedding countable multisets encoding GIN Hamel basis exact arithmetic",
+    "\"multisets\" \"linearly independent over\" \"sum\" aggregation Deep Sets graph neural networks rational independent cardinality multiset encoding injectivity",
+    "\"multisets\" \"linearly independent over\" \"rationals\" graph neural network sum function deep sets rationally independent functions countable finite injective multiset",
+    "\"rationally independent\" \"multiset\" aggregation neural injective invariance graph neural network moment injective",
+    "\"precision\" \"injective\" graph sum network multiset exponential embeddings instability GIN softmax Lipschitz inverse Holder unbounded multisets multiset hash",
+    "\"finite precision\" \"multisets\" GNN sum exponential hash O(log n) expressive power precision limitations arxiv graph neural networks color refinement",
+    "Kleinbock Margulis Wang Yushchanka Rychkov matrix strongly extremal manifolds product matrices independent nondegenerate rows Diophantine approximation arxiv Theorem",
+    "Bernik Kleinbock Margulis nonplanarity product matrix nondegenerate manifolds rows multiple strongly extremal systems linear forms weak nonplanarity arxiv",
+    "2026 graph neural networks precision bit logarithmic precision WL GNN activation upper and lower bounds neural multiset computation arxiv birthday collision injectivity",
+    "\"On dimensionality of feature vectors in MPNNs\" precision bits lower bound arxiv 2025 2026 counterexamples graph features"
+  ],
+  "conclusions": [
+    {
+      "id": "support",
+      "statement": "D_j 为 (j+1/2,(4j+6)/3) 中的奇整数。随机 J 取有至少一个 s∈D_j 不被任一活跃奇素数整除的 j。奇素数 ℓ 独立以 1/ℓ 的概率活跃。出现 j≥h 不可用的概率 O(exp(−ch))。",
+      "locator": "§§1–2 (1)、(7)"
+    },
+    {
+      "id": "tail",
+      "statement": "固定任意目录，含总数。最大同读数目标差为正和超过任意趋零正数乘 ST 的密度都为 Pr[v0 ∈ span_Q{v_j:j∈J}]，等于一当且仅当任意尾部都能合成零列。",
+      "locator": "§2 (3)–(6)"
+    },
+    {
+      "id": "width",
+      "statement": "任意白图不变操作、非 P₂ 根选择完全公开及对 P₂ 伴点总次数 K 的读数，最坏误差同自由黑叶同态。一次逐根 ReLU(2A1−A²1−Ab) 精确。",
+      "locator": "§3 (8)–(9)"
+    },
+    {
+      "id": "generic",
+      "statement": "m 个含 0 在内且每类容量至少 cST 的固定类，精确保留 0..K 阶矩并给 r 个独立参数的实解析非多项式通道。一般位置的临界绝对精度指数 B*=max(m−K−1−r,0)/r。B>B* 注入。0<B<B* 有主量级差的舍入碰撞或有界误差重叠。全表用任意固定逆多项式精度都盲。",
+      "locator": "§4 (10)–(13)",
+      "boundary": "B=B*>0 的对数因子、参数相关、舍入前可随 N 自由放大、每个候选根处先舍入均未判。"
+    },
+    {
+      "id": "exact",
+      "statement": "全部偶数所需黑叶次数 K_exact≪ε N^{1−√(5/8)+ε}，由伴点 Q≥N^{√(5/2)−1−ε} 和 Erdélyi 2.2。",
+      "locator": "附录 (14)–(16)",
+      "boundary": "不计白树大小、标量查询次数与数值代价，不主张最优。"
+    }
+  ],
+  "read": [
+    {
+      "id": "X51-wp-logic",
+      "title": "P. Barceló, F. Geerts, M. Lanzinger, K. Pakhomenko & J. Van den Bussche · A Logical View of GNN-Style Computation and the Role of Activation Functions",
+      "url": "https://arxiv.org/pdf/2512.19332",
+      "pages": [
+        "https://arxiv.org/pdf/2512.19332#page=5",
+        "https://arxiv.org/pdf/2512.19332#page=6"
+      ],
+      "locator": "PDF pp.5–6，Theorems 3.3, 4.2、Corollary 4.3，原文行 253–259、290–321",
+      "access": "preprint",
+      "borrow": "仿射消息表达可化为各长度游走数及端点特征和的线性组合。带计数模态逻辑能嵌入有 ReLU 的布尔查询。",
+      "gap": "给的是带根图上的数值或布尔查询。是否在读出前给每根阈值以及匿名跨根求和另行规定。",
+      "links": {
+        "method": [
+          "X51"
+        ]
+      }
+    },
+    {
+      "id": "X51-wp-act",
+      "title": "S. Khalife & A. Basu · On the Power of Graph Neural Networks and the Role of the Activation Function",
+      "url": "https://arxiv.org/pdf/2307.04661",
+      "pages": [
+        "https://arxiv.org/pdf/2307.04661#page=5",
+        "https://arxiv.org/pdf/2307.04661#page=6"
+      ],
+      "locator": "arXiv v6，PDF p.5 Theorems 3–4，pp.5–7 §3 与 Lemma 1",
+      "access": "preprint",
+      "borrow": "固定轮数的分片多项式聚合存在两棵深度二无色树，根能由两轮颜色细化分开。给定若干指数类激活有相反正例。",
+      "gap": "不同输入树随网络和轮数选择，没有强迫一个指定坐标变化，不能推出这里同一公开整图上识别黑度零的限制。",
+      "links": {
+        "method": [
+          "X51"
+        ]
+      }
+    },
+    {
+      "id": "X51-wp-lost",
+      "title": "E. Rosenbluth · Lost in Aggregation. On a Fundamental Expressivity Limit of Message-Passing Graph Neural Networks",
+      "url": "https://arxiv.org/pdf/2603.14846",
+      "pages": [
+        "https://arxiv.org/pdf/2603.14846#page=7",
+        "https://arxiv.org/pdf/2603.14846#page=9",
+        "https://arxiv.org/pdf/2603.14846#page=10"
+      ],
+      "locator": "arXiv 2603.14846，PDF pp.7、9–10，Definition 3.2，Theorem 3.8，Lemma 3.9",
+      "access": "preprint",
+      "borrow": "通过聚合值及其公共分母的位长限制对数聚合，证明固定网络在布尔特征图上的区分类数为多项式量级，并与两层星比较。",
+      "gap": "不能从输出范围的大小推出素数行计数必然变动，且本文一般解析通道只在标量总和处限精度。",
+      "links": {
+        "method": [
+          "X51"
+        ]
+      }
+    },
+    {
+      "id": "X51-wp-tree",
+      "title": "H. Dell, M. Grohe & G. Rattan · Lovász Meets Weisfeiler and Leman",
+      "url": "https://arxiv.org/pdf/1802.08876",
+      "pages": [
+        "https://arxiv.org/pdf/1802.08876#page=3",
+        "https://arxiv.org/pdf/1802.08876#page=4"
+      ],
+      "locator": "PDF pp.3–4，Theorems 1,2，原文行 121–148",
+      "access": "preprint",
+      "borrow": "无标记整图上树同态相同等价于颜色细化不分及分数同构，路径同态相同等价于同一方程组有实解。",
+      "gap": "没有限制一个指定边色的使用次数，输入也非同一图不同根袋。walk-check 已另引其引理 7。",
+      "links": {
+        "method": [
+          "X51"
+        ]
+      }
+    },
+    {
+      "id": "X51-wp-eq",
+      "title": "O. Puny, D. Lim, B. Kiani, H. Maron & Y. Lipman · Equivariant Polynomials for Graph Neural Networks",
+      "url": "https://arxiv.org/pdf/2302.11556",
+      "pages": [
+        "https://arxiv.org/pdf/2302.11556#page=3"
+      ],
+      "locator": "PDF p.3，Theorem 2.1，(3)，行 200–214",
+      "access": "preprint",
+      "borrow": "以带指定有序点对的有向多重图和张量求和给矩阵输入的等变图多项式基。",
+      "gap": "该次数同时计入全部输入矩阵因子。这里白图和非两点分量可作任意系数，次数只限制可互换伴点的黑数。",
+      "links": {
+        "method": [
+          "X51"
+        ]
+      }
+    },
+    {
+      "id": "X51-wp-sym",
+      "title": "F. Vaccarino · The ring of multisymmetric functions",
+      "url": "https://www.numdam.org/item/AIF_2005__55_3_717_0.pdf",
+      "pages": [
+        "https://www.numdam.org/item/AIF_2005__55_3_717_0.pdf#page=2",
+        "https://www.numdam.org/item/AIF_2005__55_3_717_0.pdf#page=4"
+      ],
+      "locator": "Ann. Inst. Fourier 55，印页 717、719，Theorem 1，PDF pp.2、4",
+      "access": "text",
+      "borrow": "定义多重对称函数，特征零情形的生成元可取单项式的轨道幂和。",
+      "gap": "只用含有理数域的分支，普通一组变量的截断结论在正文用按相等模式容斥直接推。",
+      "links": {
+        "method": [
+          "X51"
+        ]
+      }
+    },
+    {
+      "id": "X51-wp-sem",
+      "title": "S. Chu, B. Murphy, J. Roesch, A. Cheung & D. Suciu · Axiomatic Foundations and Algorithms for Deciding Semantic Equivalences of SQL Queries",
+      "url": "https://www.vldb.org/pvldb/vol11/p1482-chu.pdf",
+      "pages": [
+        "https://www.vldb.org/pvldb/vol11/p1482-chu.pdf#page=3",
+        "https://www.vldb.org/pvldb/vol11/p1482-chu.pdf#page=4"
+      ],
+      "locator": "PVLDB 11，PDF pp.3–4，Definition 3.1，(1)–(6)，行 278–304、386",
+      "access": "text",
+      "borrow": "U-semiring 将 DISTINCT 所需的 squash 及否定与加法乘法分开，标准重数上的存在性可在求和之前判断。",
+      "gap": "重数和存在的分离有明确前例。未给本稿的黑色次数、真实容量和目标误差。",
+      "links": {
+        "method": [
+          "X51"
+        ]
+      }
+    },
+    {
+      "id": "X51-wp-xugin",
+      "title": "K. Xu, W. Hu, J. Leskovec & S. Jegelka · How Powerful are Graph Neural Networks?",
+      "url": "https://arxiv.org/pdf/1810.00826",
+      "pages": [
+        "https://arxiv.org/pdf/1810.00826#page=5"
+      ],
+      "locator": "PDF pp.4–5，Lemma 4–5，尤其行 295–304",
+      "access": "preprint",
+      "borrow": "可数输入、基数有界的重集存在注入求和表示，所有重集函数均能后处理得到。",
+      "gap": "函数可设计，基数有界。与固定目录和精度定价不同。",
+      "links": {
+        "method": [
+          "X51"
+        ]
+      }
+    },
+    {
+      "id": "X51-wp-wag",
+      "title": "E. Wagstaff et al. · On the Limitations of Representing Functions on Sets",
+      "url": "https://proceedings.mlr.press/v97/wagstaff19a/wagstaff19a.pdf",
+      "pages": [
+        "https://proceedings.mlr.press/v97/wagstaff19a/wagstaff19a.pdf#page=2"
+      ],
+      "locator": "ICML 2019 正文 PDF p.2，Theorem 2.8 后的 Remark，行 148–174",
+      "access": "text",
+      "borrow": "区分可数输入的集合编码与多重集编码，普通四进制集合证明抵不住重复。",
+      "gap": "重集版本见同文补充 §A.3。",
+      "links": {
+        "method": [
+          "X51"
+        ]
+      }
+    },
+    {
+      "id": "X51-wp-wag2",
+      "title": "E. Wagstaff et al. · On the Limitations of Representing Functions on Sets，supplement",
+      "url": "https://proceedings.mlr.press/v97/wagstaff19a/wagstaff19a-supp.pdf",
+      "pages": [
+        "https://proceedings.mlr.press/v97/wagstaff19a/wagstaff19a-supp.pdf#page=1"
+      ],
+      "locator": "补充 PDF p.1，§A.3 与式 (6)–(7)，行 50–69",
+      "access": "text",
+      "borrow": "用不同素数的对数编码可数域上任意有限重集，单个精确实数和即可注入。",
+      "gap": "不控制舍入精度，也不覆盖无限重集的收敛问题。",
+      "links": {
+        "method": [
+          "X51"
+        ]
+      }
+    },
+    {
+      "id": "X51-wp-ms",
+      "title": "T. Amir, S. J. Gortler, I. Avni, R. Ravina & N. Dym · Neural Injective Functions for Multisets, Measures and Graphs via a Finite Witness Theorem",
+      "url": "https://arxiv.org/pdf/2306.06529",
+      "pages": [
+        "https://arxiv.org/pdf/2306.06529#page=2",
+        "https://arxiv.org/pdf/2306.06529#page=5"
+      ],
+      "locator": "PDF pp.2–3、5，式 (2)、Theorem 3.3 与式 (5) 后，行 90–118、282–303",
+      "access": "preprint",
+      "borrow": "解析非多项式激活对可数输入、有限基数的重集，几乎所有参数一维就能矩注入。对带实权测度所需宽度另计。",
+      "gap": "可数次取交即得全体有限重集，本文精确注入部分已有先例。这里另要求离散容量与零类比例损失。",
+      "links": {
+        "method": [
+          "X51"
+        ]
+      }
+    },
+    {
+      "id": "X51-wp-ginprec",
+      "title": "C. Bravo, A. Kozachinskiy & C. Rojas · On dimensionality of feature vectors in MPNNs",
+      "url": "https://arxiv.org/pdf/2402.03966",
+      "pages": [
+        "https://arxiv.org/pdf/2402.03966#page=2",
+        "https://arxiv.org/pdf/2402.03966#page=3",
+        "https://arxiv.org/pdf/2402.03966#page=6"
+      ],
+      "locator": "arXiv 2402.03966，PDF pp.2–3 Theorem 1.1 和实验说明，pp.5–6 Theorem 3.1、Lemma 3.2",
+      "access": "preprint",
+      "borrow": "解析非多项式激活的一维 MPNN 可模拟 WL，技术使用有理线性独立。两批各 300 图的实验提示对数位精度。",
+      "gap": "对数位条目为实验描述，非所有根袋上的精度定理。此处只比较一次固定通道和的最坏误差。",
+      "links": {
+        "method": [
+          "X51"
+        ]
+      }
+    },
+    {
+      "id": "X51-wp-dim",
+      "title": "同一 Bravo–Kozachinskiy–Rojas 稿的作者版",
+      "url": "https://kozmath.github.io/papers/arxiv_mpnn.pdf",
+      "pages": [
+        "https://kozmath.github.io/papers/arxiv_mpnn.pdf#page=3",
+        "https://kozmath.github.io/papers/arxiv_mpnn.pdf#page=6"
+      ],
+      "locator": "PDF pp.2–3 Theorem 1.1 与 Our technique，p.6 Lemma 3.2，行 81–114、299–322",
+      "access": "text",
+      "borrow": "复核有理线性独立和精确模拟所需的位数限定。",
+      "gap": "与 arXiv 是同项工作，不重复计新颖性。",
+      "links": {
+        "method": [
+          "X51"
+        ]
+      }
+    },
+    {
+      "id": "X51-wp-hold",
+      "title": "Y. Davidson & N. Dym · On the Hölder Stability of Multiset and Graph Neural Networks",
+      "url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/89d0d5c2f720921df93bbb8fef514571-Paper-Conference.pdf",
+      "pages": [
+        "https://proceedings.iclr.cc/paper_files/paper/2025/file/89d0d5c2f720921df93bbb8fef514571-Paper-Conference.pdf#page=6"
+      ],
+      "locator": "ICLR 2025，PDF p.6 Theorem 3.3，行 321–329",
+      "access": "text",
+      "borrow": "用前 n−1 阶矩相同的 n 元连续实数重集说明平滑求和函数的期望下 Hölder 指数至少 n。",
+      "gap": "连续输入可向同一点收缩。本稿的点为相隔至少一的整数，变化的是整数重数，精度度量为通道绝对误差或网格宽度。",
+      "links": {
+        "method": [
+          "X51"
+        ]
+      }
+    },
+    {
+      "id": "X51-wp-zero",
+      "title": "Y. Wu & P. Yang · Chebyshev polynomials, moment matching, and optimal estimation of the unseen",
+      "url": "https://arxiv.org/pdf/1504.01227",
+      "pages": [
+        "https://arxiv.org/pdf/1504.01227#page=5",
+        "https://arxiv.org/pdf/1504.01227#page=21"
+      ],
+      "locator": "PDF 第 5、21 页，式 (53)、Lemma 5，行 2310–2357",
+      "access": "preprint",
+      "borrow": "匹配低阶矩后最大化零点质量差，以多项式一致逼近 1/x 表示。",
+      "gap": "统计模型带连续支撑和均值标准化。这里是给定整数容量的有界核，已在 walk-check 另作比较。",
+      "links": {
+        "method": [
+          "X51"
+        ]
+      }
+    },
+    {
+      "id": "X51-wp-km",
+      "title": "D. Y. Kleinbock & G. A. Margulis · Flows on homogeneous spaces and Diophantine approximation on manifolds",
+      "url": "https://arxiv.org/pdf/math/9810036",
+      "pages": [
+        "https://arxiv.org/pdf/math/9810036#page=1",
+        "https://arxiv.org/pdf/math/9810036#page=3"
+      ],
+      "locator": "PDF pp.1–3，(1.1)–(1.3)、Theorem A，行 30–58、109–122",
+      "access": "preprint",
+      "borrow": "给非退化流形上几乎处处强极值。幂曲线的同时逼近阈值是单通道的直接输入。",
+      "gap": "多通道采用 KMW 的矩阵版本，没有把同一参数跨通道的退化映射视作独立。",
+      "links": {
+        "method": [
+          "X51"
+        ]
+      }
+    },
+    {
+      "id": "X51-wp-kmw",
+      "title": "D. Kleinbock, G. Margulis & J. Wang · Metric Diophantine approximation for systems of linear forms via dynamics",
+      "url": "https://arxiv.org/pdf/0904.2795",
+      "pages": [
+        "https://arxiv.org/pdf/0904.2795#page=1",
+        "https://arxiv.org/pdf/0904.2795#page=2",
+        "https://arxiv.org/pdf/0904.2795#page=4",
+        "https://arxiv.org/pdf/0904.2795#page=5"
+      ],
+      "locator": "arXiv v2，PDF pp.1–2 (1.1) 与 VWA 转置对偶、p.4 nonplanar 及 (2.1)、p.5 Theorem 2.1 后的解析情形说明，行 27–56、102–109、220–223、264–301",
+      "access": "preprint",
+      "borrow": "m×n 矩阵的异常逼近指数为 n/m+δ。全部方子式组成的向量连 1 在每球线性无关，实解析参数及 Lebesgue 测度时给强极值，故原矩阵和转置都非 VWA。",
+      "gap": "定理本身不保证指定的零类差大。本文另用整核基、子式展开证明一般位置，并用对偶格覆盖将近零点放到指定方向。没有借此判临界指数的对数项。",
+      "links": {
+        "method": [
+          "X51"
+        ]
+      }
+    },
+    {
+      "id": "X51-wp-bkm",
+      "title": "V. Beresnevich, D. Kleinbock & G. Margulis · Non-planarity and metric Diophantine approximation for systems of linear forms",
+      "url": "https://arxiv.org/pdf/1302.6560",
+      "pages": [
+        "https://arxiv.org/pdf/1302.6560#page=3"
+      ],
+      "locator": "arXiv v2，PDF pp.2–4 引言，行 95–120、179–189",
+      "access": "preprint",
+      "borrow": "说明既有全部子式非退化条件可减弱到 weak non-planarity，并指向其 Theorems 2.2–2.3、Corollary 2.4。",
+      "gap": "仅读引言的比较与范围，本文已经满足更直接的全部子式条件，没有调用弱非平面推广。",
+      "links": {
+        "method": [
+          "X51"
+        ]
+      }
+    },
+    {
+      "id": "X51-wp-pte",
+      "title": "T. Erdélyi · Coppersmith–Rivlin type inequalities and the order of vanishing of polynomials at 1",
+      "url": "https://arxiv.org/pdf/1406.2560",
+      "pages": [
+        "https://arxiv.org/pdf/1406.2560#page=1",
+        "https://arxiv.org/pdf/1406.2560#page=3"
+      ],
+      "locator": "arXiv 1406.2560v1，PDF pp.1–3，κ_p 与 μ_q 定义，Theorem 2.2，行 131–170",
+      "access": "preprint",
+      "borrow": "0<L≤1/2 时 κ_1(n,L)≤μ_∞(n,L)≤13 min(√(n(−log L)),n)+4。",
+      "gap": "沿用 M65-CR，本轮特核定理 2.2 及常数，L=1/N 靠无重数与非零整数常数项。",
+      "links": {
+        "method": [
+          "X51"
+        ]
+      }
+    },
+    {
+      "id": "X51-wp-weil",
+      "title": "I. E. Shparlinski · Modular Hyperbolas",
+      "url": "https://arxiv.org/pdf/1103.2879",
+      "pages": [
+        "https://arxiv.org/pdf/1103.2879#page=14"
+      ],
+      "locator": "PDF pp.13–14，Theorem 13 后的固定矩形特例 (10)，行 717–720、799–802",
+      "access": "preprint",
+      "borrow": "在模 m 的可逆剩余类下，矩形中 xy≡a 的数量为 φ(m)XY/m²+O(m^{1/2+o(1)})。",
+      "gap": "只用固定矩形特例，附录取 m=2Q，筛模数 e 必须与 2Q 互素。",
+      "links": {
+        "method": [
+          "X51"
+        ]
+      }
+    },
+    {
+      "id": "X51-wp-tao",
+      "title": "T. Tao · 254A, Notes 4: Some sieve theory",
+      "url": "https://terrytao.wordpress.com/2015/01/21/254a-notes-4-some-sieve-theory/",
+      "pages": [],
+      "locator": "2015-01-21，Selberg 段，Lemma 29 和 Theorem 30，网页行 608、625–637",
+      "access": "text",
+      "borrow": "平方上筛在 R² 范围处理最小公倍数余项，主项由 h 权部分和控制。",
+      "gap": "附录直接写出奇模数权、G 的首常数和逆变换，未用此网页代替证明。",
+      "links": {
+        "method": [
+          "X51"
+        ]
+      }
+    },
+    {
+      "id": "X51-wp-kl1",
+      "title": "R. C. Baker · Kloosterman sums with prime variable",
+      "url": "https://www.impan.pl/shop/en/publication/transaction/download/product/82065",
+      "pages": [
+        "https://www.impan.pl/shop/en/publication/transaction/download/product/82065#page=1",
+        "https://www.impan.pl/shop/en/publication/transaction/download/product/82065#page=2"
+      ],
+      "locator": "Acta Arith. 156 (2012)，印页 351–352，S_q 定义，(1.3)、Theorems 1–2",
+      "access": "text",
+      "borrow": "式 (1.3) 汇录 Fouvry–Shparlinski 在 q^{3/4}≤x≤q^{4/3} 的逐模估计 (x^{15/16}+q^{1/4}x^{2/3})q^ε。",
+      "gap": "可给白伴点较弱的 Q≥N^{17/32−o(1)}。附录改用全部整数的矩形计数及对数质量，避免素变数短和。",
+      "links": {
+        "method": [
+          "X51"
+        ]
+      }
+    },
+    {
+      "id": "X51-wp-fouv",
+      "title": "É. Fouvry & I. E. Shparlinski · On a ternary quadratic form over primes，author version",
+      "url": "https://www.imo.universite-paris-saclay.fr/~etienne.fouvry/Fou-Shpar-Ternary-form.pdf",
+      "pages": [
+        "https://www.imo.universite-paris-saclay.fr/~etienne.fouvry/Fou-Shpar-Ternary-form.pdf#page=11"
+      ],
+      "locator": "PDF pp.10–12，Theorems 3–4，尤其行 1120–1139",
+      "access": "text",
+      "borrow": "直接复核 Theorem 3，(a,q)=1，x^{3/4}≤q≤x^{4/3}，估计同 Baker (1.3)。",
+      "gap": "未用于最终上界。与下一条同一工作。",
+      "links": {
+        "method": [
+          "X51"
+        ]
+      }
+    },
+    {
+      "id": "X51-wp-kl2",
+      "title": "É. Fouvry & I. E. Shparlinski · On a ternary quadratic form over primes，journal version",
+      "url": "https://www.impan.pl/shop/publication/transaction/download/product/82801",
+      "pages": [
+        "https://www.impan.pl/shop/publication/transaction/download/product/82801#page=1",
+        "https://www.impan.pl/shop/publication/transaction/download/product/82801#page=3"
+      ],
+      "locator": "Acta Arith. 150 (2011)，PDF pp.1–4，标题、1.1 和 Theorem 1.2 区域",
+      "access": "text",
+      "borrow": "定位三元二次型的素变量文献，短和的确切范围改从作者版读取。",
+      "gap": "没有直接给本稿的连续光滑条件。",
+      "links": {
+        "method": [
+          "X51"
+        ]
+      }
+    },
+    {
+      "id": "X51-wp-kor",
+      "title": "M. A. Korolev · Kloosterman sums with primes to composite moduli",
+      "url": "https://arxiv.org/pdf/1911.09981",
+      "pages": [
+        "https://arxiv.org/pdf/1911.09981#page=2",
+        "https://arxiv.org/pdf/1911.09981#page=3"
+      ],
+      "locator": "arXiv v1，PDF pp.1–3，(5)–(7) 及 Theorem 1 前提，行 48–128",
+      "access": "preprint",
+      "borrow": "引言区分带正反两项的和与只含逆元的和，(6)–(7) 罗列逐模界。",
+      "gap": "主定理 (ab,q)=1 不能在 b=0 直接使用。",
+      "links": {
+        "method": [
+          "X51"
+        ]
+      }
+    },
+    {
+      "id": "X51-wp-mt",
+      "title": "O. Klurman, A. Mangerel & J. Teräväinen · Multiplicative functions in short arithmetic progressions",
+      "url": "https://arxiv.org/pdf/1909.12280",
+      "pages": [
+        "https://arxiv.org/pdf/1909.12280#page=1",
+        "https://arxiv.org/pdf/1909.12280#page=3"
+      ],
+      "locator": "PDF pp.1–4，摘要及 §1 Theorems 1.2–1.4 附近，行 3–18、240–358",
+      "access": "preprint",
+      "borrow": "关注短进程上的乘性函数，主方向之一为按剩余类的方差与模数例外集。",
+      "gap": "方差小不推出这里每个给定 N 和 Q 的进程都出现另一个非光滑值。未以该文作上界输入。",
+      "links": {
+        "method": [
+          "X51"
+        ]
+      }
+    }
+  ],
+  "reused": [
+    {
+      "id": "walk.py",
+      "path": "../walk.py",
+      "locator": "graph(N) 及 solve(N)，原乘法等价、根候选与 A^k 1、A^k b"
+    },
+    {
+      "id": "X51-delay-check",
+      "path": "delay-check.md",
+      "locator": "§4 (11) 与 §4.3 固定独立齐次线性式的绝对平均混合计数"
+    },
+    {
+      "id": "X51-walk-check",
+      "path": "walk-check.md",
+      "locator": "§§1–2 含 (2)、(4)，§5 (14)，§7 和 §8。固定黑度容量、有限图整数误差与原先例。互相独立得到的同态归约以该稿为共同入口。"
+    },
+    {
+      "id": "survey:M65-moments",
+      "locator": "低阶交集的整数成本，paper:M65-PTE、paper:M65-CR。CR 本轮另核 arXiv 定理 2.2。"
+    }
+  ],
+  "pending": [
+    {
+      "id": "X51-wp-poly",
+      "title": "Graph neural networks with polynomial activations have limited expressivity",
+      "url": "https://openreview.net/pdf/fca128d8cf598eefddd51094b2a50bd442eb1d02.pdf",
+      "locator": "OpenReview 要求验证浏览器，检索片段指向 pp.2–4，相关下界直接读 Khalife–Basu。",
+      "access": "pending",
+      "borrow": "本次未取得该处原文。",
+      "gap": "OpenReview 要求验证浏览器，检索片段指向 pp.2–4，相关下界直接读 Khalife–Basu。",
+      "links": {
+        "method": [
+          "X51"
+        ]
+      }
+    },
+    {
+      "id": "X51-wp-log",
+      "title": "Logical Expressiveness of Graph Neural Networks",
+      "url": "https://openreview.net/pdf?id=yvGnOqy0Zf",
+      "locator": "OpenReview 验证页面，计数模态逻辑改核 Barceló 等的 arXiv 2512.19332。",
+      "access": "pending",
+      "borrow": "本次未取得该处原文。",
+      "gap": "OpenReview 验证页面，计数模态逻辑改核 Barceló 等的 arXiv 2512.19332。",
+      "links": {
+        "method": [
+          "X51"
+        ]
+      }
+    },
+    {
+      "id": "X51-wp-ap",
+      "title": "The greatest prime divisor of a product of terms in arithmetic progression",
+      "url": "https://www.isid.ac.in/~shanta/PAPERS/IndagLPAP.pdf",
+      "locator": "检索题名指向 PDF 第 1 页，直接开启失败。留待查步长不固定的上界是否还能改进附录。",
+      "access": "pending",
+      "borrow": "本次未取得该处原文。",
+      "gap": "检索题名指向 PDF 第 1 页，直接开启失败。留待查步长不固定的上界是否还能改进附录。",
+      "links": {
+        "method": [
+          "X51"
+        ]
+      }
+    },
+    {
+      "id": "X51-wp-ford",
+      "title": "K. Ford · Sieve methods, spring 2023",
+      "url": "https://ford126.web.illinois.edu/sieve2023.pdf",
+      "locator": "本次网页检索 Selberg 定位访问失败，同一项目此前已用其两线性式上筛。此次改读 Tao 并自证。",
+      "access": "pending",
+      "borrow": "本次未取得该处原文。",
+      "gap": "本次网页检索 Selberg 定位访问失败，同一项目此前已用其两线性式上筛。此次改读 Tao 并自证。",
+      "links": {
+        "method": [
+          "X51"
+        ]
+      }
+    },
+    {
+      "id": "X51-wp-trav",
+      "title": "O. Regev · Lecture notes on transference",
+      "url": "https://cims.nyu.edu/~regev/teaching/lattices_fall_2004/ln/transference.pdf",
+      "locator": "检索 PDF 第 1 页，直接开启失败。正文 Poisson 证明不使用覆盖半径的外部常数。",
+      "access": "pending",
+      "borrow": "本次未取得该处原文。",
+      "gap": "检索 PDF 第 1 页，直接开启失败。正文 Poisson 证明不使用覆盖半径的外部常数。",
+      "links": {
+        "method": [
+          "X51"
+        ]
+      }
+    }
+  ],
+  "open": [
+    "固定 m 的精确临界 B=B*>0 的对数项。",
+    "带真实算术交叉标签或已选 P₂ 位之间关联的接口。",
+    "每个特定超越底和每个训练后参数的量化阈值，一般位置不直接涵盖。",
+    "追查步长很大的光滑等差数列的最大长度是否已有更强逐模结论。"
+  ],
+  "experiment": {
+    "status": "数值",
+    "scope": "原图逐候选核两种线性判定，对同矩整数差向量穷举各阶最大零类差，取 1155002 上逐类最小根给显式格宽 0.001 碰撞。交错级数第 25、24 项部分和给 exp(−1) 有理区间。",
+    "python": "import sys, math, json, itertools\nfrom fractions import Fraction\nfrom collections import defaultdict\nsys.path.insert(0, 'experiments/X51')\nimport walk\n\ndef audit(N):\n    V,Y,b,P=walk.graph(N)\n    rows=defaultdict(list)\n    for p in P:\n        d=len(Y[p])\n        a=sum(len(Y[q]) for q in Y[p])\n        r=sum(b[q] for q in Y[p])\n        assert d+b[p]==1\n        assert int(walk.prime(N-p))==int(a+r==1)==max(0,2*d-a-r)\n        if a!=1:\n            continue\n        Q=Y[p][0]\n        s=(N-p)//Q\n        assert Q*s==N-p and math.gcd(s,N)==1\n        assert 2*r+1<2*s and 3*s<4*r+6\n        rows[r].append(p)\n    J=max(rows,default=0)\n    C=[len(rows[j]) for j in range(J+1)]\n    best=[(min(C[0],sum(C[1:])),())]+[(0,()) for _ in range(J)]\n    if J>=1:\n        for tail in itertools.product(*(range(-n,n+1) for n in C[2:])):\n            z1=-sum(i*x for i,x in enumerate(tail,2))\n            z0=-z1-sum(tail)\n            if abs(z1)>C[1] or not 0<z0<=C[0]:\n                continue\n            z=(z0,z1)+tail\n            for k in range(1,J+1):\n                if sum((i**k)*x for i,x in enumerate(z)):\n                    break\n                best[k]=max(best[k],(z0,z))\n    ans=dict(N=N,roots=len(P),capacities=C,diameters=[v[0] for v in best],\n             maximizing_vectors_for_positive_K=[list(v[1]) for v in best[1:]])\n    if N==1155002:\n        z=(4,-18,22,-7,0,-1)\n        def t(bound):\n            return sum(Fraction((-1)**i,math.factorial(i)) for i in range(bound+1))\n        lo,hi=t(25),t(24)\n        assert 0<lo<hi<1\n        ans['rounded_pair']=[]\n        for sign in [1,-1]:\n            m=[max(0,sign*w) for w in z]\n            chosen=[p for i,n in enumerate(m) for p in rows[i][:n]]\n            assert len(chosen)==sum(m)==26 and sum(i*n for i,n in enumerate(m))==44\n            assert len(set(chosen))==len(chosen)\n            assert sum(walk.prime(N-p) for p in chosen)==m[0]\n            sums=[sum(n*x**i for i,n in enumerate(m)) for x in (lo,hi)]\n            assert Fraction(69765,10000)<sums[0]<sums[1]<Fraction(69775,10000)\n            ans['rounded_pair'].append(dict(multiplicities=m,roots=chosen,\n                counts=[26,44],prime_count=m[0],interval_1e14=[math.floor(sums[0]*10**14),math.ceil(sums[1]*10**14)],\n                nearest_1e3=6977))\n    return ans\nprint(json.dumps([audit(n) for n in (8,14,30004,110332,490854,1155000,1155002,240052)]))",
+    "replay": "python3 -B -c 'import json;d=json.load(open(\"experiments/X51/reviews/walk-prior.json\"));exec(d[\"experiment\"][\"python\"])'",
+    "expected": [
+      {
+        "N": 8,
+        "roots": 1,
+        "capacities": [
+          1
+        ],
+        "diameters": [
+          0
+        ],
+        "maximizing_vectors_for_positive_K": []
+      },
+      {
+        "N": 14,
+        "roots": 1,
+        "capacities": [
+          0
+        ],
+        "diameters": [
+          0
+        ],
+        "maximizing_vectors_for_positive_K": []
+      },
+      {
+        "N": 30004,
+        "roots": 525,
+        "capacities": [
+          83,
+          6,
+          4,
+          1
+        ],
+        "diameters": [
+          11,
+          3,
+          1,
+          0
+        ],
+        "maximizing_vectors_for_positive_K": [
+          [
+            3,
+            -5,
+            1,
+            1
+          ],
+          [
+            1,
+            -3,
+            3,
+            -1
+          ],
+          []
+        ]
+      },
+      {
+        "N": 110332,
+        "roots": 1707,
+        "capacities": [
+          205,
+          14,
+          13
+        ],
+        "diameters": [
+          27,
+          7,
+          0
+        ],
+        "maximizing_vectors_for_positive_K": [
+          [
+            7,
+            -14,
+            7
+          ],
+          []
+        ]
+      },
+      {
+        "N": 490854,
+        "roots": 6684,
+        "capacities": [
+          1988,
+          0,
+          0,
+          7,
+          1
+        ],
+        "diameters": [
+          8,
+          0,
+          0,
+          0,
+          0
+        ],
+        "maximizing_vectors_for_positive_K": [
+          [],
+          [],
+          [],
+          []
+        ]
+      },
+      {
+        "N": 1155000,
+        "roots": 14715,
+        "capacities": [
+          5209
+        ],
+        "diameters": [
+          0
+        ],
+        "maximizing_vectors_for_positive_K": []
+      },
+      {
+        "N": 1155002,
+        "roots": 14715,
+        "capacities": [
+          1467,
+          130,
+          84,
+          11,
+          3,
+          1
+        ],
+        "diameters": [
+          229,
+          75,
+          26,
+          4,
+          0,
+          0
+        ],
+        "maximizing_vectors_for_positive_K": [
+          [
+            75,
+            -130,
+            40,
+            11,
+            3,
+            1
+          ],
+          [
+            26,
+            -72,
+            61,
+            -11,
+            -3,
+            -1
+          ],
+          [
+            4,
+            -15,
+            20,
+            -10,
+            0,
+            1
+          ],
+          [],
+          []
+        ],
+        "rounded_pair": [
+          {
+            "multiplicities": [
+              4,
+              0,
+              22,
+              0,
+              0,
+              0
+            ],
+            "roots": [
+              385039,
+              385279,
+              385573,
+              385579,
+              462419,
+              462773,
+              464069,
+              464813,
+              465659,
+              465743,
+              466121,
+              469673,
+              470081,
+              470411,
+              474263,
+              475649,
+              476081,
+              477209,
+              477539,
+              478523,
+              479231,
+              480509,
+              483239,
+              485171,
+              486071,
+              489989
+            ],
+            "counts": [
+              26,
+              44
+            ],
+            "prime_count": 4,
+            "interval_1e14": [
+              697737623120547,
+              697737623120548
+            ],
+            "nearest_1e3": 6977
+          },
+          {
+            "multiplicities": [
+              0,
+              18,
+              0,
+              7,
+              0,
+              1
+            ],
+            "roots": [
+              385589,
+              385991,
+              386723,
+              387083,
+              389483,
+              389621,
+              390743,
+              390809,
+              391691,
+              392363,
+              392519,
+              393191,
+              393671,
+              394019,
+              394481,
+              394733,
+              395261,
+              395543,
+              396637,
+              400597,
+              401707,
+              405037,
+              409867,
+              436957,
+              451987,
+              480979
+            ],
+            "counts": [
+              26,
+              44
+            ],
+            "prime_count": 0,
+            "interval_1e14": [
+              697707736666009,
+              697707736666010
+            ],
+            "nearest_1e3": 6977
+          }
+        ]
+      },
+      {
+        "N": 240052,
+        "roots": 3466,
+        "capacities": [
+          381,
+          43,
+          16,
+          2
+        ],
+        "diameters": [
+          61,
+          20,
+          2,
+          0
+        ],
+        "maximizing_vectors_for_positive_K": [
+          [
+            20,
+            -38,
+            16,
+            2
+          ],
+          [
+            2,
+            -6,
+            6,
+            -2
+          ],
+          []
+        ]
+      }
+    ]
+  }
+}

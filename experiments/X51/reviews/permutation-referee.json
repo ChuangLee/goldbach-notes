@@ -1,0 +1,284 @@
+{
+  "id": "X51-permutation-referee",
+  "date": "2026-12-15",
+  "status": "推过",
+  "inputs_sha256": {
+    "permutation-prior.md": "daa1f886a457333504d2695a4e577ee2d151f2133e046fe3fc5ee036b3aefa5e",
+    "permutation-check.md": "b9141a0ea05c19c5d4c3fca34b099834359760805e006ff1aa912bc350991317"
+  },
+  "claim": "固定 ε>0 和 A>0，除 O_{ε,A}(X/log^A X) 个例外，[X,2X] 内每个偶 N 的反射素数窗 (N/4,N/3] 中存在两张不交的等势平方自由行子表，整除读数对所有 d≤N^(1−ε) 完全一致，素数行数差 ≫ε S(N)N/log²N。",
+  "decision": "附独立 PET 与齐次拼接特例的修补后通过。原稿引用 KKL 4.9 的 H=M=K 属于命题陈述范围，但其直接所用引理不能按同一方向数扩到该尺度。",
+  "proof": "permutation-referee.md",
+  "scope": [
+    "真实地址只用一次，允许子袋选择。",
+    "不要求组间所有轮回素数互异。",
+    "固定 ε，不能据此让 ε 随 X 趋零。",
+    "只凭匿名整除计数的歧义，公开地址后不适用。",
+    "常数可不有效。"
+  ],
+  "repairs": [
+    "§2 自证最高次唯一的 PET。形式下降不依赖参数实值，任意 t 权在进入线性终局后消去。重复一枚 b1 方向。",
+    "§2.4 可将 H=M 缩至 K/log^D X，一枚 R_j 同步缩短，最终全局化只损固定对数幂。",
+    "§3 由 KKL 8.1 得 (R6)，联合反集中直接推导，实际尺度 [±2M]，r 位掩码。",
+    "§4 直接把 θ(q(t)) 当参数权，可省去公共底点初次差分。",
+    "§4 对齐 Siegel 模型导子端点及零点阈值。",
+    "§5 条件主项、网格、占用上界和整除相消逐项验算。"
+  ],
+  "checks": {
+    "status": "数值",
+    "replay": "python3 -B -c 'import json; exec(json.load(open(\"experiments/X51/reviews/permutation-referee.json\"))[\"checks\"][\"source\"])'",
+    "interpretation": "线性例中 B1 是单方向盒量，B2 是双方向盒量。L≥4K 时 B2 等于 L 减去两个独立差分绝对值的期望和。枚举仅检验小 m 的锁行后投影单射与奇偶补全。",
+    "source": "import json,itertools as it,math,cmath\nout={\"linear\":[],\"cycle\":[]}\nfor k in [8,32,128,512]:\n    L=k*k\n    size=2*k+1\n    z=cmath.exp(2j*math.pi/size)\n    raw=abs(sum((L-t)*z**t for t in range(1,k+1))/k)/L\n    b1=sum((size-abs(h))*(L-abs(h))*z**h for h in range(-2*k,2*k+1)).real/(size**2*L)\n    b2=1-2*(size**2-1)/(3*size*L)\n    assert b1 < 4*k/L and 0<b1<b2<=1\n    out[\"linear\"].append({\"K\":k,\"L\":L,\"correlation_over_L\":raw,\"B1_over_L\":b1,\"B2_over_L\":b2})\nfor m in range(2,7):\n    cyc=[]\n    for p in it.permutations(range(m)):\n        seen=set()\n        cs=[]\n        for i in range(m):\n            if i in seen: continue\n            v=[]\n            while i not in seen: v.append(i);seen.add(i);i=p[i]\n            cs.append(tuple(v))\n        cyc.append(frozenset(cs))\n    diff={}\n    for c in cyc:\n        fs={d-c for d in cyc}\n        assert len(fs)==len(cyc) and frozenset() in fs\n        for i in range(len(c)+1):\n            for t in it.combinations(c,i):\n                if sum(map(len,t))>m-2:continue\n                key=frozenset(t)\n                diff[key]=diff.get(key,0)+(-1)**(m-len(c))\n    assert all(v==0 for v in diff.values())\n    primes=sum((-1)**(m-1) for c in cyc if len(c)==1)\n    assert primes==(-1)**(m-1)*math.factorial(m-1)\n    out[\"cycle\"].append({\"m\":m,\"rows\":len(cyc),\"supports_tested\":len(diff),\"signed_primes\":primes,\"injective_after_locking\":True})\nprint(json.dumps(out))",
+    "output": {
+      "linear": [
+        {
+          "K": 8,
+          "L": 64,
+          "correlation_over_L": 0.6302162509528632,
+          "B1_over_L": 0.027221915930336134,
+          "B2_over_L": 0.8235294117647058
+        },
+        {
+          "K": 32,
+          "L": 1024,
+          "correlation_over_L": 0.6362415908939739,
+          "B1_over_L": 0.00643653079947974,
+          "B2_over_L": 0.9576923076923077
+        },
+        {
+          "K": 128,
+          "L": 16384,
+          "correlation_over_L": 0.6365964791435156,
+          "B1_over_L": 0.0015894068146795428,
+          "B2_over_L": 0.9895428015564203
+        },
+        {
+          "K": 512,
+          "L": 262144,
+          "correlation_over_L": 0.6366183218991903,
+          "B1_over_L": 0.00039617362379938475,
+          "B2_over_L": 0.9973932926829269
+        }
+      ],
+      "cycle": [
+        {
+          "m": 2,
+          "rows": 2,
+          "supports_tested": 1,
+          "signed_primes": -1,
+          "injective_after_locking": true
+        },
+        {
+          "m": 3,
+          "rows": 6,
+          "supports_tested": 4,
+          "signed_primes": 2,
+          "injective_after_locking": true
+        },
+        {
+          "m": 4,
+          "rows": 24,
+          "supports_tested": 17,
+          "signed_primes": -6,
+          "injective_after_locking": true
+        },
+        {
+          "m": 5,
+          "rows": 120,
+          "supports_tested": 86,
+          "signed_primes": 24,
+          "injective_after_locking": true
+        },
+        {
+          "m": 6,
+          "rows": 720,
+          "supports_tested": 517,
+          "signed_primes": -120,
+          "injective_after_locking": true
+        }
+      ]
+    }
+  },
+  "local": [
+    "python3 -B x/kg recall '偶数反射素数上所有幂次以下除数相同而素数丰度相异，由互异轮回形成置换奇偶贸易，以多项式拼接和素数一致性验证' --work X51",
+    "python3 -B x/kg prior 'Kravitz Kuca Leng polynomial concatenation Gowers primes'",
+    "il:136c11, il:efa4e4, il:efd549, fact:X27-pattern.outer, fact:X39-front.intermediate, paper:TT-linear, paper:M60-MTW, paper:Leng-nil",
+    "experiments/X50/RESULTS.md §1"
+  ],
+  "queries": [
+    "\"Quantitative concatenation for polynomial box norms\" errata corrigendum Kuca 2026",
+    "\"Efficient Equidistribution of Nilsequences\" Leng error correction Gowers norms primes 2026",
+    "\"quantitative\" \"Theorem 7\" Leng Siegel Gowers 2026 logarithm correction nilsequence",
+    "\"Kravitz\" \"Theorem 1.10\" \"box norms\" degree concatenation"
+  ],
+  "read": [
+    {
+      "id": "X51-prf-kkl-v",
+      "source": "Kravitz–Kuca–Leng, Quantitative concatenation for polynomial box norms",
+      "url": "https://arxiv.org/abs/2407.08636",
+      "locator": "Version history, v3 21 Jan 2026",
+      "pages": [],
+      "access": "metadata",
+      "result": "arXiv v3 及通向期刊版的版本入口。",
+      "use": "定位"
+    },
+    {
+      "id": "X51-prf-pet",
+      "source": "Kravitz–Kuca–Leng v3",
+      "url": "https://arxiv.org/pdf/2407.08636",
+      "locator": "Definitions 4.1, 4.2 pp.25, 4.5 p.28, Props 4.7 p.30, 4.8 p.32, 4.9 pp.33–34 (34). Lemmas 4.3 pp.25–26 and 4.4 p.27. §9 pp.59–60.",
+      "pages": [
+        "https://arxiv.org/pdf/2407.08636#page=25",
+        "https://arxiv.org/pdf/2407.08636#page=27",
+        "https://arxiv.org/pdf/2407.08636#page=28",
+        "https://arxiv.org/pdf/2407.08636#page=30",
+        "https://arxiv.org/pdf/2407.08636#page=32",
+        "https://arxiv.org/pdf/2407.08636#page=33",
+        "https://arxiv.org/pdf/2407.08636#page=34",
+        "https://arxiv.org/pdf/2407.08636#page=59",
+        "https://arxiv.org/pdf/2407.08636#page=60"
+      ],
+      "access": "fulltext-sections",
+      "result": "4.9 明文 H,M≤Tδ^(-T)K，但证明引用 4.3、4.4 的尺度更短，§9 取 H=M≈δ^cK。非零系数对应差的次数 |u|+1。",
+      "use": "保留 PET 形式变换，另证带参数权和额外重复盒方向的 (R1)–(R5)，无需这一处尺度扩展。"
+    },
+    {
+      "id": "X51-prf-pet-html",
+      "source": "KKL v3 HTML",
+      "url": "https://arxiv.org/html/2407.08636v3",
+      "locator": "L732–734 Lemma 4.3, L785–788 Lemma 4.4",
+      "pages": [],
+      "access": "fulltext-sections",
+      "result": "交叉核对 H≤δ²K/16，M≤δ^(2^ℓ)K/16^(2^ℓ−1)。",
+      "use": "排印核对"
+    },
+    {
+      "id": "X51-prf-concat",
+      "source": "KKL v3",
+      "url": "https://arxiv.org/pdf/2407.08636",
+      "locator": "Theorem 1.10 p.7 and p.57. §3 p.15 Fejér kernel, Lemma 3.5(iii),(v) p.17. §7 (50) p.48, Lemma 7.3 pp.48–50, Prop 7.5 p.50, Lemma 7.8 pp.55–56. §8 Prop 8.1 pp.56–57, (54)–(57) pp.58–59. §9 pp.59–60.",
+      "pages": [
+        "https://arxiv.org/pdf/2407.08636#page=7",
+        "https://arxiv.org/pdf/2407.08636#page=15",
+        "https://arxiv.org/pdf/2407.08636#page=17",
+        "https://arxiv.org/pdf/2407.08636#page=48",
+        "https://arxiv.org/pdf/2407.08636#page=50",
+        "https://arxiv.org/pdf/2407.08636#page=55",
+        "https://arxiv.org/pdf/2407.08636#page=56",
+        "https://arxiv.org/pdf/2407.08636#page=57",
+        "https://arxiv.org/pdf/2407.08636#page=58",
+        "https://arxiv.org/pdf/2407.08636#page=59",
+        "https://arxiv.org/pdf/2407.08636#page=60"
+      ],
+      "access": "fulltext-sections",
+      "result": "8.1 对任意次数 D≤r 和系数界 |a|，H^D M|a|≤L，分枝数 4 合法。定理 1.10 输出印 d 位，证明使用 r 位。(55) 按 μ_M 应取 [±2M]。",
+      "use": "只以 8.1 作拼接外部输入，给定树状参数后用两坐标格线界证明 (R6)。"
+    },
+    {
+      "id": "X51-prf-kkl-j",
+      "source": "Kravitz–Kuca–Leng, Adv. Math. 489 (2026) 110820, author repository",
+      "url": "https://ruj.uj.edu.pl/server/api/core/bitstreams/49eb2b2a-620b-47fc-a031-ed6d495a8c8f/content",
+      "locator": "Theorem 1.10 pp.10,76. Proposition 4.9 pp.44–45. Proposition 8.1 pp.74–75. (54)–(57) pp.77–78, §9 pp.78–79.",
+      "pages": [
+        "https://ruj.uj.edu.pl/server/api/core/bitstreams/49eb2b2a-620b-47fc-a031-ed6d495a8c8f/content#page=10",
+        "https://ruj.uj.edu.pl/server/api/core/bitstreams/49eb2b2a-620b-47fc-a031-ed6d495a8c8f/content#page=44",
+        "https://ruj.uj.edu.pl/server/api/core/bitstreams/49eb2b2a-620b-47fc-a031-ed6d495a8c8f/content#page=45",
+        "https://ruj.uj.edu.pl/server/api/core/bitstreams/49eb2b2a-620b-47fc-a031-ed6d495a8c8f/content#page=74",
+        "https://ruj.uj.edu.pl/server/api/core/bitstreams/49eb2b2a-620b-47fc-a031-ed6d495a8c8f/content#page=75",
+        "https://ruj.uj.edu.pl/server/api/core/bitstreams/49eb2b2a-620b-47fc-a031-ed6d495a8c8f/content#page=76",
+        "https://ruj.uj.edu.pl/server/api/core/bitstreams/49eb2b2a-620b-47fc-a031-ed6d495a8c8f/content#page=77",
+        "https://ruj.uj.edu.pl/server/api/core/bitstreams/49eb2b2a-620b-47fc-a031-ed6d495a8c8f/content#page=78",
+        "https://ruj.uj.edu.pl/server/api/core/bitstreams/49eb2b2a-620b-47fc-a031-ed6d495a8c8f/content#page=79"
+      ],
+      "access": "fulltext-sections",
+      "result": "本次实际读到的期刊版保留 1.10 输出指标和 4.9 原范围，(56) 与 §9 仍为 r 位。",
+      "use": "与预印本交叉核对。单独查期刊引理 4.3–4.4 失败，精确参数用 arXiv PDF 和 HTML 读取。"
+    },
+    {
+      "id": "X51-prf-leng-v",
+      "source": "J. Leng, Efficient Equidistribution of Nilsequences",
+      "url": "https://arxiv.org/abs/2312.10772",
+      "locator": "Version history, v5 12 Aug 2024",
+      "pages": [],
+      "access": "metadata",
+      "result": "v5 为本次核读版本。",
+      "use": "版本核对"
+    },
+    {
+      "id": "X51-prf-leng",
+      "source": "J. Leng, Efficient Equidistribution of Nilsequences v5",
+      "url": "https://arxiv.org/pdf/2312.10772v5",
+      "locator": "p.32 §5 definition and Thm 7, p.36 §5.3 proof opening, p.38 after (5.12).",
+      "pages": [
+        "https://arxiv.org/pdf/2312.10772v5#page=32",
+        "https://arxiv.org/pdf/2312.10772v5#page=36",
+        "https://arxiv.org/pdf/2312.10772v5#page=38"
+      ],
+      "access": "fulltext-sections",
+      "result": "ΛQ=P(Q)/φ(P(Q))·1_(n,P(Q))=1。修正为 ΛQ(1−χ(n)n^(β−1))。Thm 7 有 exp(−log^c) 节省。p.38 有与前一定义不一致的式子。",
+      "use": "只用 p.32 的定义及定理 7，另以 TT 式 (2.9) 控制修正项。"
+    },
+    {
+      "id": "X51-prf-leng-html",
+      "source": "Leng v5 HTML",
+      "url": "https://arxiv.org/html/2312.10772v5",
+      "locator": "L1454 after (5.12)",
+      "pages": [],
+      "access": "fulltext-sections",
+      "result": "加号、缺少角色及 φ(P)/P 与 p.32 定义冲突。",
+      "use": "排印核对，该行未用。"
+    },
+    {
+      "id": "X51-prf-tt",
+      "source": "Tao–Teräväinen, Quantitative bounds for Gowers uniformity of the Möbius and von Mangoldt functions",
+      "url": "https://arxiv.org/pdf/2107.02158",
+      "locator": "Def. 2.1(i),(ii) p.7, Thm 2.5 (2.9) p.9, discussion after (5.6) p.20.",
+      "pages": [
+        "https://arxiv.org/pdf/2107.02158#page=7",
+        "https://arxiv.org/pdf/2107.02158#page=9",
+        "https://arxiv.org/pdf/2107.02158#page=20"
+      ],
+      "access": "fulltext-sections",
+      "result": "修正项 U^k 范数≪q^−c。导子条件 q<Q。用非有效 Siegel 下界给任意对数幂。",
+      "use": "阈值差取公共范围，端点必要时转到 L+1。"
+    },
+    {
+      "id": "X51-prf-mtw",
+      "source": "Matthiesen–Teräväinen–Wang, Quantitative asymptotics for polynomial patterns in the primes v3",
+      "url": "https://arxiv.org/pdf/2405.12190v3",
+      "locator": "Prop 3.1 p.6, Defs 4.3–4.4 p.10, Prop 4.6 p.12 (4.5).",
+      "pages": [
+        "https://arxiv.org/pdf/2405.12190v3#page=6",
+        "https://arxiv.org/pdf/2405.12190v3#page=10",
+        "https://arxiv.org/pdf/2405.12190v3#page=12"
+      ],
+      "access": "fulltext-sections",
+      "result": "3.1 限所有系数和支撑，不能直用。4.6 取 w=exp(log^(1/10)L)，明列有零与无零模型。",
+      "use": "排除一步推出，交叉核对 Leng 旧编号。"
+    },
+    {
+      "id": "X51-prf-bv",
+      "source": "Kumchev–Tolev, An invitation to additive prime number theory",
+      "url": "https://arxiv.org/pdf/math/0412220",
+      "locator": "pp.12–13 definition of Δ and E, Theorem 8 (2.9).",
+      "pages": [
+        "https://arxiv.org/pdf/math/0412220#page=12",
+        "https://arxiv.org/pdf/math/0412220#page=13"
+      ],
+      "access": "fulltext-sections",
+      "result": "素数计数 π 相对 li/φ 的端点最大误差对模数求和。",
+      "use": "任意坐标 W≥X^b，Q^(O(loglog X))≤W^(1/3)。"
+    },
+    {
+      "id": "X51-prf-sieve",
+      "source": "Terence Tao, 254A Notes 4: Some sieve theory",
+      "url": "https://terrytao.wordpress.com/2015/01/21/254a-notes-4-some-sieve-theory/",
+      "locator": "(22), Corollary 19, HTML L348 and L430–436.",
+      "pages": [],
+      "access": "fulltext-sections",
+      "result": "需要乘积比上界、非负权、平方自由模数上各局部禁事件交集数。",
+      "use": "锁行占用上界，按整数向量编号取事件。"
+    }
+  ],
+  "limitations": "核对所列版本与定理的实际使用范围。KKL 命题 8.1、Leng 定理 7、TT 定理 2.5 作为外部定理输入。数值例不验算巨大尺度的素数分布。"
+}

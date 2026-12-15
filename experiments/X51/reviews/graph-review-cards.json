@@ -1,0 +1,226 @@
+[
+  {
+    "id": "X51-airy-Sec",
+    "title": "Seco & Téllez · Polynomial Approach to Cyclicity for Weighted ℓ_A^p",
+    "url": "https://arxiv.org/pdf/2001.02130#page=2",
+    "locator": "pp.2–4，Definitions 1.1、1.3，Theorem 1.4 之后的 p=1 注记与 Theorem 1.5",
+    "access": "preprint",
+    "borrow": "解析幂级数的系数范数下，直接以所有次数至 n 的 P 最小化 ‖1−Pf‖。含 p=1。",
+    "gap": "取 p=1、ω≡1、f=e^{λz} 已是所求无限表指标的原定义。Theorem 1.5 假设固定多项式 f 且非空零集在单位圆上，未给 λ 与 n 同变的误差。",
+    "links": {
+      "method": [
+        "X51"
+      ]
+    }
+  },
+  {
+    "id": "X51-airy-BC",
+    "title": "Bénéteau & Centner · A survey of optimal polynomial approximants, applications to digital filter design, and related open problems",
+    "url": "https://arxiv.org/pdf/2102.01725#page=2",
+    "locator": "pp.1–2，Introduction 中 weighted Hardy space 与最优近似元定义",
+    "access": "preprint",
+    "borrow": "把近似逆、多项式子空间投影与信号处理中的最小二乘逆联系。",
+    "gap": "起始空间 H²_ω 是加权系数平方和。系数绝对值和的极端过渡需要另证。",
+    "links": {
+      "method": [
+        "X51"
+      ]
+    }
+  },
+  {
+    "id": "X51-airy-CRS",
+    "title": "Cheng, Ross & Seco · Zeros of Optimal Polynomial Approximants in ℓ_A^p",
+    "url": "https://arxiv.org/pdf/2104.08014#page=1",
+    "locator": "p.1，§1 定义 ℓ_A^p 的首段与摘要",
+    "access": "preprint",
+    "borrow": "系数 ℓ^p 中最优近似元的零点问题。",
+    "gap": "作者起首限定 1<p<∞，本文 p=1，且目标是误差。",
+    "links": {
+      "method": [
+        "X51"
+      ]
+    }
+  },
+  {
+    "id": "X51-airy-BO",
+    "title": "Borodin & Okounkov · A Fredholm determinant formula for Toeplitz determinants",
+    "url": "https://arxiv.org/pdf/math/9907165#page=7",
+    "locator": "Example 1 pp.7–8，(4.1)–(4.3)",
+    "access": "preprint",
+    "borrow": "e^{θ(z−1/z)} 给出离散 Bessel 核，与 e^{θ(z+1/z)} 的 Toeplitz 行列式相连。",
+    "gap": "同核与行列式只给二次型线索。Wiener 系数总绝对值和逐格对偶需另估。",
+    "links": {
+      "method": [
+        "X51"
+      ]
+    }
+  },
+  {
+    "id": "X51-airy-BOO",
+    "title": "Borodin, Okounkov & Olshanski · Asymptotics of Plancherel measures for symmetric groups",
+    "url": "https://arxiv.org/pdf/math/9905032#page=27",
+    "locator": "p.5 Theorems 1–2，p.27 (4.3) 与 Proposition 4.3",
+    "access": "preprint",
+    "borrow": "Poisson 化 Plancherel 相关核用 Bessel 函数表示。格点 k↦(k−2r)/r^{1/3}，硬半轴截断核在每一紧范围的起点上一致按迹范数趋 Airy 核。",
+    "gap": "取 r=λ 正是高频投影的半轴 Gram 核。迹范数收敛可控制 ℓ² 逆，不能直接代替 Wiener 系数绝对值和，平滑修补和容量仍需证。",
+    "links": {
+      "method": [
+        "X51"
+      ]
+    }
+  },
+  {
+    "id": "X51-airy-BDJ",
+    "title": "Baik, Deift & Johansson · On the distribution of the length of the longest increasing subsequence of random permutations",
+    "url": "https://arxiv.org/pdf/math/9810105#page=2",
+    "locator": "p.2 Theorem 1.1 与 (1.6)",
+    "access": "preprint",
+    "borrow": "均匀随机排列最长递增子序列的中心 2√N、波动 N^{1/6}、Tracy–Widom 分布。",
+    "gap": "N 约为 λ² 即同量纲。事件概率、最小误差与截断矩歧义是三类量。",
+    "links": {
+      "method": [
+        "X51"
+      ]
+    }
+  },
+  {
+    "id": "X51-airy-IKLS",
+    "title": "Infusino, Kuna, Lebowitz & Speer · The Truncated Moment Problem on N₀",
+    "url": "https://arxiv.org/pdf/1504.02989#page=8",
+    "locator": "pp.8–9，(3.1)、(3.4)、Theorems 3.1–3.2",
+    "access": "preprint",
+    "borrow": "在非负整数上借非负多项式检验给定有限阶矩的可实现性。",
+    "gap": "仅要求非负概率。给每格另加上界时，要同时为原表及逐格补表控制质量。",
+    "links": {
+      "method": [
+        "X51"
+      ]
+    }
+  },
+  {
+    "id": "X51-airy-JB",
+    "title": "Lasserre · The moment problem with bounded density",
+    "url": "https://arxiv.org/pdf/math/0607463#page=7",
+    "locator": "pp.5–8，Theorem 3，§3.2 Theorem 4 及 (12)–(13)",
+    "access": "preprint",
+    "borrow": "在满足 Carleman 条件的参考测度下，全部阶次上有 0≤Ly(f²)≤κLz(f²) 则有界密度代表存在。",
+    "gap": "本题只固定到 k，截断后检验这些平方并不能直接使用全矩定理。",
+    "links": {
+      "method": [
+        "X51"
+      ]
+    }
+  },
+  {
+    "id": "X51-airy-PYY",
+    "title": "Peled, Yadin & Yehudayoff · The Maximal Probability that k-wise Independent Bits are All 1",
+    "url": "https://arxiv.org/pdf/0801.0059#page=4",
+    "locator": "pp.4–5，(1.1)–(1.5) 与 Theorem 1.1",
+    "access": "preprint",
+    "borrow": "偶 k 的松弛上界为 p^n/Pr{Bin(n,1−p)≤k/2}，给出 k≤c₁(np(1−p)−1) 时带因子下界。",
+    "gap": "固定 λ、p=1−λ/n 时此上界趋 1/H_{k/2}，与正交平方相符。缺少逐格密度上限，且该下界区间不允许直接外推至 2λ。",
+    "links": {
+      "method": [
+        "X51"
+      ]
+    }
+  },
+  {
+    "id": "X51-airy-BEKK",
+    "title": "Berend, Ernst, Kontorovich & Kumar · Exact expressions for the maximal probability that all k-wise independent bits are 1",
+    "url": "https://arxiv.org/pdf/2407.18688#page=2",
+    "locator": "pp.2–3，§1 的已有上界、对称化和矩约束，p.5 Theorem 2.1 开头",
+    "access": "preprint",
+    "borrow": "对称化后固定的是二项分布的截断矩。正文区分近端点 p 情况及 Bonferroni 上界。",
+    "gap": "目标是最大化一个原子，未限制相对独立分布的密度。",
+    "links": {
+      "method": [
+        "X51"
+      ]
+    }
+  },
+  {
+    "id": "X51-airy-Char",
+    "title": "DLMF · §18.19 Hahn Class, Definitions",
+    "url": "https://dlmf.nist.gov/18.19",
+    "locator": "Table 18.19.1 之 Charlier 行",
+    "access": "text",
+    "borrow": "标准 C_n(x;a) 的支撑、权 a^x/x! 和平方范数 a^{-n}e^a n!。",
+    "gap": "改用 h_n C_n 后平方范数变 e^a h_n。",
+    "links": {
+      "method": [
+        "X51"
+      ]
+    }
+  },
+  {
+    "id": "X51-airy-CharGen",
+    "title": "DLMF · §18.23 Hahn Class, Generating Functions",
+    "url": "https://dlmf.nist.gov/18.23.E5",
+    "locator": "18.23.5",
+    "access": "text",
+    "borrow": "e^z(1−z/a)^x 的指数型生成式。",
+    "gap": "换变量 z↦a z 即得原稿 C_j。未计入非负滤波限制。",
+    "links": {
+      "method": [
+        "X51"
+      ]
+    }
+  },
+  {
+    "id": "X51-airy-BGen",
+    "title": "DLMF · §10.12 Generating Function and Associated Series",
+    "url": "https://dlmf.nist.gov/10.12.E1",
+    "locator": "10.12.1",
+    "access": "text",
+    "borrow": "e^{(z/2)(t−1/t)} 的 Laurent 系数为 J_m(z)。",
+    "gap": "只给生成式，差分与算子界另证。",
+    "links": {
+      "method": [
+        "X51"
+      ]
+    }
+  },
+  {
+    "id": "X51-airy-BEdge",
+    "title": "DLMF · §10.19 Asymptotic Expansions for Large Order",
+    "url": "https://dlmf.nist.gov/10.19.E8",
+    "locator": "§10.19(iii) Transition Region，10.19.8",
+    "access": "text",
+    "borrow": "固定 a，J_ν(ν+aν^{1/3}) 的 Airy 首项。",
+    "gap": "未用此公式外推发散 a。紧集一致性、远离转折和鞍点估计见独立证明。",
+    "links": {
+      "method": [
+        "X51"
+      ]
+    }
+  },
+  {
+    "id": "X51-airy-AInt",
+    "title": "DLMF · §9.5 Integral Representations",
+    "url": "https://dlmf.nist.gov/9.5.E1",
+    "locator": "9.5.1",
+    "access": "text",
+    "borrow": "实变量 Ai 的余弦积分表达。",
+    "gap": "需要另估缩放前后的尾积分。",
+    "links": {
+      "method": [
+        "X51"
+      ]
+    }
+  },
+  {
+    "id": "X51-airy-AZeros",
+    "title": "DLMF · §9.9 Zeros",
+    "url": "https://dlmf.nist.gov/9.9",
+    "locator": "§9.9(i)，Table 9.9.1",
+    "access": "text",
+    "borrow": "Ai 与 Ai′ 的实零点，最近零点 a′₁ 约 −1.01879。",
+    "gap": "极值唯一性还要用 Airy 方程的能量导数。",
+    "links": {
+      "method": [
+        "X51"
+      ]
+    }
+  }
+]

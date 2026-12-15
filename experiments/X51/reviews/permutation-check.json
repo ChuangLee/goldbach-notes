@@ -1,0 +1,112 @@
+{
+  "id": "X51-permutation-check",
+  "date": "2026-12-15",
+  "artifact": "permutation-check.md",
+  "local": {
+    "recall": "任意实指数盒中的轮回交换，非线性变进制转成主项规模 Gowers 线性控制",
+    "prior": [
+      "Kravitz Kuca Leng",
+      "MTW Peluse",
+      "KT-BV"
+    ],
+    "reuse": [
+      "fact:X27-pattern.outer",
+      "paper:Leng-nil",
+      "paper:KT-BV",
+      "paper:X51-g-Fund",
+      "experiments/X51/reviews/permutation-prior.md"
+    ]
+  },
+  "checked": [
+    {
+      "url": "https://arxiv.org/pdf/2407.08636#page=33",
+      "locator": "KKL Prop. 4.9 pp.33–34, after (34), §9 p.59",
+      "finding": "核对输入 K,H,M 的范围、首项关系与次数。无输入多项式全部系数上限假设。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2407.08636#page=58",
+      "locator": "KKL Thm. 1.10 p.7, restatement p.57, proof (56)–(57) pp.58–59, §9 p.59",
+      "finding": "输出方向 Ej 的求和指标在定理中排为 d 维，证明和 §9 采用 r 维、次数≤d。两轮仅用 H=M。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2407.08636#page=17",
+      "locator": "KKL Lemma 3.5 (iii), (v)",
+      "finding": "新增方向由支撑集的和集大小约束。删去方向和中的项需保留至少一项。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2405.12190#page=6",
+      "locator": "Matthiesen–Teräväinen–Wang Prop. 3.1 pp.6–7, Def. 4.4 p.10, Prop. 4.6 p.12",
+      "finding": "权消去步骤可用，系数、首项和支撑长度三个条件都阻止在本题直接应用 Prop. 3.1。Prop. 4.6 含例外修正。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2312.10772#page=32",
+      "locator": "Leng §5 Thm. 7, PDF p.32",
+      "finding": "Q=exp((log N)^(1/10)) 的 Siegel 模型拟多项式 Gowers 误差。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/2107.02158#page=9",
+      "locator": "Tao–Teräväinen Thm. 2.5 (2.9)",
+      "finding": "模型差为导子负幂，配 Siegel 定理给任意对数幂，常数无效。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/math/0412220#page=13",
+      "locator": "paper:KT-BV, Theorem 8",
+      "finding": "每个轮回素数坐标分别应用，截断模数小于 X^{b/3}。τ_l 权经 Cauchy 吸收。"
+    },
+    {
+      "url": "https://terrytao.wordpress.com/2015/01/21/254a-notes-4-some-sieve-theory/",
+      "locator": "paper:X51-g-Fund, Corollary 19 and (22)",
+      "finding": "固定一行后的向量盒可逐点编号。筛维 w−k+l−1，模数禁元组余误由格点计数直接核算。"
+    }
+  ],
+  "excluded": [
+    {
+      "url": "https://terrytao.wordpress.com/wp-content/uploads/2024/04/erratum-4.pdf#page=1",
+      "locator": "first page",
+      "finding": "检索拼接定理勘误时命中旧 GTZ 逆定理勘误，文献不同。"
+    }
+  ],
+  "scope": "数值仅验证组合步骤。真实素数主量见正文解析推导。",
+  "python": "from itertools import permutations,combinations,product\nfrom collections import Counter\nfrom math import factorial\ndef cycles(p):\n    seen=set()\n    out=set()\n    for x in range(len(p)):\n        if x not in seen:\n            z=[]\n            while x not in seen:\n                seen.add(x)\n                z.append(x)\n                x=p[x]\n            out.add(tuple(z))\n    return frozenset(out)\ndef test(m):\n    P=[cycles(p) for p in permutations(range(m))]\n    C=sorted(set().union(*P))\n    assert len(set(P))==factorial(m)\n    weights={sum(i in c for c in C) for i in range(m)}\n    assert len(weights)==1\n    d=Counter()\n    for e in P:\n        for k in range(len(e)+1):\n            for t in combinations(e,k):\n                if sum(map(len,t))<=m-2:\n                    d[frozenset(t)]+=(-1)**(m-len(e))\n    assert set(d.values())=={0}\n    assert sum(len(e)==1 for e in P)==factorial(m-1)\n    checked=0\n    for locked in P:\n        free=[e-locked for e in P if e!=locked]\n        assert all(free) and len(set(free))==len(P)-1\n        for a,b in combinations(free,2):\n            i=next(iter(a^b))\n            j=next(iter(b if i in a else a))\n            assert abs((i in a)*(j in b)-(i in b)*(j in a))==1\n            checked+=1\n    return dict(m=m,permutations=len(P),cycles=len(C),volume_exponent=next(iter(weights)),\n                balanced_partial_sets=len(d),free_minor_checks=checked)\ndef run():\n    out=[test(m) for m in range(2,6)]\n    P=[cycles(p) for p in permutations(range(3))]\n    C=sorted(set().union(*P))\n    counts={}\n    for t in (1,-1):\n        ok=0\n        for v in product((1,-1),repeat=len(C)):\n            a=dict(zip(C,v))\n            ok+=all((-1)**sum(a[c]<0 for c in e)!=t for e in P)\n        assert ok>0\n        counts[str(t)]=ok\n    return dict(checks=out,m3_mod3_survivors=counts)\n",
+  "replay": "python3 -B -c 'import json; d=json.load(open(\"experiments/X51/reviews/permutation-check.json\")); exec(d[\"python\"]); assert run()==d[\"results\"]; print(d[\"results\"])'",
+  "results": {
+    "checks": [
+      {
+        "m": 2,
+        "permutations": 2,
+        "cycles": 3,
+        "volume_exponent": 2,
+        "balanced_partial_sets": 1,
+        "free_minor_checks": 0
+      },
+      {
+        "m": 3,
+        "permutations": 6,
+        "cycles": 8,
+        "volume_exponent": 5,
+        "balanced_partial_sets": 4,
+        "free_minor_checks": 60
+      },
+      {
+        "m": 4,
+        "permutations": 24,
+        "cycles": 24,
+        "volume_exponent": 16,
+        "balanced_partial_sets": 17,
+        "free_minor_checks": 6072
+      },
+      {
+        "m": 5,
+        "permutations": 120,
+        "cycles": 89,
+        "volume_exponent": 65,
+        "balanced_partial_sets": 86,
+        "free_minor_checks": 842520
+      }
+    ],
+    "m3_mod3_survivors": {
+      "1": 4,
+      "-1": 4
+    }
+  }
+}

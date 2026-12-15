@@ -1,0 +1,260 @@
+{
+  "id": "X51-tail-check",
+  "status": {
+    "finite": "证过",
+    "transfer": "推过，沿用 walk-check 式 (4)",
+    "experiment": "数值"
+  },
+  "origin": {
+    "files": [
+      "../../../x/kg/tailspace.py",
+      "../sixteenth-plan.json",
+      "../density.py",
+      "../density.json",
+      "../seventeenth-plan.json",
+      "walk-check.md",
+      "contents-check.md",
+      "../../../x/kg/continuation.py",
+      "../../../x/kg/mixtures.py",
+      "../../../x/kg/quotient.py",
+      "../../../x/kg/ability.py",
+      "../../../x/kg/panel.py",
+      "../../../x/kg/test_tailspace.py"
+    ],
+    "recall": "python3 -B x/kg recall '晚移尾空间回收稳定线性信息，有限菜单在算术输入上的能力密度与可计算边界' --work X51",
+    "prior": [
+      "stable tail",
+      "Krylov",
+      "linear recurrence",
+      "Fitting decomposition",
+      "rational series"
+    ],
+    "hits": [
+      "il:dc5c9a",
+      "il:0a7415",
+      "note:46-unit-propagator",
+      "fact:X27-pattern.linear",
+      "fact:X42-common.model"
+    ]
+  },
+  "scope": "A(P) consists of j>=0 admitting odd s whose prime factors are in P, with j+1/2<s<(4j+6)/3. Actual P consists of odd primes not dividing N. Directions concern exact additive reports on anonymous K2 roots, no replacement. N chosen among even integers. Reports fixed before N.",
+  "results": [
+    {
+      "name": "finite observable rows",
+      "place": "§1",
+      "claim": "The first dependence for the states gives an invertible tail update. Any finite rational report family, recurrent or not, has stable tail span, possibly with arbitrarily sparse bases."
+    },
+    {
+      "name": "reverse inclusion wqo",
+      "place": "§2",
+      "claim": "A(P) for |P|>=2 is cofinite. Every P has a finite support-preserving subset. The family ordered by reverse inclusion is a well-quasi-order. A fixed upward predicate has a finite monotone CNF in availability bits and rational arithmetic density."
+    },
+    {
+      "name": "no uniform prefix",
+      "place": "§2",
+      "claim": "No finite U suffices to compare any two such supports by inclusion. For p>(4U+6)/3, primes >=p versus primes >4p give the same zero-through-U prefix but differ at p-1. Both arise from actual even integers."
+    },
+    {
+      "name": "true integer transfer",
+      "place": "§3",
+      "claim": "Finite support witnesses of failure pass from active masks to real bags by finite-union approximation and the fixed-cell asymptotic. Fixed left and right families may be infinite. Infinite menu choice need not transfer."
+    },
+    {
+      "name": "P-recursive",
+      "place": "§4",
+      "claim": "Explicit individual polynomial-coefficient recurrences supply a common shift relation over Q(j) and a computable nonsingular tail start."
+    },
+    {
+      "name": "uniform computability",
+      "place": "§5",
+      "claim": "Approximation and exact rational density levels are as below. Each lower bound uses Boolean observations and the target delta_0."
+    }
+  ],
+  "Turing_degrees": {
+    "explicit_recurrence": {
+      "approx": 0,
+      "exact": 0
+    },
+    "promised_C_finite_programs": {
+      "approx": 1,
+      "exact": 1
+    },
+    "finite_total_programs": {
+      "approx": 1,
+      "exact": 2
+    },
+    "uniform_countably_many_total_left_columns": {
+      "approx": 2,
+      "exact": 3
+    },
+    "legend": "n denotes the n-th Turing jump of the empty set. Uniform problem on promised total rational-valued programs, no effective bound on their running time."
+  },
+  "boundaries": [
+    "Fix the predicate before taking its prefix. The finite Boolean CNF need not itself identify where to put physical witnesses.",
+    "Finite-rank tests require rational-valued functions or suitable rational coordinates. Integer witness definitions still apply to exact real values.",
+    "For infinite menu choice f_R(j)=1 if j=0 or j>=R, every fixed R fails on cofinite support, but R>N succeeds on a finite bag.",
+    "Zero-state report initially raised IndexError and was corrected by parent. Empty and explicit zero cases passed afterward.",
+    "Rank failures cannot be shifted by copying coefficients unchanged. Re-solve on populated late rows."
+  ],
+  "queries": [
+    "Fitting decomposition stable image finite dimensional linear map nilpotent invertible linear algebra lecture notes",
+    "Krylov subspace first dependent vector minimal polynomial of vector linear recurrence notes pdf",
+    "weighted automata equivalence polynomial time Tzeng Kiefer reachable span proof finite words",
+    "INF Pi complete computability theory infinite c.e. index set 0 double jump lecture notes pdf",
+    "P-recursive closure finite dimensional shifts ring rational functions Stanley pdf D-finite sequences",
+    "lclm D-finite common left multiple polynomials shift operator recurrences Ore algebra notes",
+    "well-quasi-order finite basis upward closed sets proof lecture notes pdf minimal bad sequence",
+    "Tijdeman consecutive integers composed fixed primes 2 3 sequence logarithm gaps upper bound arxiv",
+    "Every fixed query is computable two jumps certxiv"
+  ],
+  "read": [
+    {
+      "title": "S. Kiefer, Notes on Equivalence and Minimization of Weighted Automata",
+      "url": "https://arxiv.org/pdf/2009.01217#page=4",
+      "at": "Algorithm 1 and Proposition 2.1, pp.3–4",
+      "used": "Reachable forward space and zero test."
+    },
+    {
+      "title": "N. Hu, Krylov subspace methods",
+      "url": "https://math.ucla.edu/~njhu/notes/nla/lin-iter/krylov/",
+      "at": "Vector minimal polynomial paragraph",
+      "used": "First-dependence interpretation."
+    },
+    {
+      "title": "A. Languasco, F. Luca, P. Moree, A. Togbé, Sequences of integers generated by two fixed primes",
+      "url": "https://arxiv.org/pdf/2309.12806#page=2",
+      "at": "Thm 1.1 and Def.1.2, v1",
+      "used": "A stronger pre-existing S-unit relative-gap bound than required."
+    },
+    {
+      "title": "Q. Aristote, Active Learning of Upward-Closed Sets of Words",
+      "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol342-calco2025/LIPIcs.CALCO.2025.16/LIPIcs.CALCO.2025.16.pdf#page=2",
+      "at": "p.2 Theorem 1 and WQO definition",
+      "used": "General finite basis and oracle distinction. Different input order."
+    },
+    {
+      "title": "M. Kauers, M. Jaroschek, F. Johansson, Ore Polynomials in Sage",
+      "url": "https://arxiv.org/pdf/1306.4263#page=7",
+      "at": "pp.7–9 LCLM methods and solution space",
+      "used": "Common annihilator for polynomial-coefficient shifts."
+    },
+    {
+      "title": "Stanford Encyclopedia of Philosophy, Recursive Functions",
+      "url": "https://plato.stanford.edu/entries/recursive-functions/",
+      "at": "Theorem 3.11, items 1–4",
+      "used": "Post theorem and Turing jump degrees."
+    }
+  ],
+  "not_fully_read": [
+    {
+      "title": "W. Nilsson, Every fixed query is computable, but the theory needs two jumps",
+      "url": "https://certxiv.org/abs/certxiv%3A2612.00110v6",
+      "why": "Search-result abstract only. Page opening failed. Analogous nonuniform theme for first-order additive arithmetic and recurrence ranges. No results imported."
+    },
+    {
+      "title": "R. Tijdeman and H. G. Meijer, On integers generated by a finite number of fixed primes",
+      "url": "https://numdam.org/item/CM_1974__29_3_273_0.pdf",
+      "why": "Front matter and search context only, not used."
+    },
+    {
+      "title": "Degree bounds for linear differential equations and recurrences",
+      "url": "https://arxiv.org/pdf/2601.08522#page=11",
+      "why": "Section 4 LCLM text only, no quantitative bound required."
+    }
+  ],
+  "experiment": {
+    "replay": "python3 -B -c 'import json; d=json.load(open(\"experiments/X51/reviews/tail-check.json\")); exec(d[\"experiment\"][\"python\"])'",
+    "supplement": "python3 -B x/kg/test_tailspace.py",
+    "supplement_status": "2 passed after zero-state correction",
+    "seventeenth_plan": "Read forecast only. No inference about held-out windows.",
+    "results": {
+      "cases": {
+        "a": {
+          "incomparable": 70,
+          "left": 35
+        },
+        "b": {
+          "incomparable": 102,
+          "left": 3
+        },
+        "both": {
+          "incomparable": 68,
+          "left": 37
+        },
+        "compare": {
+          "incomparable": 104,
+          "equal": 1
+        },
+        "dual": {
+          "incomparable": 105
+        },
+        "noisy_a": {
+          "incomparable": 105
+        },
+        "noisy_b": {
+          "incomparable": 105
+        },
+        "prices": {
+          "incomparable": 105
+        },
+        "resolved_a": {
+          "incomparable": 70,
+          "left": 35
+        },
+        "resolved_b": {
+          "incomparable": 102,
+          "left": 3
+        },
+        "triple": {
+          "incomparable": 68,
+          "left": 37
+        }
+      },
+      "prices": {
+        "none": 68,
+        "2/3": 34,
+        "2/2": 3
+      },
+      "late": 315,
+      "first_physical": {
+        "N": 2546,
+        "positive_p": [
+          853,
+          1229
+        ],
+        "negative_p": [
+          977,
+          1201
+        ],
+        "representatives": {
+          "0": 853,
+          "1": 977,
+          "2": 1229,
+          "4": 1201
+        }
+      },
+      "tested_choices": 120,
+      "zero_starts": 2,
+      "inclusion_witness_U_p_j": [
+        [
+          4,
+          11,
+          10
+        ],
+        [
+          40,
+          59,
+          58
+        ],
+        [
+          100,
+          137,
+          136
+        ]
+      ],
+      "factorial_checks": 240
+    },
+    "python": "from fractions import Fraction as Q\nfrom itertools import product\nfrom pathlib import Path\nfrom math import gcd,isqrt,factorial,prod\nfrom collections import Counter\nimport json,sys\nsys.path.insert(0,\"x/kg\")\nimport tailspace\nd=json.loads(Path(\"experiments/X51/density.json\").read_text())\ndef options(j):\n    return [s for s in range(1,2*j+4,2)\n        if max(Q(1,2*s),Q(1,2*j+3))<min(Q(2,3*s),Q(1,2*j+1))]\nfor j in range(120):\n    assert options(j)==tailspace.choices(j)\nfor x in ({},{'a':0}):\n    z=tailspace.solve(dict(start=x,move={},outputs={'g':{'a':1}},left=[],right=['g']))\n    assert z['rank']==z['tail_block']==0 and z['density']['equal']=='1'\ndef active(N,j):\n    return any(gcd(s,N)==1 for s in options(j))\ndef read(j):\n    a,b,j0=int(j in (0,1)),int(j in (0,4)),int(j==0)\n    z=Q(1,2**j)\n    return dict(a=a,b=b,total=1,pow=z,goal=j0,pa=z+a,pb=z+b)\ndef rank(rows):\n    base={}\n    for row in rows:\n        row=list(map(Q,row))\n        for i in range(len(row)):\n            if row[i]:\n                if i in base:\n                    row=[u-row[i]*v for u,v in zip(row,base[i])]\n                else:\n                    base[i]=[u/row[i] for u in row]\n                    break\n    return len(base)\ncounts={}\nprices=Counter()\npopulated_late=0\nfor N in range(2,211,2):\n    early=[j for j in range(5) if active(N,j)]\n    late=[j for j in (67,76,98) if active(N,j)]\n    assert len(late)>=2\n    populated_late+=len(late)\n    A=[read(j) for j in early+late]\n    def sufficient(a,b):\n        return rank([[t[k] for k in a] for t in A])==rank([[t[k] for k in a+b] for t in A])\n    for name,job in d['plans'].items():\n        left,right=job['left'],job['right']\n        f,b=sufficient(left,right),sufficient(right,left)\n        kind=('equal' if b else 'left') if f else ('right' if b else 'incomparable')\n        counts.setdefault(name,Counter())[kind]+=1\n        if 'cost' in job:\n            C=job['cost']\n            candidates=[]\n            for bits in product((0,1),repeat=len(C)):\n                chosen=[k for k,u in zip(C,bits) if u]\n                if sufficient(left+chosen,right):\n                    candidates.append((len(chosen),sum(C[k] for k in chosen)))\n            prices['%d/%d'%min(candidates) if candidates else 'none']+=1\nfor key,r in d['reports'].items():\n    assert all(Q(v)==Q(counts[key][k],105) for k,v in r['density'].items())\nassert all(Q(v,105)==Q(d['reports']['prices']['price'][k]) for k,v in prices.items())\ndef prime(q):\n    return q>1 and all(q%r for r in range(2,isqrt(q)+1))\nseparators=[]\nfor U,p in ((4,11),(40,59),(100,137)):\n    assert prime(p) and 3*p>4*U+6\n    P=prod(q for q in range(2,p) if prime(q))\n    R=prod(q for q in range(2,4*p+1) if prime(q))\n    assert all(active(P,j)==active(R,j)==(j==0) for j in range(U+1))\n    assert active(P,p-1) and not active(R,p-1)\n    separators.append([U,p,p-1])\nfor j in range(1,81):\n    for f in (lambda j:1, factorial, lambda j:int(j==0)):\n        assert j*f(j+2)-(j*j+3*j+1)*f(j+1)+(j+1)**2*f(j)==0\n# Independently recover the first actual dual failure in the tested windows.\nM=2546\nfac=[0]*(M+1)\nfor q in range(2,M+1):\n    if fac[q]==0:\n        for k in range(q,M+1,q):\n            fac[k]=q\ndef supported(N):\n    ret={}\n    for p in range(N//3+1,N//2):\n        if fac[p]!=p:\n            continue\n        q=fac[N-p]\n        if q*q>N and all(y==p or fac[y]**2<=N for y in range(N-q,0,-2*q)):\n            j=(N+q-1)//(2*q)-1\n            assert active(N,j)\n            ret.setdefault(j,p)\n    return ret\nfor N in range(40,M+1,2):\n    S=supported(N)\n    if {0,1,4}<=S.keys() and len(S)>=4:\n        break\nassert N==M and 2 in S\nP=[S[j] for j in (0,2)]\nQm=[S[j] for j in (1,4)]\nassert all(sum(read(j)[k] for j in (0,2))==sum(read(j)[k] for j in (1,4)) for k in ('total','a','b'))\nfor J in range(1,101):\n    assert all(int(j==0 or j>=J+1)==int(j==0) for j in range(J+1))\nprint(json.dumps(dict(cases=dict(counts),prices=dict(prices),late=populated_late,\n  first_physical={'N':N,'positive_p':P,'negative_p':Qm,'representatives':S},\n  tested_choices=120,zero_starts=2,inclusion_witness_U_p_j=separators,factorial_checks=240),separators=(',',':')))\n"
+  },
+  "next": "Test altered availability geometries for loss of the reverse-inclusion property. Require an effective tail certificate if a program is to return an exact density."
+}

@@ -1,0 +1,327 @@
+{
+  "round": "X51",
+  "role": "independent adversarial review and finite-menu extension",
+  "status": {
+    "finite": "证过",
+    "arithmetical": "推过，沿用 clone-check §§1,4 的解析装填",
+    "numerical": "数值"
+  },
+  "note": "contents-check.md",
+  "scope": {
+    "domain": "positive integer k=omega(n), no replacement, n=N-p, prime p in (N/3,N/2), N even",
+    "fixed": "z=-a/b<0 coprime a,b>0. theta,eta in [0,1). Functions and prices fixed first. X tends to infinity last.",
+    "observations": "A_d(1) up to N^theta, A_d(z^omega) through N^eta, exact finite-menu sums of rational-valued functions of omega, no raw row IDs.",
+    "exceptions": "For each fixed A>0 at most O_{A,fixed}(X/log^A X) exceptional even N in [X,2X], common for all algorithms on that finite menu.",
+    "normalization": "K=S(N)N/log^2 N, S from X50 section 1."
+  },
+  "claims": [
+    {
+      "id": "P",
+      "place": "§1",
+      "claim": "For 0<=h,j<m and r=m-h-1,s=m-j-1, rational image zero if rs<m. Otherwise G Q[t]_{<=m-deg G}, roots v+zu with multiplicity from 0<=u<r,0<=v<s, us+vr-uv<m. Includes empty lock.",
+      "limits": "Describes projections, not every labelled weight or saturation of integer lattice."
+    },
+    {
+      "id": "stable",
+      "place": "§§2–3",
+      "claim": "Eventual exact common shape u(1-eta)+v(1-theta)<=1. Arbitrary positive label masses with closed locks obey the same divisibility by coloring. Only equal masses needed for sufficiency at large fixed m.",
+      "limits": "At equality strict locks may fail for order zero. m=4, z=-1, theta=eta=1/2 yields t^4-t^2."
+    },
+    {
+      "id": "separation",
+      "place": "§2",
+      "claim": "If H=a(1-theta)+b(1-eta)>1, define Q=G_infty/t. A masked singleton exists iff B(1) is in the rational span of B(k), k>=2, B(k)=sum_l Q_l F(k+l). At most p+1 shifts for p rational-valued probes.",
+      "limits": "No upper bound on maximal shift from p alone. Real-valued exact probes need Q-span in R^p, no finite p+1 bound in general."
+    },
+    {
+      "id": "pricing",
+      "place": "§§4–5",
+      "claim": "If theta,eta<1/2, exact minimum menu cost for o(K) accuracy equals min cost J with e1 in span_Q(1,z^k,f_J). Common distribution on real bags gives Pr(success to E and queried set bad)=O(min(1,(E+1)/K)) even for randomized adaptive algorithms.",
+      "limits": "Coverage of omega=1 includes prime powers, giving o(K) error. Deep thresholds only imply lower bounds from outside full derivative span. No arbitrary N-dependent menu."
+    },
+    {
+      "id": "effective",
+      "place": "§6",
+      "claim": "A known order d recurrence from k0 cuts the tail scan off after max(k0,2)+d-1. For total computable Boolean probe programs uniform sufficiency is undecidable by a halting reduction."
+    }
+  ],
+  "local": {
+    "recall": "python3 -B x/kg recall '锁定分拆部分块后残余的素因子数投影，正负权与额外全局读数的恢复条件' --work X51",
+    "prior": [
+      "Jack polynomial",
+      "Stanley",
+      "Young diagram",
+      "partition Möbius",
+      "contents",
+      "full rank"
+    ],
+    "near": [
+      "il:e878a6",
+      "il:25312b",
+      "il:f58ac2"
+    ],
+    "read": [
+      "jack-prior.md §§1–2 and following sections for single-block boundary",
+      "clone-check.md §§1–4 for modular lift and disjoint row packing",
+      "../../X50/RESULTS.md §1 for S only",
+      "permutation-prior.md and permutation-check.md reused, see clone-check §4"
+    ]
+  },
+  "queries": [
+    "\"content polynomials\" partitions linear span hook content Schur functions rectangle common factor",
+    "\"Jack\" \"rectangular\" symmetric functions evaluation span dimension partitions content polynomial",
+    "\"hook-content\" \"span\" polynomial Schur specialization linear polynomials t partitions",
+    "Young diagram \"content polynomials\" gcd common roots partitions Schur dimension polynomials rank",
+    "Schur dimension polynomial gcd intersection Smith normal form Jacobi Trudi Stanley contents partitions",
+    "Jack symmetric functions ideals Sergeev Veselov dual Cauchy quotient full rectangles hooks",
+    "linear independence univariate polynomials prescribed roots subspace degree gcd generalized reed solomon GM MDS theorem root multiset",
+    "Bakhvalov adaptive linear information nonadaptive convex centrally symmetric domain randomized information complexity arbitrary functionals adaptivity",
+    "integer kernel Markov basis linear statistics contingency tables identifiability linear functional row span query reconstruction attacks database privacy",
+    "statistical database \"linear span\" auditing SUM queries row space compromise adaptive Kenthapadi Mishra Nissim",
+    "auditing sum queries statistical database exactly determined row space linear combination query auditing compromise"
+  ],
+  "read_sources": [
+    {
+      "name": "R. P. Stanley, Some Combinatorial Properties of Jack Symmetric Functions (1989)",
+      "url": "https://math.mit.edu/~rstan/pubs/pubfiles/73.pdf#page=2",
+      "where": "Eq. (3), Thm 1.1 p.77, Thm 5.4 p.93 (PDF 18), Thm 5.6 p.97 (PDF 22)",
+      "use": "Jack scalar product, triangularity, specialization and nonzero integral normalization."
+    },
+    {
+      "name": "Z. N. C. Ha, Exact Dynamical Correlation Functions of Calogero-Sutherland Model and One-Dimensional Fractional Statistics",
+      "url": "https://arxiv.org/pdf/cond-mat/9405063#page=6",
+      "where": "v1 Eqs. (11)–(13)",
+      "use": "Single power sum and product over non-origin cells. Does not address full projection."
+    },
+    {
+      "name": "A. N. Sergeev and A. P. Veselov, Generalised discriminants, deformed quantum Calogero-Moser system and Jack polynomials",
+      "url": "https://arxiv.org/pdf/math-ph/0307036#page=22",
+      "where": "v2 Thm 7 on PDF 22, statement Thm 10 on PDF 24",
+      "use": "Filters and Jack ideals include these upper sets. Theorem 10 treats nilpotents from two incomparable rectangles."
+    },
+    {
+      "name": "R. P. Stanley, The Smith Normal Form of a Specialized Jacobi-Trudi Matrix",
+      "url": "https://arxiv.org/pdf/1508.04746#page=2",
+      "where": "Thm 1.1 and section 2, PDF 2–4",
+      "use": "Related content-gcd for minors. No fixed-degree vector-space spanning conclusion in these sections."
+    },
+    {
+      "name": "J. R. Griggs, Database Security and the Distribution of Subset Sums in R^m",
+      "url": "https://people.math.sc.edu/griggs/balaton.pdf#page=4",
+      "where": "1998 draft, section 2 Basis Matrix",
+      "use": "Row space criterion over real-valued database."
+    },
+    {
+      "name": "S. U. Nabar et al., A Survey of Query Auditing Techniques for Data Privacy",
+      "url": "https://cs.stanford.edu/people/kngk/papers/surveyQueryAuditingTechniquesDataPrivacy.pdf#page=4",
+      "where": "Theorem 1.2 and preceding elimination argument",
+      "use": "Real-valued attributes and SUM query disclosure."
+    },
+    {
+      "name": "D. Krieg, E. Novak and M. Ullrich, On the power of adaption and randomization",
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/3633856556AFDE5A9942452F04CC5D39/S2050509425101011a.pdf/on-the-power-of-adaption-and-randomization.pdf#page=11",
+      "where": "Lemma 4.3 and proof, PDF 11–12",
+      "use": "Bakhvalov distribution-averaging method for Hilbert balls. Here integer lines depend on the actual terminal query set."
+    },
+    {
+      "name": "Stanford Encyclopedia of Philosophy, Computability",
+      "url": "https://plato.stanford.edu/entries/computability/",
+      "where": "Sections 2.2, 2.4",
+      "use": "Unsolvability of halting."
+    },
+    {
+      "name": "S. P. Kasiviswanathan, M. Rudelson and A. Smith, The Power of Linear Reconstruction Attacks",
+      "url": "https://arxiv.org/pdf/1210.2381#page=1",
+      "where": "Abstract only",
+      "use": "Different reconstruction goal, no claim about rest of paper."
+    }
+  ],
+  "not_fully_read": [
+    {
+      "url": "https://arxiv.org/abs/2310.12888",
+      "why": "Generalized GM-MDS polynomial codes. Search result only. Generic interpolation ranks are adjacent to the repeated fixed content problem."
+    },
+    {
+      "url": "https://mathoverflow.net/questions/463263/coefficients-when-rewriting-the-hook-content-polynomials-in-terms-of-binomial-po",
+      "why": "Search result on binomial expansion, did not read all answers."
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0022000008000160",
+      "why": "Finite attribute auditing, search title only. Integer capacity variants still worth checking."
+    },
+    {
+      "url": "https://arxiv.org/abs/1310.2462",
+      "why": "Jack–Laurent symmetric functions, search result only."
+    }
+  ],
+  "next": "Test whether derivatives in deep stable shapes correspond to actual local arithmetic recovery. For probes given by recurrence, generate sparse column dependence before any orbit solve. Do not treat a negative finite scan as a proof without a tail condition.",
+  "replay": "python3 -B -c 'import json; d=json.load(open(\"experiments/X51/reviews/contents-check.json\")); exec(d[\"python\"])'",
+  "numerical": {
+    "method": "Two direct constraint matrices. Labeled columns via set partition recursion, shape columns with multiplicities. Check projection rank and all derivative rows by exact rational elimination. Tests synthetic apart from N=42 small true-row example. No prime asymptotic estimates tested numerically.",
+    "full_labeled": 220,
+    "shape": 1540,
+    "results": {
+      "checks": [
+        {
+          "m": 1,
+          "labeled": true,
+          "columns": 1,
+          "checked": 4,
+          "zero": 4,
+          "repeated": 0,
+          "maxdim": 0
+        },
+        {
+          "m": 2,
+          "labeled": true,
+          "columns": 2,
+          "checked": 16,
+          "zero": 16,
+          "repeated": 0,
+          "maxdim": 0
+        },
+        {
+          "m": 3,
+          "labeled": true,
+          "columns": 5,
+          "checked": 36,
+          "zero": 32,
+          "repeated": 0,
+          "maxdim": 1
+        },
+        {
+          "m": 4,
+          "labeled": true,
+          "columns": 15,
+          "checked": 64,
+          "zero": 48,
+          "repeated": 1,
+          "maxdim": 2
+        },
+        {
+          "m": 5,
+          "labeled": true,
+          "columns": 52,
+          "checked": 100,
+          "zero": 68,
+          "repeated": 2,
+          "maxdim": 3
+        },
+        {
+          "m": 1,
+          "labeled": false,
+          "columns": 1,
+          "checked": 4,
+          "zero": 4,
+          "repeated": 0,
+          "maxdim": 0
+        },
+        {
+          "m": 2,
+          "labeled": false,
+          "columns": 2,
+          "checked": 16,
+          "zero": 16,
+          "repeated": 0,
+          "maxdim": 0
+        },
+        {
+          "m": 3,
+          "labeled": false,
+          "columns": 3,
+          "checked": 36,
+          "zero": 32,
+          "repeated": 0,
+          "maxdim": 1
+        },
+        {
+          "m": 4,
+          "labeled": false,
+          "columns": 5,
+          "checked": 64,
+          "zero": 48,
+          "repeated": 1,
+          "maxdim": 2
+        },
+        {
+          "m": 5,
+          "labeled": false,
+          "columns": 7,
+          "checked": 100,
+          "zero": 68,
+          "repeated": 2,
+          "maxdim": 3
+        },
+        {
+          "m": 6,
+          "labeled": false,
+          "columns": 11,
+          "checked": 144,
+          "zero": 84,
+          "repeated": 7,
+          "maxdim": 4
+        },
+        {
+          "m": 7,
+          "labeled": false,
+          "columns": 15,
+          "checked": 196,
+          "zero": 108,
+          "repeated": 9,
+          "maxdim": 5
+        },
+        {
+          "m": 8,
+          "labeled": false,
+          "columns": 22,
+          "checked": 256,
+          "zero": 124,
+          "repeated": 18,
+          "maxdim": 6
+        },
+        {
+          "m": 9,
+          "labeled": false,
+          "columns": 30,
+          "checked": 324,
+          "zero": 148,
+          "repeated": 24,
+          "maxdim": 7
+        },
+        {
+          "m": 10,
+          "labeled": false,
+          "columns": 42,
+          "checked": 400,
+          "zero": 168,
+          "repeated": 34,
+          "maxdim": 8
+        }
+      ],
+      "boundary": {
+        "strict_lock_max_size": 1,
+        "first_closed_lock": [
+          1,
+          2
+        ],
+        "signed_sum_at_first_closed_lock": 1,
+        "P_at_pm2": 12,
+        "N": 42,
+        "n": [
+          25,
+          23
+        ]
+      },
+      "decision_grid": {
+        "levels": 10,
+        "inputs": 100,
+        "one_query_optimal_exact_success_counts": [
+          10,
+          10
+        ],
+        "two_queries_exact": 100
+      }
+    }
+  },
+  "python": "from fractions import Fraction as F\nfrom math import comb, factorial, prod\nfrom functools import lru_cache\nfrom collections import Counter\nfrom itertools import product\nimport json\n\ndef partitions(m):\n    if not m:\n        yield ()\n        return\n    for p in partitions(m-1):\n        yield p+((m,),)\n        for i in range(len(p)):\n            yield p[:i]+(p[i]+(m,),)+p[i+1:]\n\n@lru_cache(None)\ndef shapes(m, bound=99):\n    if m==0:\n        return [()]\n    return [(k,)+tail for k in range(min(m,bound),0,-1) for tail in shapes(m-k,k)]\n\ndef multiplicity(shape):\n    return factorial(sum(shape))//prod(factorial(k)**l*factorial(l) for k,l in Counter(shape).items())\n\ndef rr(matrix):\n    basis={}\n    for R in matrix:\n        w={i:F(x) for i,x in enumerate(R) if x}\n        while w:\n            j=min(w)\n            c=w[j]\n            if j not in basis:\n                basis[j]={k:v/c for k,v in w.items()}\n                break\n            for k,v in basis[j].items():\n                w[k]=w.get(k,0)-c*v\n                if not w[k]:\n                    del w[k]\n    return len(basis)\n\ndef source(m,labeled):\n    if labeled:\n        columns=list(partitions(m))\n        locks={tuple(p[i] for i in range(len(p)) if mask>>i&1)\n               for p in columns for mask in range(1<<len(p))}\n        rows=[(sum(map(len,T)),[int(set(T)<=set(p)) for p in columns]) for T in locks]\n    else:\n        columns=shapes(m)\n        index={p:i for i,p in enumerate(columns)}\n        rows=[]\n        for j in range(m):\n            for T in shapes(j):\n                R=[0]*len(columns)\n                for tail in shapes(m-j):\n                    p=tuple(sorted(T+tail,reverse=True))\n                    R[index[p]]=multiplicity(tail)\n                rows.append((j,R))\n    return list(map(len,columns)),rows\n\ndef test(m,labeled):\n    blocks,rows=source(m,labeled)\n    mult=[1]*len(blocks) if labeled else list(map(multiplicity,shapes(m)))\n    full=[[M*int(k==i) for M,k in zip(mult,blocks)] for i in range(1,m+1)]\n    checked=zero=repeated=maxdim=0\n    for z in [F(-1),F(-1,2),F(-2),F(-3,2)]:\n        twist=[(j,[x*z**k if x else 0 for k,x in zip(blocks,row)]) for j,row in rows]\n        for h,j in product(range(m),repeat=2):\n            r,s=m-h-1,m-j-1\n            A=[row for c,row in rows if c<=h]+[row for c,row in twist if c<=j]\n            if r*s<m:\n                derivatives=full\n                dim=0\n            else:\n                D=[{(u,v) for u,k in enumerate(p) for v in range(k)}\n                       for p in shapes(m,s) if len(p)<=r]\n                common=set.intersection(*D)\n                assert common=={(u,v) for u in range(r) for v in range(s) if u*s+v*r-u*v<m}\n                roots=Counter(v+z*u for u,v in common)\n                derivatives=[[M*comb(k,l)*rho**(k-l) if k>=l else 0 for M,k in zip(mult,blocks)]\n                    for rho,d in roots.items() for l in range(d)]\n                dim=m+1-len(common)\n                repeated+=max(roots.values())>1\n            a=rr(A)\n            assert rr(A+derivatives)==a,(m,labeled,z,h,j,dim,a,rr(A+derivatives))\n            assert rr(A+full)==a+dim,(m,labeled,z,h,j,dim,a,rr(A+full))\n            checked+=1\n            zero+=dim==0\n            maxdim=max(maxdim,dim)\n    return dict(m=m,labeled=labeled,columns=len(blocks),checked=checked,zero=zero,repeated=repeated,maxdim=maxdim)\n\ndef boundary():\n    m=4\n    def w(p):\n        return {(1,1,1,1):1,(1,3):-1,(2,2):1}.get(tuple(sorted(map(len,p))),0)\n    P=list(partitions(m))\n    for z in [1,-1]:\n        for T in [()]+[((i,),) for i in range(1,m+1)]:\n            assert sum(w(p)*z**len(p) for p in P if set(T)<=set(p))==0\n        assert sum(w(p)*z**len(p) for p in P if (1,2) in p)==1\n    assert all(sum(w(p)*z**len(p) for p in P)==12 for z in [-2,2])\n    def isprime(k):\n        return k>1 and all(k%d for d in range(2,k))\n    for n in (23,25):\n        assert 14<42-n<21 and isprime(42-n) and all(n%d for d in range(2,5))\n    assert 42**2<5**5 and isprime(23) and not isprime(25)\n    return {\"strict_lock_max_size\":1,\"first_closed_lock\":[1,2],\"signed_sum_at_first_closed_lock\":1,\"P_at_pm2\":12,\"N\":42,\"n\":[25,23]}\n\ndef decisions():\n    # Two queries in the fixed menu f1=1[k<=2], f2=1[k=2], z=-1.\n    # Two independent histogram shifts preserving one query each.\n    # (t-t^3) - (t^2-t^4) preserves f1, (t-t^3) preserves f2.\n    L=9\n    grid={}\n    for i,j in product(range(L+1),repeat=2):\n        x=(i+j,L-i,2*L-i-j,i)\n        assert sum(x)==3*L and x[0]+x[2]==2*L\n        grid[i,j]=(x[0]+x[1],x[1],x[0])\n    hits=[]\n    for q in (0,1):\n        leaves={}\n        for row in grid.values():\n            leaves.setdefault(row[q],Counter())[row[2]]+=1\n        hits.append(sum(max(c.values()) for c in leaves.values()))\n    assert hits==[L+1,L+1]\n    assert len({v[:2] for v in grid.values()})==(L+1)**2\n    return dict(levels=L+1,inputs=len(grid),one_query_optimal_exact_success_counts=hits,two_queries_exact=len(grid))\n\nprint(json.dumps(dict(\n    checks=[test(m,lab) for lab,end in [(True,5),(False,10)] for m in range(1,end+1)],\n    boundary=boundary(),decision_grid=decisions()),separators=(',',':')))\n"
+}

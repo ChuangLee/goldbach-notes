@@ -1,0 +1,169 @@
+{
+  "id": "X51-permutation-prior",
+  "date": "2026-12-15",
+  "status": "推过",
+  "question": "共同底点 N 与异尺度的轮回素数，哪些前例足以把符号交换嵌入真实反射？",
+  "scope": "给定互异平方自由单项式支撑族，每项正指数总和 1，单坐标指数至少固定 b。式 (1) 对任何独立 N 权和任意联合坐标权给 Cramér 替换，整数盒体积 V，任意固定负对数幂精度。",
+  "seen": "题面已给奇偶轮回构造、三点与 Tao–Ziegler 候选。先在自由平移下核对 MTW、Peluse，再取 KKL 的两个中间定理。另一复核者指出 KKL 多重指标笔误和低位数值相等的读法，正文均已处理。网格主量级由主分路另作。",
+  "local": [
+    "python3 -B x/kg recall '给轮回分素数全排列消短除数，共享总偶数的乘积反射同时是素数' --work X51",
+    "python3 -B x/kg prior 'polynomial patterns' | 'Tao Ziegler' | permutation | 'divisor trade' | 'prime values' | 'Ford Maynard' | 'quantitative concatenation' | Matthiesen",
+    "il:efa4e4 为前一实窗指数 2/3−ε 的记录。fact:X27-pattern.outer 和 fact:M60-lift.exception 用已固定单变量多项式及步长外层绝对均值，不能给异尺度自由平移后一致的双权估计。另有 fact:X23-primes.sieve、fact:X43-map.sieve 的 Ford–Maynard 入口。"
+  ],
+  "aliases": [
+    "signed permutations",
+    "cycle decomposition",
+    "set-partition Möbius function",
+    "truncated Linnik function",
+    "fragmentation relation",
+    "Type I/II constructions",
+    "prime values at systems of polynomials",
+    "quantitative polynomial patterns in the primes",
+    "PET induction",
+    "quantitative concatenation for polynomial box norms",
+    "Gowers uniformity of the von Mangoldt function",
+    "Siegel model",
+    "Cramér model"
+  ],
+  "queries": [
+    "polynomial patterns primes 2026 Tao Ziegler distinct leading forms multiplicative configurations primes multivariate correlations asymptotic",
+    "2025 2026 primes polynomial progressions asymptotics Kuca Leng Sarah Peluse Tao Ziegler all polynomials leading terms Bateman Horn multivariate primes",
+    "2026 prime values systems polynomials primes several variables circle method homogeneous high rank primes simultaneous representation polynomials arxiv",
+    "2026 quantitative polynomial progressions primes asymptotic arbitrary polynomials prime Tao Ziegler von Neumann Gowers quantitative Leng Peluse Kuca site:arxiv.org",
+    "2026 polynomial patterns in the primes asymptotic error Leng Kuca Peluse site:arxiv.org",
+    "Peluse Bounds for sets with no polynomial progressions arxiv theorem 6.1 leading coefficients PET",
+    "site:arxiv.org quantitative bounds gowers uniformity norms Möbius von Mangoldt Tao Teräväinen theorem 2.5 Siegel",
+    "site:arxiv.org Leng Efficient equidistribution of nilsequences theorem Gowers Theorem 6 Siegel Cramer version 2024",
+    "site:arxiv.org Quantitative asymptotics for polynomial patterns in the primes v1 v2 v3 author revision",
+    "quantitative concatenation theorem Gowers box norms polynomial average directions Kuca Kravitz Leng generalized polynomial PET linear multidimensional intervals 2026",
+    "average Gowers norms arithmetic progressions large common difference averaging concatenation theorem Peluse 2025 Kuca primes shifted",
+    "permutation cycles alternating sum common cycles parity signed permutations determinant partition lattice Möbius cycle factor inclusion exclusion sieve parity principle Buchstab Type I primitive trades",
+    "permutation prime factor analog sieve parity approximation Möbius support Ford Granville permutations parity prime numbers sieve conjecture parity problem Type I model combinatorics",
+    "Ford Maynard optimal sieve parity limits type I II prime detection nonnegative sequences equal type I arithmetic constructions prime factors 2025 arxiv",
+    "site:arxiv.org \"polynomial box norms\" \"von Mangoldt\" polynomial patterns primes nonlinear additive forms products bilinear arithmetic progressions 2026",
+    "\"Kravitz\" \"Kuca\" \"Leng\" prime monomial polynomial systems transfer sieve almost all multivariate polynomials primes 2026"
+  ],
+  "read": [
+    {
+      "source": "Kravitz–Kuca–Leng, Quantitative concatenation for polynomial box norms, arXiv:2407.08636v3, 2026-01-21",
+      "url": "https://arxiv.org/pdf/2407.08636#page=33",
+      "locator": "Prop 4.9 pp.33–34，尤其式 (34) 后的一句。§9 pp.59–60 再述差的次数。",
+      "result": "不限制初始低位系数。每个非零输出系数都取自目标与某项之差的首项，阶乘倍。",
+      "use": "固定目标后竞争项次数全部降低，输出齐次，所有非零项同一常整数倍。"
+    },
+    {
+      "source": "Kravitz–Kuca–Leng, same version",
+      "url": "https://arxiv.org/pdf/2407.08636#page=7",
+      "locator": "Thm 1.10 p.7，Lemma 3.5(iii),(v) p.17，§8 (56)–(57) 后及 §9 pp.58–60。",
+      "result": "多重线性方向的盒范数按固定幂损失拼接。输出多重指标按输入变量数 r 取，命题印作 d，依据证明校正。",
+      "use": "两次均取 H=M。先 H=K，次数 d−1，后 H=K^d，次数 1。两次尺度理想等于或小于 L。"
+    },
+    {
+      "source": "Leng, Efficient Equidistribution of Nilsequences, arXiv:2312.10772v5",
+      "url": "https://arxiv.org/pdf/2312.10772#page=32",
+      "locator": "§5 p.32，Theorem 7 及模型定义，讨论 pp.36–37。",
+      "result": "对 Λ−ΛSiegel 的全局 Gowers 范数有 exp(−log^c L) 节省。固定阶数用任意幂均够。",
+      "version": "较早引用的 Theorem 6 在 v5 为 Theorem 7。"
+    },
+    {
+      "source": "Tao–Teräväinen, Quantitative bounds for Gowers uniformity of the Möbius and von Mangoldt functions, arXiv:2107.02158v4",
+      "url": "https://arxiv.org/pdf/2107.02158#page=9",
+      "locator": "Thm 2.5 (2.9)，p.9。",
+      "result": "ΛSiegel−ΛCramér 的 Gowers 范数按例外导子负幂节省。用 Siegel 无效常数版得任意对数幂。",
+      "gap": "该文 Theorem 2.6 本身仅给双对数节省，需配合 Leng。"
+    },
+    {
+      "source": "Matthiesen–Teräväinen–Wang, Quantitative asymptotics for polynomial patterns in the primes, arXiv:2405.12190v3",
+      "url": "https://arxiv.org/pdf/2405.12190#page=6",
+      "locator": "Theorem 1.1 pp.2、1.3 pp.3–4，Prop 3.1 pp.6–9，Def 4.4 p.10，Prop 4.6 p.12。",
+      "result": "对 t 的有界权先做 Cauchy–Schwarz，再取公共差分。Gowers 量化可供本题同一 Q 使用。",
+      "gap": "Prop 3.1 要低次系数为首项 O(1) 倍、首项足够小、支撑长度 O(K^d)。用于大系数时还损固定幂。自由平移版本未满足这些条件。"
+    },
+    {
+      "source": "MTW 版本复查",
+      "url": "https://arxiv.org/abs/2405.12190",
+      "locator": "修订说明、时间表。另读 https://arxiv.org/pdf/2405.12190v1#page=6 与 https://arxiv.org/pdf/2405.12190v2#page=6 的 Prop 3.1。",
+      "result": "v1 2024-05-20、v2 2024-10-15、v3 2026-11-16 均有上述 3.1 限制。v3 声明修正刊版 Theorem 1.3(2) 与 Corollary 1.4 的边界问题。本文没有用这些已修正陈述。"
+    },
+    {
+      "source": "Peluse, Bounds for sets with no polynomial progressions",
+      "url": "https://arxiv.org/pdf/1909.00309#page=41",
+      "locator": "Theorem 6.1、Lemma 6.2 pp.41–42，Lemma 4.7 (4.4) pp.18–20，Lemma 5.7 pp.37–38。",
+      "result": "原版有系数界。其证明中初始低次界用来控制差分后的多项式大小。",
+      "gap": "早期同阶首项互异的放宽设想留作旁路。正文用 KKL 原陈述，未把该放宽当文献结论。"
+    },
+    {
+      "source": "Tao–Ziegler, Polynomial patterns in the primes",
+      "url": "https://arxiv.org/pdf/1603.07817#page=4",
+      "locator": "Theorem 1.4，(1.1)–(1.2)，p.4。",
+      "result": "多变量共同盒侧，固定整数多项式，同阶首部互异。",
+      "gap": "轮回大小给出异尺度，原始多项式各差未必等于最高次。自由平移后还需非固定系数的定量估计。"
+    },
+    {
+      "source": "Ford–Maynard, On the theory of prime producing sieves",
+      "url": "https://arxiv.org/pdf/2407.14368#page=20",
+      "locator": "(5.1), Lemma 5.3 k=0 p.20，Lemma 5.4 (5.2) 取其 m=1，p.21。",
+      "result": "单原子低于 c、任意两原子之和至少 c 时，每个底集 B 得符号阶乘 (−1)^(|B|−1)(|B|−1)!。剩余质量至少 c 使按集合分拆求和为零。",
+      "use": "按底集压缩后恰是轮回换位消去，组合系数已有明确前例。"
+    },
+    {
+      "source": "Ford–Maynard, same version",
+      "url": "https://arxiv.org/pdf/2407.14368#page=28",
+      "locator": "§6 Theorem 6.3、6.4，(6.2)–(6.3)，pp.28–29。",
+      "result": "构造有界序列满足 Type I、II 估计和指定素数权。",
+      "gap": "此处要求在同一个 N 上所有反射为真素数，两个 0/1 袋的逐 d 频次精确相同。"
+    },
+    {
+      "source": "Ford, Cycle type of random permutations: A toolkit",
+      "url": "https://arxiv.org/pdf/2104.12019#page=2",
+      "locator": "引言 p.2。",
+      "result": "素因子与置换轮回间的分解对应有长期研究背景。",
+      "gap": "概率类比不直接构造一组同 N 的真反射。"
+    }
+  ],
+  "unread": [
+    {
+      "url": "https://arxiv.org/abs/2611.16062",
+      "scope": "仅见检索摘要，线性式与一个二次范数式同时取素，不是这里的乘积反射族。未作依据。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.03707",
+      "scope": "只见标题，短区间 Gowers 改进未用于本文。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2410.04189",
+      "scope": "在 KKL §1.1 读到 Green–Sawhney 二次形应用，检索到该文，未核其全证明。"
+    }
+  ],
+  "limits": [
+    "未找到直接给出 (1) 的单一定理。结论依赖 KKL 中间定理两次、权消去及乘积步长二矩。未据检索结果断言文献首创。",
+    "θ 不能与 N 共同任意依赖。m 与指数下界固定。常数可能很大且不有效。",
+    "反射同素的证明按 N 作绝对均值，不给每个具体 N 的保证。固定网格的直接装载下界 X/log^{m!+m}X。不同尺度联合装载另计。"
+  ],
+  "example": {
+    "status": "数值",
+    "purpose": "α1=√2/6 的非有理网格点。验证 24 个目标与 552 个异目标比较、步长上界及两次拼接尺度。未枚举素数或仿真渐近定理。",
+    "result": {
+      "alpha": [
+        "0.235702260395515841466948120701616346428278645896158012196113289665122",
+        "0.27",
+        "0.23",
+        "0.264297739604484158533051879298383653571721354103841987803886710334878"
+      ],
+      "m": 4,
+      "d": 4,
+      "scale": "X=2^400, K=2^50, Y=2^200, c=1/64",
+      "J": 24,
+      "edges": 24,
+      "minimal_R": 68719476736,
+      "maximal_step": 6.0260176659712135e+59,
+      "strict_degree_histogram": {
+        "0": 432,
+        "1": 96,
+        "2": 24
+      },
+      "second_box_equals_X": true
+    },
+    "replay": "python3 -B - <<'PY'\nfrom itertools import permutations\nfrom decimal import Decimal as D, getcontext\nfrom math import prod,factorial\nfrom collections import Counter\nimport json\ngetcontext().prec=70\nalpha=[D(2).sqrt()/6,D('0.27'),D('0.23')]\nalpha.append(D(1)-sum(alpha))\ndef cycles(s):\n result=set();left=set(range(len(s)))\n while left:\n  i=min(left);c=[]\n  while i in left:\n   left.remove(i);c.append(i);i=s[i]\n  result.add(tuple(c))\n return result\nm=d=4\nX=2**400;K=2**50;Y=K**d\nedges=[cycles(s) for s in permutations(range(m))]\ncoords=set.union(*edges)\nbeta={C:sum(alpha[i] for i in C) for C in coords}\nR={C:int(D(X)**(beta[C]-D(len(C))/(2*d))/64) for C in coords}\nassert all(abs(d*beta[C]-len(C))<=1 and R[C]>0 for C in coords)\nfirst=[];rivals=[]\nfor e in edges:\n assert sum(map(len,e))==d\n a=factorial(d)*prod(R[C] for C in e)\n assert a<=Y and a*Y<=X\n first.append(a)\n for f in edges:\n  if e==f:continue\n  assert e-f\n  rivals.append(sum(map(len,e&f)))\nassert max(rivals)<d and Y*Y==X\nprint(json.dumps(dict(alpha=[str(a) for a in alpha],m=m,d=d,scale='X=2^400, K=2^50, Y=2^200, c=1/64',J=len(coords),edges=len(edges),minimal_R=min(R.values()),maximal_step=max(first),strict_degree_histogram=dict(Counter(rivals)),second_box_equals_X=Y*Y==X)))\nPY"
+  }
+}

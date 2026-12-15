@@ -1,0 +1,72 @@
+{
+  "id": "X51-packing-check",
+  "date": "2026-12-15",
+  "status": "推过",
+  "scope": "同一真行的两短除数共现。最小整数 trade，平方自由承诺下的有理精确逆，相位权单行与合并读数系数。",
+  "seen": "已见题面与三重打包提示，已读 experiments/X51/prototype.py、recombination.py。本文用独立搜索和素性核验。与主分路分享了反例及相位方案，全实整数窗总误差的数论估计由主分路另作。",
+  "local": [
+    "python3 -B x/kg recall '两短除数共现，重素因子的平方越界，素数不可辨识' --work X51",
+    "python3 -B x/kg prior trade",
+    "python3 -B x/kg prior 'truncated Möbius divisor sums'",
+    "python3 -B x/kg prior Selberg",
+    "il:d527b4 与旧单标记、跨行公因子读数相邻。fact:M60-cube.near、fact:M61-cube.trade 为小型 trade 相关入口。survey:X28-cover 聚焦筛限。"
+  ],
+  "aliases": [
+    "Boolean [2]-trade",
+    "t-wise equal inclusion counts",
+    "Selberg sieve lcm quadratic forms",
+    "truncated Möbius divisor sums",
+    "coprime convolution",
+    "Bernoulli umbral evaluation",
+    "squarefree support",
+    "joint divisibility"
+  ],
+  "queries": [
+    "minimum 2 trade volume 4 parity Boolean cube Krotov t trades arxiv",
+    "Bernoulli umbral polynomial expectation t/(1-e^-t) Bernoulli polynomials DLMF",
+    "sieve short divisors Möbius identity products of two square root divisor sums Vaughan Selberg lambda log n prime arxiv truncated divisor convolution",
+    "sieve parity problem bilinear forms divisor sums lcm semiprime prime isolate sum truncated Möbius correlations Tao Vaughan identity",
+    "Selberg sieve lcm quadratic forms gcd weights lambda d1 d2 arxiv main coefficient",
+    "Granville Koukoulopoulos Maynard sieve weights arxiv divisor moments",
+    "truncated Möbius coprime double divisor sum Mobius sieve phase prime logarithmic weights multipliers divisor function squarefree convolution prime detection",
+    "Bernoulli numbers Selberg sieve double divisor sum coprime truncated Möbius weights primality parity principle"
+  ],
+  "read": [
+    {
+      "item": "E. Ghorbani, S. Kamali, G.B. Khosrovshahi, D.S. Krotov, On the volumes and affine types of trades",
+      "url": "https://arxiv.org/pdf/1810.02296#page=1",
+      "at": "摘要，1810.02296v2，2020-01-11。",
+      "supports": "所有 ≤t 元子集的包含计数相等定义 [t]-trade。每侧最小非空体积为 2^t。",
+      "gap": "没有真整数 p=N−n、窗口或平方阈值条件。"
+    },
+    {
+      "item": "Z. Rudnick, Selberg’s sieve",
+      "url": "https://www.math.tau.ac.il/~rudnick/courses/sieves2015/selbergsieveintro.pdf#page=4",
+      "at": "第 4 页 (3) 后，短除数平方和展开。直接打开受限，随后从检索命中的页面定位读到该段。",
+      "supports": "d1,d2 同时整除等价于 lcm 整除。",
+      "gap": "此处使用互素的非对称权与完整的逐行读数，不沿用其平方上界优化。"
+    },
+    {
+      "item": "A. Granville, D. Koukoulopoulos, J. Maynard, Sieve weights and their smoothings",
+      "url": "https://arxiv.org/pdf/1606.06781#page=24",
+      "at": "摘要、目录和 §5 开头重述 (1.4)、(1.5)。",
+      "supports": "截断 Möbius 和的非零支撑估计及最小素因子配对。",
+      "gap": "该处 (1.4) 条件 x≥R^4，取 R=√N,x=N 不满足。没有将该结果用于本文误差估计。"
+    },
+    {
+      "item": "NIST DLMF Bernoulli numbers and polynomials",
+      "url": "https://dlmf.nist.gov/24.2.E3",
+      "at": "§24.2(i) (24.2.1)–(24.2.3)，另见 https://dlmf.nist.gov/24.11.E1 (24.11.1)。",
+      "supports": "Bernoulli 数和多项式生成函数，偶阶系数阶乘渐近。",
+      "gap": "有理泛函用于分离奇阶对称多项式的步骤见本文 §3。"
+    }
+  ],
+  "unread": [
+    {
+      "url": "https://arxiv.org/pdf/1811.00015#page=1",
+      "reason": "仅见检索摘要，未用 trade 体积空档分类。"
+    }
+  ],
+  "open": "已读片段未见同一真窗内的接近立方根三素数反例、二短互素分配式与相位权的完整组合。未排除筛法恒等式、阈值复形或其他 Möbius 反演文献中隐含特例。高阶有理逆系数增长不等于所有精确逆均不稳定。",
+  "replay": "python3 -B experiments/X51/reviews/packing-check.py --check"
+}

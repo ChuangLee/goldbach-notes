@@ -1,0 +1,125 @@
+{
+  "id": "X51-rankin-prior",
+  "date": "2026-12-15",
+  "grade": "推过",
+  "artifact": "rankin-check.md",
+  "local": {
+    "recall": "固定余因子与最大素因子分段，Rankin 倾斜消去小素因子数上界中的对数损失",
+    "prior": [
+      "Hardy Ramanujan omega shifted primes Rankin",
+      "Hardy-Ramanujan",
+      "Ford shifted primes",
+      "Henriot",
+      "Charlier Padé Poisson",
+      "Goldbach 维二 上界"
+    ],
+    "reuse": [
+      "fact:X50-window.tail",
+      "paper:X50-henriot",
+      "paper:X42-arc",
+      "fact:X38-box.range",
+      "experiments/X50/RESULTS.md §3–4",
+      "experiments/X51/reviews/graph-transfer.md §2",
+      "experiments/X51/reviews/graph-check.md §5",
+      "experiments/X51/reviews/airy-check.md §2,4,5",
+      "experiments/X51/reviews/graph-attack.md §1,5"
+    ],
+    "exclusion": "X50 的 Henriot 估计主要控制非负积性权，按参数倾斜后单层会损失局部质量。查到的 Hardy-Ramanujan 圆法条目不含本轮筛集定理。"
+  },
+  "queries": [
+    "Hardy Ramanujan inequalities shifted primes omega(p+a) fixed number of distinct prime factors upper bound Ford poisson prime shifts theorem sifted set N-p",
+    "site:arxiv.org Kevin Ford Poisson shifted primes omega(p+a) Hardy Ramanujan primes subset distinct prime factors upper bounds",
+    "Hardy Ramanujan type inequality sieve shifted primes Piatetski Shapiro integers N-p omega sieve uniform prime factors Halasz",
+    "Goldbach problem number of prime factors omega(n-p) almost all N Erdős Kac local Sathe Selberg primes plus numbers k prime factors Goldbach almost integers",
+    "almost all Goldbach prime number summands prescribed prime factors omega(N-p) common count asymptotic Sathe Selberg local law sieve circle method arxiv",
+    "Goldbach almost all sum of prime and k almost prime asymptotic prescribed number of distinct prime factors local Goldbach omega(n-p) circle method",
+    "Lovasz theta sandwich theorem polynomial approximation SDP independence clique cover number notes lecture PDF",
+    "Dirac theorem degree n/2 Hamilton cycle proof graph theory theorem lecture university pdf longest path constructive algorithm"
+  ],
+  "cards": [
+    {
+      "id": "X51-rankin-Ford",
+      "title": "Kevin Ford, A Hardy-Ramanujan type inequality for shifted primes and sifted sets",
+      "url": "https://www.ford126.web.illinois.edu/wwwpapers/HR_shift.pdf#page=3",
+      "aliases": [
+        "https://arxiv.org/pdf/2101.03440#page=3"
+      ],
+      "locator": "2025-03-19 author version pp.3–4 Theorem 1, (2.1)–(2.3), pp.5–6 Lemma 1 and (3.1)–(3.2). Checked against arXiv v3 pp.1–4.",
+      "access": "text",
+      "borrow": "对反射集合取 s=1,x=N,λ_F=2,B_F=CS,g(d)=1_{(d,N)=1}/φ(d)。上界筛给 (2.3)，定理给全部 ω=j+1 层的 ST h_j(H−log S+C) 上界。分段取最大因子、Rankin 倾斜及重复最大因子处理均已有。",
+      "gap": "原定理数全体素因子。去掉两枚超过 R 的尾段后即推到本题全部截断层。未涉及真实同目标下界、星矩或估计阶数。"
+    },
+    {
+      "id": "X51-rankin-Fan",
+      "title": "Kai (Steve) Fan, The Hardy–Ramanujan inequality for sifted sets and its applications",
+      "url": "https://arxiv.org/pdf/2508.06005#page=3",
+      "locator": "arXiv v3 2025-12-18 pp.2–3 Theorem A, Theorem 1.1, both estimates",
+      "access": "text",
+      "borrow": "第一式取 E={p≤R}, f=1_{(n,N)=1}，对 p∤N,p≤N/4 筛掉类 N mod p，直接给截断层 j≤A H 的目标上界。第二式数全部不同素因子。",
+      "gap": "ω 的允许倍数任意固定，隐常数依赖倍数。全 j 同一常数取 Ford 或正文分段。"
+    },
+    {
+      "id": "X51-rankin-PNT",
+      "title": "Multiplicative Number Theory I, Chapter 11, Primes in Arithmetic Progressions II",
+      "url": "https://personal.science.psu.edu/rcv4/568s20/568chapter11.pdf#page=33",
+      "locator": "§11.3 Theorem 16 (23)–(24), PDF pp.33–35",
+      "access": "text",
+      "borrow": "含实例外项的截断 ψ(t,χ) 一致估计，复用 graph-check §5。",
+      "gap": "还需唯一导子和卷积系数分析。"
+    },
+    {
+      "id": "X51-rankin-Page",
+      "title": "Tristan Freiberg, Strings of congruent primes in short intervals",
+      "url": "https://arxiv.org/pdf/1005.4703#page=2",
+      "locator": "p.2 Lemma 2.1 and immediately following conductor factorization",
+      "access": "text",
+      "borrow": "Landau–Page 唯一性及原始实导子最大素因子趋于无穷。",
+      "gap": "文中实际筛模数和本题不同。"
+    },
+    {
+      "id": "X51-rankin-minor",
+      "title": "Terence Tao, 254A Notes 8, The Hardy-Littlewood circle method and Vinogradov’s theorem",
+      "url": "https://terrytao.wordpress.com/2015/03/30/254a-notes-8-the-hardy-littlewood-circle-method-and-vinogradovs-theorem/",
+      "locator": "Proposition 18 (13), Proposition 24",
+      "access": "text",
+      "borrow": "命题 18 取 δ=Z^{-1/8} 给一次素数和的次弧界。",
+      "gap": "命题 24 的对数幂余误不足以承担本例主弧。"
+    },
+    {
+      "id": "X51-rankin-Dirac",
+      "title": "Dirac’s Theorem proof recap, UC San Diego MATH154",
+      "url": "https://mathweb.ucsd.edu/~gmckinley/154_sp23/files/Lec7_slide1.pdf#page=1",
+      "locator": "slide 1, minimum-degree statement and endpoint-neighborhood argument",
+      "access": "text",
+      "borrow": "不少于三点且最小度至少为顶点数一半的简单图有 Hamilton 圈。",
+      "gap": "需要自行估计先前各团已占用的边总数。"
+    },
+    {
+      "id": "X51-rankin-theta",
+      "title": "CMU 15-859 Lecture 11, The Lovász theta function",
+      "url": "https://www.cs.cmu.edu/afs/cs.cmu.edu/academic/class/15859-f11/www/notes/lecture11.pdf#page=6",
+      "locator": "pp.5–7, SDP, Theorem 11.9",
+      "access": "text",
+      "borrow": "对原图的每个开邻域，用独立数与团覆盖数夹住 θ。",
+      "gap": "真实邻域的独立集下界还需 BV 和预筛。"
+    }
+  ],
+  "excluded": [
+    {
+      "url": "https://arxiv.org/abs/2408.03803",
+      "locator": "abstract",
+      "reason": "Ford 的移位素数 Poisson 总变差近似。与这里逐层的乘法上界及同一 N 的均匀下界不同。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2106.00778",
+      "locator": "abstract",
+      "reason": "算术级数内二素 Goldbach 表示。未见指定层数的 bQ 表。"
+    },
+    {
+      "url": "https://www.degruyterbrill.com/document/doi/10.1515/forum-2025-0172/pdf?licenseType=open-access#page=1",
+      "locator": "abstract",
+      "reason": "求一个素数幂加至多指定素因子数的整数，任务量词不同。"
+    }
+  ],
+  "open": "对同一 W 倍数上全部低层反射同时饱和、真实加权度的多项式误差门槛及逐团 Hamilton 保留的组合，未核到全同表述。查阅以直接覆盖 Rankin 上界的强定理为主，余项尚未穷查。"
+}

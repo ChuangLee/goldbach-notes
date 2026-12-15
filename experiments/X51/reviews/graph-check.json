@@ -1,0 +1,277 @@
+{
+  "id": "X51-graph-check",
+  "scope": "仅匿名槽与固定三锚的单对接口。所有新增表均从 graph-attack.near_full 的真实地址无放回选取。",
+  "proof": "graph-check.md",
+  "python": "import io,json,runpy\nfrom collections import Counter\nfrom contextlib import redirect_stdout\nfrom functools import lru_cache\nfrom itertools import combinations,permutations,product\nfrom math import gcd,isqrt\nfrom pathlib import Path\n\ndef replay():\n    if not __debug__:\n        raise RuntimeError(\"Assertions must be enabled\")\n    root=Path(\"experiments/X51/reviews\")\n    read=lambda stem:json.loads((root/(stem+\".json\")).read_text())\n    prior=read(\"graph-prior\")[\"experiment\"]\n    buf=io.StringIO()\n    with redirect_stdout(buf):\n        exec(prior[\"python\"],{})\n    assert json.loads(buf.getvalue())==prior[\"results\"]\n    attack=read(\"graph-attack\")\n    assert runpy.run_path(str(root/\"graph-attack.py\"))[\"run\"]()==attack\n    data=attack[\"near_full\"]\n    N=data[\"N\"]\n    A,B=[u[\"vertices\"] for u in data[\"cases\"]]\n    def prime(n):\n        return n>1 and all(n%d for d in range(2,isqrt(n)+1))\n    V=[N-p for p in range(N//4+1,N//3+1) if prime(p)]\n    S=sorted(set(V)-set(A+B))\n    rest=sorted(set(V)-set(S))\n    assert len(V)==1939 and len(S)==1933 and len(rest)==6\n    def old(t):\n        return [sum(x%d==0 for x in t) for d in range(1,isqrt(N)+1)]\n    target=old(A)\n    F=[t for t in combinations(rest,3) if old(t)==target]\n    assert {tuple(sorted(v)) for v in (A,B)}==set(F)\n    assert all(sorted(gcd(v,x) for x in A)==sorted(gcd(v,x) for x in B) for v in S)\n    assert all(gcd(u,v)==1 for t in F for u,v in combinations(t,2))\n    assert sorted(u%210 for u in A)==sorted(u%210 for u in B)\n    deg=[[sum(gcd(x,z)>1 for z in S) for x in t] for t in (A,B)]\n    assert deg==[u[\"degrees\"] for u in data[\"cases\"]]\n    worlds=[w for t in F for w in permutations(t)]\n    Y0=[min(y for y in S if gcd(y,b)>1) for b in B]\n    def triplet(Y):\n        witness={}\n        hist=Counter()\n        for w in worlds:\n            pat=\"\".join(str(int(gcd(y,w[j])>1)) for y,j in zip(Y,[0,0,1]))\n            hist[pat]+=1\n            witness.setdefault(pat,list(w))\n        assert set(hist)==set(map(\"\".join,product(\"01\",repeat=3)))-{\"111\"}\n        assert all(len({s[:j]+s[j+1:] for s in hist})==4 for j in range(3))\n        return dict(anchors=Y,slots=[0,0,1],hist=dict(sorted(hist.items())),witness=witness)\n    opts=[[y for y in S if gcd(y,b)>1] for b in B]\n    bad={y:sum(1<<j for j,s in enumerate(S) if gcd(s,y)>1) for ys in opts for y in ys}\n    banned,Y=min((bin(bad[x]|bad[y]|bad[z]).count(\"1\"),[x,y,z]) for x,y,z in product(*opts))\n    D=[s for s in S if all(gcd(y,s)==1 for y in Y)]\n    assert len(D)+banned==len(S)\n    mat=[[gcd(y,x) for x in A+B] for y in Y]\n    assert mat==[[29,1,1,29,1,1],[43,1,1,1,43,1],[149,1,1,1,1,149]]\n    def circuit(k):\n        allowed=[{0},{1},{0,1}]\n        assert not set.intersection(*allowed)\n        assert len(set.union(*allowed))<3\n        checked=0\n        for i in range(3):\n            for j in set(range(k))-allowed[i]:\n                if j<2:\n                    v=[j]*3\n                else:\n                    v=[[j,1,0],[0,j,1],[0,1,j]][i]\n                assert len(set(v)) in (1,3)\n                assert [(l,u) for l,u in enumerate(v) if u not in allowed[l]]==[(i,j)]\n                checked+=1\n        assert checked==3*k-4\n        return dict(k=k,allowed=[sorted(s) for s in allowed],forbidden=checked,\n                    deletion_witnesses_verified=checked,adaptive=k,nonadaptive=min(2*k-2,3*k-6))\n    def exact(k):\n        eq=[(i,i,i) for i in range(k)]\n        neq=list(permutations(range(k),3))\n        W=eq+neq\n        L=(1<<len(W))-1\n        H=(1<<k)-1\n        probes=[sum(1<<s for s,w in enumerate(W) if w[i]==j) for i in range(3) for j in range(k)]\n        @lru_cache(None)\n        def depth(t):\n            if t&H==0 or t&~H==0:\n                return 0\n            return 1+min(max(depth(t&b),depth(t&~b)) for b in probes if t&b and t&~b)\n        def code(w):\n            return sum(1<<(i*k+j) for i,j in enumerate(w))\n        e,d=map(lambda u:list(map(code,u)),[eq,neq])\n        mx=0\n        mn=3*k\n        for q in range(1<<(3*k)):\n            cnt=bin(q).count(\"1\")\n            if not {u&q for u in e}&{u&q for u in d}:\n                mn=min(mn,cnt)\n            if all(q&u for u in e+d) and all(any((q&u)==1<<j for u in e+d) for j in range(3*k) if q&(1<<j)):\n                mx=max(mx,cnt)\n        assert [depth(L),mn,mx]==[k,min(2*k-2,3*k-6),3*k-4]\n        return dict(k=k,adaptive=depth(L),nonadaptive=mn,maximum_minimal_zero_conflict=mx)\n    assert {v%6 for v in rest}=={1}\n    mod6=[s for s in D if s%6==1]\n    c={str(u):1+sum(s%210==u for s in D) for u in (163,181,73)}\n    assert c=={\"163\":39,\"181\":40,\"73\":37}\n    small_res=list(range(39))\n    same=[(u,u,u) for u in small_res]\n    diff=list(product(small_res,range(39,79),range(79,116)))\n    assert len(diff)==39*40*37\n    clauses={(1,u) for u in small_res}|{(2,u) for u in range(79,116)}\n    shots={(2,u) for u in range(79,116)}\n    good=set()\n    for v in same+diff:\n        failed=clauses&set(enumerate(v))\n        assert len(failed)==1 and bool(set(enumerate(v))&shots)==(v[0]!=v[1])\n        good|=failed\n    assert good==clauses\n    def zero_general(m,k):\n        # Each mask gives the k slots still permitted in each row.\n        worlds=[tuple([i]*m) for i in range(k)]+list(permutations(range(k),m))\n        accepted=bytearray(1<<(m*k))\n        for t in worlds:\n            accepted[sum(1<<(k*i+j) for i,j in enumerate(t))]=1\n        for i in range(m*k):\n            bit=1<<i\n            for mask in range(1<<(m*k)):\n                if mask&bit and accepted[mask^bit]:\n                    accepted[mask]=1\n        mx=0\n        for mask,b in enumerate(accepted):\n            if b:\n                continue\n            if all(accepted[mask|1<<j] for j in range(m*k) if not mask&(1<<j)):\n                mx=max(mx,m*k-bin(mask).count(\"1\"))\n        assert mx==max(j*(k-j+2)-1 for j in range(3,m+1))\n        return dict(m=m,k=k,maximum_minimal_zero_conflict=mx)\n    return dict(replayed=[\"graph-prior.experiment\",\"graph-attack.run\"],prior_cases=prior[\"results\"][\"profiles\"],\n                N=N,window=len(V),common=len(S),unknown=rest,d_cut=isqrt(N),legal_unordered=list(map(list,F)),\n                initial_ordered=120,legal_ordered=len(worlds),degrees=deg,initial=triplet(Y0),\n                improved=triplet(Y),anchor_search_size=len(opts[0])*len(opts[1])*len(opts[2]),\n                gcd_matrix=mat,columns=A+B,mandatory_hidden=len(D),\n                joint=circuit(3+len(D)),mod6=circuit(3+len(mod6)),\n                mod210=dict(slot_counts=c,adaptive=37,nonadaptive=37,zero_conflict=39+37),\n                small_checks=[exact(k) for k in (3,4,5)],extra=zero_general(4,4))\n",
+  "results": {
+    "replayed": [
+      "graph-prior.experiment",
+      "graph-attack.run"
+    ],
+    "prior_cases": 1127,
+    "N": 262322,
+    "window": 1939,
+    "common": 1933,
+    "unknown": [
+      174901,
+      175633,
+      179713,
+      185803,
+      193801,
+      194743
+    ],
+    "d_cut": 512,
+    "legal_unordered": [
+      [
+        174901,
+        175633,
+        185803
+      ],
+      [
+        179713,
+        193801,
+        194743
+      ]
+    ],
+    "initial_ordered": 120,
+    "legal_ordered": 12,
+    "degrees": [
+      [
+        127,
+        0,
+        0
+      ],
+      [
+        69,
+        45,
+        13
+      ]
+    ],
+    "initial": {
+      "anchors": [
+        175189,
+        175311,
+        175969
+      ],
+      "slots": [
+        0,
+        0,
+        1
+      ],
+      "hist": {
+        "000": 4,
+        "001": 2,
+        "010": 1,
+        "011": 1,
+        "100": 1,
+        "101": 1,
+        "110": 2
+      },
+      "witness": {
+        "000": [
+          174901,
+          175633,
+          185803
+        ],
+        "001": [
+          174901,
+          185803,
+          175633
+        ],
+        "110": [
+          185803,
+          174901,
+          175633
+        ],
+        "100": [
+          179713,
+          193801,
+          194743
+        ],
+        "101": [
+          179713,
+          194743,
+          193801
+        ],
+        "010": [
+          193801,
+          179713,
+          194743
+        ],
+        "011": [
+          193801,
+          194743,
+          179713
+        ]
+      }
+    },
+    "improved": {
+      "anchors": [
+        175363,
+        176773,
+        183121
+      ],
+      "slots": [
+        0,
+        0,
+        1
+      ],
+      "hist": {
+        "000": 4,
+        "001": 2,
+        "010": 1,
+        "011": 1,
+        "100": 1,
+        "101": 1,
+        "110": 2
+      },
+      "witness": {
+        "000": [
+          174901,
+          175633,
+          185803
+        ],
+        "001": [
+          174901,
+          185803,
+          175633
+        ],
+        "110": [
+          185803,
+          174901,
+          175633
+        ],
+        "100": [
+          179713,
+          193801,
+          194743
+        ],
+        "101": [
+          179713,
+          194743,
+          193801
+        ],
+        "010": [
+          193801,
+          179713,
+          194743
+        ],
+        "011": [
+          193801,
+          194743,
+          179713
+        ]
+      }
+    },
+    "anchor_search_size": 40365,
+    "gcd_matrix": [
+      [
+        29,
+        1,
+        1,
+        29,
+        1,
+        1
+      ],
+      [
+        43,
+        1,
+        1,
+        1,
+        43,
+        1
+      ],
+      [
+        149,
+        1,
+        1,
+        1,
+        1,
+        149
+      ]
+    ],
+    "columns": [
+      185803,
+      174901,
+      175633,
+      179713,
+      193801,
+      194743
+    ],
+    "mandatory_hidden": 1806,
+    "joint": {
+      "k": 1809,
+      "allowed": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "forbidden": 5423,
+      "deletion_witnesses_verified": 5423,
+      "adaptive": 1809,
+      "nonadaptive": 3616
+    },
+    "mod6": {
+      "k": 889,
+      "allowed": [
+        [
+          0
+        ],
+        [
+          1
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "forbidden": 2663,
+      "deletion_witnesses_verified": 2663,
+      "adaptive": 889,
+      "nonadaptive": 1776
+    },
+    "mod210": {
+      "slot_counts": {
+        "163": 39,
+        "181": 40,
+        "73": 37
+      },
+      "adaptive": 37,
+      "nonadaptive": 37,
+      "zero_conflict": 76
+    },
+    "small_checks": [
+      {
+        "k": 3,
+        "adaptive": 3,
+        "nonadaptive": 3,
+        "maximum_minimal_zero_conflict": 5
+      },
+      {
+        "k": 4,
+        "adaptive": 4,
+        "nonadaptive": 6,
+        "maximum_minimal_zero_conflict": 8
+      },
+      {
+        "k": 5,
+        "adaptive": 5,
+        "nonadaptive": 8,
+        "maximum_minimal_zero_conflict": 11
+      }
+    ],
+    "extra": {
+      "m": 4,
+      "k": 4,
+      "maximum_minimal_zero_conflict": 8
+    }
+  },
+  "replay": "python3 -B -c 'import json; d=json.load(open(\"experiments/X51/reviews/graph-check.json\")); exec(d[\"python\"]); assert replay()==d[\"results\"]; print(\"PASS\", d[\"results\"][\"joint\"])'"
+}

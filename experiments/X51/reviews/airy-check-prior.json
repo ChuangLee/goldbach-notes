@@ -1,0 +1,128 @@
+{
+  "id": "X51-airy-positive",
+  "date": "2026-12-15",
+  "scope": "精确知道 0…k 阶矩，0≤x_j≤λ^j/j!，λ→∞，J=∞ 或 ⌈λ²⌉。在整数点非负时能否达到 k=2λ+ω(λ^{1/3})，以及正权尾价的 Padé 表达。",
+  "status": "推过",
+  "seen": "题面给出原猜想和 Bessel/Fourier 提示，未读其他 X51 的 Airy 解法。正权候选及积分式先于本次联网。未操作共享图谱。",
+  "local": [
+    "x/kg recall 反射补数之间公约数的稀疏探针可识别孤立素数 --work X51",
+    "x/kg recall 泊松上限下由低矩恢复零项的临界尺度 --work X51",
+    "prior Poisson | Charlier | Bessel | airy | moment problem | 幂矩 | Padé | Bonferroni | k-wise independence | Charlier polynomials"
+  ],
+  "aliases": [
+    "Poisson-Charlier",
+    "Christoffel function",
+    "truncated discrete moment problem",
+    "maximal probability of conjunction under k-wise independence",
+    "nonnegative discrete polynomials",
+    "generalized Bonferroni",
+    "Padé exponential relative remainder",
+    "one-sided polynomial majorant",
+    "paired roots",
+    "hard edge, saddle point"
+  ],
+  "queries": [
+    "Poisson moment problem maximizing mass at zero consecutive roots Charlier integer polynomials binomial k wise independent",
+    "shifted Charlier polynomials nonnegative integers maximal probability zero binomial Poisson moments paired roots k-wise independence Peled Prékopa",
+    "Charlier orthogonal polynomial least deviation weighted l1 poisson factorial moments linear programming integer nonnegative k-wise independence 2 lambda",
+    "Padé approximation exponential asymptotic relative error strongly non diagonal subdiagonal zeros m n coalescing saddle critical exponential function asymptotic Szegő curve",
+    "\"Charlier\" \"Padé\" \"Poisson\" moments probability paired roots independence",
+    "Poisson \"binomial moments\" bounds \"Charlier\" Bonferroni inclusion exclusion k-wise independent Poisson point probability",
+    "\"k-wise\" independent \"all 1\" tight bounds k maximal probability Poisson recent 2026 Peled Berend exact optimal",
+    "\"k-wise independence\" probability all zeros Krawtchouk orthogonal polynomials 2np tight bounds",
+    "site:arxiv.org \"Exact Expressions for the Maximal Probability\" k-wise",
+    "site:arxiv.org \"k-wise\" maximal probability uniform approximate constants root Berend formula k-wise independent Poisson",
+    "Padé approximants exponential explicit polynomials \"integral\" error m n rational exp z Hermite formula Ehle logarithm",
+    "\"Padé\" \"Charlier polynomials\" exponential Padé approximant connection orthogonality",
+    "\"Poisson\" \"Charlier polynomials\" upper lower Bonferroni sieves moment \"inequalities\" discrete distribution zero",
+    "\"Poisson\" \"Charlier\" moment problem \"mass\" support integer discrete Chebyshev Markov inequalities extremal polynomial",
+    "Poisson moment problem \"Poisson distribution\" discrete singular endpoint maxima zero k-wise independence LP asymptotics 2026",
+    "\"Poisson\" Charlier polynomials sieve Selberg Brun truncation choice 2 log log z threshold factorial moments",
+    "\"Padé approximants\" \"exponential\" \"m+n\" explicit formula polynomials m+n-j numerator integral elementary exp(z) formula Padé remainder",
+    "Canad J Math 1995 1121 1147 Saff Pade approximation exponential 47 6 exp interpolation rational convergence"
+  ],
+  "read": [
+    {
+      "name": "NIST DLMF §18.23",
+      "url": "https://dlmf.nist.gov/18.23.E5",
+      "access": "direct",
+      "locator": "18.23.5",
+      "relation": "same",
+      "fact": "Charlier 多项式指数生成函数与本文归一相同。本文自行从生成函数算正交和。"
+    },
+    {
+      "name": "Peled, Yadin, Yehudayoff, The Maximal Probability that k-wise Independent Bits are All 1",
+      "url": "https://arxiv.org/pdf/0801.0059#page=10",
+      "access": "direct",
+      "locator": "arXiv:0801.0059v3，摘要、定理 1.1，页 10 定理 2.2，页 11–12 §3，对应式 (3.2) 及其后双根与连续放松讨论，页 12–13 相邻根比较。",
+      "relation": "component",
+      "fact": "文中转述 Prékopa 离散二项端点的整数邻根结构。连续放松用 Krawtchouk 双根。给定二项矩而求另一张表的最大端点，未对两张未知表同时逐格限幅。它给出整数点与实区间非负的关键区别。",
+      "not_read": "未打开 Prékopa 原文，未阅读全文。"
+    },
+    {
+      "name": "Berend, Ernst, Kontorovich, Kumar, Exact expressions for the maximal probability that all k-wise independent bits are 1",
+      "url": "https://arxiv.org/pdf/2407.18688#page=5",
+      "published": "https://link.springer.com/article/10.1007/s10959-026-01487-4",
+      "access": "direct",
+      "locator": "2024 预印本 §2 第 5–7 页，式 (9) 与定理 2.1–2.3、Remark 2.6。2026 出版页摘要和引言。",
+      "relation": "boundary",
+      "fact": "明确给 Bonferroni 型二项矩上界与端点上的精确区间。定理 2.3 覆盖 1−p≤1/(n−k+1)，Poisson 极限中 k=o(n)、n(1−p)→∞ 会离开这一段。没有从这些段落得到本文的转折或 Padé 桥。",
+      "not_read": "后半证明和猜测未逐条核。"
+    },
+    {
+      "name": "Baratchart, Saff, Wielonsky, Rational Interpolation of the Exponential Function",
+      "url": "https://www.math.vanderbilt.edu/saffeb/texts/144.pdf#page=1",
+      "published": "https://www.cambridge.org/core/journals/canadian-journal-of-mathematics/article/rational-interpolation-of-the-exponential-function/006E400F87323B04928CE75B2B01CFF6",
+      "access": "indexed_page_text",
+      "locator": "Canad. J. Math. 47 (1995), 1121–1147，第 1121 页摘要及式 (1.1)–(1.2)，从 PDF 页面的检索抽取读到公式。直接打开 PDF 未取到正文。",
+      "relation": "same",
+      "fact": "指数函数一般 [m/n] Padé 的两个多项式沿用其 (1.2)。摘要中紧集收敛并不直接处理以 λ→∞ 为求值点的相对误差。本文用两段积分另证其与整数非负权尾价的等式。",
+      "not_read": "未读全部余项定理，故未断言移动鞍点率是独立首创。"
+    }
+  ],
+  "discarded_or_pending": [
+    {
+      "url": "https://www.math.kent.edu/~varga/pub/paper_207.pdf#page=1",
+      "status": "只见搜索片段。PDF 打开返回零可读行，未核。",
+      "why": "归一 Padé 零点和 Szegő 曲线，需再核端点移动的相对误差。"
+    },
+    {
+      "url": "https://eprints.maths.manchester.ac.uk/1351/1/covered/MIMS_ep2009_86.pdf",
+      "status": "直接打开失败，未作证据。",
+      "why": "矩阵指数数值计算。"
+    },
+    {
+      "url": "https://www.math.ku.dk/bibliotek/arkivet/phd-theses/phd04jsc.pdf#page=57",
+      "status": "只读结果片段，排除。",
+      "why": "q-Charlier 不定矩问题。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1907.12884",
+      "status": "只读摘要片段，排除。",
+      "why": "研究 Charlier 等正交多项式系综的矩。"
+    },
+    {
+      "url": "https://imm.webs.upv.es/jornadas/2025/abstracts/abstract61.pdf#page=1",
+      "status": "只见标题。",
+      "why": "矩阵指数的 Charlier 算法。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1210.8408#page=5",
+      "status": "只读结果片段。",
+      "why": "半群的近对角 Padé，未核本文高度不对称的阶数。"
+    },
+    {
+      "status": "arXiv 全文检索端点返回 403 unavailable，改用站内词的通用网页检索。",
+      "queries": [
+        "Charlier Padé polynomials Poisson discrete moment problem maximal mass at zero factorial moments",
+        "k-wise independence Poisson maximal probability all bits one Bonferroni Krawtchouk asymptotic bounds"
+      ]
+    }
+  ],
+  "assessment": "已知的 Charlier 正交、平方极值、整数邻根与指数 Padé 多项式分开有先例。当前检索未从已读段落获得先消 ℓ 个整数格、平移后以同一 Charlier 平方最优、正尾等于逆向 Padé 相对误差、同一三分之一次幂窗口的整条推论。没有做全球首创判断。建议再查离散支撑上 Markov–Stieltjes 界、Poisson 相对误差 Bonferroni 优化及随指标移动的非对角 Padé 误差。",
+  "artifacts": [
+    "airy-check.md",
+    "airy-check.py",
+    "airy-check.json"
+  ]
+}

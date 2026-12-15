@@ -1,0 +1,209 @@
+{
+  "work": "X51",
+  "scope": "正文外链逐字匹配，含页码锚点。未取得正文的检索记录仅在调查的 reading_notes.failed 中，不作为证明或首创性依据。",
+  "order": [
+    "graph-review",
+    "limit-review",
+    "limit-review-tail"
+  ],
+  "links": [
+    {
+      "file": "graph-review-airy.md",
+      "line": 73,
+      "url": "https://dlmf.nist.gov/10.12.E1",
+      "paper": "paper:X51-airy-BGen",
+      "locator": "10.12.1",
+      "facts": [
+        "fact:X51-airy.sharp",
+        "fact:X51-limit.limit"
+      ]
+    },
+    {
+      "file": "graph-review-airy.md",
+      "line": 217,
+      "url": "https://dlmf.nist.gov/9.5.E1",
+      "paper": "paper:X51-airy-AInt",
+      "locator": "9.5.1",
+      "facts": [
+        "fact:X51-airy.full",
+        "fact:X51-limit.limit"
+      ]
+    },
+    {
+      "file": "graph-review-airy.md",
+      "line": 217,
+      "url": "https://dlmf.nist.gov/10.19.E8",
+      "paper": "paper:X51-airy-BEdge",
+      "locator": "§10.19(iii) Transition Region，10.19.8",
+      "facts": [
+        "fact:X51-airy.full"
+      ]
+    },
+    {
+      "file": "graph-review-airy.md",
+      "line": 224,
+      "url": "https://dlmf.nist.gov/9.9",
+      "paper": "paper:X51-airy-AZeros",
+      "locator": "§9.9(i)，Table 9.9.1",
+      "facts": [
+        "fact:X51-airy.full",
+        "fact:X51-limit.flip"
+      ]
+    },
+    {
+      "file": "graph-review-airy.md",
+      "line": 296,
+      "url": "https://dlmf.nist.gov/18.23.E5",
+      "paper": "paper:X51-airy-CharGen",
+      "locator": "18.23.5",
+      "facts": [
+        "fact:X51-airy.square"
+      ]
+    },
+    {
+      "file": "graph-review-airy.md",
+      "line": 296,
+      "url": "https://arxiv.org/pdf/1504.02989#page=8",
+      "paper": "paper:X51-airy-IKLS",
+      "locator": "pp.8–9，(3.1)、(3.4)、Theorems 3.1–3.2",
+      "facts": [
+        "fact:X51-airy.bound"
+      ]
+    },
+    {
+      "file": "graph-review-airy.md",
+      "line": 296,
+      "url": "https://arxiv.org/pdf/2407.18688#page=2",
+      "paper": "paper:X51-airy-BEKK",
+      "locator": "pp.2–3，§1 的已有上界、对称化和矩约束，p.5 Theorem 2.1 开头",
+      "facts": [
+        "fact:X51-airy.bits"
+      ]
+    },
+    {
+      "file": "graph-review-airy.md",
+      "line": 297,
+      "url": "https://arxiv.org/pdf/math/9907165#page=7",
+      "paper": "paper:X51-airy-BO",
+      "locator": "Example 1 pp.7–8，(4.1)–(4.3)",
+      "facts": [
+        "fact:X51-airy.kernel"
+      ]
+    },
+    {
+      "file": "graph-review-airy.md",
+      "line": 298,
+      "url": "https://arxiv.org/pdf/math/9810105#page=2",
+      "paper": "paper:X51-airy-BDJ",
+      "locator": "p.2 Theorem 1.1 与 (1.6)",
+      "facts": [
+        "fact:X51-airy.kernel"
+      ]
+    },
+    {
+      "file": "limit-review-envelope.md",
+      "line": 216,
+      "url": "https://www.math.purdue.edu/~eremenko/dvi/combs2.pdf#page=6",
+      "paper": "paper:X51-lim-EY",
+      "locator": "§2 pp.5–7，Theorem 2 与其后说明，V-combs 例",
+      "facts": [
+        "fact:X51-limit.comb",
+        "fact:X51-end.phase"
+      ]
+    },
+    {
+      "file": "limit-review-envelope.md",
+      "line": 220,
+      "url": "https://arxiv.org/pdf/2104.12958#page=18",
+      "paper": "paper:X51-lim-SS",
+      "locator": "§§3.6–3.7，Definition 3.1 (69)，Theorem 3.8，Theorem 3.10 (80)–(81)",
+      "facts": [
+        "fact:X51-limit.gap"
+      ]
+    },
+    {
+      "file": "limit-review-envelope.md",
+      "line": 221,
+      "url": "https://arxiv.org/pdf/2009.07781#page=14",
+      "paper": "paper:X51-lim-LNR",
+      "locator": "§3 p.14 (34)",
+      "facts": [
+        "fact:X51-limit.heat"
+      ]
+    },
+    {
+      "file": "limit-review-envelope.md",
+      "line": 222,
+      "url": "https://hexagonmath.org/pdf/2612.00838v2#page=55",
+      "paper": "paper:X51-lim-Lewis",
+      "locator": "Hexagon v2，pp.2–3 (1.2)–(1.3)，Appendix A.2.3 p.55 Theorem A.32",
+      "facts": [
+        "fact:X51-limit.class"
+      ]
+    },
+    {
+      "file": "limit-review-gauss.md",
+      "line": 80,
+      "url": "https://arxiv.org/pdf/1104.0153#page=10",
+      "paper": "paper:X51-lim-Born",
+      "locator": "SIGMA 12 (2016) 083，pp.2–3 的方法，p.10 §3 Hermite polynomials 对 Theorem 1.3 的应用",
+      "facts": [
+        "fact:X51-limit.previous"
+      ]
+    },
+    {
+      "file": "limit-review-gauss.md",
+      "line": 162,
+      "url": "https://arxiv.org/pdf/math/0701099#page=42",
+      "paper": "paper:X51-lim-Lub",
+      "locator": "§6 pp.42–43，Theorems 6.2 至 6.5，(6.10)–(6.12)",
+      "facts": [
+        "fact:X51-limit.previous"
+      ]
+    },
+    {
+      "file": "limit-review-gauss.md",
+      "line": 162,
+      "url": "https://lubinsky.math.gatech.edu/Research%20papers/SaffResearchSurveyrevisedVn3June15.pdf#page=12",
+      "paper": "paper:X51-lim-Saff",
+      "locator": "p.12，Theorem (I)–(III) 与其后对 1985 工作的说明",
+      "facts": [
+        "fact:X51-limit.previous"
+      ]
+    },
+    {
+      "file": "limit-review.md",
+      "line": 62,
+      "url": "https://dlmf.nist.gov/9.5.E1",
+      "paper": "paper:X51-airy-AInt",
+      "locator": "9.5.1",
+      "facts": [
+        "fact:X51-airy.full",
+        "fact:X51-limit.limit"
+      ]
+    },
+    {
+      "file": "limit-review.md",
+      "line": 131,
+      "url": "https://arxiv.org/pdf/math/9905032#page=27",
+      "paper": "paper:X51-airy-BOO",
+      "locator": "p.5 Theorems 1–2，p.27 (4.3) 与 Proposition 4.3",
+      "facts": [
+        "fact:X51-airy.kernel",
+        "fact:X51-limit.gap"
+      ]
+    }
+  ],
+  "append_to": "X51-end",
+  "append_fact": {
+    "id": "sharp",
+    "grade": "推过",
+    "relation": "local",
+    "statement": "在 t≥0，e^{2t^{3/2}/3}F(t) 从 F(0) 严格降至 1/2，所以上下常数同时最佳。首修正 b₁>0，任意 b_{2j+1} 可写成两枚正测度的带符号幂矩差。",
+    "locator": "limit-review-appendix.md §§1–4，特别是 (3)–(4) 的核比与零点导数抵消。",
+    "sources": [
+      "X51",
+      "fact:X51-end.phase"
+    ]
+  }
+}
