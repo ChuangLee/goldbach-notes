@@ -4,6 +4,7 @@ Here we reserve one handle per record, then allocate expression bytes jointly.
 """
 from collections import Counter
 import re
+from string import ascii_letters
 
 import attention
 from terms import code,decode
@@ -183,10 +184,73 @@ def decisions(db,graph,budget,tier='decisions'):
                 other_units=db.execute('select count(*) from unit').fetchone()[0]-len(data))
     text='#'+code(header)+'\n'+'\n'.join(parts)+'\n'
     if len(text.encode())>budget:
+        text=fold_decisions(header,prefix,labels,data)
+    if len(text.encode())>budget:
         raise ValueError('uncut decisions need '+str(len(text.encode()))+' bytes')
     if read_decisions(text)[1]!=data:
         raise ValueError('decision projection changed during encoding')
     return text
+
+
+def fold_decisions(header,names,labels,data):
+    """Keep the literal format when it fits. Factor repeated labels otherwise.
+
+    Unlike the mind projection, preserve all the requested IL fields, including
+    free-form notes, and the full source suffix even for duplicated claims.
+    """
+    import kernel
+    import terms
+    keys=sorted({key for k,v in data.items() if k.startswith('il:') for key in v[2]})
+    if len(keys)>len(ascii_letters):
+        raise ValueError('too many IL keys to fold')
+    field=dict(zip(keys,ascii_letters))
+    info=dict(header,fold=1,grade=kernel.flip(kernel.GRADE),rel=kernel.flip(kernel.REL),
+              keys=kernel.flip(field),check=terms.digest(data),
+              fields='>prefix TAB columns, suffix TAB body. IL grade SP claim then TAB key+value. '
+                     'fact grade+rel SP statement TAB scope [TAB supersedes]. Escaped as in JSON '
+                     'for backslash/tab/CR/LF. Other bodies JSON.')
+    parts=['#'+code(info)]
+    for kind,p in names.items():
+        prefix=None
+        for k,v in data.items():
+            if not k.startswith(p):
+                continue
+            group=p
+            if kind=='knowledge' and '.' in k:
+                group=k[:k.rindex('.')+1]
+            if prefix!=group:
+                parts.append('>'+group+'\t'+labels[kind])
+                prefix=group
+            if kind=='il':
+                g,s,f=v
+                body=g+' '+kernel.esc(s)+''.join('\t'+field[key]+kernel.esc(a) for key,a in sorted(f.items()))
+            elif kind=='knowledge':
+                body='\t'.join(kernel.encode_body(kind,v,''))
+            else:
+                body=code(v)
+            parts.append(k[len(prefix):]+'\t'+body)
+    return '\n'.join(parts)+'\n'
+
+
+def unfold_decision(prefix,body,head):
+    import kernel
+    if prefix=='il:':
+        row,*meta=body.split('\t')
+        g,s=row.split(' ',1)
+        fields={}
+        for pair in meta:
+            key=head['keys'].get(pair[:1])
+            if not key or key in fields:
+                raise ValueError('unknown or repeated IL field')
+            fields[key]=kernel.unesc(pair[1:])
+        return [g,kernel.unesc(s),fields]
+    if prefix.startswith('fact:'):
+        fields=body.split('\t')
+        result=kernel.decode_body('knowledge',fields,'')
+        if fields!=kernel.encode_body('knowledge',result,''):
+            raise ValueError('invalid fact')
+        return result
+    return decode(body)
 
 
 def read_decisions(text):
@@ -205,10 +269,14 @@ def read_decisions(text):
             continue
         if not prefix or not k or prefix+k in entries:
             raise ValueError('bad or repeated decision')
-        row=decode(body)
+        row=unfold_decision(prefix,body,head) if head.get('fold')==1 else decode(body)
         if not isinstance(row,list):
             raise ValueError('malformed decision')
         entries[prefix+k]=row
     if len(entries)!=sum(head['counts'].values()):
         raise ValueError('missing decisions')
+    if 'fold' in head:
+        import terms
+        if head['fold']!=1 or head['check']!=terms.digest(entries):
+            raise ValueError('modified decision contents')
     return head,entries

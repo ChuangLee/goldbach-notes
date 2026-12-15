@@ -119,13 +119,15 @@ def decode_body(kind,body,strip):
     return json.loads(body[0])
 
 
-def heading(rows,papers='all'):
+def heading(rows,papers='all',reuse=False):
     meta=dict(tier='mind',id=terms.digest(rows),rows=len(rows),
                 counts=dict(Counter(flip(KINDS)[k.split(':')[0]+':'] for k,v,e in rows)),
                 edges=dict(Counter(r for k,v,edges in rows for r,u in edges)),
                 schema='>first0 namespace [IL claim prefix]. suffix SP fields TAB @kind+slot... . IL begins slot+grade, ! skips prefix, w uses slots. slots local. think unpack SLOT < packet, think get ID --raw',
                 columns='il grade claim guards. fact grade+rel claim scope [supersedes]. paper access borrow gap. tool status does [src]. proc title scope signature. law g kind law. term op inputs domain out rival evidence',
               grade=flip(GRADE),rel=flip(REL),access=flip(ACCESS),status=flip(STATUS),guard=flip(GUARD),edge=flip(STEPS))
+    if reuse:
+        meta['same_paper_fields']='=slot copies access, borrow and gap only. ID and edges stay local.'
     if papers!='all':
         if papers not in PAPERS or any(k.startswith('paper:') and v[0] not in PAPERS[papers]
                                        for k,v,_ in rows):
@@ -142,7 +144,10 @@ def render(graph,budget=900000,papers='all'):
     ordinal={k:i for i,(k,v,e) in enumerate(rows)}
     if len(ordinal)!=len(rows):
         raise ValueError('overlapping original keys')
-    header=heading(rows,papers)
+    # Large bibliographic searches can have thousands of different titles
+    # with the same pending verdict. Keep every address and every source edge.
+    seen={}
+    header=heading(rows,papers,True)
     lines=['#'+terms.code(header)]
     for (kind,prefix,strip),block in groups.items():
         for i,(k,val,edges) in enumerate(block):
@@ -161,6 +166,10 @@ def render(graph,budget=900000,papers='all'):
                 fields[0]=str(ordinal[k])+sub[6:]+fields[0]
             else:
                 fields=encode_body(kind,val,strip)
+                if kind=='paper':
+                    first=seen.setdefault(tuple(fields),ordinal[k])
+                    if first!=ordinal[k]:
+                        fields=['='+str(first)]
                 fields[0]=sub+' '+fields[0]
             tail=''.join(STEPS[r]+str(ordinal[v]) for r,v in edges)
             if tail:
@@ -215,6 +224,13 @@ def parse(data):
                 if ''.join(k+i for k,i in parts)!=tail:
                     raise ValueError('invalid short edge')
                 links=[[flip(STEPS)[k],int(i)] for k,i in parts]
+            if kind=='paper' and 'same_paper_fields' in meta and body[0].startswith('='):
+                if len(body)!=1 or not re.fullmatch(r'=(0|[1-9]\d*)',body[0]):
+                    raise ValueError('invalid paper field reference')
+                ref=rows[int(body[0][1:])]
+                if not ref[0].startswith('paper:'):
+                    raise ValueError('wrong reference kind')
+                body=encode_body(kind,ref[1],strip)
             val=decode_body(kind,body,strip)
             if encode_body(kind,val,strip)!=body:
                 raise ValueError('noncanonical row')
@@ -229,7 +245,7 @@ def parse(data):
                 v[2]['was']=' '.join(s[3:] for s in refs)
             for e in edges:
                 e[1]=rows[e[1]][0]
-        if len({r[0] for r in rows})!=len(rows) or heading(rows,meta.get('papers','all'))!=meta:
+        if len({r[0] for r in rows})!=len(rows) or heading(rows,meta.get('papers','all'),'same_paper_fields' in meta)!=meta:
             raise ValueError('missing or modified decision or address')
         return meta,rows
     except (IndexError,KeyError,TypeError,AttributeError) as exc:
