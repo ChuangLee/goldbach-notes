@@ -1,0 +1,84 @@
+[
+  {
+    "title": "The joint Dickman law for consecutive integers",
+    "author": "OpenAI",
+    "date": "2026-09-24",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-joint-Dickman-law-for-consecutive-integers-September-24-2026/paper.pdf",
+    "blob": "a213750a1589b891e36184313e16df52f14df5dd",
+    "pdf_sha256": "e66b4e8a1fe197d3bb2c195548cd3bdd3fba8595db1356e571205a6baab43cb3",
+    "line_basis": "pdftotext -layout jd.pdf jd.txt，按换页符分页，从 1 计",
+    "read": [
+      "p1 1–38,p2 1–16 原目标",
+      "p15 1–57,p16 1–36,49–65,p17 1–76,p18 1–67,p19 1–40,p20 7–59,p21 1–53 局部律、上筛及权",
+      "p22 49–50,p23 18–21,p24 5–27 (3.8),(3.9)",
+      "pp26–30 (4.1),(4.5),Lemmas 4.1,4.2 及首矩损失",
+      "pp31–36 各页至末 二阶矩、加权、换元",
+      "p37 1–63,p38 1–47,p39 1–54,p40 1–49,p41 1–57,p42 1–49 (5.2),(5.5),(5.10) 与 (6.1)",
+      "pp51–54 各页至末 (7.1)–(7.5),p55 2,22,26,37–49",
+      "p56 4–53,p57 1–60,p58 19–48,pp59–62 各页至末 (8.1)–(8.11)",
+      "pp65–73 各页至末 (8.17)–(8.20),(9.1),Lemmas 9.2–9.4,10.1",
+      "p74 55,p75 43–46,p76 42 周期逼近使用位置"
+    ],
+    "scope": "相邻整数的联合最大素因子，固定乘法不变性。审稿引入反射与增长的 Q，检验其可迁移性。POISSON.md 分别替换原 (3.2)–(3.5),(7.2)–(7.3)，保留粗糙筛和 (6.1) 等作输入。未重证 §6 内部。"
+  },
+  {
+    "title": "254A Notes 2, Complex-analytic multiplicative number theory",
+    "author": "Terence Tao",
+    "url": "https://terrytao.wordpress.com/2014/12/09/254a-notes-2-complex-analytic-multiplicative-number-theory/",
+    "read": [
+      "HTML L1086–1115, Exercise 64 (57)"
+    ],
+    "scope": "Siegel–Walfisz 的 Λ 余类和。去素数幂后对长度无下界的对数窗分部求和，只用绝对误差。"
+  },
+  {
+    "title": "On the amount of dependence in the prime factorization of a uniform random integer",
+    "author": "Richard Arratia",
+    "url": "https://arxiv.org/pdf/1305.0941#page=1",
+    "read": [
+      "p1 L0–29 摘要"
+    ],
+    "scope": "均匀整数与独立素数乘法模型、尺度不变 Poisson 的耦合先例。这里从独立 Bernoulli 出发，只替换大段并保留一个指定模的余类。"
+  },
+  {
+    "title": "Probabilistic interpretation of the Selberg–Delange Method in analytic number theory",
+    "author": "Maximilian Janisch",
+    "url": "https://arxiv.org/pdf/2501.17535#page=1",
+    "read": [
+      "p1 L0–25 摘要和目录一部"
+    ],
+    "scope": "从 Selberg–Delange 到不同素因子个数的 mod-Poisson 收敛，方向和统计均不同。"
+  },
+  {
+    "title": "Reflected Liouville correlations and joint smoothness laws",
+    "author": "Brice Pouly",
+    "url": "https://hexagonmath.org/pdf/2611.01210v1",
+    "read": [
+      "pp1–3 L0–119, pp56–57 L4950–4986 含 (1.3),(1.5) 和参考文献"
+    ],
+    "scope": "(2.11) 前提下两端 ε≤1/4 的光滑阈值和符号分布，作者称核心估计证明为候选。与固定网格全形状结论有交叠。"
+  },
+  {
+    "title": "Two smooth summands for every large integer",
+    "author": "Will Howe, Grant Huffman, Jensen Kohlmeyer, Liam Kruer",
+    "url": "https://hexagonmath.org/pdf/2611.00787v1",
+    "read": [
+      "pp1–2 L0–69，Theorem 1.1 与 Lemmas 2.1–2.2"
+    ],
+    "scope": "双光滑存在性，引用 7/8 零点自由半平面。未在该段见到两端全素因子网格的结论。"
+  },
+  {
+    "title": "A formal proof of the Corrádi–Kátai conjecture under the generalized Riemann hypothesis",
+    "author": "Yongkang Li, Yuchang Liu, Zhengwang Luo, Xidan Song",
+    "url": "https://hexagonmath.org/pdf/2612.01196v2",
+    "read": [
+      "pp1–2 L0–89, §1.2–1.3"
+    ],
+    "scope": "纯 λλ,μμ 的所有和与近整对数节省，文中明确讨论 Dirichlet GRH 输入。这一部分强于 X59 的无形状特例。"
+  },
+  {
+    "title": "The joint Dickman law 网页镜像",
+    "url": "https://mathcommunity.github.io/oai-math-revised/papers/The-joint-Dickman-law-for-consecutive-integers-September-24-2026/paper.pdf",
+    "read": [],
+    "scope": "本分路 direct web 不可读，同名 GitHub 路径返回 404。逐页所据为 openai/math 的 84 页原文件。"
+  }
+]
