@@ -1,0 +1,90 @@
+[
+  {
+    "title": "Ford–Maynard · On the theory of prime producing sieves",
+    "url": "https://arxiv.org/pdf/2407.14368#page=2",
+    "locator": "v1 第 1 页式 (1.1)、第 2 页 (I)、(II) 与 Selberg 示例，第 69 页定理 9.1，第 71–76 页 §9.1 与引理 9.4",
+    "access": "secondary",
+    "borrow": "双线性读数取复系数，系数受除数幂控制。单素数上预留超额以及粗数上的 Dickman 形状积分已出现。",
+    "gap": "Type I 的量词为允许误差的不等式。首端固定为真实素数、全部目标类逐一整数相等需要额外工作。式 (1.1) 取 θ<1/2，本文还单独处理 θ=1/2 的端点。"
+  },
+  {
+    "title": "Wren Aquila · Hooley’s twisted cancellation below level 4/15 does not force primes",
+    "url": "https://hexagonmath.org/pdf/2611.00798v1#page=39",
+    "locator": "2026-11-21，§1.2–1.3 第 2–3 页、定理 A，第 38–40 页 §9.1–9.2 命题 9.2 的 G0–G5 与构造，第 43 页表 4，第 44 页 §9.3",
+    "access": "secondary",
+    "borrow": "对每个充分大偶数，比较对象为反射局部模型 b′，在 Type I 至 N^1/2 对数损失、Type II 小因子和 α<4/15 的扭曲条件下消去大素数质量。其精确小因子比较、区间奇偶和以及限制的分工是直接前例。",
+    "gap": "原文命题 9.2 的局部基准只预筛 N−m，容许非负实权。TWIST 比较真实首端素数，按给定箱保持原始整数，中心取几乎所有，扭曲幂次较小。两边量词不同。"
+  },
+  {
+    "title": "Jing-Jing Huang–Huixi Li · On the connection between the Goldbach conjecture and the Elliott-Halberstam conjecture",
+    "url": "https://arxiv.org/pdf/2005.03811#page=4",
+    "locator": "第 4 页 EH、EHμ 的完整定义、定理 1、推论 1，第 5 页首段之后关于固定 n≡N mod q 的备注",
+    "access": "secondary",
+    "borrow": "两种扭曲互补水平的条件，定理陈述取初段及互素类最大值。作者明确指出固定目标类也足够。",
+    "gap": "其读数用 Λ 权并扣除总量除 φ(q)，保留活动初段。TWIST 的差表以 d≤U 逐项精确，直接给定 A_d^μ，不从常规分布假设推出。"
+  },
+  {
+    "title": "Ramón Moya · A Moving-Cut Correction to the Huang–Li Conditional Goldbach Argument",
+    "url": "https://zenodo.org/records/21939906",
+    "locator": "2026-08-14 v1.0.0，Zenodo Description 前三段",
+    "access": "secondary",
+    "borrow": "换 d 为 k=(N−n)/d 后，保留 n<N−αk 的活动端点。原假设带初段最大值，作者据此修补。",
+    "gap": "本文 (T3) 以正部保留端点，代价为位置对数宽度乘实际支撑的约数总数。"
+  },
+  {
+    "title": "Ghorbani–Kamali–Khosrovshahi–Krotov · On the volumes and affine types of trades",
+    "url": "https://arxiv.org/abs/1810.02296",
+    "locator": "v2 摘要，刊于 Electron. J. Comb. 27(1), 2020, #P1.29，DOI 10.37236/8367",
+    "access": "secondary",
+    "borrow": "布尔格低阶边际相同的 [t]-trade，非空时每侧最小体积 2^t。",
+    "gap": "(T5) 的 2^k 是布尔格反演。额外 6 来自互补因子、模 3 与模 2 两种条件，达到下界还用到每个乘积均位于同一真实反射素数表。"
+  },
+  {
+    "title": "Marco Cantarini · Averages in the Elliott–Halberstam problem twisted by the Möbius function with Sobolev and Hölder–Zygmund weights",
+    "url": "https://arxiv.org/abs/2607.09110v2",
+    "locator": "2026-12-09 v2 摘要与版本记录",
+    "access": "secondary",
+    "borrow": "核对有号平均与特征分量的量词。",
+    "gap": "误命中。带零点条件的加法参数平均，不能直接给单个偶数在实际地址上的整数恒等交换。"
+  },
+  {
+    "title": "Wren Aquila · The equality case in a density version of the binary Goldbach problem",
+    "url": "https://hexagonmath.org/pdf/2612.00171v1#page=1",
+    "locator": "2026-12-02 第 1 页摘要与 §1",
+    "access": "secondary",
+    "borrow": "给定一张共同素数子集后，对几乎所有偶数的表示阈值。",
+    "gap": "误命中。本文允许 E,F 随每个 N 重选；固定一套高密度素数子集再对 N 取平均是不同量词。"
+  },
+  {
+    "title": "Wren Aquila · Critical divisor weights and the localisation of parity defects",
+    "url": "https://hexagonmath.org/pdf/2611.01206v1#page=2",
+    "locator": "第 2 页定理 1.1、第 7 页 §3.1、第 13 页 §4 引理 4.1",
+    "access": "secondary",
+    "borrow": "核对临界除数权、两个平移点和 Liouville 反射。",
+    "gap": "误命中。相邻平移 n 与 n+2 上的极限分布、补偿和局部化，与给定 N、有限整数两列的逐坐标相等不同。"
+  },
+  {
+    "title": "Wren Aquila · Conditional results at N−p: higher divisor sums, band-prime cofactors, and a conditional reduction",
+    "url": "https://hexagonmath.org/pdf/2611.00959v1#page=1",
+    "locator": "第 1 页摘要及检索页 2026-11-24 条目",
+    "access": "secondary",
+    "borrow": "核对指定因子带、整列反射素数及大模单目标类上界的适用范围。",
+    "gap": "误命中。带附加假设的全表估计，目标层级和可调整权重与本次不同。"
+  },
+  {
+    "title": "Changlong Du · Uniform twin primes and Goldbach’s conjecture over Fq[T] in characteristic two",
+    "url": "https://hexagonmath.org/pdf/2612.02006v1#page=4",
+    "locator": "第 4 页 §1.1 反射 von Mangoldt 恒等式和半次数邻域",
+    "access": "secondary",
+    "borrow": "核对互补除数的分割与近半次数区域。",
+    "gap": "误命中。特征二多项式环上的 Frobenius 结构不提供整数反射表的交换。"
+  },
+  {
+    "title": "Kuberwastaken · Goldbach dossier",
+    "url": "https://github.com/Kuberwastaken/goldbach/blob/main/notes/02-sieve-chen.md",
+    "locator": "检索到的 §4.1 附近 parity problem 示例",
+    "access": "secondary",
+    "borrow": "核对 exact/identical 检索词的误命中。",
+    "gap": "作者解释的相同是主项上的相同；1±λ 的逐个有限除数读数一般不同。"
+  }
+]

@@ -1,0 +1,39 @@
+{
+  "packets": [
+    {
+      "visible_exponents": 66,
+      "min_half_gap": "1/250"
+    },
+    {
+      "visible_exponents": 81,
+      "min_half_gap": "401/100000"
+    }
+  ],
+  "separation": "1/300000",
+  "identities": [
+    {
+      "X": 1600,
+      "U": 53,
+      "central_identity": 4812,
+      "root_identity": 601,
+      "no_boundary": 444,
+      "squarefree_mod_3": 355
+    },
+    {
+      "X": 3998,
+      "U": 88,
+      "central_identity": 22156,
+      "root_identity": 1524,
+      "no_boundary": 1113,
+      "squarefree_mod_3": 857
+    },
+    {
+      "X": 6400,
+      "U": 120,
+      "central_identity": 53506,
+      "root_identity": 2450,
+      "no_boundary": 1765,
+      "squarefree_mod_3": 1342
+    }
+  ]
+}

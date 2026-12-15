@@ -1,0 +1,58 @@
+[
+  {
+    "title": "Thorner–Zaman · Refinements to the prime number theorem for arithmetic progressions",
+    "url": "https://arxiv.org/pdf/2108.10878#page=6",
+    "locator": "v2，第 1–2 页定理 1.1、(1.2)、(1.5)、(1.6)，第 6–7 页推论 3.1",
+    "access": "secondary",
+    "borrow": "多对数模数用定理 1.1。对 W=2^m q、q 为多对数，推论 3.1 保留 rad(W)，例外实特征的导子整除 8 rad(q)，故可用 (1.2) 于该导子。",
+    "gap": "BUCKET-POWER (P4) 在 Z≥X^.32 和 W≤Z^.07 上逐类应用并差分。式 (3.2) 的常数依赖 rad(W)，不可直接用该简式。"
+  },
+  {
+    "title": "Salmensuu · The Goldbach conjecture with summands in arithmetic progressions",
+    "url": "https://arxiv.org/pdf/2106.00778#page=11",
+    "locator": "第 1–2 页定理 1.2、1.3 后的 GRH 说明，第 10–11 页引理 4.2、4.3，第 15–16 页引理 4.9",
+    "access": "secondary",
+    "borrow": "原文引理 4.3 按剩余类的二次均值经有限 Parseval 等价于 BUCKET-POWER (P3) 所需的小弧负对数幂界，取 r=M、α=Mθ mod 1。",
+    "gap": "原文的 Goldbach 结论允许例外模数或剩余类。本轮还需三因子形状、外乘子、半素数第一端和逐桶不交配额。"
+  },
+  {
+    "title": "Ernvall-Hytönen–Palojärvi · Explicit bound for the number of primes in arithmetic progressions assuming the Generalized Riemann Hypothesis",
+    "url": "https://arxiv.org/pdf/2003.01925#page=2",
+    "locator": "第 2 页定理 1、推论 2",
+    "access": "secondary",
+    "borrow": "GRH 下 x≥q≥3 的可逆单类素数计数误差 O(√x log x)。",
+    "gap": "BUCKET 的幂范围逐桶版在最末素数上用此结论，随后求所有类和分部求和。无条件的 BUCKET-POWER 另用强幂模估计。"
+  },
+  {
+    "title": "Bell · Vinogradov’s estimate for exponential sums over primes",
+    "url": "https://jordanbell.info/LaTeX/mathematics/vinogradov-estimate/",
+    "locator": "定理 7",
+    "access": "secondary",
+    "borrow": "Λ 指数和的 Vaughan 界含 N/√q、N^(4/5)、√(Nq) 三项，外乘对数四次幂。",
+    "gap": "BUCKET 对第一端素数的小弧用逐点估计。BUCKET-POWER 需合并同族频率。"
+  },
+  {
+    "title": "Ford · Sieve methods",
+    "url": "https://ford126.web.illinois.edu/sieve2023.pdf#page=19",
+    "locator": "2023 春版，第 19–20 页 §2.2.2 定理 2.5 及证明",
+    "access": "secondary",
+    "borrow": "符号可变、系数可大的有限组线性式上界筛，常数按式数取。",
+    "gap": "BUCKET (7) 设 v=Mn+r 统计算法所需最大需求度。UNIVERSAL 和 GAP 的三式估计也用此处。"
+  },
+  {
+    "title": "Ibar Federico Anderson · Goldbach Sums in Progressions Modulo 2^k: Almost-All Theorems and Shifted Primes",
+    "url": "https://www.preprints.org/manuscript/202604.0599/v13",
+    "locator": "预印本 v13 摘要与 §1，另核对同一文章入口后续 v15 摘要",
+    "access": "secondary",
+    "borrow": "二幂固定类的真素数和估计，奇异级数分离，含奇素因子的模数存在局部阻碍。",
+    "gap": "用于定位固定模同构。本轮推导不依赖该预印本的结论，另处理增长的模数和整数交换。"
+  },
+  {
+    "title": "Bauer–Wang · The binary Goldbach conjecture with primes in arithmetic progressions with large modulus",
+    "url": "https://www.impan.pl/shop/publication/transaction/download/product/82349#page=2",
+    "locator": "第 1–2 页导言、定理 1",
+    "access": "secondary",
+    "borrow": "以大素数模数及剩余类例外集处理二元 Goldbach 表示。",
+    "gap": "误命中。模数要求为素数，且允许例外模数，不能给所有指定二幂桶。"
+  }
+]

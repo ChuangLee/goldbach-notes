@@ -1,0 +1,282 @@
+[
+  {
+    "a": 5000,
+    "b": 10000,
+    "N": 15000,
+    "U": 100,
+    "all_integers": 5000,
+    "real": {
+      "rows": 560,
+      "prime_rows": 228,
+      "mod2_residual": 0,
+      "semi_residual": 0,
+      "semi_domain": 485
+    },
+    "general_windows": 409,
+    "semi_windows": 21,
+    "general_distinct_moduli": 332,
+    "first_paid": [
+      [
+        101,
+        5050
+      ],
+      [
+        102,
+        5100
+      ],
+      [
+        103,
+        5150
+      ],
+      [
+        104,
+        5000
+      ]
+    ]
+  },
+  {
+    "a": 5000,
+    "b": 10000,
+    "N": 15000,
+    "U": 372,
+    "all_integers": 5000,
+    "real": {
+      "rows": 560,
+      "prime_rows": 228,
+      "mod2_residual": 0,
+      "semi_residual": 0,
+      "semi_domain": 485
+    },
+    "general_windows": 450,
+    "semi_windows": 59,
+    "general_distinct_moduli": 398,
+    "first_paid": [
+      [
+        373,
+        5013
+      ],
+      [
+        374,
+        5026
+      ],
+      [
+        377,
+        5067
+      ],
+      [
+        379,
+        5094
+      ]
+    ]
+  },
+  {
+    "a": 50000,
+    "b": 100000,
+    "N": 159236,
+    "U": 317,
+    "all_integers": 50000,
+    "real": {
+      "rows": 3602,
+      "prime_rows": 596,
+      "mod2_residual": 0,
+      "semi_residual": 0,
+      "semi_domain": 1816
+    },
+    "general_windows": 1540,
+    "semi_windows": 49,
+    "general_distinct_moduli": 1258,
+    "first_paid": [
+      [
+        318,
+        50157
+      ],
+      [
+        319,
+        50315
+      ],
+      [
+        320,
+        50000
+      ],
+      [
+        320,
+        50473
+      ]
+    ]
+  },
+  {
+    "a": 50000,
+    "b": 100000,
+    "N": 159236,
+    "U": 763,
+    "all_integers": 50000,
+    "real": {
+      "rows": 3602,
+      "prime_rows": 596,
+      "mod2_residual": 0,
+      "semi_residual": 0,
+      "semi_domain": 1816
+    },
+    "general_windows": 1474,
+    "semi_windows": 106,
+    "general_distinct_moduli": 1278,
+    "first_paid": [
+      [
+        766,
+        50196
+      ],
+      [
+        767,
+        50262
+      ],
+      [
+        769,
+        50393
+      ],
+      [
+        770,
+        50458
+      ]
+    ]
+  },
+  {
+    "a": 50000,
+    "b": 100000,
+    "N": 159236,
+    "U": 3053,
+    "all_integers": 50000,
+    "real": {
+      "rows": 3602,
+      "prime_rows": 596,
+      "mod2_residual": 0,
+      "semi_residual": 0,
+      "semi_domain": 1816
+    },
+    "general_windows": 2604,
+    "semi_windows": 359,
+    "general_distinct_moduli": 2433,
+    "first_paid": [
+      [
+        3054,
+        50016
+      ],
+      [
+        3055,
+        50032
+      ],
+      [
+        3057,
+        50065
+      ],
+      [
+        3058,
+        50081
+      ]
+    ]
+  },
+  {
+    "a": 50000,
+    "b": 100000,
+    "N": 159236,
+    "U": 5566,
+    "all_integers": 50000,
+    "real": {
+      "rows": 3602,
+      "prime_rows": 596,
+      "mod2_residual": 0,
+      "semi_residual": 0,
+      "semi_domain": 1816
+    },
+    "general_windows": 4000,
+    "semi_windows": 615,
+    "general_distinct_moduli": 3852,
+    "first_paid": [
+      [
+        5567,
+        50008
+      ],
+      [
+        5569,
+        50026
+      ],
+      [
+        5570,
+        50035
+      ],
+      [
+        5573,
+        50062
+      ]
+    ]
+  },
+  {
+    "a": 67000,
+    "b": 100000,
+    "N": 162998,
+    "U": 6000,
+    "all_integers": 33000,
+    "real": {
+      "rows": 2932,
+      "prime_rows": 402,
+      "mod2_residual": 0,
+      "semi_residual": 0,
+      "semi_domain": 1303
+    },
+    "general_windows": 2257,
+    "semi_windows": 330,
+    "general_distinct_moduli": 2179,
+    "first_paid": [
+      [
+        6001,
+        67011
+      ],
+      [
+        6002,
+        67022
+      ],
+      [
+        6005,
+        67055
+      ],
+      [
+        6006,
+        67067
+      ]
+    ]
+  },
+  {
+    "a": 32768,
+    "b": 65536,
+    "N": 98304,
+    "U": 256,
+    "all_integers": 32768,
+    "real": {
+      "rows": 3030,
+      "prime_rows": 750,
+      "mod2_residual": 0,
+      "semi_residual": 0,
+      "semi_domain": 2023
+    },
+    "general_windows": 1195,
+    "semi_windows": 43,
+    "general_distinct_moduli": 980,
+    "first_paid": [
+      [
+        257,
+        32896
+      ],
+      [
+        258,
+        33024
+      ],
+      [
+        259,
+        33152
+      ],
+      [
+        260,
+        32768
+      ]
+    ]
+  }
+]

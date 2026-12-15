@@ -1,0 +1,439 @@
+{
+  "symbolic": {
+    "source": "synthetic exponent labels",
+    "scale": 1000,
+    "cutoff": 501,
+    "quintuple": [
+      180,
+      190,
+      200,
+      210,
+      220
+    ],
+    "star_count": 20,
+    "delta_first": -6,
+    "bad_without_stars": 15,
+    "bad_after_pair_stars": 2,
+    "bad_final": 0
+  },
+  "tables": [
+    {
+      "X": 1600,
+      "N": 2400,
+      "U": 40,
+      "k": 1,
+      "z": 2,
+      "full": 112,
+      "subset_size": 50,
+      "exclusive_each": 16,
+      "shared": 34,
+      "G": 56,
+      "G_E": 10,
+      "G_F": 0,
+      "remaining_in_012": 46,
+      "bins": [
+        {
+          "G": 56,
+          "gains": [
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
+          ],
+          "smooth": 6,
+          "units": 26,
+          "neutral_positive": 0,
+          "neutral_negative": 0
+        }
+      ],
+      "full_vector_hash": "a51867b716ec44b532f7f1b772a29ae08859868f3eb44a4208c6e4d100499528",
+      "exclusive_hash": "3a7ddd26ee6f0b684cba8584129a99c96bf0969ed700fe35c99af3da0392f963"
+    },
+    {
+      "X": 1600,
+      "N": 2566,
+      "U": 40,
+      "k": 1,
+      "z": 2,
+      "full": 89,
+      "subset_size": 72,
+      "exclusive_each": 17,
+      "shared": 55,
+      "G": 11,
+      "G_E": 11,
+      "G_F": 0,
+      "remaining_in_012": 0,
+      "bins": [
+        {
+          "G": 11,
+          "gains": [
+            11
+          ],
+          "smooth": 6,
+          "units": 28,
+          "neutral_positive": 0,
+          "neutral_negative": 0
+        }
+      ],
+      "full_vector_hash": "faf77e090dafb213f66ad478b284114874b4ff84e4ecf12a490ba020f5cbd4b0",
+      "exclusive_hash": "657ecaf712767cd361149353ee9241a9238f54e676438e823e26833eefd7f96c"
+    },
+    {
+      "X": 400000,
+      "N": 641012,
+      "U": 632,
+      "k": 1,
+      "z": 2,
+      "full": 12559,
+      "subset_size": 9954,
+      "exclusive_each": 2540,
+      "shared": 7414,
+      "G": 1306,
+      "G_E": 1241,
+      "G_F": 0,
+      "remaining_in_012": 65,
+      "bins": [
+        {
+          "G": 1306,
+          "gains": [
+            1045,
+            1140,
+            1192,
+            1211,
+            1226,
+            1232,
+            1236,
+            1238,
+            1238,
+            1240,
+            1240,
+            1241
+          ],
+          "smooth": 907,
+          "units": 4173,
+          "neutral_positive": 95,
+          "neutral_negative": 166
+        }
+      ],
+      "full_vector_hash": "05687104f270a985b14cd6771e150873ba7c52017999141e0561ef8c9d113420",
+      "exclusive_hash": "ac9b307c18cf01685a49396b1869140acd805703de3dc7eb4c51efeb1d73716f"
+    },
+    {
+      "X": 1000000,
+      "N": 1648552,
+      "U": 1000,
+      "k": 1,
+      "z": 2,
+      "full": 25782,
+      "subset_size": 21186,
+      "exclusive_each": 4596,
+      "shared": 16590,
+      "G": 2372,
+      "G_E": 2372,
+      "G_F": 0,
+      "remaining_in_012": 0,
+      "bins": [
+        {
+          "G": 2372,
+          "gains": [
+            2223,
+            2352,
+            2372
+          ],
+          "smooth": 1440,
+          "units": 7752,
+          "neutral_positive": 76,
+          "neutral_negative": 180
+        }
+      ],
+      "full_vector_hash": "f96279eab2a66d6d6110f12c6fd34baa3affdb3cf0feec783c1ff8def743d97b",
+      "exclusive_hash": "37cc21aa5577111784ab0df6e9091c228d55b2a18fecf88786a939b7af926452"
+    },
+    {
+      "X": 1000000,
+      "N": 1648552,
+      "U": 1050,
+      "k": 1,
+      "z": 2,
+      "full": 25782,
+      "subset_size": 21076,
+      "exclusive_each": 4706,
+      "shared": 16370,
+      "G": 2372,
+      "G_E": 2372,
+      "G_F": 0,
+      "remaining_in_012": 0,
+      "bins": [
+        {
+          "G": 2372,
+          "gains": [
+            2074,
+            2209,
+            2296,
+            2348,
+            2372
+          ],
+          "smooth": 1581,
+          "units": 7831,
+          "neutral_positive": 119,
+          "neutral_negative": 267
+        }
+      ],
+      "full_vector_hash": "f58d5d25754ad3692e25b2afda9b2b07f9f5253f218ef65de2f4fbaad91cdacd",
+      "exclusive_hash": "0a56bb2cd782d0b6a5bb7c5ea8db243f93ce83714bf4d903798d78d0fb2c4ef8"
+    },
+    {
+      "X": 1000000,
+      "N": 1648552,
+      "U": 1100,
+      "k": 1,
+      "z": 2,
+      "full": 25782,
+      "subset_size": 20828,
+      "exclusive_each": 4941,
+      "shared": 15887,
+      "G": 2372,
+      "G_E": 2359,
+      "G_F": 0,
+      "remaining_in_012": 13,
+      "bins": [
+        {
+          "G": 2372,
+          "gains": [
+            1942,
+            2067,
+            2152,
+            2212,
+            2265,
+            2304,
+            2326,
+            2339,
+            2345,
+            2353,
+            2359,
+            2359
+          ],
+          "smooth": 1781,
+          "units": 8101,
+          "neutral_positive": 177,
+          "neutral_negative": 417
+        }
+      ],
+      "full_vector_hash": "2c40f6b5d5799f9e79261fde5edfd125fce9f65cca33aa6ab7d793c2c099f450",
+      "exclusive_hash": "cf81853c9abaa9bb7ce2bc0538b46b47b3f921ec37938f700cae6ace9805d6e1"
+    },
+    {
+      "X": 1000000,
+      "N": 1648552,
+      "U": 1050,
+      "k": 4,
+      "z": 2,
+      "full": 25782,
+      "subset_size": 21090,
+      "exclusive_each": 4516,
+      "shared": 16574,
+      "G": 2372,
+      "G_E": 2196,
+      "G_F": 0,
+      "remaining_in_012": 176,
+      "bins": [
+        {
+          "G": 0,
+          "gains": [
+            0
+          ],
+          "smooth": 0,
+          "units": 0,
+          "neutral_positive": 0,
+          "neutral_negative": 0
+        },
+        {
+          "G": 682,
+          "gains": [
+            452,
+            506,
+            530,
+            538,
+            550,
+            554,
+            556,
+            558,
+            560,
+            560,
+            560,
+            560
+          ],
+          "smooth": 439,
+          "units": 1801,
+          "neutral_positive": 67,
+          "neutral_negative": 95
+        },
+        {
+          "G": 845,
+          "gains": [
+            634,
+            706,
+            742,
+            766,
+            780,
+            784,
+            788,
+            792,
+            792,
+            792,
+            792,
+            792
+          ],
+          "smooth": 597,
+          "units": 2663,
+          "neutral_positive": 81,
+          "neutral_negative": 132
+        },
+        {
+          "G": 845,
+          "gains": [
+            678,
+            756,
+            792,
+            800,
+            818,
+            830,
+            834,
+            836,
+            840,
+            840,
+            842,
+            844
+          ],
+          "smooth": 692,
+          "units": 2840,
+          "neutral_positive": 114,
+          "neutral_negative": 164
+        }
+      ],
+      "full_vector_hash": "e428015942ec0274e6162b8f8bd54efb9ec4dadc69783a6a39dfc4e8a761fd3d",
+      "exclusive_hash": "dc2f273154262fd0b7e83a914f3e1df5da2e455b043f076912d8a19ab51f636e"
+    },
+    {
+      "X": 1000000,
+      "N": 1648552,
+      "U": 1050,
+      "k": 1,
+      "z": 5,
+      "full": 25782,
+      "subset_size": 22364,
+      "exclusive_each": 2804,
+      "shared": 19560,
+      "G": 2372,
+      "G_E": 1758,
+      "G_F": 0,
+      "remaining_in_012": 614,
+      "bins": [
+        {
+          "G": 2372,
+          "gains": [
+            1697,
+            1742,
+            1754,
+            1756,
+            1758,
+            1758,
+            1758,
+            1758,
+            1758,
+            1758,
+            1758,
+            1758
+          ],
+          "smooth": 942,
+          "units": 4666,
+          "neutral_positive": 4,
+          "neutral_negative": 43
+        }
+      ],
+      "full_vector_hash": "f58d5d25754ad3692e25b2afda9b2b07f9f5253f218ef65de2f4fbaad91cdacd",
+      "exclusive_hash": "17a861d848e901163017c973be108f15ee1d1aee29eaba9815490526401da29d"
+    },
+    {
+      "X": 1200000,
+      "N": 1931126,
+      "U": 1100,
+      "k": 1,
+      "z": 2,
+      "full": 34073,
+      "subset_size": 27485,
+      "exclusive_each": 6435,
+      "shared": 21050,
+      "G": 3366,
+      "G_E": 3213,
+      "G_F": 0,
+      "remaining_in_012": 153,
+      "bins": [
+        {
+          "G": 3366,
+          "gains": [
+            2830,
+            2995,
+            3101,
+            3160,
+            3192,
+            3205,
+            3209,
+            3212,
+            3213,
+            3213,
+            3213,
+            3213
+          ],
+          "smooth": 2131,
+          "units": 10739,
+          "neutral_positive": 171,
+          "neutral_negative": 342
+        }
+      ],
+      "full_vector_hash": "f554aa2be570d23cc2a76f3ae8dbb103def7614eb8a4076a19f7a8753bfa8d06",
+      "exclusive_hash": "3f3b605207ad6cb07eda7b4334fe656a72a98dd337283e4e226080d6789c07df"
+    },
+    {
+      "X": 4000000,
+      "N": 6421946,
+      "U": 2060,
+      "k": 1,
+      "z": 2,
+      "full": 105358,
+      "subset_size": 87068,
+      "exclusive_each": 18290,
+      "shared": 68778,
+      "G": 9196,
+      "G_E": 9196,
+      "G_F": 0,
+      "remaining_in_012": 0,
+      "bins": [
+        {
+          "G": 9196,
+          "gains": [
+            8504,
+            8810,
+            9039,
+            9166,
+            9196
+          ],
+          "smooth": 5550,
+          "units": 31030,
+          "neutral_positive": 266,
+          "neutral_negative": 725
+        }
+      ],
+      "full_vector_hash": "aa82a8fe7adb238a8eff2640cd12811ee1575cb6f0f9c14c855c79cc436a972f",
+      "exclusive_hash": "1f23178e24feef4b0b32602be0c97109129216e7bd3937ca9a64a7d3b75a02c5"
+    }
+  ]
+}

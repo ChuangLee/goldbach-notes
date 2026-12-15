@@ -1,0 +1,1056 @@
+[
+  {
+    "X": 100000,
+    "N": 160004,
+    "U": 347,
+    "bins": 2,
+    "tag": "repeated edge negative control",
+    "diagonal_prime": false,
+    "result": [
+      {
+        "endpoints_inclusive": [
+          60004,
+          80002
+        ],
+        "G": 247,
+        "lower_product": 5,
+        "shortest_odd_walk": 9,
+        "bfs_duplicate_physical_rows": true,
+        "rejected_walk": [
+          397,
+          199,
+          307,
+          241,
+          271,
+          283,
+          241,
+          307,
+          199,
+          397
+        ],
+        "square": {
+          "p": 23,
+          "q": 127,
+          "u": 2621,
+          "v": 541,
+          "positive_x": [
+            67183
+          ],
+          "negative_x": [
+            60283,
+            68707
+          ],
+          "prime_first_endpoints": [
+            92821,
+            99721,
+            91297
+          ],
+          "prime_to_add": 60013,
+          "verified_coordinates": 347
+        }
+      },
+      {
+        "endpoints_inclusive": [
+          80003,
+          100000
+        ],
+        "G": 247,
+        "lower_product": 3,
+        "shortest_odd_walk": null,
+        "bfs_duplicate_physical_rows": false,
+        "square": {
+          "p": 29,
+          "q": 97,
+          "u": 2837,
+          "v": 853,
+          "positive_x": [
+            81577
+          ],
+          "negative_x": [
+            82273,
+            82741
+          ],
+          "prime_first_endpoints": [
+            78427,
+            77731,
+            77263
+          ],
+          "prime_to_add": 80191,
+          "verified_coordinates": 347
+        }
+      }
+    ]
+  },
+  {
+    "X": 400000,
+    "N": 640002,
+    "U": 695,
+    "bins": 2,
+    "tag": "odd boxes",
+    "diagonal_prime": false,
+    "result": [
+      {
+        "endpoints_inclusive": [
+          240002,
+          320001
+        ],
+        "G": 1441,
+        "lower_product": 5,
+        "shortest_odd_walk": 7,
+        "bfs_duplicate_physical_rows": false,
+        "chain": {
+          "primes": [
+            787,
+            379,
+            641,
+            491,
+            499,
+            557,
+            433,
+            733
+          ],
+          "rows": 7,
+          "positive_x": [
+            242939,
+            245009,
+            241181
+          ],
+          "negative_x": [
+            298273,
+            314731,
+            277943,
+            317389
+          ],
+          "prime_first_endpoints": [
+            397063,
+            394993,
+            398821,
+            341729,
+            325271,
+            362059,
+            322613
+          ],
+          "prime_to_add": 240049,
+          "verified_coordinates": 695
+        },
+        "square": {
+          "p": 31,
+          "q": 271,
+          "u": 7759,
+          "v": 911,
+          "positive_x": [
+            260431
+          ],
+          "negative_x": [
+            240529,
+            246881
+          ],
+          "prime_first_endpoints": [
+            379571,
+            399473,
+            393121
+          ],
+          "prime_to_add": 240049,
+          "verified_coordinates": 695
+        }
+      },
+      {
+        "endpoints_inclusive": [
+          320002,
+          400000
+        ],
+        "G": 1441,
+        "lower_product": 3,
+        "shortest_odd_walk": 5,
+        "bfs_duplicate_physical_rows": false,
+        "chain": {
+          "primes": [
+            751,
+            491,
+            673,
+            593,
+            547,
+            719
+          ],
+          "rows": 5,
+          "positive_x": [
+            330443,
+            324371
+          ],
+          "negative_x": [
+            368741,
+            399089,
+            393293
+          ],
+          "prime_first_endpoints": [
+            309559,
+            315631,
+            271261,
+            240913,
+            246709
+          ],
+          "prime_to_add": 320009,
+          "verified_coordinates": 695
+        },
+        "square": {
+          "p": 37,
+          "q": 281,
+          "u": 8713,
+          "v": 1151,
+          "positive_x": [
+            384689
+          ],
+          "negative_x": [
+            322381,
+            323431
+          ],
+          "prime_first_endpoints": [
+            255313,
+            317621,
+            316571
+          ],
+          "prime_to_add": 320009,
+          "verified_coordinates": 695
+        }
+      }
+    ]
+  },
+  {
+    "X": 4000000,
+    "N": 6400002,
+    "U": 2200,
+    "bins": 2,
+    "tag": "sharp lengths",
+    "diagonal_prime": false,
+    "result": [
+      {
+        "endpoints_inclusive": [
+          2400002,
+          3200001
+        ],
+        "G": 11307,
+        "lower_product": 5,
+        "shortest_odd_walk": 5,
+        "bfs_duplicate_physical_rows": false,
+        "chain": {
+          "primes": [
+            2423,
+            1301,
+            1861,
+            1699,
+            1427,
+            2237
+          ],
+          "rows": 5,
+          "positive_x": [
+            2421161,
+            2424473
+          ],
+          "negative_x": [
+            3152323,
+            3161839,
+            3192199
+          ],
+          "prime_first_endpoints": [
+            3978841,
+            3975529,
+            3247679,
+            3238163,
+            3207803
+          ],
+          "prime_to_add": 2400031,
+          "verified_coordinates": 2200
+        },
+        "square": {
+          "p": 53,
+          "q": 857,
+          "u": 45337,
+          "v": 2857,
+          "positive_x": [
+            2407313
+          ],
+          "negative_x": [
+            2402861,
+            2448449
+          ],
+          "prime_first_endpoints": [
+            3992689,
+            3997141,
+            3951553
+          ],
+          "prime_to_add": 2400031,
+          "verified_coordinates": 2200
+        }
+      },
+      {
+        "endpoints_inclusive": [
+          3200002,
+          4000000
+        ],
+        "G": 11307,
+        "lower_product": 3,
+        "shortest_odd_walk": 3,
+        "bfs_duplicate_physical_rows": false,
+        "chain": {
+          "primes": [
+            2213,
+            1801,
+            1783,
+            2203
+          ],
+          "rows": 3,
+          "positive_x": [
+            3211183
+          ],
+          "negative_x": [
+            3985613,
+            3927949
+          ],
+          "prime_first_endpoints": [
+            3188819,
+            2414389,
+            2472053
+          ],
+          "prime_to_add": 3200033,
+          "verified_coordinates": 2200
+        },
+        "square": {
+          "p": 61,
+          "q": 883,
+          "u": 52541,
+          "v": 3671,
+          "positive_x": [
+            3285643
+          ],
+          "negative_x": [
+            3205001,
+            3241493
+          ],
+          "prime_first_endpoints": [
+            3114359,
+            3195001,
+            3158509
+          ],
+          "prime_to_add": 3200033,
+          "verified_coordinates": 2200
+        }
+      }
+    ]
+  },
+  {
+    "X": 4000000,
+    "N": 6400006,
+    "U": 2200,
+    "bins": 2,
+    "tag": "diagonal prime",
+    "diagonal_prime": true,
+    "result": [
+      {
+        "endpoints_inclusive": [
+          2400006,
+          3200003
+        ],
+        "G": 4714,
+        "lower_product": 5,
+        "shortest_odd_walk": 5,
+        "bfs_duplicate_physical_rows": false,
+        "chain": {
+          "primes": [
+            2269,
+            1373,
+            1783,
+            1721,
+            1429,
+            2207
+          ],
+          "rows": 5,
+          "positive_x": [
+            2448059,
+            2459309
+          ],
+          "negative_x": [
+            3115337,
+            3068543,
+            3153803
+          ],
+          "prime_first_endpoints": [
+            3951947,
+            3940697,
+            3284669,
+            3331463,
+            3246203
+          ],
+          "prime_to_add": 2400089,
+          "verified_coordinates": 2200
+        },
+        "square": {
+          "p": 53,
+          "q": 881,
+          "u": 45343,
+          "v": 2953,
+          "positive_x": [
+            2474729
+          ],
+          "negative_x": [
+            2403179,
+            2601593
+          ],
+          "prime_first_endpoints": [
+            3925277,
+            3996827,
+            3798413
+          ],
+          "prime_to_add": 2400089,
+          "verified_coordinates": 2200
+        }
+      },
+      {
+        "endpoints_inclusive": [
+          3200004,
+          4000000
+        ],
+        "G": 4713,
+        "lower_product": 3,
+        "shortest_odd_walk": 5,
+        "bfs_duplicate_physical_rows": false,
+        "chain": {
+          "primes": [
+            2539,
+            1553,
+            2161,
+            1847,
+            1759,
+            2213
+          ],
+          "rows": 5,
+          "positive_x": [
+            3356033,
+            3248873
+          ],
+          "negative_x": [
+            3943067,
+            3991367,
+            3892667
+          ],
+          "prime_first_endpoints": [
+            3043973,
+            3151133,
+            2456939,
+            2408639,
+            2507339
+          ],
+          "prime_to_add": 3200027,
+          "verified_coordinates": 2200
+        },
+        "square": {
+          "p": 67,
+          "q": 743,
+          "u": 47819,
+          "v": 4363,
+          "positive_x": [
+            3335327
+          ],
+          "negative_x": [
+            3203873,
+            3241709
+          ],
+          "prime_first_endpoints": [
+            3064679,
+            3196133,
+            3158297
+          ],
+          "prime_to_add": 3200027,
+          "verified_coordinates": 2200
+        }
+      }
+    ]
+  },
+  {
+    "X": 8000000,
+    "N": 12800010,
+    "U": 3100,
+    "bins": 3,
+    "tag": "unseen at selection",
+    "diagonal_prime": false,
+    "result": [
+      {
+        "endpoints_inclusive": [
+          4800010,
+          5866673
+        ],
+        "G": 15336,
+        "lower_product": 7,
+        "shortest_odd_walk": 7,
+        "bfs_duplicate_physical_rows": false,
+        "chain": {
+          "primes": [
+            3323,
+            1753,
+            2749,
+            2129,
+            2273,
+            2579,
+            1867,
+            3121
+          ],
+          "rows": 7,
+          "positive_x": [
+            4818997,
+            4839217,
+            4814993
+          ],
+          "negative_x": [
+            5825219,
+            5852621,
+            5862067,
+            5826907
+          ],
+          "prime_first_endpoints": [
+            7981013,
+            7960793,
+            7985017,
+            6974791,
+            6947389,
+            6937943,
+            6973103
+          ],
+          "prime_to_add": 4800091,
+          "verified_coordinates": 3100
+        },
+        "square": {
+          "p": 67,
+          "q": 1087,
+          "u": 71711,
+          "v": 4493,
+          "positive_x": [
+            4879543
+          ],
+          "negative_x": [
+            4804637,
+            4883891
+          ],
+          "prime_first_endpoints": [
+            7920467,
+            7995373,
+            7916119
+          ],
+          "prime_to_add": 4800091,
+          "verified_coordinates": 3100
+        }
+      },
+      {
+        "endpoints_inclusive": [
+          5866674,
+          6933336
+        ],
+        "G": 15378,
+        "lower_product": 5,
+        "shortest_odd_walk": 7,
+        "bfs_duplicate_physical_rows": false,
+        "chain": {
+          "primes": [
+            3413,
+            2029,
+            2903,
+            2341,
+            2531,
+            2719,
+            2161,
+            3163
+          ],
+          "rows": 7,
+          "positive_x": [
+            5890187,
+            5925071,
+            5875759
+          ],
+          "negative_x": [
+            6924977,
+            6795923,
+            6881789,
+            6835243
+          ],
+          "prime_first_endpoints": [
+            6909823,
+            6874939,
+            6924251,
+            5875033,
+            6004087,
+            5918221,
+            5964767
+          ],
+          "prime_to_add": 5866723,
+          "verified_coordinates": 3100
+        },
+        "square": {
+          "p": 71,
+          "q": 1171,
+          "u": 82633,
+          "v": 5101,
+          "positive_x": [
+            5903011
+          ],
+          "negative_x": [
+            5866943,
+            5973271
+          ],
+          "prime_first_endpoints": [
+            6896999,
+            6933067,
+            6826739
+          ],
+          "prime_to_add": 5866723,
+          "verified_coordinates": 3100
+        }
+      },
+      {
+        "endpoints_inclusive": [
+          6933337,
+          8000000
+        ],
+        "G": 15336,
+        "lower_product": 5,
+        "shortest_odd_walk": 5,
+        "bfs_duplicate_physical_rows": false,
+        "chain": {
+          "primes": [
+            3323,
+            2381,
+            2917,
+            2719,
+            2551,
+            3119
+          ],
+          "rows": 5,
+          "positive_x": [
+            6945377,
+            6936169
+          ],
+          "negative_x": [
+            7912063,
+            7931323,
+            7956569
+          ],
+          "prime_first_endpoints": [
+            5854633,
+            5863841,
+            4887947,
+            4868687,
+            4843441
+          ],
+          "prime_to_add": 6933379,
+          "verified_coordinates": 3100
+        },
+        "square": {
+          "p": 79,
+          "q": 1117,
+          "u": 87767,
+          "v": 6247,
+          "positive_x": [
+            6971197
+          ],
+          "negative_x": [
+            6933593,
+            6977899
+          ],
+          "prime_first_endpoints": [
+            5828813,
+            5866417,
+            5822111
+          ],
+          "prime_to_add": 6933379,
+          "verified_coordinates": 3100
+        }
+      }
+    ]
+  },
+  {
+    "X": 8000000,
+    "N": 12800010,
+    "U": 3100,
+    "bins": 5,
+    "tag": "same input different bins",
+    "diagonal_prime": false,
+    "result": [
+      {
+        "endpoints_inclusive": [
+          4800010,
+          5440008
+        ],
+        "G": 9269,
+        "lower_product": 11,
+        "shortest_odd_walk": 13,
+        "bfs_duplicate_physical_rows": false,
+        "chain": {
+          "primes": [
+            3253,
+            1667,
+            2909,
+            1861,
+            2593,
+            2029,
+            2371,
+            2273,
+            2129,
+            2551,
+            1901,
+            2843,
+            1697,
+            3167
+          ],
+          "rows": 13,
+          "positive_x": [
+            4849303,
+            4825573,
+            4810759,
+            4839217,
+            4849451,
+            4824571
+          ],
+          "negative_x": [
+            5422751,
+            5413649,
+            5261197,
+            5389283,
+            5431079,
+            5404543,
+            5374399
+          ],
+          "prime_first_endpoints": [
+            7950707,
+            7974437,
+            7989251,
+            7960793,
+            7950559,
+            7975439,
+            7377259,
+            7386361,
+            7538813,
+            7410727,
+            7368931,
+            7395467,
+            7425611
+          ],
+          "prime_to_add": 4800091,
+          "verified_coordinates": 3100
+        },
+        "square": {
+          "p": 67,
+          "q": 1087,
+          "u": 71711,
+          "v": 4493,
+          "positive_x": [
+            4879543
+          ],
+          "negative_x": [
+            4804637,
+            4883891
+          ],
+          "prime_first_endpoints": [
+            7920467,
+            7995373,
+            7916119
+          ],
+          "prime_to_add": 4800091,
+          "verified_coordinates": 3100
+        }
+      },
+      {
+        "endpoints_inclusive": [
+          5440009,
+          6080006
+        ],
+        "G": 9140,
+        "lower_product": 11,
+        "shortest_odd_walk": 13,
+        "bfs_duplicate_physical_rows": false,
+        "chain": {
+          "primes": [
+            3361,
+            1801,
+            3037,
+            1951,
+            2791,
+            2161,
+            2521,
+            2399,
+            2297,
+            2591,
+            2137,
+            2819,
+            1931,
+            3121
+          ],
+          "rows": 13,
+          "positive_x": [
+            5469637,
+            5445241,
+            5447881,
+            5510503,
+            5536967,
+            5443489
+          ],
+          "negative_x": [
+            6053161,
+            5925187,
+            6031351,
+            6047879,
+            5951527,
+            6024203,
+            6026651
+          ],
+          "prime_first_endpoints": [
+            7330373,
+            7354769,
+            7352129,
+            7289507,
+            7263043,
+            7356521,
+            6746849,
+            6874823,
+            6768659,
+            6752131,
+            6848483,
+            6775807,
+            6773359
+          ],
+          "prime_to_add": 5440103,
+          "verified_coordinates": 3100
+        },
+        "square": {
+          "p": 67,
+          "q": 1283,
+          "u": 81197,
+          "v": 4261,
+          "positive_x": [
+            5759387
+          ],
+          "negative_x": [
+            5440199,
+            5466863
+          ],
+          "prime_first_endpoints": [
+            7040623,
+            7359811,
+            7333147
+          ],
+          "prime_to_add": 5440103,
+          "verified_coordinates": 3100
+        }
+      },
+      {
+        "endpoints_inclusive": [
+          6080007,
+          6720004
+        ],
+        "G": 9232,
+        "lower_product": 9,
+        "shortest_odd_walk": 11,
+        "bfs_duplicate_physical_rows": false,
+        "chain": {
+          "primes": [
+            3307,
+            2027,
+            3023,
+            2221,
+            2741,
+            2389,
+            2549,
+            2609,
+            2357,
+            2843,
+            2143,
+            3109
+          ],
+          "rows": 11,
+          "positive_x": [
+            6127621,
+            6087761,
+            6089561,
+            6149413,
+            6092549
+          ],
+          "negative_x": [
+            6703289,
+            6714083,
+            6548249,
+            6650341,
+            6700951,
+            6662587
+          ],
+          "prime_first_endpoints": [
+            6672389,
+            6712249,
+            6710449,
+            6650597,
+            6707461,
+            6096721,
+            6085927,
+            6251761,
+            6149669,
+            6099059,
+            6137423
+          ],
+          "prime_to_add": 6080021,
+          "verified_coordinates": 3100
+        },
+        "square": {
+          "p": 73,
+          "q": 1153,
+          "u": 83299,
+          "v": 5279,
+          "positive_x": [
+            6144337
+          ],
+          "negative_x": [
+            6080827,
+            6086687
+          ],
+          "prime_first_endpoints": [
+            6655673,
+            6719183,
+            6713323
+          ],
+          "prime_to_add": 6080021,
+          "verified_coordinates": 3100
+        }
+      },
+      {
+        "endpoints_inclusive": [
+          6720005,
+          7360002
+        ],
+        "G": 9140,
+        "lower_product": 7,
+        "shortest_odd_walk": 9,
+        "bfs_duplicate_physical_rows": false,
+        "chain": {
+          "primes": [
+            3209,
+            2293,
+            2957,
+            2477,
+            2729,
+            2693,
+            2521,
+            2917,
+            2309,
+            3167
+          ],
+          "rows": 9,
+          "positive_x": [
+            6780401,
+            6759733,
+            6789053,
+            6735353
+          ],
+          "negative_x": [
+            7358237,
+            7324489,
+            7349197,
+            7353757,
+            7312603
+          ],
+          "prime_first_endpoints": [
+            6019609,
+            6040277,
+            6010957,
+            6064657,
+            5441773,
+            5475521,
+            5450813,
+            5446253,
+            5487407
+          ],
+          "prime_to_add": 6720047,
+          "verified_coordinates": 3100
+        },
+        "square": {
+          "p": 73,
+          "q": 1289,
+          "u": 92077,
+          "v": 5237,
+          "positive_x": [
+            6869081
+          ],
+          "negative_x": [
+            6721621,
+            6750493
+          ],
+          "prime_first_endpoints": [
+            5930929,
+            6078389,
+            6049517
+          ],
+          "prime_to_add": 6720047,
+          "verified_coordinates": 3100
+        }
+      },
+      {
+        "endpoints_inclusive": [
+          7360003,
+          8000000
+        ],
+        "G": 9269,
+        "lower_product": 7,
+        "shortest_odd_walk": 7,
+        "bfs_duplicate_physical_rows": false,
+        "chain": {
+          "primes": [
+            3169,
+            2521,
+            2957,
+            2693,
+            2753,
+            2897,
+            2557,
+            3109
+          ],
+          "rows": 7,
+          "positive_x": [
+            7454597,
+            7413829,
+            7407629
+          ],
+          "negative_x": [
+            7989049,
+            7963201,
+            7975441,
+            7949713
+          ],
+          "prime_first_endpoints": [
+            5345413,
+            5386181,
+            5392381,
+            4810961,
+            4836809,
+            4824569,
+            4850297
+          ],
+          "prime_to_add": 7360013,
+          "verified_coordinates": 3100
+        },
+        "square": {
+          "p": 79,
+          "q": 1201,
+          "u": 93239,
+          "v": 6143,
+          "positive_x": [
+            7495441
+          ],
+          "negative_x": [
+            7365881,
+            7377743
+          ],
+          "prime_first_endpoints": [
+            5304569,
+            5434129,
+            5422267
+          ],
+          "prime_to_add": 7360013,
+          "verified_coordinates": 3100
+        }
+      }
+    ]
+  }
+]

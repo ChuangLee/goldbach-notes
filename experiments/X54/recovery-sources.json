@@ -1,0 +1,26 @@
+[
+  {
+    "title": "Meštrović · Lucas’ theorem: its generalizations, extensions and applications (1878–2014)",
+    "url": "https://arxiv.org/abs/1409.3820",
+    "locator": "摘要的 Lucas 定理陈述",
+    "access": "secondary",
+    "borrow": "模素数的二项式系数可按各位拆开。",
+    "gap": "RECOVER 从逆幂矩提取模 2 的二项式和，再按子集反演。"
+  },
+  {
+    "title": "Xiao–Xia · Error Correction in Polynomial Remainder Codes with Non-Pairwise Coprime Moduli and Robust Chinese Remainder Theorem for Polynomials",
+    "url": "https://arxiv.org/abs/1501.00163",
+    "locator": "摘要",
+    "access": "secondary",
+    "borrow": "非互素模多项式余数码的重建与纠错。",
+    "gap": "RECOVER 的无误差秩由模多项式最小公倍数的次数直接算得。仅作同构定位。"
+  },
+  {
+    "title": "Ford–Green–Konyagin–Maynard–Tao · Long gaps between primes",
+    "url": "https://arxiv.org/pdf/1412.5029#page=33",
+    "locator": "第 32–33 页推论 6、引理 7.2 证明的 (7.2)",
+    "access": "secondary",
+    "borrow": "除去至多一个例外素数后，逐一控制 d|W 的原始特征和。",
+    "gap": "UNIVERSAL 用于共用中心增长时从指定类抽取素数。"
+  }
+]

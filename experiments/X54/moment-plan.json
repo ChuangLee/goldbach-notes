@@ -1,0 +1,11 @@
+{
+  "objective":"Read the Newton coefficients from exact AP moments and marked rows, then compare with the actual prime addresses. Measure how many extra squareful rows are forced by each added bit. No inference of finite attainability.",
+  "degree":[2,5],
+  "denominator":"x^2 (x-N)^3",
+  "small_limit":5,
+  "cases":[[1600,2566,42],[400000,641012,650],[1000000,1648552,1050],[1200000,1931126,1100]],
+  "holdout":[[555556,857246,770],[750000,1210500,908]],
+  "mutations":["same observed AP columns without boundary marks","same observed AP columns without square marks","read the same addresses and count unchanged rows with a small divisor","shift both endpoints with fixed seed on the same first-prime interval, permute within equal public classes"],
+  "stress":"For every binary word of length through 16 compare the minimum with a complete subset table, then test independent integer coefficients through degree 19.",
+  "scope":"the lower certificate and combinatorial minimum are tested exactly; asymptotic realization is a separate construction"
+}

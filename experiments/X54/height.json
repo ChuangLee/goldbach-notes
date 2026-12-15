@@ -1,0 +1,146 @@
+[
+  {
+    "X": 1600,
+    "N": 2400,
+    "U": 40,
+    "rows": 56,
+    "lower": {
+      "bits": 30,
+      "forced": 4,
+      "static_bits": 18,
+      "mixed_bits": 17,
+      "necessary_bits": 31,
+      "rejects": true
+    },
+    "mu_bits": 48,
+    "universal_bits": 79,
+    "lower_over_sqrt": 0.51986,
+    "mu_over_sqrt": 0.828571
+  },
+  {
+    "X": 10000,
+    "N": 15000,
+    "U": 100,
+    "rows": 332,
+    "lower": {
+      "bits": 95,
+      "forced": 7,
+      "static_bits": 30,
+      "mixed_bits": 68,
+      "necessary_bits": 97,
+      "rejects": true
+    },
+    "mu_bits": 151,
+    "universal_bits": 212,
+    "lower_over_sqrt": 0.65849,
+    "mu_over_sqrt": 1.046154
+  },
+  {
+    "X": 65536,
+    "N": 98304,
+    "U": 256,
+    "rows": 2280,
+    "lower": {
+      "bits": 305,
+      "forced": 14,
+      "static_bits": 31,
+      "mixed_bits": 282,
+      "necessary_bits": 313,
+      "rejects": true
+    },
+    "mu_bits": 448,
+    "universal_bits": 568,
+    "lower_over_sqrt": 0.82582,
+    "mu_over_sqrt": 1.212476
+  },
+  {
+    "X": 100000,
+    "N": 158122,
+    "U": 316,
+    "rows": 3261,
+    "lower": {
+      "bits": 218,
+      "forced": 24,
+      "static_bits": 1,
+      "mixed_bits": 226,
+      "necessary_bits": 226,
+      "rejects": true
+    },
+    "mu_bits": 513,
+    "universal_bits": 730,
+    "lower_over_sqrt": 0.477839,
+    "mu_over_sqrt": 1.122717
+  },
+  {
+    "X": 250000,
+    "N": 390000,
+    "U": 500,
+    "rows": 6104,
+    "lower": {
+      "bits": 650,
+      "forced": 20,
+      "static_bits": 97,
+      "mixed_bits": 576,
+      "necessary_bits": 651,
+      "rejects": true
+    },
+    "mu_bits": 820,
+    "universal_bits": 1160,
+    "lower_over_sqrt": 0.901091,
+    "mu_over_sqrt": 1.136596
+  },
+  {
+    "X": 400000,
+    "N": 641012,
+    "U": 632,
+    "rows": 11253,
+    "lower": {
+      "bits": 518,
+      "forced": 36,
+      "static_bits": 1,
+      "mixed_bits": 534,
+      "necessary_bits": 534,
+      "rejects": true
+    },
+    "mu_bits": 1076,
+    "universal_bits": 1452,
+    "lower_over_sqrt": 0.567708,
+    "mu_over_sqrt": 1.178769
+  },
+  {
+    "X": 600000,
+    "N": 974482,
+    "U": 774,
+    "rows": 15468,
+    "lower": {
+      "bits": 608,
+      "forced": 42,
+      "static_bits": 1,
+      "mixed_bits": 636,
+      "necessary_bits": 636,
+      "rejects": true
+    },
+    "mu_bits": 1290,
+    "universal_bits": 1792,
+    "lower_over_sqrt": 0.544068,
+    "mu_over_sqrt": 1.153552
+  },
+  {
+    "X": 1000000,
+    "N": 1501500,
+    "U": 1000,
+    "rows": 22938,
+    "lower": {
+      "bits": 1456,
+      "forced": 39,
+      "static_bits": 411,
+      "mixed_bits": 1076,
+      "necessary_bits": 1457,
+      "rejects": true
+    },
+    "mu_bits": 1645,
+    "universal_bits": 2298,
+    "lower_over_sqrt": 1.009222,
+    "mu_over_sqrt": 1.139899
+  }
+]
