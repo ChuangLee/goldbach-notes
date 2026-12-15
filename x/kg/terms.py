@@ -19,7 +19,10 @@ ARITY = {'branches':1,'layer':1,'encode':1,'revise':1,'balance':0,'recover':2,'c
          'law':1,'repeat':1,'swaplaw':2,'probe':2,'substitute':2,'depth':1,'accepts':1,
          'cues':1,'options':1,'lookup':1,'schedule':1,'select':2,'profile':1,'combine':2,'advance':1,
          'population':1,'order':1,'reply':1,'decode':1,'dilate':1,'minus':2,'dual':1,'effects':2,'separate':2,'distinguish':1,
-         'transpose':1,'missing':1,'project':1,'canon':1,'call':1,'edits':1}
+         'transpose':1,'missing':1,'project':1,'canon':1,'call':1,'edits':1,
+         'reach':1,'gap':2,'examine':None,'repair':1,'respond':2,
+         'quotient':1,'support':2,'cheapest':1,'guard':2,
+         'withdraw':1,'survival':2,'joint':1}
 
 
 def code(v):
@@ -43,7 +46,8 @@ def validate(t):
             raise ValueError('expected references '+k)
     if len(via)!=len(set(via)):
         raise ValueError('duplicate evidence '+k)
-    if ARITY[op] not in (None,len(inputs)) or (op=='join' and not inputs):
+    if (ARITY[op] not in (None,len(inputs)) or (op=='join' and not inputs)
+            or (op=='examine' and len(inputs)<2)):
         raise ValueError('arity mismatch '+k)
     if op=='reject' and not rival:
         raise ValueError('missing rejection witness '+k)
@@ -201,6 +205,25 @@ def run_op(t, xs, db):
     name,op,inputs,domain,p,rival,via=t
     if op in ('literal','assert','ask','reject'):
         return p
+    if op in ('reach','repair','respond','withdraw','survival','joint') and p is not None:
+        raise ValueError('unexpected parameter '+op)
+    if op in ('reach','gap','examine'):
+        import ability
+        if op=='examine':
+            return ability.examine(xs,p)
+        return ability.reach(xs[0]) if op=='reach' else ability.contrast(*xs,p)
+    if op in ('repair','respond'):
+        import repair
+        return (repair.run if op=='repair' else repair.respond)(*xs)
+    if op in ('withdraw','survival','joint'):
+        import withdraw
+        return {'withdraw':withdraw.solve,'survival':withdraw.play,'joint':withdraw.audit}[op](*xs)
+    if op in ('quotient','support','cheapest','guard'):
+        import quotient
+        if op in ('cheapest','guard'):
+            f=quotient.optimize if op=='cheapest' else quotient.guard
+            return f(*xs) if p is None else f(*xs,p)
+        return (quotient.run if op=='quotient' else quotient.observe)(*xs,p)
     if op=='exchange':
         import exchange
         return exchange.solve(xs[0],p)
@@ -432,6 +455,14 @@ def revision(db,key):
             return
         if t[1]=='json':
             artifact(t[4])
+        if t[1] in ('reach','gap','examine','repair','respond'):
+            modules.add('ability')
+        if t[1] in ('repair','respond'):
+            modules.update(['repair','panel'])
+        if t[1] in ('withdraw','survival','joint'):
+            modules.update(['withdraw','panel'])
+        if t[1] in ('cheapest','quotient','support','guard'):
+            modules.add('quotient')
         if t[1] in ('missing','branches'):
             inputs['tree']=digest(atlas.dataset())
         if t[1]=='call':

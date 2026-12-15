@@ -1,0 +1,928 @@
+{
+  "summary": {
+    "old": 3,
+    "single": 18,
+    "group": 18,
+    "prefix1": 0,
+    "prefix4": 6,
+    "prefix16": 15,
+    "prefix64": 17,
+    "cases": 18,
+    "absent": 0,
+    "count": 15937,
+    "primes": 13304,
+    "extra": 67
+  },
+  "runs": [
+    {
+      "N": 262566,
+      "L": 14,
+      "profiles": 233,
+      "rows": 1745,
+      "anchor": "65647",
+      "price": 31,
+      "chosen": {
+        "old": "65657",
+        "group": "65657",
+        "single": "65657",
+        "pilots": [
+          null,
+          "66103",
+          "65657",
+          "65657"
+        ],
+        "count": 593,
+        "product_bits": 10380,
+        "isolated": 432,
+        "passes": 432
+      },
+      "success": {
+        "old": 1,
+        "single": 1,
+        "group": 1,
+        "prefix1": 0,
+        "prefix4": 1,
+        "prefix16": 1,
+        "prefix64": 1
+      },
+      "add": 1,
+      "prime": 432,
+      "isolated_composites": 0,
+      "witness": {
+        "65647": [
+          196919
+        ],
+        "65657": [
+          223,
+          883
+        ]
+      },
+      "random": [
+        161,
+        592
+      ]
+    },
+    {
+      "N": 262568,
+      "L": 14,
+      "profiles": 269,
+      "rows": 1448,
+      "anchor": "65647",
+      "price": 31,
+      "chosen": {
+        "old": "65677",
+        "group": "65731",
+        "single": "65731",
+        "pilots": [
+          "67939",
+          "67939",
+          "67939",
+          "65731"
+        ],
+        "count": 293,
+        "product_bits": 5129,
+        "isolated": 208,
+        "passes": 203
+      },
+      "success": {
+        "old": 0,
+        "single": 1,
+        "group": 1,
+        "prefix1": 0,
+        "prefix4": 0,
+        "prefix16": 0,
+        "prefix64": 1
+      },
+      "add": 1,
+      "prime": 203,
+      "isolated_composites": 5,
+      "witness": {
+        "65647": [
+          191,
+          1031
+        ],
+        "65731": [
+          196837
+        ],
+        "65677": [
+          401,
+          491
+        ]
+      },
+      "random": [
+        203,
+        292
+      ]
+    },
+    {
+      "N": 262570,
+      "L": 14,
+      "profiles": 154,
+      "rows": 1590,
+      "anchor": "65651",
+      "price": 8,
+      "chosen": {
+        "old": "65699",
+        "group": "65963",
+        "single": "65963",
+        "pilots": [
+          null,
+          null,
+          "67343",
+          "66161"
+        ],
+        "count": 523,
+        "product_bits": 9156,
+        "isolated": 384,
+        "passes": 383
+      },
+      "success": {
+        "old": 0,
+        "single": 1,
+        "group": 1,
+        "prefix1": 0,
+        "prefix4": 0,
+        "prefix16": 1,
+        "prefix64": 1
+      },
+      "add": 1,
+      "prime": 383,
+      "isolated_composites": 1,
+      "witness": {
+        "65651": [
+          196919
+        ],
+        "65963": [
+          421,
+          467
+        ],
+        "65699": [
+          196871
+        ]
+      },
+      "random": [
+        140,
+        522
+      ]
+    },
+    {
+      "N": 262572,
+      "L": 14,
+      "profiles": 234,
+      "rows": 1746,
+      "anchor": "65651",
+      "price": 31,
+      "chosen": {
+        "old": "65699",
+        "group": "65699",
+        "single": "65699",
+        "pilots": [
+          "67943",
+          "67943",
+          "67829",
+          "66041"
+        ],
+        "count": 569,
+        "product_bits": 9960,
+        "isolated": 428,
+        "passes": 426
+      },
+      "success": {
+        "old": 1,
+        "single": 1,
+        "group": 1,
+        "prefix1": 0,
+        "prefix4": 0,
+        "prefix16": 0,
+        "prefix64": 0
+      },
+      "add": 1,
+      "prime": 425,
+      "isolated_composites": 3,
+      "witness": {
+        "65651": [
+          191,
+          1031
+        ],
+        "65699": [
+          196873
+        ]
+      },
+      "random": [
+        425,
+        568
+      ]
+    },
+    {
+      "N": 262574,
+      "L": 14,
+      "profiles": 252,
+      "rows": 1458,
+      "anchor": "65647",
+      "price": 31,
+      "chosen": {
+        "old": "65701",
+        "group": "65827",
+        "single": "65827",
+        "pilots": [
+          null,
+          "77773",
+          "77773",
+          "67651"
+        ],
+        "count": 327,
+        "product_bits": 5724,
+        "isolated": 257,
+        "passes": 249
+      },
+      "success": {
+        "old": 0,
+        "single": 1,
+        "group": 1,
+        "prefix1": 0,
+        "prefix4": 1,
+        "prefix16": 1,
+        "prefix64": 1
+      },
+      "add": 1,
+      "prime": 249,
+      "isolated_composites": 8,
+      "witness": {
+        "65647": [
+          196927
+        ],
+        "65827": [
+          181,
+          1087
+        ],
+        "65701": [
+          196873
+        ]
+      },
+      "random": [
+        78,
+        326
+      ]
+    },
+    {
+      "N": 262576,
+      "L": 14,
+      "profiles": 290,
+      "rows": 1450,
+      "anchor": "65657",
+      "price": 31,
+      "chosen": {
+        "old": "65777",
+        "group": "65789",
+        "single": "65789",
+        "pilots": [
+          null,
+          "81173",
+          "68279",
+          "66293"
+        ],
+        "count": 305,
+        "product_bits": 5340,
+        "isolated": 235,
+        "passes": 225
+      },
+      "success": {
+        "old": 0,
+        "single": 1,
+        "group": 1,
+        "prefix1": 0,
+        "prefix4": 1,
+        "prefix16": 1,
+        "prefix64": 1
+      },
+      "add": 1,
+      "prime": 225,
+      "isolated_composites": 10,
+      "witness": {
+        "65657": [
+          196919
+        ],
+        "65789": [
+          307,
+          641
+        ],
+        "65777": [
+          196799
+        ]
+      },
+      "random": [
+        80,
+        304
+      ]
+    },
+    {
+      "N": 262578,
+      "L": 14,
+      "profiles": 248,
+      "rows": 1749,
+      "anchor": "65651",
+      "price": 31,
+      "chosen": {
+        "old": "65657",
+        "group": "65657",
+        "single": "65657",
+        "pilots": [
+          null,
+          "67567",
+          "66359",
+          "65657"
+        ],
+        "count": 595,
+        "product_bits": 10416,
+        "isolated": 442,
+        "passes": 441
+      },
+      "success": {
+        "old": 1,
+        "single": 1,
+        "group": 1,
+        "prefix1": 0,
+        "prefix4": 1,
+        "prefix16": 1,
+        "prefix64": 1
+      },
+      "add": 1,
+      "prime": 441,
+      "isolated_composites": 1,
+      "witness": {
+        "65651": [
+          196927
+        ],
+        "65657": [
+          191,
+          1031
+        ]
+      },
+      "random": [
+        154,
+        594
+      ]
+    },
+    {
+      "N": 262580,
+      "L": 14,
+      "profiles": 221,
+      "rows": 1525,
+      "anchor": "65701",
+      "price": 31,
+      "chosen": {
+        "old": "65707",
+        "group": "65827",
+        "single": "65827",
+        "pilots": [
+          null,
+          "66733",
+          "66733",
+          "65827"
+        ],
+        "count": 394,
+        "product_bits": 6897,
+        "isolated": 294,
+        "passes": 286
+      },
+      "success": {
+        "old": 0,
+        "single": 1,
+        "group": 1,
+        "prefix1": 0,
+        "prefix4": 1,
+        "prefix16": 1,
+        "prefix64": 1
+      },
+      "add": 1,
+      "prime": 286,
+      "isolated_composites": 8,
+      "witness": {
+        "65701": [
+          196879
+        ],
+        "65827": [
+          151,
+          1303
+        ],
+        "65707": [
+          196873
+        ]
+      },
+      "random": [
+        108,
+        393
+      ]
+    },
+    {
+      "N": 262710,
+      "L": 14,
+      "profiles": 160,
+      "rows": 1872,
+      "anchor": "65687",
+      "price": 8,
+      "chosen": {
+        "old": "65701",
+        "group": "65729",
+        "single": "65729",
+        "pilots": [
+          null,
+          null,
+          "66179",
+          "65881"
+        ],
+        "count": 928,
+        "product_bits": 16245,
+        "isolated": 659,
+        "passes": 661
+      },
+      "success": {
+        "old": 0,
+        "single": 1,
+        "group": 1,
+        "prefix1": 0,
+        "prefix4": 0,
+        "prefix16": 1,
+        "prefix64": 1
+      },
+      "add": 1,
+      "prime": 659,
+      "isolated_composites": 0,
+      "witness": {
+        "65687": [
+          197023
+        ],
+        "65729": [
+          281,
+          701
+        ],
+        "65701": [
+          197009
+        ]
+      },
+      "random": [
+        269,
+        927
+      ]
+    },
+    {
+      "N": 1049000,
+      "L": 18,
+      "profiles": 991,
+      "rows": 5474,
+      "anchor": "262261",
+      "price": 31,
+      "chosen": {
+        "old": "262303",
+        "group": "262807",
+        "single": "262807",
+        "pilots": [
+          null,
+          null,
+          "283519",
+          "276439"
+        ],
+        "count": 1012,
+        "product_bits": 19738,
+        "isolated": 887,
+        "passes": 886
+      },
+      "success": {
+        "old": 0,
+        "single": 1,
+        "group": 1,
+        "prefix1": 0,
+        "prefix4": 0,
+        "prefix16": 1,
+        "prefix64": 1
+      },
+      "add": 1,
+      "prime": 886,
+      "isolated_composites": 1,
+      "witness": {
+        "262261": [
+          786739
+        ],
+        "262807": [
+          863,
+          911
+        ],
+        "262303": [
+          786697
+        ]
+      },
+      "random": [
+        126,
+        1011
+      ]
+    },
+    {
+      "N": 1049002,
+      "L": 18,
+      "profiles": 1049,
+      "rows": 5191,
+      "anchor": "262511",
+      "price": 31,
+      "chosen": {
+        "old": "262553",
+        "group": "263213",
+        "single": "263213",
+        "pilots": [
+          null,
+          null,
+          "271499",
+          "271079"
+        ],
+        "count": 834,
+        "product_bits": 16267,
+        "isolated": 723,
+        "passes": 721
+      },
+      "success": {
+        "old": 0,
+        "single": 1,
+        "group": 1,
+        "prefix1": 0,
+        "prefix4": 0,
+        "prefix16": 1,
+        "prefix64": 1
+      },
+      "add": 1,
+      "prime": 721,
+      "isolated_composites": 2,
+      "witness": {
+        "262511": [
+          786491
+        ],
+        "263213": [
+          569,
+          1381
+        ],
+        "262553": [
+          786449
+        ]
+      },
+      "random": [
+        113,
+        833
+      ]
+    },
+    {
+      "N": 1049004,
+      "L": 18,
+      "profiles": 946,
+      "rows": 6295,
+      "anchor": "262303",
+      "price": 31,
+      "chosen": {
+        "old": "262313",
+        "group": "262723",
+        "single": "262723",
+        "pilots": [
+          null,
+          null,
+          "266977",
+          "266177"
+        ],
+        "count": 1700,
+        "product_bits": 33153,
+        "isolated": 1492,
+        "passes": 1493
+      },
+      "success": {
+        "old": 0,
+        "single": 1,
+        "group": 1,
+        "prefix1": 0,
+        "prefix4": 0,
+        "prefix16": 1,
+        "prefix64": 1
+      },
+      "add": 1,
+      "prime": 1492,
+      "isolated_composites": 0,
+      "witness": {
+        "262303": [
+          786701
+        ],
+        "262723": [
+          709,
+          1109
+        ],
+        "262313": [
+          786691
+        ]
+      },
+      "random": [
+        208,
+        1699
+      ]
+    },
+    {
+      "N": 1049006,
+      "L": 18,
+      "profiles": 960,
+      "rows": 5313,
+      "anchor": "262303",
+      "price": 31,
+      "chosen": {
+        "old": "262459",
+        "group": "262819",
+        "single": "262819",
+        "pilots": [
+          null,
+          null,
+          "282589",
+          "277513"
+        ],
+        "count": 903,
+        "product_bits": 17611,
+        "isolated": 796,
+        "passes": 791
+      },
+      "success": {
+        "old": 0,
+        "single": 1,
+        "group": 1,
+        "prefix1": 0,
+        "prefix4": 0,
+        "prefix16": 1,
+        "prefix64": 1
+      },
+      "add": 1,
+      "prime": 791,
+      "isolated_composites": 5,
+      "witness": {
+        "262303": [
+          786703
+        ],
+        "262819": [
+          659,
+          1193
+        ],
+        "262459": [
+          786547
+        ]
+      },
+      "random": [
+        112,
+        902
+      ]
+    },
+    {
+      "N": 1049008,
+      "L": 18,
+      "profiles": 1112,
+      "rows": 5190,
+      "anchor": "262349",
+      "price": 31,
+      "chosen": {
+        "old": "262697",
+        "group": "265157",
+        "single": "265157",
+        "pilots": [
+          null,
+          null,
+          null,
+          "265157"
+        ],
+        "count": 796,
+        "product_bits": 15524,
+        "isolated": 712,
+        "passes": 706
+      },
+      "success": {
+        "old": 0,
+        "single": 1,
+        "group": 1,
+        "prefix1": 0,
+        "prefix4": 0,
+        "prefix16": 0,
+        "prefix64": 1
+      },
+      "add": 1,
+      "prime": 706,
+      "isolated_composites": 6,
+      "witness": {
+        "262349": [
+          786659
+        ],
+        "265157": [
+          547,
+          1433
+        ],
+        "262697": [
+          786311
+        ]
+      },
+      "random": [
+        90,
+        795
+      ]
+    },
+    {
+      "N": 1049010,
+      "L": 18,
+      "profiles": 905,
+      "rows": 6568,
+      "anchor": "262271",
+      "price": 8,
+      "chosen": {
+        "old": "262303",
+        "group": "262621",
+        "single": "262621",
+        "pilots": [
+          null,
+          null,
+          "266479",
+          "266117"
+        ],
+        "count": 2088,
+        "product_bits": 40722,
+        "isolated": 1833,
+        "passes": 1834
+      },
+      "success": {
+        "old": 0,
+        "single": 1,
+        "group": 1,
+        "prefix1": 0,
+        "prefix4": 0,
+        "prefix16": 1,
+        "prefix64": 1
+      },
+      "add": 1,
+      "prime": 1833,
+      "isolated_composites": 0,
+      "witness": {
+        "262271": [
+          786739
+        ],
+        "262621": [
+          643,
+          1223
+        ],
+        "262303": [
+          786707
+        ]
+      },
+      "random": [
+        255,
+        2087
+      ]
+    },
+    {
+      "N": 1049012,
+      "L": 18,
+      "profiles": 1122,
+      "rows": 5216,
+      "anchor": "262321",
+      "price": 31,
+      "chosen": {
+        "old": "262351",
+        "group": "262489",
+        "single": "262489",
+        "pilots": [
+          null,
+          null,
+          "281191",
+          "270343"
+        ],
+        "count": 794,
+        "product_bits": 15486,
+        "isolated": 707,
+        "passes": 698
+      },
+      "success": {
+        "old": 0,
+        "single": 1,
+        "group": 1,
+        "prefix1": 0,
+        "prefix4": 0,
+        "prefix16": 1,
+        "prefix64": 1
+      },
+      "add": 1,
+      "prime": 697,
+      "isolated_composites": 10,
+      "witness": {
+        "262321": [
+          786691
+        ],
+        "262489": [
+          757,
+          1039
+        ],
+        "262351": [
+          786661
+        ]
+      },
+      "random": [
+        97,
+        793
+      ]
+    },
+    {
+      "N": 1049014,
+      "L": 18,
+      "profiles": 1146,
+      "rows": 5191,
+      "anchor": "262313",
+      "price": 31,
+      "chosen": {
+        "old": "262583",
+        "group": "262733",
+        "single": "262733",
+        "pilots": [
+          null,
+          "271241",
+          "271241",
+          "271241"
+        ],
+        "count": 779,
+        "product_bits": 15193,
+        "isolated": 696,
+        "passes": 689
+      },
+      "success": {
+        "old": 0,
+        "single": 1,
+        "group": 1,
+        "prefix1": 0,
+        "prefix4": 1,
+        "prefix16": 1,
+        "prefix64": 1
+      },
+      "add": 1,
+      "prime": 689,
+      "isolated_composites": 7,
+      "witness": {
+        "262313": [
+          786701
+        ],
+        "262733": [
+          709,
+          1109
+        ],
+        "262583": [
+          786431
+        ]
+      },
+      "random": [
+        90,
+        778
+      ]
+    },
+    {
+      "N": 1049160,
+      "L": 18,
+      "profiles": 804,
+      "rows": 6726,
+      "anchor": "262331",
+      "price": 8,
+      "chosen": {
+        "old": "262337",
+        "group": "262681",
+        "single": "262681",
+        "pilots": [
+          null,
+          null,
+          "266359",
+          "264731"
+        ],
+        "count": 2504,
+        "product_bits": 48835,
+        "isolated": 2186,
+        "passes": 2186
+      },
+      "success": {
+        "old": 0,
+        "single": 1,
+        "group": 1,
+        "prefix1": 0,
+        "prefix4": 0,
+        "prefix16": 1,
+        "prefix64": 1
+      },
+      "add": 1,
+      "prime": 2186,
+      "isolated_composites": 0,
+      "witness": {
+        "262331": [
+          786829
+        ],
+        "262681": [
+          613,
+          1283
+        ],
+        "262337": [
+          786823
+        ]
+      },
+      "random": [
+        318,
+        2503
+      ]
+    }
+  ]
+}

@@ -15,7 +15,7 @@ import terms
 
 def arguments(argv):
     p=argparse.ArgumentParser(prog='python3 x/kg think',description=__doc__)
-    p.add_argument('action',nargs='?',default='board',help='open, board, horizon, laws, lift, panel, review, schema, audit, pack, unpack, get, compare, run, prepare, cues, match, idea, read, follow, search or a draft')
+    p.add_argument('action',nargs='?',default='board',help='open, board, blind, horizon, laws, lift, panel, review, schema, audit, pack, unpack, get, compare, run, prepare, cues, match, idea, read, follow, search or a draft')
     p.add_argument('--turn',type=int,help='draw a different mix for open, before choosing a question')
     p.add_argument('items',nargs='*')
     p.add_argument('--tier',choices=['front','mind','core','claims','decisions','atlas','all'],default='mind')
@@ -96,7 +96,7 @@ def board(db,graph):
     return dict(agenda=header.get('agenda'),selected=header.get('focus'),
                 open_routes=len(frontier),unit_counts=count,negative=len(negative),fields=terms.KEYS,
                 entry=['think open','think horizon','think laws','think lift experiments/X46/example.json','think panel -','think review','think idea DRAFT --work ROUND --alias NAME','think run proc:X30-join','think schema','think pack --tier front','think pack --tier mind','think pack --tokens 128000','think unpack SLOT < packet',
-                       'think pack --tier claims','think pack --tier core',
+                       'think blind','think blind -','think pack --tier claims','think pack --tier core',
                        'think read DRAFT --work ROUND','think follow ID','think search DRAFT --work ROUND --peer PRIOR','think get ID --raw','think compare ID ID',
                        'think match term:inverse','think run term:root','think run term:refine',
                        'think run term:branch-summary','think run term:now','think run term:tree-state',
@@ -143,6 +143,9 @@ def main(argv):
     if a.action=='review':
         import review
         return review.main(a.items)
+    if a.action=='blind':
+        import blind
+        return blind.main(a.items)
     if a.action=='panel':
         if len(a.items)!=1:
             raise ValueError('panel takes one JSON file or - for stdin')

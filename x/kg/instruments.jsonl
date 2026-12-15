@@ -200,3 +200,8 @@
 {"id":"X49-probe","verdict":"combo","from":"异质换序的可见部分与最小命中集","does":"从两条同名端口的规律中直接构造区分试题，返回最小列数和可再执行的各行规律。","src":"x/kg/higher.py"}
 {"id":"X49-review","verdict":"combo","from":"同一提案向各角色给出不同输入","does":"为独立评估生成最少必要材料，分别保留数学判断、前例、用途与下一变异。","src":"x/kg/review.py"}
 {"id":"X50-budget","verdict":"combo","from":"交错除数、均匀卷积、四倍容量和整数上和","does":"求二次七因子、三次八因子起全部正部的显式上界。","src":"experiments/X50/budget.py"}
+{"id":"X51-ability","verdict":"combo","from":"决策分区、带状态试验、共同粗化","does":"按预算列策略，生成最小标签判别和跨方法考题","src":"x/kg/ability.py"}
+{"id":"X51-repair","verdict":"combo","from":"最小失败群、同时读数与联合矩","does":"自造合取或星形读数，合成可执行程序，按公开回答交出决定","src":"x/kg/repair.py"}
+{"id":"X51-withdraw","verdict":"combo","from":"最小证明支撑与临时撤销","does":"在现树分支答复中识别唯一支撑，并检验能否排除并存","src":"x/kg/withdraw.py"}
+{"id":"X51-quotient","verdict":"combo","from":"相对广义汉明权、线性消元与带权平坦集","does":"分开计价判定、恢复、模型扩张和对手程序","src":"x/kg/quotient.py"}
+{"id":"X51-blind","verdict":"combo","from":"七字段程序与即时审计","does":"同一接口检验定理、程序、推荐与评审本身","src":"x/kg/blind.py"}

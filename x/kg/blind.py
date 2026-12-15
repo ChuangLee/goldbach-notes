@@ -1,0 +1,107 @@
+"""Live capacity checks and a small JSON entry to the research language."""
+from contextlib import closing
+from collections import Counter
+from pathlib import Path
+import json,sys
+
+import atlas
+import horizon
+import terms
+import withdraw
+
+PUBLIC={'reach','gap','examine','repair','respond','quotient','cheapest','guard',
+        'support','withdraw','survival','joint'}
+
+
+def run(data):
+    """Only data, no lookup, file loads, procedures or code from a request."""
+    if not isinstance(data,dict):
+        raise ValueError('expected an experiment object')
+    if 'op' not in data:
+        if 'system' in data:
+            data=dict(op='repair',args=[data])
+        elif set(data) in ({'old','new'},{'old','new','options'}):
+            return run(dict(op='gap',args=[run(dict(op='reach',args=[data[s]]))
+                           for s in ('old','new')],param=data.get('options')))
+        else:
+            data=dict(op='reach',args=[data])
+    op=data['op']
+    if (not isinstance(op,str) or op not in PUBLIC or set(data)-{'op','args','param'}
+            or not isinstance(data.get('args'),list)):
+        raise ValueError('expected supported op, args and optional param')
+    inputs=['value'+str(i) for i in range(len(data['args']))]
+    t=['term:blind',op,inputs,'local',data.get('param'),None,[]]
+    terms.validate(t)
+    return terms.run_op(t,data['args'],None)
+
+
+def inputs(db):
+    rows=list(db.execute("select id,kind,path from node where kind in ('term','procedure') order by id"))
+    paths=dict(db.execute('select id,path from node'))
+    entries={k:terms.load(db,k) for k,kind,path in rows}
+    lineage=horizon.dependencies(entries,paths)
+    programs={k for k,t in entries.items() if
+              (k.startswith('term:') and t[1] not in horizon.DATA) or
+              (k.startswith('proc:') and t[3][0]==['start','reading'])}
+    return paths,entries,lineage,programs
+
+
+def origins(db,ids=()):
+    paths,entries,lineage,programs=inputs(db)
+    if ids and not all(k in entries for k in ids):
+        raise ValueError('expected term: or proc: IDs')
+    owners={k:horizon.owner(k,paths[k]) for k in entries}
+    def compare(k,t):
+        share=sorted(set(lineage[k])&set(lineage[t]))
+        return [[src,lineage[k][src],lineage[t][src]] for src in share]
+    if ids:
+        from itertools import combinations
+        return dict(inputs={k:lineage[k] for k in ids},
+                    overlap=[[k,t,compare(k,t)] for k,t in combinations(ids,2)])
+    shared=[]
+    for k in sorted(programs):
+        for t in sorted(programs):
+            if k<t and owners[k] and owners[t] and owners[k]!=owners[t]:
+                chains=compare(k,t)
+                if chains:
+                    shared.append([k,t,chains[0]])
+    return dict(programs=len(programs),cross_owner_pairs=len(shared),
+                example=next((r for r in shared if 'term:probe49' in r[:2]),shared[:1] or None))
+
+
+def desk(db):
+    # Count the inventory separately from executions. A citation, an input,
+    # a mathematical proof and a test on a finite model have different force.
+    inv=dict(db.execute('select kind,count(*) from node group by kind'))
+    actual=withdraw.solve(terms.evaluate(db,'term:branches')['value'])
+    hit=withdraw.audit(actual)
+    out=dict(proof=dict(summary=actual['summary'],stress=hit,
+                        run=['term:withdraw51','term:joint51']),
+             intuition=origins(db),language={},tool={},validation={})
+    out['intuition']['replay']='experiments/X51/intuition.py --check'
+    if db.execute("select 1 from node where id='term:gap51'").fetchone():
+        gap=terms.evaluate(db,'term:gap51')['value']
+        out['language']=dict(old=gap['old'],new=gap['new'],gain=gap['gain'],lost=gap['lost'],
+            ask=gap['test']['labels'],run=['term:gap51','term:judge51'])
+        tool=terms.evaluate(db,'term:cheapest51')['value']
+        out['tool']=dict(questions=tool['query'],cost=tool['cost'],rank=tool['rank'],
+                         run=['term:cheapest51','term:guard51','term:repair51','term:respond51'])
+        audit=terms.evaluate(db,'term:guard51')['value']
+        out['validation']=dict(existing=len(audit['checks']),predictable=audit['available'],
+            run=['term:guard51','term:metagap51','term:pair51'])
+    out['inventory_only']={k:inv.get(k,0) for k in (
+        'knowledge','rule','reverse','term','procedure','instrument','il','world','certificate')}
+    out['scope']='按声明的接口和世界检验。库存计数不计入已测能力。'
+    out['entry']=['think blind tree','think blind term:probe49 term:meet-seven','think blind -',
+                  'think run term:joint51','think run term:pair51']
+    return out
+
+
+def main(args):
+    if len(args)==1 and args[0]!='tree' and not args[0].startswith(('term:','proc:')):
+        value=json.load(sys.stdin) if args[0]=='-' else json.loads(Path(args[0]).read_text())
+        return run(value)
+    with closing(atlas.connect()) as db:
+        if args==['tree']:
+            return withdraw.solve(terms.evaluate(db,'term:branches')['value'])
+        return origins(db,args) if args else desk(db)

@@ -1,0 +1,19 @@
++9 X51 让定理、工具、语言、直觉及验证方法的可执行决定接受同一反例，再把出题程序当成未知对象 | via:abbfee a7af5e | src:experiments/X51/plan.json
+?8 X51 => 对手的长度形状留下非最小项，真实地址把一切子集内权折回普通核，可剩两个依赖整行的方向 | settle:交固定问单，由出题方复核隐藏标签、价格、折回公式和两袋反例 | src:experiments/X51/plan.json
+?8 X51 => 最少 j 标签的判别需要至少 binom(j,2) 份不受支配的旧策略，等号可达 | settle:找每次合并必须使用不同策略的证明，独立枚举小任务 | src:experiments/X51/plan.json
+?6 X51 => 移去推荐来源仍有程序取用同一输入 | settle:回放上一版本全体调研题面与研究转折，另造一次压力测试 | src:experiments/X51/plan.json
+?8 X51 => 不给黑盒初值，两窗均最少十问三十一格 | settle:同地址最优构造和全问单下界，换隐藏组合核对 | src:experiments/X51/second-plan.json
+?7 X51 => 额外两组相邻偶数以可见左素数是否至少两枚区分问价 31 或 8，小窗出现掉维或形状缺失 | settle:按第三次冻结选窗，无合适问单的窗口单列 | src:experiments/X51/third-plan.json
+?7 X51 => 原问单均无独立检验，按同价地址序增一问对整行奇偶有命中有漏检 | settle:保留给候选列的同价对照 | src:experiments/X51/fourth-plan.json
+?7 X51 => 公因子邻接选择在又一批窗优于最便宜的首个问法，且过半 | settle:给同一信息的费马单点法，另计预处理 | src:experiments/X51/fifth-plan.json
+~ X51 => 长度读数的商维 11 和 17，实际地址各 2。32 个封存程序正确回收 14 个公式与 18 份反例 | was:09d881 | outcome:hit | src:experiments/X51/reviews/transfer-grade.json
+~ X51 => 两个不同合并同由一策略完成会推出原任务可解。最高标签要求从二至八全达等号 | was:39b3ed | outcome:hit | src:x/kg/test_ability.py
+~ X51 => 113 份原始题面，97 有候选，其中 1 处经动作取回旧来源。修订后保留链并另荐 | was:520857 | outcome:hit | src:experiments/X51/intuition.json
+~ X51 => 两组原地址十问三十一格，16 种新组合通过，若要交完整核则分别需 159 和 453 格 | was:39277f | outcome:hit | src:experiments/X51/reviews/zero-check.json
+~ X51 => 十八窗十四次 31 四次 8，破坏组全掉到零维。扩搜后 3258 和 8792 缺完整立方却可判定 | was:046113 | outcome:hit | src:experiments/X51/extra.json experiments/X51/failures.json
+~ X51 => 饱和的十八张问表覆盖所有可能答案，最便宜的单问守卫抓住六次。先给整行奇偶方向可十八次 | was:78d71f | outcome:hit | src:experiments/X51/failures.json
+~ X51 => 新十八窗公因子法检出十八、首地址三、单点费马十八。孤点总数比素数多 67 | was:ae4f32 | outcome:hit | src:experiments/X51/group.json
+> X51 => 对同一初始分支群中的任意两份最小支撑，若并集恰好只开启这两份，则单一身份须在末问前分离 | via:39b3ed | src:x/kg/withdraw.py
+> X51 => 最小标签逐对考题的全集可花 m-1 问，全组多一种标签只用 ceil(log2 m) 问 | via:39b3ed | src:experiments/X51/interview.py
+> X51 => 正容量可把 t 维任一非平凡 Graver 方向编码成 t+2 维仅有两表的纤维 | src:experiments/X51/reviews/audit-math.json
+> X51 => 同一小除数频次和全体公因子频次仍可差两枚真素数，同址二星可以分开 | src:experiments/X51/systems.json

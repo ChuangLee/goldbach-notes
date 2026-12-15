@@ -35,18 +35,45 @@ def owner(key,path):
     return None
 
 
-def outside(search,rank,steps):
-    """A source address is for reading. Only a program gets a run handle.
+def dependencies(entries, paths):
+    """One shortest declared input chain per source. Evidence is not input."""
+    memo={}
+    active=set()
+    def visit(k):
+        if k in memo:
+            return memo[k]
+        if k in active:
+            raise ValueError('cyclic term inputs')
+        active.add(k)
+        source=owner(k,paths.get(k,''))
+        seen={source:[k]} if source else {}
+        if k in entries and k.startswith('term:'):
+            t=entries[k]
+            if t[1]=='json':
+                path=t[4]['file']
+                key=owner('',path)
+                if key:
+                    seen[key]=[k,path]
+            for j in t[2]:
+                for key,chain in visit(j).items():
+                    if key not in seen or len(chain)+1<len(seen[key]):
+                        seen[key]=[k,*chain]
+        memo[k]=seen
+        active.remove(k)
+        return seen
+    for k in entries:
+        visit(k)
+    return memo
 
-    Owner masking is an ablation of recommendations, not a time split.
-    Filter wrappers by the origin of the underlying program as well.
-    """
-    library_by_id=library(search)
-    paths=dict(search.db.execute('select id,path from unit'))
+
+def alternative(library_by_id, paths, info, rank, steps, lineage):
+    """Keep a shared-input move, and continue looking outside its sources."""
     def origins(k):
         base=execution(library_by_id[k]) if k in library_by_id else k
         return {t for t in (owner(k,paths[k]),owner(base,paths[base])) if t}
     banned=set().union(*(origins(k) for k,_,_ in steps))
+    parents=set().union(*(lineage.get(k,{}) for k,_,_ in steps))
+    blocked=banned|parents
     out={}
     for k in rank:
         if k not in paths:
@@ -54,17 +81,36 @@ def outside(search,rank,steps):
         others=origins(k)
         if not others or banned&others:
             continue
+        overlap = blocked & (others | set(lineage.get(k,{})))
+        if overlap:
+            if k in library_by_id and 'run' not in out and 'shared' not in out:
+                source=min(overlap)
+                out['shared']=[k,source,lineage.get(k,{}).get(source,[k])]
+            continue
         if k in library_by_id:
             if 'run' not in out:
                 out['run']=execution(library_by_id[k])
         elif (k.startswith('fn:') or k.startswith('file:') and paths[k].endswith(('.py','.sh','.cpp','.gp','.c'))
-              or search.info[k][0] in ('experiment','note','instrument')):
+              or info[k][0] in ('experiment','note','instrument')):
             out.setdefault('read',k)
         if 'run' in out and 'read' in out:
             break
     if out:
         out['removed']=sorted(banned)
+        if parents-banned:
+            out['inputs']=sorted(parents-banned)
     return out
+
+
+def outside(search,rank,steps):
+    """Exclude direct origins and transitive inputs of proposed executions.
+
+    The alternative is a handle, never an automatic run or a time split.
+    """
+    paths=dict(search.db.execute('select id,path from unit'))
+    entries={k:search.term(k) for k,(kind,_) in search.info.items()
+             if kind in ('term','procedure')}
+    return alternative(library(search),paths,search.info,rank,steps,dependencies(entries,paths))
 
 
 def history(bus):
