@@ -1,0 +1,84 @@
+{
+ "id": "R22-overview",
+ "date": "2026-12-15",
+ "question": "全图里有没有低垂的果实，或没人注意、直达目标的小路？",
+ "targets": [
+  "rev:MKzero",
+  "rev:MKcenter",
+  "rev:WZ3",
+  "rev:MLB",
+  "rev:EVvalues"
+ ],
+ "aliases": [
+  "低垂果实",
+  "全局总览",
+  "layer law",
+  "exact Omega",
+  "half-dimensional",
+  "rho^Omega",
+  "large shift MKzero"
+ ],
+ "queries": [
+  "Goldbach conjecture new preprint December 2026 binary Goldbach shifted primes Liouville large shift",
+  "arXiv December 2026 Goldbach Möbius N-p marked prime factor Type II uniform shift Hardy–Littlewood–Chowla"
+ ],
+ "scope": "两次 extended 检索，2026-12-15。命中的 2610.20242、2611.28392、2611.10499、Zenodo 23496979、23215207 已在库或在笔记 15。新增两条只见检索摘要。",
+ "next": "把 il 7ec388 写成证明草稿（大平移版 MKzero，Dirichlet GRH）。",
+ "facts": [
+  {
+   "id": "anchor-gap",
+   "relation": "boundary",
+   "statement": "[推过] N−p 形式的 MKzero 只有 LWW Remark 3 一句话作来源，条件是 Dirichlet L 的拟 RH。本工程 GRH 为定理，条件自动满足，证明未写。MKcenter 在 79 条割集里出现 7 次，都挂在这个锚点上。",
+   "scope": "il 7ec388 自 R19 起未执行。",
+   "locator": "x/il/R19.il#L35；arXiv:2610.20242 Remark 3",
+   "sources": [
+    "paper:LWW-shift",
+    "paper:LWW-proof"
+   ],
+   "targets": [
+    "rev:MKzero"
+   ]
+  },
+  {
+   "id": "layer-share",
+   "relation": "component",
+   "statement": "[数值] 恰有 k 个素因子的 N−p 中无标记份额随 k 近似按几何级数下降：N=2^24、带 [11,1021] 时 k=1..5 为 1.00、.50、.25、.15、.14。MF 世界对第 k 层的扭曲等于这个份额，k=1 时为 1。",
+   "scope": "小 N，带下端以下的素因子使高层饱和。",
+   "locator": "experiments/R22/layers.json",
+   "sources": [
+    "paper:Hughes-T12"
+   ],
+   "targets": [
+    "rev:MKzero"
+   ]
+  },
+  {
+   "id": "half-dim",
+   "relation": "boundary",
+   "statement": "[数值] 权 ρ^Ω(N−p) 的奇偶扭曲相对量是 L^(−2ρ)：ρ=.25、.5、.75 实测 −.234、−.051、−.009（N=2^24）。ρ>1/2 的和只用水平 1/2 的 Type I 就有渐近，对奇偶没有读数。",
+   "scope": "解释 p+x²+y² 可解而 p+q 不可解的同一机制。",
+   "locator": "experiments/R22/layers.json",
+   "sources": [
+    "paper:Lichtman-chowla"
+   ],
+   "targets": [
+    "rev:EVvalues"
+   ]
+  },
+  {
+   "id": "k-consumed",
+   "relation": "same",
+   "statement": "[推过] WZ3 的 K/2=3.3907 就是 Lichtman 153/256 水平给的常数，不能再靠同一输入下降。V4 把 MLB 的兑换率封在 3.1878 以下。C6 非奇偶半边的缺口保持 2.886 对 3.391。",
+   "scope": "BV + 三重良可分权 + 式 (6.3) 的权类内。",
+   "locator": "notes/log.md L1260；x/rev/gen/V4/receipt.md",
+   "sources": [
+    "paper:WZS-26"
+   ],
+   "targets": [
+    "rev:WZ3",
+    "rev:MLB"
+   ],
+   "map": "WZ3 的 K/2 ↔ Lichtman 的 Goldbach 上界常数 3.3907（水平 153/256）；V4 的 κ 上端 3.1878 ↔ MLB 在同一权类的上限。"
+  }
+ ]
+}

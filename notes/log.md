@@ -2315,3 +2315,6 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [推过] [全局评估](../x/kg/research-X47.md)沿树36的79条件组与22主分支。X22旧包络直接回答R21 `a2e58f`：`v(C)²≥.999990341`、`v(F)²≥.999988278`，均含o(1)。形状W2与实际地址重权分别保留。R21表按30个明确carrier和1个blind计。匹配图固定K元独立集在共用整表上挖空一和，所有其他不同地址二点矩相对只改`1/(地址数−2)`。[数值] 560与14784张表全量核对；X41四个2²⁴新目标原位、轮换均过，最小合并界.4220705736，16777650的Z为负，每窗八因子仅两行。
 
 [灵感] 首攻同q正超额，第二攻高层有号Z。新混合读数须使用实际乘法关系，能分开W2或匹配模型。停止按多参数、全覆盖率或共用标签重复计作独立推进。排序和下一次动作在[assessment.json](../experiments/X47/assessment.json)，复现`sh experiments/X47/replay.sh`，含新整数用`PYTHON=/usr/bin/python3 sh experiments/X47/replay.sh --fold`。
+### [A] R22 · 全局总览，bus 328
+
+[指针] [总览](../x/rev/gen/R22/overview.json) · [判断](../x/il/R22.il) · [实验](../experiments/R22/RESULTS.md) · [前例](../x/kg/surveys/R22-overview.json)。V4 回执入库。

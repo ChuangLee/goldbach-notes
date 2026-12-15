@@ -1,0 +1,22 @@
+{
+ "round": "R22",
+ "date": "2026-12-15",
+ "question": "global read of the graph: low fruit and unnoticed direct paths",
+ "read": ["x/rev/summary.json", "x/rev/final.json", "x/rev/gen/R21/carriers.json", "x/rev/adversary.json", "web/atlas/rankings.json", "x/kg/surveys/R19-marks.json", "x/rev/gen/V4/receipt.md"],
+ "atom": "a mark-free class of one parity has relative density away from 0 or 2 along N-p",
+ "fruit": [
+  {"id": "F1", "g": "i", "what": "MKzero at shift N: execute il 7ec388 under Dirichlet GRH", "why": "anchor of MKcenter (7 cuts); only source is Remark 3 of arXiv:2610.20242 (one sentence, quasi-RH)", "yields": ["sum_p mu(N-p) << pi(N) L^(-1/2+eps) for every even N", "N = p + a*q on average over band primes a", "exact layer Omega(N-p)=k to relative error O((1-theta)^(k-1))"], "adv": "passes MF"},
+  {"id": "F2", "g": "d", "what": "import V4: MLB exchange rate capped at 3.187838773 < K/2 inside BV + Thm 1.7 + (6.3)", "why": "C6 non-parity half is closed negatively inside the weight class; one estimate left, the X/100 signed remainder at level 153/256-delta", "src": "x/rev/gen/V4/receipt.md"},
+  {"id": "F3", "g": "p", "what": "T10 draft (proofs/T10-cofactor.md) awaits independent review", "why": "GRH branch r >> m^(1/2-eps) is a theorem under the baseline"}
+ ],
+ "paths": [
+  {"id": "P1", "idea": "give primes a mark by a shift: weights b(q*m+h) on rows N-q*m", "verdict": "dead", "cause": "weight depends on the product; Cauchy over the cofactor keeps it"},
+  {"id": "P2", "idea": "continue F_N(w)=sum_p w^Omega(N-p) from Re w > (1+Im^2)/2 to the coefficient k=1", "verdict": "dead", "cause": "normalised family unbounded by L^(|w|-Re w); MF distortion is 1 at k=1"},
+  {"id": "P3", "idea": "half-dimensional split, weights rho^Omega with rho > 1/2", "verdict": "passes MF", "cause": "parity twist is L^(-2 rho) relative, measured -.234, -.051, -.009 at rho=.25,.5,.75, N=2^24"},
+  {"id": "P4", "idea": "lower K of WZ3 by level 153/256", "verdict": "dead", "cause": "K/2 = 3.3907 is that constant"},
+  {"id": "P5", "idea": "divisors of N-p in residue classes, Hooley weights 1*chi", "verdict": "passes MF", "cause": "Type I at level 1/2 after switching"},
+  {"id": "P6", "idea": "GRH lifts the mark exponent past 1/2", "verdict": "dead (R19 af1f52, b18466)", "cause": "saving is governed by sum 1/p over the band, not by the size of character sums"}
+ ],
+ "numeric": "experiments/R22/layers.json",
+ "next": "F1 as a proof draft; then atlas path 3 (one mark less) reads against a proved anchor"
+}
