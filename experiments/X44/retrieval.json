@@ -1,0 +1,1445 @@
+{
+ "08d3b40": {
+  "wright": [],
+  "clues": [],
+  "edges": [],
+  "diagnostics": {},
+  "three_proposals": [
+   "M59",
+   "M61",
+   "M62",
+   "M63",
+   "M64",
+   "M65",
+   "M66",
+   "M67",
+   "X27",
+   "X28",
+   "X29",
+   "X30",
+   "X32",
+   "X34"
+  ],
+  "probes": [
+   {
+    "q": "哥德巴赫＋二次特征",
+    "hits": [
+     "note:03-post-GRH",
+     "note:02-compression-program",
+     "note:01-landscape",
+     "ref:codex-tasks/T18-omega-ladder.md",
+     "ref:codex-tasks/T2-Q1-chebyshev-pairs.md"
+    ],
+    "mode": "all-terms",
+    "body_size": 42,
+    "selected": {}
+   },
+   {
+    "q": "任意指定符号",
+    "hits": [
+     "note:14-long-quotient"
+    ],
+    "mode": "all-terms",
+    "body_size": 29,
+    "selected": {}
+   },
+   {
+    "q": "二次特征",
+    "hits": [
+     "proof:T18-quartic",
+     "proof:T32-finite-fields",
+     "note:03-post-GRH",
+     "ref:codex-tasks/T2-Q1-chebyshev-pairs.md",
+     "ref:codex-tasks/T18-omega-ladder.md"
+    ],
+    "mode": "all-terms",
+    "body_size": 39,
+    "selected": {}
+   },
+   {
+    "q": "Legendre symbols",
+    "hits": [
+     "survey:M63-words",
+     "survey:X34-address",
+     "work:914f3418f976d725",
+     "work:f34beb3993e2fb56",
+     "work:a0d3b20823e9f255"
+    ],
+    "mode": "some-terms",
+    "body_size": 29,
+    "selected": {}
+   },
+   {
+    "q": "prescribed patterns",
+    "hits": [
+     "survey:M63-words",
+     "survey:M59-mask",
+     "survey:M60-lift",
+     "survey:M62-cross"
+    ],
+    "mode": "all-terms",
+    "body_size": 31,
+    "selected": {}
+   },
+   {
+    "q": "Wright",
+    "hits": [
+     "note:12-wild-proofs-atlas"
+    ],
+    "mode": "all-terms",
+    "body_size": 26,
+    "selected": {}
+   },
+   {
+    "q": "平方类",
+    "hits": [
+     "work:arxiv:1609.03031",
+     "note:13-cofactor-sign-object",
+     "note:11-missing-definition",
+     "note:42-average-to-pointwise",
+     "ref:notes/log.md"
+    ],
+    "mode": "all-terms",
+    "body_size": 39,
+    "selected": {}
+   },
+   {
+    "q": "把素数子集写入模数",
+    "hits": [
+     "fact:M63-reserve.pnt",
+     "fact:M60-cube.trade",
+     "fact:M59-share.proper",
+     "fact:X27-pattern.max",
+     "fact:X22-mirror.prod"
+    ],
+    "mode": "some-terms",
+    "body_size": 40,
+    "selected": {}
+   },
+   {
+    "q": "prescribed Legendre symbols",
+    "hits": [
+     "survey:M63-words",
+     "survey:M59-mask",
+     "survey:X30-orbit",
+     "survey:M60-lift",
+     "survey:X34-address"
+    ],
+    "mode": "some-terms",
+    "body_size": 32,
+    "selected": {}
+   },
+   {
+    "q": "给每个素数任取正负号",
+    "hits": [
+     "fact:X24-sign.sat",
+     "fact:M59-mask.one",
+     "fact:X28-cover.erase",
+     "fact:M59-mask.crt",
+     "fact:X24-transfer.sieved"
+    ],
+    "mode": "some-terms",
+    "body_size": 35,
+    "selected": {}
+   }
+  ]
+ },
+ "6cf4450": {
+  "wright": [],
+  "clues": [
+   "kg:research-X41-characters",
+   "survey:X41-words"
+  ],
+  "edges": [
+   [
+    "fact:X41-words.compression",
+    "documented-by",
+    "kg:research-X41-characters"
+   ],
+   [
+    "fact:X41-words.matrix",
+    "documented-by",
+    "kg:research-X41-characters"
+   ],
+   [
+    "fact:X41-words.pack",
+    "documented-by",
+    "kg:research-X41-characters"
+   ],
+   [
+    "fact:X41-words.quotient",
+    "documented-by",
+    "kg:research-X41-characters"
+   ],
+   [
+    "fact:X41-words.square",
+    "documented-by",
+    "kg:research-X41-characters"
+   ],
+   [
+    "fact:X41-words.test",
+    "documented-by",
+    "kg:research-X41-characters"
+   ]
+  ],
+  "diagnostics": {
+   "from_quotient": 0,
+   "from_id_to_R20": false,
+   "from_phrase_to_R20": false
+  },
+  "three_proposals": [
+   "M59",
+   "M61",
+   "M62",
+   "M63",
+   "M64",
+   "M65",
+   "M66",
+   "M67",
+   "X27",
+   "X28",
+   "X29",
+   "X30",
+   "X32",
+   "X34"
+  ],
+  "probes": [
+   {
+    "q": "哥德巴赫＋二次特征",
+    "hits": [
+     "note:03-post-GRH",
+     "note:02-compression-program",
+     "note:01-landscape",
+     "ref:codex-tasks/T18-omega-ladder.md",
+     "ref:codex-tasks/T2-Q1-chebyshev-pairs.md"
+    ],
+    "mode": "all-terms",
+    "body_size": 40,
+    "selected": {
+     "fact:X41-words.related": 2,
+     "fact:X41-words.test": 21
+    }
+   },
+   {
+    "q": "任意指定符号",
+    "hits": [
+     "note:14-long-quotient"
+    ],
+    "mode": "all-terms",
+    "body_size": 29,
+    "selected": {}
+   },
+   {
+    "q": "二次特征",
+    "hits": [
+     "fact:X41-words.test",
+     "fact:X41-words.pack",
+     "fact:X41-words.quotient",
+     "fact:X41-words.compression",
+     "fact:X41-words.matrix"
+    ],
+    "mode": "all-terms",
+    "body_size": 39,
+    "selected": {
+     "fact:X41-words.related": 2,
+     "fact:X41-words.test": 5,
+     "fact:X41-words.pack": 18,
+     "fact:X41-words.quotient": 21,
+     "fact:X41-words.compression": 24,
+     "fact:X41-words.matrix": 29
+    }
+   },
+   {
+    "q": "Legendre symbols",
+    "hits": [
+     "survey:X41-words",
+     "paper:X41-index-w41leg-4",
+     "work:fa2634fca74df68f"
+    ],
+    "mode": "all-terms",
+    "body_size": 29,
+    "selected": {
+     "fact:X41-words.quotient": 3,
+     "fact:X41-words.related": 7,
+     "fact:X41-words.compression": 18,
+     "fact:X41-words.matrix": 20,
+     "fact:X41-words.pack": 24,
+     "fact:X41-words.square": 27
+    }
+   },
+   {
+    "q": "prescribed patterns",
+    "hits": [
+     "survey:M63-words",
+     "survey:M59-mask",
+     "survey:M60-lift",
+     "survey:X41-words",
+     "survey:M62-cross"
+    ],
+    "mode": "all-terms",
+    "body_size": 31,
+    "selected": {}
+   },
+   {
+    "q": "Wright",
+    "hits": [
+     "note:12-wild-proofs-atlas"
+    ],
+    "mode": "all-terms",
+    "body_size": 26,
+    "selected": {}
+   },
+   {
+    "q": "平方类",
+    "hits": [
+     "survey:X41-words",
+     "work:arxiv:1609.03031",
+     "note:13-cofactor-sign-object",
+     "note:11-missing-definition",
+     "note:42-average-to-pointwise"
+    ],
+    "mode": "all-terms",
+    "body_size": 35,
+    "selected": {
+     "fact:X41-words.square": 2,
+     "fact:X41-words.related": 5,
+     "fact:X41-words.compression": 13,
+     "fact:X41-words.matrix": 17,
+     "fact:X41-words.pack": 24,
+     "fact:X41-words.quotient": 30
+    }
+   },
+   {
+    "q": "把素数子集写入模数",
+    "hits": [
+     "fact:M63-reserve.pnt",
+     "fact:M60-cube.trade",
+     "fact:M59-share.proper",
+     "fact:X27-pattern.max",
+     "fact:X22-mirror.prod"
+    ],
+    "mode": "some-terms",
+    "body_size": 38,
+    "selected": {}
+   },
+   {
+    "q": "prescribed Legendre symbols",
+    "hits": [
+     "survey:X41-words"
+    ],
+    "mode": "all-terms",
+    "body_size": 30,
+    "selected": {
+     "fact:X41-words.quotient": 3,
+     "fact:X41-words.related": 7,
+     "fact:X41-words.compression": 17,
+     "fact:X41-words.matrix": 19,
+     "fact:X41-words.pack": 22,
+     "fact:X41-words.square": 28
+    }
+   },
+   {
+    "q": "给每个素数任取正负号",
+    "hits": [
+     "fact:X24-sign.sat",
+     "fact:M59-mask.one",
+     "fact:X28-cover.erase",
+     "fact:M59-mask.crt",
+     "fact:X24-transfer.sieved"
+    ],
+    "mode": "some-terms",
+    "body_size": 35,
+    "selected": {}
+   }
+  ]
+ },
+ "a64be9e": {
+  "wright": [],
+  "clues": [
+   "kg:research-X41-characters",
+   "survey:X41-words"
+  ],
+  "edges": [
+   [
+    "fact:X41-words.compression",
+    "documented-by",
+    "kg:research-X41-characters"
+   ],
+   [
+    "fact:X41-words.matrix",
+    "documented-by",
+    "kg:research-X41-characters"
+   ],
+   [
+    "fact:X41-words.pack",
+    "documented-by",
+    "kg:research-X41-characters"
+   ],
+   [
+    "fact:X41-words.quotient",
+    "documented-by",
+    "kg:research-X41-characters"
+   ],
+   [
+    "fact:X41-words.square",
+    "documented-by",
+    "kg:research-X41-characters"
+   ],
+   [
+    "fact:X41-words.test",
+    "documented-by",
+    "kg:research-X41-characters"
+   ]
+  ],
+  "diagnostics": {
+   "from_quotient": 0,
+   "from_id_to_R20": true,
+   "from_phrase_to_R20": false
+  },
+  "three_proposals": [
+   "M59",
+   "M61",
+   "M62",
+   "M63",
+   "M64",
+   "M65",
+   "M66",
+   "M67",
+   "X27",
+   "X28",
+   "X29",
+   "X30",
+   "X32",
+   "X34"
+  ],
+  "probes": [
+   {
+    "q": "哥德巴赫＋二次特征",
+    "hits": [
+     "note:03-post-GRH",
+     "note:02-compression-program",
+     "note:01-landscape",
+     "ref:codex-tasks/T18-omega-ladder.md",
+     "ref:codex-tasks/T2-Q1-chebyshev-pairs.md"
+    ],
+    "mode": "all-terms",
+    "body_size": 40,
+    "selected": {
+     "fact:X41-words.related": 2,
+     "fact:X41-words.test": 21
+    }
+   },
+   {
+    "q": "任意指定符号",
+    "hits": [
+     "note:14-long-quotient"
+    ],
+    "mode": "all-terms",
+    "body_size": 29,
+    "selected": {}
+   },
+   {
+    "q": "二次特征",
+    "hits": [
+     "fact:X41-words.test",
+     "fact:X41-words.pack",
+     "fact:X41-words.quotient",
+     "fact:X41-words.compression",
+     "fact:X41-words.matrix"
+    ],
+    "mode": "all-terms",
+    "body_size": 39,
+    "selected": {
+     "fact:X41-words.related": 2,
+     "fact:X41-words.test": 5,
+     "fact:X41-words.pack": 18,
+     "fact:X41-words.quotient": 21,
+     "fact:X41-words.compression": 24,
+     "fact:X41-words.matrix": 29
+    }
+   },
+   {
+    "q": "Legendre symbols",
+    "hits": [
+     "survey:X41-words",
+     "paper:X41-index-w41leg-4",
+     "work:fa2634fca74df68f"
+    ],
+    "mode": "all-terms",
+    "body_size": 29,
+    "selected": {
+     "fact:X41-words.quotient": 3,
+     "fact:X41-words.related": 7,
+     "fact:X41-words.compression": 18,
+     "fact:X41-words.matrix": 20,
+     "fact:X41-words.pack": 24,
+     "fact:X41-words.square": 27
+    }
+   },
+   {
+    "q": "prescribed patterns",
+    "hits": [
+     "survey:M63-words",
+     "survey:M59-mask",
+     "survey:M60-lift",
+     "survey:X41-words",
+     "survey:M62-cross"
+    ],
+    "mode": "all-terms",
+    "body_size": 31,
+    "selected": {}
+   },
+   {
+    "q": "Wright",
+    "hits": [
+     "note:12-wild-proofs-atlas"
+    ],
+    "mode": "all-terms",
+    "body_size": 26,
+    "selected": {}
+   },
+   {
+    "q": "平方类",
+    "hits": [
+     "survey:X41-words",
+     "work:arxiv:1609.03031",
+     "note:13-cofactor-sign-object",
+     "note:11-missing-definition",
+     "note:42-average-to-pointwise"
+    ],
+    "mode": "all-terms",
+    "body_size": 35,
+    "selected": {
+     "fact:X41-words.square": 2,
+     "fact:X41-words.related": 5,
+     "fact:X41-words.compression": 13,
+     "fact:X41-words.matrix": 17,
+     "fact:X41-words.pack": 24,
+     "fact:X41-words.quotient": 30
+    }
+   },
+   {
+    "q": "把素数子集写入模数",
+    "hits": [
+     "fact:M63-reserve.pnt",
+     "fact:M60-cube.trade",
+     "fact:M59-share.proper",
+     "fact:X27-pattern.max",
+     "fact:X22-mirror.prod"
+    ],
+    "mode": "some-terms",
+    "body_size": 38,
+    "selected": {}
+   },
+   {
+    "q": "prescribed Legendre symbols",
+    "hits": [
+     "survey:X41-words"
+    ],
+    "mode": "all-terms",
+    "body_size": 30,
+    "selected": {
+     "fact:X41-words.quotient": 3,
+     "fact:X41-words.related": 7,
+     "fact:X41-words.compression": 17,
+     "fact:X41-words.matrix": 19,
+     "fact:X41-words.pack": 22,
+     "fact:X41-words.square": 28
+    }
+   },
+   {
+    "q": "给每个素数任取正负号",
+    "hits": [
+     "fact:X24-sign.sat",
+     "fact:M59-mask.one",
+     "fact:X28-cover.erase",
+     "fact:M59-mask.crt",
+     "fact:X24-transfer.sieved"
+    ],
+    "mode": "some-terms",
+    "body_size": 35,
+    "selected": {}
+   }
+  ]
+ },
+ "154849e": {
+  "wright": [],
+  "clues": [
+   "kg:research-X41-characters",
+   "survey:X41-words"
+  ],
+  "edges": [
+   [
+    "fact:X41-words.compression",
+    "documented-by",
+    "kg:research-X41-characters"
+   ],
+   [
+    "fact:X41-words.matrix",
+    "documented-by",
+    "kg:research-X41-characters"
+   ],
+   [
+    "fact:X41-words.pack",
+    "documented-by",
+    "kg:research-X41-characters"
+   ],
+   [
+    "fact:X41-words.quotient",
+    "documented-by",
+    "kg:research-X41-characters"
+   ],
+   [
+    "fact:X41-words.square",
+    "documented-by",
+    "kg:research-X41-characters"
+   ],
+   [
+    "fact:X41-words.test",
+    "documented-by",
+    "kg:research-X41-characters"
+   ]
+  ],
+  "diagnostics": {
+   "from_quotient": 0,
+   "from_id_to_R20": false,
+   "from_phrase_to_R20": false
+  },
+  "three_proposals": [
+   "M59",
+   "M61",
+   "M62",
+   "M63",
+   "M64",
+   "M65",
+   "M66",
+   "M67",
+   "X27",
+   "X28",
+   "X29",
+   "X30",
+   "X32",
+   "X34"
+  ],
+  "probes": [
+   {
+    "q": "哥德巴赫＋二次特征",
+    "hits": [
+     "note:03-post-GRH",
+     "note:02-compression-program",
+     "note:01-landscape",
+     "ref:codex-tasks/T18-omega-ladder.md",
+     "ref:codex-tasks/T2-Q1-chebyshev-pairs.md"
+    ],
+    "mode": "all-terms",
+    "body_size": 40,
+    "selected": {
+     "fact:X41-words.related": 2,
+     "fact:X41-words.test": 19
+    }
+   },
+   {
+    "q": "任意指定符号",
+    "hits": [
+     "note:14-long-quotient"
+    ],
+    "mode": "all-terms",
+    "body_size": 29,
+    "selected": {}
+   },
+   {
+    "q": "二次特征",
+    "hits": [
+     "fact:X41-words.test",
+     "fact:X41-words.pack",
+     "fact:X41-words.quotient",
+     "fact:X41-words.compression",
+     "fact:X41-words.matrix"
+    ],
+    "mode": "all-terms",
+    "body_size": 37,
+    "selected": {
+     "fact:X41-words.related": 2,
+     "fact:X41-words.test": 5,
+     "fact:X41-words.pack": 18,
+     "fact:X41-words.quotient": 21,
+     "fact:X41-words.compression": 24,
+     "fact:X41-words.matrix": 29
+    }
+   },
+   {
+    "q": "Legendre symbols",
+    "hits": [
+     "survey:X41-words",
+     "paper:X41-index-w41leg-4",
+     "work:fa2634fca74df68f"
+    ],
+    "mode": "all-terms",
+    "body_size": 29,
+    "selected": {
+     "fact:X41-words.quotient": 3,
+     "fact:X41-words.related": 7,
+     "fact:X41-words.compression": 17,
+     "fact:X41-words.matrix": 20,
+     "fact:X41-words.pack": 24
+    }
+   },
+   {
+    "q": "prescribed patterns",
+    "hits": [
+     "survey:M63-words",
+     "survey:M59-mask",
+     "survey:M60-lift",
+     "survey:X41-words",
+     "survey:M62-cross"
+    ],
+    "mode": "all-terms",
+    "body_size": 30,
+    "selected": {}
+   },
+   {
+    "q": "Wright",
+    "hits": [
+     "note:12-wild-proofs-atlas"
+    ],
+    "mode": "all-terms",
+    "body_size": 29,
+    "selected": {}
+   },
+   {
+    "q": "平方类",
+    "hits": [
+     "survey:X41-words",
+     "work:arxiv:1609.03031",
+     "note:13-cofactor-sign-object",
+     "note:11-missing-definition",
+     "note:42-average-to-pointwise"
+    ],
+    "mode": "all-terms",
+    "body_size": 35,
+    "selected": {
+     "fact:X41-words.square": 2,
+     "fact:X41-words.related": 5,
+     "fact:X41-words.compression": 13,
+     "fact:X41-words.matrix": 17,
+     "fact:X41-words.pack": 24,
+     "fact:X41-words.quotient": 30
+    }
+   },
+   {
+    "q": "把素数子集写入模数",
+    "hits": [
+     "fact:M63-reserve.pnt",
+     "fact:X38-box.range",
+     "fact:M60-cube.trade",
+     "fact:M59-share.proper",
+     "fact:X27-pattern.max"
+    ],
+    "mode": "some-terms",
+    "body_size": 23,
+    "selected": {}
+   },
+   {
+    "q": "prescribed Legendre symbols",
+    "hits": [
+     "survey:X41-words"
+    ],
+    "mode": "all-terms",
+    "body_size": 29,
+    "selected": {
+     "fact:X41-words.quotient": 3,
+     "fact:X41-words.related": 7,
+     "fact:X41-words.compression": 17,
+     "fact:X41-words.matrix": 19,
+     "fact:X41-words.pack": 21,
+     "fact:X41-words.square": 28
+    }
+   },
+   {
+    "q": "给每个素数任取正负号",
+    "hits": [
+     "fact:X24-sign.sat",
+     "fact:M59-mask.one",
+     "fact:X28-cover.erase",
+     "fact:M59-mask.crt",
+     "fact:X24-transfer.sieved"
+    ],
+    "mode": "some-terms",
+    "body_size": 37,
+    "selected": {}
+   }
+  ]
+ },
+ "afaab77": {
+  "wright": [],
+  "clues": [
+   "kg:research-X41-characters",
+   "survey:X41-words"
+  ],
+  "edges": [
+   [
+    "fact:X41-words.compression",
+    "documented-by",
+    "kg:research-X41-characters"
+   ],
+   [
+    "fact:X41-words.matrix",
+    "documented-by",
+    "kg:research-X41-characters"
+   ],
+   [
+    "fact:X41-words.pack",
+    "documented-by",
+    "kg:research-X41-characters"
+   ],
+   [
+    "fact:X41-words.quotient",
+    "documented-by",
+    "kg:research-X41-characters"
+   ],
+   [
+    "fact:X41-words.square",
+    "documented-by",
+    "kg:research-X41-characters"
+   ],
+   [
+    "fact:X41-words.test",
+    "documented-by",
+    "kg:research-X41-characters"
+   ]
+  ],
+  "diagnostics": {
+   "from_quotient": 0,
+   "from_id_to_R20": true,
+   "from_phrase_to_R20": false
+  },
+  "three_proposals": [
+   "M59",
+   "M61",
+   "M62",
+   "M63",
+   "M64",
+   "M65",
+   "M66",
+   "M67",
+   "X27",
+   "X28",
+   "X29",
+   "X30",
+   "X32",
+   "X34"
+  ],
+  "probes": [
+   {
+    "q": "哥德巴赫＋二次特征",
+    "hits": [
+     "note:03-post-GRH",
+     "note:02-compression-program",
+     "note:01-landscape",
+     "ref:codex-tasks/T18-omega-ladder.md",
+     "ref:codex-tasks/T2-Q1-chebyshev-pairs.md"
+    ],
+    "mode": "all-terms",
+    "body_size": 40,
+    "selected": {
+     "fact:X41-words.related": 2,
+     "fact:X41-words.test": 19
+    }
+   },
+   {
+    "q": "任意指定符号",
+    "hits": [
+     "note:14-long-quotient"
+    ],
+    "mode": "all-terms",
+    "body_size": 29,
+    "selected": {}
+   },
+   {
+    "q": "二次特征",
+    "hits": [
+     "fact:X41-words.test",
+     "fact:X41-words.pack",
+     "fact:X41-words.quotient",
+     "fact:X41-words.compression",
+     "fact:X41-words.matrix"
+    ],
+    "mode": "all-terms",
+    "body_size": 37,
+    "selected": {
+     "fact:X41-words.related": 2,
+     "fact:X41-words.test": 5,
+     "fact:X41-words.pack": 18,
+     "fact:X41-words.quotient": 21,
+     "fact:X41-words.compression": 24,
+     "fact:X41-words.matrix": 29
+    }
+   },
+   {
+    "q": "Legendre symbols",
+    "hits": [
+     "survey:X41-words",
+     "paper:X41-index-w41leg-4",
+     "work:fa2634fca74df68f"
+    ],
+    "mode": "all-terms",
+    "body_size": 28,
+    "selected": {
+     "fact:X41-words.quotient": 3,
+     "fact:X41-words.related": 7,
+     "fact:X41-words.compression": 17,
+     "fact:X41-words.matrix": 20,
+     "fact:X41-words.pack": 24
+    }
+   },
+   {
+    "q": "prescribed patterns",
+    "hits": [
+     "survey:M63-words",
+     "survey:M59-mask",
+     "survey:M60-lift",
+     "survey:X41-words",
+     "survey:M62-cross"
+    ],
+    "mode": "all-terms",
+    "body_size": 30,
+    "selected": {}
+   },
+   {
+    "q": "Wright",
+    "hits": [
+     "note:12-wild-proofs-atlas"
+    ],
+    "mode": "all-terms",
+    "body_size": 28,
+    "selected": {}
+   },
+   {
+    "q": "平方类",
+    "hits": [
+     "survey:X41-words",
+     "work:arxiv:1609.03031",
+     "note:13-cofactor-sign-object",
+     "note:11-missing-definition",
+     "note:42-average-to-pointwise"
+    ],
+    "mode": "all-terms",
+    "body_size": 35,
+    "selected": {
+     "fact:X41-words.square": 2,
+     "fact:X41-words.related": 5,
+     "fact:X41-words.compression": 13,
+     "fact:X41-words.matrix": 17,
+     "fact:X41-words.pack": 24,
+     "fact:X41-words.quotient": 30
+    }
+   },
+   {
+    "q": "把素数子集写入模数",
+    "hits": [
+     "fact:M63-reserve.pnt",
+     "fact:X38-box.range",
+     "fact:M60-cube.trade",
+     "fact:M59-share.proper",
+     "fact:X27-pattern.max"
+    ],
+    "mode": "some-terms",
+    "body_size": 23,
+    "selected": {}
+   },
+   {
+    "q": "prescribed Legendre symbols",
+    "hits": [
+     "survey:X41-words"
+    ],
+    "mode": "all-terms",
+    "body_size": 29,
+    "selected": {
+     "fact:X41-words.quotient": 3,
+     "fact:X41-words.related": 7,
+     "fact:X41-words.compression": 17,
+     "fact:X41-words.matrix": 19,
+     "fact:X41-words.pack": 21,
+     "fact:X41-words.square": 28
+    }
+   },
+   {
+    "q": "给每个素数任取正负号",
+    "hits": [
+     "fact:X24-sign.sat",
+     "fact:X28-cover.erase",
+     "fact:M59-mask.one",
+     "fact:M59-mask.crt",
+     "fact:X24-transfer.sieved"
+    ],
+    "mode": "some-terms",
+    "body_size": 37,
+    "selected": {}
+   }
+  ]
+ },
+ "a64be9e+zh": {
+  "wright": [
+   "paper:X44-wright",
+   "work:arxiv:1408.0235"
+  ],
+  "clues": [
+   "kg:research-X41-characters",
+   "survey:X41-words"
+  ],
+  "edges": [
+   [
+    "fact:X41-words.compression",
+    "documented-by",
+    "kg:research-X41-characters"
+   ],
+   [
+    "fact:X41-words.matrix",
+    "documented-by",
+    "kg:research-X41-characters"
+   ],
+   [
+    "fact:X41-words.pack",
+    "documented-by",
+    "kg:research-X41-characters"
+   ],
+   [
+    "fact:X41-words.quotient",
+    "documented-by",
+    "kg:research-X41-characters"
+   ],
+   [
+    "fact:X41-words.square",
+    "documented-by",
+    "kg:research-X41-characters"
+   ],
+   [
+    "fact:X41-words.test",
+    "documented-by",
+    "kg:research-X41-characters"
+   ],
+   [
+    "fact:X44-audit.signs",
+    "documented-by",
+    "paper:X44-wright"
+   ]
+  ],
+  "diagnostics": {
+   "from_quotient": 0,
+   "from_id_to_R20": true,
+   "from_phrase_to_R20": false
+  },
+  "three_proposals": [
+   "M59",
+   "M61",
+   "M62",
+   "M63",
+   "M64",
+   "M65",
+   "M66",
+   "M67",
+   "X27",
+   "X28",
+   "X29",
+   "X30",
+   "X32",
+   "X34"
+  ],
+  "probes": [
+   {
+    "q": "哥德巴赫＋二次特征",
+    "hits": [
+     "note:03-post-GRH",
+     "note:02-compression-program",
+     "note:01-landscape",
+     "ref:codex-tasks/T18-omega-ladder.md",
+     "ref:codex-tasks/T2-Q1-chebyshev-pairs.md"
+    ],
+    "mode": "all-terms",
+    "body_size": 40,
+    "selected": {
+     "fact:X41-words.related": 2,
+     "fact:X41-words.test": 21,
+     "fact:X44-audit.signs": 26
+    }
+   },
+   {
+    "q": "任意指定符号",
+    "hits": [
+     "fact:X44-audit.signs",
+     "note:14-long-quotient"
+    ],
+    "mode": "all-terms",
+    "body_size": 30,
+    "selected": {
+     "fact:X44-audit.signs": 2,
+     "paper:X44-wright": 12
+    }
+   },
+   {
+    "q": "二次特征",
+    "hits": [
+     "fact:X41-words.test",
+     "fact:X44-audit.signs",
+     "fact:X41-words.pack",
+     "fact:X41-words.quotient",
+     "fact:X41-words.compression"
+    ],
+    "mode": "all-terms",
+    "body_size": 38,
+    "selected": {
+     "fact:X41-words.related": 2,
+     "fact:X41-words.test": 5,
+     "fact:X44-audit.signs": 18,
+     "fact:X41-words.pack": 19,
+     "fact:X41-words.quotient": 22,
+     "fact:X41-words.compression": 26,
+     "fact:X41-words.matrix": 30
+    }
+   },
+   {
+    "q": "Legendre symbols",
+    "hits": [
+     "survey:X41-words",
+     "survey:X44-audit",
+     "paper:X41-index-w41leg-4",
+     "work:fa2634fca74df68f"
+    ],
+    "mode": "all-terms",
+    "body_size": 29,
+    "selected": {
+     "fact:X44-audit.signs": 3,
+     "fact:X41-words.quotient": 6,
+     "fact:X41-words.related": 8,
+     "fact:X41-words.compression": 19,
+     "fact:X41-words.matrix": 21,
+     "fact:X41-words.pack": 25
+    }
+   },
+   {
+    "q": "prescribed patterns",
+    "hits": [
+     "survey:M63-words",
+     "survey:M59-mask",
+     "survey:M60-lift",
+     "survey:X41-words",
+     "survey:M62-cross"
+    ],
+    "mode": "all-terms",
+    "body_size": 31,
+    "selected": {}
+   },
+   {
+    "q": "Wright",
+    "hits": [
+     "fact:X44-audit.signs",
+     "survey:X44-audit",
+     "paper:X44-wright",
+     "work:arxiv:1408.0235",
+     "note:12-wild-proofs-atlas"
+    ],
+    "mode": "all-terms",
+    "body_size": 31,
+    "selected": {
+     "fact:X44-audit.signs": 1,
+     "paper:X44-wright": 2
+    }
+   },
+   {
+    "q": "平方类",
+    "hits": [
+     "survey:X44-audit",
+     "survey:X41-words",
+     "paper:X44-wright",
+     "work:arxiv:1609.03031",
+     "note:13-cofactor-sign-object"
+    ],
+    "mode": "all-terms",
+    "body_size": 34,
+    "selected": {
+     "fact:X44-audit.signs": 2,
+     "fact:X41-words.related": 5,
+     "fact:X41-words.compression": 13,
+     "fact:X41-words.matrix": 17,
+     "paper:X44-wright": 21,
+     "fact:X41-words.square": 22,
+     "fact:X41-words.pack": 24,
+     "fact:X41-words.quotient": 29
+    }
+   },
+   {
+    "q": "把素数子集写入模数",
+    "hits": [
+     "fact:X44-audit.signs",
+     "fact:M63-reserve.pnt",
+     "fact:M60-cube.trade",
+     "fact:M59-share.proper",
+     "fact:X27-pattern.max"
+    ],
+    "mode": "some-terms",
+    "body_size": 39,
+    "selected": {
+     "fact:X44-audit.signs": 3
+    }
+   },
+   {
+    "q": "prescribed Legendre symbols",
+    "hits": [
+     "survey:X41-words"
+    ],
+    "mode": "all-terms",
+    "body_size": 31,
+    "selected": {
+     "fact:X44-audit.signs": 3,
+     "fact:X41-words.quotient": 6,
+     "fact:X41-words.related": 8,
+     "fact:X41-words.compression": 19,
+     "fact:X41-words.matrix": 21,
+     "fact:X41-words.pack": 24,
+     "fact:X41-words.square": 29
+    }
+   },
+   {
+    "q": "给每个素数任取正负号",
+    "hits": [
+     "fact:X24-sign.sat",
+     "fact:M59-mask.one",
+     "fact:X28-cover.erase",
+     "fact:M59-mask.crt",
+     "fact:X24-transfer.sieved"
+    ],
+    "mode": "some-terms",
+    "body_size": 35,
+    "selected": {}
+   }
+  ]
+ },
+ "a64be9e+en": {
+  "wright": [
+   "paper:X44-wright",
+   "work:arxiv:1408.0235"
+  ],
+  "clues": [
+   "kg:research-X41-characters",
+   "survey:X41-words"
+  ],
+  "edges": [
+   [
+    "fact:X41-words.compression",
+    "documented-by",
+    "kg:research-X41-characters"
+   ],
+   [
+    "fact:X41-words.matrix",
+    "documented-by",
+    "kg:research-X41-characters"
+   ],
+   [
+    "fact:X41-words.pack",
+    "documented-by",
+    "kg:research-X41-characters"
+   ],
+   [
+    "fact:X41-words.quotient",
+    "documented-by",
+    "kg:research-X41-characters"
+   ],
+   [
+    "fact:X41-words.square",
+    "documented-by",
+    "kg:research-X41-characters"
+   ],
+   [
+    "fact:X41-words.test",
+    "documented-by",
+    "kg:research-X41-characters"
+   ],
+   [
+    "fact:X44-audit.signs",
+    "documented-by",
+    "paper:X44-wright"
+   ]
+  ],
+  "diagnostics": {
+   "from_quotient": 0,
+   "from_id_to_R20": true,
+   "from_phrase_to_R20": false
+  },
+  "three_proposals": [
+   "M59",
+   "M61",
+   "M62",
+   "M63",
+   "M64",
+   "M65",
+   "M66",
+   "M67",
+   "X27",
+   "X28",
+   "X29",
+   "X30",
+   "X32",
+   "X34"
+  ],
+  "probes": [
+   {
+    "q": "哥德巴赫＋二次特征",
+    "hits": [
+     "note:03-post-GRH",
+     "note:02-compression-program",
+     "note:01-landscape",
+     "ref:codex-tasks/T18-omega-ladder.md",
+     "ref:codex-tasks/T2-Q1-chebyshev-pairs.md"
+    ],
+    "mode": "all-terms",
+    "body_size": 40,
+    "selected": {
+     "fact:X41-words.related": 2,
+     "fact:X41-words.test": 21
+    }
+   },
+   {
+    "q": "任意指定符号",
+    "hits": [
+     "note:14-long-quotient"
+    ],
+    "mode": "all-terms",
+    "body_size": 29,
+    "selected": {}
+   },
+   {
+    "q": "二次特征",
+    "hits": [
+     "fact:X41-words.test",
+     "fact:X41-words.pack",
+     "fact:X41-words.quotient",
+     "fact:X41-words.compression",
+     "fact:X41-words.matrix"
+    ],
+    "mode": "all-terms",
+    "body_size": 39,
+    "selected": {
+     "fact:X41-words.related": 2,
+     "fact:X41-words.test": 5,
+     "fact:X41-words.pack": 18,
+     "fact:X41-words.quotient": 21,
+     "fact:X41-words.compression": 24,
+     "fact:X41-words.matrix": 29
+    }
+   },
+   {
+    "q": "Legendre symbols",
+    "hits": [
+     "survey:X41-words",
+     "survey:X44-audit",
+     "paper:X41-index-w41leg-4",
+     "work:fa2634fca74df68f"
+    ],
+    "mode": "all-terms",
+    "body_size": 29,
+    "selected": {
+     "fact:X44-audit.signs": 3,
+     "fact:X41-words.related": 7,
+     "fact:X41-words.compression": 18,
+     "fact:X41-words.quotient": 20,
+     "fact:X41-words.matrix": 21,
+     "fact:X41-words.pack": 25
+    }
+   },
+   {
+    "q": "prescribed patterns",
+    "hits": [
+     "survey:M63-words",
+     "survey:M59-mask",
+     "survey:M60-lift",
+     "survey:X41-words",
+     "survey:M62-cross"
+    ],
+    "mode": "all-terms",
+    "body_size": 31,
+    "selected": {
+     "fact:X44-audit.signs": 28
+    }
+   },
+   {
+    "q": "Wright",
+    "hits": [
+     "fact:X44-audit.signs",
+     "survey:X44-audit",
+     "paper:X44-wright",
+     "work:arxiv:1408.0235",
+     "note:12-wild-proofs-atlas"
+    ],
+    "mode": "all-terms",
+    "body_size": 31,
+    "selected": {
+     "fact:X44-audit.signs": 1,
+     "paper:X44-wright": 2
+    }
+   },
+   {
+    "q": "平方类",
+    "hits": [
+     "survey:X41-words",
+     "work:arxiv:1609.03031",
+     "note:13-cofactor-sign-object",
+     "note:11-missing-definition",
+     "note:42-average-to-pointwise"
+    ],
+    "mode": "all-terms",
+    "body_size": 35,
+    "selected": {
+     "fact:X41-words.square": 2,
+     "fact:X41-words.related": 5,
+     "fact:X41-words.compression": 13,
+     "fact:X41-words.matrix": 17,
+     "fact:X41-words.pack": 24,
+     "fact:X41-words.quotient": 30
+    }
+   },
+   {
+    "q": "把素数子集写入模数",
+    "hits": [
+     "fact:M63-reserve.pnt",
+     "fact:M60-cube.trade",
+     "fact:M59-share.proper",
+     "fact:X27-pattern.max",
+     "fact:X22-mirror.prod"
+    ],
+    "mode": "some-terms",
+    "body_size": 38,
+    "selected": {}
+   },
+   {
+    "q": "prescribed Legendre symbols",
+    "hits": [
+     "survey:X41-words"
+    ],
+    "mode": "all-terms",
+    "body_size": 31,
+    "selected": {
+     "fact:X44-audit.signs": 3,
+     "fact:X41-words.related": 7,
+     "fact:X41-words.compression": 17,
+     "fact:X41-words.quotient": 19,
+     "fact:X41-words.matrix": 20,
+     "fact:X41-words.pack": 23,
+     "fact:X41-words.square": 28
+    }
+   },
+   {
+    "q": "给每个素数任取正负号",
+    "hits": [
+     "fact:X24-sign.sat",
+     "fact:M59-mask.one",
+     "fact:X28-cover.erase",
+     "fact:M59-mask.crt",
+     "fact:X24-transfer.sieved"
+    ],
+    "mode": "some-terms",
+    "body_size": 35,
+    "selected": {}
+   }
+  ]
+ }
+}

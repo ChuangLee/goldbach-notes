@@ -1,0 +1,8 @@
++9 X44 : take nonnegative support after the character projection, charge auxiliaries, distinguish zero support from zero coefficient | via:d00ff0 | src:experiments/X44/plan.json
+?9 X44 : support of the first two distinct columns covers both new dyadic bands | if:unchanged ordered kernel and addresses | settle:count exact zeros under B=2^19 and B=2^20 | src:experiments/X44/plan.json
+?3 X44 : first seven parity columns miss at least one of the unseen even targets | if:the two frozen batches together | settle:all 21 cross counts even in at least one new target | src:experiments/X44/plan.json
+~ X44 : first cross strictly positive in every new target, successive minima 265 and 509 | was:794d48 | outcome:hit | src:experiments/X44/results.json
+~ X44 : exactly one miss at 536232 in two new bands, every entry of the seven by seven matrix vanishes mod two | was:5d17f6 | outcome:hit | src:experiments/X44/checks.json
+> X44 : choose the modulus after the desired labels and all prime subsets are realizable, freeze it first and count only the rank of the possible labellings | fact:X44-audit.signs X44-audit.encode X44-audit.budget X44-audit.square | src:x/kg/research-X44.md
+> X44 : integer support of the same two coordinates retains 1172 of 4658 ordered pairs at the first parity miss with seven columns, prime shuffling still covers the whole range | fact:X44-audit.zero X44-audit.support X44-audit.null | src:experiments/X44/checks.json
++8 X44 : bound the loss of represented sums from invisible rows at a fixed budget, compare at equal input with ordinary sieve | fact:X44-audit.range X44-audit.near X44-audit.roles | src:x/kg/research-X44.md

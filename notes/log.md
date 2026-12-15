@@ -2303,3 +2303,9 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [A] R21 · bus 321 · x/rev/gen/R21/carriers.json · x/il/R21.il
 
 [A] R21b · bus 322 · x/kg/surveys/R21-novelty.json（R20、R21 灵感的前例补查）
+
+### [B] X44 · 赋号的量词与正计数，bus 312、315
+
+[证过] [两条路径](../x/kg/research-X44.md)把 X41 的筛余商空间接到任意赋号。放开素模数时可直接用 Wright 5.13，奇素数特例也能用旧 T18、笔记 07、12 拼出。指定表后每列至多有 2^d 种标记，d 为素数行商向量秩。图谱复查 `python3 -B x/kg grow fact:X41-words.quotient --to fact:X44-audit.encode`。
+
+[数值] [对照](../experiments/X44/RESULTS.md)。只给 X25 登记中文定理，原问题可带回赋号定理，英文卡需改用 Legendre symbols 等问法。X41 旧七列首次漏 536232，窗口内 4658 个有序素数对，七维矩阵全零，前两列整数计数 1172。九段 523264 个偶数前两列全过，置换后也全过。[推过] 补充 [A] 的 320，独立均匀字模型下第一交叉项全过的概率至少 98.29%。下一次先固定模数和真实查询成本，估零像删去的配对质量。

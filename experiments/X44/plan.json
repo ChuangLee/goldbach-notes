@@ -1,0 +1,11 @@
+{
+ "basis": "6cf4450, X41 characters.py. Same moduli, sieve, range, order of free bits and actual addresses. Do not fit any parameters to a target.",
+ "reference": [12,13,14,15,16,17,18],
+ "fresh": [19,20],
+ "band": "B=2^j. J=(B/8,3B/4), targets B/2<N<=B, N even.",
+ "layers": "Prime ground truth only after prediction. Count true empty, both endpoints code zero or unmatched, no distinct coordinates, nonempty but zero modulo 2,3,4. Compare support of the same cross products. Keep diagonal pairs separate.",
+ "contrast": "Frozen columns 1..k, k=1..7. Additional OR on each side, random thinning on primes at matched code multiplicities, a zero system, and synthetic labels with one center removed. No change to the research system.",
+ "predict": ["integer support for the first two distinct columns alone suffices on both fresh bands", "the 7-column parity test will fail at least once on both fresh bands combined"],
+ "stress": "Locate the first represented target missed by each reader. On the three old parity misses inspect all old counts, the full matrix, and witnesses. Determine whether 7 is required for these addresses or an artifact of the chosen reduction.",
+ "controls": "Fix parity and field separately. Compare literal zeros from intervals just outside the band of sums. Count additional cost in input characters and accessed factor primes."
+}

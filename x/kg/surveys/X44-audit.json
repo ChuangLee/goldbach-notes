@@ -1,0 +1,447 @@
+{
+ "id": "X44-audit",
+ "date": "2026-12-15",
+ "question": "筛余区间的特征标记能实现什么，哪一步会删去已经存在的表示？",
+ "targets": [
+  "X44",
+  "X41",
+  "X26",
+  "rev:R0"
+ ],
+ "aliases": [
+  "平方类独立",
+  "同时二次剩余与非剩余",
+  "prescribed Legendre symbols",
+  "simultaneous quadratic nonresidues",
+  "Boolean convolution",
+  "independent halves"
+ ],
+ "queries": [
+  "\"Goldbach\" \"Legendre symbols\" detecting primes \"quadratic nonresidues\" binary field convolution primes character sieve",
+  "\"Goldbach\" \"quadratic characters\" \"rough numbers\" prime factors sieve parity character sum primality linear algebra GF(2)",
+  "\"Goldbach\" \"Legendre symbol\" quadratic character \"semiprimes\" basis nonresidue December 2026 site:arxiv.org OR site:hexagonmath.org OR site:github.com",
+  "\"primality\" quadratic character pseudosquares all primes nonresidue \"cube root\" semiprime quadratic nonresidues sign Legendre test",
+  "\"primality test\" \"pseudosquares\" sieve Lukes Williams Wooding primality testing modular squares",
+  "prescribing Legendre symbols infinitely many primes with specified signs Chinese remainder theorem simultaneous quadratic characters",
+  "Boolean convolution existence count modular cancellation support sumsets nonnegative convolution randomized modulo prime algorithm paper",
+  "binary Goldbach verification 4 10^18 Oliveira e Silva Herzog Pardi PDF additive prime counts FFT convolutions",
+  "Goldbach primes Boolean convolution 计算 二次特征 哥德巴赫 二次剩余 检验 卷积",
+  "\"Boolean convolution\" \"sumset\" integer convolution set arxiv nonnegative convolution sumset witness support",
+  "\"Boolean convolution\" integers FFT zeros modular arithmetic arithmetic boolean convolution randomized sumset algorithm",
+  "\"parity problem\" \"Liouville\" primes even number prime factors sieve twin primes Tao 2007 Goldbach pretentious model quadratic character",
+  "\"sieve\" \"quadratic character\" \"parity\" Liouville function Goldbach Siegel zeros 1/3 products of two primes Bombieri",
+  "\"subset\" \"odd number\" perfect square product integers odd cardinality quadratic residues parity GF(2) prime factor Subsequence",
+  "\"square product\" primes \"Goldbach\" reflected rough numbers N-pq odd prime factors linear algebra arxiv",
+  "\"Goldbach\" \"Möbius\" \"squarefree\" \"logarithmic\" divisor correlations sharp truncation Goldbach N−n complementary divisors parity semiprime 2026",
+  "\"truncated divisor\" \"Goldbach\" \"Kloosterman\" sharp 2026 December logarithmic covariance 6/13 KenRui Lin arXiv Goldbach",
+  "\"Goldbach\" \"Möbius\" centered square root von Mangoldt parity even number prime factors two sided semiprime pairs",
+  "\"Quadratic residues and the combinatorics of sign multiplication\" odd subsets perfect square theorem nonresidues Wright 2008",
+  "\"quadratic non-residues\" \"odd\" subset \"square\" infinitely many primes Friedlander Wright Filaseta Richman proof arxiv Schinzel",
+  "\"simultaneous quadratic nonresidues\" \"odd\" perfect square theorem linear equations Legendre prescribed signs Friedlander Graham",
+  "\"quadratic residues\" \"non-residues\" primes simultaneously prescribed pattern finite set Legendre signature subsets linear algebra sets multiplicative square free products arxiv",
+  "\"simultaneous\" \"quadratic residues\" Wright choice of signs partition of positive integers prescribed signs pattern vector GF(2) arxiv",
+  "site:ams.org \"Empirical verification of the even Goldbach conjecture\" 4 10 18 pdf",
+  "site:arxiv.org Goldbach convolution fast Fourier transforms counting prime pairs Goldbach partitions generating function additive pair convolution",
+  "\"Goldbach\" \"Fast Fourier Transform\" representations primes nonnegative counts autoconvolution Goldbach partitions calculation",
+  "\"Goldbach\" \"parity\" binary convolution modulo 2 prime pairs generating function cancellations ordered pairs even coefficients prime",
+  "\"Elementary 6/13\" Goldbach KenRui Lin truncated logarithmic Möbius divisor sums 2026 theorem",
+  "\"Goldbach\" \"squarefree\" Möbius twisted large prime divisor \"truncated\" semiprime weighted cutoff site:hexagonmath.org OR site:hub.valency.io",
+  "\"Quadratic Residues and Non-Residues\" Steve Wright Theorem 4.12 problem odd cardinality arxiv",
+  "Wright \"A set of quadratic non-residues\" even cardinality square \"Grytczuk\" Skałba Schinzel lemma necessary sufficient product subset nonresidues",
+  "\"Quadratic residues\" \"odd cardinality\" square finite set non-residues Wright Piatetski arxiv Theorem",
+  "\"random\" \"rank\" \"bilinear forms\" finite fields random projections subspace rank testing Freivalds simultaneous orthogonal matrices random graph adjacency F2 isotropic subspaces",
+  "\"parity\" \"cancellation\" \"perfect matching\" modulo two isolation lemma randomized arithmetic Boolean Valiant Vazirani mulmuley vazirani matching matrix finite fields polynomial cancellation",
+  "\"Goldbach\" \"Legendre symbols\" arXiv algebraic prime pairs sieve \"Goldbach\" sign nonresidue binary polynomial products GF(2)",
+  "\"Goldbach\" \"quadratic nonresidue\" filter representation prime pairs Legendre 二元哥德巴赫 勒让德符号 平方筛 相乘 奇数个",
+  "\"Goldbach\" \"Boolean convolution\" support Goldbach characteristic two finite field quadratic characters Goldbach December 2026",
+  "\"Goldbach\" binary \"quadratic character\" residue primes Legendre symbol mod 2 convolution December 2026 site:hexagonmath.org",
+  "\"Goldbach\" \"logarithmic Möbius divisor sums\" truncated Goldbach correlations site:synapsesocial.com OR site:hexagonmath.org OR site:arxiv.org",
+  "\"Goldbach\" truncated divisor sum \"Kloosterman\" primes parity weighted semiprimes sharp cutoff \"Goldbach\" -Karatsuba arxiv.org",
+  "\"binary goldbach\" \"semiprimes\" pairs of semiprimes \"parity\" Möbius weights symmetrical complementary divisors square root cutoff 2026",
+  "\"Filaseta\" Richman quadratic residues 1989 sets containing quadratic residue modulo p primes nonresidue theorem 2 pdf Acta Arithmetica Linear algebra",
+  "von Mangoldt \"complementary divisors\" parity problem binary goldbach truncated square root Mobius sum Huang Li additive prime + prime reflection sieves logarithm complementary divisor",
+  "\"von Mangoldt\" Möbius \"sqrt\" prime pairs \"Goldbach\" divisor hyperbola parity Odlyzko truncated weighted divisor sum arxiv twin prime Goldston Yildirim",
+  "\"two semiprimes\" \"parity\" weighted \"Goldbach\" arxiv both E2+E2 semiprimes Waring Goldbach binary products sharp restricted",
+  "\"哥德巴赫\" \"二次非剩余\" 勒让德符号 筛法 猜想 素数 对 非剩余 卷积",
+  "\"哥德巴赫\" \"二次特征\" 素数对 筛去合数 特征二 反射 卷积 素数表示",
+  "\"Legendre\" \"binary Goldbach\" quadratic residues two primes additive basis arithmetic progressions quadratic characters Goldbach 2026 December 14 15 new arxiv site:github.com OR site:arxiv.org OR site:hexagonmath.org",
+  "site:research.google/blog accelerating scientific breakthroughs AI co-scientist supervisor agent Generation Reflection Ranking Evolution proximity meta review",
+  "site:arxiv.org supervisor AI co-scientist specialized agents Generation Ranking scientific discovery Google",
+  "site:deepmind.google AlphaEvolve program automatically evaluate evolutionary algorithm math LLM",
+  "\"Legendre\" \"Goldbach\"",
+  "\"quadratic character\" \"Goldbach\"",
+  "\"Goldbach\" \"Boolean convolution\""
+ ],
+ "scope": "对照可变模数与预先给定的模数表。以 j=12 到 18 为原样本，以 19、20 为外推。学术检索专用入口返回 403，另查普通网络、arXiv 原文、期刊与代码仓库。",
+ "next": "固定模数及选择成本，检验不可见素数对固定和的损失。",
+ "facts": [
+  {
+   "id": "signs",
+   "statement": "给定有限正整数集 S，能在 S 上任意指定符号并由无穷多个素模数的二次特征实现，当且仅当每个非空子集的乘积都不是平方。",
+   "scope": "S 固定非空，Legendre 符号逐点等于所给值。固定图样的素数相对密度在独立情形为 2^(-|S|)。",
+   "grade": "证过",
+   "locator": "Wright 定理 5.13、5.15",
+   "sources": [
+    "paper:X44-wright",
+    "paper:X44-sign"
+   ],
+   "targets": [
+    "X44",
+    "X41",
+    "X25",
+    "fact:X41-words.quotient"
+   ],
+   "relation": "component",
+   "steps": [
+    {
+     "from": "fact:X41-words.quotient",
+     "kind": "translate",
+     "move": "去掉相加的条件，交换固定的模数和待指定的素数行，问哪些符号向量可实现。",
+     "guard": "模数可另选，S 不随候选模数变化，先检查每个平方关系。"
+    }
+   ]
+  },
+  {
+   "id": "crt",
+   "statement": "给每枚不同奇素数 p 选定一位正负号。取 ℓ≡1 mod 4，并逐 p 指定 ℓ 为模 p 的某个相应剩余或非剩余。中国剩余定理和等差数列素数定理给无穷多这样的素数 ℓ，二次互反将 (ℓ/p) 变成 (p/ℓ)。",
+   "scope": "只用相异奇素数的特例。构造得到的剩余类模 4∏p，没有控制 ℓ 在预定的表中。",
+   "grade": "证过",
+   "locator": "X44 §2。T18 第 15 行，旧笔记 07 第 93 行与 12 第 023 项。",
+   "sources": [
+    "proof:T18-quartic",
+    "note:07-abc-leverage",
+    "note:12-wild-proofs-atlas",
+    "kg:research-X44"
+   ],
+   "targets": [
+    "X41",
+    "X44"
+   ],
+   "relation": "local",
+   "steps": [
+    {
+     "from": "fact:X41-words.quotient",
+     "kind": "translate",
+     "move": "把分母素数当作未知量，逐个分子写约束，先强制分母模四为一。",
+     "guard": "分子互异且均为奇素数。允许从无限等差数列中取模数。"
+    }
+   ]
+  },
+  {
+   "id": "encode",
+   "statement": "在哥德巴赫的筛余区间内，若允许按目标子集挑选模数，一个二次特征就能精确选出任意素数子集。",
+   "scope": "X41 的 B、z、J、Q 固定，T 是 J 内素数的任意子集。放开素模数大小和选择成本。不能推出预定的短模数表能实现任意标记。",
+   "grade": "证过",
+   "locator": "X44 §2",
+   "sources": [
+    "kg:research-X44",
+    "fact:X44-audit.crt"
+   ],
+   "targets": [
+    "X44",
+    "X41",
+    "fact:X41-words.quotient",
+    "fact:X41-words.test"
+   ],
+   "relation": "implied",
+   "steps": [
+    {
+     "from": "fact:X44-audit.signs",
+     "kind": "derive",
+     "move": "给全部候选因子赋正，其余只在所选素数上赋负。",
+     "guard": "筛余合数是两个指定因子之积，因子集合和候选素数不交。"
+    },
+    {
+     "from": "fact:X44-audit.crt",
+     "kind": "derive",
+     "move": "在小因子集和所选素数补集上取正号，在所选素数上取负号，筛余合数符号自动为正。",
+     "guard": "粗合数是两个小因子的乘积。小因子集和候选区间互不相交。"
+    }
+   ],
+   "map": {
+    "from": [
+     "fact:X44-audit.signs",
+     "fact:X41-words.quotient"
+    ],
+    "via": "取 S=Q∪(J 内所有素数)，ε 在 T 上为 −1，其余为 +1。由 5.13 取 ℓ>B，乘法性使每个筛余合数的符号为 +1。"
+   }
+  },
+  {
+   "id": "budget",
+   "statement": "固定模数后，一列在素数行上可取的标记数恰为 2^rank，其中 rank 为这些行的商向量秩。",
+   "scope": "X41 的列由 V 的正交补给出。独立选模数与在已知空间里选线性函数，量词不同。",
+   "grade": "证过",
+   "locator": "X44 §2",
+   "sources": [
+    "fact:X44-audit.encode",
+    "fact:X41-words.quotient",
+    "kg:research-X44"
+   ],
+   "targets": [
+    "X41",
+    "X44"
+   ],
+   "relation": "boundary",
+   "steps": [
+    {
+     "from": "fact:X44-audit.encode",
+     "kind": "break",
+     "move": "先冻结模数，再数列映射的像。",
+     "guard": "不能为所选子集补模数。"
+    }
+   ]
+  },
+  {
+   "id": "support",
+   "statement": "对同一批二值列，非负卷积取正支撑直接检测有无配对。非空的偶数项在模二计数中消失。",
+   "scope": "每列仅标记素数。零系数还可能来自投影消去端点或没有匹配的两列。",
+   "grade": "证过",
+   "locator": "X44 §3",
+   "sources": [
+    "fact:X41-words.matrix",
+    "paper:X44-bool",
+    "paper:X44-parity",
+    "paper:X30-Tao",
+    "kg:research-X44"
+   ],
+   "targets": [
+    "X41",
+    "X44",
+    "rev:R0"
+   ],
+   "relation": "component",
+   "steps": [
+    {
+     "from": "fact:X41-words.matrix",
+     "kind": "translate",
+     "move": "保留相同的端点与列，改用整数卷积的正支撑。",
+     "guard": "只读存在性时可换，二元秩结论另算。"
+    }
+   ]
+  },
+  {
+   "id": "zero",
+   "statement": "536232 的七维模二矩阵为零，同一窗口有 4658 个有序素数对，第一、二列的整数系数为 1172。",
+   "scope": "七维内任意线性换基仍为零。第八维恢复到秩 2。2050 至 1048576 上 523264 个偶数的第一、二列交叉计数全正。",
+   "grade": "数值",
+   "locator": "X44 §3，checks.json 与 results.json",
+   "sources": [
+    "kg:research-X44",
+    "fact:X41-words.test",
+    "fact:X44-audit.support",
+    "paper:X44-verify"
+   ],
+   "targets": [
+    "X44",
+    "X41",
+    "fact:X41-words.matrix"
+   ],
+   "relation": "local",
+   "steps": [
+    {
+     "from": "fact:X44-audit.support",
+     "kind": "test",
+     "move": "固定旧的核基顺序，逐项比较覆盖范围。",
+     "guard": "新样本为 j=19、20，素数标记只在结算与对照开启。"
+    },
+    {
+     "from": "fact:X41-words.test",
+     "kind": "break",
+     "move": "原七列向接下来的两段外推。",
+     "guard": "只否定同一七列到该范围的外推。"
+    }
+   ]
+  },
+  {
+   "id": "null",
+   "statement": "已知素数行后赋独立均匀二进制字，第一交叉项为空的概率是 (9/16)^r(3/4)^d。全部交叉项为偶的概率和 2^(-k(k−1)/2) 相差至多 4^(−r)。",
+   "scope": "r 是固定和上的非中点无序素数对数，d 标记中点。只作对照，真实特征未假设独立。",
+   "grade": "推过",
+   "locator": "X44 §4 与 R20b",
+   "sources": [
+    "kg:research-X44",
+    "fact:X44-audit.zero",
+    "il:aca2fc",
+    "bus:320"
+   ],
+   "targets": [
+    "X41",
+    "X44"
+   ],
+   "relation": "local",
+   "steps": [
+    {
+     "from": "fact:X44-audit.zero",
+     "kind": "test",
+     "move": "保留素数行，先置换再计算独立随机模型。",
+     "guard": "两组对照调用了真素性。"
+    }
+   ]
+  },
+  {
+   "id": "square",
+   "statement": "有限正整数集能在无穷多个素模数下同时取非剩余，等价于不存在奇数个元素的乘积为平方。",
+   "scope": "全负赋值的判据。X41 在粗补数中用 Ω 奇偶和奇平方积识别含半素数的组合，方向与对象有别。",
+   "grade": "证过",
+   "locator": "Wright 定理 4.12 与 X44 §2",
+   "sources": [
+    "paper:X44-wright",
+    "paper:X41-squares",
+    "fact:X41-words.square",
+    "kg:research-X44"
+   ],
+   "targets": [
+    "X25",
+    "X41",
+    "X44",
+    "rev:RXodd"
+   ],
+   "relation": "component"
+  },
+  {
+   "id": "range",
+   "statement": "后续查固定短模数表如何限制素数行落入零像的情形，先把模数规模、真实查询次数和已知素数输入逐项对齐。",
+   "scope": "伪平方、固定分母的小整数、特殊素数序列和等差数列的符号模式给相邻问题。",
+   "grade": "灵感",
+   "locator": "X44 §5",
+   "sources": [
+    "fact:X44-audit.budget",
+    "paper:X41-pseudo",
+    "paper:X44-least",
+    "paper:X44-ps",
+    "paper:X44-ap",
+    "kg:research-X44"
+   ],
+   "targets": [
+    "X44",
+    "X41"
+   ],
+   "relation": "lead",
+   "steps": [
+    {
+     "from": "fact:X44-audit.budget",
+     "kind": "branch",
+     "move": "测试同一批模数下的不可见素数和固定和的共同损失。",
+     "guard": "不给标记预先读取待筛区间素性。"
+    }
+   ]
+  },
+  {
+   "id": "roles",
+   "statement": "在提交 154849e 的实验目录里有 14 份 team.json 同时留有正向、反向、对手提案。X41 前例表有指定模式的检索词，未记录 Wright 定理。",
+   "scope": "回件数不等同独立模型数。外部系统的分工只作参照。",
+   "grade": "数值",
+   "locator": "X44 §1 与 trace.py",
+   "sources": [
+    "kg:research-X44",
+    "kg:research-pulse",
+    "survey:X41-words",
+    "paper:X44-team",
+    "paper:X44-evolve",
+    "paper:X44-agents"
+   ],
+   "targets": [
+    "X26",
+    "X41",
+    "X44"
+   ],
+   "relation": "local"
+  },
+  {
+   "id": "near",
+   "statement": "平移素数、谱覆盖、稀疏卷积、秩压缩和反射型估计的相邻记录中，未核到 X41 固定选择下对每个偶数的非消失，也未核定这套组合的优先权。",
+   "scope": "只按实际打开或检索结果所示范围记录。X41 的高层折叠和端点估计仍各自带条件。",
+   "grade": "灵感",
+   "locator": "X44 §5 与本表阅读记录",
+   "sources": [
+    "kg:research-X44",
+    "paper:X41-lin",
+    "paper:X39-ap",
+    "paper:X39-road",
+    "paper:X39-du",
+    "paper:Centered-segments",
+    "paper:X44-c0",
+    "paper:X44-c1",
+    "paper:X44-shift",
+    "paper:X44-l0",
+    "paper:X44-l1",
+    "paper:X44-f8",
+    "paper:X44-bool3",
+    "paper:X44-sq8",
+    "paper:X44-moeb0",
+    "paper:X44-moeb1",
+    "paper:X44-moeb14",
+    "paper:X44-review",
+    "paper:X44-conv0",
+    "paper:X44-conv5",
+    "paper:X44-sharp5",
+    "paper:X44-poly",
+    "paper:X44-rank",
+    "paper:X44-tensor5",
+    "paper:X44-gt1",
+    "paper:X44-rich0",
+    "paper:X44-fold3",
+    "paper:X44-fold4",
+    "paper:X44-cn1",
+    "paper:X44-cn2",
+    "paper:X44-cn7"
+   ],
+   "targets": [
+    "X41",
+    "X44"
+   ],
+   "relation": "rejected"
+  }
+ ],
+ "reading_log": {
+  "read": [
+   "paper:X44-c0",
+   "paper:X44-c1",
+   "paper:X44-shift",
+   "paper:X44-l0",
+   "paper:X44-l1",
+   "paper:X44-least",
+   "paper:X44-verify",
+   "paper:X44-f8",
+   "paper:X44-bool",
+   "paper:X44-bool3",
+   "paper:X44-parity",
+   "paper:X44-sq8",
+   "paper:X44-moeb0",
+   "paper:X44-moeb1",
+   "paper:X44-moeb14",
+   "paper:X44-sign",
+   "paper:X44-ps",
+   "paper:X44-ap",
+   "paper:X44-review",
+   "paper:X44-conv0",
+   "paper:X44-conv5",
+   "paper:X44-sharp5",
+   "paper:X44-poly",
+   "paper:X44-wright",
+   "paper:X44-rank",
+   "paper:X44-tensor5",
+   "paper:X44-gt1",
+   "paper:X44-rich0",
+   "paper:X44-fold3",
+   "paper:X44-fold4",
+   "paper:X44-cn1",
+   "paper:X44-cn2",
+   "paper:X44-cn7",
+   "paper:X44-team",
+   "paper:X44-evolve",
+   "paper:X44-agents"
+  ],
+  "reused": [
+   "paper:X30-Tao",
+   "paper:X41-squares",
+   "paper:X41-pseudo",
+   "paper:X41-lin",
+   "paper:X39-ap",
+   "paper:X39-road",
+   "paper:X39-du",
+   "paper:Centered-segments"
+  ],
+  "pending": []
+ }
+}
