@@ -377,3 +377,9 @@ python3 x/kg think run term:probe49-right
 `think review` 读 `reviews.jsonl`，四种简报只发所需输入，不启动智能体。`think panel FILE|-` 接受 `{"worlds":["a","b","c"],"tests":[["x",[0,1,1],2],["y",[1,0,1],3]]}`。每题按列给出所有候选的可比较预测，末项为负载，缺省 1。可加 `"peak":2` 限单题上限、`"minimize_load":true` 在最少问数内再降总量、`"against":"a"` 仅判这一条。`complete=false` 时保留了分不开的相关候选，返回问题集只分开题库内可区分者。穷尽求解适合小表。
 
 `think pack` 的词典在引用地址达到 4000 时将该行完整边表保留原文，别的行仍可用短地址。用 `think unpack` 读取，不跨快照复用行号。词元紧时用 `--papers text` 保留全文与预印本卡，或 `--papers none` 保留判断和操作再逐项取出处。文献卡号写 `reading_log`，待研究的问题与排除理由可另放 `reading_notes`。
+
+## 从不可区分的世界出题
+
+用 `python3 x/kg think blind` 取现树上的题和固定材料上的对手。`inventory_only` 只计库存。取 `think blind visible rev:AG53` 看哪项输入缺失，`think blind together o:I7` 看同一背景下不能同时改变的任务组，`think blind term:root term:census51` 看两条推演的共同原件。`think blind -` 接 JSON，输出分组、反例、新公式或干预计划。[操作与输入格式](research-X51.md)　[按问题找实验](../../experiments/X51/RESULTS.md)　[算子表](operations.json)
+
+高密度工作包可先用 `python3 x/kg think pack --papers none --tokens 128000`。保留 IL、判断、工具、程序、规律、项的指定字段和包内关系，独立文献卡回到图谱查。相同适用域、相同文献字段允许反向指到已出现的槽，编号和边仍各自独立。用 `think unpack` 恢复。词元依 `o200k_base` 实测，预算约束整个输出，随内容变化重测。仅需开题时用 `think open --bytes 96000` 或 `think pack --tier front` 给推演留空间。
