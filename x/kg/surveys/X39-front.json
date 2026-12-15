@@ -1,0 +1,220 @@
+{
+ "id": "X39-front",
+ "date": "2026-12-15",
+ "question": "社区新任务与本树已有缺口怎样相接？",
+ "targets": [
+  "X39",
+  "rev:EO",
+  "rev:LL",
+  "rev:MKcenter"
+ ],
+ "aliases": [
+  "知乎",
+  "2115910517739082842",
+  "Goldbach Research",
+  "OurGoldbachProofs",
+  "goldbach-proofs",
+  "C1SmoothParityGap",
+  "fixed even",
+  "Vilenkin",
+  "社区进展",
+  "反射筛",
+  "mixed cusp"
+ ],
+ "queries": [
+  "https://zhuanlan.zhihu.com/p/2115910517739082842",
+  "CGandGameEngineLearner/goldbach-proofs research/gaps.json",
+  "OurGoldbachProofs/unfinished_files_for_sharing fixed-even",
+  "\"Goldbach\" \"complementary divisor\" parity 2026 site:hexagonmath.org December 2026 lower bound one sided"
+ ],
+ "scope": "知乎帖作为入口。核对上游 gaps 固定快照、主仓路线、社区未完成稿和跨基估计。任务状态取自该快照。",
+ "next": "对光滑窗固定权、归一和目标，用一边的小因子行测试危险的混合项。",
+ "facts": [
+  {
+   "id": "zhihu",
+   "statement": "从特征二、Liouville、EPS、特殊素数及跨题成果追到发布库、主仓或手稿。",
+   "scope": "帖子充当目录。逐条数学条件取原件，复用以分项记录为准。",
+   "grade": "灵感",
+   "relation": "lead",
+   "locator": "12 月 15 日读取，原帖各项目及仓库链接",
+   "sources": [
+    "paper:X39-zhihu"
+   ],
+   "targets": [
+    "X39"
+   ]
+  },
+  {
+   "id": "snapshot",
+   "statement": "压缩图 1406→1453，59→64 轨。原 1406 条压缩行逐项相同。新增含高斯双点 6、高阶一致性 7、小域 14、薄素数 12、跨基配对 3、比值 3、有号因子窗 2。",
+   "scope": "claims_closed 标记合计 11，新增 47 条里为零。这是任务表状态，不能据此推断其他库证明的状态。",
+   "grade": "数值",
+   "relation": "component",
+   "locator": "877763f2，gaps、tracks，对照本地 7cdbc5d · blob 805593cfb584",
+   "sources": [
+    "paper:X39-snapshot"
+   ],
+   "targets": [
+    "gp:gaussian-two-point-elliott",
+    "gp:higher-uniformity-multiplicative",
+    "gp:small-field-polynomial-goldbach",
+    "gp:thin-prime-goldbach-exceptions",
+    "gp:vilenkin-dirichlet-pairing",
+    "gp:ratios-conditional",
+    "gp:signed-factor-windows"
+   ]
+  },
+  {
+   "id": "c1",
+   "statement": "上游将单点目标压到固定对称 w 和同组截高、导子下的 |1+Q_N|≥(log log N)^(−1/6)。可对照本地 EO 奇偶能量差。",
+   "scope": "这是 GRH 路线的开放充分条件。非负性可容许漏点，不同窗的数值不能拼接。",
+   "grade": "灵感",
+   "relation": "lead",
+   "locator": "1.zh.md §1.1.2–1.1.4，4144ee05 · blob 27b3fbdda619",
+   "sources": [
+    "paper:X39-c1"
+   ],
+   "targets": [
+    "rev:EO",
+    "rev:LL",
+    "gp:ratios-conditional"
+   ]
+  },
+  {
+   "id": "cusp",
+   "statement": "E_*≥−.001 的块请求再省 .09 次幂，限定真实双频率与行列式生成的第一列，同时保留 k、gfΔ 的符号和模 b 相位。",
+   "scope": "上游开放。任意列模型、抹去相位或只估一个 b 均未交付原要求。",
+   "grade": "灵感",
+   "relation": "lead",
+   "locator": "3.zh.md §3.5.1，4144ee05 · blob d7d558a3e793",
+   "sources": [
+    "paper:X39-cusp"
+   ],
+   "targets": [
+    "rev:DCH",
+    "rev:SCdist",
+    "gp:signed-factor-windows"
+   ]
+  },
+  {
+   "id": "ll",
+   "statement": "S 极化会推出偶差素数对渐近。稿件另报 GRH(N) 下 N=2^15 至 2^18 的四个有限范数下界。",
+   "scope": "有限模数不能否定充分大 N 的版本。优先比较一个指定窗的二次型。",
+   "grade": "推过",
+   "relation": "boundary",
+   "locator": "v1，摘要 (1)(2)",
+   "sources": [
+    "paper:X39-ll"
+   ],
+   "targets": [
+    "rev:LL",
+    "rev:EO",
+    "gp:li-liu-spectral"
+   ]
+  },
+  {
+   "id": "vdp",
+   "statement": "模 b^k 本原 Dirichlet 特征对 Vilenkin 数字基的支撑不确定性可作结构约束。",
+   "scope": "逐位指数收缩和稀疏集合的幂省在该版 Lean 装配中仍需十项社区输入。",
+   "grade": "推过",
+   "relation": "boundary",
+   "locator": "README，任意底数、支撑不确定性与装配 · blob f87df2422a2e",
+   "sources": [
+    "paper:X39-vdp"
+   ],
+   "targets": [
+    "gp:vilenkin-dirichlet-pairing",
+    "rev:SCscreen"
+   ]
+  },
+  {
+   "id": "road",
+   "statement": "从研究计划区分目标、归约和依赖。",
+   "scope": "变动的路线说明不充当完成标记。",
+   "grade": "灵感",
+   "relation": "lead",
+   "locator": "research/ROADMAP.md · blob c2b0f6e0dd6e",
+   "sources": [
+    "paper:X39-road"
+   ],
+   "targets": [
+    "X39"
+   ]
+  },
+  {
+   "id": "main",
+   "statement": "主仓入口，成果另有独立发布包和社区手稿。",
+   "scope": "只对本轮所列原件、清单作分类。",
+   "grade": "灵感",
+   "relation": "lead",
+   "locator": "README，项目总入口 · blob e3d9565a8829",
+   "sources": [
+    "paper:X39-main"
+   ],
+   "targets": [
+    "X39"
+   ]
+  },
+  {
+   "id": "anon",
+   "statement": "按全尺度估计、条件归约、小有限域和例外集四条线追到各分稿。",
+   "scope": "手稿总目录与各子仓的 Lean 验收分读。",
+   "grade": "灵感",
+   "relation": "lead",
+   "locator": "README，00、11、17、18 号目录 · blob c156332a67ea",
+   "sources": [
+    "paper:X39-anon"
+   ],
+   "targets": [
+    "X39"
+   ]
+  },
+  {
+   "id": "intermediate",
+   "statement": "保留 Walsh 跨基与小特征资料入口。",
+   "scope": "阶段性稿件，后续范围分别查 Vilenkin 及 17 号稿。",
+   "grade": "灵感",
+   "relation": "lead",
+   "locator": "README，08–10 · blob fc976f718100",
+   "sources": [
+    "paper:X39-intermediate"
+   ],
+   "targets": [
+    "gp:vilenkin-dirichlet-pairing",
+    "gp:small-field-polynomial-goldbach"
+   ]
+  },
+  {
+   "id": "dist",
+   "statement": "R20 问的 Liu–Park–Song 3.2 剩余类极大值已经由 X27 在出版版核对。",
+   "scope": "仍需固定指数格、端点差、非负权包边带。",
+   "grade": "推过",
+   "relation": "component",
+   "locator": "X27-pattern.max 与 X22-mirror.prod",
+   "sources": [
+    "fact:X27-pattern.max",
+    "fact:X22-mirror.prod"
+   ],
+   "targets": [
+    "rev:SCdist",
+    "X22"
+   ]
+  }
+ ],
+ "reading_log": {
+  "read": [
+   "paper:X39-zhihu",
+   "paper:X39-snapshot",
+   "paper:X39-c1",
+   "paper:X39-cusp",
+   "paper:X39-ll",
+   "paper:X39-vdp",
+   "paper:X39-road",
+   "paper:X39-main",
+   "paper:X39-anon",
+   "paper:X39-intermediate"
+  ],
+  "reused": [],
+  "pending": []
+ }
+}

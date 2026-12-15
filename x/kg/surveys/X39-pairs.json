@@ -1,0 +1,266 @@
+{
+ "id": "X39-pairs",
+ "date": "2026-12-15",
+ "question": "双边截断冯·曼戈尔特和能否把逐目标问题交给纯合数配对？",
+ "targets": [
+  "X39",
+  "X18",
+  "X19",
+  "X21",
+  "rev:EVcenter",
+  "rev:RFbase"
+ ],
+ "aliases": [
+  "截断冯芒戈尔特",
+  "Goldston–Yıldırım",
+  "Λ_R",
+  "truncated divisor sums",
+  "semiprime",
+  "半素数对",
+  "E2+E2",
+  "两端合数",
+  "双合数",
+  "固定和",
+  "composite pair",
+  "signed box",
+  "错位"
+ ],
+ "queries": [
+  "\"Goldbach\" \"reflected\" primes 2026 December Möbius cofactor log-weighted small divisor parity Goldbach sieve",
+  "\"Goldbach\" \"E2 + E2\" semiprimes every even integer two semiprimes products of exactly two primes theorem parity problem 2026",
+  "\"Goldbach\" \"composites\" \"truncated\" von Mangoldt correlation sum two almost primes Λ_R Goldston Yildirim parity residual Goldbach",
+  "\"binary Goldbach\" two almost primes at most two each E2 E2 semiprime 2026 parity",
+  "\"truncated divisor sums\" correlations Goldston Yildirim Λ_R pair correlation primes Bombieri Vinogradov integers k=2",
+  "\"sum of two semiprimes\" fixed even integer Goldbach E2 products two primes semiprimes binary problem",
+  "modular hyperbola"
+ ],
+ "scope": "固定偶数、严格对称中窗、有序计数。分离文献原型、局部恒等式、解析估计、数值与合成标签。",
+ "next": "在 aq+br=N 上只计两端最小因子可见的半素数，单列全体异号合数损失。核查是否有足够常数余量。",
+ "facts": [
+  {
+   "id": "gy",
+   "statement": "Λ_R(n)=Σ_{d|n,d≤R} μ(d)log(R/d)。双截断按最小公倍数求和，混合项交给 BV。",
+   "scope": "原文以平移相关为主。固定反射的局部因子和一致性在本轮单独核算。",
+   "grade": "推过",
+   "relation": "component",
+   "locator": "§1 (1.1) 和混合相关",
+   "sources": [
+    "paper:X39-gy"
+   ],
+   "targets": [
+    "X18",
+    "X19",
+    "X39"
+   ]
+  },
+  {
+   "id": "e22",
+   "statement": "检索到半素数加半素数的平滑分块计数主张。",
+   "scope": "所读陈述没有同时给定最小因子截断、两端对数权与异号合数损失。仅有表示存在也不足。",
+   "grade": "灵感",
+   "relation": "rejected",
+   "locator": "v1，定理 1 与权函数说明",
+   "sources": [
+    "paper:X39-e22"
+   ],
+   "targets": [
+    "X19",
+    "X39"
+   ]
+  },
+  {
+   "id": "offtarget",
+   "statement": "反射筛、近孪生素数、等差数列、有限核验及半素数讨论的题录未提供所需联合估计。",
+   "scope": "仅排除检索片段直接命中。",
+   "grade": "灵感",
+   "relation": "rejected",
+   "locator": "反射与半素数检索，题录卡",
+   "sources": [
+    "paper:X39-index-w-8",
+    "paper:X39-index-w-11",
+    "paper:X39-index-w-13",
+    "paper:X39-index-w3-1",
+    "paper:X39-index-w3-5",
+    "paper:X39-index-w3-6",
+    "paper:X39-index-w3-7",
+    "paper:X39-index-w3-10",
+    "paper:X39-index-w3-11",
+    "paper:X39-index-w3-13",
+    "paper:X39-index-w3-15",
+    "paper:X39-index-w4-3",
+    "paper:X39-index-w4-7",
+    "paper:X39-index-w4-11"
+   ],
+   "targets": [
+    "X39"
+   ]
+  },
+  {
+   "id": "identity",
+   "statement": "严格对称中窗，A=Λ_R，c=log R，C=A−cP。c²[P,P]=[C,C]−T，其中 T=[A,A]−2c[A,P]。只留两端各有一个小因子的半素数贡献并扣全部异号合数项，得 W≤[C,C]。",
+   "scope": "N>4R，R≥2，含素数平方。W>T 是逐目标充分条件。",
+   "grade": "证过",
+   "relation": "local",
+   "locator": "X39 §2",
+   "sources": [
+    "kg:research-X39",
+    "kg:research-even",
+    "paper:X39-gy"
+   ],
+   "targets": [
+    "X18",
+    "X19",
+    "X22",
+    "rev:EVcenter"
+   ]
+  },
+  {
+   "id": "threshold",
+   "statement": "取 R=⌊N^α⌋，固定 0<α<1/2，T/(𝔖(N)X)=1−2α+o(1)。α=9/20 时只需 W 的同一归一下极限超过 1/10。",
+   "scope": "端点以 CRT、最大端点 BV 和固定对数矩处理。下界仍待取得。",
+   "grade": "推过",
+   "relation": "local",
+   "locator": "X39 §3",
+   "sources": [
+    "kg:research-X39",
+    "paper:KT-BV",
+    "paper:X39-gy",
+    "fact:X39-pairs.identity"
+   ],
+   "targets": [
+    "X19",
+    "rev:SHmid",
+    "rev:EVcenter"
+   ]
+  },
+  {
+   "id": "common",
+   "statement": "令 C_i=A_i−c_i P。给定全部短除数积与单端混合项后，[C_i/c_i,C_j/c_j] 的未知部分逐格等于同一 [P,P]。系数和为零的对比一并消去了目标。",
+   "scope": "同一 N、同一对称窗，只针对线性汇总。",
+   "grade": "证过",
+   "relation": "local",
+   "locator": "X39 §2",
+   "sources": [
+    "kg:research-X39",
+    "fact:X39-pairs.identity"
+   ],
+   "targets": [
+    "X19",
+    "X22",
+    "rev:SCdist"
+   ]
+  },
+  {
+   "id": "inverse",
+   "statement": "写两端为最小因子乘余因子 au,bv。g=(u,v) 必整除 N，对 a 在模 v/g 下求逆再检查 b。α=9/20 的 W 中去掉 g>N^(1/20) 成本 o(N)，其余每格至多一个解。",
+   "scope": "对异号项用负端 Ω≥3，保留 g>1 的小公因子。",
+   "grade": "推过",
+   "relation": "local",
+   "locator": "X39 §4",
+   "sources": [
+    "kg:research-X39",
+    "kg:research-inverse",
+    "paper:IS-inverse",
+    "paper:BC-inverse",
+    "paper:Pascadi-inverse"
+   ],
+   "targets": [
+    "X22",
+    "rev:SCdist",
+    "rev:SCbalanced"
+   ]
+  },
+  {
+   "id": "trial",
+   "statement": "全部半素数对在两个截止下分别过 8/16、16/16。换 16 个新 N 只计可见半素数对过 16/16。三项同模错位均给相同通过数。",
+   "scope": "固定样本，逐地址重算 T。另有 36 处交换保持短因子和混合项而改变标签配对。",
+   "grade": "数值",
+   "relation": "local",
+   "locator": "X39 §5，pairs.json、visible.json",
+   "sources": [
+    "kg:research-X39",
+    "fact:X39-pairs.identity"
+   ],
+   "targets": [
+    "X19",
+    "X22"
+   ]
+  },
+  {
+   "id": "loss",
+   "statement": "6 张小表逐地址复原。N=840、R=20 时只取互素余因子漏去 16 项异号中的 12 项，首例 231+609，g=7。",
+   "scope": "N=1504、R=26 时正项也有 2 个非互素项。",
+   "grade": "数值",
+   "relation": "local",
+   "locator": "X39 §5，inverse.json",
+   "sources": [
+    "kg:research-X39",
+    "fact:X39-pairs.inverse"
+   ],
+   "targets": [
+    "X22",
+    "rev:SCbalanced"
+   ]
+  },
+  {
+   "id": "flags",
+   "grade": "证过",
+   "relation": "local",
+   "statement": "Z 为无 2..R 因子的指示，V=A−cZ。短因子读数给出 B=[V,V]−2c[Z,V₋]≤[C,C]。写 E=Z−P，则 c²[P,P]−(B−T)=c²[E,E]+2c([E,V₊]+[P,V₋])。",
+   "scope": "B 只查短因子。有限门槛 T 还读单端素数。",
+   "locator": "X39 §4",
+   "sources": [
+    "kg:research-X39",
+    "fact:X39-pairs.identity"
+   ],
+   "targets": [
+    "X19",
+    "X22",
+    "rev:SCbalanced"
+   ]
+  },
+  {
+   "id": "flags-test",
+   "grade": "数值",
+   "relation": "local",
+   "statement": "固定 9/20，B>T 在原 16 例通过 13 个，在新 16 例通过 11 个，同模轮换为 14、6。",
+   "scope": "两批变化方向不同。",
+   "locator": "X39 §5，flags.json",
+   "sources": [
+    "kg:research-X39",
+    "fact:X39-pairs.flags"
+   ],
+   "targets": [
+    "X19",
+    "X22"
+   ]
+  }
+ ],
+ "reading_log": {
+  "read": [
+   "paper:X39-gy",
+   "paper:X39-e22",
+   "paper:X39-index-w-8",
+   "paper:X39-index-w-11",
+   "paper:X39-index-w-13",
+   "paper:X39-index-w3-1",
+   "paper:X39-index-w3-5",
+   "paper:X39-index-w3-6",
+   "paper:X39-index-w3-7",
+   "paper:X39-index-w3-10",
+   "paper:X39-index-w3-11",
+   "paper:X39-index-w3-13",
+   "paper:X39-index-w3-15",
+   "paper:X39-index-w4-3",
+   "paper:X39-index-w4-7",
+   "paper:X39-index-w4-11"
+  ],
+  "reused": [
+   "paper:KT-BV",
+   "paper:IS-inverse",
+   "paper:BC-inverse",
+   "paper:Pascadi-inverse"
+  ],
+  "pending": []
+ }
+}

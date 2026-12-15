@@ -1,0 +1,245 @@
+{
+ "id": "X39-side",
+ "date": "2026-12-15",
+ "question": "同批公开项目有哪些可用的构造与排除项？",
+ "targets": [
+  "X39"
+ ],
+ "aliases": [
+  "Erdős",
+  "Skolem",
+  "高斯素数",
+  "光滑数",
+  "OEIS",
+  "Leck",
+  "Kellner",
+  "Our-Proof-Nero",
+  "社区旁支"
+ ],
+ "queries": [
+  "OurGoldbachProofs repositories",
+  "Goldbach-Proofs repositories",
+  "OurGoldbachProofs/anon-manuscript README"
+ ],
+ "scope": "按社区公开仓库的 README 和目录记录外围问题，标明与整数逐目标问题的距离。",
+ "next": "优先保留能在固定和上给新检验或精确反例的成果。",
+ "facts": [
+  {
+   "id": "smooth",
+   "statement": "固定 α>0，长度 √x/(log x)^δ 的每个充分靠后区间有 x^α 光滑数，δ 独立于 α。",
+   "scope": "适合生成受限因子样本，未约束反射端。",
+   "grade": "灵感",
+   "relation": "analogy",
+   "locator": "README，项目与结果说明 · blob 4e97f7a00a24",
+   "sources": [
+    "paper:X39-smooth"
+   ],
+   "targets": [
+    "X18",
+    "X20"
+   ]
+  },
+  {
+   "id": "squares",
+   "statement": "a+bi 可表为五个奇高斯素数平方和，当且仅当 a 奇且 4|b。",
+   "scope": "局部可容许性可比，变量数与环不同。",
+   "grade": "灵感",
+   "relation": "analogy",
+   "locator": "README，项目与结果说明 · blob d6ec664cac84",
+   "sources": [
+    "paper:X39-squares"
+   ],
+   "targets": [
+    "gp:gaussian-two-point-elliott"
+   ]
+  },
+  {
+   "id": "nero",
+   "statement": "目录包含连续素数间隔排序、Bays 与 Goel 轨道交等分稿。",
+   "scope": "仅目录及原帖，排序频率与给定和不同。",
+   "grade": "灵感",
+   "relation": "rejected",
+   "locator": "README，项目与结果说明 · blob e3a458fd27c1",
+   "sources": [
+    "paper:X39-nero"
+   ],
+   "targets": [
+    "X39"
+   ]
+  },
+  {
+   "id": "erdos953",
+   "statement": "圆盘内规避整数距离的集合面积有平方根量级下界。",
+   "scope": "几何构造，与素数逐目标无直接转移。",
+   "grade": "灵感",
+   "relation": "rejected",
+   "locator": "README，项目与结果说明 · blob eefc8e81261b",
+   "sources": [
+    "paper:X39-erdos953"
+   ],
+   "targets": [
+    "X39"
+   ]
+  },
+  {
+   "id": "erdos811",
+   "statement": "项目验收聚焦充分大图上的彩虹 C₆。",
+   "scope": "环形图案可比，算术边约束另需证明。",
+   "grade": "灵感",
+   "relation": "rejected",
+   "locator": "README，项目与结果说明 · blob 504fbf6a124a",
+   "sources": [
+    "paper:X39-erdos811"
+   ],
+   "targets": [
+    "X39"
+   ]
+  },
+  {
+   "id": "skolem",
+   "statement": "整数递推任意正阶的零集能有效给成有限集与有限条算术级数之并，仓库标明已有在先工作。",
+   "scope": "固定阶复杂度结论另见手稿。",
+   "grade": "灵感",
+   "relation": "rejected",
+   "locator": "README，项目与结果说明 · blob 37c73bfc3c4d",
+   "sources": [
+    "paper:X39-skolem"
+   ],
+   "targets": [
+    "X39"
+   ]
+  },
+  {
+   "id": "skolem-note",
+   "statement": "手稿另给固定阶确定性多项式时间论证。",
+   "scope": "不能把有效零集的 Lean 验收自动给予复杂度部分。",
+   "grade": "灵感",
+   "relation": "rejected",
+   "locator": "README，项目与结果说明 · blob fa0d8890e51a",
+   "sources": [
+    "paper:X39-skolem-note"
+   ],
+   "targets": [
+    "X39"
+   ]
+  },
+  {
+   "id": "kellner",
+   "statement": "Dₙ=rad(n+1) 的九个正整数解分类。",
+   "scope": "分母的精确筛选，非二元和式。",
+   "grade": "灵感",
+   "relation": "rejected",
+   "locator": "README，项目与结果说明 · blob b4ff54ff4781",
+   "sources": [
+    "paper:X39-kellner"
+   ],
+   "targets": [
+    "X39"
+   ]
+  },
+  {
+   "id": "oeis",
+   "statement": "Manyama 的两项排列计数猜想，闭式与生成函数。",
+   "scope": "组合计数不带素性。",
+   "grade": "灵感",
+   "relation": "rejected",
+   "locator": "README，项目与结果说明 · blob 35a8c16e0ac6",
+   "sources": [
+    "paper:X39-oeis"
+   ],
+   "targets": [
+    "X39"
+   ]
+  },
+  {
+   "id": "tfc",
+   "statement": "原模型可容许参数下非负全局基态平移意义的唯一性。",
+   "scope": "变分问题，未给固定算术行的约束。",
+   "grade": "灵感",
+   "relation": "rejected",
+   "locator": "README，项目与结果说明 · blob 82ea1713c125",
+   "sources": [
+    "paper:X39-tfc"
+   ],
+   "targets": [
+    "X39"
+   ]
+  },
+  {
+   "id": "artin",
+   "statement": "稿件区分 r≥7 的幂省渐近与 r=6 的判据。",
+   "scope": "生成元统计的对象不同。",
+   "grade": "灵感",
+   "relation": "rejected",
+   "locator": "README，项目与结果说明 · blob d50290c33c2e",
+   "sources": [
+    "paper:X39-artin"
+   ],
+   "targets": [
+    "X39"
+   ]
+  },
+  {
+   "id": "torsion",
+   "statement": "仓库另列 Verified 子目录和分项部件。",
+   "scope": "此处登记目录，未核对各维度的装配输入。",
+   "grade": "灵感",
+   "relation": "rejected",
+   "locator": "README，项目与结果说明 · blob 096401e51b58",
+   "sources": [
+    "paper:X39-torsion"
+   ],
+   "targets": [
+    "X39"
+   ]
+  },
+  {
+   "id": "beal",
+   "statement": "手稿列高维像、Witt 向量和具体指数推进，保留其 Bombieri–Lang 输入。",
+   "scope": "只登记手稿范围。",
+   "grade": "灵感",
+   "relation": "rejected",
+   "locator": "README，项目与结果说明 · blob 63e4e3853308",
+   "sources": [
+    "paper:X39-beal"
+   ],
+   "targets": [
+    "X39"
+   ]
+  },
+  {
+   "id": "leck",
+   "statement": "独立命题与声明归属检查的工具。",
+   "scope": "不计入数学进展。",
+   "grade": "灵感",
+   "relation": "rejected",
+   "locator": "README，项目与结果说明 · blob 37dd802ea2aa",
+   "sources": [
+    "paper:X39-leck"
+   ],
+   "targets": [
+    "X39"
+   ]
+  }
+ ],
+ "reading_log": {
+  "read": [
+   "paper:X39-smooth",
+   "paper:X39-squares",
+   "paper:X39-nero",
+   "paper:X39-erdos953",
+   "paper:X39-erdos811",
+   "paper:X39-skolem",
+   "paper:X39-skolem-note",
+   "paper:X39-kellner",
+   "paper:X39-oeis",
+   "paper:X39-tfc",
+   "paper:X39-artin",
+   "paper:X39-torsion",
+   "paper:X39-beal",
+   "paper:X39-leck"
+  ],
+  "reused": [],
+  "pending": []
+ }
+}

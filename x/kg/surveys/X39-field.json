@@ -1,0 +1,152 @@
+{
+ "id": "X39-field",
+ "date": "2026-12-15",
+ "question": "特征二的固定小域结果可向整数双端筛移植哪一步？",
+ "targets": [
+  "X39",
+  "X18",
+  "X19",
+  "gp:small-field-polynomial-goldbach"
+ ],
+ "aliases": [
+  "Changlong Du",
+  "杜",
+  "Fq[T]",
+  "characteristic two",
+  "特征二",
+  "Berlekamp",
+  "Hankel",
+  "多项式孪生素数",
+  "smooth collar",
+  "小有限域",
+  "char2-twin-primes-goldbach"
+ ],
+ "queries": [
+  "\"Goldbach\" \"characteristic two\" twin primes Changlong Du fixed q binary Goldbach Fq 2026",
+  "\"Goldbach\" \"smooth collar\" integer Möbius divisor parity 2026 site:hexagonmath.org OR site:arxiv.org",
+  "OurGoldbachProofs/char2-twin-primes-goldbach Results.lean",
+  "anon-manuscript/17-small-q-fq-twin-primes-and-goldbach"
+ ],
+ "scope": "Du 的 TeX 和 Lean 顶层定理、构建清单、17 号稿概述。分开大次数渐近、四圈均值和特征依赖。",
+ "next": "把短除数和的反射放在两端，先问固定和上的合数相关。再找能替代导数纤维的算术自由度。",
+ "facts": [
+  {
+   "id": "du",
+   "statement": "对每个固定 q=2^a，随次数增长对可容许的非零低次平移、首一 n 次目标一致。Goldbach 两端首一次数 n、n−1，主项为当地奇异级数乘 q^(n−1)/(n(n−1))。q=2 时目标须被 T(T+1) 整除。",
+   "scope": "任意特征适用的是光滑截断。最后冻结导数、利用二次幂平移的消去依赖特征二。",
+   "grade": "推过",
+   "relation": "analogy",
+   "locator": "main.tex，主定理、138–180、210–255、2139–2223 · blob be46804db04e",
+   "sources": [
+    "paper:X39-du"
+   ],
+   "targets": [
+    "X18",
+    "X19",
+    "rev:SHmid",
+    "gp:small-field-polynomial-goldbach"
+   ]
+  },
+  {
+   "id": "field-lean",
+   "statement": "uniform_strong_binary_goldbach_existence 在有限域 CharP K 2 上给 admissible H=P+Q，P,Q 不可约且首一，次数恰为 n,n−1。",
+   "scope": "另一个 F₂ 端点只在结论里要求第二项次数较小。两声明均为多项式。",
+   "grade": "推过",
+   "relation": "component",
+   "locator": "Results.lean 26–49 · blob 75a19e4bc86b",
+   "sources": [
+    "paper:X39-field-lean"
+   ],
+   "targets": [
+    "gp:small-field-polynomial-goldbach",
+    "X19"
+   ]
+  },
+  {
+   "id": "field-check",
+   "statement": "项目记录 457 个本地 Lean 文件及 9 项声明审计，报告无自定义公理。",
+   "scope": "按上游清单记录，包含复用依赖缓存。此次读声明和报告。",
+   "grade": "推过",
+   "relation": "boundary",
+   "locator": "verification.json，审计项、模块和缓存 · blob ccb64093f234",
+   "sources": [
+    "paper:X39-field-check"
+   ],
+   "targets": [
+    "gp:small-field-polynomial-goldbach"
+   ]
+  },
+  {
+   "id": "field-doc",
+   "statement": "可从发布包追到 Char2Chowla、主定理、F₂ 端点及核验路径。",
+   "scope": "同一工作的一组入口，不能累计作多项进展。",
+   "grade": "灵感",
+   "relation": "lead",
+   "locator": "README，声明入口与依赖 · blob d6fbcc3d4581",
+   "sources": [
+    "paper:X39-field-doc"
+   ],
+   "targets": [
+    "gp:small-field-polynomial-goldbach"
+   ]
+  },
+  {
+   "id": "smallq",
+   "statement": "另稿列固定奇素数幂 q≥1511、特征二 q≥4096 的幂省结果。q=3 单列掩码四圈 T₄≤Q^(4−1/15+o(1))。",
+   "scope": "门槛与 Du 一致渐近的误差要求不同。四圈平均不提供 q=3 逐个目标的下界。",
+   "grade": "推过",
+   "relation": "boundary",
+   "locator": "README，定理 I–III · blob 3dc96380e53f",
+   "sources": [
+    "paper:X39-smallq"
+   ],
+   "targets": [
+    "gp:small-field-polynomial-goldbach",
+    "rev:SCscreen"
+   ]
+  },
+  {
+   "id": "collar",
+   "statement": "Du 的一般特征孪生素数归约以 Γ(F)=Σ_{E|F} w(deg E/n)μ(F/E) 及 coprime 有号积为输入。w 支持到 1/2−δ，归一余项为 O_q(δ^(3/2−√2)log(1/δ)+exp(−.03/δ))。",
+   "scope": "任意固定素数幂。整数里复用双端截断的顺序，X18 的 μ(n) 和短因子权需另核。",
+   "grade": "推过",
+   "relation": "component",
+   "locator": "main.tex 138–180",
+   "sources": [
+    "paper:X39-du",
+    "kg:research-short"
+   ],
+   "targets": [
+    "X18",
+    "X19",
+    "rev:SHmid"
+   ]
+  },
+  {
+   "id": "fiber",
+   "statement": "X₀=X_*+πx² 时 (πX₀)′ 固定，自由维数约为 n₀/2。换成 p 次幂只剩约 n₀/p。",
+   "scope": "特征二的导数纤维与奇偶消去不能直接作用于整数。",
+   "grade": "推过",
+   "relation": "boundary",
+   "locator": "main.tex 210–255 及后部纤维参数化",
+   "sources": [
+    "paper:X39-du"
+   ],
+   "targets": [
+    "X18",
+    "rev:SCdist"
+   ]
+  }
+ ],
+ "reading_log": {
+  "read": [
+   "paper:X39-du",
+   "paper:X39-field-lean",
+   "paper:X39-field-check",
+   "paper:X39-field-doc",
+   "paper:X39-smallq"
+  ],
+  "reused": [],
+  "pending": []
+ }
+}

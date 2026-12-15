@@ -1,0 +1,12 @@
+{
+  "id": "X39",
+  "question": "把半素数对留下，正负异号全扣，同号其余项都放弃，在真实的固定和上能否超过单端项给出的门槛？",
+  "reference": [262346, 1048608],
+  "transfer": [524288, 524314, 524346, 524460, 524510, 524616, 524744, 524954, 2097152, 2097202, 2097234, 2097310, 2097438, 2097530, 2097660, 2097834],
+  "R": ["floor((N^2)^(1/5))", "floor(sqrt(N)/2)"],
+  "interval": "N/4 < n < 3N/4, ordered",
+  "control": "For the unordered noncentral edges, rotate the upper records by one inside each residue mod 30. Keep the diagonal. Recompute both endpoints and the threshold.",
+  "witness": "Find two disjoint edges, prime-prime and semiprime-semiprime, all four endpoints free of divisors 2..R. Swap upper labels in the same residue mod 30. Hold the single-end mixed sums and all short divisor flags fixed.",
+  "prediction": "Expect the full composite sum minus the threshold to have the same sign as the true prime count, but the semiprime lower bound to lose at least one target. A positive rotated margin says nothing about the original target.",
+  "budget": "Two divisor sieves and O(N) per input per cutoff. Maximum N below 2.1 million. No search over cutoffs or targets."
+}
