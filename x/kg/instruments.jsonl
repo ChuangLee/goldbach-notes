@@ -181,3 +181,16 @@
 {"id":"X36-weighted","verdict":"combo","from":"指派测试、AND 与 OR 单价","does":"以读到零和一的单位代价约束选择位，按方向处理共享首位。","src":"x/kg/schedule.py"}
 {"id":"X36-orbit","verdict":"combo","from":"条件化、带动作的对称约化","does":"按四坐标置换与翻转合并中间状态，在真实地址次序下重建所有最优顺序和六种程序。","src":"experiments/X36/residual.cpp"}
 {"id":"X36-screen","verdict":"combo","from":"剩余类排除、可行动作交","does":"用小素数排除不可能出现的重复模式，按规范化重数选最优问题次序。","src":"experiments/X36/dispatch.py"}
+{"id":"X37-open","verdict":"combo","from":"把未提问时的取材也作为一种研究动作","does":"保留全树最简条件组和每支的样例。按来源交错送入原句、回击和换方向的条件，允许排除已读编号。","src":"x/kg/opening.py"}
+{"id":"X37-horizon","verdict":"combo","from":"反事实筛选与历次取舍","does":"去掉当前候选背后提供程序的轮次，返回仍可执行的另一程序及可读原址，区分状态与调用。","src":"x/kg/horizon.py"}
+{"id":"X37-review","verdict":"combo","from":"从完整条件组反查课题","does":"在固定版本量出显式引用覆盖的原子、整路与近轮程序来源。重放不受新增任务影响。","src":"experiments/X37/review.py"}
+{"id":"X37-exchange","verdict":"combo","from":"受限整列替换与增广流","does":"按主类守恒。先用单一补充读数，再换同读数的整列和修复单坐标，输出编辑或卡住的读数。","src":"x/kg/exchange.py"}
+{"id":"X37-verify","verdict":"combo","from":"物理地址独立筛选","does":"从头筛、重算每个分色数并数自配对，分开保留旧解碰过的禁位与新解。","src":"experiments/X37/check.py"}
+{"id":"X38-section","verdict":"combo","from":"非负二次观测、整数流与交换","does":"在共同原像中找能分别控制各输出的互斥位置，发出整盒、部分盒、容量下界或未决。","src":"x/kg/section.py"}
+{"id":"X38-progression","verdict":"combo","from":"可见剩余类投影与互素合并","does":"由边际直方图选等差探针。另用首次命中的原址算每个前缀必被占用的不同位置数。","src":"x/kg/congruent.py"}
+{"id":"X38-induce","verdict":"combo","from":"从高成本程序的行为归纳取样","does":"从频率、支撑和长度生成短程序。只把选中的少量地址送入预测，证书另算。","src":"x/kg/induce.py"}
+{"id":"X38-verify","verdict":"combo","from":"筛位、不同地址与自配对","does":"重算每个前缀的必要命中及首问为零的共同支撑，拒绝把标签错位误作筛位错位。","src":"experiments/X38/verify_panels.py"}
+{"id":"X40-higher","verdict":"combo","from":"有限单调布尔函数与极小真集","does":"从完整表反求前提，交换次序，按同名或独立变量代入，取交后继续运算，查最少几个解能交空。","src":"x/kg/higher.py"}
+{"id":"X40-discover","verdict":"combo","from":"程序合成与二值矩阵全表","does":"从行列先后观察中选择集合操作，再从预测的集合族中归纳重复与交空公式。分开重放未见规模和循环族。","src":"experiments/X40/discover.py"}
+{"id":"X42-tables","verdict":"combo","from":"原址的并容量与可行构造","does":"在八个预定目标上按整组约束算可达命中的极小集合，保留放松结果与实际达到的差。","src":"experiments/X42/tables.py"}
+{"id":"X42-matching","verdict":"combo","from":"同一奇素数下的和反射与二分匹配","does":"把上端自相遇恢复到一个总量的对照里。用独立集和匹配给每个待决容量的上下界。","src":"experiments/X42/matching.py"}

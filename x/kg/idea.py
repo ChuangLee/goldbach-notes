@@ -4,6 +4,8 @@ import json
 
 import atlas
 import attention
+import horizon
+import opening
 import prior
 import pulse
 import reading
@@ -32,20 +34,22 @@ def actions(search,keys,rank,limit):
     """An explicit input, evidence, or curated experiment path can lead to a run.
     Never run a search result. Emit the actual bridge for non-text hits.
     """
-    native={k:search.term(k) for k,(kind,_) in search.info.items() if kind=='term'}
+    native=horizon.library(search)
+    graph={k:search.term(k) for k,(kind,_) in search.info.items() if kind=='term'}
+    graph.update(native)
     nexts=defaultdict(list)
-    for k,t in native.items():
+    for k,t in graph.items():
         for relation,src in [('input',t[2]),('evidence',t[6])]:
             for j in src:
                 nexts[j].append((relation,k))
     for line in json.loads((atlas.HOME/'operations.json').read_text())['paths']:
-        seq=[k for k in line if k in native]
+        seq=[k for k in line if k in graph]
         for i,k in enumerate(seq):
             for j in seq[i+1:]:
                 nexts[k].append(('path',j))
     proposals={}
     def offer(k,weight,path):
-        if k not in native or native[k][1] in {'literal','json','take','bits','project','join','transpose'}:
+        if k not in native:
             return
         proposals[k]=min(proposals.get(k,(float('inf'),[])),(weight,path))
     for j,k in enumerate(keys):
@@ -56,8 +60,16 @@ def actions(search,keys,rank,limit):
                 offer(w,j+2,[k,relation,v,op,w])
     for j,k in enumerate([k for k in rank if k in native][:limit*2]):
         offer(k,2*j+2,[k])
-    return [[k,native[k][1],proposals[k][1][:-1]]
-            for k in sorted(proposals,key=lambda x:(proposals[x][0],x))[:limit]]
+    out=[]
+    seen=set()
+    for k in sorted(proposals,key=lambda x:(proposals[x][0],x)):
+        sig=horizon.execution(native[k])
+        if sig not in seen:
+            out.append([k,native[k][1],proposals[k][1][:-1]])
+            seen.add(sig)
+            if len(out)==limit:
+                break
+    return out
 
 
 def compose(graph,db,q,work=None,peers=(),read=(),aliases=(),shape=None,budget=10000,limit=5):
@@ -101,7 +113,7 @@ def compose(graph,db,q,work=None,peers=(),read=(),aliases=(),shape=None,budget=1
     active=interleave(recall,explicit,via,first,[r[0] for r in steps])
     other=interleave(*groups.values())
     weak=interleave(fresh,prior_ids,other)
-    closures=reading.exclusions(graph)
+    closures=opening.companions(graph)
     roots=unique([*known,*active,*weak])
     links=reading.related(closures,roots)
     all_ids=unique([*active,*weak,*(v for _,_,v in links)])
@@ -122,6 +134,13 @@ def compose(graph,db,q,work=None,peers=(),read=(),aliases=(),shape=None,budget=1
         packet['spans']=spans
     if not fits():
         raise ValueError('insufficient room for handles, increase --bytes or reduce -k')
+    # Remove the owners of today's suggested executions. Keep at most one
+    # independent program and one source experiment. They are handles only.
+    other_view=horizon.outside(search,order,steps)
+    if other_view:
+        packet['outside']=other_view
+        if not fits():
+            del packet['outside']
     seen=set(read)
     def add(field,row):
         packet[field].append(row)

@@ -1,0 +1,537 @@
+{
+  "id": "X40-higher",
+  "date": "2026-12-15",
+  "question": "从整族答复能否归纳行列换序的最强结论，再从这些结论归纳迭代？",
+  "targets": [
+    "X40",
+    "X36",
+    "X38",
+    "rev:SHmid",
+    "rev:EVcenter",
+    "rev:RFbase"
+  ],
+  "aliases": [
+    "Nakamura number",
+    "winning coalition",
+    "commuting operations",
+    "monotone generalized quantifiers",
+    "极小真集",
+    "强迫命中",
+    "量词换序"
+  ],
+  "queries": [
+    "\"Nakamura number\" \"composition\" simple games compound game composition minimum Andjiga Freixas Kurz Napel committee game",
+    "\"Nakamura number\" of compound games composition simple voting games product disjoint substitution minimal winning coalitions theorem",
+    "commuting generalized quantifiers strengths syllogisms \"commute\" monotone quantifiers implication nested distributivity Monadic quantifiers generalized functions conservative iteration equality equivalence theorem commuting boolean functions",
+    "monotone boolean functions interchange identity g f <= f g commuting pairs entropic aggregation functions matrices bisymmetry commutation semilattice ordinal sum",
+    "\"monotone Boolean functions\" commutation \"interchange\" inequality \"aggregation\" Sugeno integral domination commuting operations lattice polynomial Couceiro Lehtonen domination simple games",
+    "interchange law \"quantifiers\" logical strength asymmetric quantifier order lifts monotone quantifiers entailment quantifier scope ambiguity distributivity first order partitions Keenan Westerstahl",
+    "scientific creativity analogical retrieval distant disciplinary analogies structure mapping design examples Chan Hope Kittur mining analogies information retrieval paper",
+    "scientific discovery curiosity novelty search deceptive objective Lehman Stanley novelty search 2011 divergent exploration scientific reasoning generating multiple hypotheses Platt strong inference"
+  ],
+  "scope": "有名字的有限单调布尔函数。区分独立赋值、共享原始表和重复使用同一个结果。",
+  "next": "当只给各路的规律和部分共享关系，求必须补看的物理地址。再在不同分支检验，保留等价前例。",
+  "facts": [
+    {
+      "id": "earlier",
+      "grade": "推过",
+      "relation": "same",
+      "statement": "成功集合族的最小交空数 ρ 就是简单博弈的 Nakamura 数。只用极小成功集合即可。",
+      "scope": "非平凡单调族，无有限交空时记无穷。",
+      "locator": "Freixas–Kurz §2",
+      "sources": [
+        "tool:X40-higher",
+        "fact:X36-priority.common",
+        "paper:X40-nakamura"
+      ],
+      "steps": [],
+      "map": {
+        "from": [
+          "paper:X40-nakamura"
+        ],
+        "via": "可共用的位置作参与者，包含某个最小答复的集合为获胜联盟。交空所需最少联盟数不变。"
+      }
+    },
+    {
+      "id": "scope",
+      "grade": "推过",
+      "relation": "boundary",
+      "statement": "格多项式交换判据考察横纵计算相等。这里先固定外层规则，问列结果上必真的最强单调命题。",
+      "scope": "最强性先在所有二值矩阵上验证。",
+      "locator": "Commuting polynomial operations of distributive lattices Thm 3.5",
+      "sources": [
+        "il:f3185f",
+        "term:turn-higher",
+        "paper:X40-commute"
+      ],
+      "steps": []
+    },
+    {
+      "id": "algorithm",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "从 144 个预设程序中六个区分观测留下一个，三位的 324 对全合。四位 27556 对、每对 65536 张矩阵与该程序所报的完整极小族无差。",
+      "scope": "语法由本轮指定。留出四位的非恒定单调规则。",
+      "locator": "discover.py，discovery.json four",
+      "sources": [
+        "il:0c84c9",
+        "tool:X40-discover",
+        "term:switch-law",
+        "term:action-law"
+      ],
+      "steps": [
+        {
+          "from": "fact:X36-priority.common",
+          "kind": "branch",
+          "move": "从问是否有共同答复改为输出可担保的整族答复。",
+          "guard": "可命名的有限位，真值表完整且单调。"
+        }
+      ],
+      "measure": {
+        "metric": "family-mismatch",
+        "target": {
+          "goal": "strongest consequence"
+        },
+        "domain": {
+          "slice": "four independent rows and columns"
+        },
+        "file": "experiments/X40/discovery.json",
+        "sha256": "6ce2ad1da3a28bf33af16968e310d1b40bec66a653c15159539b51045348f7aa",
+        "at": [
+          "four",
+          "mismatch"
+        ],
+        "value": 0
+      }
+    },
+    {
+      "id": "swap",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "F 非恒定时，F 个行要求各自满足 G，最强必然的列规律是 I_w(G)。w 为 F 的最大极小真集大小，I_r 取至多 r 个 G 见证相交再极小化。",
+      "scope": "允许行独立赋值。异质行对每个成功行集分别相交再取并与极小元。",
+      "locator": "experiments/X40/RESULTS.md",
+      "sources": [
+        "tool:X40-higher",
+        "term:action-switch",
+        "il:0c84c9"
+      ],
+      "steps": [
+        {
+          "from": "fact:X40-higher.algorithm",
+          "kind": "derive",
+          "move": "反过来只让一个最长极小真集里的行非空。",
+          "guard": "行外全零合法，列使用同一外层规则。"
+        }
+      ],
+      "form": [
+        "exchange",
+        "$F",
+        "$G",
+        [
+          "intersections",
+          [
+            "width",
+            "$F"
+          ],
+          "$G"
+        ]
+      ]
+    },
+    {
+      "id": "iteration",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "I_b(I_a(G))=I_ab(G)。交空数随 I_a 变成 ceil(ρ/a)。稳定后只有所有见证的公共部分。",
+      "scope": "允许重复，a,b 为正整数。恒假族与空见证分开。",
+      "locator": "experiments/X40/RESULTS.md，discovery.json iteration",
+      "sources": [
+        "term:route-depth",
+        "tool:X40-higher",
+        "il:2f2f30"
+      ],
+      "steps": [
+        {
+          "from": "fact:X40-higher.swap",
+          "kind": "derive",
+          "move": "把输出作为下一层完整输入，观察成组的交。",
+          "guard": "每层可各自重新选行。"
+        },
+        {
+          "from": "fact:X40-higher.earlier",
+          "kind": "translate",
+          "move": "一个新见证最多打包 a 个旧见证。",
+          "guard": "允许重复填满最后一组。"
+        }
+      ],
+      "form": [
+        "composition",
+        [
+          "intersections",
+          "$b",
+          [
+            "intersections",
+            "$a",
+            "$G"
+          ]
+        ],
+        [
+          "intersections",
+          [
+            "mul",
+            "$a",
+            "$b"
+          ],
+          "$G"
+        ]
+      ]
+    },
+    {
+      "id": "test",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "第二层在 20 个合成观察与 24 个交空数观察上选出乘法与上取整，150 个未选循环族样例无失配。52 个应用实例给 2704 次递推一致性检查。",
+      "scope": "第二层以第一层产生的数据作输入。递推一致性与四位直接枚举的验证不同。",
+      "locator": "discovery.json iteration 与 transfer.json",
+      "sources": [
+        "il:2f2f30",
+        "tool:X40-discover",
+        "term:transfer40"
+      ],
+      "steps": [
+        {
+          "from": "fact:X40-higher.iteration",
+          "kind": "test",
+          "move": "更换集合族，再代入 M39、X36、条件树以及 X42 的真实表。",
+          "guard": "递推只核公式的一致性。"
+        }
+      ],
+      "measure": {
+        "metric": "held-examples",
+        "target": {
+          "goal": "composition"
+        },
+        "domain": {
+          "slice": "cycled families"
+        },
+        "file": "experiments/X40/discovery.json",
+        "sha256": "6ce2ad1da3a28bf33af16968e310d1b40bec66a653c15159539b51045348f7aa",
+        "at": [
+          "iteration",
+          "held"
+        ],
+        "value": 150
+      }
+    },
+    {
+      "id": "sharing",
+      "grade": "数值",
+      "relation": "boundary",
+      "statement": "同一个输入接两次，AND 宽可以从 2 变 1。133480 的八问把同表第二次读取的前两列互换，与给第二张独立表相比，成组交空数由 4 变 7。",
+      "scope": "每一组可以重选表，组内必须同表。",
+      "locator": "transfer.json alignment[0]",
+      "sources": [
+        "term:fork40",
+        "term:glue40",
+        "il:c42f11"
+      ],
+      "steps": [
+        {
+          "from": "fact:X40-higher.swap",
+          "kind": "break",
+          "move": "把行的自由度收回到同一可行赋值及其换名。",
+          "guard": "外层要求两行同时成立。"
+        }
+      ],
+      "measure": {
+        "metric": "empty-depth",
+        "target": {
+          "goal": "eight sums"
+        },
+        "domain": {
+          "slice": "X=133480, shared support, first two swapped"
+        },
+        "file": "experiments/X40/transfer.json",
+        "sha256": "9c6566a5f91917121f13126a2ddbe4890baa715365f3662de4d3b08084bb765a",
+        "at": [
+          "alignment",
+          0,
+          "same",
+          "rho"
+        ],
+        "value": 7
+      }
+    },
+    {
+      "id": "root",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "当前 79 条路径中两条就能不共享任何待办。EV19、RF21、SH18 内所有极小路径分别共有 EVcenter、RFbase、SHmid。",
+      "scope": "固定反推树 36，只计活跃极小路径。共同条件没有自动满足。",
+      "locator": "transfer.json scans",
+      "sources": [
+        "term:route-law",
+        "term:route-depth",
+        "rev:EVcenter",
+        "rev:RFbase",
+        "rev:SHmid"
+      ],
+      "steps": [
+        {
+          "from": "fact:X37-opening.routes",
+          "kind": "derive",
+          "move": "把路径视作极小前提族，分别找全局和分支的交。",
+          "guard": "仅限现有反推树。"
+        }
+      ],
+      "measure": {
+        "metric": "empty-depth",
+        "target": {
+          "goal": "root"
+        },
+        "domain": {
+          "slice": "tree 36"
+        },
+        "file": "experiments/X40/transfer.json",
+        "sha256": "9c6566a5f91917121f13126a2ddbe4890baa715365f3662de4d3b08084bb765a",
+        "at": [
+          "scans",
+          "root",
+          "rho"
+        ],
+        "value": 2
+      }
+    },
+    {
+      "id": "browse",
+      "grade": "灵感",
+      "relation": "analogy",
+      "statement": "主动取消已知目标的检索偏置，让相距很远的原句先碰面，之后由直觉改写问题。",
+      "scope": "首个实例是探索记录，未作因果对照。",
+      "locator": "两篇摘要，X42/entry.json",
+      "sources": [
+        "tool:X37-open",
+        "term:turn-reading",
+        "paper:X40-novel",
+        "paper:X40-analogy"
+      ],
+      "steps": [
+        {
+          "from": "fact:X37-opening.bias",
+          "kind": "repair",
+          "move": "选题前把最近任务名及指标移出采样依据。",
+          "guard": "不能在只看相似项的检索上评估。"
+        }
+      ]
+    },
+    {
+      "id": "search",
+      "grade": "灵感",
+      "relation": "lead",
+      "statement": "另查组合博弈的交空数、量词强弱、聚合运算与互动类比。",
+      "scope": "检索级资料。继续查单向最强后果及共享变量的同义表述。",
+      "locator": "阅读清单",
+      "sources": [
+        "tool:X40-higher",
+        "paper:X40-index-nom-1",
+        "paper:X40-index-nom-2",
+        "paper:X40-index-nom-4",
+        "paper:X40-index-nom-5",
+        "paper:X40-index-nom-6",
+        "paper:X40-index-nom-7",
+        "paper:X40-index-nom-8",
+        "paper:X40-index-nom-9",
+        "paper:X40-index-nom-10",
+        "paper:X40-index-nom-11",
+        "paper:X40-index-nom-12",
+        "paper:X40-index-nom-13",
+        "paper:X40-index-nom-14",
+        "paper:X40-index-nom-15",
+        "paper:X40-index-nom-16",
+        "paper:X40-index-nom-17",
+        "paper:X40-index-nom-18",
+        "paper:X40-index-nom-19",
+        "paper:X40-index-nom-20",
+        "paper:X40-index-nom-21",
+        "paper:X40-index-nom-22",
+        "paper:X40-index-nom-23",
+        "paper:X40-index-logic-1",
+        "paper:X40-index-logic-2",
+        "paper:X40-index-logic-3",
+        "paper:X40-index-logic-4",
+        "paper:X40-index-logic-5",
+        "paper:X40-index-logic-6",
+        "paper:X40-index-logic-7",
+        "paper:X40-index-logic-8",
+        "paper:X40-index-logic-9",
+        "paper:X40-index-logic-10",
+        "paper:X40-index-logic-11",
+        "paper:X40-index-logic-12",
+        "paper:X40-index-logic-13",
+        "paper:X40-index-logic-14",
+        "paper:X40-index-logic-15",
+        "paper:X40-index-logic-16",
+        "paper:X40-index-logic-17",
+        "paper:X40-index-logic-18",
+        "paper:X40-index-logic-19",
+        "paper:X40-index-logic-20",
+        "paper:X40-index-logic-21",
+        "paper:X40-index-logic-22",
+        "paper:X40-index-logic-23",
+        "paper:X40-index-logic-24",
+        "paper:X40-index-quant-1",
+        "paper:X40-index-quant-2",
+        "paper:X40-index-quant-3",
+        "paper:X40-index-quant-4",
+        "paper:X40-index-quant-5",
+        "paper:X40-index-quant-6",
+        "paper:X40-index-quant-7",
+        "paper:X40-index-quant-8",
+        "paper:X40-index-quant-9",
+        "paper:X40-index-quant-10",
+        "paper:X40-index-quant-11",
+        "paper:X40-index-quant-12",
+        "paper:X40-index-quant-13",
+        "paper:X40-index-quant-14",
+        "paper:X40-index-quant-15",
+        "paper:X40-index-comm-1",
+        "paper:X40-index-comm-2",
+        "paper:X40-index-comm-5",
+        "paper:X40-index-comm-6",
+        "paper:X40-index-comm-7",
+        "paper:X40-index-comm-9",
+        "paper:X40-index-comm-11",
+        "paper:X40-index-comm-13",
+        "paper:X40-index-comm-14",
+        "paper:X40-index-comm-16",
+        "paper:X40-index-comm-17",
+        "paper:X40-index-comm-18",
+        "paper:X40-index-search-1",
+        "paper:X40-index-search-2",
+        "paper:X40-index-search-3",
+        "paper:X40-index-search-4",
+        "paper:X40-index-search-6",
+        "paper:X40-index-search-7",
+        "paper:X40-index-search-10",
+        "paper:X40-index-search-11",
+        "paper:X40-index-search-12",
+        "paper:X40-index-search-13",
+        "paper:X40-index-search-14",
+        "paper:X40-index-search-15",
+        "paper:X40-index-search-16",
+        "paper:X40-index-search-17",
+        "paper:X40-index-search-18",
+        "paper:X40-index-search-19",
+        "paper:X40-index-search-20",
+        "paper:X40-index-search-21",
+        "paper:X40-index-search-22",
+        "paper:X40-index-search-23"
+      ],
+      "steps": []
+    }
+  ],
+  "reading_log": {
+    "read": [
+      "paper:X40-analogy",
+      "paper:X40-commute",
+      "paper:X40-nakamura",
+      "paper:X40-novel"
+    ],
+    "reused": [],
+    "pending": [
+      "paper:X40-index-comm-1",
+      "paper:X40-index-comm-11",
+      "paper:X40-index-comm-13",
+      "paper:X40-index-comm-14",
+      "paper:X40-index-comm-16",
+      "paper:X40-index-comm-17",
+      "paper:X40-index-comm-18",
+      "paper:X40-index-comm-2",
+      "paper:X40-index-comm-5",
+      "paper:X40-index-comm-6",
+      "paper:X40-index-comm-7",
+      "paper:X40-index-comm-9",
+      "paper:X40-index-logic-1",
+      "paper:X40-index-logic-10",
+      "paper:X40-index-logic-11",
+      "paper:X40-index-logic-12",
+      "paper:X40-index-logic-13",
+      "paper:X40-index-logic-14",
+      "paper:X40-index-logic-15",
+      "paper:X40-index-logic-16",
+      "paper:X40-index-logic-17",
+      "paper:X40-index-logic-18",
+      "paper:X40-index-logic-19",
+      "paper:X40-index-logic-2",
+      "paper:X40-index-logic-20",
+      "paper:X40-index-logic-21",
+      "paper:X40-index-logic-22",
+      "paper:X40-index-logic-23",
+      "paper:X40-index-logic-24",
+      "paper:X40-index-logic-3",
+      "paper:X40-index-logic-4",
+      "paper:X40-index-logic-5",
+      "paper:X40-index-logic-6",
+      "paper:X40-index-logic-7",
+      "paper:X40-index-logic-8",
+      "paper:X40-index-logic-9",
+      "paper:X40-index-nom-1",
+      "paper:X40-index-nom-10",
+      "paper:X40-index-nom-11",
+      "paper:X40-index-nom-12",
+      "paper:X40-index-nom-13",
+      "paper:X40-index-nom-14",
+      "paper:X40-index-nom-15",
+      "paper:X40-index-nom-16",
+      "paper:X40-index-nom-17",
+      "paper:X40-index-nom-18",
+      "paper:X40-index-nom-19",
+      "paper:X40-index-nom-2",
+      "paper:X40-index-nom-20",
+      "paper:X40-index-nom-21",
+      "paper:X40-index-nom-22",
+      "paper:X40-index-nom-23",
+      "paper:X40-index-nom-4",
+      "paper:X40-index-nom-5",
+      "paper:X40-index-nom-6",
+      "paper:X40-index-nom-7",
+      "paper:X40-index-nom-8",
+      "paper:X40-index-nom-9",
+      "paper:X40-index-quant-1",
+      "paper:X40-index-quant-10",
+      "paper:X40-index-quant-11",
+      "paper:X40-index-quant-12",
+      "paper:X40-index-quant-13",
+      "paper:X40-index-quant-14",
+      "paper:X40-index-quant-15",
+      "paper:X40-index-quant-2",
+      "paper:X40-index-quant-3",
+      "paper:X40-index-quant-4",
+      "paper:X40-index-quant-5",
+      "paper:X40-index-quant-6",
+      "paper:X40-index-quant-7",
+      "paper:X40-index-quant-8",
+      "paper:X40-index-quant-9",
+      "paper:X40-index-search-1",
+      "paper:X40-index-search-10",
+      "paper:X40-index-search-11",
+      "paper:X40-index-search-12",
+      "paper:X40-index-search-13",
+      "paper:X40-index-search-14",
+      "paper:X40-index-search-15",
+      "paper:X40-index-search-16",
+      "paper:X40-index-search-17",
+      "paper:X40-index-search-18",
+      "paper:X40-index-search-19",
+      "paper:X40-index-search-2",
+      "paper:X40-index-search-20",
+      "paper:X40-index-search-21",
+      "paper:X40-index-search-22",
+      "paper:X40-index-search-23",
+      "paper:X40-index-search-3",
+      "paper:X40-index-search-4",
+      "paper:X40-index-search-6",
+      "paper:X40-index-search-7"
+    ]
+  }
+}

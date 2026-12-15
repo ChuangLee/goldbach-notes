@@ -15,6 +15,8 @@ import dilate
 
 KEYS = ('id','op','inputs','domain','out','rival','evidence')
 ARITY = {'branches':1,'layer':1,'encode':1,'revise':1,'balance':0,'recover':2,'channel':1,'stop':1,'circuit':1,'inquire':1,'future':1,'challenge':2,'twins':0,'json':0,'learn':2,'predict':2,'spectrum':1,'fill':1,'basis':1,'literal':0,'assert':0,'reject':0,'ask':0,'bits':0,'take':1,'join':None,
+         'exchange':1,'section':1,'activate':2,'congruent':1,'certify':1,'induce':1,'forecast':2,
+         'law':1,'repeat':1,'swaplaw':2,'substitute':2,'depth':1,'accepts':1,
          'cues':1,'options':1,'lookup':1,'schedule':1,'select':2,'profile':1,'combine':2,'advance':1,
          'population':1,'order':1,'reply':1,'decode':1,'dilate':1,'minus':2,'dual':1,'effects':2,'separate':2,'distinguish':1,
          'transpose':1,'missing':1,'project':1,'canon':1,'call':1,'edits':1}
@@ -199,6 +201,31 @@ def run_op(t, xs, db):
     name,op,inputs,domain,p,rival,via=t
     if op in ('literal','assert','ask','reject'):
         return p
+    if op=='exchange':
+        import exchange
+        return exchange.solve(xs[0],p)
+    if op in ('section','activate'):
+        import section
+        return (section.solve if op=='section' else section.replay)(*xs,p)
+    if op in ('congruent','certify'):
+        import congruent
+        return (congruent.solve if op=='congruent' else congruent.certify)(xs[0],p)
+    if op in ('induce','forecast'):
+        import induce
+        if op=='induce':
+            return induce.learn(xs[0],p)
+        if p is not None or not isinstance(xs[0],dict) or 'program' not in xs[0]:
+            raise ValueError('expected an induced program and an unseen projection')
+        return induce.predict(xs[0]['program'],xs[1])
+    if op in ('law','repeat','swaplaw','substitute','depth','accepts'):
+        import higher
+        if op in ('swaplaw','depth'):
+            if p is not None:
+                raise ValueError('unexpected parameter '+op)
+            return (higher.exchange if op=='swaplaw' else higher.report)(*xs)
+        if op=='substitute':
+            return higher.substitute(*xs,'shared' if p is None else p)
+        return {'law':higher.convert,'repeat':higher.fold,'accepts':higher.evaluate}[op](xs[0],p)
     if op=='branches':
         import atlas
         import observer
@@ -370,7 +397,12 @@ def evaluate(db,key,extra=(),corpus=None):
         else:
             t=load(db,k)
         _,op,inputs,domain,p,rival,via=t
-        if k.startswith('term:'):
+        if k==key and k.startswith('proc:') and op=='procedure':
+            # Only an explicitly requested root invokes a saved program.
+            # A procedure used as data still supplies its recipe to the parent.
+            import procedure
+            value=procedure.command('@'+k[5:])
+        elif k.startswith('term:'):
             xs=[ev(a) for a in inputs]
             if op in ('learn','predict') and any(trace[i]['domain']!=domain for i in inputs):
                 raise ValueError('input domain differs, declare a transfer using challenge')
@@ -394,6 +426,8 @@ def revision(db,key):
             return
         t=load(db,k)
         inputs[k]=t
+        if k.startswith('proc:'):
+            modules.update(['procedure','reflection'])
         if not k.startswith('term:'):
             return
         if t[1]=='json':
@@ -406,6 +440,16 @@ def revision(db,key):
             modules.add('schedule')
         if t[1]=='cues':
             modules.add('cue')
+        if t[1]=='exchange':
+            modules.update(['exchange','layers'])
+        if t[1] in ('section','activate'):
+            modules.update(['section','layers'])
+        if t[1] in ('congruent','certify','induce','forecast'):
+            modules.add('congruent')
+        if t[1] in ('induce','forecast'):
+            modules.add('induce')
+        if t[1] in ('law','repeat','swaplaw','substitute','depth','accepts'):
+            modules.add('higher')
         if t[1] in ('options','lookup'):
             modules.add('options')
         for a in t[2]:

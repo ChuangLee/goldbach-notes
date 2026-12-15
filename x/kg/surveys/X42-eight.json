@@ -1,0 +1,246 @@
+{
+  "id": "X42-eight",
+  "date": "2026-12-15",
+  "question": "有限表上再给一个真实计数，最少几张表才能消去所有共同答案？",
+  "targets": [
+    "X42",
+    "X38",
+    "X40",
+    "rev:M34a"
+  ],
+  "aliases": [
+    "禁和图",
+    "反射",
+    "bipartite sum graph",
+    "vertex cover",
+    "Nakamura number"
+  ],
+  "queries": [
+    "bipartite sum graph distance forbidden sums multiples of fixed integer odd cycles independence number of sum graphs avoidable sets \"sum graph\"",
+    "\"sum graph\" bipartite  A+A avoiding T natural numbers forbidden sums avoidable sets partitions Kőnig independent sets sums integers odd cycle 2026"
+  ],
+  "scope": "真实第五根筛，取 X38 短程序头八个不同的目标，先选 133480，再换十一例。",
+  "next": "改变共同小素数，测试上端的奇圈，辨别两配额的必要边界和最小例外。",
+  "facts": [
+    {
+      "id": "matching",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "八个和全被 3 整除，上端都不被 3 整除。删掉对低素数的冲突后，禁和图按余类 1 与 2 二分。单配额可行容量等于剩余点数减最大匹配。",
+      "scope": "上端与上端的边一并计入，若模数为奇素数还可按成对反射类分组。第二个配额另核。",
+      "locator": "matching.py independent, solve",
+      "sources": [
+        "tool:X42-matching",
+        "il:0f4ecb",
+        "fact:X24-cover.pack",
+        "fact:X25-odd.merge",
+        "paper:ST-balance",
+        "paper:Cornuejols-cover"
+      ],
+      "steps": [
+        {
+          "from": "fact:X25-odd.merge",
+          "kind": "translate",
+          "move": "用共同奇素数使禁边跨越两侧，恢复删掉的高端相遇。",
+          "guard": "不允许 0 类。"
+        }
+      ]
+    },
+    {
+      "id": "pilot",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "133480 给真上端总量时交空数 4，加中段真总量后为 8。避开任意两个和时中段容量最多 2381，低于要求的 2489。",
+      "scope": "X38 短程序前八问。设计样本还用于选择中段。",
+      "locator": "tables.json 与 matching.json [0]",
+      "sources": [
+        "il:83d5d7",
+        "term:base42",
+        "term:center42",
+        "tool:X42-tables",
+        "paper:X40-nakamura"
+      ],
+      "steps": [
+        {
+          "from": "fact:X40-higher.earlier",
+          "kind": "translate",
+          "move": "以一张表可命中的和作联盟。",
+          "guard": "完整恢复可行极小命中集合。"
+        },
+        {
+          "from": "fact:X42-eight.matching",
+          "kind": "test",
+          "move": "独立解一配额对照，再给中段配额并构造全部极小解。",
+          "guard": "计对角和高端相遇。"
+        }
+      ],
+      "measure": {
+        "metric": "empty-depth",
+        "target": {
+          "goal": "eight targets"
+        },
+        "domain": {
+          "slice": "133480 two quotas"
+        },
+        "file": "experiments/X42/tables.json",
+        "sha256": "f866f478cf5c280c31a4374baeed381fa3a9df4a4ba6c3e964f5b1f380b90967",
+        "at": [
+          0,
+          "two",
+          "lower",
+          "rho"
+        ],
+        "value": 8
+      }
+    },
+    {
+      "id": "failure",
+      "grade": "数值",
+      "relation": "boundary",
+      "statement": "11 次新输入中，5 次仍为 8，6 次降为 4。首个下降 2099560 的双洞最大中段容量 35370 已超过 31868。4197702 只允许 28 个双洞中的 25 个。",
+      "scope": "12 组中两配额的所有极小命中集合都有真实地址构造。单凭深度分不出最后三对。",
+      "locator": "tables.json [6], [10]",
+      "sources": [
+        "il:83d5d7",
+        "term:shift42",
+        "term:meet-four",
+        "term:meet-eight",
+        "tool:X42-tables"
+      ],
+      "steps": [
+        {
+          "from": "fact:X42-eight.pilot",
+          "kind": "break",
+          "move": "固定提案和中段比例，扩大尺度，保留第一个双洞。",
+          "guard": "固定新输入，保留完整集合族。"
+        }
+      ],
+      "measure": {
+        "metric": "pair-max",
+        "target": {
+          "goal": "eight targets"
+        },
+        "domain": {
+          "slice": "2099560 two quotas"
+        },
+        "file": "experiments/X42/tables.json",
+        "sha256": "f866f478cf5c280c31a4374baeed381fa3a9df4a4ba6c3e964f5b1f380b90967",
+        "at": [
+          6,
+          "pair_max"
+        ],
+        "value": 35370
+      }
+    },
+    {
+      "id": "compare",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "单配额 12 组真实交空数为 7 组 4 和 5 组 3。加上中段真数以后 11 组严格提高，首个从 8 降到 4 的例子持平。",
+      "scope": "固定同一组八问，含设计样本。",
+      "locator": "matching.json profile，tables.json two.lower",
+      "sources": [
+        "il:38b801",
+        "tool:X42-matching",
+        "term:match42"
+      ],
+      "steps": [
+        {
+          "from": "fact:X42-eight.failure",
+          "kind": "repair",
+          "move": "在单配额对照中恢复共同表上高端与高端的全部禁边。",
+          "guard": "消去低端冲突以后求匹配。"
+        }
+      ],
+      "measure": {
+        "metric": "empty-depth",
+        "target": {
+          "goal": "eight targets"
+        },
+        "domain": {
+          "slice": "2099560 one quota"
+        },
+        "file": "experiments/X42/matching.json",
+        "sha256": "8b0d26a051b64d7733ddb3b1f9726d5622827f3fe01eb9f609c118f7b44a1009",
+        "at": [
+          6,
+          "profile",
+          "rho"
+        ],
+        "value": 4
+      }
+    },
+    {
+      "id": "search",
+      "grade": "灵感",
+      "relation": "lead",
+      "statement": "禁和图和二分标号题录。",
+      "scope": "查对照继续保留上端分层约束时的容量刻画。",
+      "locator": "阅读清单",
+      "sources": [
+        "tool:X42-matching",
+        "paper:X42-index-sumgraph-1",
+        "paper:X42-index-sumgraph-2",
+        "paper:X42-index-sumgraph-3",
+        "paper:X42-index-sumgraph-4",
+        "paper:X42-index-sumgraph-5",
+        "paper:X42-index-sumgraph-6",
+        "paper:X42-index-sumgraph-7",
+        "paper:X42-index-sumgraph-8",
+        "paper:X42-index-sumgraph-9",
+        "paper:X42-index-sumgraph-10",
+        "paper:X42-index-sumgraph-11",
+        "paper:X42-index-sumgraph-12",
+        "paper:X42-index-sumgraph-13",
+        "paper:X42-index-sumgraph-14",
+        "paper:X42-index-sumgraph-15",
+        "paper:X42-index-sumgraph-16",
+        "paper:X42-index-sumgraph-17",
+        "paper:X42-index-sumgraph-18",
+        "paper:X42-index-sumgraph-19",
+        "paper:X42-index-sumgraph-20",
+        "paper:X42-index-sumgraph-21",
+        "paper:X42-index-sumgraph-22",
+        "paper:X42-index-sumgraph-23",
+        "paper:X42-index-sumgraph-25",
+        "paper:X42-index-sumgraph-26"
+      ],
+      "steps": []
+    }
+  ],
+  "reading_log": {
+    "read": [],
+    "reused": [
+      "paper:Cornuejols-cover",
+      "paper:ST-balance",
+      "paper:X40-nakamura"
+    ],
+    "pending": [
+      "paper:X42-index-sumgraph-1",
+      "paper:X42-index-sumgraph-10",
+      "paper:X42-index-sumgraph-11",
+      "paper:X42-index-sumgraph-12",
+      "paper:X42-index-sumgraph-13",
+      "paper:X42-index-sumgraph-14",
+      "paper:X42-index-sumgraph-15",
+      "paper:X42-index-sumgraph-16",
+      "paper:X42-index-sumgraph-17",
+      "paper:X42-index-sumgraph-18",
+      "paper:X42-index-sumgraph-19",
+      "paper:X42-index-sumgraph-2",
+      "paper:X42-index-sumgraph-20",
+      "paper:X42-index-sumgraph-21",
+      "paper:X42-index-sumgraph-22",
+      "paper:X42-index-sumgraph-23",
+      "paper:X42-index-sumgraph-25",
+      "paper:X42-index-sumgraph-26",
+      "paper:X42-index-sumgraph-3",
+      "paper:X42-index-sumgraph-4",
+      "paper:X42-index-sumgraph-5",
+      "paper:X42-index-sumgraph-6",
+      "paper:X42-index-sumgraph-7",
+      "paper:X42-index-sumgraph-8",
+      "paper:X42-index-sumgraph-9"
+    ]
+  }
+}

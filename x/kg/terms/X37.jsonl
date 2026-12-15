@@ -1,0 +1,7 @@
+["term:turn-old","ask",[],{"at":"X37","hold":"同一偶数，取能藏住目标的赋值","vary":"模数，因子层，读数族"},"哪个改变了可行世界集合？",{"gain":"留下令极值跨零的独立读数","stop":"相同的证明义务换名"},["note:00-status","note:23-modulus-ladder","note:34-order-mechanism","note:41-lambda-module","note:56-spectrum-theorems","note:57-reverse-tree","bus:137","bus:157","bus:186","bus:240"]]
+["term:turn-rank","ask",[],{"at":"X37","hold":"同一层的校准","vary":"无标记的余因子"},"既有按秩转移能否独立交付 MRsum？",{"gain":"有能分开 ST 的同层输入再开","stop":"R20 下转移目标已撤，树内残留的条件只作条件"},["rev:MRrow","rev:MRsum","bus:263","bus:275","M57"]]
+["term:turn-physical","ask",[],{"at":"X37","hold":"对照的原始地址和任务不变","vary":"换词，改联合条件，再给旧程序相同信息"},"新的观察是否排除共同表上的一个旧解？",{"gain":"留存反向读数和首次物理冲突","stop":"只改变已有分组内的标价"},["M63","X28","M64","X29","M66","M65","M67","X30","X31","X32"]]
+["term:turn-reading","ask",[],{"at":"X37","hold":"相同信息和固定输入","vary":"撤去现用的首屏目标与供给动作的轮次"},"研究体系在替自己改进什么？",{"gain":"打开旧轮的入口，试能使现有判断改变的对象","stop":"只有相同读数的获取成本改了"},["X34","X35","X36","X37","il:114c0f","il:ccd483"]]
+["term:cells37","json",[],"M39 uncolored, 21 totals, X=261976",{"file":"experiments/X37/cells-0.json","sha256":"b57f0f3434ecb4fb135d4445d0699bc9894959a08bbc5f3b68f54c1d48ccd433"},null,["il:5f4016"]]
+["term:private37","exchange",["term:cells37"],"one shift per replacement",null,"whole-word replacement",["il:5f4016"]]
+["term:exchange","exchange",["term:cells37"],"same report, allow shared shifts",{"method":"words"},"private sites alone",["il:a7ecb5"]]

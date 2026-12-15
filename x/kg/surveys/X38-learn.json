@@ -1,0 +1,269 @@
+{
+  "id": "X38-learn",
+  "date": "2026-12-15",
+  "question": "用高成本方法筛出的操作，能否被读很少地址的短程序复现？",
+  "targets": [
+    "X38",
+    "X36"
+  ],
+  "aliases": [
+    "observational equivalence",
+    "CEGIS",
+    "oracle",
+    "equality saturation",
+    "active queries",
+    "外部记忆"
+  ],
+  "queries": [
+    "\"counterexample guided\" distinguishing experiments synthesis distinguishing inputs observations formal methods oracle query counterexamples active learning Alur program synthesis",
+    "group testing disjunct matrix independent columns private rows nested group testing separating family unique neighbor hypercube teaching sets",
+    "Lean External Kernels",
+    "egg",
+    "DreamCoder",
+    "Coconut",
+    "Tao parity bounded error",
+    "Tao heuristic limitations"
+  ],
+  "scope": "另一个方案提到的六个入口和本地算术实验。程序输出提案，按原始表结算。",
+  "next": "未知任务能否从本题以外的动作库中自己找到新的便宜判别？",
+  "facts": [
+    {
+      "id": "references",
+      "grade": "灵感",
+      "relation": "analogy",
+      "statement": "复用独立核算、等价候选集合和程序库的想法。连续隐向量在这里没有训练和版本接口，用外部可继续计算的对象试验。",
+      "scope": "原文是不同系统。首批例子上的同值不能据此永久合并。",
+      "locator": "External Kernels 页面和三篇摘要",
+      "sources": [
+        "il:9b8a77",
+        "tool:X38-induce",
+        "paper:X38-kernel",
+        "paper:X38-egg",
+        "paper:X26-DreamCoder",
+        "paper:X38-coconut"
+      ],
+      "steps": []
+    },
+    {
+      "id": "separate",
+      "grade": "推过",
+      "relation": "boundary",
+      "statement": "单个目标配对对局部摘要的依赖与寻找覆盖多个世界的问法分别验证。",
+      "scope": "采用奇偶障碍与圆法局限的反例观点，保留固定下端。",
+      "locator": "Tao 2014 与 2012 正文",
+      "sources": [
+        "term:turn-family",
+        "il:5cf2c3",
+        "paper:X38-parity",
+        "paper:X38-circle"
+      ],
+      "steps": []
+    },
+    {
+      "id": "select",
+      "grade": "灵感",
+      "relation": "analogy",
+      "statement": "先从公开投影猜一个询问序列，再用不同位置的并集核值。同一前缀的重叠次数不能相加。",
+      "scope": "逐位移与共同支撑严格分开。",
+      "locator": "congruent.solve, certify。FMCAD pp.1–2，2107.13477 摘要",
+      "sources": [
+        "tool:X38-progression",
+        "term:progression",
+        "term:prefix38",
+        "paper:X38-cegis",
+        "paper:X38-oracle"
+      ],
+      "steps": [
+        {
+          "from": "fact:X38-box.threshold",
+          "kind": "translate",
+          "move": "用上端支撑和下端余类直方图猜选点模数。",
+          "guard": "不先读被隐藏的上端标签。"
+        }
+      ]
+    },
+    {
+      "id": "train",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "42 个已定投影在 99 个短程序里选出只读前 32 个上位与 16 个下位的支撑查询。",
+      "scope": "按模仿错误、成本和字面顺序挑选。训练和构造公开输入另计。",
+      "locator": "program.json，fit.py",
+      "sources": [
+        "tool:X38-induce",
+        "term:fit38",
+        "il:5f0cbd"
+      ],
+      "steps": [
+        {
+          "from": "fact:X38-learn.select",
+          "kind": "derive",
+          "move": "把选点本身变成下一次归纳的输出。",
+          "guard": "标签来自完整边际算法。"
+        }
+      ],
+      "measure": {
+        "metric": "programs-tried",
+        "target": {
+          "goal": "imitate"
+        },
+        "domain": {
+          "slice": "42 profiles"
+        },
+        "file": "experiments/X38/program.json",
+        "sha256": "d186ba6f25c4c0dbe0ccbff2ae70d89a14ee4b23889c3f14159335681c9c6f77",
+        "at": [
+          "trials"
+        ],
+        "value": 99
+      }
+    },
+    {
+      "id": "held",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "36 次新输入，均匀、短程序、完整提案分别问 357、158、141 次。短程序与均匀的原址访问 38693006 与 89354582。",
+      "scope": "实际、上端错位和双错位各 12 组。每个首问另有相同公开信息的零支持。",
+      "locator": "transfer.json 与 panel-audit.json，失败的 12 次伪错位在 bad-shift.json",
+      "sources": [
+        "term:forecast38",
+        "il:5cf2c3",
+        "il:5f0cbd",
+        "tool:X38-verify"
+      ],
+      "steps": [
+        {
+          "from": "fact:X38-learn.train",
+          "kind": "test",
+          "move": "冻结提案程序，换全新地址和错位方式。",
+          "guard": "用独立实现重计每一段覆盖。"
+        }
+      ],
+      "measure": {
+        "metric": "paid-probes",
+        "target": {
+          "goal": "student"
+        },
+        "domain": {
+          "slice": "36 new panels"
+        },
+        "file": "experiments/X38/panel-audit.json",
+        "sha256": "af7df0f4009853ce2065f0a512928278f2c08e4a3e207ce46724b85eb9180245",
+        "at": [
+          "transfer",
+          "stats",
+          "student"
+        ],
+        "value": 158
+      }
+    },
+    {
+      "id": "price",
+      "grade": "数值",
+      "relation": "boundary",
+      "statement": "四次整批重放，选择加验证的 CPU 中位毫秒，均匀 38.897、短程序 33.877、完整提案 975.817。共享准备 910.396 毫秒。",
+      "scope": "按整批分别计时，训练没有摊销，未测能耗。",
+      "locator": "meter.json median_ms",
+      "sources": [
+        "tool:X38-induce",
+        "tool:X38-verify"
+      ],
+      "steps": [
+        {
+          "from": "fact:X38-learn.held",
+          "kind": "test",
+          "move": "测选择、验证和共有准备时间。",
+          "guard": "同机轮换程序顺序。"
+        }
+      ],
+      "measure": {
+        "metric": "CPU-ms",
+        "target": {
+          "goal": "student"
+        },
+        "domain": {
+          "slice": "36 new panels, excluding common setup"
+        },
+        "file": "experiments/X38/meter.json",
+        "sha256": "dc62d46b99c7e4740f071a2a646bf5ce5962069462faa001475b6ea567f9e333",
+        "at": [
+          "median_ms",
+          "student"
+        ],
+        "value": 33.877
+      }
+    },
+    {
+      "id": "search",
+      "grade": "灵感",
+      "relation": "lead",
+      "statement": "启发式询问、反例引导与群检的题录。",
+      "scope": "后续核对能实时选择见证与成本的工作。",
+      "locator": "阅读清单",
+      "sources": [
+        "tool:X38-induce",
+        "paper:X38-index-method-2",
+        "paper:X38-index-method-3",
+        "paper:X38-index-method-4",
+        "paper:X38-index-method-5",
+        "paper:X38-index-method-6",
+        "paper:X38-index-method-9",
+        "paper:X38-index-method-10",
+        "paper:X38-index-method-11",
+        "paper:X38-index-method-12",
+        "paper:X38-index-method-13",
+        "paper:X38-index-method-14",
+        "paper:X38-index-method-15",
+        "paper:X38-index-method-16",
+        "paper:X38-index-method-17",
+        "paper:X38-index-method-18",
+        "paper:X38-index-method-19",
+        "paper:X38-index-method-20",
+        "paper:X38-index-method-21",
+        "paper:X38-index-method-23",
+        "paper:X38-index-method-24",
+        "paper:X38-index-method-25",
+        "paper:X38-index-method-26"
+      ],
+      "steps": []
+    }
+  ],
+  "reading_log": {
+    "read": [
+      "paper:X38-cegis",
+      "paper:X38-circle",
+      "paper:X38-coconut",
+      "paper:X38-egg",
+      "paper:X38-kernel",
+      "paper:X38-oracle",
+      "paper:X38-parity"
+    ],
+    "reused": [
+      "paper:X26-DreamCoder"
+    ],
+    "pending": [
+      "paper:X38-index-method-10",
+      "paper:X38-index-method-11",
+      "paper:X38-index-method-12",
+      "paper:X38-index-method-13",
+      "paper:X38-index-method-14",
+      "paper:X38-index-method-15",
+      "paper:X38-index-method-16",
+      "paper:X38-index-method-17",
+      "paper:X38-index-method-18",
+      "paper:X38-index-method-19",
+      "paper:X38-index-method-2",
+      "paper:X38-index-method-20",
+      "paper:X38-index-method-21",
+      "paper:X38-index-method-23",
+      "paper:X38-index-method-24",
+      "paper:X38-index-method-25",
+      "paper:X38-index-method-26",
+      "paper:X38-index-method-3",
+      "paper:X38-index-method-4",
+      "paper:X38-index-method-5",
+      "paper:X38-index-method-6",
+      "paper:X38-index-method-9"
+    ]
+  }
+}

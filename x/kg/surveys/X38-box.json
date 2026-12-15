@@ -1,0 +1,306 @@
+{
+  "id": "X38-box",
+  "date": "2026-12-15",
+  "question": "可以在同一支撑上任选多项读数吗？反向最少几个目标会阻止全部清零？",
+  "targets": [
+    "X38",
+    "X37",
+    "rev:M34a"
+  ],
+  "aliases": [
+    "inverse additive problem",
+    "independent switches",
+    "primorial",
+    "exceptional modulus",
+    "additive complement",
+    "有限强迫"
+  ],
+  "queries": [
+    "\"representation function\" \"primes\" inverse problem additive bases integer prescribed sumset finite perturbation parity preservation 2026 Goldbach",
+    "\"representation functions\" inverse prescribed values finite subset simultaneous congruence additive number theory Nathanson 2026 V. Sós Lev",
+    "\"Goldbach\" \"residue classes\" subset of primes missing sums additive representation functions prime support counterexamples density arxiv 2026",
+    "prime number theorem in arithmetic progressions \"exceptional\" modulus \"primorial\" uniform \"Landau-Page\" estimate phi log X arxiv Pintz primorial small prime gaps Siegel modulus",
+    "site:arxiv.org \"exceptional modulus\" \"Landau-Page\" primes arithmetic progressions exp sqrt log x zero-free Maynard Ford Green Konyagin prime gaps good modulus",
+    "site:arxiv.org primes arithmetic progressions \"good modulus\" \"exp\" primorial Maier prime number theorem q<=exp sqrt log prime counting uniformly",
+    "\"additive complements\" primes random covering primes how many shifts primes rough set log log n primorial Erdős Lorentz almost complements additive number theory arxiv",
+    "\"prime\" \"translate\" sieve covering rough numbers shifts almost all integers O(log x/log log x) Erdos additive complements primes sums lower bound arxiv 2026"
+  ],
+  "scope": "固定下端真素数，上端限于粗数。单总量、每类总量、固定目标分别讨论。",
+  "next": "在允许上端额外分层的情形，找能降低强迫代价的最小观测。",
+  "facts": [
+    {
+      "id": "prior",
+      "grade": "推过",
+      "relation": "boundary",
+      "statement": "正则变化的预定增长、无限素数加法补集和有限区间内的逐位重写有三组不同量词。",
+      "scope": "原始逆问题用整数或允许正负元，子基定理另需加权表示渐近。",
+      "locator": "2501.08371 与 2610.14127 摘要，X37-exchange.origin",
+      "sources": [
+        "fact:X37-exchange.origin",
+        "paper:X38-waring",
+        "paper:X38-complement",
+        "paper:X37-inverse"
+      ],
+      "steps": []
+    },
+    {
+      "id": "controls",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "先合并读数直接钉住的地址。其余每格在固定底数以上可任取至活动真读数加余量的固定倍，整盒共用同一套独立交换。",
+      "scope": "目标含 X，跨度≤X/4，数量≤c log X/log log X。充分小的固定筛指数。Q≤log^A X，或 GRH 下 Q≤X^(1/2−δ)，分色模数整除 Q。",
+      "locator": "experiments/X38/box.md 中储备与步骤 1–4",
+      "sources": [
+        "il:d08d6d",
+        "tool:X38-section",
+        "term:box38",
+        "term:move38",
+        "paper:KT-BV",
+        "paper:Tao-sieve-shifts"
+      ],
+      "steps": [
+        {
+          "from": "fact:X37-exchange.color",
+          "kind": "derive",
+          "move": "扣掉直接泄露后，给每个其余坐标挑出私有配对与同类中性位。",
+          "guard": "粗筛储备充分且交换只触及固定下端。"
+        },
+        {
+          "from": "fact:X37-exchange.mid",
+          "kind": "repair",
+          "move": "把自乘先改为一次项并检查全部控制地址之间无交叉效应。",
+          "guard": "只有非负二次项。"
+        }
+      ]
+    },
+    {
+      "id": "finite",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "42 组中 14 个三目标给出整盒，28 个五目标已被容量强迫，重算 234057 个开关。",
+      "scope": "位址与区间按各记录，仅作有限实例。",
+      "locator": "box-audit.json totals",
+      "sources": [
+        "il:a75828",
+        "tool:X38-section"
+      ],
+      "steps": [
+        {
+          "from": "fact:X38-box.controls",
+          "kind": "test",
+          "move": "解流后从整数地址重算所有开关。",
+          "guard": "同一基准表，组合时区间不相交。"
+        }
+      ],
+      "measure": {
+        "metric": "checked-switches",
+        "target": {
+          "goal": "box"
+        },
+        "domain": {
+          "slice": "42 frozen panels"
+        },
+        "file": "experiments/X38/box-audit.json",
+        "sha256": "9569b5e51f8c098bc4820734b3cd7a8633778e149feb1b66179914a66c2e4f24",
+        "at": [
+          "totals",
+          "switches"
+        ],
+        "value": 234057
+      }
+    },
+    {
+      "id": "range",
+      "grade": "推过",
+      "relation": "component",
+      "statement": "选小素数积，必要时略去例外因子，按同一模数的单个互素类在下段取素数。",
+      "scope": "Freiberg Lemma 4.2 只用 D=1，端点分别满足范围。",
+      "locator": "1005.4703 Lemmas 2.1, 4.2 与 threshold.md §3",
+      "sources": [
+        "il:85b81e",
+        "paper:X38-freiberg"
+      ],
+      "steps": []
+    },
+    {
+      "id": "id",
+      "grade": "推过",
+      "relation": "rejected",
+      "statement": "1407.5297 的对象是偏微分方程。相近号 1407.1290 有特殊素数串，所用余项查 1005.4703。",
+      "scope": "只排除误引。",
+      "locator": "摘要与引理位置",
+      "sources": [
+        "fact:X38-box.range",
+        "paper:X38-pde",
+        "paper:X38-strings"
+      ],
+      "steps": []
+    },
+    {
+      "id": "threshold",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "使每张上端表在至少一个目标上命中的最小预定目标数为 Θη(log X/log log X)。还能令每表有同阶个目标各有 ≫η X log log X/log²X 对。",
+      "scope": "η 固定在 (0,1/2)，上端粗数与素数总量，目标区间 [X,5X/4]。命中位置可随表改变。",
+      "locator": "experiments/X38/threshold.md",
+      "sources": [
+        "il:85b81e",
+        "term:turn-family",
+        "paper:Tao-sieve-shifts",
+        "paper:Fan-rough"
+      ],
+      "steps": [
+        {
+          "from": "fact:X38-box.range",
+          "kind": "derive",
+          "move": "选模数倍数，再一次覆盖大量必占位。",
+          "guard": "先给目标，后给表。"
+        },
+        {
+          "from": "fact:X37-exchange.sieve",
+          "kind": "derive",
+          "move": "按配对大端删去全部命中，在正常区间的粗半素数中补回。",
+          "guard": "只恢复总量。"
+        }
+      ]
+    },
+    {
+      "id": "scan",
+      "grade": "灵感",
+      "relation": "lead",
+      "statement": "继续查保留边际的有限逆表示与无需例外模数筛选的单类逼近。",
+      "scope": "检索题录及摘要线索，原条件待逐条展开。",
+      "locator": "阅读清单",
+      "sources": [
+        "tool:X38-section",
+        "paper:X38-index-base-2",
+        "paper:X38-index-base-3",
+        "paper:X38-index-base-7",
+        "paper:X38-index-base-8",
+        "paper:X38-index-base-9",
+        "paper:X38-index-base-10",
+        "paper:X38-index-base-12",
+        "paper:X38-index-base-14",
+        "paper:X38-index-base-15",
+        "paper:X38-index-base-16",
+        "paper:X38-index-base-21",
+        "paper:X38-index-base-23",
+        "paper:X38-index-base-24",
+        "paper:X38-index-base-25",
+        "paper:X37-index-inverse-3",
+        "paper:X37-index-inverse-4",
+        "paper:X37-inverse",
+        "paper:X37-survey",
+        "paper:X37-index-inverse-17",
+        "paper:X37-index-inverse-12",
+        "paper:X37-semigroup",
+        "paper:X37-index-inverse-20",
+        "paper:X37-index-inverse-18",
+        "paper:X37-dense",
+        "paper:X38-index-exception-3",
+        "paper:X38-index-exception-4",
+        "paper:X38-index-exception-5",
+        "paper:X38-index-exception-6",
+        "paper:X38-index-exception-7",
+        "paper:X38-index-exception-8",
+        "paper:X38-index-exception-9",
+        "paper:X38-index-exception-10",
+        "paper:X38-index-exception-11",
+        "paper:X38-index-exception-12",
+        "paper:X38-index-exception-13",
+        "paper:X38-index-exception-14",
+        "paper:X38-index-complement-1",
+        "paper:X38-index-complement-2",
+        "paper:X38-index-complement-4",
+        "paper:X38-index-complement-5",
+        "paper:X38-index-complement-7",
+        "paper:X38-index-complement-8",
+        "paper:X38-index-complement-9",
+        "paper:X38-index-complement-10",
+        "paper:X38-index-complement-11",
+        "paper:X38-index-complement-12",
+        "paper:X38-index-complement-13",
+        "paper:X38-index-complement-14",
+        "paper:X38-index-complement-15",
+        "paper:X38-index-complement-16",
+        "paper:X38-index-complement-17",
+        "paper:X38-index-complement-18",
+        "paper:X38-index-complement-19",
+        "paper:X38-index-complement-20",
+        "paper:X38-index-complement-21"
+      ],
+      "steps": []
+    }
+  ],
+  "reading_log": {
+    "read": [
+      "paper:X38-complement",
+      "paper:X38-freiberg",
+      "paper:X38-pde",
+      "paper:X38-strings",
+      "paper:X38-waring"
+    ],
+    "reused": [
+      "paper:Fan-rough",
+      "paper:KT-BV",
+      "paper:Tao-sieve-shifts",
+      "paper:X37-dense",
+      "paper:X37-index-inverse-12",
+      "paper:X37-index-inverse-17",
+      "paper:X37-index-inverse-18",
+      "paper:X37-index-inverse-20",
+      "paper:X37-index-inverse-3",
+      "paper:X37-index-inverse-4",
+      "paper:X37-inverse",
+      "paper:X37-semigroup",
+      "paper:X37-survey"
+    ],
+    "pending": [
+      "paper:X38-index-base-10",
+      "paper:X38-index-base-12",
+      "paper:X38-index-base-14",
+      "paper:X38-index-base-15",
+      "paper:X38-index-base-16",
+      "paper:X38-index-base-2",
+      "paper:X38-index-base-21",
+      "paper:X38-index-base-23",
+      "paper:X38-index-base-24",
+      "paper:X38-index-base-25",
+      "paper:X38-index-base-3",
+      "paper:X38-index-base-7",
+      "paper:X38-index-base-8",
+      "paper:X38-index-base-9",
+      "paper:X38-index-complement-1",
+      "paper:X38-index-complement-10",
+      "paper:X38-index-complement-11",
+      "paper:X38-index-complement-12",
+      "paper:X38-index-complement-13",
+      "paper:X38-index-complement-14",
+      "paper:X38-index-complement-15",
+      "paper:X38-index-complement-16",
+      "paper:X38-index-complement-17",
+      "paper:X38-index-complement-18",
+      "paper:X38-index-complement-19",
+      "paper:X38-index-complement-2",
+      "paper:X38-index-complement-20",
+      "paper:X38-index-complement-21",
+      "paper:X38-index-complement-4",
+      "paper:X38-index-complement-5",
+      "paper:X38-index-complement-7",
+      "paper:X38-index-complement-8",
+      "paper:X38-index-complement-9",
+      "paper:X38-index-exception-10",
+      "paper:X38-index-exception-11",
+      "paper:X38-index-exception-12",
+      "paper:X38-index-exception-13",
+      "paper:X38-index-exception-14",
+      "paper:X38-index-exception-3",
+      "paper:X38-index-exception-4",
+      "paper:X38-index-exception-5",
+      "paper:X38-index-exception-6",
+      "paper:X38-index-exception-7",
+      "paper:X38-index-exception-8",
+      "paper:X38-index-exception-9"
+    ]
+  }
+}

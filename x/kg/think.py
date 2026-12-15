@@ -15,16 +15,19 @@ import terms
 
 def arguments(argv):
     p=argparse.ArgumentParser(prog='python3 x/kg think',description=__doc__)
-    p.add_argument('action',nargs='?',default='board',help='board, schema, audit, pack, unpack, get, compare, run, prepare, cues, match, idea, read, follow, search or a draft')
+    p.add_argument('action',nargs='?',default='board',help='open, board, horizon, laws, schema, audit, pack, unpack, get, compare, run, prepare, cues, match, idea, read, follow, search or a draft')
+    p.add_argument('--turn',type=int,help='draw a different mix for open, before choosing a question')
     p.add_argument('items',nargs='*')
     p.add_argument('--tier',choices=['front','mind','core','claims','decisions','atlas','all'],default='mind')
     p.add_argument('--bytes',type=int)
     p.add_argument('--tokens',type=int,help='price the complete mind packet with o200k_base')
+    p.add_argument('--papers',choices=('all','primary','text','none'),
+                   help='mind only. primary omits secondary cards. text also omits abstracts. Keeps all IL and fact fields.')
     p.add_argument('--literal-claims',action='store_true',help='keep all IL and fact statements explicit in token mode')
     p.add_argument('--alias',action='append',default=[],help='also search this name, paper or graph ID in idea')
     p.add_argument('--like',help='attach exact change-of-variable candidates for this term, fact, matrix or JSON')
     p.add_argument('--work',help='use prior lines of this IL file as the working context')
-    p.add_argument('--read',action='append',default=[],help='earlier il:ID or fact:ID read in this session')
+    p.add_argument('--read',action='append',default=[],help='earlier il:ID or fact:ID, or an already seen row ID for open')
     p.add_argument('--peer',action='append',default=[],help='earlier uncited thought in this session')
     p.add_argument('-k',type=int,default=5)
     p.add_argument('--raw',action='store_true',help='include original records or the addressed text slice')
@@ -92,7 +95,7 @@ def board(db,graph):
     negative=list(db.execute("select id from unit where sign='x' order by id"))
     return dict(agenda=header.get('agenda'),selected=header.get('focus'),
                 open_routes=len(frontier),unit_counts=count,negative=len(negative),fields=terms.KEYS,
-                entry=['think idea DRAFT --work ROUND --alias NAME','think schema','think pack --tier front','think pack --tier mind','think pack --tokens 128000','think unpack SLOT < packet',
+                entry=['think open','think horizon','think laws','think idea DRAFT --work ROUND --alias NAME','think run proc:X30-join','think schema','think pack --tier front','think pack --tier mind','think pack --tokens 128000','think unpack SLOT < packet',
                        'think pack --tier claims','think pack --tier core',
                        'think read DRAFT --work ROUND','think follow ID','think search DRAFT --work ROUND --peer PRIOR','think get ID --raw','think compare ID ID',
                        'think match term:inverse','think run term:root','think run term:refine',
@@ -121,8 +124,12 @@ def match(graph,db,subject):
 
 def main(argv):
     a=arguments(argv)
+    if a.turn is not None and a.action!='open':
+        raise ValueError('--turn is for open')
     if a.tokens is not None and (a.action!='pack' or a.tier!='mind'):
         raise ValueError('--tokens is for think pack --tier mind')
+    if a.papers is not None and (a.action!='pack' or a.tier!='mind'):
+        raise ValueError('--papers is for think pack --tier mind')
     if a.literal_claims and a.tokens is None:
         raise ValueError('--literal-claims requires --tokens')
     if a.program and a.action!='run':
@@ -157,14 +164,28 @@ def main(argv):
             raise ValueError('incomplete operation registry')
         return dict(spec,arity=terms.ARITY)
     with closing(atlas.connect()) as graph:
+        if a.action=='laws':
+            import higher
+            return higher.scan(graph,a.items)
+        if a.action=='open':
+            import opening
+            if a.items:
+                raise ValueError('open precedes the question. Use think idea DRAFT for a specific draft')
+            return opening.render(graph,32000 if a.bytes is None else a.bytes,a.turn,a.read)
+        if a.action=='horizon':
+            import horizon
+            if a.items:
+                raise ValueError('use think idea for a specific draft')
+            return horizon.board(graph)
         if a.action=='pack' and a.tier=='mind':
             import kernel
-            budget=a.bytes if a.bytes is not None else 600000
+            budget=a.bytes if a.bytes is not None else 900000
+            scope=a.papers or 'all'
             if a.tokens is not None:
                 import lexicon
-                return lexicon.fit(kernel.render(graph,8_000_000),lexicon.encoder(),a.tokens,
+                return lexicon.fit(kernel.render(graph,8_000_000,scope),lexicon.encoder(),a.tokens,
                                    budget,a.literal_claims)
-            return kernel.render(graph,budget)
+            return kernel.render(graph,budget,scope)
         if a.action in ('prepare','cues'):
             import briefing
             if a.compact or a.after:

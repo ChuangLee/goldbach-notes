@@ -1,8 +1,21 @@
 {
   "version":1,
   "term":["term:id","op",["input id"],"domain","out/parameter","rival",["evidence id"]],
-  "program":"UTF-8 JSON array of terms for think run term:id --program - . Library files under x/kg/terms are JSONL. All references resolve before evaluation. Only ordered inputs run. Legacy records supply their output field as data.",
+  "program":"UTF-8 JSON array of terms for think run term:id --program - . Library files under x/kg/terms are JSONL. Only ordered inputs run. Legacy records supply their output field as data. An explicit think run proc:id root executes a registered start -> reading program, as does call.",
   "operations":{
+    "law":"Minimal sets or action rows {keys,rows}, optional ordered ports. Also {ports,values} as little-endian increasing Boolean table, or an existing law. Returns {ports,minimal} or a missing-cell or sign-flip counterexample.",
+    "repeat":"Law, p=positive integer r -> strongest increasing conclusion for the intersection of r independently possible successful sets. Output is a law.",
+    "swaplaw":"Two laws F,G with nonconstant F -> strongest law on F-passing columns when the G-passing rows satisfy F. Free binary matrix.",
+    "substitute":"Law F and a map of port to child law. p=shared (identify names), fresh (rename every copy), or across (independent row laws on the same columns).",
+    "depth":"Law -> width of largest minimal set, steps=[number of minimal sets,smallest size] at each intersection depth, first empty intersection rho, common ports always. No success is [] and unconditional success is [[]].",
+    "accepts":"Law, p=distinct named ports -> contains a minimal success set",
+    "section":"{cells,cross,fixed}, p={to?:ceilings} -> compile compatible unit switches or report capacity obstruction, partial range or unresolved",
+    "activate":"Original section input and matching program, p={coordinate:absolute choice} -> selected sites and moves. Other coordinates at floor.",
+    "congruent":"{range,minimum,profiles}, p=null or {view:support} -> compose coprime progressions from observed supports",
+    "certify":"{classes,cells,order} -> lower bound on distinct sites touched in every admissible labeling per prefix",
+    "induce":"Array of [public projection, progression label] -> small program reproducing decisions, training price and alternatives",
+    "forecast":"Induction result and new public projection -> progression and cost of the proposal, separate from certification",
+    "exchange":"[[id,primary,[channel],capacity,selected,target_bit]] -> preserve every primary and channel total, remove unpinned targets. p=null for private columns or {method:words} for same-class word repair. Only attained certifies an optimum. Edits keyed by cell id.",
     "cues":"{id:[observations,answers]}, p={at:observations} -> minimal cues for same rows, same common answers or same common and possible answers. Without support, conflicts and minimal deletions.",
     "options":"{keys:[name],rows:[[id,values,allowed actions]]}, p={allow?:names} -> all minimal observation sets with nonempty common actions on every block. Return deletion witnesses or a jointly impossible group.",
     "lookup":"options result, p={key:value} -> [queried names,common actions] for each applicable rule, [] choices on an unseen input",
@@ -81,6 +94,15 @@
     ["term:boundary","term:job6","term:break6","term:job7","term:break7"],
     ["term:swap-a","term:swap-b","term:swap","term:pay-swap"],
     ["term:swap-a","term:head-a","term:head-b","term:head-swap","term:hierarchy"],
-    ["term:head-a","term:head-copy","term:head-exception"]
+    ["term:head-a","term:head-copy","term:head-exception"],
+    ["term:cells37","term:private37","term:exchange"],
+    ["term:design38","term:box38","term:move38"],
+    ["term:hist38","term:progression","term:probe38","term:prefix38"],
+    ["term:teach38","term:fit38","term:held38","term:forecast38"],
+    ["term:root","term:route-law","term:route-depth"],
+    ["term:bits40","term:switch-law","term:action-law","term:action-switch"],
+    ["term:both40","term:copies40","term:fork40","term:glue40"],
+    ["term:center42","term:meet-two","term:meet-four","term:meet-eight"],
+    ["term:base42","term:center42","term:shift42","think laws term:base42 term:center42 term:shift42"]
   ]
 }

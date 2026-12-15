@@ -28,7 +28,8 @@ def amounts(v):
 
 class Space:
     def __init__(self,doc):
-        if not isinstance(doc,dict) or set(doc)!={'cells','fixed','cross'} or not amounts(doc['fixed']):
+        if (not isinstance(doc,dict) or set(doc)!={'cells','fixed','cross'} or not amounts(doc['fixed'])
+                or not isinstance(doc['cells'],list) or not isinstance(doc['cross'],list)):
             raise ValueError('expected cells, fixed, cross')
         self.fixed=doc['fixed']
         self.ref=digest(doc)
@@ -47,7 +48,10 @@ class Space:
             self.sites[k]=(a,links.copy(),n)
             self.counts[k]=p
             self.classes[a]+=p
-        for u,v,j in doc['cross']:
+        for edge in doc['cross']:
+            if not isinstance(edge,list) or len(edge)!=3 or not all(map(name,edge)):
+                raise ValueError('expected [left,right,output]')
+            u,v,j=edge
             if (j not in self.fixed or any(k not in self.sites or self.sites[k][2]!=1 for k in [u,v])):
                 raise ValueError('quadratic address must be a singleton')
             if u==v:

@@ -1,7 +1,7 @@
 """Two legal tables with separated ranges. Only need two prime counts."""
 from math import isqrt
 from pathlib import Path
-import json
+import json,sys
 
 
 def pi(n):
@@ -41,4 +41,8 @@ if __name__=='__main__':
     assert pi(100)==25 and pi(10**6)==78498
     r=ends()
     print(r)
-    Path(__file__).with_suffix('.json').write_text(json.dumps(r)+'\n')
+    dst=Path(__file__).with_suffix('.json')
+    if '--check' in sys.argv:
+        assert r==json.loads(dst.read_text())
+    else:
+        dst.write_text(json.dumps(r)+'\n')

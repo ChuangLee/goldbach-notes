@@ -44,11 +44,35 @@ def run(count=False):
         print(name,len(rows),len(raw),meta['mind']['o200k_base'],flush=True)
         if tok:
             import lexicon
-            for mode,limit in [('direct',128000),('tight',120000),('shortest',None)]:
-                v=lexicon.fit(data,tok,limit) if limit else lexicon.train(data,tok,edges=True,runs=True)
-                assert kernel.parse(v)==(header,rows)
+            # The full projection is always emitted above. A smaller reading
+            # selection is a separate experiment. Never label it as the full one.
+            scopes={'all':data}
+            for mode,limit in [('direct',128000),('primary',128000),('tight',120000),('shortest',None)]:
+                variants={'direct':['all','text','none'],'primary':['primary'],
+                          'tight':['all','primary','text','none'],'shortest':['all']}[mode]
+                for scope in variants:
+                    if scope not in scopes:
+                        scopes[scope]=kernel.render(graph,papers=scope)
+                    source=scopes[scope]
+                    try:
+                        if limit:
+                            v=lexicon.fit(source,tok,limit,protect=mode=='direct')
+                        else:
+                            edges=lexicon.short_edges(source)
+                            v=lexicon.train(source,tok,edges=edges,runs=edges,pairs=True,implicit=True)
+                    except ValueError as exc:
+                        if not str(exc).startswith('no complete variant fits'):
+                            raise
+                        print(mode,scope,exc,flush=True)
+                        continue
+                    break
+                else:
+                    meta[mode]=dict(fits=False,limit=limit,attempts=variants)
+                    continue
+                selected,members=kernel.parse(source)
+                assert kernel.parse(v)==(selected,members)
                 body=lexicon.sections(v)[2] if v.startswith('!') else v
-                before,after=data.split('\n'),body.split('\n')
+                before,after=source.split('\n'),body.split('\n')
                 assert len(before)==len(after)
                 changed=0
                 protect=False
@@ -61,9 +85,10 @@ def run(count=False):
                 name='X34-'+mode+'.txt'
                 (cache/name).write_bytes(raw)
                 size=lexicon.sections(v)[0]['size'] if v.startswith('!') else 0
-                meta[mode]=dict(projection=header['id'],rows=len(rows),bytes=len(raw),sha256=sha256(raw).hexdigest(),
+                meta[mode]=dict(projection=selected['id'],papers=scope,counts=selected['counts'],
+                                rows=len(members),bytes=len(raw),sha256=sha256(raw).hexdigest(),
                                 o200k_base=len(tok.encode_ordinary(v)),dictionary=size,changed_claims=changed)
-                print(name,len(rows),len(raw),meta[mode]['o200k_base'],size,'changed claims',changed,flush=True)
+                print(name,scope,len(members),len(raw),meta[mode]['o200k_base'],size,'changed claims',changed,flush=True)
     (cache/'X34-context.json').write_text(json.dumps(meta,indent=2)+'\n')
 
 

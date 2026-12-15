@@ -224,8 +224,8 @@ def state(db,focus):
         focus = 'task:'+name
         keys = list(dict.fromkeys([task['target'],*task['uses']]))
     else:
-        if not focus.startswith(('fact:','term:')):
-            raise ValueError('expected a project, fact or term id')
+        if not focus.startswith(('fact:','term:','proc:','tool:')):
+            raise ValueError('expected a project, fact, term, procedure or tool id')
         keys = [focus]
     measured = dict(measure.active(db))
     parser = atlas.il_parser()
@@ -247,6 +247,8 @@ def state(db,focus):
             item = json.loads(raw)
             data.update(signature=item['signature'],code=item['body'],guard=item['scope'],
                         uses=item['uses'],sha256=item['sha256'])
+            if item['signature']==['start','reading']:
+                data.update(replay='python3 x/kg think run '+k)
         if kind in ('certificate','fiber'):
             item = json.loads(raw)
             data.update(guard=item['scope'],sha256=item['sha256'])

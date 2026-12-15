@@ -18,6 +18,8 @@ GRADE={None:'-', '灵感':'i', '数值':'n','推过':'d','证过':'p'}
 REL={'local':'l','boundary':'b','component':'c','rejected':'x','same':'s',
      'implied':'i','lead':'h','analogy':'a'}
 ACCESS={'text':'t','abstract':'a','secondary':'s','preprint':'p'}
+PAPERS={'all':set(ACCESS),'primary':{'text','preprint','abstract'},
+        'text':{'text','preprint'},'none':set()}
 STATUS={'new':'n','combo':'c','incremental':'i','unclear':'u'}
 GUARD={'by':'b','if':'i','N':'N','tol':'t','scale':'s','dep':'d','was':'w','outcome':'o','verdict':'v'}
 STEPS={'derive':'d','branch':'b','translate':'t','break':'x','repair':'r','test':'e',
@@ -36,10 +38,13 @@ def unesc(s):
     return re.sub(r'\\([\\rtn])',lambda m:{'r':'\r','t':'\t','n':'\n','\\':'\\'}[m[1]],s)
 
 
-def projection(graph):
+def projection(graph,papers='all'):
     """An independent, untruncated set of fields and directed relations."""
+    if papers not in PAPERS:
+        raise ValueError('unknown paper selection')
     raw=list(graph.execute('select id,kind,body,path from node'))
-    inside={k for k,kind,body,path in raw if kind in KINDS}
+    inside={k for k,kind,body,path in raw if kind in KINDS
+            and (kind!='paper' or json.loads(body)['access'] in PAPERS[papers])}
     groups=defaultdict(list)
     for k,kind,body,path in raw:
         if k not in inside:
@@ -114,22 +119,30 @@ def decode_body(kind,body,strip):
     return json.loads(body[0])
 
 
-def heading(rows):
-    return dict(tier='mind',id=terms.digest(rows),rows=len(rows),
+def heading(rows,papers='all'):
+    meta=dict(tier='mind',id=terms.digest(rows),rows=len(rows),
                 counts=dict(Counter(flip(KINDS)[k.split(':')[0]+':'] for k,v,e in rows)),
                 edges=dict(Counter(r for k,v,edges in rows for r,u in edges)),
                 schema='>first0 namespace [IL claim prefix]. suffix SP fields TAB @kind+slot... . IL begins slot+grade, ! skips prefix, w uses slots. slots local. think unpack SLOT < packet, think get ID --raw',
                 columns='il grade claim guards. fact grade+rel claim scope [supersedes]. paper access borrow gap. tool status does [src]. proc title scope signature. law g kind law. term op inputs domain out rival evidence',
-                grade=flip(GRADE),rel=flip(REL),access=flip(ACCESS),status=flip(STATUS),guard=flip(GUARD),edge=flip(STEPS))
+              grade=flip(GRADE),rel=flip(REL),access=flip(ACCESS),status=flip(STATUS),guard=flip(GUARD),edge=flip(STEPS))
+    if papers!='all':
+        if papers not in PAPERS or any(k.startswith('paper:') and v[0] not in PAPERS[papers]
+                                       for k,v,_ in rows):
+            raise ValueError('wrong paper selection')
+        meta.update(papers=papers,omitted=sorted(PAPERS['all']-PAPERS[papers]),
+                    expand='Only links inside this selection. think get fact:ID --raw to recover other sources.')
+        meta['id']=terms.digest([papers,rows])
+    return meta
 
 
-def render(graph,budget=600000):
-    groups=projection(graph)
+def render(graph,budget=900000,papers='all'):
+    groups=projection(graph,papers)
     rows=[r for block in groups.values() for r in block]
     ordinal={k:i for i,(k,v,e) in enumerate(rows)}
     if len(ordinal)!=len(rows):
         raise ValueError('overlapping original keys')
-    header=heading(rows)
+    header=heading(rows,papers)
     lines=['#'+terms.code(header)]
     for (kind,prefix,strip),block in groups.items():
         for i,(k,val,edges) in enumerate(block):
@@ -216,7 +229,7 @@ def parse(data):
                 v[2]['was']=' '.join(s[3:] for s in refs)
             for e in edges:
                 e[1]=rows[e[1]][0]
-        if len({r[0] for r in rows})!=len(rows) or heading(rows)!=meta:
+        if len({r[0] for r in rows})!=len(rows) or heading(rows,meta.get('papers','all'))!=meta:
             raise ValueError('missing or modified decision or address')
         return meta,rows
     except (IndexError,KeyError,TypeError,AttributeError) as exc:

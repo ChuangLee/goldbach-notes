@@ -1,0 +1,148 @@
+{
+  "id": "X37-opening",
+  "date": "2026-12-15",
+  "question": "去掉最近一次优化的目标，能否看到不同的可操作路径？",
+  "targets": [
+    "X37",
+    "X36",
+    "rev:MRrow"
+  ],
+  "aliases": [
+    "无题阅读",
+    "novelty search",
+    "illumination",
+    "reward hacking",
+    "owner ablation",
+    "R20"
+  ],
+  "queries": [
+    "MAP-Elites",
+    "Go-Explore",
+    "Defining and Characterizing Reward Hacking",
+    "X36-prepare",
+    "MRsum"
+  ],
+  "scope": "主干 06feb70 的任务、条件与程序。保留条件树口径，显式关系可少报。",
+  "next": "在未写任务名和检索词时留下首个选题，再用一个能反转选择的小例子试探。",
+  "facts": [
+    {
+      "id": "turn",
+      "grade": "灵感",
+      "relation": "analogy",
+      "statement": "撤去当前代理目标，保留跨来源的可回到的旧状态。考察找到的不同动作。",
+      "scope": "来源覆盖、排序和题目质量分开。",
+      "locator": "三篇摘要与 review.py",
+      "sources": [
+        "term:turn-reading",
+        "tool:X37-open",
+        "tool:X37-horizon",
+        "paper:X37-map",
+        "paper:X37-explore",
+        "paper:X37-reward"
+      ],
+      "steps": []
+    },
+    {
+      "id": "routes",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "79 条极小路径有 134 个不同条件。51 个开放任务只有 16 个直接点名其中的条件。沿已指明的子树展开也只碰到 36 条路径。",
+      "scope": "仅计 target 与 uses 中的 rev 编号。触及不等于解决，未连线也不能判未研究。",
+      "locator": "review.json coverage",
+      "sources": [
+        "tool:X37-review",
+        "il:114c0f",
+        "term:turn-old",
+        "term:turn-physical",
+        "term:turn-rank",
+        "bus:275"
+      ],
+      "steps": [
+        {
+          "from": "fact:X36-prepare.held",
+          "kind": "branch",
+          "move": "把第一页的具体工作退回到全部条件，查出视野空白。",
+          "guard": "使用当时版本，独立于当前待办。"
+        }
+      ],
+      "measure": {
+        "metric": "routes-touched",
+        "target": {
+          "goal": "rev:R0"
+        },
+        "domain": {
+          "slice": "06feb70 via named subroutes"
+        },
+        "file": "experiments/X37/review.json",
+        "sha256": "a03d0af97c5ab99f410721fd1f3153d2248bcd55b8f5b0b74f3bb5db631f8856",
+        "at": [
+          "coverage",
+          "through",
+          "any_route"
+        ],
+        "value": 36
+      }
+    },
+    {
+      "id": "bias",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "旧入口能主动给出的 81 项原生运算来自 X34–X36。另有 51 项从 start 到 reading 的旧程序可直接打开。",
+      "scope": "母集统计与实际调用率分开。",
+      "locator": "review.json owners, complete",
+      "sources": [
+        "il:b083a2",
+        "tool:X37-review",
+        "tool:X37-horizon"
+      ],
+      "steps": []
+    },
+    {
+      "id": "price",
+      "grade": "数值",
+      "relation": "boundary",
+      "statement": "419 个首屏有 596 处边界或排除条目。保持原长度和原命中等约束时整页交换最多净损零。用满 4096 字节时净损四处，25 个留出页净损零。",
+      "scope": "冻结 X36 的候选、角色、回复和覆盖。不能据此判原方案已经丢失四条。",
+      "locator": "page-range.json stats",
+      "sources": [
+        "il:ccd483",
+        "il:d6ad0b",
+        "X36"
+      ],
+      "steps": [
+        {
+          "from": "fact:X36-prepare.chain",
+          "kind": "test",
+          "move": "固定旧报告所计的量，另求负面原句保留数的极值。",
+          "guard": "同一页的重编预算。"
+        }
+      ],
+      "measure": {
+        "metric": "worst-adverse-loss",
+        "target": {
+          "goal": "X36 heldout"
+        },
+        "domain": {
+          "slice": "25 pages, 4096 bytes"
+        },
+        "file": "experiments/X37/page-range.json",
+        "sha256": "2bc6455c334d5e3106a7c65680c22be41940b54c01195aec9871936aec28fd1b",
+        "at": [
+          "heldout",
+          "stats",
+          "budget_loss"
+        ],
+        "value": 0
+      }
+    }
+  ],
+  "reading_log": {
+    "read": [
+      "paper:X37-explore",
+      "paper:X37-map",
+      "paper:X37-reward"
+    ],
+    "reused": [],
+    "pending": []
+  }
+}

@@ -8,3 +8,6 @@
 {"id":"pair","event":"open","evidence":"bus:168","reason":"据 R11 改向单标记与共同筛选，保留 1/4 和 6/25 的不同量词。"}
 {"id":"pair","event":"open","evidence":"M46","reason":"[A] R11 把主差额定位到粗筛拆分。M46 保持两边各自的整份分布和平方根以内每个整除总量，仍能把粗筛后的 M−D 从 579 改到 −63。追问能独立限制同拍读数的输入。"}
 {"id":"escape","event":"finish","evidence":"il:41f7d9","reason":"M57 用一个共同名次把指数下界从 1/8 提到 π/(3√3)。后续独立追查净阶价格和真实行上的校准转移。"}
+{"id":"rank-transfer","event":"park","evidence":"bus:263","reason":"[A] R20 与 bus:275 已撤 M57 的无标记转移目标。保留原有条件，须先取得能区分 ST 的新同层信息。"}
+{"id":"public-priority","event":"park","evidence":"fact:X36-priority.public","reason":"严格 2310 域已有共同最优提案，115 次实测总读数 377 降至 375。保持配对答案不动的继续调序暂缓，扩大原始域另看。"}
+{"id":"swap","event":"open","evidence":"il:109d92","reason":"X37 在固定下端和全部分色边际下完成共同改写。跟踪能排掉整个可改写族的乘法约束。"}

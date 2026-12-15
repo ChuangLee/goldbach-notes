@@ -1,0 +1,296 @@
+{
+  "id": "X37-exchange",
+  "date": "2026-12-15",
+  "question": "下段固定、整组真边际不动时，一个和可以消失吗？",
+  "targets": [
+    "X37",
+    "X13",
+    "M39",
+    "rev:M34a"
+  ],
+  "aliases": [
+    "inverse representation function",
+    "colored sums",
+    "shared support",
+    "受限逆表示",
+    "筛法基本引理"
+  ],
+  "queries": [
+    "\"Goldbach\" \"representation function\" \"prescribe\" primes perturbation inverse additive bases preserve congruence class representation functions sieve",
+    "prime sumset subset primes missing even numbers Goldbach inverse representation function counterexample residue classes primes pseudo primes congruence",
+    "\"Goldbach\" \"parity\" limitations sieve upper lower twin primes primes missing sum pseudoprimes Ford Maynard",
+    "\"representation functions\" inverse additive basis restricted order 2 prescribed Sidon Nathanson equal representation functions integers finite modifications",
+    "fundamental lemma of sieve combinatorial general dimension kappa sieve upper lower bound fundamental lemma Rosser Iwaniec remainder theorem arxiv coefficients weights",
+    "\"Theorem 3.6\" \"Sieve methods\" Kevin Ford 2023 sieve weights dimensions web pdf university"
+  ],
+  "scope": "同一上端表、粗筛和分色，保留对角线。",
+  "next": "查同时保留乘法信息的有限逆问题及可强迫正值的独立读数。",
+  "facts": [
+    {
+      "id": "origin",
+      "grade": "推过",
+      "relation": "analogy",
+      "statement": "整数上零集有限的表示函数可自由指定，受限逆问题另付正区间、筛位及同余总量。",
+      "scope": "区分整数、半群和较稠表示基。",
+      "locator": "math/0305087 等摘要",
+      "sources": [
+        "M39",
+        "X13",
+        "paper:X37-inverse",
+        "paper:X37-dense",
+        "paper:X37-survey",
+        "paper:X37-semigroup"
+      ],
+      "steps": []
+    },
+    {
+      "id": "other",
+      "grade": "推过",
+      "relation": "boundary",
+      "statement": "密度形式要区分两端都删、真素数一端和允许任意粗数三种条件。联合符号的预测困难有单独的位移和权重条件。",
+      "scope": "保留证明和预印本摘要的层次，符号预测不直接约束固定和。",
+      "locator": "2405.18576 定理 1.1，2611.01203 与 2612.01966 摘要",
+      "sources": [
+        "rev:TRF",
+        "il:da9270",
+        "paper:X37-gaps",
+        "paper:X37-cofactor",
+        "paper:X37-quartic",
+        "paper:BG-MV"
+      ],
+      "steps": []
+    },
+    {
+      "id": "same",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "261976 上端按 30 分类重排 3236 位，保留 21 个较小和的全部 630 个分色数，中心 1610 变零。旧 M39 构造有 3636 个下端改变并新增 547 个筛外位。",
+      "scope": "固定下端素数、六次根筛、上端每类真总量。",
+      "locator": "verified.json shared[1], original",
+      "sources": [
+        "il:109d92",
+        "tool:X37-exchange",
+        "tool:X37-verify",
+        "term:exchange",
+        "M39"
+      ],
+      "steps": [
+        {
+          "from": "fact:X37-opening.turn",
+          "kind": "test",
+          "move": "固定边际再换掉原先用于评估的目标。",
+          "guard": "需要真实共同地址与分色。"
+        }
+      ],
+      "measure": {
+        "metric": "center-min",
+        "target": {
+          "goal": "261976"
+        },
+        "domain": {
+          "slice": "21 shifts by 30, sixth root, fixed lower"
+        },
+        "file": "experiments/X37/verified.json",
+        "sha256": "6f762c223d341e9315b4b5b01a1b7cca5dfacc3c4fa322f7f18812217829fa33",
+        "at": [
+          "shared",
+          1,
+          "center"
+        ],
+        "value": 0
+      }
+    },
+    {
+      "id": "color",
+      "grade": "数值",
+      "relation": "boundary",
+      "statement": "再加差二的总数仍有零解。把这个数按 30 分开后，11 类由下端 3 唯一给出 261971，中心由 5 配成一对，恰达到一。",
+      "scope": "直接泄露的地址需在中心再次有配对。",
+      "locator": "verified.json totals, rebuilt.pins",
+      "sources": [
+        "il:6cf7a7",
+        "il:109d92",
+        "term:cells37"
+      ],
+      "steps": [
+        {
+          "from": "fact:X37-exchange.same",
+          "kind": "break",
+          "move": "只加一个位移的读数，比较分色前后的强迫点。",
+          "guard": "较小端为已知素数。"
+        }
+      ],
+      "measure": {
+        "metric": "center-min",
+        "target": {
+          "goal": "261976"
+        },
+        "domain": {
+          "slice": "22 shifts by 30, sixth root, fixed lower"
+        },
+        "file": "experiments/X37/verified.json",
+        "sha256": "6f762c223d341e9315b4b5b01a1b7cca5dfacc3c4fa322f7f18812217829fa33",
+        "at": [
+          "rebuilt",
+          "center"
+        ],
+        "value": 1
+      }
+    },
+    {
+      "id": "mid",
+      "grade": "数值",
+      "relation": "rejected",
+      "statement": "独占位置只完成 95/96。整列重排可补三个失败，另测 32 次。漏掉可选中点时旧计数在另一组 32 个复合中点全部出错。",
+      "scope": "把自乘变为一次项，物理重算对角。独占法失败只否定这个限制。",
+      "locator": "mid.json，verified.json",
+      "sources": [
+        "il:5f4016",
+        "il:a7ecb5",
+        "il:116ff8",
+        "term:private37"
+      ],
+      "steps": [
+        {
+          "from": "fact:X37-exchange.same",
+          "kind": "repair",
+          "move": "把上端对角作为目标位本身。",
+          "guard": "无序对计一次。"
+        }
+      ],
+      "measure": {
+        "metric": "corrected",
+        "target": {
+          "goal": "composite midpoints"
+        },
+        "domain": {
+          "slice": "new 32"
+        },
+        "file": "experiments/X37/mid.json",
+        "sha256": "6d73df39e44eceeb38a61d8f78e74efb1da27f011b37b7302f45139ce4e28e93",
+        "at": [
+          "stats",
+          "corrected"
+        ],
+        "value": 32
+      }
+    },
+    {
+      "id": "sieve",
+      "grade": "推过",
+      "relation": "component",
+      "statement": "区间上每素数至多排除有限类时，筛权的主项相对误差由筛水平与筛限的对数比控制。取整项独立支付。",
+      "scope": "Tao 引理 17、推论 19。Ford 讲义页面受限，沿用旧索引。素数在进程中的分布另用 KT 的 (2.8) 及定理 8。",
+      "locator": "Tao Notes 4，Kumchev–Tolev",
+      "sources": [
+        "il:5d7a1c",
+        "paper:Tao-sieve-shifts",
+        "paper:KT-BV",
+        "paper:X30-Ford",
+        "paper:Ford-FL"
+      ],
+      "steps": []
+    },
+    {
+      "id": "search",
+      "grade": "灵感",
+      "relation": "lead",
+      "statement": "受限逆表示、奇偶障碍和基本引理的检索入口。",
+      "scope": "题录待筛，先核原文是否同时固定下端与各类总量。",
+      "locator": "阅读清单 pending",
+      "sources": [
+        "tool:X37-exchange",
+        "paper:X37-index-inverse-2",
+        "paper:X37-index-inverse-3",
+        "paper:X37-index-inverse-4",
+        "paper:X37-index-inverse-6",
+        "paper:X37-index-inverse-7",
+        "paper:X37-index-inverse-8",
+        "paper:X37-index-inverse-10",
+        "paper:X37-index-inverse-12",
+        "paper:X37-index-inverse-13",
+        "paper:X37-index-inverse-16",
+        "paper:X37-index-inverse-17",
+        "paper:X37-index-inverse-18",
+        "paper:X37-index-inverse-19",
+        "paper:X37-index-inverse-20",
+        "paper:X37-index-inverse-21",
+        "paper:X37-index-inverse-22",
+        "paper:X37-index-inverse-23",
+        "paper:X37-index-inverse-24",
+        "paper:X37-index-inverse-25",
+        "paper:X37-index-inverse-26",
+        "paper:X37-index-inverse-27",
+        "paper:X37-index-inverse-28",
+        "paper:X37-index-inverse-29",
+        "paper:X39-index-w3-11",
+        "paper:X37-index-sieve-3",
+        "paper:X37-index-sieve-7",
+        "paper:X37-index-sieve-9",
+        "paper:X37-index-sieve-10",
+        "paper:X37-index-sieve-11",
+        "paper:X37-index-sieve-12",
+        "paper:X37-index-sieve-14",
+        "paper:X37-index-sieve-15",
+        "paper:X37-index-sieve-16",
+        "paper:M66-buch",
+        "paper:Tao-sieve-shifts"
+      ],
+      "steps": []
+    }
+  ],
+  "reading_log": {
+    "read": [
+      "paper:X37-cofactor",
+      "paper:X37-dense",
+      "paper:X37-gaps",
+      "paper:X37-inverse",
+      "paper:X37-quartic",
+      "paper:X37-semigroup",
+      "paper:X37-survey"
+    ],
+    "reused": [
+      "paper:BG-MV",
+      "paper:Ford-FL",
+      "paper:KT-BV",
+      "paper:M66-buch",
+      "paper:Tao-sieve-shifts",
+      "paper:X30-Ford",
+      "paper:X39-index-w3-11"
+    ],
+    "pending": [
+      "paper:X37-index-inverse-10",
+      "paper:X37-index-inverse-12",
+      "paper:X37-index-inverse-13",
+      "paper:X37-index-inverse-16",
+      "paper:X37-index-inverse-17",
+      "paper:X37-index-inverse-18",
+      "paper:X37-index-inverse-19",
+      "paper:X37-index-inverse-2",
+      "paper:X37-index-inverse-20",
+      "paper:X37-index-inverse-21",
+      "paper:X37-index-inverse-22",
+      "paper:X37-index-inverse-23",
+      "paper:X37-index-inverse-24",
+      "paper:X37-index-inverse-25",
+      "paper:X37-index-inverse-26",
+      "paper:X37-index-inverse-27",
+      "paper:X37-index-inverse-28",
+      "paper:X37-index-inverse-29",
+      "paper:X37-index-inverse-3",
+      "paper:X37-index-inverse-4",
+      "paper:X37-index-inverse-6",
+      "paper:X37-index-inverse-7",
+      "paper:X37-index-inverse-8",
+      "paper:X37-index-sieve-10",
+      "paper:X37-index-sieve-11",
+      "paper:X37-index-sieve-12",
+      "paper:X37-index-sieve-14",
+      "paper:X37-index-sieve-15",
+      "paper:X37-index-sieve-16",
+      "paper:X37-index-sieve-3",
+      "paper:X37-index-sieve-7",
+      "paper:X37-index-sieve-9"
+    ]
+  }
+}

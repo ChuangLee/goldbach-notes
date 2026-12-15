@@ -23,7 +23,7 @@ def pack(a):
     return sha256(a.astype('<u4').tobytes()).hexdigest()
 
 
-def public(spec):
+def public(spec,profiles=True):
     x,k,u=spec['x'],spec['k'],spec['shift']
     v=5*x//4
     m=x//2
@@ -38,12 +38,22 @@ def public(spec):
             take&=(Y-u)%j!=0
             primes.append(j)
     Y=Y[take]
+    if (delta:=spec.get('lower',0)):
+        lower=np.r_[np.zeros(delta,dtype=bool),lower[:-delta]]
+    if not profiles:
+        return Y,lower,primes
+    return Y,lower,primes,profile(Y,lower)
+
+
+def profile(Y,lower):
+    x=2*len(lower)
+    v=5*x//4
     X=np.flatnonzero(lower)
     def hist(a,d):
         return np.bincount(a%d,minlength=d).tolist()
     obs=dict(range=[x,v,2,0],minimum=32,
              profiles=[[d,hist(Y,d),hist(X,d)] for d in range(3,32)])
-    return Y,lower,primes,obs
+    return obs
 
 
 def sample(lo,hi,d,a,n,seed):

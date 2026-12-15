@@ -308,6 +308,19 @@ def prefix(text,k):
             ''.join(c+s+'\n' for c,s in pairs[:k])+body)
 
 
+def short_edges(source):
+    """The four groups of short slots price edge destinations, not line numbers.
+
+    A namespace header does not allocate a slot. A packet can also have
+    terminal rows past slot 3999 that no encoded relation refers to.
+    """
+    if source.count('\n')<1000:
+        return False
+    stop=1000*len(addresses())
+    return all(int(index)<stop for line in source.split('\n')
+               for index in re.findall(r'[a-z]([0-9]+)',split(line)[2]))
+
+
 def fit(source,tok,tokens,budget=600000,protect=False):
     """Use the literal input when possible, then preserve complete claim fields.
     Retest the actual serialized cost. Token boundaries change at substitutions.
@@ -319,7 +332,7 @@ def fit(source,tok,tokens,budget=600000,protect=False):
     if fits(source):
         return source
     tried=[]
-    use_edges=1000<=len(source.split('\n'))<1000*len(addresses())
+    use_edges=short_edges(source)
     # Prefer short dictionaries and explicit local slots while there is room.
     variants=[(True,False,False),(True,True,False)]
     if use_edges:
@@ -348,7 +361,7 @@ def fit(source,tok,tokens,budget=600000,protect=False):
             raise ValueError('budget or expansion mismatch')
         return best
     raise ValueError('no complete variant fits. Tried [o200k tokens,bytes] '+str(tried)+
-                     '. Use a larger allowance or think read for selected evidence.')
+                     '. Increase allowance or explicitly select --papers primary, text or none.')
 
 
 def encoder():

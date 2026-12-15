@@ -331,3 +331,29 @@ python3 x/kg think audit
 ## X36 · 按已选操作补齐前例和后继
 
 [输入与重放](research-X36.md) · [完整试验](../../experiments/X36/RESULTS.md)。有明确操作时用 `python3 x/kg think prepare --compact term:query`，完整块分次取，原页从 `think unpack` 解码。正观测取 `think cues`，共同决策取 `think run term:reader-keys`。全图判断包随主干增长，使用 `--tokens 128000 --literal-claims` 保留 IL 和 fact 的判断原句，超限会写出实测长度。
+
+## X37–X42 · 先选题，再选择投入
+
+交接用 `pulse`。还没有题目时，`open` 直接读，`horizon` 看改变过的方向，`laws` 看哪些前提反复出现。原句随来源而换，三个入口都不按旧指标给题目打分。已有灵感可从 `idea` 起步。
+
+~~~sh
+python3 x/kg think open --turn 0
+python3 x/kg think open --turn 1 --bytes 96000 --read il:114c0f
+python3 x/kg think horizon
+python3 x/kg think laws
+python3 x/kg think idea '同一个偶数能否在给定的一批不同的表里同时出现' --alias rev:M34a
+python3 x/kg think laws term:base42 term:center42 term:shift42
+python3 x/kg think run term:meet-four
+python3 x/kg state many-sums
+~~~
+
+[无题选材、方向取舍和共同改写](research-X37.md) · [从一张表到整族与短程序](research-X38.md) · [量词换序与递推](research-X40.md) · [共同目标、首次失败和下一步](research-X42.md)。`open` 的历史原文有自己的状态与时点。`↳` 后的更正、试验、回顾随原句取回。`think get 编号 --raw` 查原件。`think run` 仅执行显式选中的登记运算。建议、条件与未核题录各自保留。
+
+`think pack` 的默认 `mind` 仍取所有判断字段和全部文献卡的阅读状态、可用处、限制。`--papers primary` 排除二手题录，`--papers text` 只带正文和预印本卡，`--papers none` 只移走文献卡。三者均保留全部 IL、调研判断、方法、工具、程序、项及所选行之间的连接。包头列出省去的文献类别。完整出处留在 `think get fact:编号 --raw`。词元计价用含 tiktoken 的 Python，超限直接返回实测值。读整包前给当前推演留出空间。
+
+~~~sh
+python3 x/kg think pack --papers primary --tokens 128000 > x/kg/.cache/primary.txt
+python3 x/kg think pack --papers text --literal-claims --tokens 128000 > x/kg/.cache/literal.txt
+python3 x/kg think unpack term:meet-two fact:X42-eight.failure < x/kg/.cache/literal.txt
+python3 -B experiments/X34/context.py --tokens
+~~~
