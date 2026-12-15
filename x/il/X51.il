@@ -45,3 +45,6 @@
 ?8 X51 => 有限有理可迭代语言的相对能力在真实二点分量上有可算有理密度，双门 68/105 同时失败，却仅 1/105 在能力上等价 | settle:独立枚举前段和晚块，核查固定哈希真容量池的全部成功配方，记录早期缺行 | src:experiments/X51/sixteenth-plan.json
 ~ X51 => 105 格两路消元一致。失败密度 68/105，两语言等价 1/105。603024 个有限赋值无配方失效，40..1200 双门全解，首个双门真冲突却到 2546 且总计只有 33 次 | was:dc5c9a | outcome:hit | src:experiments/X51/density.json
 ?7 X51 => 旧系统 581 连胜的双门会在四段同余平衡的大窗里由首段至多 10 次失手变成末段至少 50 次 | settle:冻结四段 105 个偶数，重建实际可用度类，逐项交真四行或缺项 | src:experiments/X51/seventeenth-plan.json
+~ X51 => 同余平衡四段各 105 个偶数，双门真实失手为 7、20、64、68。末段恰好见全 68 种可行失败，同一套代码筛到约 6700 万，逐地址另验 | was:1e8d80 | outcome:hit | src:experiments/X51/magnify.json
+?7 X51 => 双门缺的一次同址乘法能自动合成，加同一指数干扰后没有独立干扰读数时二阶不足 | settle:全部有理可达状态反例和新公式，在同一模板与未见外例上核对 | src:experiments/X51/eighteenth-plan.json
+?8 X51 => 允许任意多个支撑同时成立，重建全部共存状态的根撤回代价至少 40，交付最少分支答复可降到 12 以下 | settle:按固定树拆交叠分量，直接枚举独立核对，交最强实对手和动作 | src:experiments/X51/eighteenth-plan.json
