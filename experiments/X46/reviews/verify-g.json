@@ -1,0 +1,471 @@
+{
+ "id": "X46/verify-g",
+ "role": "独立推导与反例搜索",
+ "grade": "推过",
+ "scope": "按主机给出的 G 命题独立复核，未读 X46 计划或其他候选。只用本轮问题中的域、列、矩阵与秩，查新另路负责。",
+ "verdict": "G 成立。通过任一列基即可。失败只需要基外至多两列，一个二阶证书足够。作判等工具保留。",
+ "input": "K 任意交换域，w≥1，v_i 张满 K^w，h 非零。L(r)=min Σ rank A_i 使 Σ v_i⊗A_i=h⊗I_r，r≥1。允许零列、重复列和比例列。若列族无限，只计有限支撑组合。",
+ "proof": [
+  "任取 w 列作基。h 缺坐标时基解价≤(w−1)r。否则各行除以 h 坐标，吸收基列的非零缩放，基成 e_i 且 h=1。基外列记 c_a，所配矩阵 B_a。总价为 Σ_a rank B_a + Σ_i rank(I−Σ_a c_ia B_a)。上界 wr 总由基解达到。零方向删去，比例方向可以吸收系数后相加，秩次可加性保证合并不涨价，反过来可集中放回一列。",
+  "若某列两个非零项相同，取其倒数乘 I，另付 r 即可删两个基块。余下每列的非零值互异。两列 x,y 若有三个地址使 (x_i,y_i,−x_i y_i) 三行独立，解 b x_i+c y_i−d x_i y_i=1。取 B=[[b,1],[0,0]]，C=[[0,0],[bc−d,c]]，秩和≤2。恒有 det(I−x_i B−y_i C)=1−b x_i−c y_i+d x_i y_i。这三处各省至少一，故 L(2)≤2w−1，证书只用 w+2 列。",
+  "两支撑大小都至少 2，交而不同。若双方都有独占点，各取一个再取一个交点，三行独立。若 S_x 严含于 S_y，取 y 独占点和两个交点。去掉第二列后交点行化为 (1,−y_i)，互异即独立，反向同理。若当前各支撑都相同或不交，同支撑上 1 与倒数族张成维数大于 2 时，有两个倒数与 1 线性无关。在公共支撑内每行除以 x_i y_i 得 (1/y_i,1/x_i,−1)，必有三行独立。",
+  "其余情形分成不交支撑块，单独基坐标直接付 r。每个非平凡块任选一列取其倒数 t_i，t_i 两两不同。1/c_ia=α_a+β_a t_i，每个 β_a≠0，否则该列有重复非零值。λ_a=−α_a/β_a 与各 t_i 不同。取秩分解 B_a/β_a=U_a V_a，内维 k_a=rank B_a，U 横拼，V 竖拼，D=⊕ λ_a I_{k_a}。",
+  "基块 R_i=I−U(t_i I−D)^{-1}V。映射 z↦(t_i I−D)^{-1}Vz、y↦Uy 给出 ker R_i 与 ker(t_i I−D−VU) 互逆的线性同构。不同 t_i 的特征空间直和，故 Σ_i dim ker R_i≤Σ_a k_a。基块按亏秩所省不超过额外块的成本。此论证容许 λ_a 重复，也容许 k_a=0。逐块相加即 L(r)=wr。",
+  "因此一基通过就全阶通过，一基失败就在二阶失败。若失败，在二阶证书上取直和，奇数剩一阶用基解，L(r)≤wr−⌊r/2⌋。更一般目标 H 允许长方形矩阵。用左右满秩子式压缩到 I_{rank H}，再以秩分解嵌回，最优值恰为 L(rank H)，H=0 取零。"
+ ],
+ "families": [
+  {
+   "name": "互逆两列",
+   "setup": "w≥2，任意域中取 w 个两两不同的非零 x_i，标准基外只加 (x_i)_i 和 (x_i^{-1})_i，h=1。",
+   "claim": "L(r)=wr−(w−2)⌊r/2⌋。特别 L(1)=w，L(2)=w+2。w=2 容许两列成比例，w=1 退化为 L(r)=r。",
+   "steps": [
+    "上界。二阶取 B=E12，C=E21。每个 I−x_iB−x_i^{-1}C 均秩一。按二阶直和，剩余一阶取基解。",
+    "下界。对任意 r 阶 B,C，写 P(t)=tI−t²B−C，ρ=rank_{K(t)}P，s=r−ρ，b=rank B，c=rank C。ρ≥1。每个 ρ 阶子式都含 t^{ρ−c}，次数不超过 ρ+b，因为任一非零展开项最多从 C 取 c 列、从 B 取 b 列。也有 b,c≤ρ，由 t=0 与倒序多项式在零点特殊化。",
+    "记 g 为全部 ρ 阶子式的首一最大公因子。若 δ_i=ρ−rank P(x_i)，固定任一 ρ 阶子块，在 x_i 处有至少 δ_i 行经常数行变换为零，故 (t−x_i)^{δ_i} 整除 g。x_i 各异且非零，所以 ρ−c+Σδ_i≤deg g。",
+    "证明 deg g≤ρ+b−2s。左右核各在 K(t) 上取一组多项式基，使列次数总和最小。首项向量必独立。否则取关系中次数最高的一列，给较低次列乘 t 的幂消其首项，即可降低总次数。所有列次数至少为 1，因为 P 的 t 项是 I，两侧均无非零常向量。",
+    "每侧核基矩阵的全部 s 阶子式互素。若同被不可约多项式 f 整除，模 f 有非平凡列关系。取次数 <deg f 的系数代表，使其中原列次数最大的一项系数为 1。把线性组合除以 f 得次数更低的多项式列，仍可替代该列成基，矛盾。故每侧核基的极大子式向量本原，最高次数恰为各列次数之和，至少 s。",
+    "用互补指标与符号排列这两向量为 u,v，分别对应左核和右核。ρ 阶子式方阵在 K(t) 上是 γ u v^T。理由是 P 取满秩分解 YZ，每一子式是 Y 行子式与 Z 列子式的积。Y 的列空间是左核的零化空间，其极大子式与左核的互补子式成比例，可将一个可逆子块化成单位阵后按余子式直接核对。Z 亦同。两向量本原使 γ 与 g 只差非零常数。s=0 时取 u=v=(1)。选择两向量中次数最高的坐标，得 deg g+2s≤ρ+b。",
+    "于是 Σδ_i≤b+c−2s，也有 2s≤b+c≤2ρ，故 s≤⌊r/2⌋。总价 b+c+Σrank P(x_i)≥wρ+2s=wr−(w−2)s，达到所需下界。"
+   ]
+  },
+  {
+   "name": "相交两列",
+   "setup": "w=3，x=(1,a,0)，y=(0,b,1)，a,b 非零且异于 1，a+b≠1。",
+   "claim": "L(r)=⌈5r/2⌉。",
+   "steps": [
+    "二阶按三行证书，奇数补基解。令 δ_B=rank B+rank(I−B)−r，δ_C 同理，K0=ker(I−aB−bC)。K0∩ker B 与 K0∩ker(I−B) 分别落在 C 的 1/b 和 (1−a)/b 特征空间。两个特征值互异，均避开 0,1，维数和至多 δ_C。由交空间维数下界，2 dim K0≤r+δ_B+δ_C。总价 3r+δ_B+δ_C−dim K0≥(5r+δ_B+δ_C)/2。"
+   ]
+  },
+  {
+   "name": "固定多列布局补记",
+   "setup": "k≥2，在有理数域取互异正整数 x_i，标准基外加 (x_i^d)_i，d=±1,…,±(k−1)。",
+   "claim": "w≥k²+3k−4 时该布局 L(k)=w+k(k−1)，L(1)=w。",
+   "steps": [
+    "s 个非零额外系数拟合常数 1，清除负幂后至多 s+1 项，正根至多 s 个。取 B_d 为第 d 条斜线的负移位矩阵，约定行标减列标为 d。残块 (x_i^a)_a(x_i^{-b})_b^T 秩一，额外块总成本 k(k−1)。",
+    "任意分配使 P=t^{k−1}(I−Σ t^d B_d) 的法秩为 ρ≥1。非零 ρ 子式的根重数和≤2(k−1)ρ。ρ≥2 时基块成本至少 ρ(w−2k+2)≥w+k(k−1)。ρ=1 时在 K[t] 上抽出本原列得 P=u(t)v(t)^T。中间系数 I 迫使两向量次数都至少 k−1，次数和至多 2k−2，故均取等。两侧的系数列各成基，各次系数块秩为 k−|d|，无一个 x_i 上的外积为零。仅作固定布局的比较。"
+   ]
+  }
+ ],
+ "decision": {
+  "use": "先以任一列基检查重复值、相交支撑及倒数的仿射维数。失败时解一个三阶系统就能生成具体矩阵输入。通过时无需继续增大 r。",
+  "limits": "等号成立与否不提供一般失败情形的精确价格。若 A_i 另有限制，如对称、同一乘法表、非负或强制秩一，反例证书须另查可实现性。此处的矩阵均可自由选择。"
+ },
+ "tests": {
+  "grade": "数值",
+  "description": "固定 h=1、标准基及两额外列，列取零或首个非零项归一为 1 的全部射影代表，无序可重复。直接穷举标量和全部 q^8 对二阶矩阵，无结构预筛。末行仅检验 F5 的四项互逆列。dist 为 [L(1),L(2)] 频数，strict 给首个严格降价例。",
+  "cases": [
+   {
+    "q": 2,
+    "w": 3,
+    "columns": 8,
+    "cases": 36,
+    "matrix_pairs": 256,
+    "dist": [
+     [
+      "1,2",
+      8
+     ],
+     [
+      "2,4",
+      18
+     ],
+     [
+      "3,6",
+      10
+     ]
+    ],
+    "structure": [
+     [
+      "repeat",
+      26
+     ],
+     [
+      "small_or_disjoint",
+      10
+     ]
+    ],
+    "strict": {}
+   },
+   {
+    "q": 3,
+    "w": 3,
+    "columns": 14,
+    "cases": 105,
+    "matrix_pairs": 6561,
+    "dist": [
+     [
+      "1,2",
+      14
+     ],
+     [
+      "2,4",
+      66
+     ],
+     [
+      "3,6",
+      25
+     ]
+    ],
+    "structure": [
+     [
+      "affine",
+      3
+     ],
+     [
+      "overlap",
+      3
+     ],
+     [
+      "repeat",
+      77
+     ],
+     [
+      "small_or_disjoint",
+      22
+     ]
+    ],
+    "strict": {}
+   },
+   {
+    "q": 4,
+    "w": 3,
+    "columns": 22,
+    "cases": 253,
+    "matrix_pairs": 65536,
+    "dist": [
+     [
+      "1,2",
+      22
+     ],
+     [
+      "2,4",
+      165
+     ],
+     [
+      "3,5",
+      13
+     ],
+     [
+      "3,6",
+      53
+     ]
+    ],
+    "structure": [
+     [
+      "affine",
+      11
+     ],
+     [
+      "overlap",
+      24
+     ],
+     [
+      "reciprocal",
+      1
+     ],
+     [
+      "repeat",
+      175
+     ],
+     [
+      "small_or_disjoint",
+      42
+     ]
+    ],
+    "strict": {
+     "3,5": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       1,
+       0,
+       2
+      ]
+     ]
+    }
+   },
+   {
+    "q": 5,
+    "w": 3,
+    "columns": 32,
+    "cases": 528,
+    "matrix_pairs": 390625,
+    "dist": [
+     [
+      "1,2",
+      32
+     ],
+     [
+      "2,4",
+      336
+     ],
+     [
+      "3,5",
+      63
+     ],
+     [
+      "3,6",
+      97
+     ]
+    ],
+    "structure": [
+     [
+      "affine",
+      27
+     ],
+     [
+      "overlap",
+      81
+     ],
+     [
+      "reciprocal",
+      12
+     ],
+     [
+      "repeat",
+      338
+     ],
+     [
+      "small_or_disjoint",
+      70
+     ]
+    ],
+    "strict": {
+     "3,5": [
+      [
+       0,
+       1,
+       2
+      ],
+      [
+       1,
+       0,
+       2
+      ]
+     ]
+    }
+   },
+   {
+    "q": 3,
+    "w": 4,
+    "columns": 41,
+    "cases": 861,
+    "matrix_pairs": 6561,
+    "dist": [
+     [
+      "1,2",
+      41
+     ],
+     [
+      "2,4",
+      319
+     ],
+     [
+      "3,6",
+      447
+     ],
+     [
+      "4,8",
+      54
+     ]
+    ],
+    "structure": [
+     [
+      "affine",
+      6
+     ],
+     [
+      "overlap",
+      12
+     ],
+     [
+      "repeat",
+      795
+     ],
+     [
+      "small_or_disjoint",
+      48
+     ]
+    ],
+    "strict": {}
+   },
+   {
+    "q": 4,
+    "w": 4,
+    "columns": 86,
+    "cases": 3741,
+    "matrix_pairs": 65536,
+    "dist": [
+     [
+      "1,2",
+      86
+     ],
+     [
+      "2,4",
+      1056
+     ],
+     [
+      "3,6",
+      2382
+     ],
+     [
+      "4,7",
+      64
+     ],
+     [
+      "4,8",
+      153
+     ]
+    ],
+    "structure": [
+     [
+      "affine",
+      26
+     ],
+     [
+      "overlap",
+      168
+     ],
+     [
+      "reciprocal",
+      4
+     ],
+     [
+      "repeat",
+      3416
+     ],
+     [
+      "small_or_disjoint",
+      127
+     ]
+    ],
+    "strict": {
+     "4,7": [
+      [
+       0,
+       0,
+       1,
+       2
+      ],
+      [
+       0,
+       1,
+       0,
+       2
+      ]
+     ]
+    }
+   },
+   {
+    "q": 5,
+    "w": 4,
+    "columns": 157,
+    "cases": 1,
+    "matrix_pairs": 390625,
+    "dist": [
+     [
+      "4,6",
+      1
+     ]
+    ],
+    "structure": [
+     [
+      "reciprocal",
+      1
+     ]
+    ],
+    "strict": {
+     "4,6": [
+      [
+       1,
+       2,
+       3,
+       4
+      ],
+      [
+       1,
+       3,
+       2,
+       4
+      ]
+     ]
+    }
+   }
+  ],
+  "exhaustive": 5524,
+  "matrixPairs": 474738551,
+  "mismatch": 0,
+  "replay": "Python 3 + NumPy。将下面 python 数组以换行连接，脚本逐行输出 cases。",
+  "python": [
+   "from itertools import combinations_with_replacement,product,combinations",
+   "from collections import Counter",
+   "import numpy as np, json",
+   "def field(q):",
+   " if q==4:",
+   "  plus=np.bitwise_xor.outer(range(4),range(4))",
+   "  mul=np.array([[0,0,0,0],[0,1,2,3],[0,2,3,1],[0,3,1,2]])",
+   " else:",
+   "  x=np.arange(q)",
+   "  plus=(x[:,None]+x)%q",
+   "  mul=(x[:,None]*x)%q",
+   " inv=np.argmax(mul==1,axis=1)",
+   " neg=np.argmax(plus==0,axis=1)",
+   " return plus,mul,inv,neg",
+   "",
+   "def all_pairs(q,w):",
+   " plus,mul,inv,neg=field(q)",
+   " vec=[tuple(v) for v in product(range(q),repeat=w) if next((x for x in v if x),1)==1]",
+   " # Precompute the rank of I−xB−yC for each pair of coefficients x,y.",
+   " m=np.array(list(product(range(q),repeat=4)))",
+   " I=np.array([1,0,0,1])",
+   " def rank(M):",
+   "  return np.any(M,axis=-1).astype(np.uint8)+(mul[M[...,0],M[...,3]]!=mul[M[...,1],M[...,2]])",
+   " r=rank(m)",
+   " val=r[:,None]+r[None,:]",
+   " cache={}",
+   " s=np.arange(q)",
+   " for x,y in product(range(q),repeat=2):",
+   "  left=plus[I,neg[mul[x,m]]]",
+   "  term=plus[left[:,None,:],neg[mul[y,m]][None,:,:]]",
+   "  cache[x,y]=rank(term)",
+   " count=Counter()",
+   " att=Counter()",
+   " witness={}",
+   " for x,y in ([((1,2,3,4),(1,3,2,4))] if (q,w)==(5,4) else combinations_with_replacement(vec,2)):",
+   "  # Scalar direct enumeration.",
+   "  prodx=mul[s[:,None],np.array(x)]",
+   "  prody=mul[s[:,None],np.array(y)]",
+   "  score=(np.count_nonzero(plus[prodx[:,None,:],prody[None,:,:]]!=1,axis=2)+",
+   "         (s!=0)[:,None]+(s!=0)[None,:])",
+   "  one=int(score.min())",
+   "  # No scalar or structure filter on two-by-two matrices.",
+   "  price=val.copy()",
+   "  for row in zip(x,y):price+=cache[row]",
+   "  two=int(price.min())",
+   "  count[f'{one},{two}']+=1",
+   "  if two!=2*one:witness.setdefault(f'{one},{two}',(x,y))",
+   "  p={i for i,a in enumerate(x) if a};t={i for i,b in enumerate(y) if b}",
+   "  if len(p)!=len(set(x)-{0}) or len(t)!=len(set(y)-{0}):",
+   "   case='repeat'",
+   "  elif len(p)<2 or len(t)<2 or not p&t:",
+   "   case='small_or_disjoint'",
+   "  elif p!=t:",
+   "   case='overlap'",
+   "  else:",
+   "   u,v=sorted(p)[:2]",
+   "   sub=lambda a,b: plus[a,neg[b]]",
+   "   def aligned(j):",
+   "    return (mul[sub(inv[x[j]],inv[x[u]]), sub(inv[y[v]],inv[y[u]])]==",
+   "            mul[sub(inv[y[j]],inv[y[u]]), sub(inv[x[v]],inv[x[u]])])",
+   "   case='affine' if all(aligned(i) for i in p) else 'reciprocal'",
+   "  assert (two==2*w)==(case in ('small_or_disjoint','affine')),(q,x,y,one,two)",
+   "  att[case]+=1",
+   " return dict(q=q,w=w,columns=len(vec),cases=sum(count.values()),matrix_pairs=len(m)**2,dist=sorted(count.items()),structure=sorted(att.items()),strict=witness)",
+   "for q,w in [(2,3),(3,3),(4,3),(5,3),(3,4),(4,4),(5,4)]:",
+   " print(json.dumps(all_pairs(q,w)),flush=True)"
+  ]
+ }
+}

@@ -16,7 +16,7 @@ import dilate
 KEYS = ('id','op','inputs','domain','out','rival','evidence')
 ARITY = {'branches':1,'layer':1,'encode':1,'revise':1,'balance':0,'recover':2,'channel':1,'stop':1,'circuit':1,'inquire':1,'future':1,'challenge':2,'twins':0,'json':0,'learn':2,'predict':2,'spectrum':1,'fill':1,'basis':1,'literal':0,'assert':0,'reject':0,'ask':0,'bits':0,'take':1,'join':None,
          'exchange':1,'section':1,'activate':2,'congruent':1,'certify':1,'induce':1,'forecast':2,
-         'law':1,'repeat':1,'swaplaw':2,'substitute':2,'depth':1,'accepts':1,
+         'law':1,'repeat':1,'swaplaw':2,'probe':2,'substitute':2,'depth':1,'accepts':1,
          'cues':1,'options':1,'lookup':1,'schedule':1,'select':2,'profile':1,'combine':2,'advance':1,
          'population':1,'order':1,'reply':1,'decode':1,'dilate':1,'minus':2,'dual':1,'effects':2,'separate':2,'distinguish':1,
          'transpose':1,'missing':1,'project':1,'canon':1,'call':1,'edits':1}
@@ -217,12 +217,12 @@ def run_op(t, xs, db):
         if p is not None or not isinstance(xs[0],dict) or 'program' not in xs[0]:
             raise ValueError('expected an induced program and an unseen projection')
         return induce.predict(xs[0]['program'],xs[1])
-    if op in ('law','repeat','swaplaw','substitute','depth','accepts'):
+    if op in ('law','repeat','swaplaw','probe','substitute','depth','accepts'):
         import higher
-        if op in ('swaplaw','depth'):
+        if op in ('swaplaw','probe','depth'):
             if p is not None:
                 raise ValueError('unexpected parameter '+op)
-            return (higher.exchange if op=='swaplaw' else higher.report)(*xs)
+            return {'swaplaw':higher.exchange,'depth':higher.report,'probe':higher.probe}[op](*xs)
         if op=='substitute':
             return higher.substitute(*xs,'shared' if p is None else p)
         return {'law':higher.convert,'repeat':higher.fold,'accepts':higher.evaluate}[op](xs[0],p)
@@ -448,8 +448,10 @@ def revision(db,key):
             modules.add('congruent')
         if t[1] in ('induce','forecast'):
             modules.add('induce')
-        if t[1] in ('law','repeat','swaplaw','substitute','depth','accepts'):
+        if t[1] in ('law','repeat','swaplaw','probe','substitute','depth','accepts'):
             modules.add('higher')
+            if t[1]=='probe':
+                modules.add('panel')
         if t[1] in ('options','lookup'):
             modules.add('options')
         for a in t[2]:

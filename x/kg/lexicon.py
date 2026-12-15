@@ -16,7 +16,12 @@ def addresses():
     return [base,base.upper(),extra[:n],extra[:n].upper()]
 
 
-def recode(data,decode=False):
+def recode(data,decode=False,*,wide=False):
+    """Leave a whole edge field literal when a destination exceeds the alphabet.
+
+    The compact mapping only produces up to three digits per edge. After
+    undoing runs the two field formats are consequently disjoint.
+    """
     abc=addresses()
     def change(m):
         r,s=m.groups()
@@ -32,15 +37,19 @@ def recode(data,decode=False):
     lines=[]
     for row in data.split('\n'):
         a,v,b=split(row)
-        if b:
+        if b and not (wide and wide_field(b)):
             b=re.sub(r'([a-zA-Z])([0-9]+)',change,b)
         lines.append(a+v+b)
     return '\n'.join(lines)
 
 
+def wide_field(tail):
+    return bool(re.search(r'[a-zA-Z](?:[4-9][0-9]{3}|[1-9][0-9]{4})',tail))
+
+
 def run_field(tail):
     """A token for TAB+role, then one three-digit token per target."""
-    if not tail or tail=='\t@':
+    if not tail or tail=='\t@' or wide_field(tail):
         return tail
     out=['\t']
     last=None
@@ -163,7 +172,8 @@ def ordinals(body,decode=False):
 
 def train(data,tok,mode='glyph',protect=False,edges=False,runs=False,pairs=False,implicit=False):
     """Fit a non-overlapping dictionary on this input, charging its own wire size."""
-    lines=(recode(data) if edges else data).split('\n')
+    wide=edges and any(wide_field(split(line)[2]) for line in data.split('\n'))
+    lines=(recode(data,wide=wide) if edges else data).split('\n')
     parts=list(segments(lines,protect))
     rows=[tok.encode_ordinary(v) for a,v,b in parts]
     counts=list(map(len,rows))
@@ -231,6 +241,8 @@ def train(data,tok,mode='glyph',protect=False,edges=False,runs=False,pairs=False
         pattern=run_pattern()
         skip=[i for i,(a,v,b) in enumerate(parts) if not b and pattern.search(lines[i])]
         head.update(edge_runs=skip,edge_rule='Last TAB field matching (letter (3 digits)+)+ except body lines edge_runs (0-based). Each group repeats role from row 0, letter row adds thousands to each slot.')
+    if wide:
+        head.update(wide_edges='An @ field with a destination >=4000 is entirely literal.')
     if implicit:
         body=ordinals(body)
         head.update(implicit='IL row slots implicit from >N il: header, increment one per row. Keep grades and @occurrences.')
@@ -283,7 +295,7 @@ def expand(text):
             raise ValueError('invalid address map')
         if 'edge_runs' in meta:
             body=unrun(body,meta['edge_runs'])
-        body=recode(body,True)
+        body=recode(body,True,wide='wide_edges' in meta)
     if hashlib.sha256(body.encode()).hexdigest()!=meta['sha256']:
         raise ValueError('dictionary changed decoded data')
     return body
@@ -321,7 +333,7 @@ def short_edges(source):
                for index in re.findall(r'[a-z]([0-9]+)',split(line)[2]))
 
 
-def fit(source,tok,tokens,budget=600000,protect=False):
+def fit(source,tok,tokens,budget=900000,protect=False):
     """Use the literal input when possible, then preserve complete claim fields.
     Retest the actual serialized cost. Token boundaries change at substitutions.
     """
@@ -332,7 +344,7 @@ def fit(source,tok,tokens,budget=600000,protect=False):
     if fits(source):
         return source
     tried=[]
-    use_edges=short_edges(source)
+    use_edges=source.count('\n')>=1000
     # Prefer short dictionaries and explicit local slots while there is room.
     variants=[(True,False,False),(True,True,False)]
     if use_edges:

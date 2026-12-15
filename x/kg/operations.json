@@ -5,6 +5,7 @@
   "operations":{
     "law":"Minimal sets or action rows {keys,rows}, optional ordered ports. Also {ports,values} as little-endian increasing Boolean table, or an existing law. Returns {ports,minimal} or a missing-cell or sign-flip counterexample.",
     "repeat":"Law, p=positive integer r -> strongest increasing conclusion for the intersection of r independently possible successful sets. Output is a law.",
+    "probe":"Two nonconstant laws on the same ports -> minimum column count k>=2 separating them by heterogeneous exchange, row rules, observed set and answer bits. Reuse rules via take and substitute p=across.",
     "swaplaw":"Two laws F,G with nonconstant F -> strongest law on F-passing columns when the G-passing rows satisfy F. Free binary matrix.",
     "substitute":"Law F and a map of port to child law. p=shared (identify names), fresh (rename every copy), or across (independent row laws on the same columns).",
     "depth":"Law -> width of largest minimal set, steps=[number of minimal sets,smallest size] at each intersection depth, first empty intersection rho, common ports always. No success is [] and unconditional success is [[]].",

@@ -1,0 +1,246 @@
+{
+  "work": "X46",
+  "review": "skeptic",
+  "grade": "证过",
+  "scope": "p 为素数，A_0,…,A_{N−1} 同为 m×n，按非负整数下标排列，允许缺项补零。H_j=Σ_i binom(i,j)A_i，所有运算取模 p。全零序列另按 0 计。",
+  "statement": "d=min{j:H_j≠0}，D(h)={a:0≤a≤h，binom(h,a)≠0 mod p}。R=Σ_i rank(A_i) ≥ |D(d)| rank(H_d)，|D(d)|=∏_j(d_j+1)。",
+  "proof": [
+    "令 P_{a,i}=binom(i,a)，0≤a,i<N。K=(P⊗I_m) diag(A_i) (P^T⊗I_n)。P 为单位上三角，故 rank K=R。",
+    "K_{a,b}=Σ_k C_{abk} H_k，C_{abk}=binom(k,a)binom(a,k−b)。两子集大小 a,b，先固定并集的 k 个元素，再从其中选第一子集、补上交集。C 在 max(a,b)≤k≤a+b 以外为零，最高系数为 binom(a+b,a)。该整数恒等式可在任意特征使用。",
+    "行块 a∈D(d)，列块 d−c，c∈D(d)，a,c 均按升序。a<c 时块为零，a=c 时为 binom(d,a)H_d。对每个对角块取 H_d 同一组可逆子式，块下三角可逆。由 (1+T)^d=∏_j(1+T^{p^j})^{d_j} 得 |D(d)|。此法允许 i 与 i+p 以及更多层同时出现。",
+    "同一下标的多份 A 若先合并，合并矩阵的秩至多原秩和。未合并的等号还要求每个地址合并时秩相加。"
+  ],
+  "equality": {
+    "exact": "设 T=K_{I,J} 为上述可逆子矩阵。R−|D(d)|rank H_d = rank(K−K_{*,J} T^{-1} K_{I,*})，由两侧块消元得到。等号当且仅当全矩阵能由这些行列重构。",
+    "necessary": "等号时若 yH_d=0，则第 0 块行乘 y 在 J 上全零，重构式使之在全部列为零，P 可逆推出 yA_i=0。对偶有 ker H_d⊆ker A_i。因此所有 A_i 都在 H_d 的行空间和列空间内。只保留这项条件会漏掉严格例，如 F_5 上 (1,1,3)，d=1，R=3>2。",
+    "attain": "任意非零矩形 T，取 A_i=[z^i](z−1)^d T。代入 z=1+w 得 H_d=T，其余 H_j=0。所有非零 A_i 的秩都等于 rank T。",
+    "sample": {
+      "p": 3,
+      "T": [
+        [
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          1,
+          2
+        ]
+      ],
+      "A_i_multipliers": [
+        1,
+        2,
+        0,
+        2,
+        1
+      ],
+      "d": 4,
+      "width": 4,
+      "R": 8
+    }
+  },
+  "stronger": [
+    "令 r_h 为 H_h 限制在 ∩_{j<h}ker H_j 后再投到 F_p^m/Σ_{j<h}im H_j 的秩。取相应 X_h,Y_h 使 Y_h H_h X_h 可逆，大小为 r_h。Y_h H_j=H_j X_h=0 对 j<h 成立。",
+    "所有 h 同时取 (a,h)，a∈D(h)。按 a 升序，同 a 按 h 降序。块 (a,h),(c,g) 是 Y_h K_{a,g−c} X_g。若 a<c 则最高阶 <g，若 a=c 且 h>g 则最高阶 <h，均为零。得 R≥Σ_h |D(h)|r_h。",
+    "只知前缀 H_0…H_s 时有更强的 B_s=Σ_{c=0}^s [rank K_{0..s−c,0..c}−rank K_{0..s−c,0..c−1}]。逐列块增加时，投影到行 0..s−c 的秩增量至多完整秩增量。故 R≥B_s。只规定 a+b≤s 的三角片，其余块任填，最小秩恰为 B_s。依次选取新增的独立列，任填它们的尾部，其余列用已选列的线性组合补全。前面指定的列在当步需要的每一行均已有值。",
+    "B_s≥Σ_{h≤s}|D(h)|r_h。固定列 c，取所有 c∈D(h) 且 h≤s 的行组合 Y_h K_{h−c,*}，它们落在 0..s−c，消去所有早于 c 的列。第 c 列依次乘 X_g，按 h,g 排序得到可逆分块三角子矩阵。因此该列的增量至少为这些 r_h 之和。",
+    "还可利用模 p 已知的高阶零系数。若 s=p^k−1，则 binom(i,h) 在 h≤s 时只看 i mod p^k，整张缩小的 Pascal 矩阵可逆。由已知前缀还原 B_j=Σ_{i≡j mod p^k}A_i 后有 R≥Σ rank B_j。允许任意更高读数时该界可达，直接把每个 B_j 放在 j。"
+  ],
+  "examples": [
+    {
+      "p": 2,
+      "A_columns": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "H_columns": [
+        [
+          0,
+          0
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "first": 2,
+      "two_sided": 2,
+      "B_2": 3,
+      "R": 3,
+      "note": "列向量在 F_2^2，转置同样检验原不等式。"
+    },
+    {
+      "p": 2,
+      "A_diagonals": [
+        [
+          1,
+          1
+        ],
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "first": 2,
+      "two_sided": 4,
+      "R": 4
+    },
+    {
+      "p": 3,
+      "A": [
+        2,
+        1,
+        1
+      ],
+      "H": [
+        1,
+        0,
+        1
+      ],
+      "first": 1,
+      "B_2": 2,
+      "residue_bound": 3,
+      "R": 3,
+      "note": "任填松弛会放走真实乘积结构。"
+    }
+  ],
+  "removed_conditions": [
+    {
+      "p": 2,
+      "A": [
+        0,
+        1
+      ],
+      "h": 1,
+      "R": 1,
+      "invalid": 2,
+      "cause": "删去低阶全零要求的首个反例。"
+    },
+    {
+      "p": 2,
+      "A": [
+        1,
+        0,
+        1
+      ],
+      "d": 2,
+      "R": 2,
+      "invalid": 3,
+      "cause": "把位数乘积换成 d+1 的首个反例。普通幂矩在这个输入上全部为零。"
+    },
+    {
+      "p": 2,
+      "A_columns": [
+        [
+          1,
+          0
+        ],
+        [
+          0,
+          1
+        ]
+      ],
+      "R": 2,
+      "invalid": 3,
+      "cause": "只按新出现的像空间秩逐层加权，首层贡献 1，下一层贡献 2。转置击穿只按新行空间的版本。"
+    }
+  ],
+  "finite_audit": {
+    "grade": "数值",
+    "columns": [
+      "p",
+      "N",
+      "m",
+      "n",
+      "nonzero_sequences",
+      "equality",
+      "some_prefix_improves"
+    ],
+    "rows": [
+      [
+        2,
+        3,
+        2,
+        2,
+        4095,
+        234,
+        3162
+      ],
+      [
+        2,
+        4,
+        2,
+        1,
+        255,
+        33,
+        222
+      ],
+      [
+        2,
+        4,
+        1,
+        2,
+        255,
+        33,
+        222
+      ],
+      [
+        3,
+        3,
+        2,
+        1,
+        728,
+        56,
+        672
+      ],
+      [
+        3,
+        3,
+        1,
+        2,
+        728,
+        56,
+        672
+      ],
+      [
+        3,
+        5,
+        1,
+        1,
+        242,
+        40,
+        144
+      ],
+      [
+        5,
+        3,
+        1,
+        1,
+        124,
+        28,
+        80
+      ]
+    ],
+    "replay": "python3 -B -c 'import json; exec(json.load(open(\"experiments/X46/reviews/skeptic.json\"))[\"finite_audit\"][\"python\"])'",
+    "python": "from itertools import product\nfrom math import comb\n\ndef rank(a):\n if not a: return 0\n a=[list(r) for r in a]\n s=0\n for j in range(len(a[0])):\n  t=next((v for v in range(s,len(a)) if a[v][j]%p),None)\n  if t is None: continue\n  a[t],a[s]=a[s],a[t]\n  u=[z*pow(a[s][j],-1,p)%p for z in a[s]]\n  for v in range(s+1,len(a)):\n   a[v]=[(x-a[v][j]*y)%p for x,y in zip(a[v],u)]\n  s+=1\n return s\n\ndef audit(flat):\n def moment(a,b):\n  return [[sum(comb(i,a)*comb(i,b)*flat[i*m*n+x*n+y] for i in range(N))%p for y in range(n)] for x in range(m)]\n A=[[[flat[i*m*n+x*n+y] for y in range(n)] for x in range(m)] for i in range(N)]\n R=sum(map(rank,A))\n K=[[moment(a,b) for b in range(N)] for a in range(N)]\n d=next(j for j in range(N) if rank(K[j][0]))\n h=K[d][0]\n D=[j for j in range(d+1) if comb(d,j)%p]\n L=rank(h)*len(D)\n assert R>=L\n if R==L:\n  for M in A:\n   assert rank(M+h)==rank(h)==rank([x+y for x,y in zip(M,h)])\n def cut(I,J):\n  return rank([[z for b in J for z in K[a][b][x]] for a in I for x in range(m)])\n assert cut(range(N),range(N))==R\n c0=0\n for s in range(d,N):\n  B=sum(cut(range(s-c+1),range(c+1))-cut(range(s-c+1),range(c)) for c in range(s+1))\n  assert L<=B<=R\n  if B>L:c0=1\n return R==L,c0\n\nfor p,N,m,n in [(2,3,2,2),(2,4,2,1),(2,4,1,2),(3,3,2,1),(3,3,1,2),(3,5,1,1),(5,3,1,1)]:\n rows=[audit(z) for z in product(range(p),repeat=N*m*n) if any(z)]\n print(p,N,m,n,len(rows),sum(x for x,y in rows),sum(y for x,y in rows))\n"
+  }
+}

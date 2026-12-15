@@ -1,0 +1,152 @@
+{
+  "work": "X49:329",
+  "reviewer": "prior",
+  "grade": "推过",
+  "topic": "三维固定码全部奇集插值基的黑盒识别",
+  "verdict": "奇集行列式、系数公式、绝对不可约的充分条件、半立方体最大团及扩展完美码均有直接前例。独立阅读范围内未找到把总价接口化成半立方体团、再精确实现最坏查询数的现成定理。创新焦点是两个接口下单破损的可区分范围和带整数约束的整星实现。",
+  "quantifiers": [
+    "助手列固定投影 [x_i:y_i] 互异，未知标签 g_i，目标 e₃ 自由。只有接口答案可用，若公开列向量可直接计算行列式。定向结论适用于 n=2^m≥4，域无限或有限域 q≥2^(n−1) 足够。",
+    "接口 A 每次选同一个 r≥1、各节点整数容量和非负单价，返回不可行或一项最小总价。允许问题之间改变三者。答案不含具体实现、最优解数量或全部 r 的费用。",
+    "接口 B 每次只选助手子集 X，无单点上限，等单价，返回所有 r 的最少下载量 L_X(r)。不满秩子集不可恢复。若容许同时指定任意单价，第二个数失效。"
+  ],
+  "claims": [
+    {
+      "type": "A",
+      "answer": "2^(n−1)/n−1",
+      "proof": "在全好输入选任一最优平衡基组合，b 条链，实际负载 y，∑ y=2r+b 且 y_i≤b。若只坏 S 的输入导致答案变化，旧 y 必不可在原费用下复用。只有 k_S 下降 1，由 X46 固定 b 容量式须 y(S)>r+b(|S|−1)/2，即 ‖1_S−y/b‖₁<2。两个可检 S 的对称差小于 4 且为偶数，故构成半立方体团，每问至多 n 个。全好轨迹需覆盖 2^(n−1)−n 个单破损。对任意偶中心 D，d=|D|≥4，取 b=n，c_i=n−1 (i∈D) 或 1 (其余)，r=d(n−2)/2，价格零。归一化容量等于 D 的 n 个奇邻居的均值，故全好时逐邻居用一条链即可。到每个邻居距离 2−2/n。某邻居失效时该集合的割已违反，较小 b 也不会恢复。用 F₂^m 标号，偶数项且异或为零的中心组成扩展 Hamming 码。每个奇集按其异或翻一个点进入唯一中心。删空中心恰删单点邻居，所有其他中心大小至少四。"
+    },
+    {
+      "type": "B",
+      "answer": "2^(n−1)−n",
+      "proof": "单破损 S 只改变 k_S，因每个更大 X 的最大容许奇基可换成另一同阶子集。一次单位价格子集曲线只区分一个单破损，反向逐奇集 S 在 r=(|S|−1)/2 比较 2r+1 即可。若三点全部共线，按不可行处理。"
+    },
+    {
+      "type": "alternative",
+      "answer": "若 B 扩成每次自选任意单价并返回所有 r，次数可降至最大奇层大小",
+      "proof": "价格排序后，全好输入每个块长 s 可以固定取最便宜的前 2s+1 个点，单破损不命中任何前缀时任何 r 都保留旧最优解。反向用严格递增且均在 [1,1+1/(2n)] 的价格，r=s 时多块总价至少 2s+2，单块严格更低。一次问题可检测所有奇前缀。布尔对称链分解取奇层即可，上述偶数 n 中两相邻于中层的奇层等大，任何含奇层的对称链都覆盖最大奇层。"
+    }
+  ],
+  "single_failure": [
+    "Δ_S(g)=det[m_s(x_i,y_i),g_i m_{s−1}(x_i,y_i)] 是已知 Cox–Nagata 奇集生成元的特化。每个 s 元子集的单项式系数等于两组射影 Vandermonde 的非零乘积，适用于任意特征。",
+    "支撑恰为连通均匀拟阵 U_{s,2s+1} 的基族，故绝对不可约。不同 S 的变量集合不同，不相伴。固定 i∈S 写 Δ_S=a g_i+d。代入 g_i=−d/a，含 i 的其他 Δ_T 乘 a 即成非零多项式，否则 Δ_S 整除 Δ_T。其余直接保留。",
+    "取 a 与全部清分母式的乘积。每个 j≠i 的次数至多 1+#{T≠S:j∈T}+#{T≠S:i∈T}≤2^(n−1)−1，T 只计大小至少三的奇集。网格非消失给 q≥2^(n−1) 充分。全好同理。域够大时这些输入可共用任意同一投影。单破损至少留下一个独立三元组。"
+  ],
+  "local_queries": [
+    "matroid oracle",
+    "circuit hyperplane",
+    "uniformity testing",
+    "Hamming code",
+    "diameter two anticode",
+    "rational interpolation",
+    "superregular matrix",
+    "odd set",
+    "hypercube cover",
+    "interference alignment",
+    "single defective"
+  ],
+  "local_note": "python3 -B x/kg/reuse.py -k 3，未命中同一接口。沿用 experiments/X46/reviews/capacity.md 的固定 b 判据与组合替换。",
+  "queries": [
+    "query complexity testing uniform matroid independence oracle rank matroid circuit hyperplane uniform exponential lower bound checking uniformity representable",
+    "matroid oracle uniformity testing optimization oracle identifying uniform matroid weighted min cost basis query lower bound",
+    "Detecting matroid minors Seymour Walton pdf query nonuniform uniform oracle",
+    "covering odd vertices Hamming cube by even neighborhoods extended perfect Hamming codes diameter 2 anticode halved hypercube clique",
+    "halved cube cliques maximal order n 4 distance 2",
+    "extended Hamming code odd word exactly one even words binary Krotov arxiv extended 1 perfect code partition odd neighbor",
+    "determinantal multiaffine polynomial irreducible matroid support homogeneous connected matroid bases generating polynomial lemma",
+    "odd-sized determinantal generators psi Cox ring Vandermonde Castravet Tevelev odd subsets odd determinants x_i y_i p_i Cox-Nagata rings",
+    "polytope forbidden vertices parity polytope removing vertices half cube Jeroslow single vertex cut packing hypercube forbidden integral polytope"
+  ],
+  "sources": [
+    {
+      "id": "CT",
+      "title": "Castravet & Tevelev, Hilbert’s 14th problem and Cox rings",
+      "access": "text",
+      "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/116C1106A59A410F79236A57C5477270/S0010437X06002284b.pdf/hilberts-14th-problem-and-cox-rings.pdf#page=1",
+      "locator": "Compositio Math. 142 (2006), p.1479, Theorem 1.1, equation (1.2)",
+      "relation": "same determinants",
+      "finding": "复数域上一般 a_i 和二维加法群作用。奇集生成元 F_I 在文中 x_i=1、y_i=g_i、a_i=t_i 时恰为仿射图 [1,t,…,t^s,g,…,g t^{s−1}] 行列式。",
+      "gap": "环生成定理有域和一般位置假设，不能用它断言任意有限域存在单破损。"
+    },
+    {
+      "id": "SX",
+      "title": "Sturmfels & Xu, Sagbi bases of Cox–Nagata rings",
+      "access": "text",
+      "url": "https://math.berkeley.edu/~bernd/sagbi.pdf#page=21",
+      "locator": "p.449, equations (17)–(19), Theorem 7.1",
+      "relation": "same family and coefficient formula",
+      "finding": "令文中 b_{1i}=x_i、b_{2i}=y_i，文中 x_i=1、y_i=g_i。交换行序并转置即全部射影奇集 Δ_S。(19) 给出每项对应两组 Plücker 乘积，(18) 为多次数。",
+      "gap": "保留恒等式，域变更由直接展开处理。此文不含容量或查询模型。"
+    },
+    {
+      "id": "COSW",
+      "title": "Choe, Oxley, Sokal & Wagner, Homogeneous Multivariate Polynomials with the Half-Plane Property",
+      "access": "text",
+      "url": "https://arxiv.org/pdf/math/0202034#page=23",
+      "locator": "Proposition 4.6 and Lemma 4.7, pp.23–24",
+      "relation": "implies irreducibility",
+      "finding": "整环系数多仿射多项式若支撑是连通拟阵全部基则不能分解为两个非恒定因子。代数闭包上同用。",
+      "gap": "单破损还需排除其余生成元同时为零，有限域须单独给大小条件。"
+    },
+    {
+      "id": "IKV",
+      "title": "Imrich, Klavžar & Vesel, A characterization of halved cubes",
+      "access": "text",
+      "url": "https://users.fmf.uni-lj.si/klavzar/preprints/NOVI.pdf#page=3",
+      "locator": "p.3, paragraph before Proposition 1 and Proposition 1(i)",
+      "relation": "direct clique bound",
+      "finding": "维数至少五的半立方体极大团只有四点与 d 点两型，d=4 单列为八点鸡尾酒会图。翻一坐标交换奇偶半部，删单点不增团数上界。",
+      "gap": "先要从接口答案导出直径二，各种直径二集合也不能一律叫星。"
+    },
+    {
+      "id": "BK",
+      "title": "Bespalov & Krotov, On extended 1-perfect bitrades",
+      "access": "text",
+      "url": "https://arxiv.org/pdf/2012.02183#page=4",
+      "locator": "§3, Definition 0, Proposition 1, pp.4–5",
+      "relation": "extended perfect code",
+      "finding": "扩展完美码的穿孔定义、圆柱唯一覆盖条件与基数 q^(n−1)/(1+(q−1)(n−1))，二元时为 2^(n−1)/n。",
+      "gap": "本题选线性扩展 Hamming 码，非空星和删除单点直接用异或证明。"
+    },
+    {
+      "id": "BC",
+      "title": "Chaourar, The Facets of the Bases Polytope of a Matroid and Two Consequences",
+      "access": "text",
+      "url": "https://www.scirp.org/pdf/OJDM_2018011015562266.pdf#page=6",
+      "locator": "pp.5–6, Corollary 3.5, locked number oracle",
+      "relation": "exclude",
+      "finding": "一次调用判均匀利用锁定数、平行类、串联类与秩。",
+      "gap": "该接口直接披露全局结构，给定一个容量价格目标不会返回这些字段。"
+    },
+    {
+      "id": "SW",
+      "title": "Seymour & Walton, Detecting Matroid Minors",
+      "access": "abstract",
+      "url": "https://academic.oup.com/jlms/article-abstract/s2-23/2/193/832886",
+      "locator": "abstract, JLMS 1981, p.193",
+      "relation": "near adversary method",
+      "finding": "独立性黑盒下判拟阵子式，摘要讨论多项式可判与不可判分类。",
+      "gap": "未读通全文，不据此引用精确下界。这里各奇层共用同一标签，单坏层的可实现性另证。"
+    },
+    {
+      "id": "FV",
+      "title": "Forbidden vertices",
+      "access": "text",
+      "url": "https://www2.isye.gatech.edu/~sdey30/forbidden.pdf#page=4",
+      "locator": "p.4, hypercube vertex removal. pp.9–10, Propositions 19–20.",
+      "relation": "near geometry",
+      "finding": "讨论禁去指定顶点或面后的线性优化与描述。",
+      "gap": "输入已知禁集，非以无证书最优值检测未知单破损。"
+    },
+    {
+      "id": "PBNA",
+      "title": "Meng et al., Precoding-Based Network Alignment For Three Unicast Sessions",
+      "access": "text via X46",
+      "url": "https://newport.eecs.uci.edu/~syed/papers/pbna_main.pdf#page=8",
+      "locator": "pp.7–8, Lemma IV.3, (15)–(16). p.13, Lemma VI.3, (38).",
+      "relation": "same evaluation block",
+      "finding": "三流对齐出现同形评价矩阵与有理函数条件。",
+      "gap": "未识别固定所有奇集是否满秩，无黑盒最优值计数。"
+    }
+  ],
+  "application": "若只能向服务方请求特定下载约束下的可行性或报价，可用此模型审计固定三维码对任意节点限制的通用性。识别接口受到严格限制，指数次精确查询对大 n 成本高。已知生成矩阵或可重新编码时，不能把这一下界当作部署成本。未发现现有服务确实仅暴露此接口的实证。"
+}

@@ -1,0 +1,172 @@
+{
+  "work": "[B] X49 329",
+  "review": "独立反例审查。只用题面重建，未读 X49 其他人的解答。",
+  "status": "证过",
+  "scope": "n≥1，k≥2，每问至多两种非恒定单调行规则，自由选规则及其分配。可读完整上闭包，问题数按确定性最坏情形计，恢复带行标签的所有非空面。空面总存在。",
+  "result": {
+    "fixed": "k<n 时 Q=Σ_{s=1}^k C(n,s)，k≥n 时 Q=2^(n−1)−1。",
+    "single": "n=1 无须提问，n=2 一问足够。n≥3 时一问不够。只有一种行规则时，任意多问最多读出最大见证大小截断到 k。",
+    "adaptive": "自适应与固定问数相等恰在 n≤2 或 n=3 且 k≥3。其他区间自适应严格省问。下列小表另给出自适应精确值。",
+    "rigidity": "一问分开两个必要对必对应互补子集，且 k≥n。k=n 时，能同时分开互补两对的两种规则除交换类型和列置换外唯一。"
+  },
+  "notation": [
+    "E=[n] 为行集，J=[k] 为列集。H 为 F 的极小真支撑，构成非空反链，∅∉H。K 为包含空面的截断向下闭包，即所有 X⊆S∈H 且 |X|≤k。",
+    "每个含非空面的这类下闭族都可实现，取其极大面作极小真支撑即可。每个 G 的允许零集 U(G)={D⊆J:G(1_{J∖D})=1} 是含 ∅、不含 J 的下闭族，反向构造也成立。",
+    "令 L={D⊆J:1_{J∖D}∈R}。上闭包等价于允许实际失败的列集覆盖 D，故读 L 与读 R 完全等价。"
+  ],
+  "factorization": [
+    "D∈L 当且仅当存在 S∈H 和每个 i∈S 的零集 D_i∈U(G_i)，使 D⊆⋃_{i∈S}D_i。正向取通过各行判断的行中一个极小见证 S，D 内任一列若在 S 上全为 1 则该列通过 F。反向把 S 外各行置零，S 内各行取给定零集。每行规则非恒定且单调，故恰好 S 通过。每列的真支撑包含在 S 中，极小性使得该列通过当且仅当它在 S 上全为 1。",
+    "给 D 每一列分配一个覆盖它的行，缩小零集成为不交块，忽略空块。所需行数≤|D|≤k。反过来给任意 X∈K 的覆盖补到某个 S∈H，新增的行取空零集。故只需知道 K。k<n 时不可借此恢复更多 F 的信息，例如 H={E} 与 H 为全部 k 元集的答复永远相同。",
+    "两类行 A,B=E∖A 的零集族 U,V 固定后，一问只需 P_A={(|X∩A|,|X∩B|):X∈K}。每一对 (a,b) 可用 a 个 U 与 b 个 V 取并，全部并集恰给 L。只有一种行规则时只需 s=min(k,max_{S∈H}|S|)，允许任意单列或空集作零集即可读 s。",
+    "k≥n 时对固定划分有最强问法。在 J 中取长度 |A| 与 |B| 的不交块 I_A,I_B。U 只允许 ∅ 和 I_A 的单点，V 对 I_B 同样。k≥2 保证规则非恒定。只考察两个块中的 D，D∈L 等价于 (|D∩I_A|,|D∩I_B|)∈P_A。因 P_A 下闭，读出的就是完整 P_A，支配该划分的一切其他问法。"
+  ],
+  "upper": [
+    "k<n 时对每个 1≤|C|≤k 取 A=C。U 允许长度 |C| 的列块内任一单点和空集，V 只允许空集。整块可删恰好为 C∈K。",
+    "k≥n 且 n≥2 时对每对非空互补子集使用上面的最强问法，两段整块分别可删即读双方的面位。两块全并能否删另给 E∈K。n=1 只有一种可能。"
+  ],
+  "lower": [
+    "每个非空真子集 C，s=|C|≤k，配一对必须分开的世界。H 取全部 s 元集，或者只去掉 C。因 s<n，任一 (s−1) 元集至少有两个 s 元超集，两世界的 K 恰差 C 一位。",
+    "若一问分开此对，C 的两类计数必为全 s 层唯一。否则删去 C 后仍保有同一 P_A。设 a=|A|、b=|B|、i=|C∩A|，唯一性为 C(a,i)C(b,s−i)=1，两个计数都必须取零或满。C 非空且真，故只能是 A 或 B。该论证已覆盖不同层。",
+    "假定同一问同时分开 A 对和 B 对。从前者选一个可删列集 D_A，去掉见证 A 后就不能删。按上面缩小方法，将 D_A 不交分解成 a 个 U 块 P_i。每块非空，否则用一个 B 行给出空块即可替去一个 A 行。后者同理给 D_B 和 b 个非空 V 块 Q_j。",
+    "任何 P_i 都不能包含于任何 Q_j，否则 P_i∈V，一行 B 即可替去该行 A，保留 D_A 的覆盖，和选取矛盾。反向同理。D_A 与 D_B 独有列各计 1，共享列在两侧各计 1/2。全为共享列的任何块至少两列，含独有列的块已得 1，故 k≥|D_A∪D_B|≥a+b=n。",
+    "于是 k<n 每问至多覆盖一对，k≥n 每问至多两对。分别对 Σ_{s=1}^k C(n,s) 或 2^n−2 对计数，和上界相合。达到下界时，k<n 每问恰分开一对，k≥n 每问恰分开互补的两对。"
+  ],
+  "boundary": [
+    "当 k=n 且同问分开互补两对，计权全过程必取等。于是每个块恰为独有的单列，或恰有两列且都是共享列。若有共享列，两侧完全由共享列组成的块数相同且为正。将 A 一侧所有这类块同时替换成 B 侧共享块，可用同样多且足够的 B 行给出另一枚大小 a 的见证，仍覆盖 D_A，矛盾。",
+    "故 I_A=D_A 与 I_B=D_B 不交且并为 J，分别为 a,b 列。U 已含 I_A 所有单点且不含 I_B 单点。U 若含 I_A 中一对列，便可把这两列并入一行，再用一行 B 补空块。矛盾。V 同理。这证明临界列数的唯一性。"
+  ],
+  "adaptive": {
+    "lower": "固定某层 s≤min(k,n−1)，沿真实 H 为全 s 层的分支，所有单删邻居都必须在这条路上与它分开。最坏深度至少 max_s ceil(C(n,s)/m_s)，其中 m_s 仅当 k≥n 且 2s=n 才为 2，否则为 1。各 s 的中心世界不同，不能把这些路径直接求和。n=2 或 n=3 且 k≥3 时此界已等于非自适应值。",
+    "short": "k<n 时先用同一规则读 s=max_{X∈K}|X|，再从第 s 层往下读面并跳过已知子面。至少一枚 s 面的 2^s−2 个非空真子面无需问。故最坏深度≤1+max_{1≤s≤k}(Σ_{j=1}^s C(n,j)−2^s+2)<Q。s=1 的严格性用 n≥3、k≥2，s≥2 节省至少两问。",
+    "long": [
+      "k≥n、n≥4。先问任意两侧都至少有两个元素的划分，以最强问法取得 P_A 和 s=max_{(a,b)∈P_A}(a+b)。余下仍可逐问各互补划分。只需保证至少一个尚未问的划分两侧成员资格都已知，便可少一问。",
+      "s=n 时所有面皆知。s=1 时只须再问单点划分。至少有三个两边均非单点的划分。",
+      "2≤s≤n−2 时，先在两边均非单点的划分里找到一枚 s 面 S。S 内每个单点为面，其补集太大，都无需问。",
+      "s=n−1 时记漏点为满足 E∖{i}∈K 的 i。首问由 (|A|−1,|B|) 及 (|A|,|B|−1) 可知两侧各有没有漏点。若只一侧有，另一侧每个单点都在面中，补集不是面，直接跳过。若两侧各有，先问单点划分，取得两侧的漏点 u,v。把 u,v 分到不同侧且两边都非单点的划分有 2^(n−2)−2≥2 个，至少一个还未问。其两侧分别包含在漏去 v 或 u 的面中，故都为面。"
+    ],
+    "extent": "上述给出自适应是否严格节省的完整判别。一般 n 的自适应精确最优值保留为下一题。"
+  },
+  "audit": {
+    "status": "数值",
+    "description": "独立枚举下闭族。k<n 枚举两规则及行划分，k≥n 直接枚举支配全部问法的完整计数。删去常值、同分割及被严格细化的问法后，按剩余世界集合做精确决策树递归。深度 h 可行当且仅当有问法使每个非空子块都可在 h−1 内解决。另直接枚举二值矩阵，以最初 R 定义校验覆盖公式并检查 k=n 的唯一性。",
+    "fields": [
+      "n",
+      "k",
+      "目标世界数",
+      "原始问法数或完整计数划分数",
+      "不同非常值答复分割数",
+      "保留未受支配分割数",
+      "单问最多分开必要对数",
+      "固定最优问数",
+      "自适应最优问数"
+    ],
+    "checks": [
+      [
+        2,
+        2,
+        4,
+        2,
+        2,
+        1,
+        2,
+        1,
+        1
+      ],
+      [
+        3,
+        2,
+        17,
+        64,
+        19,
+        9,
+        1,
+        6,
+        4
+      ],
+      [
+        3,
+        3,
+        18,
+        4,
+        4,
+        3,
+        2,
+        3,
+        3
+      ],
+      [
+        4,
+        2,
+        112,
+        128,
+        46,
+        27,
+        1,
+        10,
+        7
+      ],
+      [
+        4,
+        3,
+        165,
+        2592,
+        205,
+        31,
+        1,
+        14,
+        6
+      ],
+      [
+        4,
+        4,
+        166,
+        8,
+        8,
+        7,
+        2,
+        7,
+        5
+      ]
+    ],
+    "directFields": [
+      "n",
+      "k",
+      "F 数",
+      "带行标签问法数",
+      "每次 F 和问法所枚举矩阵数",
+      "核对答复总数",
+      "同时分开两对的问法数"
+    ],
+    "direct": [
+      [
+        2,
+        2,
+        4,
+        16,
+        16,
+        64,
+        2
+      ],
+      [
+        3,
+        2,
+        18,
+        40,
+        64,
+        720,
+        0
+      ],
+      [
+        3,
+        3,
+        18,
+        936,
+        512,
+        16848,
+        9
+      ]
+    ],
+    "replay": "python3 -B -c 'import json; a=json.load(open(\"experiments/X49/reviews/dual-attack.json\"))[\"audit\"]; exec(a[\"python\"]); assert checks==a[\"checks\"] and exact==a[\"direct\"]'",
+    "python": "from itertools import product\nfrom functools import lru_cache\nfrom math import comb\n\ndef ideals(n,k):\n    faces=[i for i in range(1,1<<n) if i.bit_count()<=k]\n    found=[]\n    for code in range(1,1<<len(faces)):\n        S=frozenset(x for j,x in enumerate(faces) if code>>j&1)\n        if all((x^b) in S for x in S if x.bit_count()>1 for b in [1<<j for j in range(n) if x>>j&1]):\n            found.append(S)\n    return found\n\ndef query_partitions(n,k):\n    worlds=ideals(n,k)\n    raw=0\n    structures={}\n    # Each rule is the ideal of allowed zero sets. Ignore the empty\n    # ideal as a rule by adjoining the empty zero set to every choice.\n    if k<n:\n        G=[frozenset([0])]+[L|{0} for L in ideals(k,k-1)]\n    for A in range(1<<(n-1)):\n        profiles=[]\n        for H in worlds:\n            profiles.append(frozenset(((x&A).bit_count(),(x&~A).bit_count()) for x in H))\n        def save(parts):\n            groups={}\n            for i,v in enumerate(parts):\n                groups[v]=groups.get(v,0)|(1<<i)\n            key=tuple(sorted(groups.values()))\n            if len(key)>1: structures[key]=A\n        if k>=n:\n            raw+=1\n            save(profiles)\n        else:\n            for U,V in product(G,G):\n                raw+=1\n                @lru_cache(None)\n                def combine(a,b):\n                    if a:return frozenset(x|y for x in U for y in combine(a-1,b))\n                    if b:return frozenset(x|y for x in V for y in combine(a,b-1))\n                    return frozenset([0])\n                save([frozenset().union(*(combine(a,b) for a,b in P)) for P in profiles])\n    partitions=list(structures)\n    full=(1<<len(worlds))-1\n    # Discard dominated experiments: every fine answer implies one coarse answer.\n    useful=[p for p in partitions if not any(len(q)>len(p) and all(any((b&c)==b for c in p) for b in q) for q in partitions)]\n    return worlds,raw,len(partitions),useful,full\n\ndef check(n,k):\n    H,raw,distinct,tests,full=query_partitions(n,k)\n    N=len(H)\n    # Essential adjacent pair: all s-subsets, versus delete one of them.\n    critical=[]\n    for s in range(1,min(k,n-1)+1):\n        L=frozenset(x for x in range(1,1<<n) if x.bit_count()<=s)\n        i=H.index(L)\n        critical.append([(1<<i)|(1<<H.index(L-{x})) for x in L if x.bit_count()==s])\n    cover=[]\n    for P in tests:\n        cover.append(sum(not any((pair&b)==pair for b in P) for layer in critical for pair in layer))\n    assert max(cover)==(1 if k<n else 2)\n    @lru_cache(None)\n    def feasible(S,h):\n        if S.bit_count()<=1:return True\n        if h==0:return False\n        if max(sum((pair&S)==pair for pair in layer) for layer in critical)>h*(1 if k<n else 2):\n            return False\n        options=set()\n        for P in tests:\n            blocks=tuple(sorted((b&S for b in P if b&S),key=lambda z:(-z.bit_count(),z)))\n            if len(blocks)>=2:options.add(blocks)\n        for blocks in sorted(options,key=lambda z:(z[0].bit_count(),-len(z))):\n            if all(feasible(T,h-1) for T in blocks):return True\n        return False\n    opt=next(h for h in range(1,len(tests)+1) if feasible(full,h))\n    fixed=sum(comb(n,s) for s in range(1,k+1)) if k<n else 2**(n-1)-1\n    return [n,k,N,raw,distinct,len(tests),max(cover),fixed,opt]\n\ndef direct(n,k):\n    # Enumerate actual matrices and nonconstant monotone Boolean rules.\n    F=[L|{0} for L in ideals(n,n)]\n    G=[frozenset([0])]+[L|{0} for L in ideals(k,k-1)]\n    I,J=(1<<n)-1,(1<<k)-1\n    queries=[q for q in product(G,repeat=n) if len(set(q))<=2]\n    answers=0\n    dual_count=0\n    hard={}\n    for s in range(1,min(k,n-1)+1):\n        L=frozenset(x for x in range(1<<n) if x.bit_count()<=s)\n        for x in L:\n            if x.bit_count()==s:\n                hard[x]=(F.index(L),F.index(L-{x}))\n    for q in queries:\n        responses=[]\n        pre=[]\n        for rows in product(range(J+1),repeat=n):\n            passrows=sum(1<<i for i in range(n) if (J^rows[i]) in q[i])\n            cols=[sum(1<<i for i in range(n) if rows[i]>>j&1) for j in range(k)]\n            pre.append((passrows,cols))\n        for L in F:\n            witnesses=[x for x in L if all(x==y or x&y!=x for y in L)]\n            good=[any(x&t==t for t in witnesses) for x in range(I+1)]\n            actual=set()\n            for passrows,cols in pre:\n                if good[passrows]:\n                    fail=sum(1<<j for j,c in enumerate(cols) if not good[c])\n                    actual.update(d for d in range(J+1) if d&fail==d)\n            predicted=set()\n            for t in witnesses:\n                possible={0}\n                for i in range(n):\n                    if t>>i&1:possible={x|y for x in possible for y in q[i]}\n                predicted.update(possible)\n            assert actual==predicted\n            responses.append(actual)\n            answers+=1\n        separated=[x for x,(i,j) in hard.items() if responses[i]!=responses[j]]\n        assert len(separated)<=(2 if k>=n else 1)\n        if len(separated)==2:\n            dual_count+=1\n            A,B=separated\n            assert A^B==I\n            if k==n:\n                U=q[(A&-A).bit_length()-1]\n                V=q[(B&-B).bit_length()-1]\n                assert all(q[i]==(U if A>>i&1 else V) for i in range(n))\n                assert len(U)-1==A.bit_count() and len(V)-1==B.bit_count()\n                assert U&V=={0} and U|V=={0}|{1<<j for j in range(k)}\n    return [n,k,len(F),len(queries),1<<(n*k),answers,dual_count]\n\nchecks=[check(n,k) for n,k in [(2,2),(3,2),(3,3),(4,2),(4,3),(4,4)]]\nexact=[direct(n,k) for n,k in [(2,2),(3,2),(3,3)]]\nprint(checks)\nprint(exact)\n"
+  }
+}

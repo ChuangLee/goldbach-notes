@@ -1,0 +1,219 @@
+{
+ "id": "X49/economy",
+ "grade": "推过",
+ "source": "experiments/X46/reviews/capacity.md §§2–5。未读其他 X49 产物。",
+ "decision": "按启动次数定价，整星有收益。按总条带、总下载或逐助手总格数定价，逐项试验已经取等。整星还需要更大的峰值。只收到最优价格的纯计算接口要另测内部运算，条带和秩计的是请求代表的修复量，不能直接当成设备耗时或已发生流量。",
+ "model": [
+  "n 个不同非零投影方向，目标标量代价 3。位 B 是奇集 |B|=2s+1≥3 在 M_s 中能否成基，s(B)=(|B|−1)/2。要求精确判全真。每次只给非负价、整数容量 c_i、条带数 r，返回可行性及最低价，不给具体方案。",
+  "下界需要全真和每个单独翻位的布局都允许，以下沿全真转录，适用于确定性或固定随机带后始终正确的算法。上界只用可行性。位数 M=2^{n−1}−n。"
+ ],
+ "conservation": [
+  "每个有解的问题取一组全真最优基分拆。按容量笔记 §§4–5 可取长度相差至多 1 的最优分拆，先按原分拆实际用过的副本限量再均分，费用不变。全真不可行的问不能检测任何单独翻位。",
+  "若只翻 B 改变了该问的答案，则每个全真最优分拆都用 B。否则该分拆同价保留，删基也不会产生更优分拆。故本问所检 D 满足 Σ_{B∈D}s(B)≤r。每个助手 i 的实际用量至少为含 i 的 D 位数，原矩阵解也可抽取逐点支配的最优分拆。各 i 求和给 Σ_{B∈D}|B|≤总秩≤Σc_i。",
+  "全真路径必须检遍所有单独翻位。全程 Σr≥(n−2)2^{n−3}，每助手至少 2^{n−2}−1 格，总下载至少 n(2^{n−2}−1)。每次单问一位，r=s(B)，c=1_B，即逐项取等。零价格不能取消真实秩的下界。"
+ ],
+ "geometry": [
+  "两不同检测位同在一个均分最优分拆中。若两边都有独占点，则交换各一。除非交换只是互换两集合，该操作会消掉各一个副本且费用和各助手用量不变。重复到至少一个位不再出现，矛盾。若两位嵌套，长度差至多 1。故两不同位的对称差恰为 2。",
+  "以一位为参考，其余各位的二元差集两两相交，只能共一个元素或组成三角形。故≥5 位必属于同一偶中心的一步邻居，n≥4 时至多 n 位。",
+  "任取偶中心 E，|E|=2s≥2。选 b 个合法邻居，其中 u 个短邻居删一点，d 个长邻居加一点。给 r=sb−u，容量为各邻居指示向量之和，单价全 1，总容量 2r+b。任意解抽出 b′≤b 条链。长度 t 的基占 E 外至少 max(0,2t+1−2s)≥t−(s−1) 格，合计至少 r−b′(s−1)≥d。外面仅 d 格，因此每个 t 都为 s 或 s−1。同样强迫 b′=b，s=1 时全部 t=1 也如此。容量全满。每个长基恰用一外点，每个短基恰有一内空位，故整组邻居逐个被强制。每位只付一次相应预算。"
+ ],
+ "peak": [
+  "n=2^m≥8 时按坐标编号 0,…,n−1 取非空偶重、所含编号异或为零的中心。每个奇集唯一邻居由其异或值指定。空中心只管无效单点。故 M/n 问可达，n=8 是 15 问。",
+  "取等时每问恰检 n 位，必用整星。中心不能有 0 或 2 个点。记 j 层中心数为 a_j，a₂=0，C(n,k)=(n−k+1)a_{k−1}+(k+1)a_{k+1}，k=3,5,…,n−1，递推唯一。上面构造含全 1 中心，故任何取等调度都必有此问。它至少要 n(n−2)/2 条带、n(n−1) 下载、每助手 n−1 格。星形调度同时达到三项峰值。",
+  "若每次每助手容量至多 1，两位至少共用两点，故须 M 问。容量至多 2 时，三位中最短的一位与其余两位各至多失去一点，故有共同点，一问最多检测两位。偶数 n≥4 时固定坐标两两配对，每个奇集交换首个只含其中一点的坐标对，构成无不动点同层匹配。每对同星，可达 M/2 问。"
+ ],
+ "restricted": {
+  "setup": "n=4a≥8，每问条带上限 R=2a−1，刚好容纳最重单个位。H=2^{n−2} 是 s≥a 的重位数，L=H−n 为轻位数，h=C(n,2a−1)。记 e=Σ_{1≤s≤a−2,3s≤R} C(n,2s+1)。",
+  "bound": "H+(L−h−e)/2 ≤ Q_R ≤ H+(L−h)/2。",
+  "lower": "两重位之和超过 R。长度≤a−2 的位不能与任何重位同检，因均分长度差至多 1。其中 3s>R 者每问至多两个，给出下界。",
+  "upper": "2a−1 与 2a+1 元集构成等势正则包含二分图，有完美匹配。每对长短位相差两点，同属一星且长度和为 R。其余重位单问，其余轻位照首个分离坐标对互换匹配。总条带和逐助手总量不变。",
+  "asymptotic": "e/2^n 是指数小的二项左尾，h/2^n=√(2/(πn))(1+O(1/n))。所以 Q_R/M=3/4−√(2/(πn))+O(n^{−3/2})，提速趋于 4/3。n=8 用 L=h=56,e=0 得精确 64；此时 64/120 不能用极限比例代替。"
+ },
+ "audit": {
+  "assessment": "8 名助手的三种调度都是 192 条带、504 个下载符号、每助手 63 次。按固定启动费 τ，条带单价 α，下载单价 β 和条带峰值单价 ν，可比较 Qτ+192α+504β+ν max r。15 问与 64 问的成本差为 −49τ+21ν。币值由设备实际计量。",
+  "local": [
+   "等长条带和逐助手预算下检验一次最优报价究竟替代了几次单项试验",
+   [
+    "f5b9cd",
+    "415dae",
+    "6b8b5e",
+    "999a64",
+    "f238cb"
+   ],
+   [
+    "62365b",
+    "be4a9c",
+    "f3a176"
+   ],
+   [
+    "物理地址",
+    "查询预算",
+    "同读数",
+    "最少观测",
+    "教学集"
+   ]
+  ],
+  "checks": "n=8 独立构造三种调度并逐位检查覆盖与支出。受限调度每问枚举所有可能的 3 或 2+1 长度分拆，确认唯一个可用基集合。大 n 仅算界和整星峰值递推。",
+  "results": {
+   "bounds": [
+    {
+     "n": 8,
+     "R": 3,
+     "lower": "64",
+     "upper": "64",
+     "bits": "120",
+     "ratio": [
+      0.5333333333333333,
+      0.5333333333333333
+     ]
+    },
+    {
+     "n": 16,
+     "R": 7,
+     "lower": "16384",
+     "upper": "18848",
+     "bits": "32752",
+     "ratio": [
+      0.5002442598925256,
+      0.575476306790425
+     ]
+    },
+    {
+     "n": 32,
+     "R": 15,
+     "lower": "1247428624",
+     "upper": "1327751360",
+     "bits": "2147483616",
+     "ratio": [
+      0.5808792275321368,
+      0.6182824167353275
+     ]
+    },
+    {
+     "n": 64,
+     "R": 31,
+     "lower": "6003293653206927872",
+     "upper": "6028983989608310656",
+     "bits": "9223372036854775744",
+     "ratio": [
+      0.6508784020875392,
+      0.6536637539413654
+     ]
+    },
+    {
+     "n": 128,
+     "R": 63,
+     "lower": "115799796167677528950896929655951595584",
+     "upper": "115814554159325790695437188420079576832",
+     "bits": "170141183460469231731687303715884105600",
+     "ratio": [
+      0.6806100311073866,
+      0.6806967707864466
+     ]
+    },
+    {
+     "n": 256,
+     "R": 127,
+     "lower": "40560061591086267955998271063856015873268911149545454139749174348958464952320",
+     "upper": "40560063194995517426182189960403807609198154723053890816448222372696654622208",
+     "bits": "57896044618658097711785492504343953926634992332820282019728792003956564819712",
+     "ratio": [
+      0.7005670570112663,
+      0.7005670847145276
+     ]
+    }
+   ],
+   "single": {
+    "calls": 120,
+    "stripes": 192,
+    "downloads": 504,
+    "per_node": 63,
+    "peak_r": 3,
+    "peak_download": 7,
+    "peak_node": 1
+   },
+   "stars": {
+    "calls": 15,
+    "stripes": 192,
+    "downloads": 504,
+    "per_node": 63,
+    "peak_r": 24,
+    "peak_download": 56,
+    "peak_node": 7
+   },
+   "limited": {
+    "calls": 64,
+    "stripes": 192,
+    "downloads": 504,
+    "per_node": 63,
+    "peak_r": 3,
+    "peak_download": 8,
+    "peak_node": 2
+   }
+  },
+  "replay": "将 python 以换行连接，在 Python 3 标准库执行，比对结果 JSON。",
+  "python": [
+   "from itertools import combinations",
+   "from math import comb",
+   "from collections import Counter",
+   "import json",
+   "",
+   "def bounds(n):",
+   " a=n//4",
+   " H=1<<(n-2); L=H-n",
+   " h=comb(n,2*a-1)",
+   " e=sum(comb(n,2*s+1) for s in range(1,a-1) if 3*s<=2*a-1)",
+   " lo=H+(L-h-e)//2",
+   " hi=H+(L-h)//2",
+   " assert (L-h-e)%2==(L-h)%2==0",
+   " c=0; count=[]",
+   " for k in range(3,n,2):",
+   "  c,rem=divmod(comb(n,k)-(n-k+1)*c,k+1)",
+   "  assert not rem and c>=0",
+   "  count.append(c)",
+   " assert c==1 and sum(count)*n==H+L",
+   " return dict(n=n,R=2*a-1,lower=str(lo),upper=str(hi),bits=str(H+L),ratio=[lo/(H+L),hi/(H+L)])",
+   "def arity(B):return (B.bit_count()-1)//2",
+   "def cap(parts):return tuple(sum(B>>i & 1 for B in parts) for i in range(8))",
+   "U=[x for x in range(256) if x.bit_count() in (3,5,7)]",
+   "def synd(x):",
+   " s=0",
+   " for i in range(8):",
+   "  if (x>>i)&1:s^=i",
+   " return s",
+   "stars=[tuple(e^(1<<i) for i in range(8)) for e in range(1,256)",
+   "       if not e.bit_count()%2 and synd(e)==0]",
+   "small=[x for x in U if arity(x)==1]",
+   "mid=[x for x in U if arity(x)==2]",
+   "large=[x for x in U if arity(x)==3]",
+   "mate={}",
+   "def augment(x,seen):",
+   " for y in mid:",
+   "  if x&y!=x or y in seen:continue",
+   "  seen.add(y)",
+   "  if y not in mate or augment(mate[y],seen):",
+   "   mate[y]=x",
+   "   return True",
+   " return False",
+   "for x in small:assert augment(x,set())",
+   "limited=[(x,y) for y,x in mate.items()]+[(x,) for x in large]",
+   "# Width 3 and at most eight downloads admit only partitions 3 or 2+1.",
+   "cand=[(x,) for x in large]+[(x,y) for x in small for y in mid]",
+   "allc=[(p,cap(p)) for p in cand]",
+   "for p in limited:",
+   " c=cap(p)",
+   " assert sum(c)<=8 and sum(map(arity,p))==3",
+   " assert [q for q,v in allc if all(x<=y for x,y in zip(v,c))]==[p]",
+   "def stats(plan):",
+   " assert sorted(B for p in plan for B in p)==U",
+   " R=[sum(map(arity,p)) for p in plan]",
+   " C=[cap(p) for p in plan]",
+   " L=[sum(c) for c in C]",
+   " A=list(map(sum,zip(*C)))",
+   " assert (sum(R),sum(L),A)==(192,504,[63]*8)",
+   " return dict(calls=len(plan),stripes=sum(R),downloads=sum(L),per_node=A[0],",
+   "             peak_r=max(R),peak_download=max(L),peak_node=max(map(max,C)))",
+   "print(json.dumps(dict(bounds=[bounds(n) for n in (8,16,32,64,128,256)],single=stats([(x,) for x in U]),stars=stats(stars),limited=stats(limited))))"
+  ]
+ }
+}

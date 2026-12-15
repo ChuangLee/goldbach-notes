@@ -1,0 +1,1222 @@
+{
+ "work": "X46",
+ "claims": 323,
+ "initial": "3f028e2",
+ "openings": [
+  {
+   "key": "a",
+   "draft": "只允许把两列原始位逐对接线，每轮每位至多接一次。把每次能否保证某对同时为真当作对未知共同规律的检验，需要多少轮接线才能识破所有被局部规律误认的赋值？",
+   "first": [
+    "il:88f69c",
+    "il:635b4e",
+    "il:ffc4b5",
+    "il:3f8876",
+    "il:24a867"
+   ],
+   "reserve": [
+    "il:9d6ccc",
+    "il:07f1f9",
+    "il:1142bf",
+    "il:1a99af",
+    "il:2aa7fb"
+   ],
+   "prior": "共同",
+   "hits": [
+    "fact:M57-rank.bit",
+    "fact:X36-prepare.generator",
+    "fact:X30-orbit.join",
+    "fact:X45-invention.method",
+    "fact:M63-words.world"
+   ],
+   "aliases": {
+    "matching blocker": [
+     "fact:X42-eight.matching",
+     "fact:X42-eight.compare",
+     "fact:X34-terms.interval",
+     "fact:X42-eight.pilot",
+     "fact:X36-prepare.keys"
+    ],
+    "rectangle hitting set": [
+     "fact:M56-reads.hitting",
+     "fact:X25-rectangle.overlap",
+     "fact:X25-rectangle.lift",
+     "fact:X25-rectangle.primitive",
+     "fact:X25-rectangle.padding"
+    ],
+    "sparsifier": [],
+    "disperser": [],
+    "度约束": [
+     "ref:codex-tasks/V1-minorant-lp.md",
+     "ref:codex-tasks/T20-modulus-ladder.md",
+     "note:24-isomorphs",
+     "ref:notes/log.md"
+    ],
+    "超图": [
+     "fact:X24-transfer.gaps",
+     "fact:X24-cover.pack",
+     "survey:X24-cover",
+     "survey:X41-words",
+     "paper:X34-Dual"
+    ],
+    "共用输入": [
+     "ref:experiments/M52/METHOD.md",
+     "kg:research-X45",
+     "M42"
+    ],
+    "X40": [
+     "X40"
+    ],
+    "X42": [
+     "X42"
+    ]
+   }
+  },
+  {
+   "key": "b",
+   "draft": "对一组偶数使用同一线性子空间选择两端，把每个目标行对应的排除集合叠加。最少几行可以证明共享预算失败，能否从更少信息推出？",
+   "first": [
+    "il:1ee7f8",
+    "il:e7ebf1",
+    "il:acab7a",
+    "il:11c422",
+    "il:a50f83"
+   ],
+   "reserve": [
+    "il:421d29",
+    "il:5d17f6",
+    "il:88c9d7",
+    "il:f93804",
+    "il:9b4322"
+   ],
+   "prior": "X44-audit.budget",
+   "hits": [
+    "fact:X44-audit.budget",
+    "fact:X44-audit.range",
+    "il:11c422",
+    "il:836827",
+    "ref:notes/log.md"
+   ],
+   "aliases": {
+    "generalized Hamming weights": [
+     "fact:M66-priority.related",
+     "fact:M56-loop.weights",
+     "fact:X23-primes.TV",
+     "fact:M63-boundary.cut",
+     "survey:X40-higher"
+    ],
+    "夸张": [
+     "ref:notes/log.md"
+    ],
+    "joint linear complexity": [
+     "fact:M58-joint.holdout",
+     "fact:M58-joint.cell",
+     "fact:X27-pattern.linear",
+     "fact:M58-joint.extra",
+     "fact:M58-joint.compress"
+    ],
+    "Helly number": [
+     "survey:X24-cover"
+    ],
+    "短化码": [
+     "ref:codex-tasks/R10-report.md"
+    ],
+    "X44": [
+     "X44"
+    ],
+    "二次特征": [
+     "fact:X41-words.test",
+     "fact:X44-audit.signs",
+     "fact:X41-words.pack",
+     "fact:X41-words.quotient",
+     "fact:X44-audit.encode"
+    ],
+    "support weight": [
+     "il:6df500",
+     "il:878ac2",
+     "ref:notes/log.md"
+    ]
+   }
+  },
+  {
+   "key": "c",
+   "draft": "用矩阵各项的首个非零二项矩，结合其秩和阶数的数字乘积，逼出未消去项的秩和下界",
+   "first": [
+    "il:052959",
+    "il:2c18de",
+    "il:6c17bb",
+    "il:5835d4",
+    "il:896bfd"
+   ],
+   "reserve": [
+    "il:11c422",
+    "il:f5ea83",
+    "il:af2f6f",
+    "il:23c8f7",
+    "il:a2e58f"
+   ],
+   "prior": "T27",
+   "hits": [
+    "work:arxiv:math/0312407",
+    "work:arxiv:2310.20678",
+    "work:514f7949d77935c5",
+    "work:ff6b2701e08e1f9b",
+    "ref:logs/T27-zero-potential.md"
+   ],
+   "aliases": {
+    "binomial moments": [
+     "survey:X23-rank",
+     "survey:M65-moments",
+     "survey:M57-rank",
+     "paper:HS-Bonferroni",
+     "work:doi:10.1111/j.1751-5823.2011.00174.x"
+    ],
+    "digital powers": [
+     "fact:M56-reads.power",
+     "survey:M63-reserve",
+     "paper:X42-index-dense-17",
+     "paper:X39-k3",
+     "paper:PB-powers"
+    ],
+    "sum-rank": [
+     "fact:M64-price.nine",
+     "survey:M58-cut",
+     "survey:X41-words",
+     "survey:X44-audit",
+     "il:072bdd"
+    ],
+    "repeated-root": [
+     "proof:T27-literature"
+    ],
+    "Hasse derivative": [
+     "work:72e9e5f24d36024a",
+     "work:097d3f527df0ff00"
+    ],
+    "T27": [
+     "work:arxiv:math/0312407",
+     "work:arxiv:2310.20678",
+     "work:514f7949d77935c5",
+     "work:ff6b2701e08e1f9b",
+     "ref:logs/T27-zero-potential.md"
+    ]
+   }
+  },
+  {
+   "key": "d",
+   "draft": "把标量线性合成的最少非零项数，提升成矩阵合成单位阵的最小总秩，标量下界可否逐秩放大？",
+   "first": [
+    "il:a50f83",
+    "il:421d29",
+    "il:1ee7f8",
+    "il:7209da",
+    "il:11c422"
+   ],
+   "reserve": [
+    "il:2c18de",
+    "il:f93804",
+    "il:af2f6f",
+    "il:f5ea83",
+    "il:23c8f7"
+   ],
+   "prior": "矩阵秩",
+   "hits": [
+    "memo:tensor",
+    "proof:T25-specialization",
+    "proof:T24-windows",
+    "note:31-truncation-profile",
+    "ref:codex-tasks/T24-truncation-profile.md"
+   ],
+   "aliases": {
+    "tensor rank": [
+     "il:cc33ca",
+     "src:A3",
+     "memo:tool2",
+     "memo:places",
+     "ref:avg-to-pointwise-B"
+    ],
+    "rank blow up": [
+     "fact:X44-audit.budget",
+     "fact:M57-rank.bit",
+     "fact:M57-rank.JS",
+     "fact:X30-chain.rank",
+     "fact:X34-observer.shadow"
+    ],
+    "multilinear matroid": [
+     "survey:M62-weight"
+    ],
+    "fractional minrank": [
+     "fact:X28-price.pending",
+     "fact:X41-fold.near",
+     "survey:X24-cover",
+     "survey:X28-price",
+     "survey:X25-odd"
+    ],
+    "fractional covering": [
+     "survey:X24-cover",
+     "il:202162"
+    ],
+    "matrix lifting": [
+     "survey:X34-revise"
+    ],
+    "sum-rank": [
+     "fact:M64-price.nine",
+     "survey:M58-cut",
+     "survey:X41-words",
+     "survey:X44-audit",
+     "il:072bdd"
+    ],
+    "coset leader": [],
+    "rank condensing": [
+     "fact:X44-audit.budget",
+     "fact:M57-rank.bit",
+     "fact:M57-rank.JS",
+     "fact:X30-chain.rank",
+     "fact:M57-rank.cost"
+    ]
+   }
+  },
+  {
+   "key": "e",
+   "draft": "满秩线性观测的目标在标量上必须用满所有维度时，逐秩放大对所有观测都成立的域是否恰是二元和三元域？",
+   "first": [
+    "il:421d29",
+    "il:cede7c",
+    "il:a50f83",
+    "il:e7ebf1",
+    "il:1ee7f8"
+   ],
+   "reserve": [
+    "il:393ee7",
+    "il:f93804",
+    "il:0a7415",
+    "il:09f5df",
+    "il:e1bfe3"
+   ],
+   "prior": "有限域",
+   "hits": [
+    "fact:M60-lift.reject",
+    "fact:X39-front.anon",
+    "fact:X39-field.field-lean",
+    "survey:X39-field",
+    "paper:X39-smallq"
+   ],
+   "aliases": {
+    "ternary matroid": [
+     "fact:X34-terms.inverse",
+     "fact:X34-scale.hits",
+     "fact:X31-unify.ternary",
+     "fact:M56-loop.cglmp",
+     "fact:X32-order.cache"
+    ],
+    "MDS": [
+     "paper:M66-dynamic-slides",
+     "work:77f36660e0e26bf8",
+     "work:doi:10.1137/0108018",
+     "proof:T25-product",
+     "ref:codex-tasks/T25-vanishing-alternative.md"
+    ],
+    "free extension": [
+     "ref:avg-to-pointwise-B"
+    ],
+    "Schur product": [
+     "ref:akian-bapat-gaubert-excerpt",
+     "note:36-translation-predictions",
+     "note:34-order-mechanism",
+     "ref:osgood-siripuram-wu-1204.0992",
+     "ref:codex-tasks/R10-report.md"
+    ],
+    "MatDot": [],
+    "linear secret sharing": [
+     "fact:X40-higher.sharing",
+     "fact:X27-pattern.linear",
+     "fact:X45-invention.method",
+     "fact:X27-pattern.density",
+     "fact:X25-rectangle.lift"
+    ],
+    "coset distance": [
+     "fact:X23-trade.distance",
+     "survey:X42-eight",
+     "survey:M62-cross",
+     "il:991e56",
+     "il:abc753"
+    ],
+    "matroid ports": [
+     "ref:notes/log.md"
+    ]
+   }
+  },
+  {
+   "key": "f",
+   "draft": "三维满秩观测的自由目标能逐秩放大，当且仅当所有列及目标落在同一条可退化的二次曲线上。若失败，五列与二阶矩阵足以见证。",
+   "first": [
+    "il:421d29",
+    "il:4a484a",
+    "il:e7ebf1",
+    "il:88c9d7",
+    "il:1ee7f8"
+   ],
+   "reserve": [
+    "il:c72c1f",
+    "il:f5ea83",
+    "il:bf87b4",
+    "il:393ee7",
+    "il:e1bfe3"
+   ],
+   "prior": "二次曲线",
+   "hits": [
+    "ref:codex-tasks/T28-hilbert-valuation.md"
+   ],
+   "aliases": {
+    "conic": [],
+    "MDS": [
+     "paper:M66-dynamic-slides",
+     "work:77f36660e0e26bf8",
+     "work:doi:10.1137/0108018",
+     "proof:T25-product",
+     "ref:codex-tasks/T25-vanishing-alternative.md"
+    ],
+    "Veronese": [
+     "paper:X34-Segre",
+     "work:arxiv:0704.1074"
+    ],
+    "Pascal theorem": [
+     "fact:R21-novelty.smooth-dilation-exists",
+     "fact:M57-transfer.sieve",
+     "fact:X25-rectangle.box",
+     "fact:R20-scalar.fixed-level",
+     "fact:R21-novelty.st-known"
+    ],
+    "Schur square": [
+     "note:15-trajectory",
+     "ref:notes/log.md"
+    ],
+    "sum-rank": [
+     "fact:M64-price.nine",
+     "survey:M58-cut",
+     "survey:X41-words",
+     "survey:X44-audit",
+     "il:072bdd"
+    ],
+    "free extension": [
+     "ref:avg-to-pointwise-B"
+    ],
+    "rational normal curve": [
+     "fact:M66-depth.curve",
+     "fact:M66-priority.stop",
+     "fact:M63-proof.prime",
+     "fact:M66-depth.real",
+     "fact:X30-chain.transfer"
+    ]
+   }
+  },
+  {
+   "key": "g",
+   "draft": "任意维度的标量饱和能否逐秩提升，只需在归一基上检查额外列的支撑等同或无交，以及每块坐标倒数是否在常数和一条向量生成的直线上。失败可缩到三维二阶。",
+   "first": [
+    "il:421d29",
+    "il:2aa7fb",
+    "il:4826a7",
+    "il:393ee7",
+    "il:00cb01"
+   ],
+   "reserve": [
+    "il:896bfd",
+    "il:f238cb",
+    "il:7209da",
+    "il:d9ceaf",
+    "il:6b8b5e"
+   ],
+   "prior": "rational normal curve",
+   "hits": [
+    "fact:M66-depth.curve",
+    "fact:M66-priority.stop",
+    "fact:M63-proof.prime",
+    "fact:M66-depth.real",
+    "fact:X30-chain.transfer"
+   ],
+   "aliases": {
+    "Cauchy matrix": [
+     "survey:M58-cut",
+     "ref:coburn-via-karlovich-1708.01475",
+     "ref:codex-tasks/R11-report.md",
+     "ref:experiments/X47/open.txt",
+     "ref:notes/log.md"
+    ],
+    "Reed-Solomon": [
+     "work:doi:10.1137/0108018",
+     "work:f192a4f783ebbdaa",
+     "work:7b58124cba7fe764",
+     "work:5bc7c99f09330cd2",
+     "work:8a93908b7d83de2f"
+    ],
+    "rational normal curve": [
+     "fact:M66-depth.curve",
+     "fact:M66-priority.stop",
+     "fact:M63-proof.prime",
+     "fact:M66-depth.real",
+     "fact:X30-chain.transfer"
+    ],
+    "projective arc": [
+     "fact:X42-common.search",
+     "fact:M57-rank.arc",
+     "fact:X42-common.model",
+     "survey:X42-common",
+     "survey:M58-joint"
+    ],
+    "square code": [
+     "ref:dilation-spectrum-L22",
+     "note:15-trajectory"
+    ],
+    "rank one decomposition": [
+     "ref:avg-to-pointwise-B"
+    ],
+    "free element": [
+     "fact:M63-words.models",
+     "fact:X24-cover.free",
+     "fact:M63-cost.strict",
+     "fact:R19-marks.cofactor-free",
+     "fact:M63-cost.low"
+    ],
+    "Castelnuovo": [
+     "note:26-isomorphs-hodge"
+    ],
+    "Feng Rao": [
+     "work:arxiv:1804.00367",
+     "work:arxiv:2007.04159",
+     "work:arxiv:2601.22401",
+     "work:arxiv:1703.01080",
+     "ref:codex-tasks/T27-zero-potential.md"
+    ]
+   }
+  },
+  {
+   "key": "h",
+   "draft": "同一偶特征圆锥加核点的最大距离可分码里，每个节点的单份和双份修复成本都相同。第三份起核点与圆锥点能否严格分开？",
+   "first": [
+    "il:075d7d",
+    "il:9d6ccc",
+    "il:a5b24c",
+    "il:88c9d7",
+    "il:0474d7"
+   ],
+   "reserve": [
+    "il:24a867",
+    "il:421d29",
+    "il:34dead",
+    "il:1ee7f8",
+    "il:c72c1f"
+   ],
+   "prior": "repair bandwidth",
+   "hits": [
+    "fact:M66-memory.after",
+    "fact:X34-scale.repair",
+    "fact:X32-order.repair",
+    "fact:M66-priority.repair",
+    "fact:X30-chain.rank"
+   ],
+   "aliases": {
+    "regular hyperoval": [
+     "paper:X34-DFA",
+     "paper:X34-Right",
+     "paper:X34-RegClosed",
+     "paper:X34-ZeroOne",
+     "paper:To-Parikh"
+    ],
+    "nucleus": [],
+    "repair bandwidth": [
+     "fact:M66-memory.after",
+     "fact:X34-scale.repair",
+     "fact:X32-order.repair",
+     "fact:M66-priority.repair",
+     "fact:X30-chain.rank"
+    ],
+    "repair of hyperoval": [
+     "fact:M66-memory.after",
+     "fact:X34-scale.repair",
+     "fact:X32-order.repair",
+     "fact:M66-priority.repair",
+     "fact:X30-chain.rank"
+    ],
+    "MDS": [
+     "paper:M66-dynamic-slides",
+     "work:77f36660e0e26bf8",
+     "work:doi:10.1137/0108018",
+     "proof:T25-product",
+     "ref:codex-tasks/T25-vanishing-alternative.md"
+    ],
+    "非 GRS": [
+     "fact:M63-words.models",
+     "fact:X24-transfer.crt",
+     "survey:M63-words",
+     "survey:X24-transfer",
+     "paper:GRS-CRT"
+    ],
+    "conic": []
+   }
+  },
+  {
+   "key": "j",
+   "draft": "给每一列不同的秩容量和价格。所有矩阵方案是否都能被若干插值基组成的方案逐点支配，链长能否同时平衡？",
+   "first": [
+    "il:f5ea83",
+    "il:41cde5",
+    "il:24a867",
+    "il:3f8876",
+    "il:46cdaf"
+   ],
+   "reserve": [
+    "il:635b4e",
+    "il:8bf8ca",
+    "il:8bf8ca@intuit-R14.il:15",
+    "il:b40b1b",
+    "il:585a68"
+   ],
+   "prior": "matroid union",
+   "hits": [
+    "survey:M58-cut"
+   ],
+   "aliases": {
+    "matroid partition": [
+     "survey:M58-cut",
+     "ref:notes/log.md"
+    ],
+    "matroid bases": [
+     "survey:M58-cut"
+    ],
+    "interference alignment": [
+     "fact:X40-higher.sharing",
+     "paper:X34-CLAlign",
+     "work:arxiv:2604.05684",
+     "work:319d08482466e537",
+     "il:52ebcb"
+    ],
+    "minimum cost repair": [
+     "ref:experiments/X47/open.txt",
+     "ref:notes/log.md"
+    ],
+    "heterogeneous bandwidth": [
+     "il:bc7354"
+    ],
+    "拟阵": [
+     "paper:Rank2-ehrhart",
+     "work:arxiv:1810.11517",
+     "work:arxiv:1902.03719",
+     "work:dc9d400b8a578247",
+     "proof:T24-profile"
+    ],
+    "链分解": [
+     "work:e3f5c3a5a06011c7",
+     "work:arxiv:0704.2919",
+     "ref:experiments/X34/RESULTS.md",
+     "ref:codex-tasks/R4-report.md"
+    ]
+   }
+  }
+ ],
+ "sources": {
+  "H-ECP": {
+   "card": "X46-H-ECP",
+   "source": "arc-plan.json",
+   "at": "Example 5.7，p.11–12"
+  },
+  "A-SparseHS": {
+   "card": "X46-A-SparseHS",
+   "source": "reviews/prior-a.json",
+   "at": "IPEC 2022 §1 p.5:2 (Sparse-HS-ILP), pp.5:2–3 Thms 1–3"
+  },
+  "A-FairHS": {
+   "card": "X46-A-FairHS",
+   "source": "reviews/prior-a.json",
+   "at": "MFCS 2023 pp.55:2–3, Our Problem, Thm 1"
+  },
+  "A-MPMPSC": {
+   "card": "X46-A-MPMPSC",
+   "source": "reviews/prior-a.json",
+   "at": "IJITA 17(3) pp.224–226, MPMPSC, WMPMPSC, Theorem 1"
+  },
+  "A-LMS": {
+   "card": "X46-A-LMS",
+   "source": "reviews/prior-a.json",
+   "at": "作者稿 Thms 2.6–2.7，§6.3–6.4，尤其 §6.4 定义 Si、Se"
+  },
+  "A-resilience": {
+   "card": "X46-A-resilience",
+   "source": "reviews/prior-a.json",
+   "at": "Def 1.2"
+  },
+  "A-bihole": {
+   "card": "X46-A-bihole",
+   "source": "reviews/prior-a.json",
+   "at": "Def 1.1, Thms 1.1–1.2"
+  },
+  "A-BRF": {
+   "card": "X46-A-BRF",
+   "source": "reviews/prior-a.json",
+   "at": "Abstract"
+  },
+  "B-1": {
+   "card": "X46-B-1",
+   "source": "reviews/intrinsic.json",
+   "at": "pp.108–109，定理 6.2、6.1"
+  },
+  "B-2": {
+   "card": "X46-B-2",
+   "source": "reviews/intrinsic.json",
+   "at": "定理 2，第 2 页及第 3 页开头"
+  },
+  "B-3": {
+   "card": "X46-B-3",
+   "source": "reviews/intrinsic.json",
+   "at": "§5 定理 5.1–5.4"
+  },
+  "B-4": {
+   "card": "X46-B-4",
+   "source": "reviews/intrinsic.json",
+   "at": "导言、定理 4.3"
+  },
+  "B-5": {
+   "card": "X46-B-5",
+   "source": "reviews/intrinsic.json",
+   "at": "定义 2.5"
+  },
+  "B-6": {
+   "card": "X46-B-6",
+   "source": "reviews/intrinsic.json",
+   "at": "引言及定理 5.16"
+  },
+  "B-7": {
+   "card": "X46-B-7",
+   "source": "reviews/intrinsic.json",
+   "at": "引言、命题 2.1 起首"
+  },
+  "B-8": {
+   "card": "X46-B-8",
+   "source": "reviews/intrinsic.json",
+   "at": "§3 引理 3.1，第 8–9 页"
+  },
+  "C-OS": {
+   "card": "X46-B-8",
+   "source": "reviews/prior-c.json",
+   "at": "§3 Lemma 3.1 proof pp.8–9"
+  },
+  "C-Singh": {
+   "card": "X46-C-Singh",
+   "source": "reviews/prior-c.json",
+   "at": "p.6 proof of Thm 1.2"
+  },
+  "C-SZ": {
+   "card": "X46-B-7",
+   "source": "reviews/prior-c.json",
+   "at": "pp.1–3 Thms 1.1–1.4 and §2, pp.5–6 §3"
+  },
+  "C-Matsui": {
+   "card": "X46-C-Matsui",
+   "source": "reviews/prior-c.json",
+   "at": "§III Def 1 (3) pp.4–5, Prop 1 p.7"
+  },
+  "C-MCC": {
+   "card": "X46-C-MCC",
+   "source": "reviews/prior-c.json",
+   "at": "Prop 1.2, Theorem 3.2"
+  },
+  "C-RGHW": {
+   "card": "X46-B-5",
+   "source": "reviews/prior-c.json",
+   "at": "§3 Thms 3.3, 3.7–3.8, Example 5.3"
+  },
+  "C-affine": {
+   "card": "X46-B-4",
+   "source": "reviews/prior-c.json",
+   "at": "Theorem 4.3"
+  },
+  "C-GGHR": {
+   "card": "X46-C-GGHR",
+   "source": "reviews/prior-c.json",
+   "at": "§II Thm 16, relative Feng–Rao bounds"
+  },
+  "C-FengRao": {
+   "card": "X46-C-FengRao",
+   "source": "reviews/prior-c.json",
+   "at": "§8 Defs 41–42, Thm 43"
+  },
+  "C-IndexSum": {
+   "card": "X46-C-IndexSum",
+   "source": "reviews/prior-c.json",
+   "at": "§6 Lemmas 6.1, 6.3 and Index Sum Theorem"
+  },
+  "D-YMA": {
+   "card": "X46-D-YMA",
+   "source": "reviews/prior-d.json",
+   "at": "p.4 Thm 2 (12), p.8 Lemma 1 (30)"
+  },
+  "D-MatDot": {
+   "card": "X46-D-MatDot",
+   "source": "reviews/prior-d.json",
+   "at": "pp.4–5 Thm 1, Construction 1, eqs. (3)–(4), pp.7–8 Thm 2"
+  },
+  "D-MZ": {
+   "card": "X46-D-MZ",
+   "source": "reviews/prior-d.json",
+   "at": "§2.2 pp.3–4 项目化求值与 Remark 2.3，p.5 Lemma 2.10，pp.6–7 Thm 2.12，p.7 Thm 3.3，pp.14–15 Cor 5.3, Prop 5.4"
+  },
+  "D-MH": {
+   "card": "X46-D-MH",
+   "source": "reviews/prior-d.json",
+   "at": "§III-C Thms 1–3, especially proof of Thm 1"
+  },
+  "D-Makkonen": {
+   "card": "X46-D-Makkonen",
+   "source": "reviews/prior-d.json",
+   "at": "§4.1 印刷页 57–58，designed recovery threshold，Publication I"
+  },
+  "D-small": {
+   "card": "X46-D-small",
+   "source": "reviews/prior-d.json",
+   "at": "§4.1 Proposition 5, §4.2"
+  },
+  "E-1": {
+   "card": "X46-B-8",
+   "source": "reviews/prior-e.json",
+   "at": "作者稿 §3，pp.8–9，Lemma 3.1 及其证明"
+  },
+  "E-2": {
+   "card": "X46-B-7",
+   "source": "reviews/prior-e.json",
+   "at": "p.1，§1，参考 [4, Lemma 3.1]"
+  },
+  "E-3": {
+   "card": "X46-E-3",
+   "source": "reviews/prior-e.json",
+   "at": "v3 p.4，PG(r−1,q) 与线性覆盖码的对应段"
+  },
+  "E-4": {
+   "card": "X46-E-4",
+   "source": "reviews/prior-e.json",
+   "at": "p.23，Lemma 22 之前及证明开头"
+  },
+  "E-5": {
+   "card": "X46-E-5",
+   "source": "reviews/prior-e.json",
+   "at": "§4 p.9，Theorem 4"
+  },
+  "E-6": {
+   "card": "X46-D-MatDot",
+   "source": "reviews/prior-e.json",
+   "at": "pp.4–5，§III Theorem 1 与 MatDot 构造"
+  },
+  "F-GW": {
+   "card": "X46-E-5",
+   "source": "reviews/prior-f.json",
+   "at": "Theorem 4, p.9. Proposition 6, p.11. Observation 8, p.12. Corollary 9, p.13."
+  },
+  "F-SPDC": {
+   "card": "X46-F-SPDC",
+   "source": "reviews/prior-f.json",
+   "at": "Theorem 2, p.7, and following remark"
+  },
+  "F-LW": {
+   "card": "X46-F-LW",
+   "source": "reviews/prior-f.json",
+   "at": "Section 2, pp.6–8"
+  },
+  "F-ZLH": {
+   "card": "X46-F-ZLH",
+   "source": "reviews/prior-f.json",
+   "at": "pp.4–6, (3), Definition 1, Lemma 1"
+  },
+  "F-DDC": {
+   "card": "X46-F-DDC",
+   "source": "reviews/prior-f.json",
+   "at": "Section 4, Theorem 4.2 and Procedure 4.3"
+  },
+  "F-HLKB": {
+   "card": "X46-F-HLKB",
+   "source": "reviews/prior-f.json",
+   "at": "Section 1.1, Figure 2"
+  },
+  "F-FIKW": {
+   "card": "X46-F-FIKW",
+   "source": "reviews/prior-f.json",
+   "at": "ITCS 2022 pp.71:8, 71:12–13. Full version 2021, Sections 1.3.2, 3.1.2, Appendix B Proposition 1."
+  },
+  "F-RS": {
+   "card": "X46-F-RS",
+   "source": "reviews/prior-f.json",
+   "at": "1985, abstract"
+  },
+  "F-RL": {
+   "card": "X46-F-RL",
+   "source": "reviews/prior-f.json",
+   "at": "via WLL, Lemmas 2.1–2.2"
+  },
+  "F-WLL": {
+   "card": "X46-F-WLL",
+   "source": "reviews/prior-f.json",
+   "at": "p.6, Lemmas 2.1–2.2, references [31,32]"
+  },
+  "F-BB": {
+   "card": "X46-F-BB",
+   "source": "reviews/prior-f.json",
+   "at": "Lemmas 1.1–1.2 and Theorem 1.3"
+  },
+  "F-DDM": {
+   "card": "X46-C-IndexSum",
+   "source": "reviews/prior-f.json",
+   "at": "Section 6, Lemma 6.1"
+  },
+  "F-MZ": {
+   "card": "X46-D-MZ",
+   "source": "reviews/prior-f.json",
+   "at": "Section 2.2, Theorem 4.2, Proposition 5.4"
+  },
+  "F-PBNA": {
+   "card": "X46-F-PBNA",
+   "source": "reviews/prior-f.json",
+   "at": "pp.7–8, Lemma IV.3, (15)–(16). p.13, Lemma VI.3, (38)."
+  },
+  "F-LO": {
+   "card": "X46-F-LO",
+   "source": "reviews/prior-f.json",
+   "at": "Definitions 1–2, pp.4–5. Lemma 4, p.8."
+  },
+  "F-Bresler": {
+   "card": "X46-F-Bresler",
+   "source": "reviews/prior-f.json",
+   "at": "UCB/EECS-2013-43, Chapter 2, Theorems 1–2"
+  },
+  "F-JNSV": {
+   "card": "X46-F-JNSV",
+   "source": "reviews/prior-f.json",
+   "at": "Section 1.1, pp.1–2, Definition 1.2, Theorem 1.3"
+  },
+  "F-RIP": {
+   "card": "X46-F-RIP",
+   "source": "reviews/prior-f.json",
+   "at": "pp.4–7, equations (3)–(4), Section 3, Remark 3.5"
+  },
+  "F-array-2": {
+   "card": "X46-F-array-2",
+   "source": "reviews/prior-f.json",
+   "at": "abstract"
+  },
+  "F-incidence": {
+   "card": "X46-F-incidence",
+   "source": "reviews/prior-f.json",
+   "at": "abstract"
+  },
+  "F-nonlinear": {
+   "card": "X46-F-nonlinear",
+   "source": "reviews/prior-f.json",
+   "at": "abstract"
+  },
+  "H-1": {
+   "card": "X46-H-1",
+   "source": "reviews/prior-h.json",
+   "at": "Finite Fields and Their Applications 56 (2019), pp.310,314，§3 生成阵 G_H(f)"
+  },
+  "H-2": {
+   "card": "X46-H-2",
+   "source": "reviews/prior-h.json",
+   "at": "§5 Theorem 3，p.10，及定理前一段"
+  },
+  "H-3": {
+   "card": "X46-H-3",
+   "source": "reviews/prior-h.json",
+   "at": "pp.2,4，Lemma 2.4 后的 H_reg 及 Corollary 2.5"
+  },
+  "H-4": {
+   "card": "X46-H-4",
+   "source": "reviews/prior-h.json",
+   "at": "pp.9,13，projective arcs 段和 regular hyperoval 的坐标判据"
+  },
+  "H-5": {
+   "card": "X46-E-5",
+   "source": "reviews/prior-h.json",
+   "at": "§4 Theorem 4，p.9，Propositions 5–6"
+  },
+  "H-6": {
+   "card": "X46-F-LW",
+   "source": "reviews/prior-h.json",
+   "at": "§2.1 pp.6–7，BW_i(M) 与 β_i(C)，§2.2 p.8，另见 p.1 下界"
+  },
+  "H-7": {
+   "card": "X46-H-7",
+   "source": "reviews/prior-h.json",
+   "at": "作者稿 p.9，Example 2 前的向量化段及该例"
+  },
+  "H-8": {
+   "card": "X46-H-8",
+   "source": "reviews/prior-h.json",
+   "at": "ITCS 2022，pp.117:11–12，Definition 8、Proposition 9、Lemma 10，另见 p.117:4 Theorem 5"
+  },
+  "J-AR": {
+   "card": "X46-J-AR",
+   "source": "reviews/capacity.json",
+   "at": "Section 2, pp.3–4, Definition 2.1, Lemma 2.2, Corollary 2.3"
+  },
+  "J-BSTW": {
+   "card": "X46-J-BSTW",
+   "source": "reviews/capacity.json",
+   "at": "Section 5, Theorem 5.2, Corollary 5.3, p.29"
+  },
+  "J-MU": {
+   "card": "X46-J-MU",
+   "source": "reviews/capacity.json",
+   "at": "Theorem 2.1, p.3, citing Edmonds–Fulkerson [7] and Nash-Williams [15]"
+  },
+  "J-WGJ": {
+   "card": "X46-J-WGJ",
+   "source": "reviews/capacity.json",
+   "at": "Theorems 1–2, pp.8–9, Section 5"
+  },
+  "J-GW": {
+   "card": "X46-E-5",
+   "source": "reviews/capacity.json",
+   "at": "Theorem 4, p.9. Proposition 6, p.11. Observation 8, p.12. Corollary 9, p.13."
+  },
+  "J-ZLH": {
+   "card": "X46-F-ZLH",
+   "source": "reviews/capacity.json",
+   "at": "pp.4–6, (3), Definition 1, Lemma 1"
+  },
+  "J-PBNA": {
+   "card": "X46-F-PBNA",
+   "source": "reviews/capacity.json",
+   "at": "pp.7–8, Lemma IV.3, (15)–(16). p.13, Lemma VI.3, (38)."
+  },
+  "J-LO": {
+   "card": "X46-F-LO",
+   "source": "reviews/capacity.json",
+   "at": "Definitions 1–2, pp.4–5. Lemma 4, p.8."
+  },
+  "V-1": {
+   "card": "X46-E-5",
+   "source": "reviews/verify-j.json",
+   "at": "§4 Theorem 4，页 9，第 479–502 文本行"
+  },
+  "V-2": {
+   "card": "X46-F-SPDC",
+   "source": "reviews/verify-j.json",
+   "at": "定理 1 开头、定理 2 第 7 页"
+  },
+  "V-3": {
+   "card": "X46-F-LW",
+   "source": "reviews/verify-j.json",
+   "at": "页 7–8，Repair bandwidth 与 repair subspaces，文本 251–255、318–334"
+  },
+  "V-4": {
+   "card": "X46-V-4",
+   "source": "reviews/verify-j.json",
+   "at": "贡献说明第 5 页、定理 1 起首第 7 页"
+  },
+  "V-5": {
+   "card": "X46-V-5",
+   "source": "reviews/verify-j.json",
+   "at": "页 10 符号扩展、页 17 定理 1"
+  },
+  "V-6": {
+   "card": "X46-V-6",
+   "source": "reviews/verify-j.json",
+   "at": "页 2 文本 57–75、页 6 Construction II.1、Propositions II.2–II.3"
+  },
+  "V-7": {
+   "card": "X46-V-7",
+   "source": "reviews/verify-j.json",
+   "at": "摘要、定理 1 跨页 3–4"
+  },
+  "V-8": {
+   "card": "X46-V-8",
+   "source": "reviews/verify-j.json",
+   "at": "页 1 摘要、页 2 第 121–125 文本行"
+  },
+  "V-9": {
+   "card": "X46-V-9",
+   "source": "reviews/verify-j.json",
+   "at": "摘要第 4–20 文本行"
+  },
+  "V-10": {
+   "card": "X46-V-10",
+   "source": "reviews/verify-j.json",
+   "at": "页 1 摘要、页 6 定理 1 起首"
+  },
+  "V-11": {
+   "card": "X46-V-11",
+   "source": "reviews/verify-j.json",
+   "at": "§15.3 定理 15.5，式 15.4"
+  }
+ },
+ "index": [
+  "X46-index-B-1",
+  "X46-index-B-2",
+  "X46-index-B-3",
+  "X46-index-C-4",
+  "X46-index-E-5",
+  "X46-index-E-6",
+  "X46-index-E-7",
+  "X46-index-H-8",
+  "X46-index-H-9",
+  "X46-index-H-10",
+  "X46-index-V-11",
+  "X46-index-V-12",
+  "X46-index-V-13",
+  "X46-index-V-14",
+  "X46-index-V-15",
+  "X46-index-tmp-16",
+  "X46-index-tmp-17",
+  "X46-index-tmp-18",
+  "X46-index-tmp-19",
+  "X46-index-tmp-20",
+  "X46-index-tmp-21",
+  "X46-index-tmp-22",
+  "X46-index-tmp-23",
+  "X46-index-tmp-24",
+  "X46-index-tmp-25",
+  "X46-index-tmp-26",
+  "X46-index-tmp-27",
+  "X46-index-tmp-28",
+  "X46-index-tmp-29",
+  "X46-index-tmp-30",
+  "X46-index-tmp-31",
+  "X46-index-tmp-32",
+  "X46-index-tmp-33",
+  "X46-index-tmp-34",
+  "X46-index-tmp-35",
+  "X46-index-tmp-36",
+  "X46-index-tmp-37",
+  "X46-index-tmp-38",
+  "X46-index-tmp-39",
+  "X46-index-tmp-40",
+  "X46-index-matdot-41",
+  "X46-index-matdot-42",
+  "X46-index-matdot-43",
+  "X46-index-matdot-44",
+  "X46-index-matdot-45",
+  "X46-index-matdot-46",
+  "X46-index-matdot-47",
+  "X46-index-matdot-48",
+  "X46-index-matdot-49",
+  "X46-index-matdot-50",
+  "X46-index-matdot-51",
+  "X46-index-matdot-52",
+  "X46-index-matdot-53",
+  "X46-index-matdot-54",
+  "X46-index-matdot-55",
+  "X46-index-matdot-56",
+  "X46-index-matdot-57",
+  "X46-index-matdot-58",
+  "X46-index-matdot-59",
+  "X46-index-matdot-60",
+  "X46-index-matdot-61",
+  "X46-index-matdot-62",
+  "X46-index-matdot-63",
+  "X46-index-sat-64",
+  "X46-index-sat-65",
+  "X46-index-sat-66",
+  "X46-index-sat-67",
+  "X46-index-sat-68",
+  "X46-index-sat-69",
+  "X46-index-sat-70",
+  "X46-index-sat-71",
+  "X46-index-sat-72",
+  "X46-index-sat-73",
+  "X46-index-sat-74",
+  "X46-index-sat-75",
+  "X46-index-sat-76",
+  "X46-index-sat-77",
+  "X46-index-sat-78",
+  "X46-index-sat-79",
+  "X46-index-sat-80",
+  "X46-index-sat-81",
+  "X46-index-sat-82",
+  "X46-index-sat-83",
+  "X46-index-sat-84",
+  "X46-index-sat-85",
+  "X46-index-sat-86",
+  "X46-index-mds-87",
+  "X46-index-mds-88",
+  "X46-index-mds-89",
+  "X46-index-mds-90",
+  "X46-index-mds-91",
+  "X46-index-mds-92",
+  "X46-index-mds-93",
+  "X46-index-mds-94",
+  "X46-index-mds-95",
+  "X46-index-mds-96",
+  "X46-index-mds-97",
+  "X46-index-mds-98",
+  "X46-index-mds-99",
+  "X46-index-mds-100",
+  "X46-index-mds-101",
+  "X46-index-mds-102",
+  "X46-index-mds-103",
+  "X46-index-mds-104",
+  "X46-index-mds-105",
+  "X46-index-mds-106",
+  "X46-index-mds-107",
+  "X46-index-mds-108",
+  "X46-index-mds-109",
+  "X46-index-mds-110",
+  "X46-index-mds-111",
+  "X46-index-mds-112",
+  "X46-index-grs-113",
+  "X46-index-grs-114",
+  "X46-index-grs-115",
+  "X46-index-grs-116",
+  "X46-index-grs-117",
+  "X46-index-grs-118",
+  "X46-index-grs-119",
+  "X46-index-grs-120",
+  "X46-index-grs-121",
+  "X46-index-grs-122",
+  "X46-index-grs-123",
+  "X46-index-grs-124",
+  "X46-index-grs-125",
+  "X46-index-grs-126",
+  "X46-index-grs-127",
+  "X46-index-grs-128",
+  "X46-index-grs-129",
+  "X46-index-grs-130",
+  "X46-index-grs-131",
+  "X46-index-grs-132",
+  "X46-index-grs-133",
+  "X46-index-prior-more-134",
+  "X46-index-prior-more-135",
+  "X46-index-prior-more-136",
+  "X46-index-prior-more-137",
+  "X46-index-prior-more-138",
+  "X46-index-prior-more-139",
+  "X46-index-prior-more-140",
+  "X46-index-prior-more-141",
+  "X46-index-prior-more-142",
+  "X46-index-prior-more-143",
+  "X46-index-prior-more-144",
+  "X46-index-prior-more-145",
+  "X46-index-prior-more-146",
+  "X46-index-prior-more-147",
+  "X46-index-prior-more-148"
+ ],
+ "also_seen": {
+  "https://arxiv.org/abs/2604.04519": "X46-F-LW",
+  "https://arxiv.org/abs/2605.10508": "X46-F-array-2",
+  "https://arxiv.org/abs/2411.19065": "X46-D-small",
+  "https://arxiv.org/abs/1801.10292": "X46-D-MatDot",
+  "https://arxiv.org/abs/2504.18038": "X46-index-tmp-34",
+  "https://link.springer.com/article/10.1007/s10623-025-01689-7": "X46-index-tmp-17",
+  "https://www.gokhanmergen.com/agentic-information-theory/problems/coded-matrix-multiplication-recovery-threshold.html": "X46-index-tmp-31",
+  "https://uweb.engr.arizona.edu/~tandonr/conference-papers/ICASSP-2019-Random-Sampling-MM.pdf#page=2": "X46-index-tmp-25",
+  "https://pith.science/paper/2411.19065": "X46-index-tmp-28",
+  "https://par.nsf.gov/servlets/purl/10296535#page=1": "X46-index-tmp-21",
+  "https://sites.bu.edu/mark/files/2018/02/78-covering-radius.pdf#page=1": "X46-index-E-5",
+  "https://sites.bu.edu/mark/files/2018/02/78-covering-radius.pdf#page=10": "X46-index-E-5",
+  "https://pure.tue.nl/ws/files/93073933/16_02_29_ECP_MDS.pdf#page=12": "X46-H-ECP",
+  "https://arxiv.org/abs/2512.02325": "X46-F-WLL",
+  "https://arxiv.org/abs/1509.04764": "X46-E-5",
+  "https://arxiv.org/abs/1312.2135": "X46-F-SPDC",
+  "https://storage.googleapis.com/lacuna-pdfs-lunar-airport-385023/pdfs/21/a1/21a12379458787abd03b5c259fde93b045fd17d99097274660af8f957fe3426a.pdf#page=2": "X46-index-grs-114",
+  "https://en.wikipedia.org/wiki/Reed%E2%80%93Solomon_error_correction": "X46-index-mds-108",
+  "https://en.wikipedia.org/wiki/Singleton_bound": "X46-index-mds-109",
+  "https://en.wikipedia.org/wiki/Locally_recoverable_code": "X46-index-matdot-59",
+  "https://en.wikipedia.org/wiki/Reed%E2%80%93Muller_code": "X46-index-mds-112",
+  "https://i4ai.org/hanyunghsiang/IT2024.pdf#page=1": "X46-index-V-11",
+  "https://www.sciencedirect.com/science/article/pii/S0012365X25000445": "X46-index-mds-96"
+ }
+}

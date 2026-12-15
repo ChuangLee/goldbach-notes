@@ -1,0 +1,219 @@
+{
+  "id": "X46-rivals",
+  "date": "2026-12-15",
+  "question": "独立查新、反例和留题能否改变直觉本身？",
+  "targets": [
+    "X46",
+    "X41",
+    "X44",
+    "term:turn-rival"
+  ],
+  "aliases": [
+    "sparse hitting set",
+    "Hasse derivative",
+    "relative generalized Hamming weight",
+    "monomial Cartesian codes",
+    "free element",
+    "MatDot",
+    "覆盖半径",
+    "共同预算"
+  ],
+  "queries": [
+    "matching blocker rectangle hitting set",
+    "Hasse moments repeated root code",
+    "relative weight monomial affine code",
+    "ternary matroid free element",
+    "optimal linear recovery threshold matrix multiplication",
+    "见 experiments/X46/entry.json 和 reviews/prior-a,c,d,e.json"
+  ],
+  "scope": "标量、矩阵、任意选列、固定列、真实地址和合成标签分开。子代理阅读定位见 entry.json。",
+  "next": "追查边界目标与同余行冲突下的全部最小指数集。保留真实配对中松弛抹去的条件。",
+  "facts": [
+    {
+      "id": "wiring",
+      "grade": "推过",
+      "relation": "component",
+      "statement": "边变量逐轮匹配并覆盖一族矩形，可归到稀疏命中集后作二部图边染色。",
+      "scope": "边界仅允许二部图匹配，排除几何矩形交点等同名对象。",
+      "locator": "reviews/prior-a.json derived 与 Sparse-HS-ILP",
+      "sources": [
+        "X46",
+        "il:fb7852",
+        "paper:X46-A-SparseHS",
+        "paper:X46-A-FairHS",
+        "paper:X46-A-MPMPSC",
+        "paper:X46-A-LMS",
+        "paper:X46-A-resilience",
+        "paper:X46-A-bihole",
+        "paper:X46-A-BRF"
+      ],
+      "steps": []
+    },
+    {
+      "id": "moment",
+      "grade": "推过",
+      "relation": "component",
+      "statement": "首个非零二项矩 H_d 给总秩至少 rank(H_d) 乘 d 的各个 p 进制数字加一的乘积。",
+      "scope": "特征 p 的矩阵系数，首个非零条件。旧算术例同信息重编后未提高下界。",
+      "locator": "reviews/intrinsic-proof.md §§1、6 与 intrinsic.json",
+      "sources": [
+        "X46",
+        "X41",
+        "X44",
+        "paper:X46-B-1",
+        "paper:X46-B-2",
+        "paper:X46-B-3",
+        "paper:X46-B-6"
+      ],
+      "steps": [
+        {
+          "from": "fact:X41-words.quotient",
+          "kind": "branch",
+          "move": "换普通系数为二项矩，再将各处非零改为秩。",
+          "guard": "按同一真实地址核算。"
+        }
+      ]
+    },
+    {
+      "id": "boundary",
+      "grade": "推过",
+      "relation": "rejected",
+      "statement": "把正指数全部视为环面内点会漏掉边界。q=3、m=1、t=2、Z={0} 已给反例。",
+      "scope": "不同单项式在非零坐标上可有相同指数类。",
+      "locator": "reviews/verify-c.json，intrinsic-proof.md §5",
+      "sources": [
+        "X46",
+        "term:turn-rival",
+        "paper:X46-B-4",
+        "paper:X46-B-5"
+      ],
+      "steps": []
+    },
+    {
+      "id": "interior",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "全仿射格的矩阵单项式读数，内部目标要保证 (q−1)^m 倍目标秩，最少 W−1 个零条件。最优行集为全正代表，或在一个目标指数与 q−1 互素的坐标将代表整体平移到 0 至 q−2。",
+      "scope": "W=(q−1)^m，1≤t_i≤q−2。含目标。允许去掉内部假设时须处理目标同余冲突。",
+      "locator": "reviews/intrinsic-proof.md §§2–5，prior-c.json argument",
+      "sources": [
+        "X46",
+        "term:turn-rival",
+        "paper:X46-C-Singh",
+        "paper:X46-C-Matsui",
+        "paper:X46-C-MCC",
+        "paper:X46-C-GGHR",
+        "paper:X46-C-FengRao",
+        "paper:X46-C-IndexSum",
+        "paper:X46-B-7",
+        "paper:X46-B-8"
+      ],
+      "steps": [
+        {
+          "from": "fact:X46-rivals.boundary",
+          "kind": "repair",
+          "move": "先排除目标在环面上的同余碰撞，再做自由元和单坐标逆变换。",
+          "guard": "共同零点与同余行不得直接删去。"
+        }
+      ]
+    },
+    {
+      "id": "free",
+      "grade": "推过",
+      "relation": "implied",
+      "statement": "列也可自由选择且域够大时，标量最短用 t≥2 列，矩阵目标秩 r 的最优总秩 2r+t−2 由已知线性恢复阈值给出。",
+      "scope": "固定列的等号判据需另作处理。",
+      "locator": "reviews/prior-d.json，YMA Lemma 1，MatDot Thm 1",
+      "sources": [
+        "X46",
+        "il:f60310",
+        "paper:X46-D-YMA",
+        "paper:X46-D-MatDot",
+        "paper:X46-D-MZ",
+        "paper:X46-D-MH",
+        "paper:X46-D-Makkonen",
+        "paper:X46-D-small"
+      ],
+      "steps": [],
+      "map": {
+        "from": [
+          "paper:X46-D-YMA",
+          "paper:X46-D-MatDot"
+        ],
+        "via": "每个局部矩阵裂成秩一项。删掉 t−1 份时，沿消灭被删列且在 h 上为一的泛函读出矩阵乘积。反向用多项式乘积。"
+      }
+    },
+    {
+      "id": "application",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "独立留题的 test 段，阈值一的共同成本等于逐项最坏价 24。允许两掩码、阈值八时，逐项最坏 27，共同 40。在 27 和 39 下最少分别三行和七行能证明共同失败。",
+      "scope": "X41 原整数与两个掩码张成的同一空间。首个预测未中。",
+      "locator": "reviews/transfer-plan.json，proposal-test.json，obstructions-test.json，judge-test.json",
+      "sources": [
+        "X46",
+        "il:01c3b3",
+        "il:c713ae",
+        "paper:X46-A-SparseHS"
+      ],
+      "steps": [
+        {
+          "from": "fact:X44-audit.budget",
+          "kind": "test",
+          "move": "把最少共同代价反过来写成低价动作的最小排除集。",
+          "guard": "同一张原始表和同一组字。"
+        }
+      ],
+      "measure": {
+        "metric": "joint-cost",
+        "target": {
+          "goal": "共同掩码允许价"
+        },
+        "domain": {
+          "slice": "test k=2 t=8"
+        },
+        "file": "experiments/X46/proposal-test.json",
+        "sha256": "1c09e89de714e5e49e09871f9522db31eacaf9bca732f14ca4bec310cbdcafe0",
+        "at": [
+          "answers",
+          11,
+          "joint"
+        ],
+        "value": 40
+      }
+    }
+  ],
+  "reading_log": {
+    "read": [
+      "paper:X46-A-BRF",
+      "paper:X46-A-FairHS",
+      "paper:X46-A-LMS",
+      "paper:X46-A-MPMPSC",
+      "paper:X46-A-SparseHS",
+      "paper:X46-A-bihole",
+      "paper:X46-A-resilience",
+      "paper:X46-B-1",
+      "paper:X46-B-2",
+      "paper:X46-B-3",
+      "paper:X46-B-4",
+      "paper:X46-B-5",
+      "paper:X46-B-6",
+      "paper:X46-B-7",
+      "paper:X46-B-8",
+      "paper:X46-C-FengRao",
+      "paper:X46-C-GGHR",
+      "paper:X46-C-IndexSum",
+      "paper:X46-C-MCC",
+      "paper:X46-C-Matsui",
+      "paper:X46-C-Singh",
+      "paper:X46-D-MH",
+      "paper:X46-D-MZ",
+      "paper:X46-D-Makkonen",
+      "paper:X46-D-MatDot",
+      "paper:X46-D-YMA",
+      "paper:X46-D-small"
+    ],
+    "reused": [],
+    "pending": []
+  }
+}

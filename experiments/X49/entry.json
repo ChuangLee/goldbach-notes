@@ -1,0 +1,498 @@
+{
+ "work": "X49",
+ "claims": 329,
+ "initial": "fa31d8c",
+ "openings": [
+  {
+   "key": "49",
+   "draft": "每个奇数大小的子集有一枚能否刚好恢复的位。能否仅用一次容量试验检测一整个偶中心的一步邻域，并用覆盖码达到最佳检测次数？",
+   "first": [
+    "il:37cf3f",
+    "il:1ee7f8",
+    "il:9d6ccc",
+    "il:90f7e5",
+    "il:1142bf"
+   ],
+   "reserve": [
+    "il:e7ebf1",
+    "il:136c11",
+    "il:2c18de",
+    "il:46cdaf",
+    "il:5835d4"
+   ],
+   "prior": "covering code",
+   "hits": [
+    "survey:X24-transfer",
+    "note:15-trajectory"
+   ],
+   "aliases": {
+    "Hamming anticode": [
+     "survey:M61-chain",
+     "survey:M61-cube",
+     "proof:T23-window-rank",
+     "proof:T23-selector",
+     "ref:experiments/T23-windowed/RESULTS.md"
+    ],
+    "uniform matroid recognition": [
+     "fact:X34-scale.hits",
+     "fact:X39-field.field-lean",
+     "fact:X35-interrupt.scope",
+     "fact:X34-action.uniform",
+     "fact:M64-price.capacity"
+    ],
+    "covering codes": [
+     "survey:X24-transfer",
+     "survey:M63-words"
+    ],
+    "oracle complexity": [
+     "fact:M58-loop.oracle",
+     "fact:X38-learn.select",
+     "fact:M58-loop.lift",
+     "survey:X38-learn",
+     "survey:M56-reads"
+    ],
+    "free element": [
+     "fact:M63-words.models",
+     "fact:X24-cover.free",
+     "fact:M63-cost.strict",
+     "fact:R19-marks.cofactor-free",
+     "fact:M63-cost.low"
+    ],
+    "Johnson clique": [
+     "survey:M61-chain",
+     "paper:X42-index-sumgraph-26",
+     "work:arxiv:math/0304183",
+     "work:c8e80a0845023310",
+     "work:6651428b68617f76"
+    ],
+    "邻域": [
+     "fact:M60-cube.near",
+     "paper:M60-perfect",
+     "paper:X34-QAP",
+     "ref:logs/T21-factor-polynomial.md",
+     "ref:experiments/M43/UPSTREAM.md"
+    ],
+    "matroid partition": [
+     "survey:M58-cut",
+     "ref:notes/log.md"
+    ],
+    "blocker": [
+     "fact:X34-terms.interval",
+     "survey:X34-revise"
+    ]
+   }
+  },
+  {
+   "key": "49x",
+   "draft": "一组竞争规律有相同的旧读数，能否在读真值前选出最小的提问集合，同时分开所有在这个题库中可区分的规律？先返回无法分开的两条，再改造问法。",
+   "first": [
+    "il:635b4e",
+    "il:f728a6",
+    "il:07f1f9",
+    "il:24a867",
+    "il:3f8876"
+   ],
+   "reserve": [
+    "il:bee017",
+    "il:2fe48e",
+    "il:637422",
+    "il:f982dd",
+    "il:d9ceaf"
+   ],
+   "prior": "minimum test cover",
+   "hits": [
+    "fact:M63-boundary.single",
+    "survey:M64-memory",
+    "survey:X34-decode",
+    "ref:experiments/X47/open.txt",
+    "ref:notes/log.md"
+   ],
+   "aliases": {
+    "minimum test cover": [
+     "fact:M63-boundary.single",
+     "survey:M64-memory",
+     "survey:X34-decode",
+     "ref:experiments/X47/open.txt",
+     "ref:notes/log.md"
+    ],
+    "teaching dimension": [
+     "survey:X32-order",
+     "paper:X32-RTDC",
+     "work:885bb2a80885bba9"
+    ],
+    "distinguishing set": [
+     "survey:X38-learn",
+     "survey:M56-reads",
+     "survey:M64-decoder",
+     "survey:M61-cube",
+     "survey:M63-reserve"
+    ],
+    "test set problem": [
+     "survey:X44-audit",
+     "ref:experiments/X47/open.txt",
+     "ref:notes/log.md"
+    ],
+    "X40": [
+     "X40"
+    ]
+   }
+  },
+  {
+   "key": "49y",
+   "draft": "让不同的行接受不同的单调规律，观测换序后的整族结论，能否逆向读出原来的规律？当列数受限时，行规律的极小见证向下闭包的前几层是否恰好是全部可观测量？",
+   "first": [
+    "il:421d29",
+    "il:46cdaf",
+    "il:88f69c",
+    "il:7ca326",
+    "il:fae1fa"
+   ],
+   "reserve": [
+    "il:aef0ba",
+    "il:d63bf5",
+    "il:136c11",
+    "il:2c18de",
+    "il:37cf3f"
+   ],
+   "prior": "downward closure minimal winning coalitions",
+   "hits": [
+    "fact:X36-priority.public",
+    "fact:M61-cube.closure",
+    "fact:X36-prepare.chain",
+    "fact:M61-cube.box",
+    "fact:X36-weight.scan"
+   ],
+   "aliases": {
+    "simplicial complex": [
+     "survey:M57-transfer",
+     "survey:X34-revise",
+     "paper:X36-Structured",
+     "work:arxiv:2506.20844",
+     "work:4ab39aa96b1e1c8f"
+    ],
+    "minimal winning coalitions": [
+     "survey:X34-revise",
+     "survey:X40-higher"
+    ],
+    "blocker duality": [
+     "fact:X34-terms.interval",
+     "fact:X25-cut.wrong",
+     "fact:X28-price.lp",
+     "survey:X28-price",
+     "survey:X24-cover"
+    ],
+    "simple game desirability": [
+     "fact:X26-weave.other",
+     "survey:X40-higher",
+     "survey:X34-revise",
+     "survey:X26-weave",
+     "survey:X30-chain"
+    ],
+    "hypergraph reconstruction": [
+     "survey:X24-cover",
+     "survey:X24-grid",
+     "survey:X24-return",
+     "survey:X41-words",
+     "survey:M56-reads"
+    ],
+    "nonadaptive group testing": [
+     "paper:X38-index-method-11",
+     "work:e757b3ae62942d77"
+    ],
+    "X40": [
+     "X40"
+    ]
+   }
+  }
+ ],
+ "sources": {
+  "R-Tests": {
+   "card": "X49-R-Tests",
+   "source": "reuse.py",
+   "at": "§1, abstract and test cover definition"
+  },
+  "Q-CT": {
+   "card": "X49-Q-CT",
+   "source": "reviews/prior.json",
+   "at": "Compositio Math. 142 (2006), p.1479, Theorem 1.1, equation (1.2)"
+  },
+  "Q-SX": {
+   "card": "X49-Q-SX",
+   "source": "reviews/prior.json",
+   "at": "p.449, equations (17)–(19), Theorem 7.1"
+  },
+  "Q-COSW": {
+   "card": "X49-Q-COSW",
+   "source": "reviews/prior.json",
+   "at": "Proposition 4.6 and Lemma 4.7, pp.23–24"
+  },
+  "Q-IKV": {
+   "card": "X49-Q-IKV",
+   "source": "reviews/prior.json",
+   "at": "p.3, paragraph before Proposition 1 and Proposition 1(i)"
+  },
+  "Q-BK": {
+   "card": "X49-Q-BK",
+   "source": "reviews/prior.json",
+   "at": "§3, Definition 0, Proposition 1, pp.4–5"
+  },
+  "Q-BC": {
+   "card": "X49-Q-BC",
+   "source": "reviews/prior.json",
+   "at": "pp.5–6, Corollary 3.5, locked number oracle"
+  },
+  "Q-SW": {
+   "card": "X49-Q-SW",
+   "source": "reviews/prior.json",
+   "at": "abstract, JLMS 1981, p.193"
+  },
+  "Q-FV": {
+   "card": "X49-Q-FV",
+   "source": "reviews/prior.json",
+   "at": "p.4, hypercube vertex removal. pp.9–10, Propositions 19–20."
+  },
+  "Q-PBNA": {
+   "card": "X46-F-PBNA",
+   "source": "reviews/prior.json",
+   "at": "pp.7–8, Lemma IV.3, (15)–(16). p.13, Lemma VI.3, (38)."
+  },
+  "R-FK8": {
+   "card": "X49-R-FK8",
+   "source": "reviews/rare-prior.json",
+   "at": "Lemma 8, pp.14–15, especially proof of the first case"
+  },
+  "R-FK2": {
+   "card": "X49-R-FK8",
+   "source": "reviews/rare-prior.json",
+   "at": "Lemmas 1–2, Proposition 2(b,c,f), pp.3–4"
+  },
+  "R-post": {
+   "card": "X49-R-post",
+   "source": "reviews/rare-prior.json",
+   "at": "PDF pp.32–33, c-separating of degree n, threshold example, Table 2.1"
+  },
+  "R-mutation": {
+   "card": "X49-R-mutation",
+   "source": "reviews/rare-prior.json",
+   "at": "PDF pp.3–4, discussion of strong and weak mutation and specification mutants"
+  },
+  "R-constraint": {
+   "card": "X49-R-constraint",
+   "source": "reviews/rare-prior.json",
+   "at": "pp.5–6, Algorithm equalMutantDetection, output inequalities"
+  },
+  "R-chase": {
+   "card": "X49-R-chase",
+   "source": "reviews/rare-prior.json",
+   "at": "pp.1–3, equation (1.1), Definition 1.1 and Theorem 1.1"
+  },
+  "R-angluin": {
+   "card": "X49-R-angluin",
+   "source": "reviews/rare-prior.json",
+   "at": "JMLR 7 (2006), pp.2215–2216, definition of Q_H(S)"
+  },
+  "R-gronau": {
+   "card": "X49-R-gronau",
+   "source": "reviews/rare-prior.json",
+   "at": "pp.279–281, opening definition, discussion of Hansel and chain method"
+  },
+  "R-lehtonen": {
+   "card": "X49-R-lehtonen",
+   "source": "reviews/rare-prior.json",
+   "at": "pp.1–3, abstract and initial definitions"
+  },
+  "R-sweep": {
+   "card": "X49-R-sweep",
+   "source": "reviews/rare-prior.json",
+   "at": "p.1, abstract and introduction"
+  },
+  "R-shf": {
+   "card": "X49-R-shf",
+   "source": "reviews/rare-prior.json",
+   "at": "§1.2, pp.156–157, definition of SHF"
+  },
+  "R-cover": {
+   "card": "X49-R-cover",
+   "source": "reviews/rare-prior.json",
+   "at": "PDF p.2, paragraph preceding definition of single-exclusion number"
+  },
+  "R-cit": {
+   "card": "X49-R-cit",
+   "source": "reviews/rare-prior.json",
+   "at": "p.2, Theorem 1.2, statement of Ahlswede–Khachatrian 1997"
+  },
+  "R-cff": {
+   "card": "X49-R-cff",
+   "source": "reviews/rare-prior.json",
+   "at": "Abstract and §1, paragraphs comparing two underlying hypergraph models"
+  }
+ },
+ "index": [
+  "X49-index-R-1",
+  "X49-index-R-2",
+  "X49-index-R-3",
+  "X49-index-R-4",
+  "X49-index-R0-5",
+  "X49-index-R0-6",
+  "X49-index-R0-7",
+  "X49-index-R0-8",
+  "X49-index-R0-9",
+  "X49-index-R0-10",
+  "X49-index-R0-11",
+  "X49-index-R0-12",
+  "X49-index-R0-13",
+  "X49-index-R0-14",
+  "X49-index-R0-15",
+  "X49-index-R0-16",
+  "X49-index-R0-17",
+  "X49-index-R0-18",
+  "X49-index-R0-19",
+  "X49-index-R0-20",
+  "X49-index-R0-21",
+  "X49-index-R0-22",
+  "X49-index-R0-23",
+  "X49-index-R0-24",
+  "X49-index-R0-25",
+  "X49-index-R0-26",
+  "X49-index-R0-27",
+  "X49-index-R0-28",
+  "X49-index-R0-29",
+  "X49-index-R0-30",
+  "X49-index-R0-31",
+  "X49-index-R0-32",
+  "X49-index-R0-33",
+  "X49-index-R0-34",
+  "X49-index-R0-35",
+  "X49-index-R0-36",
+  "X49-index-R0-37",
+  "X49-index-R0-38",
+  "X49-index-R0-39",
+  "X49-index-R0-40",
+  "X49-index-R0-41",
+  "X49-index-R0-42",
+  "X49-index-R0-43",
+  "X49-index-R0-44",
+  "X49-index-R0-45",
+  "X49-index-R0-46",
+  "X49-index-R0-47",
+  "X49-index-R0-48",
+  "X49-index-R0-49",
+  "X49-index-R0-50",
+  "X49-index-R0-51",
+  "X49-index-R0-52",
+  "X49-index-R0-53",
+  "X49-index-R0-54",
+  "X49-index-R0-55",
+  "X49-index-R0-56",
+  "X49-index-R0-57",
+  "X49-index-R0-58",
+  "X49-index-R0-59",
+  "X49-index-R0-60",
+  "X49-index-R0-61",
+  "X49-index-R0-62",
+  "X49-index-R0-63",
+  "X49-index-R0-64",
+  "X49-index-R0-65",
+  "X49-index-R0-66",
+  "X49-index-R0-67",
+  "X49-index-testcover-68",
+  "X49-index-testcover-69",
+  "X49-index-testcover-70",
+  "X49-index-testcover-71",
+  "X49-index-testcover-72",
+  "X49-index-testcover-73",
+  "X49-index-testcover-74",
+  "X49-index-testcover-75",
+  "X49-index-testcover-76",
+  "X49-index-testcover-77",
+  "X49-index-testcover-78",
+  "X49-index-testcover-79",
+  "X49-index-testcover-80",
+  "X49-index-testcover-81",
+  "X49-index-testcover-82",
+  "X49-index-testcover-83",
+  "X49-index-testcover-84",
+  "X49-index-testcover-85",
+  "X49-index-testcover-86",
+  "X49-index-testcover-87",
+  "X49-index-shadow-88",
+  "X49-index-shadow-89",
+  "X49-index-shadow-90",
+  "X49-index-shadow-91",
+  "X49-index-shadow-92",
+  "X49-index-shadow-93",
+  "X49-index-shadow-94",
+  "X49-index-shadow-95",
+  "X49-index-shadow-96",
+  "X49-index-shadow-97",
+  "X49-index-shadow-98",
+  "X49-index-shadow-99",
+  "X49-index-shadow-100",
+  "X49-index-shadow-101",
+  "X49-index-shadow-102",
+  "X49-index-shadow-103",
+  "X49-index-shadow-104",
+  "X49-index-shadow-105",
+  "X49-index-shadow-106",
+  "X49-index-shadow-107",
+  "X49-index-shadow-108",
+  "X49-index-shadow-109",
+  "X49-index-shadow-110",
+  "X49-index-shadow-111",
+  "X49-index-shadow-112",
+  "X49-index-shadow-113",
+  "X49-index-shadow2-114",
+  "X49-index-shadow2-115",
+  "X49-index-shadow2-116",
+  "X49-index-shadow2-117",
+  "X49-index-shadow2-118",
+  "X49-index-shadow2-119",
+  "X49-index-shadow2-120",
+  "X49-index-shadow2-121",
+  "X49-index-shadow2-122",
+  "X49-index-shadow2-123",
+  "X49-index-shadow2-124",
+  "X49-index-shadow2-125",
+  "X49-index-shadow2-126",
+  "X49-index-shadow2-127",
+  "X49-index-shadow2-128",
+  "X49-index-shadow2-129",
+  "X49-index-shadow2-130",
+  "X49-index-shadow2-131",
+  "X49-index-shadow2-132",
+  "X49-index-shadow2-133",
+  "X49-index-shadow2-134",
+  "X49-index-shadow2-135",
+  "X49-index-shadow2-136",
+  "X49-index-shadow2-137",
+  "X49-index-shadow2-138",
+  "X49-index-shadow2-139",
+  "X49-index-shadow2-140",
+  "X49-index-shadow2-141"
+ ],
+ "also_seen": {
+  "https://epub.uni-bayreuth.de/id/eprint/3463/1/bounds_nakamura_arxiv.pdf#page=12": "X40-index-nom-1",
+  "https://en.wikipedia.org/wiki/Nakamura_number": "X40-index-nom-7",
+  "https://epub.uni-bayreuth.de/id/eprint/3463/1/bounds_nakamura_arxiv.pdf#page=2": "X40-index-nom-1",
+  "https://epub.uni-bayreuth.de/id/eprint/3463/1/bounds_nakamura_arxiv.pdf#page=5": "X40-index-nom-1",
+  "https://upcommons.upc.edu/bitstream/handle/2117/131906/1711.06611.pdf#page=14": "X40-index-nom-5",
+  "https://upcommons.upc.edu/bitstream/handle/2117/131906/1711.06611.pdf#page=16": "X40-index-nom-5",
+  "https://upcommons.upc.edu/bitstream/handle/2117/131906/1711.06611.pdf#page=2": "X40-index-nom-5",
+  "https://upcommons.upc.edu/bitstream/handle/2117/131906/1711.06611.pdf#page=12": "X40-index-nom-5",
+  "https://mpra.ub.uni-muenchen.de/5849/2/MPRA_paper_5849.pdf#page=7": "X40-index-nom-6",
+  "https://sites.socsci.uci.edu/~bgrofman/73%20Grofman%20and%20Feld.%201992.%20Group%20Decision%20Making...%20Org.%20Behav.%20and%20Hu.%20Per..pdf#page=22": "X40-index-nom-2",
+  "https://www.mpi-inf.mpg.de/fileadmin/inf/rg1/Documents/2023-07-14-lnqe.pdf#page=25": "X40-index-logic-5",
+  "https://arxiv.org/abs/2501.01901": "X49-R-sweep",
+  "https://duepublico2.uni-due.de/servlets/MCRFileNodeServlet/duepublico_derivate_00028075/SHFs.pdf#page=25": "X49-index-R0-33",
+  "https://www.mdpi.com/2073-8994/14/5/958": "X40-index-logic-9",
+  "https://citeseerx.ist.psu.edu/document?doi=0f3f346096366d778688883122881db3452ef6b8&repid=rep1&type=pdf#page=1": "X49-index-R0-42",
+  "https://algorithm.tamnd.com/cegis/": "X38-index-method-17",
+  "https://arxiv.org/abs/1604.06135": "X49-R-cit",
+  "https://arxiv.org/abs/1208.3110": "X49-R-lehtonen",
+  "https://citeseerx.ist.psu.edu/document?doi=5e08b9f741be1721e69da3e328ea4886654b8076&repid=rep1&type=pdf#page=4": "X49-index-R0-47",
+  "https://arxiv.org/abs/1212.0117": "X49-R-Tests",
+  "https://en.wikipedia.org/wiki/Cooperative_game_theory": "X40-index-nom-21",
+  "https://www.youtube.com/watch?v=plAclPWutIc": "X36-Monotone",
+  "https://arxiv.org/abs/1405.0792": "X49-index-shadow-109"
+ }
+}

@@ -2315,3 +2315,11 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [推过] [全局评估](../x/kg/research-X47.md)沿树36的79条件组与22主分支。X22旧包络直接回答R21 `a2e58f`：`v(C)²≥.999990341`、`v(F)²≥.999988278`，均含o(1)。形状W2与实际地址重权分别保留。R21表按30个明确carrier和1个blind计。匹配图固定K元独立集在共用整表上挖空一和，所有其他不同地址二点矩相对只改`1/(地址数−2)`。[数值] 560与14784张表全量核对；X41四个2²⁴新目标原位、轮换均过，最小合并界.4220705736，16777650的Z为负，每窗八因子仅两行。
 
 [灵感] 首攻同q正超额，第二攻高层有号Z。新混合读数须使用实际乘法关系，能分开W2或匹配模型。停止按多参数、全覆盖率或共用标签重复计作独立推进。排序和下一次动作在[assessment.json](../experiments/X47/assessment.json)，复现`sh experiments/X47/replay.sh`，含新整数用`PYTHON=/usr/bin/python3 sh experiments/X47/replay.sh --fold`。
+
+### [B] X46 · 独立评审改变问题，bus 323、331
+
+[推过] [取舍](../x/kg/research-X46.md)从自由选列的已有阈值转向固定列。二阶满价判定所有阶。反例评估者提出[三维精确公式](../experiments/X46/reviews/interpolation.md)，查新者扩成[逐助手容量](../experiments/X46/reviews/capacity.md)。[数值] 5103 个预算与原始矩阵相符。[独立留题](../experiments/X46/RESULTS.md)阈值一的预测错，阈值八的局部与共同成本 27、40。整数反射原址上不增加旧下界。`sh experiments/X46/replay.sh`，`python3 x/kg think lift experiments/X46/example.json`。
+
+### [B] X49 · 规律回到研究方法，bus 329、332
+
+[推过] [允许问什么](../experiments/X49/RESULTS.md)决定能同时检出哪些例外。120 问降为 15 问，条带总量不降。再改 X40 的提问接口，得到[可观测的下闭包与最小区分题](../experiments/X49/shadow.md)。[数值] M66 七种预测在 128 个低维例全同，换两类题各一次全分开。X42 的五组同宽输入合成异质试题后分开。下一步把试题放回共用地址。`sh experiments/X49/replay.sh`，`python3 x/kg think review`，`python3 x/kg think run term:probe49`。[分路和查新](../x/kg/research-X49.md)记独立评估的已见材料、既有前例与后继问题。

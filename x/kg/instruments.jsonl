@@ -194,3 +194,8 @@
 {"id":"X40-discover","verdict":"combo","from":"程序合成与二值矩阵全表","does":"从行列先后观察中选择集合操作，再从预测的集合族中归纳重复与交空公式。分开重放未见规模和循环族。","src":"experiments/X40/discover.py"}
 {"id":"X42-tables","verdict":"combo","from":"原址的并容量与可行构造","does":"在八个预定目标上按整组约束算可达命中的极小集合，保留放松结果与实际达到的差。","src":"experiments/X42/tables.py"}
 {"id":"X42-matching","verdict":"combo","from":"同一奇素数下的和反射与二分匹配","does":"把上端自相遇恢复到一个总量的对照里。用独立集和匹配给每个待决容量的上下界。","src":"experiments/X42/matching.py"}
+{"id":"X46-lift","verdict":"combo","from":"基块、二阶小行列式与齐次插值","does":"固定线性字典的全阶判等，失败给原坐标反例。三维给精确成本。","src":"x/kg/amplify.py"}
+{"id":"X46-allocate","verdict":"combo","from":"移位链与向量拟阵并","does":"将三维恢复换成逐助手用量不增加的平衡基，给定价和上限后构造最便宜方案或失败割。","src":"x/kg/allocation.py"}
+{"id":"X49-panel","verdict":"combo","from":"最小测试覆盖和 X46 的反向排除","does":"提问前按预测区分竞争规律，保留任意多问也消不掉的同值类。","src":"x/kg/panel.py"}
+{"id":"X49-probe","verdict":"combo","from":"异质换序的可见部分与最小命中集","does":"从两条同名端口的规律中直接构造区分试题，返回最小列数和可再执行的各行规律。","src":"x/kg/higher.py"}
+{"id":"X49-review","verdict":"combo","from":"同一提案向各角色给出不同输入","does":"为独立评估生成最少必要材料，分别保留数学判断、前例、用途与下一变异。","src":"x/kg/review.py"}

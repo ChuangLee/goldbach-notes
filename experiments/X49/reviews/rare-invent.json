@@ -1,0 +1,606 @@
+{
+ "id": "X49/rare-invent",
+ "grade": "推过",
+ "exposure": {
+  "this_task": [
+   "experiments/X40/RESULTS.md",
+   "experiments/X40/discover.py"
+  ],
+  "before": "此前独立任务读过 X45 对 X40 的复述，已知 X40 的真运算。此任务没有查看其他 X49 文件，也没有参考待比较的答案。前例检索交给主机。"
+ },
+ "idea": "先找一种会在每个独立部分留下不足一单位残差的松弛，再做保度换边，使两份残差恰好相加为整数。直接问这个整数阈值上的唯一临界输出。进一步让两层的松弛自己证明自己，再从最初的整次数输入单独判一次。",
+ "attack": {
+  "true": "输入行规律 F 非恒定，宽度 r=w(F)。给内层规律 G，令 E 为所有极小成功集在 V 中的补集。按 X40 的整交，C 被 I_r(G) 接受 iff 至多 r 个 E 中的集合覆盖 U=V∖C。记最小个数 τ(U)，覆盖不到为无穷。重复允许，U=∅ 直接接受。",
+  "false": "伪运算 J_r(G) 只要求非负有理数权 x_e，Σ x_e≤r 且每个 v∈U 有 Σ_{e∋v} x_e≥1。记最小总权 τ*(U)。运算对名字置换等变、关于 C 单调，令 R̂_F(G)=J_{w(F)}(G)。它没有按尺寸切换规则。F、G 的恒定退化直接沿用真值。",
+  "relation": "整覆盖给分数覆盖，故 I_r(G)⊆J_r(G)。伪运算会把原本不可能出现的输出算作允许。单靠逐个检查所有实际矩阵的输出是否满足伪结论，即使检查全体也排不掉它。要比较最强单调结论，须查多放进来的输出是否真能实现。",
+  "small": "|V|≤5 时每个输出 C 都有 τ(U)=ceil τ*(U)。程序对 U 重编号、删去受包含支配的补集后，枚举全部非空子集的反链。每张可覆盖表找非负顶点权 y，使每条补集上的总权≤1，且 Σ y>τ−1。双计数给 τ*≥Σ y，全部只需分母≤4。不可覆盖时两边同为无穷。n=5 的 7580 种反链中 6894 可覆盖、686 不可覆盖。空 U 单列。",
+  "original_holdout": "X40 的 threshold 补集为单点。cycle 的补集是一条无弦环的全部边。U 不满时分成路径，长度 l 按顶点数计，每条路径用 ceil(l/2) 条边可覆盖。交替顶点各给权 1 即为同值下界，单顶点可以选向外的边。满环的最少整边数 ceil(n/2)，分数解每边一半、每点对偶权一半。单环的所有输出与所有整宽度都一致。",
+  "closure": "若某个 G 在所有宽度、所有 C 上都能把分数预算取整为真值，则它的任意嵌套也一致。J_b(I_a(G)) 把每个新补集的权摊到至多 a 条原补集，夹在 I_ab(G) 与 J_ab(G) 之间。递归即得。故三、四位全枚举，X40 的阈值层和全部循环留出都不能分开这两条规律。"
+ },
+ "generator": {
+  "inputs": "奇数 k≥3，n=2k，F 只有一个极小见证 {0,…,k−1}。G 由一张图的每条边取 V 内补集得到。基准图为 C_{2k}。删 {k−1,k}、{2k−1,0}，加 {k−1,0}、{2k−1,k}。得到两个 k 环。位序从零起，数值掩码与 X40 一致。",
+  "preserved": "边数、各点度、全部见证大小、各点被见证包含的次数、见证对交集大小的直方图都不变。半径至多 (k−3)/2 的无标号根邻域也完全一致。",
+  "query": "只问 r=k，C=∅。基准有完美匹配，可接受。换接后两个奇环各需 (k+1)/2 条整边，预算共需 k+1。分数权逐边 1/2 只需 k。去掉任一顶点，剩下一个偶数顶点路径加一个奇环，k 条边即可覆盖。真极小族为全部单点，伪极小族只含 ∅。",
+  "rarity": "U 不满时至多剩一条完整奇环，其余均为路径，最多一个半单位，故两种预算在所有整数 r 上一致。U 满时仅 r=k 分裂。在均匀独立抽 r∈[1,n] 和 C⊆V 的口径，错率恰为 1/(n·2^n)。固定 r=k 后错率 2^(−n)。整张极小族一次读出即可发现差异，和随机抽一个输出位的开销须分开。",
+  "minimal_pair": [
+   {
+    "F": [
+     7
+    ],
+    "G": [
+     15,
+     30,
+     39,
+     51,
+     57,
+     60
+    ],
+    "cases": 216,
+    "empty": 12,
+    "minimal": [
+     0
+    ]
+   },
+   {
+    "F": [
+     7
+    ],
+    "G": [
+     15,
+     23,
+     39,
+     57,
+     58,
+     60
+    ],
+    "cases": 216,
+    "empty": 0,
+    "minimal": [
+     1,
+     2,
+     4,
+     8,
+     16,
+     32
+    ]
+   }
+  ],
+  "smallest": "k=3 的两图中，F=[7]，原 G=[15,30,39,51,57,60]，变异 G=[15,23,39,57,58,60]。逐一枚举三个有效行各取一个最小见证，216 种，空交从 12 种降为 0。其余行 F 忽略，扩大有效行只会扩大交。五位以下有穷举证书，因此六位是首次分裂。"
+ },
+ "recursion": {
+  "test": "k=ab，奇数 a,b>1。最小 k=9，n=18，a=b=3。对两个 k 环，J_a(G)=I_a(G)，J_b(J_a(G)) 与 I_b(I_a(G)) 在空集分裂。伪复合仍等于 J_ab(G)。",
+  "construction": "在任一环选连续 2a 个顶点，用 a 对相邻边覆盖，所得内层补集大小达到上限，必极大。两环各取 k 次旋转，2k 个块各赋权 1/(2a)。每顶点恰在 2a 个块中，总权 b。整块若只用 b 个则可摊回 k 条整边，已被两奇环排除。最少整块 b+1 个。机器记录 nested 保留每个尺度的第一块与旋转权。",
+  "self_check": "任意正 a,b，若 a≥k 则 J_a 已接受空集。若 a<k 且 ab≠k，用夹逼。ab=k 的情况由上述轨道或一层为 1 给出。因此这族的 J_b(J_a)=J_ab 在所有宽度仍成立。用伪运算自己定义 ρ̂=min{r:J_r 接受空集}，也会得到向上取整。X40 的 depth(f) 独立调用整交，可以打破闭环。给它两个 k 环和 a=k，目标值应为 ceil((k+1)/k)=2，伪输出的 depth 为 1。",
+  "criticism": "这个测试擅长抓只在合并预算时浮现的非整数余量。候选若逐连通块先上取整，会绕过双环试题。测试的几何是由这个特定松弛倒造的，不能据此把一次过关当作独立生成能力。",
+  "mutation": "反击分块取整。用三个 k 环，各挑一点用一条边连向同一个新点，原图连通。k=3 时 10 点预算 5。任取一个连接边后，第一环余下偶路径成对，另两环边各取 1/2，分数总重 5。真预算 5 必须为完美匹配，新点只能连入一环，另两奇环无完美匹配。真预算 6。数据 connected 的 omitted 是边掩码，double_weights 为权重乘 2。"
+ },
+ "decision": "保留原来的小维度矩阵真值表负责找方向。加一问双奇环空交，并独立计算整边需求。若一个候选择按连通分量解释，再给连通三环中心试题。",
+ "checks": {
+  "connected": {
+   "n": 10,
+   "r": 5,
+   "rho": 6,
+   "omitted": [
+    3,
+    6,
+    5,
+    513,
+    24,
+    48,
+    40,
+    520,
+    192,
+    384,
+    320,
+    576
+   ],
+   "double_weights": [
+    0,
+    2,
+    0,
+    2,
+    1,
+    1,
+    1,
+    0,
+    1,
+    1,
+    1,
+    0
+   ]
+  },
+  "nested": [
+   {
+    "n": 18,
+    "a": 3,
+    "b": 3,
+    "weight": [
+     1,
+     6
+    ],
+    "blocks": 18,
+    "first": 63,
+    "lp_budget": 3,
+    "integer_budget": 4
+   },
+   {
+    "n": 30,
+    "a": 3,
+    "b": 5,
+    "weight": [
+     1,
+     6
+    ],
+    "blocks": 30,
+    "first": 63,
+    "lp_budget": 5,
+    "integer_budget": 6
+   },
+   {
+    "n": 126,
+    "a": 7,
+    "b": 9,
+    "weight": [
+     1,
+     14
+    ],
+    "blocks": 126,
+    "first": 16383,
+    "lp_budget": 9,
+    "integer_budget": 10
+   },
+   {
+    "n": 510,
+    "a": 15,
+    "b": 17,
+    "weight": [
+     1,
+     30
+    ],
+    "blocks": 510,
+    "first": 1073741823,
+    "lp_budget": 17,
+    "integer_budget": 18
+   }
+  ],
+  "exhaust": [
+   {
+    "n": 1,
+    "covered": 1,
+    "uncovered": 1,
+    "dual": {
+     "1": 1
+    }
+   },
+   {
+    "n": 2,
+    "covered": 2,
+    "uncovered": 3,
+    "dual": {
+     "1": 2
+    }
+   },
+   {
+    "n": 3,
+    "covered": 9,
+    "uncovered": 10,
+    "dual": {
+     "1": 8,
+     "2": 1
+    }
+   },
+   {
+    "n": 4,
+    "covered": 114,
+    "uncovered": 53,
+    "dual": {
+     "1": 94,
+     "2": 19,
+     "3": 1
+    }
+   },
+   {
+    "n": 5,
+    "covered": 6894,
+    "uncovered": 686,
+    "dual": {
+     "1": 4612,
+     "2": 2085,
+     "3": 166,
+     "4": 31
+    }
+   }
+  ],
+  "minimal": [
+   {
+    "F": [
+     7
+    ],
+    "G": [
+     15,
+     30,
+     39,
+     51,
+     57,
+     60
+    ],
+    "cases": 216,
+    "empty": 12,
+    "minimal": [
+     0
+    ]
+   },
+   {
+    "F": [
+     7
+    ],
+    "G": [
+     15,
+     23,
+     39,
+     57,
+     58,
+     60
+    ],
+    "cases": 216,
+    "empty": 0,
+    "minimal": [
+     1,
+     2,
+     4,
+     8,
+     16,
+     32
+    ]
+   }
+  ],
+  "loops": [
+   {
+    "parts": [
+     6
+    ],
+    "truth_count": 384,
+    "rho": 3,
+    "split": []
+   },
+   {
+    "parts": [
+     3,
+     3
+    ],
+    "truth_count": 384,
+    "rho": 4,
+    "split": [
+     [
+      3,
+      0
+     ]
+    ]
+   },
+   {
+    "parts": [
+     10
+    ],
+    "truth_count": 10240,
+    "rho": 5,
+    "split": []
+   },
+   {
+    "parts": [
+     5,
+     5
+    ],
+    "truth_count": 10240,
+    "rho": 6,
+    "split": [
+     [
+      5,
+      0
+     ]
+    ]
+   },
+   {
+    "parts": [
+     14
+    ],
+    "truth_count": 229376,
+    "rho": 7,
+    "split": []
+   },
+   {
+    "parts": [
+     7,
+     7
+    ],
+    "truth_count": 229376,
+    "rho": 8,
+    "split": [
+     [
+      7,
+      0
+     ]
+    ]
+   }
+  ],
+  "generate": [
+   {
+    "n": 6,
+    "r": 3,
+    "deleted": [
+     [
+      2,
+      3
+     ],
+     [
+      5,
+      0
+     ]
+    ],
+    "added": [
+     [
+      2,
+      0
+     ],
+     [
+      5,
+      3
+     ]
+    ],
+    "rare": [
+     3,
+     0
+    ],
+    "error_denominator_bits": 6
+   },
+   {
+    "n": 10,
+    "r": 5,
+    "deleted": [
+     [
+      4,
+      5
+     ],
+     [
+      9,
+      0
+     ]
+    ],
+    "added": [
+     [
+      4,
+      0
+     ],
+     [
+      9,
+      5
+     ]
+    ],
+    "rare": [
+     5,
+     0
+    ],
+    "error_denominator_bits": 10
+   },
+   {
+    "n": 30,
+    "r": 15,
+    "deleted": [
+     [
+      14,
+      15
+     ],
+     [
+      29,
+      0
+     ]
+    ],
+    "added": [
+     [
+      14,
+      0
+     ],
+     [
+      29,
+      15
+     ]
+    ],
+    "rare": [
+     15,
+     0
+    ],
+    "error_denominator_bits": 30
+   },
+   {
+    "n": 126,
+    "r": 63,
+    "deleted": [
+     [
+      62,
+      63
+     ],
+     [
+      125,
+      0
+     ]
+    ],
+    "added": [
+     [
+      62,
+      0
+     ],
+     [
+      125,
+      63
+     ]
+    ],
+    "rare": [
+     63,
+     0
+    ],
+    "error_denominator_bits": 126
+   },
+   {
+    "n": 510,
+    "r": 255,
+    "deleted": [
+     [
+      254,
+      255
+     ],
+     [
+      509,
+      0
+     ]
+    ],
+    "added": [
+     [
+      254,
+      0
+     ],
+     [
+      509,
+      255
+     ]
+    ],
+    "rare": [
+     255,
+     0
+    ],
+    "error_denominator_bits": 510
+   }
+  ]
+ },
+ "replay": "Python 3 标准库。将 python 数组用换行连接后执行，输出 JSON 应与 checks 完全相等。loops 的 n=6,10,14 遍历所有 C 并比较两种最小预算，等价于比较全部宽度。更大尺度只输出构造与核验权重。",
+ "python": [
+  "from itertools import product",
+  "from collections import Counter",
+  "from operator import and_",
+  "from functools import reduce",
+  "import json",
+  "",
+  "def antichains(n):",
+  "    out=[(0,())]",
+  "    for e in range(1,1<<n):",
+  "        blocked=sum(1<<f for f in range(1,e) if e&f==f)",
+  "        out.extend([(mask|(1<<e),family+(e,)) for mask,family in out if not mask&blocked])",
+  "    return out",
+  "",
+  "def optimum(n,edges):",
+  "    # Minimum number of complete edges to cover all vertices, or infinity.",
+  "    full=(1<<n)-1",
+  "    reached={0}",
+  "    for k in range(1,n+1):",
+  "        more=reached|{u|e for u in reached for e in edges}",
+  "        if full in more:return k",
+  "        if more==reached:return None",
+  "        reached=more",
+  "",
+  "def certify(n):",
+  "    pending=[];bad=0;proof=Counter()",
+  "    for m,E in antichains(n):",
+  "        k=optimum(n,E)",
+  "        if k is None:",
+  "            bad+=1;continue",
+  "        pending.append((m,k))",
+  "    # Rational dual certificates. Each allowable edge has total weight <=1.",
+  "    # One vector proves tau* > k-1. Integral cover of k edges proves tau* <= k.",
+  "    N=len(pending)",
+  "    for d in range(1,11):",
+  "        seen=set()",
+  "        for w in product(range(d+1),repeat=n):",
+  "            if not sum(w):continue",
+  "            lower=(sum(w)+d-1)//d",
+  "            ok=0",
+  "            for e in range(1,1<<n):",
+  "                if sum(w[i] for i in range(n) if e>>i&1)<=d:",
+  "                    ok |= 1<<e",
+  "            if (ok,lower) in seen:continue",
+  "            seen.add((ok,lower))",
+  "            rest=[(m,k) for m,k in pending if lower!=k or m&~ok]",
+  "            proof[d]+=len(pending)-len(rest)",
+  "            pending=rest",
+  "            if not pending:break",
+  "        if not pending:break",
+  "    assert not pending",
+  "    return dict(n=n,covered=N,uncovered=bad,dual={d:v for d,v in proof.items() if v})",
+  "",
+  "def witnesses(parts):",
+  "    a=0; E=[]",
+  "    for k in parts:",
+  "        E += [(1<<(a+i))|(1<<(a+(i+1)%k)) for i in range(k)]",
+  "        a+=k",
+  "    full=(1<<a)-1",
+  "    return sorted(full^e for e in E)",
+  "",
+  "def oracle(parts):",
+  "    n=sum(parts); full=(1<<n)-1",
+  "    G=witnesses(parts)",
+  "    E=[full^g for g in G]",
+  "    answer=[0]*(1<<n)",
+  "    diffs=[]",
+  "    for U in range(1,1<<n):",
+  "        bit=U&-U",
+  "        answer[U]=1+min(answer[U&~e] for e in E if e&bit)",
+  "        # Twice the LP optimum, summed over cycle components and surviving paths.",
+  "        d=0; a=0",
+  "        for k in parts:",
+  "            word=format((U>>a)&((1<<k)-1),'0%db'%k)",
+  "            a+=k",
+  "            if '0' not in word:",
+  "                d+=k;continue",
+  "            i=word.index('0'); word=word[i:]+word[:i]",
+  "            d+=sum(2*((len(v)+1)//2) for v in word.split('0'))",
+  "        assert d<=2*answer[U]",
+  "        diffs.extend([r,full^U] for r in range((d+1)//2,answer[U]))",
+  "    expect=[[n//2,0]] if len(parts)==2 else []",
+  "    assert diffs==expect",
+  "    return dict(parts=parts,truth_count=n*(1<<n),rho=answer[full],split=diffs)",
+  "",
+  "def literal(parts):",
+  "    G=witnesses(parts)",
+  "    hist=Counter(reduce(and_,rows) for rows in product(G,repeat=3))",
+  "    mins=sorted(x for x in hist if not any((x&y)==y and y!=x for y in hist))",
+  "    return dict(F=[7],G=G,cases=sum(hist.values()),empty=hist[0],minimal=mins)",
+  "",
+  "def bridge(k):",
+  "    # Two-edge switch with all degrees fixed. Edges are encoded by endpoints.",
+  "    return dict(n=2*k,r=k,deleted=[[k-1,k],[2*k-1,0]],added=[[k-1,0],[2*k-1,k]],",
+  "                rare=[k,0],error_denominator_bits=2*k)",
+  "",
+  "def nested(k,a):",
+  "    assert k%2 and k%a==0 and 1<a<k",
+  "    b=k//a",
+  "    # A block consists of a adjacent disjoint pairs. Each has 2*a vertices.",
+  "    blocks=[sum(1<<(base+(i+j)%k) for j in range(2*a))",
+  "            for base in (0,k) for i in range(k)]",
+  "    denominator=2*a",
+  "    counts=[sum((u>>j)&1 for u in blocks) for j in range(2*k)]",
+  "    assert set(counts)=={denominator} and len(blocks)==denominator*b",
+  "    assert 2*((k+1)//2)>a*b",
+  "    return dict(n=2*k,a=a,b=b,weight=[1,denominator],blocks=len(blocks),",
+  "                first=blocks[0],lp_budget=b,integer_budget=b+1)",
+  "",
+  "def hub(k=3):",
+  "    # A single hub joins three disjoint odd cycles, one spoke per cycle.",
+  "    assert k%2",
+  "    n=3*k+1",
+  "    edges=[];weights=[]",
+  "    for base in (0,k,2*k):",
+  "        for j in range(k):",
+  "            edges.append((1<<(base+j))|(1<<(base+(j+1)%k)))",
+  "            weights.append(2*(j%2) if base==0 else 1)",
+  "        edges.append((1<<base)|(1<<(n-1)))",
+  "        weights.append(2 if base==0 else 0)",
+  "    assert sum(weights)==n",
+  "    assert all(sum(w for w,e in zip(weights,edges) if e>>j&1)==2 for j in range(n))",
+  "    actual=optimum(n,edges)",
+  "    assert actual==n//2+1",
+  "    return dict(n=n,r=n//2,rho=actual,omitted=edges,double_weights=weights)",
+  "",
+  "out=dict(connected=hub(),nested=[nested(k,a) for k,a in [(9,3),(15,3),(63,7),(255,15)]],exhaust=[certify(n) for n in range(1,6)],",
+  "         minimal=[literal((6,)),literal((3,3))],",
+  "         loops=[oracle(P) for k in (3,5,7) for P in ((2*k,),(k,k))],",
+  "         generate=[bridge(k) for k in (3,5,15,63,255)])",
+  "print(json.dumps(out))"
+ ]
+}

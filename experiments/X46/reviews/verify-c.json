@@ -1,0 +1,75 @@
+{
+  "work": "X46",
+  "review": "verify-c",
+  "grade": "证过",
+  "statement": "n=q−1≥2，D={0,…,n}^m，T={1,…,n}^m，U=(F_q^*)^m，W=n^m，t∈T，S=Z∪{t}⊂D，|S|=W。M_a=Σ_x x^a A_x，M_Z=0。",
+  "counterexample": {
+    "q": 3,
+    "m": 1,
+    "t": [
+      2
+    ],
+    "Z": [
+      [
+        0
+      ]
+    ],
+    "proof": "S={0,2}。M_0=0 使 M_2=A_1+A_2=−A_0，故秩和至少 2 rank M_2，标量也成立。q,m 已最小。"
+  },
+  "extensions": [
+    "一维 t=n，S=D∖{b}，1≤b<n。A_x=−M_n−x^{n−b}M_b，对零点同样成立。gcd(b,n)=1 时幂函数置换全域。取 M_n 的满秩子式，大小 r。矩阵笔 A+zB 的该子式在 z=0 非零，次数≤r。在每个 z 的零点重数至少是该子阵秩的亏损，由常系数行消元后按行提取一次因子得到。故全域秩和≥(q−1)r。如果 gcd>1，取非零标量矩 M_b=−M_n，至少两个点消去，失败。该例可和其他坐标的 T 作直积。",
+    "非直积例 q=3,m=2,t=22，S={02,11,20,22}。M02=M20=0 迫两条去掉原点的轴上的总矩阵各为 −M22。M11=0 迫 U 上按 x_1 x_2=±1 分成两组，各组总量 M22/2。这四组互不相交，合计至少 4 rank M22。"
+  ],
+  "correction": {
+    "hypothesis": "S∖{t} 没有与 t 在 U 上同值的一行。等价于这些指数与 t 在模 n 下均不逐坐标同余。t 各坐标<n 时自动满足。",
+    "result": "在此前提下，只验标量与验全部矩形矩阵等价，成立恰在 S=T 或 S=T_j 且 gcd(t_j,n)=1。T_j 将 T 的第 j 坐标指数范围改为 0,…,n−1。",
+    "necessity": [
+      "记 v_x=(x^a)_{a∈S}，h=e_t。若 S 有其他重复剩余，则 h 仍由 U 上权 u^{−t}/W 合成，所需列至多环面上的行秩，严格小于 W。这与标量条件矛盾。故 S 各剩余恰有一行，U 上的列给一组基。",
+      "将基列缩放为 (u^{−t}/W)v_u，h 的坐标全一。边界列 v_x 的坐标为 b_u=u^t Σ_{a∈S}u^{−a} x^a。两个非零坐标不能相等，否则从 h 减去该列的一个倍数消掉两个坐标，仅需 W−1 列。故每个边界列的坐标支撑至多 n。",
+      "若某个 a 有两个零坐标，取 x 在这两处为零、其余为一。v_x 非零，b_u 关于这两坐标只有非零因子 u_j^{t_j}u_k^{t_k}，故支撑至少 n²，矛盾。",
+      "若某个 a_j=0，令 x 仅该处为零、其余为一。b_u=u_j^{t_j} F(u_{−j}) 非零。故幂 t_j 置换 F_q^*，F 仅支撑一点。单点函数的有限群 Fourier 系数全非零，故 a_j=0 的各行遍历其余坐标的所有剩余。各行又不能有第二个零指数，整面必须是 {0}_j×T_{−j}。另一坐标若也换面，会使全零剩余重复。"
+    ],
+    "sufficiency": [
+      "S=T 时只读 U，反演得每个 A_u 为 M_t 的非零倍数。",
+      "S=T_j 时先在其余坐标的非零点反演。对每个 u_{−j}，第 j 坐标的单变量矩 M_0,…,M_{n−1} 仅 t_j 一项可能非零，等于原 M_t 的非零倍数。此线上 A_x=−M_n−x^{n−t_j}M_{t_j}。幂 n−t_j 置换全场，按 M_{t_j} 的可逆子式取行列式，最高系数非零，故 q 个点共付至少 n rank M_t。共有 n^{m−1} 条互不相交的线。"
+    ]
+  },
+  "finite_check": {
+    "grade": "数值",
+    "q": 3,
+    "m": 2,
+    "scope": "枚举支撑小于 W 的标量输入，首个非零值归一化为一。列出没有反例的全部 S。",
+    "sets_by_t": {
+      "11": [
+        "01 02 11 12",
+        "10 11 20 21",
+        "11 12 21 22"
+      ],
+      "12": [
+        "00 02 10 12",
+        "00 10 12 22",
+        "01 02 11 12",
+        "10 12 20 22",
+        "11 12 21 22"
+      ],
+      "21": [
+        "00 01 20 21",
+        "00 01 21 22",
+        "01 02 21 22",
+        "10 11 20 21",
+        "11 12 21 22"
+      ],
+      "22": [
+        "00 02 20 22",
+        "01 02 21 22",
+        "02 11 20 22",
+        "02 12 20 22",
+        "02 20 21 22",
+        "10 12 20 22",
+        "11 12 21 22"
+      ]
+    },
+    "replay": "python3 -B -c 'import json; exec(json.load(open(\"experiments/X46/reviews/verify-c.json\"))[\"finite_check\"][\"python\"])'",
+    "python": "from itertools import product,combinations\nq=3; m=2; D=list(product(range(q),repeat=m)); T=list(product(range(1,q),repeat=m)); W=len(T)\nV={a:[(u**a[0]*v**a[1])%q for u,v in D] for a in D}\nhits={t:set() for t in T}\nfor k in range(1,W):\n for S in combinations(range(len(D)),k):\n  for wt in product(range(1,q),repeat=k-1):\n   H=frozenset(a for a in D if sum(x*V[a][i] for i,x in zip(S,(1,)+wt))%q)\n   for t in T:\n    if t in H:hits[t].add(H)\nfor t in T:\n good=[]\n for Z in combinations([d for d in D if d!=t],W-1):\n  if all(H.intersection(Z) for H in hits[t]):\n   good.append(sorted([t,*Z]))\n print(t,len(good))\n for s in good:print(' '.join(str(a)+str(b) for a,b in s))\n"
+  }
+}

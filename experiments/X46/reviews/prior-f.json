@@ -1,0 +1,255 @@
+{
+  "work": "X46:323",
+  "candidate": "F/G/K",
+  "reviewer": "prior",
+  "grade": "推过",
+  "verdict": {
+    "F": "F 是 K 的 k=1 边界。五点证书可直接用二元齐次插值和对偶 GRS 权重得到。以此单独作为主要创新，强度较低。",
+    "G": "固定码按条带重复后线性修复的目标量已有标准表述。非平凡 MDS 情形的倒数矩阵判据已知，投影到三维给五点节省，矩阵多项式给无收益。未命中把单次两条带检测、全部条带刚性、局部 w+2 见证和非 MDS 分块一并刻画的原文。价值集中在编码操作意义及非 MDS 情形。",
+    "K": "最值得保留。插值参数可用已知移位最小基求解，达到界的矩阵在三用户干扰对齐中有强先例，反向所需子空间收缩也已知。已读论文未给出固定任意标量码各 r 的最优值 2r+ceil(r/k)，尤其未覆盖 D、P 共零点和任意有限域。",
+    "priority": "K 与 G 联写。先给重复存储或重复线性秘密分享上的可测量收益和等价命题，再陈述几何条件。F 用作共同引理。若继续，优先寻找四维同时有两个对角算子的反例，或把 K 的见证直接交给下载协议。",
+    "scope": "独立定向查新，记录实读原文和高价值未读项。检索缺口仍包括未索引学位论文、后续 HSS 全稿及称为固定码向量化的会议文章。"
+  },
+  "local_queries": [
+    "conic", "projective plane", "quadratic Veronese", "multiplicative secret sharing", "star product codes", "rational normal curve", "Waring rank", "matroid free", "Cayley Bacharach", "MatDot", "repair bandwidth", "linear repair", "HSS concatenation", "projection from conic", "Roth Lempel Cauchy", "alignment width", "diagonal interference alignment", "Bresler", "PBNA", "Padé"
+  ],
+  "local_note": "python3 -B x/kg/reuse.py 查询。Bacharach 旧条讨论整数矩阵舍入，排除。",
+  "queries": [
+    "repair bandwidth scalar MDS over same field multiple stripes",
+    "linear repair interleaved Reed Solomon evaluation points base field",
+    "non GRS repair bandwidth",
+    "HSS for concatenation Shamir same field",
+    "Roth Lempel generalized Cauchy rank reciprocal",
+    "projection normal rational curve conic arc",
+    "finite symbol extensions diagonal interference alignment rational coupling conditions",
+    "weak rational interpolation module finite fields Padé Welch Berlekamp deg numerator denominator minimal loewner matrix arbitrary poles basis",
+    "rational interpolation module weak solution Ma reconstruction degree Padé finite fields minimal Karlin shifted degree polynomial numerator denominator arxiv",
+    "Clark generalized rational interpolation proper solution common zeros denominator numerator points weak interpolation minimal rational complexity coding Welch Berlekamp",
+    "arxiv Computing minimal interpolation bases arbitrary shift univariate polynomial matrix interpolation relations finite field Jeannerod section 1"
+  ],
+  "sources": [
+    {
+      "id": "GW",
+      "title": "Guruswami & Wootters, Repairing Reed-Solomon Codes",
+      "access": "text",
+      "url": "https://arxiv.org/pdf/1509.04764#page=9",
+      "locator": "Theorem 4, p.9. Proposition 6, p.11. Observation 8, p.12. Corollary 9, p.13.",
+      "relation": "same objective",
+      "finding": "有限扩域 F/B 上的 MDS 码，目标处 t 个对偶码字在 B 上满秩，其余位置的 B 维数之和给带宽。定理给逐目标的条件并对所有目标量化。若生成矩阵条目均在 B，扩域符号拆成 t 份即基域同码重复。",
+      "gap": "常见 RS 低带宽方案允许使用不在 B 内的评价点。固定基域可定义的码要单独分析。"
+    },
+    {
+      "id": "SPDC",
+      "title": "Shanmugam et al., A Repair Framework for Scalar MDS Codes",
+      "access": "text",
+      "url": "https://arxiv.org/pdf/1312.2135#page=7",
+      "locator": "Theorem 2, p.7, and following remark",
+      "relation": "special case",
+      "finding": "系统 (n,n−2) MDS 码从 GF(p^(2r)) 向 GF(p^r) 向量化，校验系数比属于子域定义图的团，定理给线性修复下界。全部系数可归于子域时图是一个等价类，按文中互斥团解释无可对齐的其他类。",
+      "gap": "两校验两条带这一子情形无法覆盖三校验出现的首次严格节省。"
+    },
+    {
+      "id": "LW",
+      "title": "Liu & Wu, Linear Exact Repair in MDS Array Codes: A General Lower Bound and Its Attainability",
+      "access": "text",
+      "url": "https://arxiv.org/pdf/2604.04519#page=6",
+      "locator": "Section 2, pp.6–8",
+      "relation": "same objective",
+      "finding": "数组 MDS 码校验矩阵分块 H_j，修复矩阵 M 满足 MH_target 可逆，代价为各辅助块 MH_j 的秩之和，也可转到与目标横截的核空间。",
+      "gap": "对一般数组码讨论下界和可达性，未对同一标量生成矩阵的所有重复次数分类。"
+    },
+    {
+      "id": "ZLH",
+      "title": "Zhang, Li & Hu, From Linear Exact Repair to Mixed-Alphabet Codes: The Bandwidth-Subpacketization Tradeoff of MDS Array Codes",
+      "access": "text",
+      "url": "https://arxiv.org/pdf/2610.29144#page=4",
+      "locator": "pp.4–6, (3), Definition 1, Lemma 1",
+      "relation": "same objective",
+      "finding": "线性修复允许辅助节点贡献不同秩，正贡献的节点组成活跃集合。一般数组 MDS 码及多失效模型的混合字母表界。",
+      "gap": "固定码定义域与重复次数的相互影响没有从这些条件直接读出。"
+    },
+    {
+      "id": "DDC",
+      "title": "Linear exact repair for dual decomposable codes",
+      "access": "text",
+      "url": "https://link.springer.com/article/10.1007/s40590-026-00897-y",
+      "locator": "Section 4, Theorem 4.2 and Procedure 4.3",
+      "relation": "exclude",
+      "finding": "特殊对偶分解结构，用扩域迹构造修复。",
+      "gap": "未覆盖任意基域码的重复。"
+    },
+    {
+      "id": "HLKB",
+      "title": "Huang et al., Communication Efficient Secret Sharing",
+      "access": "text",
+      "url": "https://www.paradise.caltech.edu/papers/etr130.pdf#page=3",
+      "locator": "Section 1.1, Figure 2",
+      "relation": "example",
+      "finding": "F7 上 3 名参与者、阈值 2，将两份 Shamir 分别解码下载 4 符号，重新混合秘密和编码后下载 3 符号。",
+      "gap": "重新编码改变了原始份额。G 可给固定基域 Shamir 重复存储全部 r 的线性解码界。"
+    },
+    {
+      "id": "FIKW",
+      "title": "Fosli et al., On the Download Rate of Homomorphic Secret Sharing",
+      "access": "text",
+      "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol215-itcs2022/LIPIcs.ITCS.2022.71/LIPIcs.ITCS.2022.71.pdf#page=8",
+      "other": "https://opencryptology.org/2021/1532/versions/20211122T170316Z.pdf#page=23",
+      "locator": "ITCS 2022 pp.71:8, 71:12–13. Full version 2021, Sections 1.3.2, 3.1.2, Appendix B Proposition 1.",
+      "relation": "closest operational model",
+      "finding": "HSS for concatenation 固定多次独立分享，参与者线性输出以恢复全部秘密。其 Shamir 方案利用秘密点 γ 在扩域 E 且参与者点在基域 F，份额来自 E。附录排除一个 5 人、F8 份额、F2 下载 4 比特的特例。",
+      "gap": "若秘密点与所有参与者点同属下载基域，各次同码且按该域线性操作，才是 G 的固定码版本。后续版本未逐页核对。"
+    },
+    {
+      "id": "RS",
+      "title": "Roth & Seroussi, On generator matrices of MDS codes",
+      "access": "abstract",
+      "url": "https://cris.technion.ac.il/en/publications/on-generator-matrices-of-mds-codes/",
+      "locator": "1985, abstract",
+      "relation": "known GRS characterization",
+      "finding": "系统形 GRS 对应广义 Cauchy 矩阵。",
+      "gap": "未以此摘要担保具体小域边界。"
+    },
+    {
+      "id": "RL",
+      "title": "Roth & Lempel, On MDS codes via Cauchy matrices",
+      "access": "secondary",
+      "url": "https://doi.org/10.1109/18.45291",
+      "locator": "via WLL, Lemmas 2.1–2.2",
+      "relation": "known GRS characterization",
+      "finding": "倒数矩阵判别的前例，原文未逐页复核。",
+      "gap": "实际采用下条的陈述。"
+    },
+    {
+      "id": "WLL",
+      "title": "Wang, Liu & Luo, New Constructions of Non-GRS MDS Codes, Recovery and Determination Algorithms for GRS Codes",
+      "access": "text",
+      "url": "https://arxiv.org/pdf/2512.02325#page=6",
+      "locator": "p.6, Lemmas 2.1–2.2, references [31,32]",
+      "relation": "strong reduction G",
+      "finding": "系统 MDS 生成矩阵 [I|A]，A 各元非零，逐元取倒数的矩阵二阶子式非零，以三阶子式全零判 GRS。使用时须遵从域大小和是否把无穷远点计入 GRS 的约定。",
+      "gap": "G 的非平凡 MDS 部分只需把三阶违例翻成两条带的节省，并证明正向。非 MDS 时还需从零模式推出分块。"
+    },
+    {
+      "id": "BB",
+      "title": "Ball & De Beule, On subsets of the normal rational curve",
+      "access": "text",
+      "url": "https://arxiv.org/pdf/1603.06714#page=2",
+      "locator": "Lemmas 1.1–1.2 and Theorem 1.3",
+      "relation": "near G",
+      "finding": "正规有理曲线上从 k−3 个点投影到二次曲线。相关逆向用奇数域、弧长度等假设。",
+      "gap": "未将任意非 MDS 点集的带宽刚性写成 G。"
+    },
+    {
+      "id": "DDM",
+      "title": "De Terán, Dopico & Mackey, Spectral Equivalence of Matrix Polynomials and the Index Sum Theorem",
+      "access": "text",
+      "url": "https://gauss.uc3m.es/fdopico/papers/laa2013-speceq.pdf#page=38",
+      "locator": "Section 6, Lemma 6.1",
+      "relation": "sufficiency G",
+      "finding": "任意域的正则 n 阶、指定次数 k 的矩阵多项式，在有限处和无穷远点的代数重数总和为 kn。",
+      "gap": "正向只需其中的初等行列式次数界，未涉及违例。"
+    },
+    {
+      "id": "MZ",
+      "title": "Mirandola & Zémor, Critical pairs for the Product Singleton Bound",
+      "access": "text",
+      "url": "https://arxiv.org/pdf/1501.06419#page=15",
+      "locator": "Section 2.2, Theorem 4.2, Proposition 5.4",
+      "relation": "near G",
+      "finding": "乘积 Singleton 等号和 MDS 条件下，乘积最小距离大于 2 时有共同 GRS 结构。射影赋权 GRS 可含无穷远点。",
+      "gap": "给定固定码的无下载收益条件不直接满足乘积码临界条件。"
+    },
+    {
+      "id": "PBNA",
+      "title": "Meng et al., Precoding-Based Network Alignment For Three Unicast Sessions",
+      "access": "text",
+      "url": "https://newport.eecs.uci.edu/~syed/papers/pbna_main.pdf#page=8",
+      "locator": "pp.7–8, Lemma IV.3, (15)–(16). p.13, Lemma VI.3, (38).",
+      "relation": "strongest construction K",
+      "finding": "2n+1 位置传 n 流，出现行 [1,η,…,η^n,p,pη,…,pη^(n−1)]。秩条件排除 p=f(η)/g(η)，分子次数 ≤n、分母次数 ≤n−1。对应 K 长度 2s+1 的块，s=n。",
+      "gap": "原文用有向无环网络诱导的形式有理函数和随机系数、三组会话。K 给定离散射影点，D、P 共零处仍容许任意标签，且要求全部线性方案的最优带宽和任意余数。"
+    },
+    {
+      "id": "LO",
+      "title": "Li & Özgür, Channel Diversity needed for Vector Space Interference Alignment",
+      "access": "text",
+      "url": "https://arxiv.org/pdf/1402.5326#page=8",
+      "locator": "Definitions 1–2, pp.4–5. Lemma 4, p.8.",
+      "relation": "strongest converse ingredient K",
+      "finding": "实数域可逆对角 T，宽度 dim(V+TV)−dim V 控制 V∩TV 和多次收缩，每步损失不超过初始宽度。",
+      "gap": "初等维数论可迁到任意域，K 另须把短插值式用于收缩链，处理 D 在已选坐标上为零。"
+    },
+    {
+      "id": "Bresler",
+      "title": "Bresler, Fundamental limits and insights: from wireless communication to DNA sequencing",
+      "access": "text",
+      "url": "https://citeseerx.ist.psu.edu/document?doi=3b032ccdfe16e618d2f2c176ef63339d3c90ec47&repid=rep1&type=pdf#page=18",
+      "locator": "UCB/EECS-2013-43, Chapter 2, Theorems 1–2",
+      "relation": "near K",
+      "finding": "三用户一般位置实信道，L 种多样性，链深 D=2L−floor(L/2)−1，相关自由度 3D/(2D+1)。",
+      "gap": "链长来自信道多样性及一般位置，未见固定有限集合的标签最小弱插值次数。"
+    },
+    {
+      "id": "JNSV",
+      "title": "Jeannerod et al., Fast Computation of Minimal Interpolation Bases in Popov Form for Arbitrary Shifts",
+      "access": "text",
+      "url": "https://arxiv.org/pdf/1602.00651#page=1",
+      "locator": "Section 1.1, pp.1–2, Definition 1.2, Theorem 1.3",
+      "relation": "known invariant K",
+      "finding": "给定行向量 E 和 Jordan 矩阵 J，求多项式关系及任意移位的最小插值基。K 取 J=diag(y_i/x_i)，E 两行为 1 及 −g_i/x_i，未知元 (P,D) 的移位 (0,1)，最小移位次数为 k+1。有限点太多时可先扩域改坐标。线性方程的秩不因扩域改变。",
+      "gap": "插值基和其计算已有。解释成每个 r 的最少线性下载仍需证明。"
+    },
+    {
+      "id": "RIP",
+      "title": "Minimal solutions of the rational interpolation problem",
+      "access": "text",
+      "url": "https://arxiv.org/pdf/1808.02575#page=4",
+      "locator": "pp.4–7, equations (3)–(4), Section 3, Remark 3.5",
+      "relation": "near K",
+      "finding": "区分允许分子分母共零的弱插值与插值有理函数。原文设无限域且有特征条件，采用两项次数的最大值。",
+      "gap": "K 使用相差一的移位次数，弱插值须保留共零处。不能直接套用约分后有理函数的最小次数。"
+    },
+    {
+      "id": "array-2",
+      "title": "Optimal Repair Bandwidth and Repair I/O of (n,n−2,2) MDS Array Codes",
+      "access": "abstract",
+      "url": "https://arxiv.org/abs/2605.10508",
+      "locator": "abstract",
+      "relation": "exclude",
+      "finding": "两校验、子分包数二的一般数组码。",
+      "gap": "非任意重复数固定基域标量码。"
+    },
+    {
+      "id": "incidence",
+      "title": "Incidence-Multiplicity Bound for Linear Exact Repair in MDS Array Codes",
+      "access": "abstract",
+      "url": "https://arxiv.org/abs/2604.05692",
+      "locator": "abstract",
+      "relation": "exclude",
+      "finding": "一般数组 MDS 修复的计数下界。",
+      "gap": "未从摘要读出固定重复码的逐 r 等式。"
+    },
+    {
+      "id": "nonlinear",
+      "title": "Nonlinear Repair of Reed-Solomon Codes",
+      "access": "abstract",
+      "url": "https://arxiv.org/abs/2104.01652",
+      "locator": "abstract",
+      "relation": "exclude",
+      "finding": "允许非线性下载。",
+      "gap": "G、K 均限同一基域线性，结论不外推。"
+    }
+  ],
+  "argument": [
+    "令 B=[h|v_1|…|v_n]。数据 X∈F^(w×r) 形成各辅助节点 v_i^T X，恢复 h^T X。节点线性下载 d_i 个符号，线性解码时贡献为一个秩 ≤d_i 的矩阵。反过来秩分解给下载和解码。故 L(r) 恰是固定码 r 次重复、固定失效列、基域线性修复的最小总下载。一般 H 取满秩子块归为 I_r，反向乘矩阵恢复 H。",
+    "假设 V 张满且 h 最少由 w 个辅助列表示。删零列，平行类合并不改代价。取辅助基，按行缩放并重标辅助列使基为 I_w、h=1。任一额外列 p 的非零坐标互异，否则从 h 减去 p 的倍数可同时消掉两行。",
+    "三维 F 在 h=e_3 下归为 K 的 k=1。无非零二次式时可选 5 个点，使 [x²,xy,y²,gx,gy] 满秩。自由性使不同辅助点投影至不同 [x:y]。五个投影点上三次齐次式的评价矩阵有唯一满支撑权重关系 c。取 u_i=(x_i,y_i)^T 与 B_i=c_i u_i u_i^T，则 ∑x_i B_i=∑y_i B_i=0。若 ∑g_i B_i 奇异，存在非零一次式 ℓ 使 gℓ 的评价向量与加权一次式均正交，因维数即为二次式的评价，矛盾。右乘逆矩阵给五个秩一项。该论证适用于特征二。",
+    "G 取两个额外列 p,q 和三行 i,j,k。对应三维投影五辅助列为三个基列和 p,q。过三基点、h、p、q 的二次曲线存在当且仅当三行 (1,1,1)、(p_i p_j,p_i p_k,p_j p_k)、(q_i q_j,q_i q_k,q_j q_k) 的行列式为零。非零即 F 的节省，另 w−3 个基列各最多贡献 2，合计至多 2w−1，至多 w+2 原列。",
+    "若支持有交且双方有差，取交集一行和两侧各一行使该行列式非零。若严格包含且小支持至少两行，取两公共行和一差行，由非零坐标互异仍得非零。单点列早已合并。故不同支持分离。同支持中逐元取倒数，连同全 1 列，任意三行与任意两列加 1 列的三阶子式全零，秩 ≤2。取倒数列之一作参数向量，其分量互异，别列倒数都是其仿射组合。去平行后得到广义 Cauchy 块或单点块，含限制的 h 为同曲线上的点。",
+    "各块增补目标后为射影 GRS。长度 N、维度 a 的块内逐项对偶码字对应 N−a−1 次齐次矩阵多项式。若 N=a+1 也可直接用唯一基展开。令目标秩 r，压至可逆 r 阶子块，其行列式非零。每个辅助位置亏秩不超过消失重数，总亏秩 ≤r(N−a−1)，故下载 ≥ar。各块求和达 wr。",
+    "MDS 推论限定含目标总长 N 满足 2≤w≤N−2。此时固定目标无任何收益等价于单块射影 GRS。N=w+1 时单校验码任意长度无收益，N>q+1 时不可直称全局射影 GRS。w=1 重复码同样须另列。",
+    "K 将每项拆成秩一，总数 N。扩域选择无极点坐标，记 T=diag(y_i/x_i), G=diag(g_i/x_i)。右因子的 r 维行空间 U 满足 GU 维数 r 且与 U+TU 交零。于是 N≥2r+b，b=dim(U+TU)−r。若 r>kb，迭代收缩给非零 v，满足 T^jv∈U 对 0≤j≤k 全部成立。代入弱关系 G D(T)v=P(T)v∈U+TU，推出 D(T)v=0。于是 v 支撑至多 k 个不同方向。相同方向的标签一致，故 Gv 可由次数 ≤k−1 的多项式作用于 v 得到，矛盾。",
+    "K 任取 1≤s≤k。评价列取全体 s 次式和 g 乘 (s−1) 次式，最小性使 2s+1 列独立。点数充足由 k≤floor((n−1)/2) 保证，这又由未知系数维数和互异投影点给出。选 2s+1 个独立行，其上 2s−1 次式评价有一条满支撑关系 c。改取 u_i 为 s−1 次齐次单项式列，照 F 令 B_i=c_i u_i u_i^T，即得 2s+1 次下载恢复 s 份。r 按 k 分块及余数拼接，重复辅助节点的矩阵可相加。与下界相合。"
+  ],
+  "next": "先用 F 和 G 对固定码的线性修复、HSS for concatenation 写双向归约。保留射影无穷远点、D=P=0、单校验长码及非 MDS 分块作为必要边界。继续查 K 在固定信道干扰对齐的等价题名。"
+}

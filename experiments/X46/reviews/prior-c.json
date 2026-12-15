@@ -1,0 +1,28 @@
+{
+  "work":"X46:323",
+  "candidate":"C",
+  "reviewer":"prior",
+  "grade":"推过",
+  "verdict":"建议保留完整分类，作为标准工具组合后得到的特定字典定理。未定位到直接列出全部可行指数集的前例。矩阵充分性有两条常规路线，贡献集中在由自由元条件反推出单一边界变量。",
+  "local_queries":["relative generalized Hamming","footprint bound","Feng Rao order bound","monomial Cartesian codes","algebraic torus","finite field moments","duality toric","basis exchange","matroid port","Vandermonde","sum rank metric"],
+  "queries":["affine Cartesian codes relative minimum distance monomial order bound torus all subsets","monomial Cartesian codes relative generalized Hamming weights arbitrary monomial subsets dual","matroid port minimum circuit through distinguished element rank plus one","maximal covering radius equal redundancy linear codes free extension","free element GF(q) representable matroid nonzero entries loose elements","discrete Fourier affine variety codes syndrome transform x zero torus Matsui","matrix pencil rank loss Index Sum Lemma arbitrary field","toric evaluation code deep holes dual affine variety","Feng Rao footprint relative minimum weight affine monomial dual torus","finite fields multivariate coefficient extraction minimum number of evaluations Combinatorial Nullstellensatz"],
+  "sources":[
+    {"id":"OS","title":"Oxley, Singh, The smallest classes of binary and ternary matroids closed under direct sums and complements","access":"text","url":"https://www.math.lsu.edu/~oxley/main_10.pdf#page=8","locator":"§3 Lemma 3.1 proof pp.8–9","relation":"ingredient","finding":"标量条件等同于添加 e_t 后它为自由元。原文用基及全一列，当三元域其余列有同号两项即得短电路。","gap":"给出二、三元简单拟阵分类，其余 q 和单项式代表待分析。零列与平行列可删。"},
+    {"id":"Singh","title":"Singh, k-loose elements and k-paving matroids","access":"text","url":"https://arxiv.org/pdf/2412.10326#page=6","locator":"p.6 proof of Thm 1.2","relation":"ingredient","finding":"在 GF(q) 基表示中将 e 归一，另一列相同非零值出现 k+2 次时产生短电路。k=0 的这一步只依赖 e 自由。","gap":"定理结论针对两个 k-loose 元素。这里仅借用一列的消元。"},
+    {"id":"SZ","title":"Singh, Zaslavsky, Loose elements in binary and ternary matroids","access":"text","url":"https://arxiv.org/pdf/2501.07739","locator":"pp.1–3 Thms 1.1–1.4 and §2, pp.5–6 §3","relation":"near","gap":"loose 允许含目标的电路大小等于秩，较自由元宽松。"},
+    {"id":"Matsui","title":"Matsui, Lemma for Linear Feedback Shift Registers and DFTs Applied to Affine Variety Codes","access":"text","url":"https://arxiv.org/pdf/1211.4728#page=4","locator":"§III Def 1 (3) pp.4–5, Prop 1 p.7","relation":"ingredient","finding":"同一张全仿射格有限域单项式矩表及逆变换。","gap":"这里还挑选 W 个指数并固定一个目标。"},
+    {"id":"MCC","title":"López, Matthews, Soprunov, Monomial-Cartesian codes and their duals, with applications to LCD codes, quantum codes, and locally recoverable codes","access":"text","url":"https://arxiv.org/pdf/1907.11812#page=8","locator":"Prop 1.2, Theorem 3.2","relation":"near","finding":"任意笛卡尔点评估且任意指数集，列出对偶码基。","gap":"所需的相对距离极值需另判。"},
+    {"id":"RGHW","title":"Jaramillo-Velez, López, Pitones, Relative generalized Hamming weights of evaluation codes","access":"text","url":"https://arxiv.org/pdf/2112.07085#page=5","locator":"§3 Thms 3.3, 3.7–3.8, Example 5.3","relation":"near","finding":"标量量为 M1(C(Z)^⊥,C(S)^⊥)，一般代数等式与 footprint 下界可用。","gap":"一般下界会有严格差距。总次数族的等号不覆盖任意 Z。"},
+    {"id":"affine","title":"Relative generalized Hamming weights of affine Cartesian codes","access":"text","url":"https://d-nb.info/1214237355/34","locator":"Theorem 4.3","relation":"excluded","gap":"给定两层总次数 u1,u2，不允许任意删换单项式。"},
+    {"id":"GGHR","title":"Galindo, Geil, Hernando, Ruano, Improved constructions of nested code pairs","access":"text","url":"https://uvadoc.uva.es/bitstream/handle/10324/31722/IEEE2018eprint1.pdf?isAllowed=y&sequence=1#page=8","locator":"§II Thm 16, relative Feng–Rao bounds","relation":"near","finding":"给定单项式序与嵌套指数集，估计原码及对偶码的相对参数。","gap":"只给下界。这里重选基，使非零坐标上按模 q−1 加法配对。"},
+    {"id":"FengRao","title":"arXiv:1307.3107","access":"text","url":"https://arxiv.org/pdf/1307.3107#page=25","locator":"§8 Defs 41–42, Thm 43","relation":"ingredient","finding":"对偶码按首个非零矩和较早的零矩给出带例外 μ-property 的重量下界。","gap":"可用其三角配对思路，没有全部成功指数集的反向分类。"},
+    {"id":"IndexSum","title":"De Terán, Dopico, Mackey, Spectral Equivalence of Matrix Polynomials and the Index Sum Theorem","access":"text","url":"https://gauss.uc3m.es/fdopico/papers/laa2013-speceq.pdf#page=38","locator":"§6 Lemmas 6.1, 6.3 and Index Sum Theorem","relation":"stronger","finding":"任意域矩形矩阵铅笔的有限和无穷初等因子总次数不超过正规秩。把 B+λC 在 B 满秩子块上压缩，非零有限点的秩降之和不超过 rk C。","gap":"只管单块线性铅笔，不含字典分类。"},
+    {"id":"QCN","title":"Quantitative Combinatorial Nullstellensatz","access":"snippet","url":"https://citeseerx.ist.psu.edu/document?doi=c7a96a9abc37942577499e08bee479e265cdac27&repid=rep1&type=pdf#page=2","locator":"introduction referring to Thm 3.3","relation":"excluded","gap":"插值公式，未用作本分类证据。"}
+  ],
+  "argument":[
+    "令 n=q−1，H=(Fq*)^m。仿射全格上的不同单项式行独立。S 中无其他 t 的模 n 代表时，环面上的权 y^(−t)/W 已得 e_t。若漏指数类 b，换权为 (y^(−t)−y^(−b))/W，恒以 y=1 少一项。于是每类一代表，H 是列基。内点条件可放宽到此无碰撞前提。",
+    "对边界列，在此基下分量逐个除以 e_t 的相应分量。任两非零比值相同则新列一次消掉两基列，违背自由元。只令第 j 坐标为零，其他取一，所得比值为 y_j^t_j 乘其余坐标上的一个非零单项式和 Fourier 变换。被变换的是指示函数，标出第 j 指数取 0 的代表。若它非空，必有 gcd(t_j,n)=1，且变换支撑只有一点。逆变换表明指示函数处处非零，所以第 j 上全选 0。两坐标都如此时，双零边界列给出至少 n² 个非零比值，矛盾。",
+    "T 由环面逆变换即得。T_j 可先用幂置换第 j 变量将 t_j 送至 n−1。第 j 坐标左指数 a=0,...,n−1，右指数 n−1−a，其余坐标在 1,...,n 内按加法逆元配对使和模 n 为目标。矩阵块矩三角形的 W 个对角块都是 M_t，秩至少 W rk M_t；逐点分解又至多为 Σ rk A_x。另一法对其余坐标逆变换后在单坐标上用 IndexSum。"
+  ],
+  "next":"检查允许额外指数时代表有碰撞的最小反例。单独比较自由元与矩阵不等式，避免把标量到矩阵的蕴含推广到任意字典。"
+}

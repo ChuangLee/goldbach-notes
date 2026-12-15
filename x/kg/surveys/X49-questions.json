@@ -1,0 +1,153 @@
+{
+  "id": "X49-questions",
+  "date": "2026-12-15",
+  "question": "知道原始列或仅询问指定的恢复价格，分别能检出哪些单坏位？",
+  "targets": [
+    "X49",
+    "X46",
+    "term:turn-experiment"
+  ],
+  "aliases": [
+    "Cox-Nagata",
+    "odd subset determinants",
+    "halved cube",
+    "distance two cliques",
+    "extended Hamming",
+    "circuit hyperplane",
+    "matroid oracle",
+    "interpolation bases"
+  ],
+  "queries": [
+    "Sturmfels Xu odd determinant",
+    "single bad matroid basis testing",
+    "diameter two anticodes",
+    "repair capacities testing",
+    "见 reviews/prior.json queries"
+  ],
+  "scope": "固定投影方向，非交互线性，判定全好。原始列隐藏。只许读取指定的答案。大域或单坏可实现。",
+  "next": "补查不许混合所有条带或固定物理网络单次价格时最优划分和一般长度的峰值。",
+  "facts": [
+    {
+      "id": "determinant",
+      "grade": "推过",
+      "relation": "component",
+      "statement": "奇集行列式有 Cox–Nagata 生成元前例。各单项式系数是两个 Vandermonde 行列式的带号乘积。每个指定单坏都能在同一组斜率上实现。",
+      "scope": "n≥4，域无限或大小至少 2^(n−1) 足够。",
+      "locator": "RESULTS.md 单坏位，Sturmfels–Xu (17)–(19)，COSW Prop.4.6，reviews/prior.json",
+      "sources": [
+        "X49",
+        "il:c01b69",
+        "paper:X49-Q-CT",
+        "paper:X49-Q-SX",
+        "paper:X49-Q-COSW",
+        "paper:X46-F-PBNA"
+      ],
+      "steps": [
+        {
+          "from": "fact:X46-lift.capacity",
+          "kind": "translate",
+          "move": "用奇集基的非零行列式编码所有可分解的容量响应。",
+          "guard": "方向各异，原始列没有公开。"
+        }
+      ]
+    },
+    {
+      "id": "price",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "全好路径中每个带价容量问能检的单坏位两两对称差二。任意这样的团都可合问。最坏精确问数等于最小团分割数，n 为二的幂时是 2^(n−1)/n−1。",
+      "scope": "问 r、逐助手容量与非负价格，答可行性和最优值。只判全真。含例外四元团与多坏。",
+      "locator": "RESULTS.md 一问到底能暴露什么，reviews/adversary.json、economy.json、prior.json",
+      "sources": [
+        "X49",
+        "il:b22953",
+        "paper:X49-Q-IKV",
+        "paper:X49-Q-BK",
+        "paper:X49-Q-BC",
+        "paper:X49-Q-SW",
+        "paper:X49-Q-FV"
+      ],
+      "steps": [
+        {
+          "from": "fact:X49-questions.determinant",
+          "kind": "derive",
+          "move": "先沿全真路径找每问中必要的敏感基，再用其负载合成一问。",
+          "guard": "允许全真与全部单坏，答案不透露方案。"
+        }
+      ]
+    },
+    {
+      "id": "curve",
+      "grade": "推过",
+      "relation": "boundary",
+      "statement": "仅能选保留集但返回全部 r 的无限容量等单价曲线，需逐个检验所有 M 个奇集。允许逐次改变单价会降低次数。",
+      "scope": "M=2^(n−1)−n。读矩阵或读最优方案会改变问题。",
+      "locator": "RESULTS.md 表一，reviews/prior.json claims alternative",
+      "sources": [
+        "X49",
+        "il:743821"
+      ],
+      "steps": [
+        {
+          "from": "fact:X49-questions.price",
+          "kind": "branch",
+          "move": "取消逐节点预算，改为整条费用曲线，重新判断对单坏输入的敏感性。",
+          "guard": "等单价。"
+        }
+      ]
+    },
+    {
+      "id": "resources",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "八节点的 120、15、64 问方案在全真时均用 192 条带、504 份下载量。三条带单次上限时 64 问最优。",
+      "scope": "GF257，8 个固定方向、124 个实际输入。条带和负载是问题对应的恢复成本。",
+      "locator": "cases.json prices,checked；reviews/economy.json",
+      "sources": [
+        "X49",
+        "il:84a312"
+      ],
+      "steps": [
+        {
+          "from": "fact:X49-questions.price",
+          "kind": "test",
+          "move": "核对启动次数和总负载，再压单次峰值。",
+          "guard": "最优值接口的实际运行时间另算。"
+        }
+      ],
+      "measure": {
+        "metric": "queries",
+        "target": {
+          "goal": "八节点全好"
+        },
+        "domain": {
+          "slice": "峰值三条带"
+        },
+        "file": "experiments/X49/cases.json",
+        "sha256": "32549289da0203df6f53ebf29d7a60fb3d2d23a8f89edad1eb45fbd7b2738d7a",
+        "at": [
+          "prices",
+          "peak3",
+          "queries"
+        ],
+        "value": 64
+      }
+    }
+  ],
+  "reading_log": {
+    "read": [
+      "paper:X49-Q-BC",
+      "paper:X49-Q-BK",
+      "paper:X49-Q-COSW",
+      "paper:X49-Q-CT",
+      "paper:X49-Q-FV",
+      "paper:X49-Q-IKV",
+      "paper:X49-Q-SW",
+      "paper:X49-Q-SX"
+    ],
+    "reused": [
+      "paper:X46-F-PBNA"
+    ],
+    "pending": []
+  }
+}

@@ -1,0 +1,416 @@
+{
+ "id": "X46/verify-j",
+ "grade": "推过",
+ "scope": "本轮内部只读 reviews/interpolation.md §§1–5。独立复核 J、均分、容量割与查新。",
+ "verdict": "成立。先删零列、合并非零平行类并相加容量。原非零平行列也可保留为平行副本。原始零列若列入容量总和，均分结论有反例。",
+ "assumptions": [
+  "任意域 F，固定有限列 v_i=(q_i,g_i) 张满 F³，h=e₃ 的最短标量表示要三列。删零合并后 q_i≠0，射影方向两两不同。同一固定码 r 份并列，r≥1，c_i 为非负整数。",
+  "助手 i 读 r 个同列编码符号，可发送至多 c_i 个任意 F 线性组合，中心一次线性恢复 h 的 r 个符号。等价于 Σv_i⊗A_i=h⊗I_r 且 rank A_i≤c_i。任意线性组合可按秩分解实现。没有引入跨节点中继、改存储码、非线性编码或额外子域分拆。",
+  "平行列相加的系数秩至多原秩之和，反向将一个矩阵作秩一分解，按各自容量拆给原列并补缩放。允许 c_i>r，不影响上限可行性。r=0 独立取空分拆与零费用。",
+  "E_s 的第 i 列为 (u_s(q_i),g_i u_{s−1}(q_i))，s≥1。E_s 的基专指 2s+1 个独立列，行秩不足时没有合格基。"
+ ],
+ "proof": [
+  "充分性。将 r 分拆成正长 s_j。对每个 E_{s_j} 的选定基直接应用 interpolation.md §3 对该子集的构造，得到标记在这 2s_j+1 个地址上的秩一矩阵解。逐地址直和，秩恰为被选次数。此步在原域内。",
+  "必要性。对可行解记 a_i=rank A_i。必要时只在下界扩域 F(u)，取能同时使第一坐标非零的商基，将 q_i 归一为 (1,z_i)。E_s 的可逆行变换与非零列缩放保留每个子集的秩。每个 E_i 维数 a_i。按 §2 记 C=im Y，T,G 在 E_i 上乘 z_i,g_i，W=C+TC⊆ker X 且 XGY=I_r。故 dim C=r，G 在 C 上单射，GC∩W=0。",
+  "令 C_j={c∈C:T^a c∈C,0≤a≤j}。该降链最终为零。若某层稳定，则 C_j=C_{j+1} 给非零 T 不变子空间，用各 z_i 的插值投影取到非零的单一方向分量 c。由于 Gc=g_i c∈C，违背 GC∩C=0 与单射性。此处稳定层取非零时才产生矛盾。",
+  "T 诱导 C_j/C_{j+1}→C_{j-1}/C_j 的单射，j≥1。由最深层向上，先保留上一步代表的 T 像，再在本层补足商基。每个新补的代表 y 在第 s−1 层开启长度 s 的链。全部 T^a y（0≤a<s）给 C 的基。最后 T:C/C₁→W/C 是同构，于是各链再加 T^s y 给 W 的基。额外各添 G T^a y（0≤a<s），由 GC 与 W 直和得一组独立向量。链长和 r，链数 b=dim(W/C)，总列数 2r+b≤Σa_i。",
+  "按链并排写这组列。在 E_i 的任一行坐标 t 上，一条链对应 y_{it}·(1,z_i,…,z_i^s,g_i,…,g_i z_i^{s−1})。取满秩方形子式，按链分列作 Laplace 展开。至少一个不重复同行的划分给每个链块非零行列式。故每链选出了原 E_s 的一个基。同一助手在同一链中出现两次会使两行成比例。不同链合计最多用 a_i≤c_i 次。原域内各对应子式都非零。这里只替换为容量不增的分拆修复，无须断言原 A_i 本身可同时分块。",
+  "固定链长时的精确割。对每个助手建 c_i 个平行副本，对每条链在此共用地集上取一份 E_s 列拟阵。拟阵并的秩公式给出充要条件 c(Sᶜ)≥Σ_j d_{s_j}(S)，对所有方向集 S，其中 d_s(S)=2s+1−rank E_s|_S。副本子集补齐同方向全部副本只会加严该割。零容量方向纳入 S 只能使条件变弱。秩公式本身见 Chekuri 定理 15.5。",
+  "凸性。任取非空 S，定义 L_s=ker (E_s|_S)^T，即次数 (s,s−1) 的齐次对 (P,D)，满足 P=gD 于 S。令 H_{−1}=0，L₀=0。取独立线性式 ℓ,m，使 ℓ 在 S 处处非零，必要时在纯超越扩域。乘 m 诱导 L_s/ℓL_{s−1}↪L_{s+1}/ℓL_s。若 m(P,D) 可被 ℓ 整除，则 (P,D) 本身可除，除后仍满足 S 的条件。故 Δd_s 递增。L_s/ℓL_{s−1} 注入对应环境商，维数至多 2，故差分只取 0、1、2。",
+  "均分。总容量记 Ctot。若有 b₀ 条可行链，则 b₀≤b=min(r,Ctot−2r)。用 0 补到 b 条，对每个非空 S 以 d₀=0 和凸性将最长最短拉平到长度相差至多一，所有割右边均不增加。空集割单独检查 2r+b≤Ctot。b≤0 时 r>0 不可行。结论还适用于闭区间 [b₀,b] 内任何整数条数。"
+ ],
+ "cuts": {
+  "result": "对非空 S（已合并方向），令 k_S 是 §1 式 (1) 限制在 S 上的最小 d≥0。无需假设局部张满。给定 1≤b≤r，存在恰 b 条的分拆 iff 下列不等式全成立。",
+  "all": [
+   "Σc_i ≥ 2r+b",
+   "c(Sᶜ) ≥ r−b k_S",
+   "c(Sᶜ) ≥ 2r−b(|S|−1)"
+  ],
+  "why": "首个正缺秩阶为 s=k_S+1。维数计数给 k_S≤⌊(|S|−1)/2⌋，该阶 D=0 不会给更早的关系（若 |S|=1 也可直接选 D≠0）。s≥|S|−1 时齐次插值使 d_s=2s+1−|S|。整数差分只能从 0 增到 1 再增到 2，允许同时跳。因此 d_s=(s−k_S)_++(s−(|S|−1−k_S))_+。均分时每个整数阈值 j 有 Σ(s_l−j)_+=(r−bj)_+，用 k_S≤|S|−1−k_S 得两项正部之和为 max(0,r−bk_S,2r−b(|S|−1))。",
+  "bandwidth": "若有可行 b，则最小总下载为 2r+最小可行 b。每个原解都能抽出逐助手秩不增加的基分拆，故同一描述也可用于非负价格。异构价格要对实际基的加权成本求最小，不能只按链数定价。",
+  "guard": "均分保证上界可行。对精确使用每个助手给定次数的强版本，抽取过程中会丢掉冗余坐标，不能直接据此断言。"
+ },
+ "counterexample": {
+  "dropped": "未在计算 b 前删去零列。",
+  "data": "F₅，r=2。五个 v_z=(1,z,z³)，z 遍历全域，另有一零列。六列各一格容量。",
+  "witness": "五个非零列的 E₂ 是 0,…,4 次 Vandermonde。取 A_z=[[-z,−1],[−z²,−z]]，秩全为 1。直接求和得 ΣA_z=ΣzA_z=0、Σz³A_z=I₂。计零列会得到 b=2，需要两组三列基，五个可用槽不足。删掉零列后 b=1。",
+  "interpretation": "这是用于输入清洗的去条件例。原 §1 规范保留非零列时 J 通过。"
+ },
+ "numerical": {
+  "grade": "数值",
+  "description": "固定 z 遍历 F_q，q_i=(1,z)，g_i=z^power。每个 c_i 遍历 0,…,r。先逐链逐基合并用量，再枚举每种链长、均分和两条割。q=5 时对两个自由 2×2 矩阵的 q^8 种赋值直接回代，逐项检查三条矩阵等式与所有预算可行性。q=7 只比较基分拆、均分和割。首次脚本把助手编号到数组轴的顺序颠倒，已更正并补充矩阵等式校验。",
+  "interpretation": "q=7，g=z⁴，3+1 仅覆盖 15795 个预算，2+2 覆盖 35964 个。两组联合仍为 35964。q=5 两个配置直接枚举共计 781250 个解。",
+  "results": [
+   {
+    "q": 5,
+    "power": 2,
+    "r": 2,
+    "budgets": 243,
+    "feasible": 96,
+    "each": {
+     "(2,)": 0,
+     "(1, 1)": 96
+    },
+    "balanced": [
+     0,
+     96
+    ],
+    "bases": [
+     10,
+     0
+    ],
+    "direct": 390625,
+    "profiles": 96
+   },
+   {
+    "q": 5,
+    "power": 3,
+    "r": 2,
+    "budgets": 243,
+    "feasible": 79,
+    "each": {
+     "(2,)": 32,
+     "(1, 1)": 78
+    },
+    "balanced": [
+     32,
+     78
+    ],
+    "bases": [
+     8,
+     1
+    ],
+    "direct": 390625,
+    "profiles": 79
+   },
+   {
+    "q": 7,
+    "power": 4,
+    "r": 4,
+    "budgets": 78125,
+    "feasible": 50850,
+    "each": {
+     "(4,)": 0,
+     "(3, 1)": 15795,
+     "(2, 2)": 35964,
+     "(2, 1, 1)": 47763,
+     "(1, 1, 1, 1)": 49593
+    },
+    "balanced": [
+     0,
+     35964,
+     47763,
+     49593
+    ],
+    "bases": [
+     27,
+     15,
+     1,
+     0
+    ]
+   },
+   {
+    "q": 7,
+    "power": 5,
+    "r": 4,
+    "budgets": 78125,
+    "feasible": 58114,
+    "each": {
+     "(4,)": 0,
+     "(3, 1)": 0,
+     "(2, 2)": 32400,
+     "(2, 1, 1)": 48070,
+     "(1, 1, 1, 1)": 56594
+    },
+    "balanced": [
+     0,
+     32400,
+     48070,
+     56594
+    ],
+    "bases": [
+     32,
+     15,
+     0,
+     0
+    ]
+   }
+  ],
+  "replay": "Python 3、NumPy 2.2.6。将 python 数组以换行相接后执行，逐行 JSON 应与 results 相同。",
+  "python": [
+   "from itertools import product,combinations",
+   "import json",
+   "import numpy as np",
+   "def pivot(M,q):",
+   " A=M.copy()%q;row=0;cols=[]",
+   " for col in range(A.shape[1]):",
+   "  i=next((i for i in range(row,A.shape[0]) if A[i,col]),None)",
+   "  if i is None:continue",
+   "  A[[i,row]]=A[[row,i]]",
+   "  A[row]=A[row]*pow(int(A[row,col]),-1,q)%q",
+   "  for x in range(A.shape[0]):",
+   "   if x!=row:A[x]=(A[x]-A[x,col]*A[row])%q",
+   "  cols.append(col);row+=1",
+   " return cols,A",
+   "def E(q,g,s):",
+   " z=np.arange(q)",
+   " return np.array([z**k%q for k in range(s+1)]+[(g*(z**k))%q for k in range(s)])",
+   "def profiles(q,g):",
+   " A=E(q,g,1)",
+   " piv,R=pivot(np.column_stack((A,np.array([0,0,1]))),q)",
+   " assert len(piv)==3 and piv[-1]<q",
+   " free=sorted(set(range(q))-set(piv))",
+   " # q=5 yields exactly two free 2x2 matrices.",
+   " assert len(free)==2",
+   " v=np.arange(q**8)",
+   " F=np.array([(v//q**i)%q for i in range(8)],dtype=np.int16).reshape(2,4,-1)",
+   " Y=np.zeros((q,4,len(v)),dtype=np.int16)",
+   " Y[free]=F",
+   " for i,j in enumerate(piv):",
+   "  Y[j]=(R[i,-1]*np.array([1,0,0,1])[:,None]-R[i,free[0]]*F[0]-R[i,free[1]]*F[1])%q",
+   " for i in range(3):",
+   "  for j in range(4):",
+   "   assert np.all((A[i]@Y[:,j,:])%q==(1 if i==2 and j in (0,3) else 0))",
+   " rk=np.any(Y,axis=1).astype(np.int8)+(Y[:,0]*Y[:,3]%q!=Y[:,1]*Y[:,2]%q)",
+   " ids=np.sum(rk.astype(np.int64)*(3**np.arange(q-1,-1,-1))[:,None],axis=0)",
+   " ok=np.bincount(ids,minlength=3**q).reshape((3,)*q)",
+   " distinct=np.count_nonzero(ok)",
+   " for j in range(q):ok=ok.cumsum(axis=j)",
+   " return ok,distinct",
+   "def check(q,d,r):",
+   " g=np.arange(q)**d%q",
+   " M={i:E(q,g,i) for i in range(1,r+1)}",
+   " def subset(v):return [i for i in range(q) if v>>i&1]",
+   " S=np.array([[int(i not in subset(v)) for i in range(q)] for v in range(1,1<<q)])",
+   " K=[];J=[]",
+   " for v in range(1,1<<q):",
+   "  I=subset(v);K.append(next(s-1 for s in range(1,r+2) if len(pivot(E(q,g,s)[:,I],q)[0])<2*s+1))",
+   "  j=len(I)-1-K[-1];J.append(len(I)-1)",
+   "  for s in range(1,r+1):",
+   "   h=2*s+1-len(pivot(E(q,g,s)[:,I],q)[0])",
+   "   assert h==max(0,s-K[-1])+max(0,s-j)",
+   " K=np.array(K);J=np.array(J)",
+   " cap=np.array(list(product(range(r+1),repeat=q)),dtype=np.int16)",
+   " # Enumerate possible E_s bases and build exact consumption vectors of every chain size profile.",
+   " bases={}",
+   " for s,B in M.items():",
+   "  bases[s]=[np.array([int(j in I) for j in range(q)]) for I in combinations(range(q),2*s+1)",
+   "            if len(pivot(B[:,I],q)[0])==2*s+1]",
+   " def part(n,top):",
+   "  if n==0:yield ();return",
+   "  for s in range(min(n,top),0,-1):",
+   "   for tail in part(n-s,s):yield (s,)+tail",
+   " masks={};counts={}",
+   " for v in part(r,r):",
+   "  cost={tuple(0 for i in range(q))}",
+   "  for s in v:cost={tuple(a+b) for a in cost for b in bases[s]}",
+   "  ok=np.zeros([r+1]*q,dtype=bool)",
+   "  for u in cost:ok[u]=True",
+   "  for k in range(q):ok=np.maximum.accumulate(ok,axis=k)",
+   "  masks[v]=ok.ravel();counts[str(v)]=int(ok.sum())",
+   " allok=np.logical_or.reduce(list(masks.values()))",
+   " maxok=np.zeros(len(cap),dtype=bool)",
+   " byb=[]",
+   " for b in range(1,r+1):",
+   "  eq=tuple((r+b-1-i)//b for i in range(b))",
+   "  ok=masks[eq]",
+   "  mix=np.logical_or.reduce([v for u,v in masks.items() if len(u)==b])",
+   "  assert np.array_equal(ok,mix)",
+   "  need=np.maximum(r-b*K,2*r-b*J)",
+   "  for l in range(0,len(cap),10000):",
+   "   sl=cap[l:l+10000]",
+   "   cuts=(sl.sum(axis=1)>=2*r+b)&(sl@S.T>=need).all(axis=1)",
+   "   assert np.array_equal(cuts,ok[l:l+10000])",
+   "  maxok|=ok&(np.minimum(r,cap.sum(axis=1)-2*r)==b)",
+   "  byb.append(int(ok.sum()))",
+   " assert np.array_equal(maxok,allok)",
+   " out=dict(q=q,power=d,r=r,budgets=len(cap),feasible=int(allok.sum()),each=counts,balanced=byb,",
+   "          bases=[len(v) for v in bases.values()])",
+   " if q==5:",
+   "  vals,k=profiles(q,g)",
+   "  assert np.array_equal(vals.ravel()>0,allok)",
+   "  out.update(direct=5**8,profiles=k)",
+   " return out",
+   "for a in [(5,2,2),(5,3,2),(7,4,4),(7,5,4)]:print(json.dumps(check(*a)),flush=True)"
+  ]
+ },
+ "prior": {
+  "judgment": "已读前例分别覆盖线性修复的秩表示、干扰对齐、扩域下的标量码、异构下载的分层构造和给定链长时的拟阵并。最接近 Patra–Barg 的构造允许重新选择不同 MSR 内码。未在已核段落中见到固定三维自由列、任意整数预算下的逐助手支配性分拆，以及只需均分长度的充要判据。",
+  "distinction": "J 的关键量词是先固定原域的同一三维生成列并复制 r 次，一个预给目标，逐助手线性下载容量。任意 MDS 阵列码、重新挑扩域乘子、改变存储码、兼顾全部故障、异构中继或渐近信息论容量分别改变了量词。J 本身也允许除 h 以外的三列线性相关。",
+  "local": [
+   "每个帮手限额的三维线性修复是否总能拆成等长或仅差一条带的插值基",
+   [
+    "88c9d7",
+    "a50f83",
+    "1ee7f8",
+    "9d6ccc",
+    "f93804"
+   ],
+   [
+    "e7ebf1",
+    "3f8876",
+    "456880",
+    "9e5d2c",
+    "136c11"
+   ],
+   [
+    "repair bandwidth",
+    "matroid union",
+    "分层下载",
+    "interference alignment",
+    "capacity weighted MDS",
+    "线性修复"
+   ]
+  ],
+  "read": [
+   [
+    "Guruswami–Wootters · Repairing Reed-Solomon Codes",
+    "https://arxiv.org/pdf/1509.04764#page=9",
+    "§4 Theorem 4，页 9，第 479–502 文本行",
+    "线性修复由对偶码字的目标满维及各处子域维数总和刻画。若生成系数已在基域，扩域符号可等同并列条带。该定理陈述为 MDS 码的总带宽，逐点维数作为输入。"
+   ],
+   [
+    "Shanmugam 等 · A Repair Framework for Scalar MDS Codes",
+    "https://arxiv.org/pdf/1312.2135#page=5",
+    "定理 1 开头、定理 2 第 7 页",
+    "标量码的修复矩阵与干扰秩。定理 2 的图条件特指系统 (n,n−2) 码、次数 2r 的有限域与指数 r 的子域。"
+   ],
+   [
+    "Liu–Wu · Linear Exact Repair in MDS Array Codes",
+    "https://arxiv.org/pdf/2604.04519#page=7",
+    "页 7–8，Repair bandwidth 与 repair subspaces，文本 251–255、318–334",
+    "固定阵列码每处秩及子空间交的表达。MDS 全局下界与固定重复标量码的容量可行集需分开。"
+   ],
+   [
+    "Shah 等 · Interference Alignment in Regenerating Codes for Distributed Storage",
+    "https://arxiv.org/pdf/1005.1634#page=5",
+    "贡献说明第 5 页、定理 1 起首第 7 页",
+    "精确 MSR 的干扰对齐必要性及单节点 cut-set 讨论。此处仅核范围。"
+   ],
+   [
+    "Suh–Ramchandran · On the Existence of Optimal Exact-Repair MDS Codes for Distributed Storage",
+    "https://arxiv.org/pdf/1004.4663#page=10",
+    "页 10 符号扩展、页 17 定理 1",
+    "通过向量线性码、足够多的子符号和足够大的域构造码。未核整个证明，比较声明中的自由度。"
+   ],
+   [
+    "Patra–Barg · Generalized regenerating codes and node repair on graphs",
+    "https://arxiv.org/pdf/2405.11714#page=6",
+    "页 2 文本 57–75、页 6 Construction II.1、Propositions II.2–II.3",
+    "给出非均匀 β_j，按排序后的下载差分层堆叠、各层选择不同修复度的 MSR 码。该构造选择编码方案，支持任意下载量指派。J 的原码输入已经固定。"
+   ],
+   [
+    "Qu–Zhang–Wang · Asymmetric Regenerating Codes for Heterogeneous Distributed Storage Systems",
+    "https://opendl.ifip-tc6.org/db/conf/wiopt/wiopt2018/1570420384.pdf#page=3",
+    "摘要、定理 1 跨页 3–4",
+    "可分配不同下载量与修复度，优化参数阈值，达到性通过网络码。"
+   ],
+   [
+    "Tang 等 · Balancing Repair Bandwidth and Sub-Packetization in Erasure-Coded Storage via Elastic Transformation",
+    "https://www.cse.cuhk.edu.hk/~pclee/www/pubs/infocom23et.pdf#page=2",
+    "页 1 摘要、页 2 第 121–125 文本行",
+    "给出多个条带同编码的原始模型。其方案改变基础编码形成新码。"
+   ],
+   [
+    "Sun · Capacity Meets the Four Subspace Problem",
+    "https://arxiv.org/pdf/2610.42023#page=1",
+    "摘要第 4–20 文本行",
+    "固定观察与目标，三助手四条线在二维中的交比。区分原域线性、素域线性与一般零错码。"
+   ],
+   [
+    "Sun · Capacity of Generic Symmetric Distributed Linear Computation",
+    "https://arxiv.org/pdf/2611.09636#page=6",
+    "页 1 摘要、页 6 定理 1 起首",
+    "研究随机一般位置与对称参数的渐近容量。"
+   ],
+   [
+    "Chekuri · Combinatorial Optimization",
+    "https://courses.physics.illinois.edu/cs586/sp2022/main.pdf#page=182",
+    "§15.3 定理 15.5，式 15.4",
+    "多拟阵并秩公式，直接给出固定分拆、容量复制之后的割。"
+   ]
+  ],
+  "limited": [
+   [
+    "Generalization of Minimum Storage Regenerating Codes for Heterogeneous Distributed Storage Systems",
+    "https://i4ai.org/hanyunghsiang/IT2024.pdf#page=1",
+    "检索摘要提及异构按符号价格与 MSR 分层构造，PDF 正文工具未能打开。"
+   ],
+   [
+    "同篇书目",
+    "https://www.researchgate.net/publication/379416852_Generalization_of_Minimum_Storage_Regenerating_Codes_for_Heterogeneous_Distributed_Storage_Systems",
+    "只看摘要片段。"
+   ],
+   [
+    "On Optimal Heterogeneous Regenerating Codes",
+    "https://arxiv.org/abs/1607.06313",
+    "只见结果题名，未作数学判断。"
+   ],
+   [
+    "Product Matrix MSR Codes with Bandwidth Adaptive Exact Repair",
+    "https://arxiv.org/abs/1708.03402",
+    "只见检索信息，未核可变修复度条件。"
+   ],
+   [
+    "Exact Minimum Extension Degrees for Reed Solomon Codes under Linear and Nonlinear Repair at the Cut Set Bound",
+    "https://borowiecki.dev/pdf/2610.34377#page=1",
+    "仅见摘要片段，主题为达到 cut-set 所需的最小扩域次数。"
+   ]
+  ],
+  "aliases": [
+   "linear exact repair",
+   "stripe / repeated scalar generator / multiple instances",
+   "interference alignment",
+   "symbol extension / vector linear",
+   "nonuniform download / heterogeneous link prices / asymmetric regenerating codes",
+   "stacking / layer-wise repair",
+   "distributed linear computation",
+   "matroid union"
+  ],
+  "searches": [
+   "\"repair bandwidth\" \"stripes\" \"scalar MDS\" repair across stripes vector-linear parallel Reed Solomon",
+   "\"repair\" \"multiple stripes\" \"Reed-Solomon\" repair bandwidth cross-stripe simultaneous same failed node vector codes",
+   "\"repair bandwidth\" \"interference alignment\" \"k=3\" scalar MDS vector extension repair code subpacketization",
+   "\"Linear repair\" scalar code \"stripes\" extension field Reed-Solomon multiple codewords repair bandwidth",
+   "\"repair bandwidth\" \"base field\" \"evaluation points\" \"Reed-Solomon\" extension field base-field MDS lower bound k=3",
+   "\"repair bandwidth\" \"scalar MDS codes\" \"extension\" repeated base-field vectors repair linear lower bound",
+   "\"repair bandwidth\" \"arbitrary\" helper heterogeneous bandwidth costs MDS code per helper linear repair",
+   "\"repair bandwidth\" \"subfield subcodes\" k dimension three linear repair codes",
+   "\"striped\" \"repair bandwidth\" Reed Solomon \"stripe\" array repair bandwidth stripe stacked",
+   "\"repair\" \"multiple codewords\" \"repair bandwidth\" MDS coding joint repair stripes single node distributed storage",
+   "repair bandwidth arbitrary per helper \"download\" nonuniform asymmetric MDS code linear repair download region",
+   "\"repair bandwidth\" \"matroid\" MDS code download linear regeneration heterogeneous helpers",
+   "\"heterogeneous\" \"bandwidth\" \"repair\" unequal amount helper nodes regenerating codes different amounts each helper repair costs distributed storage heterogeneous lambda",
+   "\"non-uniform\" \"repair bandwidth\" each helper regenerating codes unequal download heterogeneous regenerating codes optimal repair",
+   "\"asymmetric repair\" storage MDS code repair bandwidth different helpers heterogeneous \"repair\" storage costs",
+   "\"repair cost\" MDS storage arbitrary asymmetric \"download\" weights exact regenerating code per node minimum cost independent linear schemes",
+   "\"nonuniform\" \"download\" Reed-Solomon repair bandwidth optimal costs heterogeneous helpers GRS \"repair\" asymmetric rates",
+   "\"unbalanced\" repair bandwidth \"helper\" \"repair bandwidth\" minimum linear repair norm asymmetric amount helpers",
+   "\"matroid union theorem\" rank formula multiple matroids union Edmonds lecture notes pdf",
+   "\"repairing reed-solomon codes\" Guruswami Wootters \"Theorem 4\" linear repair field extension per helper",
+   "generic scalar linear code direct sum repair bandwidth stripe extension codes \"repair\" \"across\" fixed same code linear multiple copies",
+   "\"repair\" \"multiple stripes\" Reed-Solomon exactly \"across\" MDS code subpackets inter stripe repair parallel combine",
+   "\"repair framework for scalar MDS codes\" clique repair rates subfield \"repair\" arxiv",
+   "\"repair schemes\" \"rank\" MDS array codes exact \"interference\" lower bound Reed Solomon matrix linear multiplier dimensionality weighted",
+   "\"striping\" \"repair bandwidth\" MDS repair \"stripes\" piggybacking storage codes stacked identical instances",
+   "\"multiple instances\" \"repair bandwidth\" \"same\" \"stripe\" MDS piggybacking vector code \"repair\" stacked instances",
+   "\"stacked\" \"scalar\" repair MDS code transformed repair bandwidth instances same repeated scalar code RS repair bandwidth nodes",
+   "\"repair bandwidth\" code \"per-node\" unequal download heterogeneous storage \"MDS\" \"stacking\" linear finite field",
+   "\"distributed linear computation\" \"subspaces\" finite field linear coding \"Hua Sun\" arbitrary capacity vector rates points three-dimensional",
+   "\"distributed linear computation\" \"points\" linear block length subspaces three repair codes projective helper rank matrix",
+   "\"distributed linear computation\" \"MDS\" \"cross-ratio\" as linear capacity repair subspaces three dimensions arxiv",
+   "\"Generalization of Minimum Storage Regenerating Codes for Heterogeneous Distributed Storage Systems\" arxiv",
+   "\"repair\" \"heterogeneous\" generalized MSR codes data downloaded \"different\" helper bandwidth stacking codes per helper letter exact methods",
+   "\"repair\" \"download\" helper \"different amounts\" codes optimal distributed storage family non-uniform fixed bandwidth exact"
+  ],
+  "failedSearch": {
+   "literature_search": [
+    "MDS repair bandwidth heterogeneous helpers non-uniform asymmetric exact repair unequal bandwidth repair cost arbitrary repair traffic capacities per link fixed code striped RS",
+    "distributed codes striped exact linear repair capacity subpacketization Reed Solomon over same base field stacked stripes amortized communication",
+    "Kronecker pencil matroid bases tensor sum ranks linear repair locally recoverable codes bandwidth MDS extension"
+   ],
+   "status": "403，改用网页检索和论文原文。"
+  },
+  "unresolved": "未核到原文的 HMSR 正文、非编码语境下的 Kronecker 链分解与受容量约束的幂次评价拟阵组合。未作首创性判定。"
+ }
+}

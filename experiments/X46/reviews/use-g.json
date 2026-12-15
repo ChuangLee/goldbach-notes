@@ -1,0 +1,457 @@
+{
+ "id": "X46/use-g",
+ "grade": "数值",
+ "basis": "3f028e290c20046773bbfd3dfc67fa1a1b695af4",
+ "independent": "按给定 G、K 陈述独立重建，未读 amplify 实现。",
+ "decision": "G/K 精确计算放开地址约束的下界。二元域本例只需把三组分别求秩。保留它们检查漏掉了哪一项约束，停止用它们增加 X41 的真配对下界。",
+ "representative": [
+  {
+   "N": 2306,
+   "B": 4096,
+   "h": "I₂",
+   "mid": 3,
+   "relaxed": 6,
+   "reflection": 7,
+   "subset": 7,
+   "integer12": 14,
+   "visible": 29,
+   "kept": [
+    [
+     1153,
+     1153,
+     3,
+     3
+    ],
+    [
+     613,
+     1693,
+     3,
+     2
+    ],
+    [
+     523,
+     1783,
+     1,
+     3
+    ],
+    [
+     643,
+     1663,
+     3,
+     2
+    ]
+   ]
+  },
+  {
+   "N": 4358,
+   "B": 8192,
+   "h": "I₂",
+   "mid": 3,
+   "relaxed": 6,
+   "reflection": 7,
+   "subset": 9,
+   "integer12": 14,
+   "visible": 33,
+   "kept": [
+    [
+     2179,
+     2179,
+     3,
+     3
+    ],
+    [
+     1039,
+     3319,
+     1,
+     2
+    ],
+    [
+     1249,
+     3109,
+     1,
+     2
+    ],
+    [
+     1609,
+     2749,
+     3,
+     3
+    ],
+    [
+     1741,
+     2617,
+     2,
+     1
+    ]
+   ],
+   "menu": [
+    1,
+    2,
+    3,
+    4,
+    15
+   ]
+  }
+ ],
+ "observation": [
+  "用 experiments/X44/results.json 的固定模数、核向量，重建七列并核 SHA-256。只取前两列，标号 u=f₁+2f₂。X41 区间外、筛去的地址和零字位置都取 0。没有读取候选带的真素性。",
+  "固定 N，p=N/2。每个奇地址 a 的四位二元矩阵为 A_a=v(a)v(N−a)ᵀ，按行从低位编码，I₂=9。a≡p mod 4 的归中组 M，其余分为 a<p 的 L 与 a>p 的 R。三组矩均按 F₂ 求和。反射使 M 对称，R=Lᵀ。M 的对角向量恰为中点字 u=v(p)。",
+  "仅当 M=L=R=H 时调用 w=3 共同目标。给中、左、右的每个地址分别赋列 (1,1,1)、(1,0,0)、(0,1,0)。读数为 M+L,M+R,M，正好是 e₃⊗H。三种方向独立且 e₃ 为其和。K 的 D₁=x、P₂=xy 逐方向满足 gD₁=P₂，故 k=1。三方向代表构成 G 的列基，归一后只剩基方向。H=I₂ 时任意矩阵价 6。一般读数下三组分别求秩记 nominal，此时不调用共同目标结论。"
+ ],
+ "constraints": [
+  "只保留秩一反射形式，允许自由选择端点二值字，每个非零有序标签外积付一，原地址只需容得下所选配对。中点必须付 [u≠0]，剩余 M+uuᵀ 是交错二元矩阵。两维时它只能为 0 或 J=[[0,1],[1,0]]，后者一对 e₁,e₂ 实现且至少需两项。侧组取 L 的秩分解，另一侧由转置确定。于是精确最低价 reflect=[u≠0]+rank(M+uuᵀ)+2rank(L)。容量由原表可行保证。不存在中点的场合 u=0。",
+  "最小一组例是 u=(1,1) 与 e₁,e₂ 一对，M=I₂。任意矩阵价 2，强制反射价 3。若 M 仅秩一或 u=0，两维无此差。加上两个侧组的共同目标版得到 6 与 7。放开端点标签但只保留秩一，按秩分解即可取等，强制中点与转置才造成差值。",
+  "限定只删掉整个真实无序对，保留所选两端的实际字，求保持 M,L,R 的最小有序支撑 fixed。中点唯一，其他中组每对贡献 A⊕Aᵀ，左侧每对贡献 A，右侧自动。四位异或最短子集逐组求，重复项不会进入最短解。kept 各行是地址及两端的原字。它只证明给定标签中存在这个子集，删后并非原模数规则重新求值的整张表。",
+  "4358 左侧矩阵代码只取 {1,2,3,4,15}。不含 9，任意两项异或也不等于 9，恰可由 2⊕15⊕4 组成。故侧组至少花 6，中组花 3。2306 两个侧对就够。两例同三矩、同中点、同整数 C12 却有不同的最短子集。"
+ ],
+ "fair": [
+  "同一批两列先取并，再做普通非负卷积，就精确读出可见有序支持 visible。原先的整数 C12 也能直接作下界。fixed 要用知道哪些外积真实出现的额外信息，只界定保留投影的最短子集。没有从三个矩推出它。",
+  "第一段真实 1024 例，严格的公共 H 例 5，固定子集超过反射值 186，超过 C12 有 24。冻结规则迁移后真实 2048 例对应为 3、154、0。因共同矩相等筛选的批次单列为 commonGap，列出其中 reflect>nominal 的 N。在所有 3072 个真实 N 中 fixed 仅一次等于 visible。",
+  "moved 是单 N 的合成错位。在两端字均非零的非中点无序对内按左地址升序循环平移一位，整对保留低、高方向。它保留每个可见地址、反射、中点和整张无分组整数交叉计数，打乱组别。没有保持实际模数符号或跨 N 的同一字表。"
+ ],
+ "chronology": [
+  "先定头两列、模 4 中组和两侧，再扫 B=4096 查共同 H。首例 2306。",
+  "见到 2306 后追加最小迁移测试。预判在 B=8192 同一分组上，至少一个真实偶数 fixed>reflect。实测 154 例，首例 4102。共同矩版本 4358 也满足。",
+  "下一次只有在无法直接读两端标签、但已获三矩时才比较下界。最小区分试验是先隐藏 2306 与 4358 的侧表，另问侧表是否有 c 与 c⊕9 同时出现。两例答案分别为有、无。询问所需的取数单计。"
+ ],
+ "data": [
+  {
+   "B": 4096,
+   "moved": false,
+   "total": 1024,
+   "equal": 60,
+   "reflectGain": 59,
+   "commonGap": [
+    2306,
+    2918,
+    2942,
+    3326,
+    3386
+   ],
+   "firstCommon": [
+    {
+     "n": 2306,
+     "m": 9,
+     "l": 9,
+     "u": 3,
+     "equal": true,
+     "nominal": 6,
+     "reflect": 7,
+     "fixed": 7,
+     "visible": 29,
+     "c12": 14
+    }
+   ],
+   "commonDeletions": [
+    {
+     "n": 2918,
+     "m": 7,
+     "l": 7,
+     "u": 1,
+     "equal": true,
+     "nominal": 6,
+     "reflect": 7,
+     "fixed": 9,
+     "visible": 31,
+     "c12": 11
+    },
+    {
+     "n": 3386,
+     "m": 14,
+     "l": 14,
+     "u": 2,
+     "equal": true,
+     "nominal": 6,
+     "reflect": 7,
+     "fixed": 9,
+     "visible": 31,
+     "c12": 9
+    }
+   ],
+   "fixedGain": 186,
+   "firstFixed": [
+    {
+     "n": 2056,
+     "m": 0,
+     "l": 5,
+     "u": 0,
+     "equal": false,
+     "nominal": 2,
+     "reflect": 2,
+     "fixed": 4,
+     "visible": 18,
+     "c12": 5
+    }
+   ],
+   "maxGap": 6,
+   "gainOverC12": 24,
+   "commonOverC12": 0,
+   "equalUnion": 1
+  },
+  {
+   "B": 4096,
+   "moved": true,
+   "total": 1024,
+   "equal": 72,
+   "reflectGain": 49,
+   "commonGap": [
+    2474,
+    2722,
+    2986,
+    3506,
+    3578,
+    3602,
+    3998,
+    4006
+   ],
+   "firstCommon": [
+    {
+     "n": 2474,
+     "m": 14,
+     "l": 14,
+     "u": 2,
+     "equal": true,
+     "nominal": 6,
+     "reflect": 7,
+     "fixed": 7,
+     "visible": 29,
+     "c12": 13
+    }
+   ],
+   "commonDeletions": [
+    {
+     "n": 4006,
+     "m": 7,
+     "l": 7,
+     "u": 1,
+     "equal": true,
+     "nominal": 6,
+     "reflect": 7,
+     "fixed": 9,
+     "visible": 21,
+     "c12": 11
+    }
+   ],
+   "fixedGain": 176,
+   "firstFixed": [
+    {
+     "n": 2050,
+     "m": 6,
+     "l": 10,
+     "u": 0,
+     "equal": false,
+     "nominal": 4,
+     "reflect": 4,
+     "fixed": 10,
+     "visible": 24,
+     "c12": 12
+    }
+   ],
+   "maxGap": 6,
+   "gainOverC12": 26,
+   "commonOverC12": 1,
+   "equalUnion": 1
+  },
+  {
+   "B": 8192,
+   "moved": false,
+   "total": 2048,
+   "equal": 138,
+   "reflectGain": 97,
+   "commonGap": [
+    4282,
+    4358,
+    7262
+   ],
+   "firstCommon": [
+    {
+     "n": 4282,
+     "m": 9,
+     "l": 9,
+     "u": 3,
+     "equal": true,
+     "nominal": 6,
+     "reflect": 7,
+     "fixed": 7,
+     "visible": 35,
+     "c12": 14
+    }
+   ],
+   "commonDeletions": [
+    {
+     "n": 4358,
+     "m": 9,
+     "l": 9,
+     "u": 3,
+     "equal": true,
+     "nominal": 6,
+     "reflect": 7,
+     "fixed": 9,
+     "visible": 33,
+     "c12": 14
+    }
+   ],
+   "fixedGain": 154,
+   "firstFixed": [
+    {
+     "n": 4102,
+     "m": 0,
+     "l": 15,
+     "u": 0,
+     "equal": false,
+     "nominal": 2,
+     "reflect": 2,
+     "fixed": 4,
+     "visible": 34,
+     "c12": 14
+    }
+   ],
+   "maxGap": 6,
+   "gainOverC12": 0,
+   "commonOverC12": 0,
+   "equalUnion": 0
+  },
+  {
+   "B": 8192,
+   "moved": true,
+   "total": 2048,
+   "equal": 128,
+   "reflectGain": 104,
+   "commonGap": [
+    4178,
+    4946,
+    5666,
+    7142,
+    7286,
+    7394
+   ],
+   "firstCommon": [
+    {
+     "n": 4178,
+     "m": 7,
+     "l": 7,
+     "u": 1,
+     "equal": true,
+     "nominal": 6,
+     "reflect": 7,
+     "fixed": 7,
+     "visible": 31,
+     "c12": 15
+    }
+   ],
+   "commonDeletions": [],
+   "fixedGain": 130,
+   "firstFixed": [
+    {
+     "n": 4114,
+     "m": 6,
+     "l": 5,
+     "u": 0,
+     "equal": false,
+     "nominal": 4,
+     "reflect": 4,
+     "fixed": 6,
+     "visible": 32,
+     "c12": 14
+    }
+   ],
+   "maxGap": 6,
+   "gainOverC12": 0,
+   "commonOverC12": 0,
+   "equalUnion": 0
+  }
+ ],
+ "replay": "在仓库根使用 Python 3 标准库，连接 python 数组各行执行，输出应与 data 一致。",
+ "python": [
+  "from math import isqrt",
+  "from functools import reduce",
+  "from operator import xor",
+  "import json,hashlib,subprocess",
+  "def primes(a,b):",
+  " return [n for n in range(a,b+1) if all(n%d for d in range(2,isqrt(n)+1))]",
+  "def labels(row):",
+  " b=row[\"B\"]; s=row[\"setup\"]; z=s[\"z\"]; t=3*b//4",
+  " a=bytearray(b); vec=[int(c,16) for c in s[\"vectors_hex\"]]",
+  " for j,p in enumerate(primes(b+1,2*b)[:s[\"m\"]]):",
+  "  m=sum(((c>>j)&1)<<i for i,c in enumerate(vec))",
+  "  if not m:continue",
+  "  a=a.translate(bytes(v^m for v in range(256)))",
+  "  for i in range(1,(p+1)//2):",
+  "   r=i*i%p",
+  "   if r<t:a[r]^=m",
+  " assert len({a[p] for p in primes(z+1,s[\"U\"])})==1",
+  " a[:b//8+1]=bytes(b//8+1);a[t:]=bytes(b-t)",
+  " for d in primes(2,z):a[::d]=bytes(len(a[::d]))",
+  " assert hashlib.sha256(a).hexdigest()==s[\"words_sha256\"]",
+  " return [v&3 for v in a]",
+  "def outer(u,v):",
+  " return (v if u&1 else 0) | (v<<2 if u&2 else 0)",
+  "def tr(h):",
+  " return (h&9) | ((h&2)<<1) | ((h&4)>>1)",
+  "def rk(h):",
+  " return int(bool(h))+int(bool(h&1 and h&8)^bool(h&2 and h&4))",
+  "def encode(h):",
+  " return [[(h>>(2*i+j))&1 for j in [0,1]] for i in [0,1]]",
+  "def terms(cols,target):",
+  " cost={0:0}",
+  " for c in sorted(set(cols)):",
+  "  for h,k in list(cost.items()):",
+  "   cost[h^c]=min(cost.get(h^c,100),k+1)",
+  " return cost[target]",
+  "def case(a,n,moved):",
+  " p=n//2",
+  " slots=[i for i in range(1,p,2) if a[i] and a[n-i]]",
+  " pairs=[(a[i],a[n-i]) for i in slots]",
+  " if moved:pairs=pairs[-1:]+pairs[:-1]",
+  " middle=outer(a[p],a[p]);L=[];O=[]",
+  " for i,(u,v) in zip(slots,pairs):",
+  "  c=outer(u,v)",
+  "  if (i-p)%4==0:O.append(c^tr(c))",
+  "  else:L.append(c)",
+  " M=reduce(xor,O,middle); h=reduce(xor,L,0)",
+  " c12=int(bool(middle&2))+sum(int(bool(outer(u,v)&2))+int(bool(outer(v,u)&2)) for u,v in pairs)",
+  " nominal=rk(M)+2*rk(h)",
+  " reflect=int(bool(middle))+rk(M^middle)+2*rk(h)",
+  " fixed=int(bool(middle))+2*terms(O,M^middle)+2*terms(L,h)",
+  " visible=2*len(slots)+int(bool(middle))",
+  " assert nominal<=reflect<=fixed<=visible",
+  " assert reflect-nominal==int(bool(middle) and rk(M)==2)",
+  " return dict(n=n,m=M,l=h,u=a[p],equal=(M==h==tr(h)),nominal=nominal,reflect=reflect,fixed=fixed,visible=visible,c12=c12)",
+  "def report(a,moved):",
+  " B=len(a)",
+  " rows=[case(a,n,moved) for n in range(B//2+2,B+1,2)]",
+  " strict=[d for d in rows if d[\"equal\"] and d[\"reflect\"]>d[\"nominal\"]]",
+  " gaps=[d for d in rows if d[\"fixed\"]>d[\"reflect\"]]",
+  " return dict(B=B,moved=moved,total=len(rows),equal=sum(d[\"equal\"] for d in rows),",
+  "             reflectGain=sum(d[\"reflect\"]>d[\"nominal\"] for d in rows),",
+  "             commonGap=[d[\"n\"] for d in strict],firstCommon=strict[:1],",
+  "             commonDeletions=[d for d in strict if d[\"fixed\"]>d[\"reflect\"]],",
+  "             fixedGain=len(gaps),firstFixed=gaps[:1],maxGap=max(d[\"fixed\"]-d[\"reflect\"] for d in rows),",
+  "             gainOverC12=sum(d[\"fixed\"]>d[\"c12\"] for d in rows),",
+  "             commonOverC12=sum(d[\"fixed\"]>d[\"c12\"] for d in strict),",
+  "             equalUnion=sum(d[\"fixed\"]==d[\"visible\"] for d in rows))",
+  "bands=json.loads(subprocess.check_output([\"git\",\"show\",\"3f028e2:experiments/X44/results.json\"]))[\"bands\"]",
+  "data=[]",
+  "for row in bands[:2]:",
+  " a=labels(row)",
+  " if row[\"B\"]==4096:",
+  "  keep={523,613,643,1153}",
+  "  sub=[v if i in keep or 2306-i in keep else 0 for i,v in enumerate(a)]",
+  "  assert [a[i] for i in sorted(keep)]==[1,3,3,3]",
+  "  assert [a[2306-i] for i in sorted(keep)]==[3,2,2,3]",
+  "  d=case(sub,2306,False)",
+  "  assert d[\"m\"]==d[\"l\"]==9 and d[\"visible\"]==7",
+  " if row[\"B\"]==8192:",
+  "  keep={1039,1249,1609,1741,2179}",
+  "  sub=[v if i in keep or 4358-i in keep else 0 for i,v in enumerate(a)]",
+  "  assert [a[i] for i in sorted(keep)]==[1,1,3,2,3]",
+  "  assert [a[4358-i] for i in sorted(keep)]==[2,2,3,1,3]",
+  "  side={outer(a[i],a[4358-i]) for i in range(1,2179,2) if (i-2179)%4 and a[i] and a[4358-i]}",
+  "  assert side=={1,2,3,4,15} and all(9^v not in side for v in side)",
+  "  d=case(sub,4358,False)",
+  "  assert d[\"m\"]==d[\"l\"]==9 and d[\"visible\"]==9",
+  " for moved in [False,True]:",
+  "  data.append(report(a,moved))",
+  "print(json.dumps(data))"
+ ]
+}

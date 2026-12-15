@@ -1,0 +1,24 @@
+{
+  "work":"X46:323",
+  "candidate":"A",
+  "reviewer":"prior",
+  "grade":"推过",
+  "verdict":"降级。目标是 Sparse Hitting Set 的矩形实例，末端两组可分离性来自一般闭包。固定预算的计算下界可从原有置换归约补齐矩形。未见联合所有假状态的同一专名。",
+  "local":["fact:X34-terms.interval","fact:X34-revise.recover","fact:X34-revise.isolate","fact:X40-higher.swap","fact:X42-eight.matching"],
+  "queries":["minimum partial membership partial set cover","Fair Hitting Set each set upper limits membership","Sparse Hitting Set approximation sparseness","bipartite graph minimum maximum degree hitting rectangles family all bicliques","local resilience biclique","bi-hole maximum degree bipartite balanced independent sets","Permutation Hitting Set rectangles ETH","minimum congestion set cover"],
+  "sources":[
+    {"id":"SparseHS","title":"Blum, Disser, Feldmann, Gupta, Zych-Pawlewicz, On Sparse Hitting Sets: From Fair Vertex Cover to Highway Dimension","access":"text","url":"https://drops.dagstuhl.de/storage/00lipics/lipics-vol249-ipec2022/LIPIcs.IPEC.2022.5/LIPIcs.IPEC.2022.5.pdf#page=2","locator":"IPEC 2022 §1 p.5:2 (Sparse-HS-ILP), pp.5:2–3 Thms 1–3","relation":"stronger","finding":"底集 E=(U×V)∖(C×D)，要求命中的族是极小状态矩形与 E 的交，计数族是 E 中行星与列星。ILP 目标恰是最小 d。Kőnig 二部边着色把最大度化为部分匹配数。","gap":"原文 Sparse-VC 仅要求命中大小二的集合，允许一般计数族。其硬度没有直接给出矩形特例。"},
+    {"id":"FairHS","title":"Inamdar et al., Fixed-Parameter Algorithms for Fair Hitting Set Problems","access":"text","url":"https://drops.dagstuhl.de/storage/00lipics/lipics-vol272-mfcs2023/LIPIcs.MFCS.2023.55/LIPIcs.MFCS.2023.55.pdf#page=2","locator":"MFCS 2023 pp.55:2–3, Our Problem, Thm 1","relation":"stronger","finding":"令 k=|E|、各配额均 d，得到同一判定。每个格子只属两个计数集。","gap":"Thm 1 的命中族未按矩形限制。"},
+    {"id":"MPMPSC","title":"Hakob Aslanyan, Interference Minimization in Physical Model of Wireless Networks","access":"text","url":"https://arxiv.org/pdf/1107.4222#page=4","locator":"IJITA 17(3) pp.224–226, MPMPSC, WMPMPSC, Theorem 1","relation":"stronger","finding":"对偶表述。S1 是矩形编号，S2 是端点，每格覆盖其矩形并给两个端点各加 1。原文已述一般权重版的对数近似。","gap":"未核近似比附录。"},
+    {"id":"LMS","title":"Lokshtanov, Marx, Saurabh, Slightly Superexponential Parameterized Problems","access":"text","url":"https://sites.cs.ucsb.edu/~daniello/papers/slightlySuper.pdf#page=7","locator":"作者稿 Thms 2.6–2.7，§6.3–6.4，尤其 §6.4 定义 Si、Se","relation":"near","finding":"ETH 下 2k×2k Bipartite Permutation Independent Set 无 2^{o(k log k)} 算法。其归约已用两个对角块，逐行限制与跨块禁对。","gap":"原 Se 为两行各一片，补上两块外杂边得到所需矩形，行限制使答案相同。"},
+    {"id":"resilience","title":"Sudakov, Vu, Local resilience of graphs","access":"text","url":"https://arxiv.org/pdf/0706.4104#page=2","locator":"Def 1.2","relation":"near","finding":"在 E 上把‘残图含完整合法矩形在 E 的迹’定为递增谓词，删边的最大局部负荷同一。","gap":"这里是带标签性质，任意置换顶点未必保持。"},
+    {"id":"bihole","title":"Axenovich, Sereni, Snyder, Weber, Bipartite independence number in graphs with bounded maximum degree","access":"text","url":"https://arxiv.org/pdf/2002.10930#page=2","locator":"Def 1.1, Thms 1.1–1.2","relation":"special","finding":"若 n×n 上所有 k×k 矩形都须命中，无禁格，可行当且仅当 f*(n,d)<k。非空禁格可用独立端点添加。","gap":"f 只限一侧，双侧用 f*。"},
+    {"id":"BRF","title":"Soto, Telha, Independent sets and hitting sets of bicolored rectangular families","access":"abstract","url":"https://arxiv.org/abs/1411.2311","locator":"Abstract","relation":"excluded","gap":"平面内指定角点生成的轴平行矩形，目标是点数。"}
+  ],
+  "derived":[
+    {"claim":"相同查询答案的族对并封闭，逐个 R 可辨认需上下两组相邻状态。","argument":"若 P,Q 是给定投影，(P×{V})∪({U}×Q) 强制真，P×Q 之外强制假。可动区域中极大假点 q 须可由 R 的一次命中避开。可删极小真点 p 须可由 R∖{p} 的一次命中避开。若存在另一同答族 S，R∪S 同答。沿包含链取相邻族，单调性保证同答。无给定边际时排除会变空的删除。"},
+    {"claim":"对显式极小矩形列表，固定任意 d≥1，两同投影族可区分 NP 完全。ETH 下无 2^{o(n log n)} poly(input) 算法，n 为端点数。","argument":"照 LMS Thm 2.6。每行 i 要求命中 {i}×本行所属块列。每个跨块禁对 (i,j),(i',j') 要求命中 {i,i'}×([2k]∖{j,j'})。d=1 时行约束已使解为块内置换，禁对矩形等价禁对。d>1 时每个原行、原列各加 d−1 个私有异侧新端点并用单格强制占位，仍有 O_d(k) 端点。独立添加单格 (c,t),(s,b)，比较已有族和再加入 (c,b) 的上闭族，边际不变，任何原解均可避开 (c,b)。证书为区分图。若需两边际皆所有非空子集，可加各行星、列星的命中要求，原置换和强制单格已实现。"},
+    {"claim":"只用 3SAT 即可在 d=1 且每块 ≤3×3 时归约。","argument":"每变量一行和两个私有真值列，要求击中该行对应私有二格。每子句要求击中所涉变量行集与对应文字列集的乘积。行约束排去所有杂边。加同一对独立单格锚点。"}
+  ],
+  "next":"若保留 A，挑矩形结构引起的额外现象。一般闭包、单点最优成本和最坏情形难度均已有直接先例或短归约。"
+}

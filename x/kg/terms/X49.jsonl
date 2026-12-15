@@ -1,0 +1,6 @@
+["term:turn-experiment","ask",[],{"at":"X49","hold":"未知对象和待确定的区别","vary":"从给定的提问表改成允许设计观测，再用上一轮规律限制观测"},"对于原来全部读数相同的两个世界，最小的可行新观测是什么？",{"gain":"新题给出不同答案，找得到原地址的实现","stop":"若全在原有等价类内重复，改用另一个来源或换提问方式"},["X49","term:turn-amplify","X40","X42","M66","il:743821","il:93e581"]]
+["term:matching49","take",["term:match42"],"one quota, matching on the first failing scale",[6,"law"],null,["il:38b801"]]
+["term:probe49","probe",["term:shift42","term:matching49"],"same eight ports and equal maximal widths, smallest separating free matrix",null,"ask only identical rows",["X49","il:abbfee"]]
+["term:rules49","take",["term:probe49"],"the proposed distinguishing rules",["rules"],null,["il:abbfee"]]
+["term:probe49-left","substitute",["term:shift42","term:rules49"],"free test on the two-quota law","across",null,["il:abbfee"]]
+["term:probe49-right","substitute",["term:matching49","term:rules49"],"same test on the matching law","across",null,["il:abbfee"]]

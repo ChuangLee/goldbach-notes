@@ -357,3 +357,23 @@ python3 x/kg think pack --papers text --literal-claims --tokens 128000 > x/kg/.c
 python3 x/kg think unpack term:meet-two fact:X42-eight.failure < x/kg/.cache/literal.txt
 python3 -B experiments/X34/context.py --tokens
 ~~~
+
+### X46–X49 · 让评估产生新试题
+
+[固定字典的价与容量](../../experiments/X46/RESULTS.md) · [角色输入和交接](research-X49.md) · [最少观察的推导](../../experiments/X49/shadow.md)
+
+```sh
+python3 x/kg think review
+python3 x/kg think review X49-R
+python3 x/kg think review X46-J attack
+printf '%s\n' '{"question":"旧试验全过的错误规律会是什么？"}' | python3 x/kg think review - invent
+python3 x/kg think lift experiments/X46/example.json
+python3 x/kg think panel experiments/X49/reviews/rare-transfer.json
+python3 x/kg think run term:probe49
+python3 x/kg think run term:probe49-left
+python3 x/kg think run term:probe49-right
+```
+
+`think review` 读 `reviews.jsonl`，四种简报只发所需输入，不启动智能体。`think panel FILE|-` 接受 `{"worlds":["a","b","c"],"tests":[["x",[0,1,1],2],["y",[1,0,1],3]]}`。每题按列给出所有候选的可比较预测，末项为负载，缺省 1。可加 `"peak":2` 限单题上限、`"minimize_load":true` 在最少问数内再降总量、`"against":"a"` 仅判这一条。`complete=false` 时保留了分不开的相关候选，返回问题集只分开题库内可区分者。穷尽求解适合小表。
+
+`think pack` 的词典在引用地址达到 4000 时将该行完整边表保留原文，别的行仍可用短地址。用 `think unpack` 读取，不跨快照复用行号。词元紧时用 `--papers text` 保留全文与预印本卡，或 `--papers none` 保留判断和操作再逐项取出处。文献卡号写 `reading_log`，待研究的问题与排除理由可另放 `reading_notes`。

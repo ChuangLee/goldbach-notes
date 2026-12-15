@@ -12,3 +12,8 @@
 +9 X46 ask for a reusable allocation theorem after the analytic law. Convert any recovery into a multiset of bases | via:d4f0e6 98a396 | src:experiments/X46/capacity-plan.json
 ?8 X46 : every feasible joint allocation can be replaced without increasing any helper load by a balanced list of interpolation bases | if:three independent rows, scalar cost three, parallel copies allowed, integer capacities | settle:independent chain proof, full two stripe small field load comparison, exchange search and cuts | src:experiments/X46/capacity-plan.json
 ?8 X46 : a more expensive helper can make a strictly longer download cheaper in the same nucleus example | if:seven distinct conic helpers in GF8, three stripes | settle:construct both downloads, compute a tight cost with the expensive helper, check all capacities | src:experiments/X46/capacity-plan.json
+~ X46 : binary and ternary satisfy the implication. Larger fields have a five-column counterexample at rank two | was:25f4ab | outcome:hit | src:experiments/X46/reviews/verify-g.json
+~ X46 : direct minor witness and the polynomial block lower bound agree with independent raw matrix tests | was:b5004a | outcome:hit | src:experiments/X46/reviews/verify-g.json
+~ X46 : matching interpolation bounds including common zeros, with independent small-field enumeration | was:d4f0e6 | outcome:hit | src:experiments/X46/reviews/interpolation.md
+~ X46 : chain extraction, balanced exchange and all 5103 capacity cases agree | was:ae840b | outcome:hit | src:experiments/X46/audit.json
+~ X46 : seven symbols cost fifteen with one price nine, eight cost eight, using precisely the same available columns | was:bab87e | outcome:hit | src:experiments/X46/audit.json

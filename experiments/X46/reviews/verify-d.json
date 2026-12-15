@@ -1,0 +1,79 @@
+{
+  "work": "X46",
+  "review": "verify-d",
+  "grade": "证过",
+  "statement": "域 F 任意，向量列 v_i∈F^s，h≠0，张成 h 至少须 t≥2 列。Σ_i v_i⊗A_i=h⊗B，所有 A_i 与 B 同型，r=rank B≥1。则 R=Σ_i rank A_i≥2r+t−2。|F|≥2r+t−2 时每组 r,t 都有等号例。",
+  "proof": [
+    "去掉 A_i=0 的下标。余下称活跃列，对 B 的一个非零条目读数得到 h 在活跃列的张成中。取 t−2 枚线性无关的活跃列，张成 W。h∉W。落在 W+Fh 中的每个给定列都在 W，否则至多 t−1 列张成 h。",
+    "选 g 杀 W 且 g(h)=1。另选 f 杀 W+Fh 且对每枚外部活跃列 v_i∉W 都非零。小域上可把 (W+Fh)^⊥ 的基用形式独立元线性组合，线性方程与矩阵秩在扩域中保持。",
+    "对外部各 A_i=X_iY_i 作秩分解，横拼 X_i 为 X，竖拼 Y_i 为 Y，内部维数 R_out。令 D_u 在第 i 块为 u(v_i) 倍单位阵。则 X D_g Y=B，X D_f Y=0，D_f 可逆。故 R_out≥rank X+rank Y≥2r。在 W 内另有至少 t−2 个非零 A_i。"
+  ],
+  "construction": [
+    "n=2r+t−2，取互异 z_i∈F，u_i=(1,z_i,…,z_i^{r−1})^T，w_i=1/∏_{j≠i}(z_i−z_j)。令 B_i=w_i u_i u_i^T，v_i=(1,z_i,…,z_i^{t−2},z_i^{r+t−2})^T，h=e_t。",
+    "拉格朗日插值取最高系数，Σ_i w_i z_i^a 在 0≤a<n−1 为零，在 a=n−1 为一。故前 t−1 层均消去。G=Σ_i z_i^{r+t−2} B_i 在行列号从零算、和小于 r−1 处为零，反对角为一。A_i=B_i G^{-1} 给出 I_r。任意 t−1 列的前 t−1 个分量线性无关，故 t 精确。矩形 B 可按 B=UV 把各 A_i 左右乘 U,V。"
+  ],
+  "equality": [
+    "R=2r+t−2 时零向量 v_i 无法活跃。任取上述 W，W 内恰好那 t−2 个活跃列，各自的矩阵秩一。外部的 X,Y 秩都为 r，因此外部每个 A_i 的行、列空间落在 B 的同侧空间。对每个活跃列都可选 W 避开它，把 B 和 A_i 一起压为 I_r 与 r×r。重复的成比例列若合并，秩和须保持，否则击穿下界。",
+    "若 t≥3，每个活跃列均可扩为 t−2 个独立列，故全为秩一，活跃数 n=2r+t−2。令 ℓ=t−1，q_i=v_i mod Fh。任 ℓ 枚活跃 q_i 线性无关。若有短依赖，提升回 v_i 后只能是零关系，否则过早张成 h。将一个极小依赖去掉一列，剩余扩为 t−2 个独立列，它们张成的 W 会多出一个活跃列。",
+    "对全部活跃因子拼成 X,Y。对 Y 的任一 r 行可逆子阵取其行号 I。给 im Y 选基 y_i，限制到 I 为单位阵。记 J_i=supp(y_i)。每个 J_i 上的 v_j 张成 h，因为将原式右乘给出 y_i 的非零输入后，右端有非零坐标。故 |J_i|≥t。",
+    "E_i={ (u(q_j)y_i(j))_j : u 线性 }⊂ker X，维数至少 ℓ。各 E_i 任意顺序加入，每次至少新增主元 i。dim ker X=n−r=r+ℓ−1，故每个 E_i 恰为 ℓ 维，任两者交维至少 ℓ−1。交中向量在差集 J_i∖J_j 上须为零。任两枚 q 独立，故该差集至多一枚，恰为 i。",
+    "所有 J_i 都是 I 的补集加 i，因为 Y 没有零行。r=1 时该结论直接成立。各 J_i 的公共部分至少有 ℓ 个独立 q，所以全部 q 总秩 ℓ，活跃 v 的总秩 t。任意 I 均允许把其中任一主元换成任一外部下标，故 Y 任意 r 行独立。转置即得 X 任意 r 列独立。三张表分别给出最大距离可分码。",
+    "在大小 Q 的有限域且 t≥3，取 ℓ−2 个 q 作商，剩余 n−ℓ+2=2r+1 个给出射影直线上互异的点，故 Q≥2r。若 r≥2，X 同理给 Q≥r+t−1。F_2 上 t≥3 的等号须 r=1，原有 t 列的最短表示本身可达。",
+    "t=2 可有重复列与高秩矩阵。例 v_1=e_1，v_2=e_1+h，h=e_2，A_1=−I_r，A_2=I_r。沿对角拆分并复制各列仍等号。更细地，D_f imY=ker X。对所有杀 h 的 u，imY 在 D_f^{-1}D_u 下不变。按 q_i 的射影方向分组。取纯超越系数的 u 可分离各组的对角特征值，由多项式插值，各组坐标投影保持 imY。某组长度计秩为 n_j，投影后的维数 r_j。X 在该组秩 n_j−r_j，而 XD_g 在 imY 上单射，故 n_j≥2r_j。总和取等迫各组 n_j=2r_j。"
+  ],
+  "removed_conditions": [
+    {
+      "t": 1,
+      "r": 2,
+      "v": [
+        "h"
+      ],
+      "A": [
+        "I_2"
+      ],
+      "R": 2,
+      "proposed": 3
+    },
+    {
+      "t": 3,
+      "r": 0,
+      "note": "B=0 时所有 A_i 取零。"
+    }
+  ],
+  "audit": {
+    "grade": "数值",
+    "scope": "取 z_i=i，w_i 同乘 (n−1)!，枚举 n≤p 的每组正整数 r 与 t≥2。",
+    "rows_p_cases": [
+      [
+        2,
+        1
+      ],
+      [
+        3,
+        2
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        7,
+        12
+      ],
+      [
+        11,
+        30
+      ],
+      [
+        13,
+        42
+      ],
+      [
+        17,
+        72
+      ]
+    ],
+    "python": "from math import comb\n\ndef rank(A,p):\n B=[list(row) for row in A]\n r=0\n for j in range(len(B[0])):\n  i=next((i for i in range(r,len(B)) if B[i][j]%p),None)\n  if i is None: continue\n  B[i],B[r]=B[r],B[i]\n  d=pow(B[r][j],-1,p)\n  for k in range(r+1,len(B)):\n   B[k]=[(x-B[k][j]*d*y)%p for x,y in zip(B[k],B[r])]\n  r+=1\n return r\n\nfor p in (2,3,5,7,11,13,17):\n count=0\n for t in range(2,p+1):\n  for r in range(1,(p-t+2)//2+1):\n   N=2*r+t-2\n   w=[(-1)**(N-1-i)*comb(N-1,i) for i in range(N)]\n   B=[[[w[i]*i**(a+b)%p for b in range(r)] for a in range(r)] for i in range(N)]\n   assert all(rank(X,p)==1 for X in B)\n   for k in list(range(t-1))+[r+t-2]:\n    M=[[sum(i**k*B[i][a][b] for i in range(N))%p for b in range(r)] for a in range(r)]\n    assert rank(M,p)==(r if k==r+t-2 else 0)\n   count+=1\n print(p,count)\n",
+    "replay": "python3 -B -c 'import json; exec(json.load(open(\"experiments/X46/reviews/verify-d.json\"))[\"audit\"][\"python\"])'"
+  }
+}

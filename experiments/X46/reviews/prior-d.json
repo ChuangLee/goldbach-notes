@@ -1,0 +1,26 @@
+{
+  "work":"X46:323",
+  "candidate":"D",
+  "reviewer":"prior",
+  "grade":"推过",
+  "verdict":"自由选择列的数值极值由分布式矩阵乘法的最优线性恢复阈值直接给出。固定字典上的等号分类还需从特定目标可恢复跨到整个乘积码可恢复。以下给出该步与固定列的检验。",
+  "local_queries":["Kneser codes","Schur product code","product Singleton","secret sharing","sum rank metric","interference alignment","Khatri Rao","matroid port","tensor rank","PIR","multiplicative linear schemes"],
+  "queries":["Yu entangled polynomial codes optimal recovery threshold inner product 2p-1 linear codes matrix multiplication converse","distributed coded computing inner product worker recovery threshold 2r-1 bilinear form matrix product straggler optimal lower bound Kneser product","rank one matrix distributed computing inner product span any worker subset MatDot threshold","Randriambololona Kneser product MDS linear codes Schur theorem Mirandola Zemor","MatDot MDS classification optimal codes Reed Solomon converse characterization","MatDot Kneser Schur product codes threshold distance star product optimality","Schur product stragglers distributed matrix multiplication optimal","MatDot field size workers lower bound recovery threshold 2p-1 linear codes","MatDot small fields 2026 straggler linear code necessity MDS bound"],
+  "sources":[
+    {"id":"YMA","title":"Yu, Maddah-Ali, Avestimehr, Straggler Mitigation in Distributed Matrix Multiplication: Fundamental Limits and Optimal Coding","access":"text","url":"https://arxiv.org/pdf/1801.07487#page=8","locator":"p.4 Thm 2 (12), p.8 Lemma 1 (30)","relation":"stronger","finding":"把每个 A_i 拆为秩一项，重复 v_i。删去任意 t−1 项，所删列不张 h，取在所删列为零、在 h 为 1 的泛函，余项可解 I_r。N=Σrk，p=r,m=n=1，N−t+1≥min{N,2r−1}。t≥2 即得 N≥2r+t−2。","gap":"自由选择编码已解决。预定列上达到等号还需考察解码泛函及其投影。"},
+    {"id":"MatDot","title":"Dutta et al., On the Optimal Recovery Threshold of Coded Matrix Multiplication","access":"text","url":"https://arxiv.org/pdf/1801.10292#page=4","locator":"pp.4–5 Thm 1, Construction 1, eqs. (3)–(4), pp.7–8 Thm 2","relation":"same","finding":"两路次数 r−1 多项式，第二路逆序，读 x^{r−1} 项。2r−1 个响应插值。系统编码另有 Construction 2。","gap":"原文方阵分块，取标量积后把所有线性关系组成 v 的附加坐标。"},
+    {"id":"MZ","title":"Mirandola, Zémor, Critical pairs for the Product Singleton Bound","access":"text","url":"https://arxiv.org/pdf/1501.06419","locator":"§2.2 pp.3–4 项目化求值与 Remark 2.3，p.5 Lemma 2.10，pp.6–7 Thm 2.12，p.7 Thm 3.3，pp.14–15 Cor 5.3, Prop 5.4","relation":"ingredient","finding":"稳定子按不交坐标投影分解，任意域非零码 dim CD ≥ dim C+dim D−dim St(CD)。两码均至少二维且 d(CD)=N−dim C−dim D+2>2 则 C,D,CD 皆相同求值点的射影 Reed–Solomon 码。","gap":"D 初始控制仅有目标的相对距离。需先推出 d(CD)≥t。"},
+    {"id":"MH","title":"Makkonen, Hollanti, General Framework for Linear Secure Distributed Matrix Multiplication with Byzantine Servers","access":"text","url":"https://acris.aalto.fi/ws/portalfiles/portal/147463768/General_Framework_for_Linear_Secure_Distributed_Matrix_Multiplication_with_Byzantine_Servers.pdf#page=10","locator":"§III-C Thms 1–3, especially proof of Thm 1","relation":"near","finding":"把响应放到星积码，用 Product Singleton 约束 N−d(C_A*C_B)+1。","gap":"这里用整个乘积码的距离，特定目标的恢复阈值可能更小。"},
+    {"id":"Makkonen","title":"Algebraic methods for secure coded computing","access":"text","url":"https://aaltodoc.aalto.fi/bitstreams/4d36f224-34ac-4618-97c0-0e77103d46c4/download#page=65","locator":"§4.1 印刷页 57–58，designed recovery threshold，Publication I","relation":"qualification","finding":"明确区分设计阈值和实际恢复阈值。只有二者相等时，设计阈值下界才直接给出实际下界。","gap":"未处理本题的固定字典等号。"},
+    {"id":"small","title":"Distributed matrix multiplication with straggler tolerance over very small fields","access":"text","url":"https://arxiv.org/pdf/2411.19065#page=14","locator":"§4.1 Proposition 5, §4.2","relation":"excluded","finding":"q=2 全支撑多元 MatDot 指数对的 footprint 退到 1。","gap":"限多元单项式与特定次数选取，未给出任意线性编码等号的域长分类。"}
+  ],
+  "argument":[
+    "设 h 有有限最小支撑 t，r≥1。把每个 A_i 拆为 rk A_i 个非零 u_j w_j^T，关联列 b_j=v_i。左右因子行码 C,D 皆维 r，长度 N。记 P=C*D，列函数码 E={(f(b_j)): f(h)=0}⊂P^⊥，λ=(g(b_j))，g(h)=1。则 Σ λ_j u_j w_j^T=I_r，任意 z∈P 满足 Σ z_j b_j=(λ·z)h。",
+    "按 MZ Lemma 2.10 拆 P=⊕P_a，活分量指 λ 在 P_a 上不为零。活分量中 h 可由该块列表示，故块列秩≥t，dim E|a≥t−1。又 E|a⊂P_a^⊥，P_a=C|a*D|a 稳定子平凡，MZ Thm 3.3 给 N_a≥t−2+dim C|a+dim D|a。非活分量给出的矩阵为零。各活分量左右秩的和各至少 r，故 N≥2r+活分量数·(t−2)。",
+    "等号且 t≥3 时只有一个分量，k=dim P=2r−1，E=P^⊥。把 u_j w_j^T 看作 P 的生成矩阵的列（允许冗余生成行）。任意 k 列张 I_r。若某 k 列相关，取极小电路 L，s=|L|≤k。在模 span L 的商空间取 k−s+1 个其余列作基，逐个漏掉一列，和 L 合成 k 列。各组均张 I_r，故 I_r∈span L。电路给 U_L diag(c_j) W_L^T=0，各 c_j 非零，故 rk U_L+rk W_L≤s<2r。与 I_r∈span L 矛盾。因此任 k 列独立，d(P)=t。",
+    "由 MZ Prop 5.4，r≥2,t≥3 时 C,D,P 同一射影求值点的 GRS，E=P^⊥ 为 [N,t−1] GRS，任何两列独立。所以 b_j mod h 无重复方向，每个原 A_i 只有零或秩一。有限域自由字典可达恰 N≤q+1。反构在 P^1 上取 N 个点，C,D 评次数 r−1 的齐次式，P 评次数 2r−2 的齐次式。取 E=P^⊥，固定 h 为第一单位向量，第一行 λ 表示读中次系数的泛函，下面是 E 的一组基。配对反对角可逆，右路换基得 I_r。E 对偶距离 t，且全列秩 t，故张 h 的最小支撑恰 t。",
+    "预定列的 iff 检验（r≥2,t≥3）。能取出 N=2r+t−2 列，使上述 E 是 [N,t−1] 射影 GRS，P=E^⊥。取其某套射影 GRS 表示，将 λ 限制于 P 后得到次数 2r−2 齐次多项式泛函 Λ，其 Hankel 矩阵 (Λ(X^{i+j}Y^{2r−2−i−j}))_{0≤i,j<r} 可逆。必要性来自同支点 C,D 与配对满秩。充分性把 P 的列倍率分给两路，右路换基归一即可。",
+    "t=2 可取最小两列解各乘 I_r，成本 2r。拆成两套相同坐标投影后 r>1 一般不是 MDS。r=1 时任意有限 t 已由标量解达到。"
+  ],
+  "next":"同义追查相对恢复阈值等号、秩一电路与固定解码子空间的联合分类。通用数值界不宜作为主张。"
+}

@@ -1,0 +1,297 @@
+{
+  "work": "X46",
+  "review": "prior-h",
+  "grade": "证过",
+  "date": "2026-12-15",
+  "verdict": "两项均成立。完整码是正则超椭圆码，亦称三重扩展 Reed–Solomon 码。码族、按各节点秩和定价的一般线性修复框架已有前例。此次在固定生成阵、独立重复条带的模型中分别给出核点与每个圆锥点的精确下载量。检索列出的资料未命中这对等式。",
+  "model": {
+    "field": "q=2^a≥4，5≤N≤q+1。选取任意 N 个不同的 [s²:st:t²]，附加核点 [0:1:0]。r≥1 条独立数据都用这同一张 [N+1,3] 码的生成阵。",
+    "cost": "一个节点丢失。每个幸存节点仅从本地 r 个 F_q 符号发送零个或多个 F_q 线性组合。按下载的 F_q 符号总数计价。允许跨条带混合。译码器可为任意无误差函数。",
+    "reduction": "设各节点本地列为 y_i∈F_q^r。固定下载矩阵 L_i，下载拼接映射为 L，目标映射为 T。精确恢复使 ker L⊆ker T，所以在下载像上线性定义译码，再延拓，写成 T=Σ B_i L_i y_i。令 A_i=B_i L_i，则 Σv_i⊗A_i=h⊗I_r 且每个秩至多该节点的下载数。反向对每个 A_i 作秩分解即可下载恰好 rank A_i 个符号。若允许根据先前下载值选择下一组线性查询，固定全零输入的执行路径，其路径上所有查询的公共核仍须包含于目标核，最坏费用下界相同。",
+    "nucleus": "2r+ceil(r/floor((N−1)/2))",
+    "conic": "2r+ceil(r/2)"
+  },
+  "independent_proof": [
+    "三列圆锥点的行列式是对应三个射影方向两两行列式的乘积。核点配两枚圆锥点的行列式是两方向行列式的平方。因此任意三列独立。每个失效点用其余列标量重建都恰需三列。",
+    "用 interpolation.md 的式 (1) 和式 (2)。核点为目标时取商方向 (s²,t²)，第三坐标 st。若 d<floor((N−1)/2)，则二元齐次式 P_{d+1}(s²,t²)−stD_d(s²,t²) 次数 2d+2<N，却须在 N 个不同的射影方向消失。它只能恒零。其中两块的单项式指数一块全偶，另一块全奇，因此 P=D=0。取 d=floor((N−1)/2) 时未知数 2d+3>N，恰有 k=d。该论证包括无穷远点。",
+    "圆锥点为目标时，可将失效点送至 (0,0,1)。对有限失效参数 u，参数替换 (s,t)↦(t+us,s) 在三维诱导 (X,Y,Z)↦(Z+u²X,Y+uX,X)，固定核点。若原目标为无穷远点直接保留。剩余 N−1 个圆锥点变为不同有限点 (1,z,z²)，另有 (0,1,0)。若 d=1，则 z²D_1(1,z)−P_2(1,z) 在至少四个不同 z 上为零，故系数全零。于是 D_1=c s、P_2=c t²。核点的关系迫 c=0。取 d=2 时 D_2=s²、P_3=st² 在全部给定点成立，特别是在核点两边均为零，故 k=2。",
+    "N=5,6 时两式相等。N=7,r=3 首次出现不同下载量，核点 7，圆锥点 8。只用圆锥点修复圆锥点时 k=1，下载 3r。加入核点可改进 r≥2 的最优值。"
+  ],
+  "boundary_examples": [
+    "若要求每位幸存者至少送一个符号，r=1 时至少下载 N>3。若禁止混合条带，每条独立下载至少三份符号。两种变体都改变了费用。",
+    "N=4 仍取核点加四个圆锥点时，每个失效节点只剩四个辅助方向。k=1，r=2 时最低 6，圆锥点原式给 5。四个有限方向是次数三的多项式恒等所需的边界。",
+    "若改在更小的子域送分量，常用的迹修复可以采用不同的查询。下列 F₄ 单条带例可用 5 比特精确恢复，少于三个 F₄ 符号的 6 比特。"
+  ],
+  "checks": {
+    "finite": {
+      "grade": "数值",
+      "scope": "独立算式 (1) 的秩。固定标准圆锥，F₄、F₈ 遍历所有 N≥5 的子集与每个失效位置。未枚举所有条带赋值。",
+      "total": 1729,
+      "columns": [
+        "q",
+        "N",
+        "k",
+        "count"
+      ],
+      "rows": [
+        [
+          4,
+          5,
+          2,
+          6
+        ],
+        [
+          8,
+          5,
+          2,
+          756
+        ],
+        [
+          8,
+          6,
+          2,
+          588
+        ],
+        [
+          8,
+          7,
+          2,
+          252
+        ],
+        [
+          8,
+          7,
+          3,
+          36
+        ],
+        [
+          8,
+          8,
+          2,
+          72
+        ],
+        [
+          8,
+          8,
+          3,
+          9
+        ],
+        [
+          8,
+          9,
+          2,
+          9
+        ],
+        [
+          8,
+          9,
+          4,
+          1
+        ]
+      ],
+      "replay": "python3 -B -c 'import json; exec(json.load(open(\"experiments/X46/reviews/prior-h.json\"))[\"checks\"][\"finite\"][\"python\"])'",
+      "python": "from itertools import combinations\nfrom collections import Counter\ndef mul(a,b):\n x=0\n while b:\n  if b&1:x^=a\n  b>>=1\n  a<<=1\n  if a&q:a^=mod\n return x\ndef power(x,d):\n t=1\n for i in range(d):t=mul(t,x)\n return t\ndef rank(A):\n rows={}\n for row in A:\n  for i in range(len(row)):\n   x=row[i]\n   if not x:continue\n   if i in rows:\n    row=[u^mul(x,v) for u,v in zip(row,rows[i])]\n   else:\n    rows[i]=[mul(v,power(x,q-2)) for v in row]\n    break\n return len(rows)\ndef mono(a,b,d):\n return [mul(power(a,d-i),power(b,i)) for i in range(d+1)]\ndef kappa(points,j):\n h=points[j]\n pivot=h.index(1)\n P=[]\n for i,z in enumerate(points):\n  if i==j:continue\n  g=z[pivot]\n  a,b=[z[l]^mul(h[l],g) for l in range(3) if l!=pivot]\n  P.append((a,b,g))\n for d in range(len(points)):\n  A=[mono(a,b,d+1)+[mul(g,y) for y in mono(a,b,d)] for a,b,g in P]\n  if rank(A)<2*d+3:return d\nfor q,mod in [(4,7),(8,11)]:\n conic=[(1,z,mul(z,z)) for z in range(q)]+[(0,0,1)]\n count=Counter()\n for n in range(5,q+2):\n  for S in combinations(conic,n):\n   P=S+((0,1,0),)\n   for i in range(n+1):\n    d=kappa(P,i)\n    assert d==((n-1)//2 if i==n else 2)\n    count[n,d]+=1\n print(q,sum(count.values()),sorted(count.items()))"
+    },
+    "binary": {
+      "grade": "数值",
+      "scope": "F₄=F₂[w]/(w²+w+1)，用 0,1,2,3 表示 0,1,w,w²。N=5，目标为核点。输入 (a,b,c)，有限点存 a+zb+z²c，无穷远存 c，精确恢复 b。各辅助贡献是 F₂ 线性自映射，按其二元秩计费。任取 w 与 w² 两点的映射，其余三点的映射唯一确定。",
+      "matrix_count": 256,
+      "cost_histogram": {
+        "5": 60,
+        "6": 100,
+        "8": 90,
+        "10": 6
+      },
+      "order": [
+        "0",
+        "1",
+        "w",
+        "w²",
+        "∞"
+      ],
+      "maps_by_input_index": [
+        [
+          0,
+          0,
+          2,
+          2
+        ],
+        [
+          0,
+          1,
+          0,
+          1
+        ],
+        [
+          0,
+          3,
+          3,
+          0
+        ],
+        [
+          0,
+          2,
+          1,
+          3
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ],
+      "binary_ranks": [
+        1,
+        1,
+        1,
+        2,
+        0
+      ],
+      "replay": "python3 -B -c 'import json; exec(json.load(open(\"experiments/X46/reviews/prior-h.json\"))[\"checks\"][\"binary\"][\"python\"])'",
+      "python": "from collections import Counter\nfrom itertools import product\nX=(0,2,3,1)\nY=(0,3,1,2)\nI=(0,1,2,3)\ndef add(A,B,C):\n return tuple(a^b^c for a,b,c in zip(A,B,C))\ndef comp(A,B):\n return tuple(A[x] for x in B)\ndef rk(A):\n return len(set(A)).bit_length()-1\nmaps=[(0,x,y,x^y) for x in range(4) for y in range(4)]\nhist=Counter()\nsamples={}\nfor C,D in product(maps,repeat=2):\n B=add(I,comp(C,X),comp(D,Y))\n A=add(B,C,D)\n E=add(B,comp(C,Y),comp(D,X))\n n=sum(map(rk,(A,B,C,D,E)))\n hist[n]+=1\n samples[n]=(A,B,C,D,E)\nassert hist==Counter({5:60,6:100,8:90,10:6})\nprint(sorted(hist.items()))\nprint(samples[min(hist)])\nA,B,C,D,E=samples[min(hist)]\nfor a,b,c in product(range(4),repeat=3):\n assert A[a]^B[a^b^c]^C[a^X[b]^Y[c]]^D[a^Y[b]^X[c]]^E[c]==b"
+    }
+  },
+  "sources": [
+    {
+      "title": "Z. Heng and C. Ding, The subfield codes of hyperoval and conic codes",
+      "url": "https://cse.hkust.edu.hk/faculty/cding/JOURNALS/ffa191.pdf#page=7",
+      "at": "Finite Fields and Their Applications 56 (2019), pp.310,314，§3 生成阵 G_H(f)",
+      "access": "原文对应页",
+      "relation": "同码族",
+      "finding": "[q+2,3,q] MDS 码与超椭圆对应。取 f(x)=x²，交换第一、三行得到本题全长列。文中研究子域码的参数与重量分布。"
+    },
+    {
+      "title": "U. Martínez-Peñas, Doubly and triply extended MSRD codes",
+      "url": "https://uvadoc.uva.es/bitstream/handle/10324/61245/Doubly-and-triply-extended-MSRD-codes.pdf?sequence=1#page=10",
+      "doi": "https://doi.org/10.1016/j.ffa.2023.102272",
+      "at": "§5 Theorem 3，p.10，及定理前一段",
+      "access": "原文对应页",
+      "relation": "完整生成阵的直接前例",
+      "finding": "按文中指定令 m=μ=r=1、β₁=1，非零 a 取遍 F_q*，列为 (1,a,a²) 和三枚单位列。这正是完整输入。此文的秩和度量用于码距，参数 r 属于其分块。"
+    },
+    {
+      "title": "V. Genkin, Two conjectures of Liu on self-orthogonal MDS codes",
+      "url": "https://arxiv.org/pdf/2611.38114#page=2",
+      "at": "pp.2,4，Lemma 2.4 后的 H_reg 及 Corollary 2.5",
+      "access": "预印本原文对应页",
+      "relation": "别名与坐标",
+      "finding": "明列正则超椭圆、圆锥及其核点，给出广义三重扩展 Reed–Solomon 名称。二次式用于判别自正交障碍。"
+    },
+    {
+      "title": "W. Huang and S. Liu, On the existence of Euclidean self-orthogonal MDS codes",
+      "url": "https://arxiv.org/pdf/2611.30048#page=13",
+      "at": "pp.9,13，projective arcs 段和 regular hyperoval 的坐标判据",
+      "access": "预印本原文对应页",
+      "relation": "几何证据复核",
+      "finding": "正则超椭圆由圆锥和核点组成，坐标可取 XZ+Y²=0 与 (0:1:0)。考察欧氏自正交。"
+    },
+    {
+      "title": "V. Guruswami and M. Wootters, Repairing Reed-Solomon Codes",
+      "url": "https://arxiv.org/pdf/1509.04764#page=9",
+      "at": "§4 Theorem 4，p.9，Propositions 5–6",
+      "access": "原文对应页",
+      "relation": "一般线性修复等价框架",
+      "finding": "r≥2 时把 r 条基域数据打包进 F_{q^r}，生成阵仍在 F_q。此时 q^r≥N+1，可按原定理用域内元素作坐标编号。r 条对偶关系在失效处张成基，在其余处按 F_q 张成维数计价，等价于展开后的各 A_i 秩和。原定理对所有失效位置取最坏值，逐位置的关系给本题建模。r=1 直接用三列独立。"
+    },
+    {
+      "title": "H. Liu and H. Wu, Linear Exact Repair in MDS Array Codes: A General Lower Bound and Its Attainability",
+      "url": "https://arxiv.org/pdf/2604.04519#page=7",
+      "at": "§2.1 pp.6–7，BW_i(M) 与 β_i(C)，§2.2 p.8，另见 p.1 下界",
+      "access": "预印本原文对应页",
+      "relation": "相同费用的校验矩阵写法",
+      "finding": "每个辅助点有线性贡献，以 rank(MH_j) 累加。取文中参数 n=N+1,k=3,ℓ=r，冗余 N−2，其一般界为 Nr−(q^((N−3)r)−1)/(q−1)。N=7、q=8、r=3 时右端小于零。其参数界无法区分本题两个位置。"
+    },
+    {
+      "title": "S.-L. Ng and M. B. Paterson, Functional repair codes: a view from projective geometry",
+      "url": "https://pure.royalholloway.ac.uk/ws/files/33909522/Accepted_Manuscript.pdf#page=9",
+      "at": "作者稿 p.9，Example 2 前的向量化段及该例",
+      "access": "原文对应页",
+      "relation": "弧修复和降域的近例",
+      "finding": "标量弧的单节点修复需 m 个点。随后把一个 F_{p^s} 符号展开为 s 个 F_p 符号，乘法成为一般 s×s 矩阵。该例的五点弧在 PG(2,8) 上。这里每一列的系数为基域数乘 I_r。"
+    },
+    {
+      "title": "N. Shutty and M. Wootters, Low-Bandwidth Recovery of Linear Functions of Reed-Solomon-Encoded Data",
+      "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol215-itcs2022/LIPIcs.ITCS.2022.117/LIPIcs.ITCS.2022.117.pdf#page=11",
+      "at": "ITCS 2022，pp.117:11–12，Definition 8、Proposition 9、Lemma 10，另见 p.117:4 Theorem 5",
+      "access": "原文对应页",
+      "relation": "从圆锥的有限点评价读一次项系数",
+      "finding": "失效核点就是请求二次多项式的一次项系数。可套线性函数求值框架。主定理示例在全部扩域元素上评价，研究给定速率的通用上界。这里的评价集固定在基域，允许无穷远，要求每个 r 的精确最小值。"
+    }
+  ],
+  "exclusions": [
+    {
+      "url": "https://www.aimsciences.org/article/doi/10.3934/amc.2020099",
+      "at": "摘要",
+      "access": "检索片段",
+      "finding": "广义四边形的局部修复度与可用性，单个辅助者的下载维数可变这一目标未见。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2605.10508",
+      "at": "摘要",
+      "access": "检索片段",
+      "finding": "(n,n−2,2) 阵列码。若维数取三，则总长五，少于本题总长下限六。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2505.08000",
+      "at": "摘要",
+      "access": "检索片段",
+      "finding": "对 RS 编码数据求二次函数。本题虽然用二次多项式编码，但请求的是系数线性函数。"
+    },
+    {
+      "url": "https://escholarship.org/content/qt3b89z635/qt3b89z635_noSplash_c34aa07366bb5980aab17b83ab082101.pdf#page=1",
+      "at": "p.1 摘要",
+      "access": "检索片段",
+      "finding": "GF(2^ℓ) 上 RS 单点修复的降域方案，未把其带宽直接换算为这里的 F_q 整符号成本。"
+    }
+  ],
+  "search": {
+    "groups": [
+      [
+        "\"hyperoval\" \"repair bandwidth\" MDS code repair bandwidth hyperoval scalar MDS code repair bandwidth",
+        "\"hyperoval\" \"exact repair\" conic nucleus MDS repair code projective geometry minimum bandwidth",
+        "\"regular hyperoval\" \"repair\" MDS codes optimal repair single failure linear repair bandwidth",
+        "\"hyperoval codes\" repair subpacketization linear optimal repair bandwidth exact repair stripes"
+      ],
+      [
+        "\"repair bandwidth\" \"arc\" MDS code projective geometry finite field k=3 repair on arc projective points code",
+        "\"repair bandwidth\" \"conic\" Reed Solomon projective geometry dimension three lower bound repair schemes",
+        "\"repair\" \"q+2\" scalar MDS codes hyperoval repair bandwidth minimum repair q+2 length dimension 3 MDS codes bandwidth",
+        "MDS array codes \"repair\" \"k=3\" scalar points projective exact repair minimum bandwidth for k=3 MDS codes"
+      ],
+      [
+        "\"repair bandwidth\" \"base field\" Reed Solomon codes evaluation points all in subfield trivial repair lower bound \"subfield\"",
+        "\"over the subfield\" \"repair bandwidth\" dimension 3 scalar MDS code repair subfield evaluation code symbols over extension fields",
+        "\"repair\" \"multiple stripes\" Reed Solomon coding \"interleaved\" bandwidth repair failed node each linear combinations cross stripes field",
+        "\"repair bandwidth\" \"striped\" MDS code joint repair sub-packetization vectorized Reed Solomon parallel copies"
+      ],
+      [
+        "\"repair\" Reed Solomon \"middle coefficient\" linear function evaluation minimum bandwidth decentralized computation repairing coefficients base field evaluation points",
+        "\"linear functions\" \"Reed-Solomon\" \"bandwidth\" compute coefficients linear function evaluation lower bound communication extension subfield recovery",
+        "\"repair\" \"coefficients\" Reed Solomon codes distributed linear function evaluation coefficient exact recovery bandwidth polynomials \"subfield\"",
+        "computing linear functions over Reed Solomon encoded data Wootters nodes download bandwidth lower bounds evaluation base field"
+      ],
+      [
+        "\"linear functions\" \"Reed-Solomon-encoded data\" bandwidth 2026 coefficients evaluation lower bounds optimal schemes linear function recovery",
+        "\"linear function\" \"single coefficient\" Reed Solomon encoded data base field download evaluation points interpolation secret sharing \"bandwidth\"",
+        "\"low-bandwidth\" \"coefficient\" computation \"linear functions\" Reed Solomon exact minimum bandwidth evaluation points \"linear schemes\""
+      ],
+      [
+        "\"regular hyperoval\" \"nucleus\" \"conic\" MDS code hyperoval Fq hyperoval t^2 point projective [q+2,3] arxiv",
+        "\"hyperoval codes\" \"regular hyperoval\" f(x)=x^2 PDF generator matrix coding theory hyperoval over GF(2^m)"
+      ],
+      [
+        "\"triply extended\" \"repair bandwidth\" Reed Solomon hyperoval exact repair code array field linear repair",
+        "\"triply extended Reed-Solomon\" code local repair linear download bandwidth repair scheme symbols MDS codes",
+        "\"triply extended\" \"repair\" linear \"hyperoval\" recover stripes bandwidth code nearmds",
+        "\"arc\" \"exact repair\" MDS codes partial stripes independent repeated \"linear\" repair bandwidth optimal hexacode"
+      ],
+      [
+        "\"exact repair\" \"stripes\" distinct instances single failure minimum bandwidth repair linear version base field repeated stripes word independent identical Reed Solomon \"striping\" algebraic Codes",
+        "\"linear repair schemes\" MDS \"q+2\" \"three\" extended general MDS codes over base field direct sums repair bandwidth subfield n k distributed storage",
+        "\"hyperoval\" \"repair\" \"MDS\" bandwidth base field secret sharing coefficient communication-efficient secret sharing computation Lagrange codimension"
+      ]
+    ],
+    "scope": "普通网页检索及论文原文定位。专用论文全文检索接口返回 403。另经原文阅读复查超椭圆坐标、三重扩展码、弧的降域、MDS 阵列码修复与线性函数求值。未核对所有非英语、未索引文献及付费全文。"
+  }
+}

@@ -180,6 +180,9 @@
       "paper:MS-switch",
       "paper:X39-e22"
     ],
+    "pending": []
+  },
+  "reading_notes": {
     "reread_locators": {
       "paper:MS-switch": "arxiv html v2 §2.3 Lemma2.5",
       "paper:X39-e22": "preprints v1 §2 Theorem1; §4 Proposition1"

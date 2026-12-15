@@ -1,0 +1,276 @@
+{
+  "work": "X46:323",
+  "candidate": "K-capacity",
+  "reviewer": "prior",
+  "grade": "推过",
+  "proof": "capacity.md",
+  "statement": {
+    "field": "任意域 F。仅在必要性证明中扩域换射影图，构造回到 F。",
+    "assumptions": "辅助列张满 F³，非零目标 h 的标量最小支持为 3。按同一基域线性读取与解码，整数容量，费用非负。",
+    "object": "∑ v_i ⊗ A_i = h ⊗ H，r=rank H，rank A_i ≤ c_i。",
+    "normalization": "h=e3。删零列并合并平行类，容量相加且保留每个副本价格。所得点集 E 上 [x_i:y_i] 互异。",
+    "local_degree": "对非空 X，k_X=min{ℓ≥0 : ∃D_ℓ ≠0, P_{ℓ+1} 齐次，∀i∈X 有 g_i D_ℓ(x_i,y_i)=P_{ℓ+1}(x_i,y_i)}。允许共零。",
+    "matroids": "M_s 的行是 (m_s(x_i,y_i),g_i m_{s−1}(x_i,y_i))。m_j 枚举 j 次二元单项式，m_{−1} 为空。",
+    "rank": "R_s(∅)=0。非空 X 有 R_s(X)=min(2s+1,s+1+k_X,|X|)，s≥0。",
+    "packing": "r>0 时可行 iff 有 s_j∈[1,k_E]，∑s_j=r，并可各取 M_{s_j} 一个 2s_j+1 元基，使各点总出现次数至多各自容量。",
+    "cut": "r=0 恒可行。r>0 令 C=∑c_i，b=min(r,C−2r)。可行 iff b>0 且每个非空 X⊆E 满足 c(E∖X)≥max(0,r−b k_X,2r−b(|X|−1))。",
+    "budget": "总下载量另限 B 时仅把 b 换成 min(r,C−2r,B−2r)。",
+    "uncapped_total": "L(r)=2r+ceil(r/k_E)。",
+    "uncapped_price": "给非负价格，p_s 为 M_s 的最小权基费用，P(0)=0，P(r)=min_s (p_s+P(r−s))，1≤s≤min(k_E,r)。可只试每个 b 对应的平衡长度。",
+    "capped_price": "枚举 ceil(r/k_E)≤b≤min(r,C−2r)。设 (u,d)=divmod(r,b)，并拟阵取 b−d 份 M_u、d 份 M_{u+1}，地集为各物理节点的容量副本。并秩达到 2r+b 时取最小权基，再在各 b 间取最低费用。"
+  },
+  "proof_steps": [
+    "秩分解将任意 H 与 I_r 的可行性双向归约，各点秩不增。删零列与平行副本扩展保持逐点可行性。",
+    "首次亏秩在 s=k_X+1。仿射图内 V_{s+1}=V_s+T V_s 对 s≥1 成立，TV_0⊆V_1，故评价秩增量非增。停止时含常数且 T 不变，由互异点 Vandermonde 即全空间。",
+    "长度 s 的基 B 上，2s−1 次评价的唯一满支撑关系给 B_i=a_i u_i u_i^t，u_i=m_{s−1}^t。J=∑g_i B_i 的核若非零会违背基行独立。乘 J^{-1} 恢复 I_s。",
+    "任意可行解拆成 N 个秩一项。LQ=LTQ=0, LGQ=I_r，T,G 分别对角存 y/x、g/x。U=im Q，GU 与 U+TU 交零且维 r。G=p(T) 排除 U 内非零 T 不变空间。",
+    "取 U_j={u:T^a u∈U,0≤a≤j}，n_j=dim U_j，U_r=0。取 U_{j+1}+TU_{j+1} 在 U_j 的补 W_j，维 d_j=n_j−2n_{j+1}+n_{j+2}。各基向量给长度 j+1 的链，∑(j+1)d_j=r，∑d_j=b=dim(U+TU)−r。",
+    "链末多取一阶再加 GU，得 2r+b 个独立列。非零子式按链作 Laplace 展开，某项逐链给 2s+1 个互斥物理副本，其行构成 M_s 的基。回到基域不改变子式是否非零。",
+    "拟阵并定理把给定长度分拆化成 ∀X，c(E∖X)≥∑(2s_j+1−R_{s_j}(X))。X=∅ 限 2r+b≤C。其余 X 各自的亏量为 s 的凸函数，折点 k_X、|X|−1−k_X 皆整数，故全部同时由平衡分拆最小化。",
+    "平衡和为 max(0,r−bk_X,2r−b(|X|−1))，随 b 非增。最大允许 b 解决可行性。费用最优时逐 b 在用过的副本上平衡仍用全部原副本，故可限于平衡分拆。"
+  ],
+  "boundary": [
+    "s=0 时非空集合秩为 1，空集秩为 0。",
+    "|X|=1,2 时 k_X=0，点外容量分别至少 2r 和 2r−b。",
+    "H=0 可行，最低非负费用为零。",
+    "有限域投影可能覆盖全部射影直线。扩域只作检验，齐次评价子式可下沉至原域。",
+    "每个平行类的读取量按秩一分解在物理节点间分配。同类各份容量可有不同费用。",
+    "非线性或改动编码不在定理假设内。"
+  ],
+  "local_queries": [
+    "matroid union",
+    "Kronecker decomposition",
+    "partial linear transformation",
+    "链分解",
+    "Weyr characteristic",
+    "multishift chains",
+    "interference alignment chains"
+  ],
+  "queries": [
+    "matroid union theorem rank formula Edmonds Nash Williams theorem r(S) minimum sum ri pdf matroid union algorithm",
+    "partial linear transformations simple reachability decomposition chains basis finite field simple linear map subspace q Weyr defect sequence arxiv",
+    "chains multishifts finite-dimensional linear relations Jordan decomposition chain basis Kronecker without eigenvalues arxiv",
+    "interference alignment subspace alignment chains degree of freedom chains MIMO Kronecker quiver arxiv",
+    "linear exact repair heterogeneous repair bandwidth matroid union degree optimal MDS array codes bandwidth allocation fixed"
+  ],
+  "sources": [
+    {
+      "id": "AR",
+      "title": "Akansha Arora & Samrith Ram, Enumerating partial linear transformations in a similarity class",
+      "access": "text",
+      "url": "https://arxiv.org/pdf/2005.06222#page=3",
+      "locator": "Section 2, pp.3–4, Definition 2.1, Lemma 2.2, Corollary 2.3",
+      "relation": "known filtration",
+      "finding": "有限域部分线性变换，W_{i+1}={v∈W_i : Tv∈W_i}，稳定层为最大不变子空间，层间亏维非增。",
+      "gap": "未涉及固定列和节点容量的子式划分。"
+    },
+    {
+      "id": "BSTW",
+      "title": "Berger, de Snoo, Trunk & Winkler, A Jordan-like decomposition for linear relations in finite-dimensional spaces",
+      "access": "text",
+      "url": "https://arxiv.org/pdf/2209.14234#page=29",
+      "locator": "Section 5, Theorem 5.2, Corollary 5.3, p.29",
+      "relation": "known shift chains",
+      "finding": "复有限维无特征值线性关系的多移位基分解。",
+      "gap": "模块本身有前例。容量证明用初等递推在任意域给出，并保留物理坐标的副本。"
+    },
+    {
+      "id": "MU",
+      "title": "Fan, Jiang, Li, West, Yang & Zhu, Extensions of matroid covering and packing",
+      "access": "text",
+      "url": "https://dwest.web.illinois.edu/pubs/matrunc.pdf#page=3",
+      "locator": "Theorem 2.1, p.3, citing Edmonds–Fulkerson [7] and Nash-Williams [15]",
+      "relation": "direct theorem",
+      "finding": "共同地集上的有限拟阵并，秩为 min_{Y⊆X} (|X∖Y|+∑r_j(Y))。文章假定无环元，本问题的评价行非零。",
+      "gap": "固定分拆可直接套用。分拆取平衡和最大 b 另需评价秩的整数折点。"
+    },
+    {
+      "id": "WGJ",
+      "title": "Wang, Gou & Jafar, Subspace Alignment Chains and the Degrees of Freedom of the Three-User MIMO Interference Channel",
+      "access": "text",
+      "url": "https://arxiv.org/pdf/1109.4350#page=9",
+      "locator": "Theorems 1–2, pp.8–9, Section 5",
+      "relation": "near",
+      "finding": "三用户 MIMO 干扰信道的线性对齐链，第二定理讨论无符号扩展时各用户需求可行性。",
+      "gap": "给定对角标签、固定标量码和异构下载容量的集合不等式未见。"
+    },
+    {
+      "id": "GW",
+      "title": "Guruswami & Wootters, Repairing Reed-Solomon Codes",
+      "access": "text",
+      "url": "https://arxiv.org/pdf/1509.04764#page=9",
+      "locator": "Theorem 4, p.9. Proposition 6, p.11. Observation 8, p.12. Corollary 9, p.13.",
+      "relation": "same objective",
+      "finding": "有限扩域 F/B 上的 MDS 码，目标处 t 个对偶码字在 B 上满秩，其余位置的 B 维数之和给带宽。定理给逐目标的条件并对所有目标量化。若生成矩阵条目均在 B，扩域符号拆成 t 份即基域同码重复。",
+      "gap": "常见 RS 低带宽方案允许使用不在 B 内的评价点。固定基域可定义的码要单独分析。"
+    },
+    {
+      "id": "ZLH",
+      "title": "Zhang, Li & Hu, From Linear Exact Repair to Mixed-Alphabet Codes: The Bandwidth-Subpacketization Tradeoff of MDS Array Codes",
+      "access": "text",
+      "url": "https://arxiv.org/pdf/2610.29144#page=4",
+      "locator": "pp.4–6, (3), Definition 1, Lemma 1",
+      "relation": "same objective",
+      "finding": "线性修复允许辅助节点贡献不同秩，正贡献的节点组成活跃集合。一般数组 MDS 码及多失效模型的混合字母表界。",
+      "gap": "固定码定义域与重复次数的相互影响没有从这些条件直接读出。"
+    },
+    {
+      "id": "PBNA",
+      "title": "Meng et al., Precoding-Based Network Alignment For Three Unicast Sessions",
+      "access": "text",
+      "url": "https://newport.eecs.uci.edu/~syed/papers/pbna_main.pdf#page=8",
+      "locator": "pp.7–8, Lemma IV.3, (15)–(16). p.13, Lemma VI.3, (38).",
+      "relation": "strongest construction K",
+      "finding": "2n+1 位置传 n 流，出现行 [1,η,…,η^n,p,pη,…,pη^(n−1)]。秩条件排除 p=f(η)/g(η)，分子次数 ≤n、分母次数 ≤n−1。对应 K 长度 2s+1 的块，s=n。",
+      "gap": "原文用有向无环网络诱导的形式有理函数和随机系数、三组会话。K 给定离散射影点，D、P 共零处仍容许任意标签，且要求全部线性方案的最优带宽和任意余数。"
+    },
+    {
+      "id": "LO",
+      "title": "Li & Özgür, Channel Diversity needed for Vector Space Interference Alignment",
+      "access": "text",
+      "url": "https://arxiv.org/pdf/1402.5326#page=8",
+      "locator": "Definitions 1–2, pp.4–5. Lemma 4, p.8.",
+      "relation": "strongest converse ingredient K",
+      "finding": "实数域可逆对角 T，宽度 dim(V+TV)−dim V 控制 V∩TV 和多次收缩，每步损失不超过初始宽度。",
+      "gap": "初等维数论可迁到任意域，K 另须把短插值式用于收缩链，处理 D 在已选坐标上为零。"
+    }
+  ],
+  "novelty": "链分解、对齐、幂次矩阵及拟阵并均有前例。查重的重点是任意解的物理下载能逐点受控地缩到互斥基，再由统一的平衡分拆消去长度变量。已核对的上述来源未给出同一容量公式。",
+  "experiment": {
+    "grade": "数值",
+    "replay": "python3 -B -c 'import json; data=json.load(open(\"experiments/X46/reviews/capacity.json\")); exec(data[\"experiment\"][\"python\"])'",
+    "scope": "七组 F3,F5,F7 点集完全枚举各 r 所有 0…r 容量，用基组合枚举对比割条件。三个点集另对 r=2 枚举查询子空间。附一组 F2 重复列和零列的独立检查。",
+    "method": "Python 标准库。高斯消元只为素域实现。direct2 按每节点的 0 维、所有 1 维和 2 维子空间枚举，检验目标两行是否落入读取行空间。某个维数组合一经证实可行，后续同维数组合略过消元。",
+    "paired": "F5 辅助点 (1,t,t³) 和 (0,1,1)。依序去掉 0,1,2,3,4,∞ 后，五行评价秩分别为 5,5,4,4,5,5。",
+    "totals": {
+      "main_caps": 220031,
+      "main_caps_yes": 133278,
+      "main_direct_caps": 567,
+      "main_local_query_tuples": 66832,
+      "main_price_checks": 27,
+      "additional_f2_caps": 243,
+      "additional_f2_local_query_tuples": 3125
+    },
+    "results": {
+      "cases": [
+        {
+          "bases": [
+            10
+          ],
+          "caps": 4424,
+          "caps_yes": 1476,
+          "direct_caps": 243,
+          "k": 1,
+          "local_query_tuples": 32768,
+          "n": 5,
+          "name": "smooth5",
+          "priced_targets": 4,
+          "q": 5,
+          "rmax": 4
+        },
+        {
+          "bases": [
+            8,
+            1
+          ],
+          "caps": 4424,
+          "caps_yes": 1181,
+          "direct_caps": 243,
+          "k": 2,
+          "local_query_tuples": 32768,
+          "n": 5,
+          "name": "cubic5",
+          "priced_targets": 4,
+          "q": 5,
+          "rmax": 4
+        },
+        {
+          "bases": [
+            10
+          ],
+          "caps": 20514,
+          "caps_yes": 3458,
+          "k": 1,
+          "n": 6,
+          "name": "line_plus_one5",
+          "priced_targets": 4,
+          "q": 5,
+          "rmax": 4
+        },
+        {
+          "bases": [
+            15,
+            4
+          ],
+          "caps": 20514,
+          "caps_yes": 8868,
+          "k": 2,
+          "n": 6,
+          "name": "full_projective5",
+          "priced_targets": 4,
+          "q": 5,
+          "rmax": 4
+        },
+        {
+          "bases": [
+            3
+          ],
+          "caps": 978,
+          "caps_yes": 69,
+          "direct_caps": 81,
+          "k": 1,
+          "local_query_tuples": 1296,
+          "n": 4,
+          "name": "full_projective3",
+          "priced_targets": 4,
+          "q": 3,
+          "rmax": 4
+        },
+        {
+          "bases": [
+            27,
+            15,
+            1
+          ],
+          "caps": 96824,
+          "caps_yes": 63088,
+          "k": 3,
+          "n": 7,
+          "name": "quartic7",
+          "priced_targets": 4,
+          "q": 7,
+          "rmax": 4
+        },
+        {
+          "bases": [
+            42,
+            36,
+            5
+          ],
+          "caps": 72353,
+          "caps_yes": 55138,
+          "k": 3,
+          "n": 8,
+          "name": "full_projective7",
+          "priced_targets": 3,
+          "q": 7,
+          "rmax": 3
+        }
+      ],
+      "parallel_f2": {
+        "caps": 243,
+        "caps_yes": 18,
+        "local_query_tuples": 3125
+      },
+      "rank_after_omission": [
+        5,
+        5,
+        4,
+        4,
+        5,
+        5
+      ]
+    },
+    "python": "from itertools import product, combinations\nfrom collections import defaultdict\nimport json\n\ndef gauss(rows,q):\n    basis = {}\n    for a in rows:\n        a=list(a)\n        for j in range(len(a)):\n            b=a[j]\n            if not b:\n                continue\n            if j not in basis:\n                basis[j]=[(x*pow(b,-1,q))%q for x in a]\n                break\n            a=[(x-b*y)%q for x,y in zip(a,basis[j])]\n    return len(basis)\ndef totals(a,b):\n    return tuple(i+j for i,j in zip(a,b))\ndef direct2(V,q):\n    # All possible local linear queries on two stripes over the prime field.\n    forms=[[],[(0,1)]]+[[(1,j)] for j in range(q)]+[[(1,0),(0,1)]]\n    local=[[[[(a*b)%q for a in v for b in h] for h in form] for form in forms] for v in V]\n    target=[[0,0,0,0,1,0],[0,0,0,0,0,1]]\n    ok=set()\n    num=0\n    for nodes in product(*local):\n        num+=1\n        sizes=tuple(map(len,nodes))\n        if sizes in ok:\n            continue\n        R=sum(nodes,[])\n        if gauss(R,q)==gauss(R+target,q):\n            ok.add(sizes)\n    return num,ok\ndef run(name,q,V,rmax,raw=False):\n    # Test projected distinct helper points, including all q+1 directions when requested.\n    n=len(V)\n    def evals(s):\n        return [[(x**(s-j)*y**j)%q for j in range(s+1)]+[(g*x**(s-1-j)*y**j)%q for j in range(s)] for x,y,g in V]\n    def rank(X,s):\n        E=ev[s]\n        return gauss([E[i] for i in X],q)\n    ev=[evals(s) for s in range(n+1)]\n    cuts=[]\n    for m in range(1,n+1):\n        for X in combinations(range(n),m):\n            k=next(s-1 for s in range(1,n+1) if rank(X,s)<2*s+1)\n            for s in range(n+1):\n                assert rank(X,s)==min(2*s+1,s+1+k,m)\n            cuts.append((m,k,tuple(i for i in range(n) if i not in X)))\n    K=cuts[-1][1]\n    assert K>0, name\n    B={s:[tuple(int(i in X) for i in range(n)) for X in combinations(range(n),2*s+1) if rank(X,s)==2*s+1] for s in range(1,K+1)}\n    loads=[{(0,)*n}]\n    tests=defaultdict(int)\n    if raw:\n        tests['local_query_tuples'],exact=direct2(V,q)\n    def bycut(c,r):\n        b=min(r,sum(c)-2*r)\n        return b>0 and all(sum(c[i] for i in Z)>=max(0,r-b*k,2*r-b*(m-1)) for m,k,Z in cuts)\n    weights=[(7*i+3)%11 for i in range(n)]\n    def price(p):\n        return sum(a*b for a,b in zip(p,weights))\n    W=[0]+[min(map(price,B[s])) for s in B]\n    for r in range(1,rmax+1):\n        A={totals(a,v) for s in range(1,min(r,K)+1) for a in loads[r-s] for v in B[s]}\n        loads.append(A)\n        def balanced(b):\n            u,m=divmod(r,b)\n            return (b-m)*W[u]+(m*W[u+1] if m else 0)\n        assert min(map(price,A))==min(balanced(b) for b in range((r+K-1)//K,r+1))\n        tests['priced_targets']+=1\n        costs={v:sum(v) for v in A}\n        for c in product(range(r+1),repeat=n):\n            tests['caps']+=1\n            if c not in costs:\n                costs[c]=min((costs[c[:i]+(a-1,)+c[i+1:]] for i,a in enumerate(c) if a),default=1000000)\n            else:\n                costs[c]=min(costs[c],min((costs[c[:i]+(a-1,)+c[i+1:]] for i,a in enumerate(c) if a),default=1000000))\n            y=costs[c]<1000000\n            assert y==bycut(c,r),(name,c,r)\n            if y: tests['caps_yes']+=1\n            if raw and r==2:\n                tests['direct_caps']+=1\n                assert y==(c in exact),(name,c,r)\n    return dict(name=name,q=q,n=n,k=K,rmax=rmax,bases=list(map(len,B.values())),**tests)\ndef pts(q,d,inf=None):\n    return [(1,i,i**d%q) for i in range(q)]+([] if inf is None else [(0,1,inf)])\nexamples=[\n    ('smooth5',5,pts(5,2),4,True),\n    ('cubic5',5,pts(5,3),4,True),\n    ('line_plus_one5',5,pts(5,1,0),4,False),\n    ('full_projective5',5,pts(5,3,1),4,False),\n    ('full_projective3',3,pts(3,2,1),4,True),\n    ('quartic7',7,pts(7,4),4,False),\n    ('full_projective7',7,pts(7,4,1),3,False)]\nresult=[run(*x) for x in examples]\n# Five physical nodes over F2 with a repeated first column and a zero column.\nV2=[(1,0,0),(1,1,1),(0,1,0),(1,0,0),(0,0,0)]\nn2,ok2=direct2(V2,2)\nassert n2==3125\nfor c in product(range(3),repeat=5):\n    assert (c in ok2)==(c[0]+c[3]>=2 and c[1]>=2 and c[2]>=2)\n# The same total capacity, allocated to two different sets of five helpers.\nV5=pts(5,3,1)\nM=[[x*x%5,x*y%5,y*y%5,g*x%5,g*y%5] for x,y,g in V5]\nomitted=[gauss(M[:i]+M[i+1:],5) for i in range(6)]\nassert omitted==[5,5,4,4,5,5]\nprint(json.dumps(dict(cases=result,parallel_f2=dict(local_query_tuples=n2,caps=243,caps_yes=len(ok2)),rank_after_omission=omitted),sort_keys=True))\n"
+  }
+}

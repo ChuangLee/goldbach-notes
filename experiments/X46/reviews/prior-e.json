@@ -1,0 +1,120 @@
+{
+  "work": "X46",
+  "review": "prior-e",
+  "grade": "证过",
+  "source_date": "2026-12-15",
+  "target": "固定 V=[v_i] 秩 w，h 的最短列表示长 w。比较 Σ v_i⊗A_i=h⊗H 的最小秩和与 w rank H，量词遍历该域上全部 V、h、H。",
+  "verdict": "域界 |F|≤3 成立。小域的标量结构已有直接分类。所读条目中尚未出现将这一分类、矩阵秩的精确费用和四元域的失败放在同一定理中的文字。下面分列前例和本次推论。",
+  "primary": [
+    {
+      "name": "J. Oxley and J. Singh, The Smallest Classes of Binary and Ternary Matroids Closed under Direct Sums and Complements",
+      "doi": "https://doi.org/10.1137/21M1453852",
+      "url": "https://www.math.lsu.edu/~oxley/main_10.pdf#page=8",
+      "at": "作者稿 §3，pp.8–9，Lemma 3.1 及其证明",
+      "access": "全文对应页",
+      "relation": "直接包含标量分类",
+      "read": "秩至少 2，先化简单拟阵。自由元 e 不为余圈单元，含 e 的圈全部张满。二元情形为圈，三元情形由 U_{2,4} 与圈的二和描述。证明将 e 置为全一列，额外列两处非零且异号，支撑互不相交。第 8 页引理前也列出了简化时的二元圈条件。",
+      "map": "在 [V|h] 的列拟阵中取 e=h。V 已张满；含 h 的极小依赖恰对应 h 的极小表示，每个含 h 的圈必有 w+1 项。w≥2 时 h 无平行列。删零列、合并平行类后逐字适用。"
+    },
+    {
+      "name": "J. Singh and T. Zaslavsky, Loose elements in binary and ternary matroids",
+      "url": "https://arxiv.org/pdf/2501.07739#page=1",
+      "at": "p.1，§1，参考 [4, Lemma 3.1]",
+      "access": "全文对应页",
+      "relation": "交叉确认归属",
+      "read": "首段将 free element 的二元、三元分类归于 Oxley 与 Singh。文中 loose 的阈值允许圈大小为秩，本题 free 不允许。"
+    },
+    {
+      "name": "L. Denaux, Constructing saturating sets in projective spaces using subgeometries",
+      "url": "https://arxiv.org/pdf/2008.13459#page=4",
+      "at": "v3 p.4，PG(r−1,q) 与线性覆盖码的对应段",
+      "access": "全文对应页",
+      "relation": "覆盖半径换元",
+      "read": "点集的齐次坐标作校验阵时，(R−1) 饱和与覆盖半径 R 对应。取 C=ker V，有 h 的最轻原像重 w 等价于该陪集到 C 的距离达余维 w。饱和集大小问题单独不约束矩阵秩。"
+    },
+    {
+      "name": "K. Ren, H. Yan, C. Fan and C. Tang, Generalized Covering Radii and Deep Holes of a Family of Antiprimitive Narrow-Sense BCH Codes in odd Characteristic",
+      "url": "https://arxiv.org/pdf/2612.00654#page=23",
+      "at": "p.23，Lemma 22 之前及证明开头",
+      "access": "全文对应页",
+      "relation": "排除误命中",
+      "read": "这族 BCH 码在相应参数下覆盖半径三，用无法由两个以下非零误差位置实现判别深洞。给出 syndrome 的用法，参数与全部三元自由列的结构不同。"
+    },
+    {
+      "name": "V. Guruswami and M. Wootters, Repairing Reed-Solomon Codes",
+      "url": "https://arxiv.org/pdf/1509.04764#page=9",
+      "at": "§4 p.9，Theorem 4",
+      "access": "全文对应页",
+      "relation": "最接近矩阵赋值问题的编码表述",
+      "read": "MDS 码的线性修复等价于寻找一组对偶码字，失效坐标张满，其余坐标按基域维数定价。对有限 F，把 [V|h] 当生成阵并扩到 r 次扩域，取 H=I_r，r 条对偶关系在 h 处取基，v_i 处的列向量在基下排成 A_i，局部维数即秩。该定理采用 MDS 且对每个坐标提要求，E 只固定 h，允许其余列存在短依赖。"
+    },
+    {
+      "name": "S. Dutta et al., On the Optimal Recovery Threshold of Coded Matrix Multiplication",
+      "url": "https://arxiv.org/pdf/1801.10292#page=4",
+      "at": "pp.4–5，§III Theorem 1 与 MatDot 构造",
+      "access": "全文对应页",
+      "relation": "相邻构造",
+      "read": "两张 m−1 次多项式相乘，从 2m−1 份取值恢复中间系数。固定题设的乘积重建阈值与给定每条 v_i 后逐矩阵计秩是两种费用。"
+    }
+  ],
+  "derivation": [
+    "删去零列。同向列 v_i=λ_i v 合并为 Σ λ_i A_i，秩不增，合并后的解可只在一列实现。w=1 由秩次可加性得结论。对 w≥2 用前述 Lemma 3.1。每个单点付至少 r=rank H。每对的三列为 e_i,e_j,e_i−e_j，费用至少 rank(H−A)+rank(H+A)+rank A。压到 H 可逆的 r 阶子式，取多项式 det(H+zA)。在 ±1 的零重数和至少为两矩阵的秩亏之和，次数至多 rank A，因此每对付至少 2r。标量表示乘 H 达界。",
+    "任意 |F|≥4，取四个互异 z_i，四列 (1,z_i,z_i²)，第五列 (0,1,0)，h=e_3。投影的五个方向互异故 h 至少需三列，Vandermonde 给出三列。u_i=(1,z_i)^T，w_i=1/∏_{j≠i}(z_i−z_j)，A_i=w_i u_i u_iᵀ，A_∞=−E22。插值得 Σ w_i z_i^j 在 j=0,1,2 为零，j=3 为一。第一、第二坐标正好消去，第三坐标给 H=[[0,1],[1,Σ_i w_i z_i⁴]]。五个秩一少于六。"
+  ],
+  "search": {
+    "queries": [
+      "\"covering radius\" \"codimension\" ternary linear codes equal codimension classification disjoint support covering codes deep holes",
+      "\"covering radius\" \"redundancy\" ternary codes maximal covering radius covering radius equal redundancy 3",
+      "linear codes \"covering radius\" \"codimension\" binary or ternary maximum normal codes classification q=3",
+      "\"maximum covering radius\" \"ternary\" linear code codimension covering radius equal to their redundancy",
+      "matroid \"free element\" ternary matroids representability ternary free extension binary direct sums",
+      "ternary matroid \"free extension\" ternary matroids classification coloop independent ternary representable",
+      "\"free element\" \"ternary matroid\" rank circuit connected matroid Geelen",
+      "\"Loose elements in binary and ternary matroids\" filetype:pdf free element Oxley",
+      "\"free element\" \"ternary\" matroids classification circuit \"free element\" Nelson loose arxiv matroid",
+      "\"Binary and ternary comatroids\" Oxley DOI 2022 theorem 3.1",
+      "\"attaining the redundancy bound\" \"covering radius\" codes ternary binary",
+      "\"covering radius equals\" \"codimension\" \"binary\" linear code distance redundancy bound",
+      "\"maximum covering radius\" \"repetition\" ternary covering codes \"redundancy bound\"",
+      "\"covering radius\" \"redundancy bound\" \"equality\" linear codes radius codimension classification covering radius parity check",
+      "deep hole syndrome linear code parity check matrix projective point hyperplanes redundancy deep holes MDS arxiv",
+      "\"saturating set\" \"covering radius\" smallest number columns parity check matrix arxiv PG linear codes codimension",
+      "\"deep hole\" \"free extension\" matroid syndrome distance linear codes covering radius maximum",
+      "\"multiple stripes\" \"repair\" \"scalar\" MDS codes vector linear repair repeated stripes identical scalar coefficients piggyback MDS e.g. subpacketization",
+      "\"stacked\" MDS code optimal repair bandwidth identical instances scalar matrix repair \"same\" MDS scalar columns matrices vector linear repair",
+      "\"repair\" \"direct sum\" scalar codes MDS array vectorized copies optimal repair bandwidth same matrices Hamming matroid rank",
+      "repair bandwidth \"over the base field\" coefficients \"subfield\" MDS codes generated matrix defined subfield no improvement extension rank layers Wang Ye Barg repair schemes RS evaluation points all lie subfield",
+      "\"repair bandwidth\" \"evaluation points in the subfield\" Reed Solomon lower bounds base field no gain",
+      "\"repair bandwidth\" scalar linear codes \"subfield\" matroids lower bound subfield coefficients tensor generator matrix",
+      "\"repair\" \"linear codes\" \"repair bandwidth\" \"matroid\" multiple copies minimum sum of ranks linear repair bandwidth generic linear array code arxiv Guruswami Wootters",
+      "\"linear repair\" \"matrix\" \"sum\" \"ranks\" MDS array codes parity checks lemma repair bandwidth rank generator",
+      "\"Guruswami\" \"repair\" \"linear code\" linear repair equivalent theorem dual codes lower bounds arbitrary linear codes arxiv",
+      "MatDot codes recovery threshold 2m-1 matrix multiplication arxiv Polynomial codes Matdot Dutta linear codes",
+      "\"deep holes\" \"syndrome\" projective Reed Solomon covering radius arxiv",
+      "site:arxiv.org \"Repairing Reed-Solomon Codes\" Guruswami Wootters"
+    ],
+    "screened": [
+      {
+        "url": "https://sites.bu.edu/mark/files/2018/02/78-covering-radius.pdf#page=4",
+        "access": "搜索片段",
+        "reason": "覆盖半径上界与二元码综述；三元分类转至自由元原文。"
+      },
+      {
+        "url": "https://biblio.ugent.be/publication/8033703",
+        "access": "搜索摘要",
+        "reason": "MDS 覆盖半径等于冗余或少一。自由元允许其它点有短依赖。"
+      },
+      {
+        "url": "https://link.springer.com/article/10.1007/s10801-023-01269-9",
+        "access": "搜索摘要",
+        "reason": "秩度量饱和系统衡量向量系数张成维数。此处逐位置矩阵秩求和。"
+      },
+      {
+        "url": "https://arxiv.org/abs/2604.04519",
+        "access": "搜索摘要",
+        "reason": "MDS 阵列码修复的一般下界。未在摘要见 F3 自由列的判别。"
+      }
+    ],
+    "open": "固定 h、重复相同基域码的线性修复，尤其非 MDS 的局部精确费用。"
+  }
+}

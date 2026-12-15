@@ -4,7 +4,7 @@ Only input data and the public task definition are shared. Count pairs by bit
 reflection and work on subspaces. A minimum obstruction is a minimum number
 of rows whose failures cover all affordable actions.
 """
-from functools import lru_cache, reduce
+from functools import reduce
 from itertools import combinations
 from operator import or_, xor
 from pathlib import Path
@@ -12,13 +12,8 @@ import json
 import sys
 
 HERE = Path(__file__).resolve().parent
-
-
-def bits(mask):
-    while mask:
-        bit = mask & -mask
-        yield bit.bit_length() - 1
-        mask ^= bit
+sys.path.insert(0, str(HERE.parents[1] / "x/kg"))
+from panel import bits, cover
 
 
 def measure(data):
@@ -42,54 +37,6 @@ def measure(data):
             yield raw.bit_count(), masks, counts
 
 
-def cover(rows, targets, count):
-    """Smallest cover of active codes. First discard dominated targets."""
-    full = (1 << count) - 1
-    if not full:
-        return [], 0
-    unique = {}
-    for n, row in zip(targets, rows):
-        if row:
-            unique.setdefault(row, n)
-    good = []
-    for mask in sorted(unique, key=int.bit_count, reverse=True):
-        if not any(mask & old == mask for old in good):
-            good.append(mask)
-    assert reduce(or_, good, 0) == full
-    choices = [[] for _ in range(count)]
-    for j, mask in enumerate(good):
-        for i in bits(mask):
-            choices[i].append(j)
-    order = sorted(range(count), key=lambda i: len(choices[i]))
-
-    @lru_cache(None)
-    def solve(left):
-        if not left:
-            return ()
-        i = next(i for i in order if left & (1 << i))
-        branches = sorted(choices[i], key=lambda j: (good[j] & left).bit_count(), reverse=True)
-        best = None
-        seen = []
-        for j in branches:
-            rest = left & ~good[j]
-            if not rest:
-                return (j,)
-            if any(old & rest == old for old in seen):
-                continue
-            seen.append(rest)
-            if best:
-                width = max((v & rest).bit_count() for v in good)
-                if 1 + (rest.bit_count() + width - 1) // width >= len(best):
-                    continue
-            trial = (j,) + solve(rest)
-            if best is None or len(trial) < len(best):
-                best = trial
-        return best
-    answer = solve(full)
-    assert reduce(or_, (good[j] for j in answer), 0) == full
-    return sorted(unique[good[j]] for j in answer), solve.cache_info().currsize
-
-
 def solve(data):
     actions = sorted(measure(data))
     answers, proofs = [], []
@@ -111,7 +58,7 @@ def solve(data):
             for tag, bound in limits:
                 pool = [col for c, _, col in allowed if c <= bound]
                 rows = [sum(1 << i for i, val in enumerate(row) if val < t)
-                        for row in zip(*pool)]
+                        for row in zip(*pool)] if pool else [0]*len(targets)
                 cert, visited = cover(rows, targets, len(pool))
                 witness[tag] = dict(budget=bound, rows=cert, codes=len(pool), subproblems=visited)
             j = best.index(local)

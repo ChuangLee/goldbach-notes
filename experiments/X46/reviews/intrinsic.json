@@ -1,0 +1,218 @@
+{
+ "role": "[B] X46 独立直觉与方法评估",
+ "base": "3f028e290c20046773bbfd3dfc67fa1a1b695af4",
+ "read_other_X46": false,
+ "paths": {
+  "derivation": "intrinsic-proof.md",
+  "check": "intrinsic-check.py",
+  "outputs": "intrinsic-data.json"
+ },
+ "question": "相消会隐藏支撑。能否倒过来选择哪些量必须相消，让一个非零读数强迫多组独立贡献？",
+ "inputs": [
+  [
+   "proofs/T27-weights.md",
+   "§1–2，二元系数恰重量与消失阶"
+  ],
+  [
+   "x/kg/research-X41-characters.md",
+   "§2、4，反射卷积矩阵秩及六列失效"
+  ],
+  [
+   "x/kg/research-X44.md",
+   "§3–4，七列全零与重编整数计数"
+  ],
+  [
+   "x/kg/research-X45.md",
+   "生成候选语言和给定语法内筛选应分计"
+  ]
+ ],
+ "meta": {
+  "grade": "灵感",
+  "proposal": "两条估计都在例外点失去首项时，找出能让单个例外点替换多个常规贡献的最小干预。再把保障原倍数所需消失的条件集当变量，反求哪些条件可互换。",
+  "new_action": "从估某个矩的大小改成分类所有固定预算零条件。测试预测最有力的是插入原反演忽略的一枚坐标含零的输入。",
+  "criticism": "原语言若先丢掉目标的同字符行，枚举必然只留下预期答案。多个分路共用这个预筛会给出同一错误。查新、压缩、重编和新条件的发明分开判断。",
+  "decision": "停止扩大二元覆盖率。保留矩阵秩扩张和逆向选条件。遇到新过滤器，另一路从全部输入先造破坏过滤器的最小样本。",
+  "next": "独立到来的算术问题若已廉价给出若干恰零矩，先冻结其产生机制和取数成本，再试矩阵放大。给原算法同一批实测地址和同预算，若分组重编相等就停该应用。",
+  "obstacle": "真实输入没有保证这些零条件。事后选已经消失的项、把新筛选目标写进观察权，都会把寻找证人的成本抹掉。等次数未必等计算量。"
+ },
+ "sequence": [
+  {
+   "stage": "pre",
+   "signal": "N=17608、62202 各六列及 536232 七列全零。预言二元一阶地址矩恢复秩至少 2。122662 的对角已非零。"
+  },
+  {
+   "stage": "read",
+   "signal": "预言三例秩 5,4,6，下界 10,8,12。合成错位为 8,12,12。旧表同址按奇偶分组重编为 10,8,12，整数第 1、2 列计数为 46,276,1172。122662 的首项下界 1，分组 12。4098 仅作补测。"
+  },
+  {
+   "stage": "miss",
+   "signal": "F3 目标 11，零矩 00、01、10。三点 (u,u) 各 1 即击穿四倍界。换成 12、21、22 可恢复，猜测唯一。"
+  },
+  {
+   "stage": "read",
+   "signal": "3^9 个标量数组，56 组的最小支撑为 2,3,4 各 40,13,3。唯一性失，另外两组为 01/02/12 和 10/20/21。"
+  },
+  {
+   "stage": "pre",
+   "signal": "先猜三变量 111 有 4 组。进一步猜任意 q>2、1≤t_i≤q−1 有 1+#{i:gcd(t_i,q−1)=1} 组。q=5,7 两变量 11、12、22 均预言 3、2、1。"
+  },
+  {
+   "stage": "read",
+   "signal": "111 的 657800 组中 653704 组缺字符，4092 组被一枚含零坐标的输入击穿，留 4 组。q=5,7 的预言各中。字符预筛对带 q−1 的 t 无效。"
+  },
+  {
+   "stage": "pre",
+   "signal": "首次扩域前预言 F4 的 11、22、13、33 为 3、3、2、1。F9 一变量 2、3、4、5、8 为 1、2、1、2、1。"
+  },
+  {
+   "stage": "correction",
+   "signal": "主机指出 F3,t=2,Z={0}。e_0 与 e_2 在非零地址重复，漏字符反例失效。旧预筛 F3 的 12、22 仅留 2、1 组，完整穷举为 5、7 组。原一般猜想已证伪，内点结论保留。"
+  },
+  {
+   "stage": "after",
+   "signal": "全域消元得 F4 的 3、3、6、33 和 F9 的 1、2、1、2、5。F3 三变量 111、112、122、222 为 4、8、120、415。三元匹配用正反顺序选基完全相同。"
+  }
+ ],
+ "current": {
+  "grade": "推过",
+  "setup": "M_s=Σ_{x∈F_q^m}x^s A_x，矩阵任意，0^0=1。W=(q−1)^m。Z 固定，问 M_Z=0 是否强迫 Σ rank A_x ≥ W rank M_t。",
+  "interior": "1≤t_i≤q−2，最少 W−1 个零条件。全部最优 Z 加目标为 T={1,...,q−1}^m 或只改一个互素指数所在坐标为 {0,...,q−2}。",
+  "boundary": "一维 t=q−1 有 1+φ(q−1) 组。高维边界见数据。F3 任意满行秩表均有标量、矩阵等价的列匹配判据。",
+  "scalar_identity": "令 C1=ker M_Z，C2=C1∩ker M_t。标量即 (C1,C2) 第一相对汉明重量。添 e_t 为自由元等价于该重量达到 W。",
+  "novelty": "三元标量分类直接归属 Oxley–Singh。优先查单项式内点的精确逆向分类和矩阵扩张。面向算术的有效增益在二元旧例上为零。"
+ },
+ "local": {
+  "recall": [
+   [
+    "首项相消时按二进制地址分裂，首个非零重数与矩阵秩能否相乘",
+    [
+     "b40b1b",
+     "f5ea83",
+     "136c11",
+     "2c18de",
+     "37cf3f"
+    ],
+    [
+     "46cdaf",
+     "5835d4",
+     "8452a7",
+     "88c9d7",
+     "9d6ccc"
+    ]
+   ],
+   [
+    "有限域乘法特征矩的最少零项让秩下界倍增，加入一枚含零坐标的输入可否破坏它",
+    [
+     "60fb8f",
+     "ffc4b5",
+     "3dce13",
+     "2c18de",
+     "a2cec6"
+    ],
+    [
+     "d9ceaf",
+     "fae1fa",
+     "6b8b5e",
+     "24a867",
+     "324cae"
+    ]
+   ]
+  ],
+  "prior": [
+   "X41-words.quotient",
+   "首个非零重数",
+   "Hasse derivative",
+   "T27",
+   "repeated-root",
+   "sum-rank",
+   "relative generalized Hamming weight",
+   "monomial-Cartesian codes",
+   "矩阵铅笔",
+   "fact:X41-words.matrix",
+   "fact:X44-audit.budget",
+   "M65",
+   "Feng-Rao",
+   "乘法特征"
+  ],
+  "found": "repeated-root 命中 proof:T27-literature，第 33、37 行已有两条标量定理。两批召回的首五项都未直接给出这两条工作。"
+ },
+ "queries": [
+  "\"sum-rank\" \"repeated-root\" weight retaining matrix polynomials finite field bound Hasse derivative",
+  "\"sum-rank\" \"Feng-Rao\" bound order codes matrix rank multiplicity",
+  "Massey Costello Justesen polynomial weights multiplicity p-adic digits repeated root Mattarei theorem",
+  "\"monomial\" codes \"relative minimum distance\" ternary affine Cartesian codes arbitrary monomial support footprint 2^m",
+  "\"monomial-Cartesian codes\" \"relative\" minimum distance footprint coset monomial code arbitrary",
+  "\"sum-rank\" \"Reed-Muller\" polynomial evaluation monomial Cartesian weight matrix codes over finite fields",
+  "relative generalized Hamming weights dual Cartesian codes nested difference one monomial coset footprint bound finite fields",
+  "ternary matroid freely placed element representable free extension ternary matroid projective geometry free element circuits"
+ ],
+ "sources": [
+  [
+   "Massey, Costello, Justesen · Polynomial weights and code constructions",
+   "https://backend.orbit.dtu.dk/ws/files/4637283/J%C3%B8rn.pdf#page=9",
+   "pp.108–109，定理 6.2、6.1",
+   "已读定理、证明片段。标量精确重数的重量下界。"
+  ],
+  [
+   "Mattarei · Root multiplicities and number of nonzero coefficients of a polynomial",
+   "https://arxiv.org/pdf/math/0512239#page=2",
+   "定理 2，第 2 页及第 3 页开头",
+   "已读陈述、取等与证明起首。标量数字乘积。"
+  ],
+  [
+   "Martínez-Moro, Özadam, Özbudak, Szabo · On a class of repeated-root monomial-like abelian codes",
+   "https://dergipark.org.tr/tr/download/article-file/148550#page=8",
+   "§5 定理 5.1–5.4",
+   "已读假设。5.4 要求指定最小项整除其余每项，逐位真子项为零弱于该条件。"
+  ],
+  [
+   "Datta · Relative generalized Hamming weights of affine Cartesian codes",
+   "https://d-nb.info/1214237355/34#page=11",
+   "导言、定理 4.3",
+   "已读陈述。两层总次数截断有特定前提。"
+  ],
+  [
+   "Jaramillo-Velez, Lopez, Pitones · Relative generalized Hamming weights of evaluation codes",
+   "https://arxiv.org/pdf/2112.07085#page=4",
+   "定义 2.5",
+   "已读定义。用于嵌套核的标量对象，未展开其后代数刻画。"
+  ],
+  [
+   "Neri, Zampella · Sum-rank analogues of Reed–Muller codes over Abelian Galois extensions",
+   "https://arxiv.org/pdf/2610.31358#page=25",
+   "引言及定理 5.16",
+   "已读假设与证明片段。研究斜多项式下闭支撑，未查一般支撑。"
+  ],
+  [
+   "Singh, Zaslavsky · Loose elements in binary and ternary matroids",
+   "https://arxiv.org/pdf/2501.07739#page=2",
+   "引言、命题 2.1 起首",
+   "已读自由元分类的引述并回查原文。"
+  ],
+  [
+   "Oxley, Singh · The smallest classes of binary and ternary matroids closed under direct sums and complements",
+   "https://www.math.lsu.edu/~oxley/main_10.pdf#page=8",
+   "§3 引理 3.1，第 8–9 页",
+   "已读原陈述和证明中的归一、异号、支撑不交。直接覆盖三元标量结构。"
+  ]
+ ],
+ "unread": [
+  [
+   "https://arxiv.org/abs/2405.09944",
+   "只见检索摘要，Ore 多项式与和秩码，未核正文。"
+  ],
+  [
+   "https://orbit.dtu.dk/en/publications/polynomial-weights-and-code-constructions/",
+   "机构摘要，已另查原文。"
+  ],
+  [
+   "https://link.springer.com/article/10.1007/s10623-020-00745-8",
+   "出版题录，已另读作者论文。"
+  ]
+ ],
+ "remaining": "查一般相对汉明重量的极值分类、有限域可表示拟阵自由扩张、单项式在边界重合时是否有统一选择规则。未判定首创性。",
+ "replay": [
+  "导出 git archive 3f028e2 到临时目录。运行 python3 -B x/kg pulse、think、recall 短句 --work X46、think idea 短句 --work X46 --alias 别名、prior 关键词。",
+  "根目录使用带 NumPy 的 Python。python3 -B experiments/X46/reviews/intrinsic-check.py --reverse --addresses | cmp - experiments/X46/reviews/intrinsic-data.json"
+ ]
+}

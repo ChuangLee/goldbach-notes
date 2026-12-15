@@ -192,3 +192,37 @@ def scan(graph,ids):
                        if len(rows[k])>1 and v['always']},
                 disjoint=[k for k,v in out.items() if v['rho']==2],
                 branches=out)
+
+def probe(f,g):
+    """Compile the smallest visible difference into two row rules on common columns.
+
+    If S is a facet on one side, a subset of S absent from the other
+    downward closure must hit S minus T for each opposing facet T.
+    """
+    from panel import cover
+    f,g=checked(f),checked(g)
+    if set(f['ports'])!=set(g['ports']) or not min(width(f),width(g)):
+        raise ValueError('probe needs nonconstant laws on the same named ports')
+    best=None
+    for side,(a,b) in enumerate(((f,g),(g,f))):
+        other=list(map(frozenset,b['minimal']))
+        for s in a['minimal']:
+            if any(t.issuperset(s) for t in other):
+                continue
+            rows=[sum(1<<i for i,t in enumerate(other) if x not in t) for x in s]
+            face,_=cover(rows,s,len(other))
+            key=(len(face),face,side,s)
+            if best is None or key<best:
+                best=key
+    if best is None:
+        return dict(equal=True)
+    t,face,side,witness=best
+    columns=[str(i) for i in range(max(2,t))]
+    active=law([columns[:i]+columns[i+1:] for i in range(t)],columns)
+    fixed=law([columns],columns)
+    # To omit the first t columns one needs t distinct active rows.
+    query={x:active if x in face else fixed for x in f['ports']}
+    answers=[side==0,side==1]
+    return dict(equal=False,face=face,witness=witness,columns=len(columns),
+                homogeneous=[width(f),width(g)],rules=query,
+                test=columns[t:],answers=answers)

@@ -255,7 +255,7 @@ def _forms(f, x, y, degree):
     return [f.mul(f.power(x, degree-j), f.power(y, j)) for j in range(degree+1)]
 
 
-def _project(f, cols, h):
+def _project(f, cols, h, keep_copies=False):
     # Projection along h. L(1)=3 ensures that distinct projective columns
     # remain distinct, nonzero points on the projective line.
     last = next(i for i,x in enumerate(h) if x)
@@ -267,7 +267,7 @@ def _project(f, cols, h):
         g = f.mul(t[last],f.inv(h[last]))
         a,b = (f.add(t[j],f.neg(f.mul(g,h[j]))) for j in (u,v))
         key = f.mul(b,f.inv(a)) if a else None
-        if key not in seen:
+        if keep_copies or key not in seen:
             pts.append((i,a,b,g))
             seen.add(key)
     return pts
@@ -339,6 +339,11 @@ def solve(doc):
         cert = reply['witness']
         a,tail = divmod(r,cert['size'])
         reply.update(upper=a*cert['cost']+w*tail)
+    if 'capacities' in doc or 'prices' in doc:
+        if 'order' not in reply:
+            raise ValueError('allocation needs three rows and scalar cost three')
+        from allocation import allocate
+        reply['allocation'] = allocate(f,cols,h,r,reply['order'],doc)
     return reply
 
 

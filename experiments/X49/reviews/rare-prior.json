@@ -1,0 +1,537 @@
+{
+  "work": "X49:329",
+  "reviewer": "prior",
+  "grade": "推过",
+  "title": "X40 取交截断的唯一错例和异质行下的可识别结构",
+  "verdict": {
+    "rare": "唯一错例成立。其关键极值和次极值已被 Freixas–Kurz Lemma 8 直接分类，单独学术增量低。可保留作为精确测试生成器和强度校准题。",
+    "heterogeneous": "异质行的观察等于按漏列指派读取下闭包的有限层。对一般单缺面，按类不可分的必要性有反例。对全 t 骨架是精确必要且逐面充分。输出数控制同一问能否合并处理，k=t+1 可直接化到经典覆盖设计，k≥n 化到分离哈希族。检索未命中同时给出该接口及这些锐利边界的论述。",
+    "priority": "结构性可检验问题比极端例本身更值得投入。重点审计接口、共同条件、一次答案的真实长度以及物理列能否被同时利用。"
+  },
+  "conventions": [
+    "X40 的非恒定单调 F,G，真集族向上闭，M(F) 是极小真集反链。D(F)={A:∃S∈M(F), A⊆S}。D 与 F 互相唯一确定。w(F) 为 D 的最大面大小。",
+    "异质行模型有 n 行、k≥1 个可命名输出。第 i 行以 G_i 判断，通过行集经 F 成功。对列用同一个 F，返回通过列集合所必满足的最强单调结论，即所有可能通过列集合的向上闭包。每问读出整个函数，未压成一个布尔位。",
+    "以下 G_i 均非空，故未用行可设成全真。k=1 时若禁止恒真，唯一非恒定行函数为恒等，不能识别一层。k≥2 时下文构造均可用非恒定行函数。若允许恒假，令 X 外行恒假则答案在全集的值直接读取 F(X)，两类行可用一位输出学完整 F，破坏有限层上界。"
+  ],
+  "rare": {
+    "claim": "n≥2 时将 I_{w(F)}(G) 的下标截为 min(w(F),n−1)，仅在有序对 (AND_n, 至少 n−1 个真) 与原律不同。原结论恒真，截断结论至少一列真。",
+    "proof": [
+      "w(F)=n 必有 M(F)={全集}，故 F=AND_n。非空 C 若可由若干胜集的交包含于 C，则每个 C 外元素选一支漏它的胜集，至多 n−1 支已足。C=全集时随便一支即可。差异只能在 C=∅。",
+      "此时差异等价于 Nakamura 数 ν(G)=n。Freixas–Kurz 引理 8 已给唯一门限。也可由命题 2(f) 取一支任意胜集 S 得 |S|≥n−1，且无否决者迫使每个 n−1 集取胜。反向每支只能漏一个点，正好要 n 支。"
+    ],
+    "physical_matrix": "分离矩阵恰为所有 n×n 置换矩阵逐位取反。每行至多一个零，所有列都要出现零，故每行每列恰一个零。共 n! 个。给定这对规律，均匀二值矩阵的命中率 n!/2^(n²)，若每行独立均匀抽取胜集则为 n!/(n+1)^n。均匀抽非恒定单调有序对时，命中率为 1/(Dedekind(n)−2)^2。这三种样本空间不同。",
+    "all_caps": "K=∩G，τ(G) 是取得交恰为 K 所需最少正项。Y⊆[n]∖K 时令 c(Y) 为用胜集补集覆盖 Y 的最少个数，c(∅)=0。I_r(G)(C) 当且仅当 K⊆C 且 c([n]∖C)≤r。加一点最多使 c 增一，因而从 1 到 τ 的各个 I_r 都严格变动，之后恒定。τ=max(1,c([n]∖K))。截断上限 j≥1 时，全体错例恰是 {F:w(F)>j}×{G:τ(G)>j}。当有否决者 K 时原 Nakamura 数是无穷，不能拿它直接作 τ。",
+    "near_boundary": "给 h≥2，分割可漏坐标成 h 个非空块，G 的胜集补集恰是落在某一块内的任意子集，可令 τ=h。若 h=1，取非空 K 的主上闭族。又当可漏坐标数 m>0，因胜集补集向下闭，可把任一最优覆盖依次删去已盖点而不增项数。故 m−τ 等于两两不交且大小至少二的可漏块族的最大 ∑(|B|−1)，余点单独补齐。极端与次极端可沿已知分类构造。"
+  },
+  "generator": {
+    "calibration": "固定 G*=至少 n−1 个真。对 1≤a≤n，I_a(G*) 是至少 n−a 个真。令 F 的宽度逐一取 r，完整输出的最小真集大小直接给出 n−φ(r)，可在 n 问内校准任意候选 I_{φ(w(F))}(G)，φ:[n]→[n]。在验证 φ 为恒等且仅知非降时也至少 n 问，因为每个位置都能单独上调一或下调一且不破坏非降。若候选仅限统一截断，上述极端对一问即可读出截断值。",
+    "blind_checks": [
+      "预先冻结待挑战的变换和被允许观察的接口。按 (w,τ) 取相邻四角，只有两者都跨越上限时应分离。留出其他块划分、带否决点的实例和新的 n。直接矩阵验证须保留置换取反的正例及把两个零挪入同一列的非分离例。",
+      "用同一名字集上两个全 t 层各删一面 A 和 B。二者宽度、极小真集数、各阶面数及无名同构类型相同。所有同质行输出相同，且 k<t 时所有允许异质行输出也相同。先冻结不可分对，再开放 k=t、两行类，针对 A 的问题能分离。避免只凭计数或编码长度猜出目标。",
+      "测试报告分别计一次整族答复、单个布尔读数和实际核对的原始矩阵数量。判定候选的变异覆盖率与发现未知规律的成功率分开统计。以公式直接构造的样例不能被计作独立发现同一公式。"
+    ],
+    "relation": "定向构造错例属于变异测试与基于约束的分离测试已有思想。这里的增量是可写出全体错例、可校准未知下标函数，以及可证明某一观察预算下全部题都不可分。"
+  },
+  "heterogeneous": {
+    "formula": "记 E=[k]，L_i={E∖B:B∈G_i}。对漏列集 H⊆E，答案在 E∖H 处为真 iff 可选 A∈D(F) 并将 H 分给 A 中的行，各行获得的块属于 L_i。可删去空块对应的行，故 |A|≤|H|。",
+    "proof": "必要侧从成功行集取一支极小见证 S。H 中每一列若在 S 全真就会通过，故每列可指派给 S 中漏它的一行。L_i 向下闭。充分侧把所用 A 扩为极小见证 S，S 中各行只漏指定列，其他行全零。列在 S 中缺一行就失败，因为 S 极小。所得通过列集恰为 E∖H。",
+    "skeleton": "所有 k 输出异质查询的等价类恰由 D(F) 的 ≤k 层确定。对每个大小 t≤k 的非空 A，A 内的行至多漏任意一列，外行不能漏，取 |H|=t。此答案即 A∈D(F)。只用两种行。k=n 时令第 i 行必须包含 E∖{i}，则答案极小真集恰为 {E∖S:S∈M(F)}，一次可逆。",
+    "profiles": "固定分区 P=(P_j)，每类同用一条行律。允许该分区上的所有行律时，全部答案恰由 {(|A∩P_j|)_j:A∈D(F), |A|≤k} 确定。给定待查 m，给每类划互不重叠的 m_j 个专属列，允许该类每行最多漏本块一列，问能否漏掉这些块的并。若有更大占数，向下闭使恰好该占数也可达。若 k≥n，可按 |P_j| 分块，查询同一张答案表的不同位置，一次读出所有占数。",
+    "single_missing": "若 D₊∖D₋={A} 且 D₋⊂D₊，某问允许用固定分区足以分离 iff |A|≤k 且 A 是 D₊ 中该占数向量的唯一代表。这里量化存在一个分区相容的查询，并非任取一个都可。A 是行类之并保证唯一性，但一般非必要。",
+    "counterexample": "n=4，M₊={{1,2},{3,4}}，M₋={{1},{2},{3,4}}。两边宽度同为二且所有行有关。A={1,2}，按 {1,2,3} 和 {4} 分两类，k=2，第一类最多漏一列，第二类不许漏。能否交空区分二者，但 A 不是整类之并。",
+    "hard_pair": "若 D₊ 是全 t 骨架，D₋ 只缺 A，在任一被 A 严格切开的行类中交换一名内行和一名外行即可产生另一代表。因此分离必要且逐面充分的条件为 t≤k 且 A 为若干整类的并。若只比较两个相同宽度与相同删面数的反链，可分别删同占数模式的两个不同 t 面以强制某分区不可分。"
+  },
+  "query_complexity": {
+    "task": "以下为验证全部 t 元集合是否均属于 D(F)，1≤t<n。等价于在全 t 骨架输入的自适应轨迹上排除每个单缺面输入。输出是完整单调律。设每问最多 d≥2 种非空行规则，k=1 时另须允许恒真。",
+    "antichain": "一问若能在全 t 骨架输入上同时排除多个单缺面，给各个 A 取一个仅由它可覆盖的漏列集 H_A。必有 |H_A|≥t，且各 H_A 不可比较，否则较大覆盖也覆盖较小者。由 Sperner 或链计数，每问至多 C(k,max(t,floor(k/2))) 个。k<t 时不可识别，k=t 时每问最多一个，逐面检查达 C(n,t)。",
+    "pair_bound": "更强的必要条件为同一问可检到的两个 t 面 A,B 满足 |A∪B|≤k。对 H_A,H_B 分别指派漏列。作二部图，左右各放 t 个行名，公共漏列各连对应两行，独有漏列各在对应行放半边。同名行之间再加身份边。带半边的连通分量总边数至少为顶点数。不带半边的分量可把一侧负责行整体换成另一侧，因为所管漏列完全相同且同名行由身份边锁在一起。若两侧名字集不同，将较大侧换成较小侧便使某个 H 有另一 ≤t 面见证，矛盾。所以不带半边的分量两侧行名相同，身份边为顶点数的一半。每行必须负责至少一列，故漏列边数至少为另一半。总计 |H_A∪H_B|+|A∩B|≥2t。由此 k<2t 时可再套 (2t−k) 交族的完整交定理。",
+    "one_extra": "k=t+1 且可检到至少两个 t 面时，所有选定 H_A 都是 t 元集，各行恰负责一列。令 P_j 为能漏第 j 列的行集。A=∪_{j∈H_A}P_j，因为若存在可漏 j 的外行，换掉负责 j 的唯一一行就得另一见证。两 H 共有 t−1 列，这些列的不同负责行必属于两面之交。任意两个不同 H 已覆盖全部 t+1 列，故所有可检面均包含在同一个 t+1 元集内。仅可检一个时也可任意扩大到 t+1 元集。反向给块内各行各一个专属可漏列，外行不可漏。因而当 d≥t+1+1[n>t+1] 时，最坏问数恰为经典覆盖数 C(n,t+1,t)。此上界可逐块验证任意 D(F) 的全部 t 面，不要求先验 D(F) 只有 ≤t 层。",
+    "limited_classes": "k=t+1，一问要检测同一 t+1 块中指定 ℓ≥2 个不同 t 面，最少行类数为 ℓ+1[ℓ<t+1]+1[n>t+1]。必要性按这些 t 面的成员模式分组。充分性在块内给每类按人数分配专属列块，每行可任选漏一列，块外禁止漏。特别 n=2t 时即便 A 和 A 的补恰为两个行类，k<n 也不能同问排除它们。",
+    "large_k": "k≥n 时，完整 t 层最少问数恰为最小的 SHF(N;n,d,{t,n−t}) 的 N。每问划类是一张到 d 色的映射。要使每个 A 与补集的像不交，正是分离哈希族定义。必要性沿全 t 骨架轨迹。反向每张映射按类人数分配列块，一问恢复全部类并的成员位。非自适应达到下界。"
+  },
+  "local": {
+    "recall": "python3 -B x/kg recall '把有限单调规律的取交次数截断一层，最大真见证与逐点漏掉恰一名的规则只能组成唯一错例' --work X49",
+    "prior": [
+      "Nakamura",
+      "X40-higher"
+    ],
+    "reuse": [
+      "monotone boolean",
+      "helly critical",
+      "minimal empty intersection",
+      "mutation testing",
+      "strong mutation",
+      "rare event",
+      "teaching dimension",
+      "set cover saving",
+      "reduced commutation",
+      "arity gap",
+      "learning monotone Boolean function",
+      "hypergraph reconstruction",
+      "edge detecting queries",
+      "simplicial complex learning",
+      "profile monotone",
+      "partition oracle"
+    ],
+    "anchors": [
+      "experiments/X40/RESULTS.md",
+      "survey:X40-higher",
+      "paper:X40-nakamura",
+      "survey:X32-order",
+      "survey:X35-interrupt"
+    ]
+  },
+  "queries": [
+    "\"Nakamura number\" \"n\" \"if and only if\" winning coalitions n-1 unanimity maximal games veto free simple games",
+    "\"Nakamura number\" \"n − 1\" \"minimal winning\" simple game extreme games maximal nonweak veto players",
+    "\"Nakamura number\" quota rule \"n-1\" simple games upper bound Freixas Kurz 1711.06611",
+    "\"Nakamura number\" without veto intersection games covering number filter by veto players",
+    "Helly number n ground set complements singleton only minimal empty intersection family n-wise k-wise common intersection",
+    "\"reduced commutation\" \"Boolean functions\" quantifiers entropic",
+    "\"commutation\" \"monotone Boolean functions\" weak commutativity domination finite functions generalized quantifiers",
+    "\"commutation\" generalized quantifiers nested monotone entailment quantifier scope weak commuting Keenan distributivity",
+    "learning hidden hypergraph edge detecting queries Angluin Chen bounded rank monotone dnf lower bound",
+    "learning monotone Boolean functions membership queries Hansel optimal lower bound middle levels chain number arxiv",
+    "simplicial complex reconstruction face queries learning unknown simplicial complex rank k skeleton detecting queries",
+    "partition oracle hypergraph reconstruction color count collisions edge queries detecting hidden induced hypergraph counts",
+    "hereditary independence system rank oracle matroid non matroid subset intersection maximum rank hypergraph query membership polynomial",
+    "\"separating hash families\" \"disjoint\" sets {w,t} q colors w and n-w cover free",
+    "\"separating hash family\" \"n = w\" w1+w2 covering all partitions bipartitions n columns",
+    "\"separating hash families\" \"n=w\" graph bipartitions disjoint image universe separation extremal",
+    "\"Hansel\" monotone Boolean function exact identification minimum queries two middle layers Dedekind number evaluation oracle",
+    "\"commutation\" \"quantifiers\" \"Boolean\" generalized quantifiers rectangular array commutation functions two operations arxiv",
+    "\"domination\" \"commuting\" aggregation functions generalized quantifiers logical operations domination triangular norms distributivity matrix",
+    "\"separating of degree\" Boolean functions \"common\" k-ary 1-separating Post lattice true variables",
+    "\"1-separating\" \"degree\" boolean functions k clone Post truth assignment true common variable",
+    "monotone boolean \"reduced\" commutation binary operations interchange commutation generalized bisymmetry Boolean functions universal algebra",
+    "Boolean function reconstruct identification minors common function equivalence k variables hypergraph skeleton projections monotone Lehtonen",
+    "\"mutation testing\" \"distinguishing\" unique test non equivalent mutants subsumption RIPR constraint distances LLM benchmark test case generator",
+    "program synthesis testing target test generation program mutations boundary rare counterexample CEGIS You Only Live Once test inputs mutant generators",
+    "Ahlswede Khachatrian complete intersection theorem t-intersecting families Keller Lifshitz arxiv Theorem 1.1",
+    "Lehtonen totally symmetric functions reconstructible identification minors hypergraphs arxiv",
+    "commuting Boolean functions operations commutation generalized Hadamard matrix Dokow Holzman Filipmus Mossel arxiv",
+    "Post lattice boolean functions separating degree true common coordinate threshold k arxiv 1-separating clone",
+    "cover free families union of d subsets incomparable disjunct group testing superimposed codes universal binary matrix arxiv",
+    "covering designs C(n,t+1,t) exact Turan system one more element lower bound arxiv blocks t subsets",
+    "separation monotone Boolean function full observation rows universal polymorphism order domination inequality commutativity Post clones",
+    "cover-free families disjunct codes union containment group testing separable D-disjunct D-separable theorem definition arxiv"
+  ],
+  "sources": [
+    {
+      "id": "FK8",
+      "title": "Freixas & Kurz, Bounds for the Nakamura Number",
+      "url": "https://arxiv.org/pdf/1711.06611#page=14",
+      "locator": "Lemma 8, pp.14–15, especially proof of the first case",
+      "access": "text",
+      "use": "对有限简单博弈直接给 ν=n 的唯一 n−1 门限。还分类 ν=n−1，二人同时被漏所成图为星或三角形加孤立点。",
+      "gap": "给出稀有对的内层极值。由 X40 换序公式再加外层 w(F)=n 才得到唯一有序对。"
+    },
+    {
+      "id": "FK2",
+      "title": "Freixas & Kurz, Bounds for the Nakamura Number",
+      "url": "https://arxiv.org/pdf/1711.06611#page=3",
+      "locator": "Lemmas 1–2, Proposition 2(b,c,f), pp.3–4",
+      "access": "text",
+      "use": "最少几支极小胜集交空、整数规划、否决者和取交上界。",
+      "gap": "有否决者时 ν 为无穷。τ 另问交到公共核。"
+    },
+    {
+      "id": "post",
+      "title": "Meier, dissertation, Post classes",
+      "url": "https://www.thi.uni-hannover.de/fileadmin/thi/abschlussarbeiten/meier-diss.pdf#page=32",
+      "locator": "PDF pp.32–33, c-separating of degree n, threshold example, Table 2.1",
+      "access": "text",
+      "use": "按真输入共同坐标定义的 1-separation 与交空阈值相邻。",
+      "gap": "该段按恰有 n 个不同输入量化，X40 可重复。不同输入不足时不能照搬。"
+    },
+    {
+      "id": "mutation",
+      "title": "Clark, Dan & Hierons, Semantic mutation testing",
+      "url": "https://eprints.whiterose.ac.uk/id/eprint/196292/1/1_s2.0_S0167642311000992_main.pdf#page=3",
+      "locator": "PDF pp.3–4, discussion of strong and weak mutation and specification mutants",
+      "access": "text",
+      "use": "程序或规格变异后用算法输出区分，强弱观测须分开。",
+      "gap": "能解释测试动机，未专门分析单调律截断的唯一错例。"
+    },
+    {
+      "id": "constraint",
+      "title": "Nica & Wotawa, Using Constraints for Equivalent Mutant Detection",
+      "url": "https://arxiv.org/pdf/1207.2234#page=5",
+      "locator": "pp.5–6, Algorithm equalMutantDetection, output inequalities",
+      "access": "text",
+      "use": "用共享输入、原程序和变异体输出不同的约束找分离用例。",
+      "gap": "有界循环处理的程序算法，不给这里的精确错例集合。"
+    },
+    {
+      "id": "chase",
+      "title": "Chase & Filmus, Generalized polymorphisms",
+      "url": "https://arxiv.org/pdf/2305.10073#page=1",
+      "locator": "pp.1–3, equation (1.1), Definition 1.1 and Theorem 1.1",
+      "access": "text",
+      "use": "每行每列可分别使用不同布尔函数，矩阵合成量词最接近。",
+      "gap": "对每一张矩阵要求两边相等。X40 求单向蕴涵下最强单调结论，再问可恢复的信息。"
+    },
+    {
+      "id": "angluin",
+      "title": "Angluin & Chen, Learning a Hidden Hypergraph",
+      "url": "https://www.jmlr.org/papers/volume7/angluin06a/angluin06a.pdf#page=1",
+      "locator": "JMLR 7 (2006), pp.2215–2216, definition of Q_H(S)",
+      "access": "text",
+      "use": "问 S 是否含隐藏超边。把超边取为 M(F)，询问就是 F(S)。若取最小非面，否定询问就是下闭包成员位。",
+      "gap": "单次只给一位，且论文关心受限秩与边数下的学习。异质行可一次返回整张函数表。"
+    },
+    {
+      "id": "gronau",
+      "title": "Gronau, Recognition of monotone functions",
+      "url": "https://cyber.bibl.u-szeged.hu/index.php/actcybern/article/download/3189/3174#page=1",
+      "locator": "pp.279–281, opening definition, discussion of Hansel and chain method",
+      "access": "text",
+      "use": "恢复单调函数所需取值次数及对称链法。",
+      "gap": "读一个点值与一次收到所有漏列集合的答案不同，原位级复杂度不能直接移植。"
+    },
+    {
+      "id": "lehtonen",
+      "title": "Lehtonen, On the reconstructibility of totally symmetric functions and of other functions with a unique identification minor",
+      "url": "https://arxiv.org/pdf/1208.3110#page=1",
+      "locator": "pp.1–3, abstract and initial definitions",
+      "access": "text",
+      "use": "函数重建、识别变量的投影。",
+      "gap": "从变量合并子式的集合重建，未使用逐类漏列与有名占数。"
+    },
+    {
+      "id": "sweep",
+      "title": "Ophelders & Schenfisch, Sweeping Orders for Simplicial Complex Reconstruction",
+      "url": "https://arxiv.org/pdf/2501.01901#page=1",
+      "locator": "p.1, abstract and introduction",
+      "access": "text",
+      "use": "单纯复形重建同名检索。",
+      "gap": "需欧氏嵌入与几何扫描，排除。"
+    },
+    {
+      "id": "shf",
+      "title": "Procacci & Sanchis, Perfect and separating hash families",
+      "url": "https://www.numdam.org/item/AIHPD_2018__5_2_153_0.pdf#page=4",
+      "locator": "§1.2, pp.156–157, definition of SHF",
+      "access": "text",
+      "use": "给定不交的指定大小集合，要求某个函数把它们送到不交像。两组大小取 t,n−t 时等于完整行类并。",
+      "gap": "定义即可识别 k≥n 的组合优化对象。它本身不担保 k<n 时一次整表能检测同一分区下所有类并。"
+    },
+    {
+      "id": "cover",
+      "title": "Han, Siegel & Roth, Single-Exclusion Number and the Stopping Redundancy of MDS Codes",
+      "url": "https://cmrr-star.ucsd.edu/static/pubs/senum.pdf#page=2",
+      "locator": "PDF p.2, paragraph preceding definition of single-exclusion number",
+      "access": "text",
+      "use": "覆盖设计 C(n,s,t) 和对偶 Turán 系统定义。本文取 s=t+1。",
+      "gap": "使用标准定义。单排除数、停止冗余有额外条件，不是本模型的次数。"
+    },
+    {
+      "id": "cover-a",
+      "title": "Han, Siegel & Roth, arXiv version",
+      "url": "https://arxiv.org/pdf/0712.2857#page=2",
+      "locator": "pp.1–2, title and cover definition",
+      "access": "title and search excerpt",
+      "use": "核对题名及覆盖记号，正文位置采用 cover 的期刊稿。",
+      "gap": "同一来源的不同版本。"
+    },
+    {
+      "id": "cit",
+      "title": "Ellis, Keller & Lifshitz, Stability for the Complete Intersection Theorem, and the Forbidden Intersection Problem of Erdős and Sós",
+      "url": "https://arxiv.org/pdf/1604.06135#page=2",
+      "locator": "p.2, Theorem 1.2, statement of Ahlswede–Khachatrian 1997",
+      "access": "text",
+      "use": "若 t≤k<2t，取原文集合大小参数为 t、最少公共点参数为 2t−k，给出可同时区分族的极值上界。",
+      "gap": "要另证同一问的两个可检面满足 |A∪B|≤k。极值族未必可由一个输出实验实现。"
+    },
+    {
+      "id": "cff",
+      "title": "Idalino & Moura, Cover-free families on hypergraphs and combinatorial group testing",
+      "url": "https://link.springer.com/article/10.1007/s10878-026-01429-0",
+      "locator": "Abstract and §1, paragraphs comparing two underlying hypergraph models",
+      "access": "text",
+      "use": "用已知超图编码群组结构，研究可辨别缺陷的非自适应设计。",
+      "gap": "主行规则可类比集合并编码，但一般 G_i 允许针对不同漏列集选不同局部证书。没有从该处读到异质行信息判据。"
+    },
+    {
+      "id": "bad1",
+      "title": "Alternative thesis PDF for Post classes",
+      "url": "https://edocs.tib.eu/files/e01dh12/728986620.pdf#page=35",
+      "locator": "searched c-separating of degree",
+      "access": "failed",
+      "use": "索引候选。",
+      "gap": "全文检索返回零行，改用 Meier。"
+    },
+    {
+      "id": "bad2",
+      "title": "Lehtonen, journal download",
+      "url": "https://www.combinatorics.org/ojs/index.php/eljc/article/download/v21i2p6/pdf/",
+      "locator": "searched hypergraphs",
+      "access": "failed",
+      "use": "索引候选。",
+      "gap": "下载端点读取失败，采用可读的预印本。"
+    },
+    {
+      "id": "bad3",
+      "title": "Idalino & Moura, PMC mirror",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13265591/",
+      "locator": "initial page",
+      "access": "failed",
+      "use": "同题镜像。",
+      "gap": "访问验证页，改读 Springer 原页。"
+    }
+  ],
+  "search_scope": "下列索引只列实际显示并浏览题名或片段的候选链接，不作为已读结果。正文、判别条件及排除理由见 sources。召回以本地记录优先，异质行分支再查 reuse，所有外文定位以所链版本为准。",
+  "index_only": [
+    {
+      "query": 1,
+      "urls": [
+        "https://epub.uni-bayreuth.de/id/eprint/3463/1/bounds_nakamura_arxiv.pdf#page=12",
+        "https://en.wikipedia.org/wiki/Nakamura_number",
+        "https://epub.uni-bayreuth.de/id/eprint/3463/1/bounds_nakamura_arxiv.pdf#page=2",
+        "https://epub.uni-bayreuth.de/id/eprint/3463/1/bounds_nakamura_arxiv.pdf#page=5"
+      ]
+    },
+    {
+      "query": 2,
+      "urls": [
+        "https://epub.uni-bayreuth.de/id/eprint/3463/1/bounds_nakamura_arxiv.pdf#page=12",
+        "https://upcommons.upc.edu/bitstream/handle/2117/131906/1711.06611.pdf#page=14",
+        "https://epub.uni-bayreuth.de/id/eprint/3463/1/bounds_nakamura_arxiv.pdf#page=5",
+        "https://upcommons.upc.edu/bitstreams/aa8bc369-fed1-42dc-b4eb-7d0c1cf3d1a9/download#page=15"
+      ]
+    },
+    {
+      "query": 3,
+      "urls": [
+        "https://upcommons.upc.edu/bitstream/handle/2117/131906/1711.06611.pdf#page=14",
+        "https://upcommons.upc.edu/bitstream/handle/2117/131906/1711.06611.pdf#page=16",
+        "https://upcommons.upc.edu/bitstream/handle/2117/131906/1711.06611.pdf#page=2",
+        "https://upcommons.upc.edu/bitstream/handle/2117/131906/1711.06611.pdf#page=12"
+      ]
+    },
+    {
+      "query": 4,
+      "urls": [
+        "https://en.wikipedia.org/wiki/Nakamura_number",
+        "https://holzman.technion.ac.il/files/2017/11/games-08-00046.pdf#page=7",
+        "https://mpra.ub.uni-muenchen.de/5849/2/MPRA_paper_5849.pdf#page=7",
+        "https://sites.socsci.uci.edu/~bgrofman/73%20Grofman%20and%20Feld.%201992.%20Group%20Decision%20Making...%20Org.%20Behav.%20and%20Hu.%20Per..pdf#page=22"
+      ]
+    },
+    {
+      "query": 5,
+      "urls": [
+        "https://par.nsf.gov/servlets/purl/10441604#page=18",
+        "https://drops.dagstuhl.de/storage/00lipics/lipics-vol258-socg2023/LIPIcs.SoCG.2023/LIPIcs.SoCG.2023.pdf#page=136",
+        "https://ti.inf.ethz.ch/ew/lehre/extremal04/zumstein.pdf#page=5",
+        "https://citeseerx.ist.psu.edu/document?doi=b84e1770131532af8eb043046542451c85e4a659&repid=rep1&type=pdf#page=79"
+      ]
+    },
+    {
+      "query": 6,
+      "urls": [
+        "https://scirate.com/?date=2026-06-05&page=1&range=3",
+        "https://ai.vixra.org/quant/",
+        "https://scirate.com/?date=2026-12-11&page=3&range=7"
+      ]
+    },
+    {
+      "query": 7,
+      "urls": [
+        "https://orbilu.uni.lu/bitstream/10993/9474/2/LocallyMonotoneBPBF.pdf#page=6",
+        "https://www.math.u-szeged.hu/~twaldha/cikkek/2012_4.pdf#page=5",
+        "https://citeseerx.ist.psu.edu/document?doi=5848a8ae1453993d0486c9330d75ff2664746ccf&repid=rep1&type=pdf#page=57"
+      ]
+    },
+    {
+      "query": 8,
+      "urls": [
+        "https://www.mpi-inf.mpg.de/fileadmin/inf/rg1/Documents/2023-07-14-lnqe.pdf#page=25",
+        "https://ora.ox.ac.uk/objects/uuid%3Ac19f98e4-3163-4195-9fb6-5ac4ea6aa1c0/files/ddz010q334#page=83",
+        "https://citeseerx.ist.psu.edu/document?doi=ad6d6deab4899fa40c4db9be8fd51250f0713ac7&repid=rep1&type=pdf#page=6"
+      ]
+    },
+    {
+      "query": 9,
+      "urls": [
+        "https://www.sciencedirect.com/science/article/pii/S0022000007000724",
+        "https://jmlr2020.csail.mit.edu/papers/v7/angluin06a.html"
+      ]
+    },
+    {
+      "query": 10,
+      "urls": [
+        "https://www.cs.cmu.edu/afs/cs/Web/People/jcl/papers/monotone/monotone.pdf#page=1",
+        "https://www.cs.cmu.edu/~jcl/papers/monotone/focs_version.pdf#page=1",
+        "https://www.cs.cmu.edu/~cburch/pub/bbl_monotone.abs.html"
+      ]
+    },
+    {
+      "query": 11,
+      "urls": [
+        "https://arxiv.org/abs/2501.01901",
+        "https://arxivlens.com/paperview/details/sweeping-orders-for-simplicial-complex-reconstruction-5692-130fc3fd",
+        "https://amsdottorato.unibo.it/id/eprint/10891/1/Piaggesi_Simone_tesi.pdf#page=56"
+      ]
+    },
+    {
+      "query": 12,
+      "urls": [
+        "https://drops.dagstuhl.de/storage/00lipics/lipics-vol244-esa2022/LIPIcs.ESA.2022.32/LIPIcs.ESA.2022.32.pdf#page=11",
+        "https://par.nsf.gov/servlets/purl/10379938#page=11",
+        "https://pith.science/paper/2509.05002"
+      ]
+    },
+    {
+      "query": 13,
+      "urls": [
+        "https://drops.dagstuhl.de/opus/volltexte/2023/18156/pdf/LIPIcs-ICALP-2023-104.pdf#page=6",
+        "https://chekuri.cs.illinois.edu/papers/matroid-intersection-approx-soda.pdf#page=1",
+        "https://borowiecki.dev/pdf/2611.23624#page=2"
+      ]
+    },
+    {
+      "query": 14,
+      "urls": [
+        "https://central.bac-lac.gc.ca/.item?app=Library&id=TC-OWTU-5532&oclc_number=827752485&op=pdf#page=13",
+        "https://duepublico2.uni-due.de/servlets/MCRFileNodeServlet/duepublico_derivate_00028075/SHFs.pdf#page=18",
+        "https://duepublico2.uni-due.de/servlets/MCRFileNodeServlet/duepublico_derivate_00028075/SHFs.pdf#page=25"
+      ]
+    },
+    {
+      "query": 15,
+      "urls": [
+        "https://www.uni-due.de/imperia/md/content/members/van_tran/shf_bounds_revised.pdf#page=2"
+      ]
+    },
+    {
+      "query": 16,
+      "urls": [
+        "https://www.sciencedirect.com/science/article/abs/pii/S0097316525000706"
+      ]
+    },
+    {
+      "query": 17,
+      "urls": [
+        "https://link.springer.com/article/10.1134/S1054661825700646",
+        "https://csc.lsu.edu/trianta/EditedBook_CHAPTERS/MonotoneBooleanFunctionsBriefByTRIANTA1.pdf#page=3",
+        "https://cyber.bibl.u-szeged.hu/index.php/actcybern/article/view/3189/3174#page=1"
+      ]
+    },
+    {
+      "query": 18,
+      "urls": [
+        "https://www.i2m.univ-amu.fr/perso/etienne.miquey/these/Chapitre9.pdf#page=8",
+        "https://users.cecs.anu.edu.au/~dpattinson/Publications/jlc2015.pdf#page=9",
+        "https://www.irif.fr/~emiquey/these/Chapitre9.pdf#page=8"
+      ]
+    },
+    {
+      "query": 19,
+      "urls": [
+        "https://www.mdpi.com/2073-8994/14/5/958",
+        "https://citeseerx.ist.psu.edu/document?doi=0f3f346096366d778688883122881db3452ef6b8&repid=rep1&type=pdf#page=2",
+        "https://citeseerx.ist.psu.edu/document?doi=0f3f346096366d778688883122881db3452ef6b8&repid=rep1&type=pdf#page=1"
+      ]
+    },
+    {
+      "query": 20,
+      "urls": [
+        "https://borowiecki.dev/pdf/2609.08961#page=8",
+        "https://www.academia.edu/17394122/The_Connectivity_of_Boolean_Satisfiability_Dichotomies_for_Formulas_and_Circuits",
+        "https://www.researchgate.net/publication/35418396_Generalized_satisfiability_problems"
+      ]
+    },
+    {
+      "query": 21,
+      "urls": [
+        "https://www.thi.uni-hannover.de/fileadmin/thi/abschlussarbeiten/meier-ma.pdf#page=32",
+        "https://citeseerx.ist.psu.edu/document?doi=5e08b9f741be1721e69da3e328ea4886654b8076&repid=rep1&type=pdf#page=4"
+      ]
+    },
+    {
+      "query": 22,
+      "urls": [
+        "https://citeseerx.ist.psu.edu/document?doi=54adf6e7363d7a177b1dee90e66e01f3ad209fa3&repid=rep1&type=pdf#page=1",
+        "https://citeseerx.ist.psu.edu/document?doi=1cded4218338df673e0fd92b61403047742adb1f&repid=rep1&type=pdf#page=32",
+        "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/ECC89DA4389B19BDBEF04EC86014433D/S0008439500060975a.pdf/div-class-title-the-generalized-equations-of-bisymmetry-associativity-and-transitivity-on-quasigroups-div.pdf#page=1"
+      ]
+    },
+    {
+      "query": 23,
+      "urls": [
+        "https://www.math.utu.fi/materiaali/mathdays16/proceedings.pdf#page=37"
+      ]
+    },
+    {
+      "query": 24,
+      "urls": [
+        "https://www.thinkmind.org/download_full.php?instance=VALID+2011#page=30"
+      ]
+    },
+    {
+      "query": 25,
+      "urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC10182957/",
+        "https://algorithm.tamnd.com/cegis/",
+        "https://people.cs.rutgers.edu/~sn624/552-F19/papers/chipmunk.pdf#page=4"
+      ]
+    },
+    {
+      "query": 26,
+      "urls": [
+        "https://yuvalfilmus.cs.technion.ac.il/Papers/AK-extract.pdf#page=1",
+        "https://www.cs.utoronto.ca/~yuvalf/AK-extract.pdf#page=1",
+        "https://arxiv.org/abs/1604.06135"
+      ]
+    },
+    {
+      "query": 27,
+      "urls": [
+        "https://arxiv.org/abs/1208.3110",
+        "https://citeseerx.ist.psu.edu/document?doi=94cf1a3eff0205a9ebd06bd6a0bab3848625cb9c&repid=rep1&type=pdf#page=1"
+      ]
+    },
+    {
+      "query": 28,
+      "urls": [
+        "https://www.researchgate.net/publication/370842431_Generalized_Polymorphisms",
+        "https://orbilu.uni.lu/bitstream/10993/4466/1/CLP.pdf#page=1",
+        "https://arxiv.org/pdf/0912.0478#page=1"
+      ]
+    },
+    {
+      "query": 29,
+      "urls": [
+        "https://citeseerx.ist.psu.edu/document?doi=5e08b9f741be1721e69da3e328ea4886654b8076&repid=rep1&type=pdf#page=4",
+        "https://arxiv.org/pdf/1310.7041#page=9"
+      ]
+    },
+    {
+      "query": 30,
+      "urls": [
+        "https://pmc.ncbi.nlm.nih.gov/articles/PMC13265591/pdf/#page=4"
+      ]
+    },
+    {
+      "query": 31,
+      "urls": [
+        "https://escholarship.org/content/qt1wr8t5j7/qt1wr8t5j7_noSplash_6f5dd7e4a2608e661f0e5f93916008b6.pdf#page=63"
+      ]
+    },
+    {
+      "query": 32,
+      "urls": [
+        "https://www.uni-ulm.de/fileadmin/website_uni_ulm/iui.inst.190/Mitarbeiter/toran/beatcs/column102.pdf#page=3",
+        "https://drops.dagstuhl.de/storage/00lipics/lipics-vol264-ccc2023/LIPIcs.CCC.2023.29/LIPIcs.CCC.2023.29.pdf#page=20",
+        "https://trepo.tuni.fi/bitstream/handle/10024/67630/951-44-6704-3.pdf?isAllowed=y&sequence=1#page=120"
+      ]
+    },
+    {
+      "query": 33,
+      "urls": [
+        "https://eprint.iacr.org/2020/1219.pdf#page=7"
+      ]
+    }
+  ]
+}

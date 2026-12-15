@@ -44,6 +44,22 @@ class Lexicon(unittest.TestCase):
             with self.assertRaises(ValueError):
                 lexicon.recode(row,inverse)
 
+    def test_wide(self):
+        # One literal field can contain small and large targets. Adjacent
+        # fields still use short addresses and three-digit runs.
+        raw='0x hi\t@a4a3333d4000d17000\n1d ok\t@a4a3333d16d999\n'
+        encoded=lexicon.recode(raw,wide=True)
+        self.assertEqual(encoded.splitlines()[0],raw.splitlines()[0])
+        self.assertNotEqual(encoded.splitlines()[1],raw.splitlines()[1])
+        run='\n'.join(a+v+lexicon.run_field(b)
+                      for a,v,b in map(lexicon.split,encoded.split('\n')))
+        self.assertEqual(raw,lexicon.recode(lexicon.unrun(run,[]),True,wide=True))
+        if importlib.util.find_spec('tiktoken'):
+            for runs in (True,False):
+                packed=lexicon.train(raw,lexicon.encoder(),edges=True,runs=runs)
+                self.assertIn('wide_edges',lexicon.sections(packed)[0])
+                self.assertEqual(raw,lexicon.expand(packed))
+
     def test_handwritten(self):
         from hashlib import sha256
         v='exact 123 & 阅读。\n'
