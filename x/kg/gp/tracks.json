@@ -1,7 +1,7 @@
 {
 "repo": "CGandGameEngineLearner/goldbach-proofs",
-"sha": "local",
-"gaps": 1406,
+"sha": "877763f2819ed34b4be3d6cac0de9ba53e854ecb",
+"gaps": 1453,
 "tracks": [
 {
 "id": "theta-reflection",
@@ -60,7 +60,7 @@
 "challenge": 4,
 "refuted": 0,
 "cond": 0,
-"in_tree": 0,
+"in_tree": 1,
 "to_sink": 1
 },
 {
@@ -77,7 +77,7 @@
 "challenge": 0,
 "refuted": 0,
 "cond": 0,
-"in_tree": 3,
+"in_tree": 5,
 "to_sink": 3
 },
 {
@@ -113,7 +113,7 @@
 "challenge": 0,
 "refuted": 0,
 "cond": 0,
-"in_tree": 8,
+"in_tree": 10,
 "to_sink": 1
 },
 {
@@ -168,7 +168,7 @@
 "challenge": 3,
 "refuted": 0,
 "cond": 0,
-"in_tree": 3,
+"in_tree": 4,
 "to_sink": 2
 },
 {
@@ -749,7 +749,7 @@
 "challenge": 12,
 "refuted": 0,
 "cond": 0,
-"in_tree": 0,
+"in_tree": 2,
 "to_sink": 2
 },
 {
@@ -825,6 +825,38 @@
 "to_sink": 2
 },
 {
+"id": "gaussian-two-point-elliott",
+"feeds": [],
+"title": "Gaussian two-point Elliott correlations and local limits",
+"n": 6,
+"role": {
+"lemma": 5,
+"target": 1
+},
+"closed": 0,
+"challenge": 0,
+"refuted": 0,
+"cond": 0,
+"in_tree": 0,
+"to_sink": 0
+},
+{
+"id": "higher-uniformity-multiplicative",
+"feeds": [],
+"title": "Higher uniformity and explicit models for multiplicative functions",
+"n": 7,
+"role": {
+"lemma": 6,
+"target": 1
+},
+"closed": 0,
+"challenge": 0,
+"refuted": 0,
+"cond": 0,
+"in_tree": 0,
+"to_sink": 0
+},
+{
 "id": "large-sieve-dispersion",
 "feeds": [
 "arc-budget"
@@ -874,7 +906,7 @@
 "challenge": 8,
 "refuted": 0,
 "cond": 0,
-"in_tree": 0,
+"in_tree": 2,
 "to_sink": 2
 },
 {
@@ -920,9 +952,11 @@
 "exceptions"
 ],
 "title": "Pointwise Goldbach under the Ratios Conjecture",
-"n": 3,
+"n": 6,
 "role": {
-"conditional": 3
+"conditional": 4,
+"target": 1,
+"lemma": 1
 },
 "closed": 3,
 "challenge": 0,
@@ -977,16 +1011,49 @@
 "frontier-moment-antispike"
 ],
 "title": "Signed factors and shift windows",
-"n": 22,
+"n": 24,
 "role": {
-"lemma": 22
+"lemma": 23,
+"target": 1
+},
+"closed": 0,
+"challenge": 0,
+"refuted": 0,
+"cond": 0,
+"in_tree": 2,
+"to_sink": 2
+},
+{
+"id": "small-field-polynomial-goldbach",
+"feeds": [],
+"title": "Twin primes and binary Goldbach over small finite fields",
+"n": 14,
+"role": {
+"target": 3,
+"lemma": 11
 },
 "closed": 0,
 "challenge": 0,
 "refuted": 0,
 "cond": 0,
 "in_tree": 0,
-"to_sink": 2
+"to_sink": 0
+},
+{
+"id": "thin-prime-goldbach-exceptions",
+"feeds": [],
+"title": "Thin-prime binary Goldbach and exceptional sets",
+"n": 12,
+"role": {
+"target": 3,
+"lemma": 9
+},
+"closed": 0,
+"challenge": 0,
+"refuted": 0,
+"cond": 0,
+"in_tree": 0,
+"to_sink": 0
 },
 {
 "id": "type2-dyadic-corner",
@@ -1042,6 +1109,21 @@
 "to_sink": 1
 },
 {
+"id": "vilenkin-dirichlet-pairing",
+"feeds": [],
+"title": "Vilenkin–Dirichlet cross-basis pairing",
+"n": 3,
+"role": {
+"lemma": 3
+},
+"closed": 0,
+"challenge": 0,
+"refuted": 0,
+"cond": 0,
+"in_tree": 0,
+"to_sink": 0
+},
+{
 "id": "weak-chen-bounds",
 "feeds": [
 "representations"
@@ -1080,10 +1162,14 @@
 "sinks": [
 "arc-budget",
 "exceptions",
-"li-liu-spectral"
+"gaussian-two-point-elliott",
+"higher-uniformity-multiplicative",
+"li-liu-spectral",
+"small-field-polynomial-goldbach",
+"thin-prime-goldbach-exceptions",
+"vilenkin-dirichlet-pairing"
 ],
 "not_in_tree": [
-"representations",
 "residues",
 "fourier",
 "rational-model",
@@ -1109,18 +1195,20 @@
 "explicit-major-and-ten-billion",
 "explicit-sieve-analytic-inputs",
 "explicit-skirt-inputs",
-"farey-inverse-sieve",
 "finite-and-ternary-bridges",
 "finite-rfc-fourth",
 "finite-rfc-second",
 "finite-rfc-third",
+"gaussian-two-point-elliott",
+"higher-uniformity-multiplicative",
 "large-sieve-dispersion",
-"linnik-all-range",
 "major-arc-model-assembly",
 "selberg-large-sieve-and-power-saving",
-"signed-factor-windows",
+"small-field-polynomial-goldbach",
+"thin-prime-goldbach-exceptions",
 "unconditional-circle-milestones",
 "vaughan-bilinear",
+"vilenkin-dirichlet-pairing",
 "wide-arc-signed-remainder"
 ]
 }

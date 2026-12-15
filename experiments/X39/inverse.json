@@ -1,0 +1,129 @@
+[
+ {
+  "N": 146,
+  "R": 6,
+  "ordered": 44,
+  "credit": {
+   "count": 2,
+   "mass": 3.5362965369,
+   "noncoprime": 0,
+   "lost": 0.0
+  },
+  "debit": {
+   "count": 4,
+   "mass": 0.5055026922,
+   "noncoprime": 0,
+   "lost": 0.0
+  }
+ },
+ {
+  "N": 146,
+  "R": 9,
+  "ordered": 44,
+  "credit": {
+   "count": 6,
+   "mass": 14.0755412778,
+   "noncoprime": 0,
+   "lost": 0.0
+  },
+  "debit": {
+   "count": 10,
+   "mass": 2.2333787745,
+   "noncoprime": 0,
+   "lost": 0.0
+  }
+ },
+ {
+  "N": 840,
+  "R": 20,
+  "ordered": 329,
+  "credit": {
+   "count": 70,
+   "mass": 145.3693048067,
+   "noncoprime": 0,
+   "lost": 0.0
+  },
+  "debit": {
+   "count": 16,
+   "mass": 1.1353404285,
+   "noncoprime": 12,
+   "lost": 0.5771053551,
+   "first": [
+    231,
+    609,
+    7
+   ]
+  }
+ },
+ {
+  "N": 1504,
+  "R": 26,
+  "ordered": 549,
+  "credit": {
+   "count": 70,
+   "mass": 210.2577621301,
+   "noncoprime": 2,
+   "lost": 15.1046737354,
+   "first": [
+    611,
+    893,
+    47
+   ]
+  },
+  "debit": {
+   "count": 138,
+   "mass": 68.273741857,
+   "noncoprime": 66,
+   "lost": 22.5324378936,
+   "first": [
+    380,
+    1124,
+    2
+   ]
+  }
+ },
+ {
+  "N": 2310,
+  "R": 32,
+  "ordered": 935,
+  "credit": {
+   "count": 106,
+   "mass": 435.8074407149,
+   "noncoprime": 0,
+   "lost": 0.0
+  },
+  "debit": {
+   "count": 52,
+   "mass": 6.8244397235,
+   "noncoprime": 18,
+   "lost": 0.6699754922,
+   "first": [
+    595,
+    1715,
+    7
+   ]
+  }
+ },
+ {
+  "N": 4096,
+  "R": 42,
+  "ordered": 1557,
+  "credit": {
+   "count": 164,
+   "mass": 541.7720404746,
+   "noncoprime": 0,
+   "lost": 0.0
+  },
+  "debit": {
+   "count": 318,
+   "mass": 221.6119745081,
+   "noncoprime": 126,
+   "lost": 46.2836403649,
+   "first": [
+    1040,
+    3056,
+    8
+   ]
+  }
+ }
+]

@@ -1,0 +1,238 @@
+{
+ "id": "X39-integer",
+ "date": "2026-12-15",
+ "question": "哪些新结果能约束每个固定偶数的合数质量，哪些只控制一族例外？",
+ "targets": [
+  "X39",
+  "rev:RFbase",
+  "rev:EXC",
+  "X21"
+ ],
+ "aliases": [
+  "RCI",
+  "rough composite indistinguishability",
+  "粗糙合数不可区分性",
+  "例外集",
+  "exceptional set",
+  "Wang T12",
+  "Goldbach frontier",
+  "Droll",
+  "薄素数",
+  "Fouvry–Iwaniec",
+  "陈氏定理",
+  "Linnik",
+  "P6"
+ ],
+ "queries": [
+  "site:hexagonmath.org 2026 \"binary Goldbach\" reflected parity December 14 15 prime complements breakthrough primes",
+  "anon-manuscript/conditional-reductions/11-rci-hardness-implies-goldbach-and-hl",
+  "18-thin-prime-and-fixed-q-goldbach-exceptional-sets",
+  "goldbach-frontier README"
+ ],
+ "scope": "RCI、双筛、特殊素数、例外集证书和同期开源稿。区分有限守恒、条件输入、公开手稿与 Lean 定理表。",
+ "next": "先将 X21 的普通余因子列与按最小因子计权的粗合数列对齐。例外集路线另找能从单点增殖的变换。",
+ "facts": [
+  {
+   "id": "rci",
+   "statement": "D₁=P⊔C₁，用 A(m)=1_{N−m 素}。若 P 零命中、D₁ 命中≥L、D₀ 命中≤U，则 p(C₁)−p(D₀)≥L/|C₁|−U/|D₀|。有权版用质量替代基数。",
+   "scope": "Lean 形式化的是归约。实际筛界、对这一检验的优势上界都要另给。X21 可仅控正向超额。",
+   "grade": "推过",
+   "relation": "component",
+   "locator": "README 7–58，B1、加权守恒、Kδ · blob bfd0511167ec",
+   "sources": [
+    "paper:X39-rci"
+   ],
+   "targets": [
+    "X21",
+    "rev:RFbase",
+    "rev:RFplain",
+    "rev:RFdual"
+   ]
+  },
+  {
+   "id": "fi6",
+   "statement": "每个充分大偶数 X=p+r，p=ℓ²+m² 且 p,ℓ 为素数，r 平方自由、Ω(r)≤6，所有素因子 q 满足 q^56≥X。",
+   "scope": "允许 r=1 或合数。取其稀疏源和粗端筛权，保留指数 1/56。",
+   "grade": "推过",
+   "relation": "component",
+   "locator": "README，Anon12RoughEven，#10896 · blob 71a8b8e43971",
+   "sources": [
+    "paper:X39-fi6"
+   ],
+   "targets": [
+    "rev:CHEN",
+    "rev:RFbase",
+    "gp:weak-chen-bounds"
+   ]
+  },
+  {
+   "id": "fi-bv",
+   "statement": "按稿中 Dirichlet GRH、Dedekind ERH 框架，固定互素正定对角型，首坐标为素数的素数计数在 θ<1/8 有剩余类、上界极大值和固定次除数权。",
+   "scope": "特殊 FI 形到 θ<3/22 限可分解模数集与共同剩余类。不可作混合 Möbius 的半层以上估计。",
+   "grade": "推过",
+   "relation": "boundary",
+   "locator": "README，分布水平与可分解模 · blob 3d7075d64bf2",
+   "sources": [
+    "paper:X39-fi-bv"
+   ],
+   "targets": [
+    "rev:HLmu",
+    "rev:CHEN"
+   ]
+  },
+  {
+   "id": "liu",
+   "statement": "Dirichlet GRH 下把 p+P₂ 推到全部偶数 N≥4，P₂ 包括素数、两异素数之积、素数平方。",
+   "scope": "逐目标仍需剥离半素数。",
+   "grade": "推过",
+   "relation": "component",
+   "locator": "v1，摘要",
+   "sources": [
+    "paper:X39-liu"
+   ],
+   "targets": [
+    "rev:CHEN",
+    "X19"
+   ]
+  },
+  {
+   "id": "k3",
+   "statement": "Dirichlet GRH 和 EH 下，充分大偶数可写为两个素数加三个二次幂项 2^j。",
+   "scope": "受控平移后命中。消去全部平移另需论证。",
+   "grade": "推过",
+   "relation": "boundary",
+   "locator": "README，K=3 · blob a65c377e611c",
+   "sources": [
+    "paper:X39-k3"
+   ],
+   "targets": [
+    "gp:linnik-all-range",
+    "rev:EXC"
+   ]
+  },
+  {
+   "id": "frontier",
+   "statement": "项目报告无假设 Lean 声明 E(X)≪_θ X^θ 对所有 θ>29/225，含经典和倍区间版本。",
+   "scope": "θ>19/150 的更强入口显式调用调制一致的 Kloosterman 和估计。两者都容许孤立漏点。",
+   "grade": "推过",
+   "relation": "component",
+   "locator": "README，level 1 和 level 2 定理表 · blob 2f720865bd5e",
+   "sources": [
+    "paper:X39-frontier"
+   ],
+   "targets": [
+    "rev:EXC",
+    "gp:exceptions"
+   ]
+  },
+  {
+   "id": "wang",
+   "statement": "在稿件 GRH 等输入下给 E(X)≪X^0.12348 log^C X，另研究低表示集与增长阶加法能量。",
+   "scope": "适合限制从一个坏点构造出的族。单个异常不能靠总数界删除。",
+   "grade": "推过",
+   "relation": "component",
+   "locator": "v1，摘要和端点",
+   "sources": [
+    "paper:X39-wang"
+   ],
+   "targets": [
+    "rev:EXC",
+    "gp:thin-prime-goldbach-exceptions"
+   ]
+  },
+  {
+   "id": "thin",
+   "statement": "稿件在其所列解析假设下移动 Wang 的 T12 证书，整数指数给出 24695997/200000000=0.123479985。",
+   "scope": "手稿和作者数值证书，沿用 GRH 等依赖。与无假设 Lean 声明分开。",
+   "grade": "推过",
+   "relation": "boundary",
+   "locator": "README，Theorem V，T12 · blob 6e87b9cee16c",
+   "sources": [
+    "paper:X39-thin"
+   ],
+   "targets": [
+    "rev:EXC",
+    "gp:thin-prime-goldbach-exceptions"
+   ]
+  },
+  {
+   "id": "ms",
+   "statement": "Dirichlet GRH 下由均方得到例外集指数 3/8+ε，可借其抽因子后在原始大值上数碰撞的思路。",
+   "scope": "平均目标，指数弱于同表其他界。",
+   "grade": "灵感",
+   "relation": "analogy",
+   "locator": "v1，摘要",
+   "sources": [
+    "paper:X39-ms"
+   ],
+   "targets": [
+    "rev:EXC"
+   ]
+  },
+  {
+   "id": "small",
+   "statement": "对每个固定 c>0，(X,2X] 内有正比例偶数完全没有 p≤c log X log log X 的素数表示。",
+   "scope": "排除把一端素数限制得过小的全覆盖。允许小素因子作标记是另一条件。",
+   "grade": "推过",
+   "relation": "boundary",
+   "locator": "v1，第 1 页摘要",
+   "sources": [
+    "paper:X39-small"
+   ],
+   "targets": [
+    "rev:MKcenter",
+    "rev:EXC"
+   ]
+  },
+  {
+   "id": "density",
+   "statement": "密度型 Goldbach 的局部条件及等号情形。",
+   "scope": "几乎处处结论无法单独供给逐个目标。",
+   "grade": "灵感",
+   "relation": "rejected",
+   "locator": "v1，第 1 页摘要",
+   "sources": [
+    "paper:X39-density"
+   ],
+   "targets": [
+    "rev:EXC"
+   ]
+  },
+  {
+   "id": "least",
+   "statement": "把 RCI 的命中检验放回 X22 的同一枚 q，H 为最小因子行、C 为有更小因子的行。若中央素数对稀少，则任意分组的正超额总量下限至少 .023599，迫使某个 q 上命中率比超过 6/5。",
+   "scope": "沿用 X22 的 SCbase 与 SCscreen，按同一 q 分组。可只攻总量 ≤.02。",
+   "grade": "推过",
+   "relation": "component",
+   "locator": "X22 同一素因子与两端合数，第 1 节",
+   "sources": [
+    "paper:X39-rci",
+    "kg:research-shell-pair",
+    "kg:research-shell"
+   ],
+   "targets": [
+    "X21",
+    "X22",
+    "rev:SCbase",
+    "rev:SCscreen"
+   ]
+  }
+ ],
+ "reading_log": {
+  "read": [
+   "paper:X39-rci",
+   "paper:X39-fi6",
+   "paper:X39-fi-bv",
+   "paper:X39-liu",
+   "paper:X39-k3",
+   "paper:X39-frontier",
+   "paper:X39-wang",
+   "paper:X39-thin",
+   "paper:X39-ms",
+   "paper:X39-small",
+   "paper:X39-density"
+  ],
+  "reused": [],
+  "pending": []
+ }
+}

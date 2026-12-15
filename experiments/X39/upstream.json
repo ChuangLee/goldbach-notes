@@ -1,0 +1,82 @@
+{
+ "repo": "CGandGameEngineLearner/goldbach-proofs",
+ "commit": "877763f2819ed34b4be3d6cac0de9ba53e854ecb",
+ "source": "research/gaps.json",
+ "blob": "805593cfb584dc81c2bf0717b61cd744f3c6df86",
+ "base_graph_commit": "7cdbc5d",
+ "base_gap_count": 1406,
+ "added": {
+  "gaussian-two-point-elliott": [
+   "L-goldbach-ge05-box-crt",
+   "L-goldbach-ge05-box-sieve",
+   "L-goldbach-ge05-centered-local",
+   "L-goldbach-ge05-rough-forms",
+   "L-goldbach-ge05-split-prime-mass",
+   "L-goldbach-ge05-split-residues"
+  ],
+  "higher-uniformity-multiplicative": [
+   "L-goldbach-u2-band-extraction",
+   "L-goldbach-u2-band-sieve",
+   "L-goldbach-u2-bilinear-rational",
+   "L-goldbach-u2-linear-inverse",
+   "L-goldbach-u2-progression-recovery",
+   "L-goldbach-u2-window-distance",
+   "L-goldbach-u2-window-frequency"
+  ],
+  "ratios-conditional": [
+   "L-goldbach-c1-smooth-mellin-transfer",
+   "L-goldbach-c1-smooth-parity-gap",
+   "L-goldbach-fixed-even-squared-window-frequency-tail"
+  ],
+  "signed-factor-windows": [
+   "L-goldbach-smooth-mixed-cusp-saving",
+   "L-goldbach-smooth-moving-phase-lone"
+  ],
+  "small-field-polynomial-goldbach": [
+   "L-goldbach-ff17-exceptions",
+   "L-goldbach-ff17-hankel-mean",
+   "L-goldbach-ff17-hankel-pivot",
+   "L-goldbach-ff17-hankel-subsets",
+   "L-goldbach-ff17-hayes-rh",
+   "L-goldbach-ff17-hayes-test",
+   "L-goldbach-ff17-mean-square",
+   "L-goldbach-ff17-parseval",
+   "L-goldbach-ff17-product-floor",
+   "L-goldbach-ff17-reciprocal-digits",
+   "L-goldbach-ff17-root-complement",
+   "L-goldbach-ff17-ternary-minors",
+   "L-goldbach-ff17-truncated-series",
+   "L-goldbach-ff17-weighted-product"
+  ],
+  "thin-prime-goldbach-exceptions": [
+   "L-goldbach-tp18-admissibility",
+   "L-goldbach-tp18-crt",
+   "L-goldbach-tp18-dyadic-factor",
+   "L-goldbach-tp18-dyadic-law",
+   "L-goldbach-tp18-fourier-divisors",
+   "L-goldbach-tp18-good-prime-error",
+   "L-goldbach-tp18-jacobi",
+   "L-goldbach-tp18-odd-factor",
+   "L-goldbach-tp18-series-floor",
+   "L-goldbach-tp18-series-tail",
+   "L-goldbach-tp18-stability",
+   "L-goldbach-tp18-unit-law"
+  ],
+  "vilenkin-dirichlet-pairing": [
+   "L-goldbach-vdp2-inverse-discrepancy",
+   "L-goldbach-vdp2-inverse-shifted-laws",
+   "L-goldbach-vdp2-inverse-small-frequencies"
+  ]
+ },
+ "new_tracks": [
+  "gaussian-two-point-elliott",
+  "higher-uniformity-multiplicative",
+  "small-field-polynomial-goldbach",
+  "thin-prime-goldbach-exceptions",
+  "vilenkin-dirichlet-pairing"
+ ],
+ "changed_existing_compact_rows": 0,
+ "removed": 0,
+ "added_claims_closed": 0,
+ "aim": "Compare the compact graph only. No update of the full-repository scan cursor."
+}

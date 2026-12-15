@@ -1,0 +1,321 @@
+{
+ "id": "X39-two",
+ "date": "2026-12-15",
+ "question": "两点消去在哪个尺度和哪种配对上成立？",
+ "targets": [
+  "X39",
+  "rev:CKp",
+  "rev:DCH",
+  "rev:MKcenter",
+  "X20"
+ ],
+ "aliases": [
+  "Corrádi–Kátai",
+  "CK",
+  "Liouville",
+  "uniform shifts",
+  "Chowla",
+  "Elliott",
+  "EPS",
+  "粗数",
+  "Erdős–Kac",
+  "相邻约数比",
+  "反射",
+  "两点相关",
+  "双例外"
+ ],
+ "queries": [
+  "\"Chowla\" \"rough\" reflected shifted primes Liouville binary Goldbach 2026 Karalis Lichtman December 2026 2612 Möbius",
+  "liouville-uniform-shifts CuOuter",
+  "all-scales-eps-elliott UnconditionalMain",
+  "two-point-local-limit-notes",
+  "Möbius and Liouville on prime complements in arithmetic progressions uniform level log N"
+ ],
+ "scope": "整数上的固定和、正平移、两端粗数和计数分布。逐一核对端点、阈值、误差和剩余类。",
+ "next": "以同一 N 保持小因子带和稀有列，检验不等斜率的反射估计。",
+ "facts": [
+  {
+   "id": "ck",
+   "statement": "对全部充分大 N，反射和 Σ f(n)f(N−n)=o(N)，f=λ 或 μ。仓库列出 New.grh 依赖和独立构建记录。",
+   "scope": "与本地 06 中的结果同源。只取素数或固定幂粗数会改变尺度。",
+   "grade": "推过",
+   "relation": "component",
+   "locator": "README，AllN 与 New.grh · blob 725d649e43ab",
+   "sources": [
+    "paper:X39-ck"
+   ],
+   "targets": [
+    "rev:CKp",
+    "note:06-corradi-katai-transfer"
+   ]
+  },
+  {
+   "id": "ck-src",
+   "statement": "Liouville 顶层把奇、偶目标放入同一个 ε,N₀ 声明，保留 N−n 方向。",
+   "scope": "不能从这个端点抽取 Λ(n)μ(N−n) 的大模分布。",
+   "grade": "推过",
+   "relation": "boundary",
+   "locator": "Lean，自 1526 行起 · blob 5ce4ee119e5a",
+   "sources": [
+    "paper:X39-ck-src"
+   ],
+   "targets": [
+    "rev:CKp",
+    "rev:HLmu"
+   ]
+  },
+  {
+   "id": "ck-paper",
+   "statement": "纸面说明同时指向反射 λ 的全目标结论及其形式化。",
+   "scope": "同一结论的纸面入口。",
+   "grade": "灵感",
+   "relation": "lead",
+   "locator": "v1，摘要",
+   "sources": [
+    "paper:X39-ck-paper"
+   ],
+   "targets": [
+    "rev:CKp"
+   ]
+  },
+  {
+   "id": "move",
+   "statement": "任给 ε>0，存在同一 N₀ 对所有 N≥N₀ 和 1≤h≤N，|Σ_{1≤n≤N} λ(n)λ(n+h)|≤εN。",
+   "scope": "两条直线斜率相等。DCH 的 N−mk 和 N−m′k 在 m≠m′ 时不平行。",
+   "grade": "推过",
+   "relation": "boundary",
+   "locator": "Lean 4–8，与主仓同文件同 blob · blob dbd045709807",
+   "sources": [
+    "paper:X39-move"
+   ],
+   "targets": [
+    "rev:DCH",
+    "rev:MKcenter",
+    "gp:liouville-dilation"
+   ]
+  },
+  {
+   "id": "outer",
+   "statement": "选被位移整除的外尺度，按典型因子数拆行，再按公因子分拆。可借用整除嵌入。",
+   "scope": "非典型项直接按个数丢弃。稀疏素数可能全在其内。",
+   "grade": "推过",
+   "relation": "component",
+   "locator": "CuOuter.lean 25–54 · blob ae87eaf63bd0",
+   "sources": [
+    "paper:X39-outer"
+   ],
+   "targets": [
+    "rev:MKcenter",
+    "rev:DCH",
+    "X20"
+   ]
+  },
+  {
+   "id": "move-doc",
+   "statement": "主仓验收与独立包对应同一条一致平移定理。",
+   "scope": "验收记录不额外赋予反射或素数权。",
+   "grade": "灵感",
+   "relation": "lead",
+   "locator": "README，#10732 · blob 5f6bb15323ee",
+   "sources": [
+    "paper:X39-move-doc"
+   ],
+   "targets": [
+    "rev:DCH"
+   ]
+  },
+  {
+   "id": "eps",
+   "statement": "对两端 z 粗的平移和，λ 或 μ 配任意 1 有界积性 g，按 ℓ(log z)²/X 归一有负对数幂节省。h,ℓ 受小对数幂限制，z≤exp((log X)^cz)。另列相邻 Ω、ω、τ 相等的全尺度结论。",
+   "scope": "参数存在量词没有给 z=X^η，g 也不能直接替成 Λ。",
+   "grade": "推过",
+   "relation": "component",
+   "locator": "Lean 105–159 · blob 8f838eedffdd",
+   "sources": [
+    "paper:X39-eps"
+   ],
+   "targets": [
+    "rev:MKcenter",
+    "rev:RFbase",
+    "gp:higher-uniformity-multiplicative"
+   ]
+  },
+  {
+   "id": "rough",
+   "statement": "两端均作最小素因子筛，证明所用 cz≤1/256。",
+   "scope": "固定幂粗端与正平移上的小阈值分开。",
+   "grade": "推过",
+   "relation": "boundary",
+   "locator": "Lean 172–192",
+   "sources": [
+    "paper:X39-rough"
+   ],
+   "targets": [
+    "rev:RFbase",
+    "gp:rough-fifth-parity"
+   ]
+  },
+  {
+   "id": "elliott",
+   "statement": "固定 B,D,δ,ε，H≥X/(log X)^D，1≤|h|,ℓ≤(log X)^B，r=1 或 2 个因子在 p>exp((log X)^(1−δ)) 上取 −1。稿件给归一和 ≪(log X)^(−r/2+ε)。",
+   "scope": "剩余类和参数改善仍属小平移。",
+   "grade": "推过",
+   "relation": "boundary",
+   "locator": "README，摘要与参数 · blob e579fa5ccb2c",
+   "sources": [
+    "paper:X39-elliott"
+   ],
+   "targets": [
+    "rev:MKzero",
+    "rev:DCH"
+   ]
+  },
+  {
+   "id": "llt",
+   "statement": "U=log log X，ℓ 固定，1≤h≤exp(c√U)，Ω 或 ω 任配，归一联合计数为二维高斯主项加 O_ℓ(U^(−9/8))，对 k₁,k₂ 一致。",
+   "scope": "代 Ω=1,1 主项 e^(2−U−1/U)/(2πU) 小于误差尺度。中央局部极限没有分辨这个尾部。",
+   "grade": "推过",
+   "relation": "boundary",
+   "locator": "README，首式 · blob 0dcf9219266e",
+   "sources": [
+    "paper:X39-llt"
+   ],
+   "targets": [
+    "rev:HLCN",
+    "rev:EVtail"
+   ]
+  },
+  {
+   "id": "tau",
+   "statement": "固定正奇互素 a,b，对比值 2^m a/b 在所有整数 m 上一致。",
+   "scope": "相邻约数比相同可来自许多合数层。",
+   "grade": "灵感",
+   "relation": "analogy",
+   "locator": "README，定量局部极限 · blob d66c04991102",
+   "sources": [
+    "paper:X39-tau"
+   ],
+   "targets": [
+    "rev:HLCN"
+   ]
+  },
+  {
+   "id": "llt-index",
+   "statement": "把移动平移素因子数和相邻约数比对应到具体实现。",
+   "scope": "同批成果的综合入口。",
+   "grade": "灵感",
+   "relation": "lead",
+   "locator": "README，分卷 · blob 5ca953940d87",
+   "sources": [
+    "paper:X39-llt-index"
+   ],
+   "targets": [
+    "rev:HLCN"
+   ]
+  },
+  {
+   "id": "eps-index",
+   "statement": "全尺度 EPS 和粗数 Elliott 的纸面入口。",
+   "scope": "参数按顶层 Lean 声明入库。",
+   "grade": "灵感",
+   "relation": "lead",
+   "locator": "README，成果说明 · blob 9c6fd20c7bae",
+   "sources": [
+    "paper:X39-eps-index"
+   ],
+   "targets": [
+    "gp:higher-uniformity-multiplicative"
+   ]
+  },
+  {
+   "id": "elliott-index",
+   "statement": "短区间、移动参数等扩展按稿号分流，03 另有参数卡。",
+   "scope": "其他分卷的目标不能合并到 03。",
+   "grade": "灵感",
+   "relation": "lead",
+   "locator": "README，目录 · blob 61d64c3849c7",
+   "sources": [
+    "paper:X39-elliott-index"
+   ],
+   "targets": [
+    "gp:higher-uniformity-multiplicative",
+    "gp:gaussian-two-point-elliott"
+   ]
+  },
+  {
+   "id": "band",
+   "statement": "条件稿把带状辅助素数的反射双线性估计列为假设。与无零区等输入合用，得充分大偶数 N=p+aq，其中 a 是各带取一个素数的积。",
+   "scope": "稿中该估计列为假设。",
+   "grade": "推过",
+   "relation": "boundary",
+   "locator": "v1，第 1 页摘要",
+   "sources": [
+    "paper:X39-band"
+   ],
+   "targets": [
+    "rev:MKzero",
+    "rev:MKcenter"
+   ]
+  },
+  {
+   "id": "ap",
+   "statement": "任意固定 θ<1，对互素平方自由 k≤N^θ 的任意子集，p≡N mod k 加一个多对数模的单位类，带端点极大值。QRH(7/8) 与指定行列式输入给局部主尺度乘 L^(−c)，c<1/10，增强仿射输入给 c<1/2。",
+   "scope": "大模的主剩余类指定为 N。X18 带对数权求绝对值后为 NL^(2−c) 档，且不含 HLmu 的大模任意剩余类。",
+   "grade": "推过",
+   "relation": "boundary",
+   "locator": "v1，第 1 页 Theorem A (J)，输入 I/II",
+   "sources": [
+    "paper:X39-ap"
+   ],
+   "targets": [
+    "rev:HLmu",
+    "rev:SHmid",
+    "rev:HLCN",
+    "X18"
+   ]
+  },
+  {
+   "id": "transport",
+   "statement": "平移 h 的一致性、反射 N 的一致性、非平行伸缩 m≠m′、保留固定幂粗端，是四个独立的量词检查。R19 的小带固定平移须另补 N−ah。",
+   "scope": "先固定同一层、同一 N 和 K₀−1 条带，保留有号总和。",
+   "grade": "推过",
+   "relation": "boundary",
+   "locator": "R19 前例和 R20 的最后待办",
+   "sources": [
+    "paper:X39-move",
+    "paper:X39-ck",
+    "paper:X39-eps",
+    "fact:R19-marks.shift-gap",
+    "fact:R19-marks.half-ceiling",
+    "il:4166aa"
+   ],
+   "targets": [
+    "rev:MKzero",
+    "rev:MKcarry",
+    "rev:DCH"
+   ]
+  }
+ ],
+ "reading_log": {
+  "read": [
+   "paper:X39-ck",
+   "paper:X39-ck-src",
+   "paper:X39-ck-paper",
+   "paper:X39-move",
+   "paper:X39-outer",
+   "paper:X39-move-doc",
+   "paper:X39-eps",
+   "paper:X39-rough",
+   "paper:X39-elliott",
+   "paper:X39-llt",
+   "paper:X39-tau",
+   "paper:X39-llt-index",
+   "paper:X39-eps-index",
+   "paper:X39-elliott-index",
+   "paper:X39-band",
+   "paper:X39-ap"
+  ],
+  "reused": [],
+  "pending": []
+ }
+}

@@ -1,0 +1,7 @@
+{
+ "after": "pairs.json",
+ "N": [786434,786462,786516,786626,786736,786908,787050,787180,1572866,1572898,1572926,1573012,1573164,1573348,1573422,1573560],
+ "R": "floor(N^(9/20))",
+ "predicted": "At least 12 of the 16 unseen real sums clear the exact threshold when we require a divisor in [2,R] on each of the two semiprimes. The debit still includes every opposite sign.",
+ "control": "same rotation as pairs.py, same N and R, same signed masses. Recompute all terms. Compare unrestricted vs visible on exactly the same addresses."
+}
