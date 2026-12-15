@@ -148,7 +148,22 @@ class Design:
 
 def run(data, answers=None):
     design=Design(data)
-    return design.plan() if answers is None else design.decide(answers)
+    if answers is not None:
+        return design.decide(answers)
+    out=design.plan()
+    for row in out['certificates']:
+        # delta is per unscaled residual. The two bags may use a multiple.
+        scale=row['bags'][0][row['id']]-row['bags'][1].get(row['id'],0)
+        row['bag_scale']=scale
+    return out
+
+
+def uncalibrated(data):
+    if (not isinstance(data,dict) or set(data)!={'columns','rows'} or
+            not isinstance(data['rows'],list) or not data['rows'] or
+            not all(isinstance(t,list) and len(t)==4 for t in data['rows'])):
+        raise ValueError('expected columns and rows without calibration')
+    return Design(dict(data,base=[row[0] for row in data['rows']]))
 
 
 def observe(data, ids, values=None):
@@ -158,13 +173,9 @@ def observe(data, ids, values=None):
     agreeing on all paid rows. On success return an expression in just these
     answers for each independent equality required by recoverability.
     """
-    if (not isinstance(data,dict) or set(data)!={'columns','rows'} or
-            not isinstance(data['rows'],list) or not data['rows'] or
-            not all(isinstance(t,list) and len(t)==4 for t in data['rows'])):
-        raise ValueError('expected columns and rows without calibration')
     # These anchors are used for symbolic elimination only. Their *values*
     # are never requested or assumed to be known.
-    universe=Design(dict(data,base=[row[0] for row in data['rows']]))
+    universe=uncalibrated(data)
     if (not isinstance(ids,list) or not all(isinstance(i,str) for i in ids)
             or len(set(ids))!=len(ids) or not set(ids)<=universe.cost.keys()):
         raise ValueError('unknown or repeated question')
@@ -219,3 +230,71 @@ def observe(data, ids, values=None):
     elif not checks:
         out['recoverable']=True
     return out
+
+def optimize(data,limit=20000):
+    """Least price to decide, then fewest rows. No free answers.
+
+    Enumerate flats of row coordinates on ker(A^t) disjoint from the
+    marked directions. Especially useful when nullity minus rank is small.
+    The limit is on distinct flats, not the optimum or numerical precision.
+    """
+    if type(limit)!=int or limit<1:
+        raise ValueError('positive flat limit required')
+    design=uncalibrated(data)
+    coords={i:{} for i in design.cost}
+    columns={}
+    anchors=set(design.anchors)
+    for i in design.cost.keys():
+        if i in anchors:
+            continue
+        coords[i][i]=Fraction(1)
+        for j,c in design.mix[i].items():
+            coords[j][i]=-c
+        for j,c in design.residual[i].items():
+            columns.setdefault(j,{})[i]=c
+    targets=Span()
+    for j,v in columns.items():
+        targets.insert(j,v)
+    d=len(coords)-len(anchors)
+    r=len(targets.pivots)
+    layers=[]
+    if not r:
+        return dict(observe(data,[]),nullity=d,layers=layers,optimal=1)
+    # Each flat is identified by the coordinate rows in its closure.
+    # Independent extension outside F+U preserves disjointness from U.
+    level={frozenset(i for i,c in coords.items() if not c):()}
+    states=0
+    for depth in range(d-r+1):
+        layers.append(len(level))
+        states+=len(level)
+        if depth==d-r:
+            break
+        nxt={}
+        for omitted,gens in level.items():
+            span=Span()
+            for j,v in columns.items():
+                span.insert(j,v)
+            for i in gens:
+                span.insert(i,coords[i])
+            for i,c in coords.items():
+                if i in omitted or not span.reduce(c)[0]:
+                    continue
+                basis=gens+(i,)
+                flat=Span()
+                for j in basis:
+                    flat.insert(j,coords[j])
+                closure=frozenset(j for j,v in coords.items() if not flat.reduce(v)[0])
+                nxt.setdefault(closure,basis)
+                if states+len(nxt)>limit:
+                    raise ValueError('too many flats, restrict the domain or supply a support')
+        level=nxt
+    def ask(omitted):
+        return [i for i in coords if i not in omitted]
+    def key(questions):
+        return sum(design.cost[i] for i in questions),len(questions)
+    choices=[ask(v) for v in level]
+    ids=min(choices,key=lambda t:(key(t),t))
+    proposal=observe(data,ids)
+    if not proposal['complete'] or proposal['rank']!=r:
+        raise ValueError('flat replay failed')
+    return dict(proposal,nullity=d,layers=layers,optimal=sum(key(t)==key(ids) for t in choices))
