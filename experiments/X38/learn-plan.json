@@ -1,0 +1,27 @@
+{
+  "old": "panels.json",
+  "hypothesis": "Dense profiles bought a factor in panels for real and translated screens but required more preparation visits than saved lower lookups. Learn if only support, frequency or a constant rule is needed, and the length of each public prefix from the teacher's chosen progression on all old problems. Trust the certificate only when recomputed in the original coordinate space.",
+  "grammar": "moduli 3..31, composition always valid modulo pairwise coprime factors. lower endpoints >31 in input sample. Upper admissible and lower present prefixes from 8,16,32,64,128,256,512. Try both frequency and binary-support projections plus the uniform constant. Minimize exact progression errors, then public prefix and projection steps. Persist the chosen program. No selection on any transfer record.",
+  "new": {
+    "bases": [
+      17,
+      19,
+      21,
+      22
+    ],
+    "offsets": [
+      2408,
+      3398,
+      4886
+    ],
+    "k": 5,
+    "types": [
+      "prime",
+      "upper",
+      "both"
+    ],
+    "seed": 9387,
+    "details": "upper translates the rough screen by an even value. both also moves the lower prime support by another positive even translation between 2 and 512, preserving odd parity except for 2. Synthetic upper labels are a random subset of the shifted screen with the original total. The true upper labels of the prime arm remain hidden until certification."
+  },
+  "meter": "Charge full public address arrays once per instance to all. Count projection visits, candidate scores, trials and actual lower lookups to the stopping point. Separate cost to fit, signatures predicted, and exact verification. Independently validate every certificate. Report process time on a full fixed pass separately and include new verification. No inference of joules from bits."
+}

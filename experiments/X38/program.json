@@ -1,0 +1,1 @@
+{"alternatives":[[["support",64,16],0,300537],[["support",64,32],0,324147],[["support",32,64],0,325467],[["support",64,64],0,367897]],"cost":{"addresses":2016,"histogram":58464,"scores":181578,"trials":1668},"errors":[],"examples":42,"fits":34,"program":["support",32,16],"training":{"addresses":1194816,"histogram":34649664,"scores":16656556,"trials":770300},"trials":99}
