@@ -1,0 +1,312 @@
+{
+ "id": "X51-jack",
+ "date": "2026-12-16",
+ "question": "整组因子数读数缺了什么，哪些权和截止可以消掉这个缺口？",
+ "targets": [
+  "X51",
+  "X41",
+  "X50"
+ ],
+ "aliases": [
+  "Jack",
+  "content polynomial",
+  "共同格",
+  "因子数直方图",
+  "分拆",
+  "负有理权",
+  "互补线",
+  "Reichardt",
+  "Aquila",
+  "相反权"
+ ],
+ "queries": [
+  "Stanley Some combinatorial properties of Jack symmetric functions pdf theorem 5.4 evaluation MIT",
+  "arxiv Jack symmetric functions full cycle theta (n) coefficient alpha contents Stanley formula 4.2",
+  "arxiv Jack symmetric polynomials Cauchy identity duality involution omega elementary monomial expansion site:arxiv.org",
+  "\"sieve\" \"Jack polynomials\" primes arithmetic parity problem generalised divisor function level of distribution z omega n",
+  "\"Jack polynomials\" power sums rectangle restricted hook ideal truncated quotient Grassmannian supersymmetric Sergeev Veselov",
+  "sieve parity barrier weighted Liouville asymptotic sieve Friedlander Iwaniec Bombieri log weights Type I and mu primes",
+  "sieve lower bound generalized divisor function z^{omega(n)} prime detection type I polynomial Fouvry Radziwill",
+  "Reichardt 2612.01296 Hooley A_d parity barrier Murty Vatwani threshold Mertens weighted sequences results",
+  "Hooley Type I parity barrier Murty Vatwani strength Type I and Mobius Type I same cutoff level half asymptotic sieve general weighted sequence",
+  "\"parity\" \"modulo 3\" sieve barrier number of prime factors additive functions roots of unity type I parity sequence",
+  "\"higher parity\" sieve primes parity problem nonnegative sequence Mobius complex multiplicative weights fraction Liouville",
+  "meet-in-the-middle subset sum Schroeppel Shamir Horowitz Sahni additive constraints algorithms math paper partition problem",
+  "Ford asymptotic sieve Hooley condition twisted parity type I level sum exceeds 1 parity problem theorem primes 2025 2026",
+  "\"Hooley\" \"Type I\" \"parity\" \"twisted\" sieve level Ford Maynard asymptotic lower bound condition μ primes sum threshold 2026 site:arxiv.org OR site:hexagonmath.org",
+  "\"Hooley’s condition\" \"sieve\" twisted parity Ford Maynard arithmetic progressions type I prime producing sieve 2026",
+  "\"Stanley\" \"Theorem 5.4\" Jack symmetric functions p_n Jack characters long cycle rectangular partition rational zero",
+  "Richard Stanley Jack symmetric functions 1989 Theorem 5.4 pdf MIT Jack content evaluation",
+  "\"Jack\" \"power sum\" \"rectangle\" symmetric functions quotient elementary complete ideal Grassmannian Jack orthogonal 2026",
+  "\"Jack polynomials\" \"prime numbers\" sieve parity arithmetic functions power sums primes detection Ford Maynard",
+  "prime detecting asymptotic sieve \"parity bias\" arithmetic progression Hooley Ford new solutions 2026 lower bounds Carl Pomerance conjecture",
+  "\"parity problem\" sieve \"Möbius-weighted\" Type I parity arithmetic progressions 2026 asymptotic sieve exact prime detection condition",
+  "\"The least cap for removing primes\" \"Aquila\" signed level",
+  "\"Hooley’s\" sieve Aquila threshold signed data support arithmetic sieve \"level\" site:hexagonmath.org",
+  "\"Twin primes and the parity problem\" Murty Vatwani pdf Queen's level 1-theta sieves",
+  "\"Jack polynomials\" \"Grassmannian\" \"ideal\" \"rectangle\" elementary symmetric functions quotient rectangular dimension generalized homogeneous symmetric functions",
+  "\"Jack functions\" \"ideal\" \"rectangle\" \"quotient\" deformed symmetric functions fat hook rectangular partitions power sums",
+  "\"Jack polynomial\" cohomology of Grassmannians generalized complete symmetric functions zero power sum Chern",
+  "\"Jack symmetric functions\" long cycle Jack character rectangle rational Jack positive parameter zero cell content integral form power sums",
+  "\"Jack polynomials\" \"generalized complete\" quotient elementary generators e_{n+1} symmetric ideal complete homogeneous q deformation Grassmannian x_i",
+  "\"Jack polynomials\" fractional quantum Hall ideals Macdonald Grassmannian finite variable orthogonality λ1≤s rectangle power sums coefficient",
+  "\"signed\" \"twisted\" \"sieves\" \"Aquila\" powers multiplicative functions Möbius negative rational z^omega ordinary level prime detection site:hexagonmath.org",
+  "\"Bombieri\" \"sieve\" \"parity\" \"twisted\" multiplicative level powers z to omega Liouville general weighted thresholds site:arxiv.org OR site:hexagonmath.org",
+  "\"ordinary and signed\" \"Möbius\" \"asymptotic\" \"sieve\" complement published Hooley Aquila level 2026",
+  "\"Jack polynomials\" dynamical structure factor density operator power sums \"fat hook\" Calogero Sutherland rational Ha particle hole rectangular",
+  "\"Calogero-Sutherland\" \"Jack\" representation density operator selection rule q particles p holes finite number power sums long cycle",
+  "\"Jack polynomials\" \"power sums\" rational β cell hook selection rule Ha 1994 Calogero-Sutherland operator quasiparticles PDF",
+  "\"Jack polynomials\" \"fat hook\" partition rational power sums q p generalized discriminants ideals Sergeev Veselov paper theorem",
+  "\"Jack polynomials\" \"ideal\" \"complete\" rectangle quotient ring Grassmannian elementary Macdonald  Jack shift row bound e power sum",
+  "\"Jack\" \"rectangle\" \"rational\" cyclic coefficients p long cycle characters 1995 Ha selection rule Calogero Sutherland arxiv",
+  "\"Jack\" \"deformed cohomology\" Grassmannian Jack parameter generalized complete functions symmetric quotient ideal rational polynomial",
+  "\"Jack polynomial\" \"cohomology ring of the Grassmannian\" rectangle Jack Chern coefficients zeros partition polynomial",
+  "Etingof Gorsky Losev rational power series coefficients (1+u_2z^2)^(m/n) complete intersection rational Cherednik torus knot Grassmannian polynomial equation",
+  "\"Jack polynomials\" \"density\" \"p/q\" \"fat hook\" Calogero q rows p columns selection rule exact theorem power polynomial correlator rational coupling",
+  "\"Calogero-Sutherland\" power sum \"p/q\" \"Jack\" density correlation q rows p columns Ha selection rule λ partitions finite type arxiv",
+  "\"Jack\" density structure factor exact power sum p_n rational finite circular beta ensemble hook diagrams partition Jack measure Matsumoto",
+  "partition lattice Möbius function permutations cycles Stanley factorial partition lattice Rota signed Stirling",
+  "Ewens colors cycles coloured permutations bijection independent two permutations cycle generating function rising factorial",
+  "sieve parity phenomenon exact divisors equal counts positive negative anonymous subfamilies goldbach primes polygonal sieve optimality Ford Moreira",
+  "Goldbach sieve parity short divisor statistics nonnegative counterexample exact equality sieve asymptotic sieve refined prime factors",
+  "t-trades signed sets simple trades t-design hypercube Krotov orthogonal arrays",
+  "combinatorial trade signed permutations subset restriction cancellation coloured cycles partition lattice Möbius trade",
+  "Liouville function twisted sieve divisibility sums prime detection complementary divisor Vaughan Harman parity breaking asymptotic sieve weighted z omega FI logarithmic",
+  "weighted sieve z^{omega} asymptotic sieve parity Goldbach negative rational sieve divisor sums distribution level",
+  "Ford Maynard prime producing sieve parity obstruction weighted divisor sums type I exact convergence Goldbach twisted convolution",
+  "asymptotic sieve equality divisor sums parity-sensitive conditions products primes Fouvry Iwaniec Selberg Bombieri",
+  "mean absolute value truncated Mobius divisor sums n sum d|n d<=y mu(d) Hall Tenenbaum Hooley multiplication table",
+  "short divisor sum sum mu(d) d|n mean square truncation mean first moments Koukoulopoulos Green",
+  "truncated Möbius divisor sum mean value typical integer multiplication table Hooley Delta function",
+  "complementary line sieve parity Möbius Type I Möbius-twisted Goldbach primes",
+  "site:hexagonmath.org reflected primes sharp Möbius divisor sum",
+  "site:hexagonmath.org parity complementary line square root twisted level primes",
+  "Fractional moments of the sharp Möbius divisor sum",
+  "\"content polynomials\" partitions linear span hook content Schur functions rectangle common factor",
+  "\"Jack\" \"rectangular\" symmetric functions evaluation span dimension partitions content polynomial",
+  "\"hook-content\" \"span\" polynomial Schur specialization linear polynomials t partitions",
+  "Young diagram \"content polynomials\" gcd common roots partitions Schur dimension polynomials rank",
+  "Schur dimension polynomial gcd intersection Smith normal form Jacobi Trudi Stanley contents partitions",
+  "Jack symmetric functions ideals Sergeev Veselov dual Cauchy quotient full rectangles hooks",
+  "linear independence univariate polynomials prescribed roots subspace degree gcd generalized reed solomon GM MDS theorem root multiset",
+  "Bakhvalov adaptive linear information nonadaptive convex centrally symmetric domain randomized information complexity arbitrary functionals adaptivity",
+  "integer kernel Markov basis linear statistics contingency tables identifiability linear functional row span query reconstruction attacks database privacy",
+  "statistical database \"linear span\" auditing SUM queries row space compromise adaptive Kenthapadi Mishra Nissim",
+  "auditing sum queries statistical database exactly determined row space linear combination query auditing compromise"
+ ],
+ "scope": "有限集合分拆有理张成与真实反射的单目标误差分开。真实窗口 N/3<p<N/2、p 素、子袋无放回。",
+ "next": "H=1 且 a≥2b 时，中段二矩会损失什么？在两侧读数之一恰到边界的同一组反射行上查。",
+ "reading_log": {
+  "read": [
+   "paper:X51-src-Stan",
+   "paper:X51-src-AqL",
+   "paper:X51-src-AqH",
+   "paper:X51-src-JR",
+   "paper:X51-src-AqC",
+   "paper:X51-src-AqF",
+   "paper:X51-jk-stan",
+   "paper:X51-jk-ha",
+   "paper:X51-jk-sv",
+   "paper:X51-jk-sj",
+   "paper:X51-jk-qh",
+   "paper:X51-jk-ford",
+   "paper:X51-jk-mv",
+   "paper:X51-jk-aq1",
+   "paper:X51-jk-aq2",
+   "paper:X51-jk-aq2meta",
+   "paper:X51-jk-reich",
+   "paper:X51-jk-ford25",
+   "paper:X51-jk-mf",
+   "paper:X51-clone-check-1",
+   "paper:X51-clone-check-2",
+   "paper:X51-clone-check-3",
+   "paper:X51-clone-check-4",
+   "paper:X51-clone-check-5",
+   "paper:X51-clone-check-6",
+   "paper:X51-clone-check-7",
+   "paper:X51-contents-check-1",
+   "paper:X51-contents-check-2",
+   "paper:X51-contents-check-3",
+   "paper:X51-contents-check-4",
+   "paper:X51-contents-check-5",
+   "paper:X51-contents-check-6",
+   "paper:X51-contents-check-7",
+   "paper:X51-contents-check-8",
+   "paper:X51-contents-check-9"
+  ],
+  "reused": [
+   "paper:X41-fractional"
+  ],
+  "pending": [
+   "paper:X51-clone-check-8",
+   "paper:X51-clone-check-9",
+   "paper:X51-clone-check-10",
+   "paper:X51-clone-check-11",
+   "paper:X51-clone-check-12",
+   "paper:X51-clone-check-13",
+   "paper:X51-contents-check-10",
+   "paper:X51-contents-check-11",
+   "paper:X51-contents-check-12",
+   "paper:X51-contents-check-13"
+  ]
+ },
+ "reading_notes": {
+  "independent": [
+   "experiments/X51/reviews/jack-prior.json",
+   "experiments/X51/reviews/clone-check.json",
+   "experiments/X51/reviews/contents-check.json"
+  ],
+  "access": "代理分节阅读与复核记 secondary，主机直接核原文另开卡。题录、摘要、排除项以卡片和原表分层。"
+ },
+ "facts": [
+  {
+   "id": "content",
+   "grade": "推过",
+   "relation": "local",
+   "statement": "两张按覆盖大小截断的锁表，第二张乘 z^K，其中 z<0 有理。所有看不见的 K 直方图的有理张成由矩形内全部合格 Young 图的共同格多项式及其平移张成。空形族给零空间。",
+   "locator": "experiments/X51/contents.md §§1–3 与 reviews/contents-check.md",
+   "sources": [
+    "X51",
+    "paper:X51-src-Stan",
+    "fact:X51-blocks.pack"
+   ]
+  },
+  {
+   "id": "check",
+   "grade": "数值",
+   "relation": "local",
+   "statement": "2304 个负有理权的组合逐项比较投影核相同。短周期三的临时成功在扩池后失效。",
+   "locator": "experiments/X51/sensor.md、contents.json 与 invent.json",
+   "sources": [
+    "X51",
+    "fact:X51-jack.content"
+   ],
+   "steps": [
+    {
+     "from": "fact:X51-jack.content",
+     "kind": "test",
+     "move": "独立全消元比较整个投影，另扩大原真整数池。",
+     "guard": "保留一问的变量域与是否能直接读标签。"
+    }
+   ]
+  },
+  {
+   "id": "sides",
+   "grade": "推过",
+   "relation": "local",
+   "statement": "z=−a/b 既约，0≤θ,η<1，H=a(1−θ)+b(1−η)。H>1 时典型 N 有主量级差。H<1 时每个大 N 的误差为 O(SN/log³N)。任一深度到 1 则倒演。",
+   "locator": "experiments/X51/jack.md 与 reviews/jack-prior.md §§1–3、clone-check.md §§4–5",
+   "sources": [
+    "X51",
+    "fact:X51-jack.content",
+    "fact:X51-blocks.pack",
+    "paper:X51-src-Stan"
+   ],
+   "steps": [
+    {
+     "from": "fact:X51-jack.content",
+     "kind": "translate",
+     "move": "比较第二个零格与最大避格面积，在不等标签的真行上按余量转移。",
+     "guard": "两深度严格小于一，参数固定。"
+    }
+   ]
+  },
+  {
+   "id": "critical",
+   "grade": "推过",
+   "relation": "boundary",
+   "statement": "H=1、a<2b 时每个大 N 有 o(SN/log²N) 误差。a≥2b 且两深度不到一时待查。",
+   "locator": "experiments/X51/reviews/jack-prior.md §§4–7 与 clone-check.md §7",
+   "sources": [
+    "X51",
+    "paper:X51-src-AqC",
+    "paper:X51-src-AqF",
+    "fact:X51-jack.sides"
+   ]
+  },
+  {
+   "id": "range",
+   "grade": "推过",
+   "relation": "component",
+   "statement": "补 X41 的题录范围。Hexagon 2611.01098v1 Theorem 1 的单侧上界允许一般偶数 N。其前双侧结论对素因子和 Y 有额外限制。互补线 ±1 的光滑分割和乘法表量级已有近例。",
+   "locator": "experiments/X51/reviews/clone-check.md §7.4",
+   "sources": [
+    "X51",
+    "paper:X51-src-AqC",
+    "paper:X51-src-AqF",
+    "paper:X41-fractional",
+    "fact:X41-fold.near"
+   ]
+  },
+  {
+   "id": "controls",
+   "grade": "推过",
+   "relation": "boundary",
+   "statement": "整体抵消、扭曲分布、筛权世界与指定真子袋的整袋等式施加了不同约束。Hexagon 与 arXiv 的同名编号分开。",
+   "locator": "experiments/X51/reviews/jack-prior.md §7、clone-check.json excluded",
+   "sources": [
+    "X51",
+    "paper:X51-src-AqH",
+    "paper:X51-src-AqL",
+    "paper:X51-src-JR"
+   ]
+  },
+  {
+   "id": "prior",
+   "grade": "灵感",
+   "relation": "lead",
+   "statement": "同题的别名、已知工具、误配假设与独立审查记录。原文可用范围逐张见卡。",
+   "locator": "reading_notes.independent，另查各卡的 locator 与 gap",
+   "sources": [
+    "paper:X51-jk-stan",
+    "paper:X51-jk-ha",
+    "paper:X51-jk-sv",
+    "paper:X51-jk-sj",
+    "paper:X51-jk-qh",
+    "paper:X51-jk-ford",
+    "paper:X51-jk-mv",
+    "paper:X51-jk-aq1",
+    "paper:X51-jk-aq2",
+    "paper:X51-jk-aq2meta",
+    "paper:X51-jk-reich",
+    "paper:X51-jk-ford25",
+    "paper:X51-jk-mf",
+    "paper:X51-clone-check-1",
+    "paper:X51-clone-check-2",
+    "paper:X51-clone-check-3",
+    "paper:X51-clone-check-4",
+    "paper:X51-clone-check-5",
+    "paper:X51-clone-check-6",
+    "paper:X51-clone-check-7",
+    "paper:X51-contents-check-1",
+    "paper:X51-contents-check-2",
+    "paper:X51-contents-check-3",
+    "paper:X51-contents-check-4",
+    "paper:X51-contents-check-5",
+    "paper:X51-contents-check-6",
+    "paper:X51-contents-check-7",
+    "paper:X51-contents-check-8",
+    "paper:X51-contents-check-9"
+   ]
+  },
+  {
+   "id": "pending",
+   "grade": "灵感",
+   "relation": "lead",
+   "statement": "排除项及待查范围，保留不同对象、版本和未查正文的线索。",
+   "locator": "reading_log.pending 逐卡的 gap",
+   "sources": [
+    "paper:X51-clone-check-8",
+    "paper:X51-clone-check-9",
+    "paper:X51-clone-check-10",
+    "paper:X51-clone-check-11",
+    "paper:X51-clone-check-12",
+    "paper:X51-clone-check-13",
+    "paper:X51-contents-check-10",
+    "paper:X51-contents-check-11",
+    "paper:X51-contents-check-12",
+    "paper:X51-contents-check-13"
+   ]
+  }
+ ]
+}

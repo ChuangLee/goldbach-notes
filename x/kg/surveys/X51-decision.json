@@ -1,0 +1,140 @@
+{
+ "id": "X51-decision",
+ "date": "2026-12-16",
+ "question": "给动作、语言、直觉及评审同样的预算，哪些分类任务仍然不同？",
+ "targets": [
+  "X51",
+  "X49",
+  "X50"
+ ],
+ "aliases": [
+  "完整分区族",
+  "classification",
+  "空间覆盖",
+  "首步合并",
+  "Space Cover",
+  "相对广义汉明重量",
+  "核的核",
+  "合并题目",
+  "盲题",
+  "guard"
+ ],
+ "queries": [
+  "space cover problem linear matroid span minimum weight vector matroid Steiner tree terminals Fomin space cover arxiv theorem",
+  "relative generalized Hamming weights monomial cartesian codes two nested linear codes support definition minimum subspace arxiv footprint",
+  "minimum cost weighted bases matroids greedy theorem proof MIT lecture notes minimum-weight basis vector matroid Edmonds",
+  "relative generalized Hamming weight disjoint flat representable matroid two codes maximum support subspace greedy Space Cover",
+  "minimum cost space cover linear matroids relative generalized Hamming weights demi-matroids complement disjoint subspace",
+  "saturated experimental design lack-of-fit residual degrees of freedom NIST pure error design validation replicated observations linear model",
+  "Blackwell experiment comparison deterministic partitions choice of observations system testing hypotheses knowledge orders",
+  "partial order deterministic experiments Blackwell join semilattice information total questions partitions adaptive decision tree test cover generalized binary search",
+  "minimum test cover pairwise witnesses global decision tree test families equivalence queries lattices information flow tests distinguish objects",
+  "Lattice of information completion Hunt Sands lower powerdomain deterministic security tiling choice partitions",
+  "Lovasz homomorphism counts finite relational structures equality counting Isomorphism bounded treewidth tree graph Dell Grohe Rattan",
+  "minimal graph homomorphism separating motif Weisfeiler Leman degree distribution star counts subgraph count connected graphs",
+  "automatic design measurement via relational motif graph isomorphism counting database conjunctive queries bag semantics",
+  "invariant risk minimization spurious correlation counterfactual data augmentation recombine independent mechanisms inference",
+  "database lossless join dependencies recombinations constraint preserving marginals integer fiber Markov bases switching graphs",
+  "graph probing additional vertex homomorphism counts indistinguishable graphs active verification reconstruction orbits anchors"
+ ],
+ "scope": "单次动作可改变其余问题。有理响应另按预先注册的列空间、初值和按格计价。直觉项观察已存程序的选择链。",
+ "next": "在另一种未公开的非线性响应上，先让求解器主动确定哪部分承诺可以被检验。",
+ "reading_log": {
+  "read": [
+   "paper:X51-src-RGH",
+   "paper:X51-src-SC"
+  ],
+  "reused": [],
+  "pending": []
+ },
+ "reading_notes": {
+  "independent": [],
+  "access": "代理分节阅读与复核记 secondary，主机直接核原文另开卡。题录、摘要、排除项以卡片和原表分层。"
+ },
+ "facts": [
+  {
+   "id": "family",
+   "grade": "证过",
+   "relation": "local",
+   "statement": "相同世界、预算下，两种有限确定动作系统能处理的分类任务全同，当且仅当可达的极大细分分区族相同。两两分开只覆盖少数测试。",
+   "locator": "experiments/X51/decision.md §1 与 x/kg/ability.py",
+   "sources": [
+    "X51",
+    "fact:X51-prior.pair",
+    "term:gap51"
+   ],
+   "steps": [
+    {
+     "from": "fact:X51-prior.pair",
+     "kind": "derive",
+     "move": "列举整族可达分区，按细化偏序只保留极大元。",
+     "guard": "单个输入，确定动作，不另送副本。"
+    }
+   ]
+  },
+  {
+   "id": "judges",
+   "grade": "推过",
+   "relation": "local",
+   "statement": "每对最小标签试题取全仍可耗 m−1 问。给底层试题多一种输出，上层仍只读一位，最坏可达 ceil(log₂m)。",
+   "locator": "experiments/X51/interview.md 与 interview.json",
+   "sources": [
+    "X51",
+    "term:metagap51",
+    "fact:X51-decision.family"
+   ],
+   "steps": [
+    {
+     "from": "fact:X51-decision.family",
+     "kind": "repair",
+     "move": "把每种方法自己当成世界，按割开整组的方式反向造题。",
+     "guard": "只知是否能判该题。"
+    }
+   ]
+  },
+  {
+   "id": "idea",
+   "grade": "数值",
+   "relation": "local",
+   "statement": "重放 113 个历史输入，97 个有备选，发现一条绕过删除项而回到同一来源的链。现在保留共用输入，并返回另一候选。",
+   "locator": "experiments/X51/intuition.json 与 intuition.py",
+   "sources": [
+    "X51",
+    "term:turn-world"
+   ]
+  },
+  {
+   "id": "cost",
+   "grade": "证过",
+   "relation": "local",
+   "statement": "有理菜单的折回判定用覆盖目标子空间定价。两个无初值真地址题同时达到十问三十一格。恢复全部核分别要 159 和 453 格。",
+   "locator": "experiments/X51/answer.md 与 reviews/zero-check.md",
+   "sources": [
+    "X51",
+    "paper:X51-src-SC",
+    "paper:X51-src-RGH",
+    "term:cheapest51"
+   ]
+  },
+  {
+   "id": "audit",
+   "grade": "数值",
+   "relation": "boundary",
+   "statement": "有 18 个饱和问单能判定所给模型，不能识别模型外部输入。单个廉价相容性检验命中 6 次。",
+   "locator": "experiments/X51/failures.json",
+   "sources": [
+    "X51",
+    "term:guard51",
+    "fact:X51-decision.cost"
+   ],
+   "steps": [
+    {
+     "from": "fact:X51-decision.cost",
+     "kind": "break",
+     "move": "扩大可取程序列，另求一个旧模型的线性恒等式。",
+     "guard": "换承诺以后重新计价。"
+    }
+   ]
+  }
+ ]
+}

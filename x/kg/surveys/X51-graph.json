@@ -1,0 +1,225 @@
+{
+ "id": "X51-graph",
+ "date": "2026-12-16",
+ "question": "真实反射行的边、星、共同邻居和估计误差能否取代除数读数？",
+ "targets": [
+  "X51",
+  "X50"
+ ],
+ "aliases": [
+  "权星",
+  "相交",
+  "gcd 图",
+  "graph moment",
+  "Wiener inverse",
+  "weighted Chebyshev",
+  "Airy",
+  "筛后素因子数",
+  "实际容量",
+  "重组"
+ ],
+ "queries": [
+  "Goldbach conjecture coprime graph isolated vertices reflected primes N-p gcd no common divisor",
+  "number theoretic graph gcd isolated vertices prime numbers maximal pairwise coprime subset integers interval prime graph independence number",
+  "Goldbach translated primes N-p pairwise coprime integers lower bound coprime subset primes independence",
+  "sieve graph isolated vertices sifted sets primes Erdős coprime theorem isolated integer",
+  "multiplicatively independent shifted primes p+a large prime divisor rank shifted primes lower bound",
+  "Goldbach conjecture multiplicative rank log gcd matrix subsets primes difference shifted integers pairwise coprime",
+  "large multiplicatively independent set primes p−1 rank large prime factors shifted primes Legendre symbol square classes",
+  "logarithmic gcd matrix eigenvalues log gcd(i,j) von Mangoldt rank PSD",
+  "\"log gcd\" matrix logarithmic greatest common divisor matrix positive semidefinite von Mangoldt",
+  "gcd matrices f(gcd) determinant rank Smith incidence decomposition GCD Hermitian matrices positive definite Haukkanen Hong",
+  "multiplicative dependence shifted primes independence dimension large primes product shifted distinct primes Erdős Pomerance square",
+  "primes in arithmetic progressions exception Landau Page modulus exp(c sqrt log x) uniform theorem nonexceptional primorial Tao Green arithmetic progressions",
+  "primes arithmetic progressions exceptional modulus smooth exp((log x)^(1/3)) corollary primorial Landau Page Maynard Ford Konyagin Tao bound uniform primes in AP",
+  "sharp Hardy Ramanujan type upper bounds shifted primes omega(n-p) Goldbach uniform almost primes Sathe Selberg bound prime factors k Ford",
+  "omega shift n-p prime factors upper bound Hardy Ramanujan shifted primes fixed linear form Henriot Nair Tenenbaum number prime factors Poisson upper bound sieve",
+  "Hardy Ramanujan inequality shifted primes Erdős Kac ω(p+a) k upper bound Ford Timofeev landau",
+  "Wiener algebra optimal polynomial approximants Airy kernel total variation norm analytic approximation scaling discrete Bessel Hankel operator exponential Hardy space",
+  "Airy kernel resolvent norm less than one Tracy Widom Airy transform heat kernel Airy Hamiltonian e^(−tH) formula",
+  "edge scaling limit discrete Bessel kernel Airy trace norm estimates Johansson poissonized Plancherel analytic Hankel",
+  "\"Airy Hamiltonian\" heat kernel exp(t^3/12) Airy transform semigroup Ai(x) KPZ explicit kernel proof",
+  "Airy functions integral identity Ai y t exp(a) Airy heat kernel projection convolution formula Baik Quastel",
+  "Airy transform e^{-tH} Airy kernel largest eigenvalue strictly less than 1 analytic Fredholm restriction half-line operator norm",
+  "Poisson moment problem maximizing mass at zero consecutive roots Charlier integer polynomials binomial k wise independent",
+  "shifted Charlier polynomials nonnegative integers maximal probability zero binomial Poisson moments paired roots k-wise independence Peled Prékopa",
+  "Charlier orthogonal polynomial least deviation weighted l1 poisson factorial moments linear programming integer nonnegative k-wise independence 2 lambda",
+  "Padé approximation exponential asymptotic relative error strongly non diagonal subdiagonal zeros m n coalescing saddle critical exponential function asymptotic Szegő curve",
+  "\"Charlier\" \"Padé\" \"Poisson\" moments probability paired roots independence",
+  "Poisson \"binomial moments\" bounds \"Charlier\" Bonferroni inclusion exclusion k-wise independent Poisson point probability",
+  "\"k-wise\" independent \"all 1\" tight bounds k maximal probability Poisson recent 2026 Peled Berend exact optimal",
+  "\"k-wise independence\" probability all zeros Krawtchouk orthogonal polynomials 2np tight bounds",
+  "site:arxiv.org \"Exact Expressions for the Maximal Probability\" k-wise",
+  "site:arxiv.org \"k-wise\" maximal probability uniform approximate constants root Berend formula k-wise independent Poisson",
+  "Padé approximants exponential explicit polynomials \"integral\" error m n rational exp z Hermite formula Ehle logarithm",
+  "\"Padé\" \"Charlier polynomials\" exponential Padé approximant connection orthogonality",
+  "\"Poisson\" \"Charlier polynomials\" upper lower Bonferroni sieves moment \"inequalities\" discrete distribution zero",
+  "\"Poisson\" \"Charlier\" moment problem \"mass\" support integer discrete Chebyshev Markov inequalities extremal polynomial",
+  "Poisson moment problem \"Poisson distribution\" discrete singular endpoint maxima zero k-wise independence LP asymptotics 2026",
+  "\"Poisson\" Charlier polynomials sieve Selberg Brun truncation choice 2 log log z threshold factorial moments",
+  "\"Padé approximants\" \"exponential\" \"m+n\" explicit formula polynomials m+n-j numerator integral elementary exp(z) formula Padé remainder",
+  "Canad J Math 1995 1121 1147 Saff Pade approximation exponential 47 6 exp interpolation rational convergence",
+  "Hardy Ramanujan inequalities shifted primes omega(p+a) fixed number of distinct prime factors upper bound Ford poisson prime shifts theorem sifted set N-p",
+  "site:arxiv.org Kevin Ford Poisson shifted primes omega(p+a) Hardy Ramanujan primes subset distinct prime factors upper bounds",
+  "Hardy Ramanujan type inequality sieve shifted primes Piatetski Shapiro integers N-p omega sieve uniform prime factors Halasz",
+  "Goldbach problem number of prime factors omega(n-p) almost all N Erdős Kac local Sathe Selberg primes plus numbers k prime factors Goldbach almost integers",
+  "almost all Goldbach prime number summands prescribed prime factors omega(N-p) common count asymptotic Sathe Selberg local law sieve circle method arxiv",
+  "Goldbach almost all sum of prime and k almost prime asymptotic prescribed number of distinct prime factors local Goldbach omega(n-p) circle method",
+  "Lovasz theta sandwich theorem polynomial approximation SDP independence clique cover number notes lecture PDF",
+  "Dirac theorem degree n/2 Hamilton cycle proof graph theory theorem lecture university pdf longest path constructive algorithm"
+ ],
+ "scope": "指定真行和公开统计的碰撞，另区分可重复、整数盒与实盒。极限值以各稿定义的归一化为准。",
+ "next": "下一次先限制能在原地址上同时实现的图，问是否还有极限尺度的交换。",
+ "reading_log": {
+  "read": [
+   "paper:X51-src-Ford",
+   "paper:X51-src-Fan",
+   "paper:X51-src-LNR",
+   "paper:X51-src-PS",
+   "paper:X51-src-TW",
+   "paper:X51-src-Ai",
+   "paper:X51-src-Gen",
+   "paper:X51-src-Turn",
+   "paper:X51-src-BO",
+   "paper:X51-src-Sec",
+   "paper:X51-src-BOO",
+   "paper:X51-airy-check-prior-1",
+   "paper:X51-airy-check-prior-2",
+   "paper:X51-airy-check-prior-3",
+   "paper:X51-airy-check-prior-4",
+   "paper:X51-rankin-Ford",
+   "paper:X51-rankin-Fan",
+   "paper:X51-rankin-PNT",
+   "paper:X51-rankin-Page",
+   "paper:X51-rankin-minor",
+   "paper:X51-rankin-Dirac",
+   "paper:X51-rankin-theta"
+  ],
+  "reused": [],
+  "pending": [
+   "paper:X51-airy-check-prior-5",
+   "paper:X51-airy-check-prior-6",
+   "paper:X51-airy-check-prior-7",
+   "paper:X51-airy-check-prior-8",
+   "paper:X51-airy-check-prior-9",
+   "paper:X51-airy-check-prior-10",
+   "paper:X51-rankin-prior-8",
+   "paper:X51-rankin-prior-9",
+   "paper:X51-rankin-prior-10"
+  ]
+ },
+ "reading_notes": {
+  "independent": [
+   "experiments/X51/reviews/airy-check-prior.json",
+   "experiments/X51/reviews/rankin-prior.json"
+  ],
+  "access": "代理分节阅读与复核记 secondary，主机直接核原文另开卡。题录、摘要、排除项以卡片和原表分层。"
+ },
+ "facts": [
+  {
+   "id": "star",
+   "grade": "数值",
+   "relation": "local",
+   "statement": "N=262322，短除数次数和全部公共因子频数相同的两张 1936 行表含 208 和 206 枚素数，同址二星可区分。",
+   "locator": "experiments/X51/reviews/graph-attack.md 与 graph-check.md",
+   "sources": [
+    "X51",
+    "fact:X51-graph-prior.graph"
+   ]
+  },
+  {
+   "id": "closure",
+   "grade": "数值",
+   "relation": "boundary",
+   "statement": "N=1155000，种子间的三角增益经 252 个候选和四个合法重组后消失。整图同构仍有两解。外来锚同时命中 19、229 等于另给 d=4351。",
+   "locator": "experiments/X51/graph.md 与 recombination.json",
+   "sources": [
+    "X51",
+    "term:closure51",
+    "term:retest51",
+    "fact:X51-graph.star"
+   ],
+   "steps": [
+    {
+     "from": "fact:X51-graph.star",
+     "kind": "break",
+     "move": "开放种子之外的补全，生成保留全部公开读数的重组。",
+     "guard": "同一整数池，重编旧方法，禁止直接给行名。"
+    }
+   ]
+  },
+  {
+   "id": "box",
+   "grade": "推过",
+   "relation": "local",
+   "statement": "有理盒内给定阶数矩后零格最大差及最优仿射公式由同一带权多项式对偶得到，整数容量重算可严格小于向下取整。",
+   "locator": "experiments/X51/graph.md、reviews/graph-transfer.md §3 与 branches.json",
+   "sources": [
+    "X51",
+    "term:resolution51",
+    "paper:X51-src-Ford",
+    "paper:X51-src-Fan"
+   ]
+  },
+  {
+   "id": "edge",
+   "grade": "推过",
+   "relation": "component",
+   "statement": "指数型层上界对应的无限表歧义在 k=2λ+t λ^(1/3) 的过渡区归结为受限 Airy 变换的全变差极值。有限可实现和层容量前提分开。",
+   "locator": "experiments/X51/limit.md 与 reviews/limit-review.md",
+   "sources": [
+    "X51",
+    "fact:X51-airy.opa",
+    "fact:X51-limit.limit",
+    "fact:X51-end.sharp",
+    "paper:X51-src-LNR",
+    "paper:X51-src-PS",
+    "paper:X51-src-TW",
+    "paper:X51-src-Ai",
+    "paper:X51-src-Gen",
+    "paper:X51-src-Turn",
+    "paper:X51-src-BO",
+    "paper:X51-src-Sec",
+    "paper:X51-src-BOO"
+   ]
+  },
+  {
+   "id": "prior",
+   "grade": "灵感",
+   "relation": "lead",
+   "statement": "同题的别名、已知工具、误配假设与独立审查记录。原文可用范围逐张见卡。",
+   "locator": "reading_notes.independent，另查各卡的 locator 与 gap",
+   "sources": [
+    "paper:X51-airy-check-prior-1",
+    "paper:X51-airy-check-prior-2",
+    "paper:X51-airy-check-prior-3",
+    "paper:X51-airy-check-prior-4",
+    "paper:X51-rankin-Ford",
+    "paper:X51-rankin-Fan",
+    "paper:X51-rankin-PNT",
+    "paper:X51-rankin-Page",
+    "paper:X51-rankin-minor",
+    "paper:X51-rankin-Dirac",
+    "paper:X51-rankin-theta"
+   ]
+  },
+  {
+   "id": "pending",
+   "grade": "灵感",
+   "relation": "lead",
+   "statement": "排除项及待查范围，保留不同对象、版本和未查正文的线索。",
+   "locator": "reading_log.pending 逐卡的 gap",
+   "sources": [
+    "paper:X51-airy-check-prior-5",
+    "paper:X51-airy-check-prior-6",
+    "paper:X51-airy-check-prior-7",
+    "paper:X51-airy-check-prior-8",
+    "paper:X51-airy-check-prior-9",
+    "paper:X51-airy-check-prior-10",
+    "paper:X51-rankin-prior-8",
+    "paper:X51-rankin-prior-9",
+    "paper:X51-rankin-prior-10"
+   ]
+  }
+ ]
+}

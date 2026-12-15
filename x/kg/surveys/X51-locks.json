@@ -1,0 +1,142 @@
+{
+ "id": "X51-locks",
+ "date": "2026-12-16",
+ "question": "素数反射行的多个短除数和带标记的合取，哪一阶揭开素数行？",
+ "targets": [
+  "X51",
+  "X50"
+ ],
+ "aliases": [
+  "短除数共现",
+  "packing",
+  "重因子",
+  "unitary",
+  "二阶矩",
+  "第三阶",
+  "黑度",
+  "cutoff",
+  "局部筛"
+ ],
+ "queries": [
+  "Vaughan identity truncated Möbius over divisors de la Bretèche weighted Λ(n) Type I general functional",
+  "mean square partial sums Möbius divisors Dress Iwaniec Tenenbaum multiplication table non zero Ford divisor interval shifted primes",
+  "Granville Koukoulopoulos Maynard moments sums truncated mobius divisor non-zero support sieve prime shifted",
+  "Ford Maynard sieve optimality Type I information alone dyadic distribution parity arxiv",
+  "arxiv asymptotic Goldbach primes one coefficient a Goldbach equation almost all n= p+aq mean value Bombieri Vinogradov",
+  "arxiv Goldbach problem arithmetic progressions variable modulus representable n p1+p2r exceptional set Salmensuu Mikawa",
+  "arxiv sieve optimal type I alone parity problem Ford Maynard construction partitions 1 Möbius prime coefficient",
+  "polynomial patterns primes distinct degree Tao Ziegler large scale asymptotic primes shifted forms arbitrary multivariate",
+  "multilinear forms primes average large coefficients polynomial patterns primes size arxiv 2026 Leng Green Tao",
+  "\"Jack polynomials\" \"content polynomial\" linear span Young diagrams rectangle principal specialization hook products zero root",
+  "\"span\" polynomials prescribed roots combinatorial Nullstellensatz gcd basis GM-MDS matroid polynomials exchange connected graph subset roots condition Lovett",
+  "Jack symmetric functions vanishing conditions \"fat hook\" Sergeev Veselov ideal deformed symmetric function",
+  "minimum 2 trade volume 4 parity Boolean cube Krotov t trades arxiv",
+  "Bernoulli umbral polynomial expectation t/(1-e^-t) Bernoulli polynomials DLMF",
+  "sieve short divisors Möbius identity products of two square root divisor sums Vaughan Selberg lambda log n prime arxiv truncated divisor convolution",
+  "sieve parity problem bilinear forms divisor sums lcm semiprime prime isolate sum truncated Möbius correlations Tao Vaughan identity",
+  "Selberg sieve lcm quadratic forms gcd weights lambda d1 d2 arxiv main coefficient",
+  "Granville Koukoulopoulos Maynard sieve weights arxiv divisor moments",
+  "truncated Möbius coprime double divisor sum Mobius sieve phase prime logarithmic weights multipliers divisor function squarefree convolution prime detection",
+  "Bernoulli numbers Selberg sieve double divisor sum coprime truncated Möbius weights primality parity principle"
+ ],
+ "scope": "反射数真实子集，允许同一行按短除数联合求和。阶数与除数截止、是否重复、绝对误差分别记。",
+ "next": "给二重上界的 loglog N 找最坏行族或剔掉大重数后的补偿。",
+ "reading_log": {
+  "read": [
+   "paper:X51-src-Sieve",
+   "paper:X51-src-Kum",
+   "paper:X51-src-Tao8",
+   "paper:X51-packing-check-prior-1",
+   "paper:X51-packing-check-prior-2",
+   "paper:X51-packing-check-prior-3",
+   "paper:X51-packing-check-prior-4"
+  ],
+  "reused": [],
+  "pending": [
+   "paper:X51-packing-check-prior-5"
+  ]
+ },
+ "reading_notes": {
+  "independent": [
+   "experiments/X51/reviews/packing-check-prior.json"
+  ],
+  "access": "代理分节阅读与复核记 secondary，主机直接核原文另开卡。题录、摘要、排除项以卡片和原表分层。"
+ },
+ "facts": [
+  {
+   "id": "two",
+   "grade": "推过",
+   "relation": "local",
+   "statement": "短除数截止为平方根，二阶足够恢复平方自由行里的素数总数，三阶足够任意行。",
+   "locator": "experiments/X51/pair.md 与 reviews/packing-check.md",
+   "sources": [
+    "X51",
+    "fact:X51-graph.closure"
+   ]
+  },
+  {
+   "id": "fail",
+   "grade": "数值",
+   "relation": "boundary",
+   "statement": "N=490854，两边各四行，所有 490000 个短除数对的计数相同，素数行差一。",
+   "locator": "experiments/X51/reviews/packing-check.json",
+   "sources": [
+    "X51",
+    "fact:X51-locks.two"
+   ],
+   "steps": [
+    {
+     "from": "fact:X51-locks.two",
+     "kind": "break",
+     "move": "去掉平方自由，用同一素数多次占用短除数长度。",
+     "guard": "重因子真实可取。"
+    }
+   ]
+  },
+  {
+   "id": "phase",
+   "grade": "推过",
+   "relation": "local",
+   "statement": "两重读数允许有界系数的相位平均，按全部真实行取绝对误差仍为 O(S(N)N loglog N/log³N)。",
+   "locator": "experiments/X51/pair.md §3 与 reviews/packing-check.md",
+   "sources": [
+    "X51",
+    "paper:X51-src-Sieve",
+    "fact:X51-locks.fail"
+   ],
+   "steps": [
+    {
+     "from": "fact:X51-locks.fail",
+     "kind": "repair",
+     "move": "把误差按最小因子成对截取，在双变量矩形对残余因子作随机上筛。",
+     "guard": "每个真实行最多取一次，区间固定。"
+    }
+   ]
+  },
+  {
+   "id": "prior",
+   "grade": "灵感",
+   "relation": "lead",
+   "statement": "同题的别名、已知工具、误配假设与独立审查记录。原文可用范围逐张见卡。",
+   "locator": "reading_notes.independent，另查各卡的 locator 与 gap",
+   "sources": [
+    "paper:X51-src-Kum",
+    "paper:X51-src-Tao8",
+    "paper:X51-packing-check-prior-1",
+    "paper:X51-packing-check-prior-2",
+    "paper:X51-packing-check-prior-3",
+    "paper:X51-packing-check-prior-4"
+   ]
+  },
+  {
+   "id": "pending",
+   "grade": "灵感",
+   "relation": "lead",
+   "statement": "排除项及待查范围，保留不同对象、版本和未查正文的线索。",
+   "locator": "reading_log.pending 逐卡的 gap",
+   "sources": [
+    "paper:X51-packing-check-prior-5"
+   ]
+  }
+ ]
+}

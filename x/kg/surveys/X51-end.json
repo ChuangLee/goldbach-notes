@@ -1,0 +1,129 @@
+{
+ "id": "X51-end",
+ "date": "2026-12-15",
+ "targets": [
+  "X51"
+ ],
+ "question": "同一有界 Airy 极值函数的正向常数、负向相位和临界点渐近能否在不预设相位移的情况下统一求出？",
+ "aliases": [
+  "Vinberg comb",
+  "Laguerre–Pólya",
+  "one-sided alternating critical values",
+  "Duffin–Schaeffer inequality",
+  "Airy asymptotics",
+  "half comb",
+  "equioscillation",
+  "Gaussian minimax",
+  "远端相位",
+  "临界点"
+ ],
+ "queries": [
+  "单向等高振荡整函数的临界点相位间距均值到极限，右半面调和测度读出远尾常数",
+  "\"0.717465\" \"Airy\" extremal Gaussian Chebyshev exponential weight entire",
+  "\"0.796461\" \"Chebyshev\" \"Airy\" pointwise uniform Gaussian weighted polynomial approximation",
+  "\"0.71746\" \"Freud\" \"Chebyshev\" polynomial weight asymptotic restricted range",
+  "\"Bernstein inequality\" \"real entire\" Duffin Schaeffer exponential type real axis |f|^2 \"sine\" Szego refined inequality derivative arxiv Levin",
+  "\"Duffin\" \"Schaeffer\" \"Bernstein\" \"entire functions\" inequality derivative exponential type sup norm cosh f^2",
+  "arxiv \"Duffin–Schaeffer\" inequality entire functions exponential type Bernstein space derivative square sharp entire cos",
+  "\"Vinberg\" \"comb\" critical values asymptotics entire functions one-sided alternating sequence conformal map exponential type critical values negative axis Laguerre Polya equioscillation",
+  "\"Some properties of functions of exponential type\" 1938 Duffin Schaeffer pdf 239 Bernstein inequality site:projecteuclid.org",
+  "\"some properties of functions of exponential type\" Duffin Schaeffer 1938 AMS pdf derivative 239",
+  "\"Vinberg\" \"comb region\" \"asymptotics\" conformal mapping infinite rays critical values equal Airy zeros Laguerre-Pólya Eremenko Yuditskii cosine entire functions",
+  "\"comb domain\" \"half comb\" rays equidistant asymptotics conformal mapping slit domains cubic Airy anti-Stokes Riemann Hilbert",
+  "\"Vinberg comb\" one-sided equal critical values half infinitely many slits asymptotic Chebyshev polynomial projection interval asymptotic h zeros Airy",
+  "\"equioscillating\" \"Airy\" entire functions \"critical values\" asymptotics bounded extremal one side comb domain"
+ ],
+ "scope": "先取 λ→∞ 的 Poisson 临界极限。再以 t→+∞ 读 h(t) 及 h(−t)，给出全阶展开与单个权重首项。独立编号沿用 limit-review-envelope.md。",
+ "next": "求首修正 b₁ 的可计算公式和精度。查单侧等高梳形域的远端系数是否曾被单列计算，检验 λ 与 t 同增时可转用的范围。",
+ "reading_log": {
+  "read": [
+   "paper:X51-end-CDQS",
+   "paper:X51-end-Red"
+  ],
+  "reused": [
+   "paper:X51-lim-EY"
+  ],
+  "pending": []
+ },
+ "reading_notes": {
+  "recall": [
+   "il:2aa7fb",
+   "il:5835d4",
+   "il:d5302c"
+  ],
+  "prior": [
+   "Duffin Schaeffer Bernstein inequality entire functions exponential type comb"
+  ],
+  "failed": [
+   {
+    "url": "https://doi.org/10.1090/s0002-9904-1937-06602-x",
+    "note": "旧文访问未取得正文，实际按 CDQS 与 Red 的各自转述核对；两篇旧文未作推理输入。"
+   },
+   {
+    "url": "https://www.ams.org/journals/bull/1938-44-04/S0002-9904-1938-06725-0/S0002-9904-1938-06725-0.pdf",
+    "note": "旧文访问未取得正文，实际按 CDQS 与 Red 的各自转述核对；两篇旧文未作推理输入。"
+   }
+  ],
+  "comparison": "数值小数 0.717465、0.796461 加 Airy/Chebyshev 等词交叉检索无可用结果。只据实际读到的文献定位前例。"
+ },
+ "facts": [
+  {
+   "id": "phase",
+   "grade": "推过",
+   "relation": "local",
+   "statement": "h(x)∼(1/2)e^{−2x^{3/2}/3}，h(−x)=cos Θ(x)。两边对数和相位共用一列半奇数逆幂渐近系数。临界点处 Θ(−a_j)=πj，零点处 Θ(−ξ_j)=π(j+1/2)，无自由的相位常数。",
+   "locator": "limit-review-tail.md §§1–4，割线最大模、固定 Q 的等位线与四个扇区的 Cauchy 公式。",
+   "sources": [
+    "X51",
+    "fact:X51-limit.profile",
+    "fact:X51-limit.gauss",
+    "paper:X51-lim-EY"
+   ]
+  },
+  {
+   "id": "weight",
+   "grade": "推过",
+   "relation": "local",
+   "statement": "对每个固定 t>β，μ_t 在 t−a_j 的单个带符号权渐近于 (−1)^j |h′(t)| (3πj/2)^{−4/3}。",
+   "locator": "limit-review-tail.md §5 与 limit-review-envelope.md (2)。",
+   "sources": [
+    "X51",
+    "fact:X51-limit.measure"
+   ]
+  },
+  {
+   "id": "localtype",
+   "grade": "推过",
+   "relation": "boundary",
+   "statement": "型至多一的实整函数满足值与导数平方和的限制，适于另一条局部缩放路线。余弦交点的严格实界与原函数实轴恰达 1 的条件有别。",
+   "locator": "CDQS §1.3 起首、Redheffer Theorem 4，二者仅作定位。",
+   "sources": [
+    "X51",
+    "paper:X51-end-CDQS",
+    "paper:X51-end-Red"
+   ]
+  },
+  {
+   "id": "sample",
+   "grade": "数值",
+   "relation": "local",
+   "statement": "实轴高斯加权 Chebyshev 的 32 到 16384 次十档实验，末 3 至 5 档按 n^{-2/3} 拟合给 β≈−0.71746603，h(0)≈0.79646163。外推仅作数值定位。",
+   "locator": "limit-review-gauss.py --check，limit-review-gauss.json，limit-review-tail.md §5。",
+   "sources": [
+    "X51",
+    "fact:X51-limit.gauss"
+   ]
+  },
+  {
+   "id": "sharp",
+   "grade": "推过",
+   "relation": "local",
+   "statement": "在 t≥0，e^{2t^{3/2}/3}F(t) 从 F(0) 严格降至 1/2，所以上下常数同时最佳。首修正 b₁>0，任意 b_{2j+1} 可写成两枚正测度的带符号幂矩差。",
+   "locator": "limit-review-appendix.md §§1–4，特别是 (3)–(4) 的核比与零点导数抵消。",
+   "sources": [
+    "X51",
+    "fact:X51-end.phase"
+   ]
+  }
+ ]
+}

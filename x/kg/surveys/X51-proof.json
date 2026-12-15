@@ -1,0 +1,199 @@
+{
+ "id": "X51-proof",
+ "date": "2026-12-16",
+ "question": "根定理对任意前提变动的响应，究竟保留了整个研究树的哪些判断？",
+ "targets": [
+  "X51",
+  "X52",
+  "X53"
+ ],
+ "aliases": [
+  "证明能力",
+  "干预",
+  "归属选择器",
+  "隐藏超图",
+  "易碎装箱",
+  "fragile objects",
+  "闭族",
+  "撤回",
+  "扩展",
+  "可见性",
+  "合取补问"
+ ],
+ "queries": [
+  "identifying hidden subhypergraph of known hypergraph with edge detecting queries bounded size tests monotone DNF fault diagnosis minimal cut sets",
+  "hypergraph group testing learning hidden hypergraph edge detecting queries optimal size Angluin Chen",
+  "identifiability network failure group testing hypergraph observing path failures individual simultaneous query",
+  "bin packing fragile objects Bansal exact problem minimum weight constrained capacity fragility",
+  "subalgebra membership elimination Groebbner basis variable in subalgebra polynomial ring theorem",
+  "Diophantine sets theorem Hilbert tenth non-negative Diophantine polynomial MRDP decidability",
+  "set basis problem minimum collection unions Boolean matrix factorization Stockmeyer minimum set basis theorem NP complete",
+  "boolean matrix factorization don’t care entries formal concepts role mining bipartite graph minimum biclique cover partial input",
+  "adaptive combinatorial group testing identify single defective or multiple minimum worst case number of tests 2 log n",
+  "group testing testing for at most one defective distinguish exactly one or more defectives deterministic number queries lower bound",
+  "adaptive group testing unique defective or more than one 1 + ceiling logarithm identification collision channel",
+  "identification unique minimal conflict QuickXplain group testing minimal diagnosis multiple confirm unique",
+  "\"group testing\" unknown defective subsets hypergraph family arbitrary sets zero error identification generalized separation adaptive test cover Boolean OR graph constrained candidate sets",
+  "edge detecting queries hypergraph reconstruction known hypergraph induced unknown vertex subset reconstruct edges restricted membership tests group tests large query complements deletion vertices",
+  "database causality contingency minimum hitting set hypergraph witness deletion Boolean conjunctive query responsibility resilience lineage Freire Gatterbauer causality Meliou",
+  "fault tree diagnostic test cover isolating all multiple simultaneous faults diagnosis minimal cut set interventions active path identification reliability monotone Boolean systems",
+  "minimum test cover decision trees selecting tests separate pairs test sets distinguishing arbitrary hypotheses binary OR group testing generalized hidden hypergraph",
+  "monotone Boolean functions membership queries boundary of hypercube minimal true vectors identify support variables switching off minimal set sensitivity monotone learner minterms",
+  "site:arxiv.org \"hypergraph\" \"edge-detecting\" queries \"learning\" input constraints set size tests hidden hypergraph",
+  "minimum cost group testing unknown defective subsets arbitrary family exact identification separable hypergraph constrained group tests allowed tests cover free families OR",
+  "network tomography identifying simultaneous failures monitoring paths vertex cuts maximal identifiability disjoint probe full rank OR graphs separators Ma He",
+  "resilience responsibility database query alternate witness deletion propagation minimum hitting set causal responsibility DP primary sources Freire Meliou hypergraph witnesses",
+  "minimal intervention Boolean formula remove certain inputs retain witnesses positive answer query deletion propagation why-not provenance view side-effect witness preservation most responsible causes",
+  "Halpern Chockler responsibility boolean circuit minimum number variables change critical cause complexity exact formal actual causality degree responsibility",
+  "bin packing with individual capacity constraints smallest capacity member open end conflicts min class maximum item cardinality bin packing fragile objects unrelated placement",
+  "\"bin packing with fragile objects\" arxiv minimum fragility weights pdf theorem exact",
+  "\"Cover-free families on hypergraphs\" \"group testing\" hypergraph Sun OR query defective sets pdf arxiv",
+  "\"group testing\" \"hypergraph\" defective \"feasible\" graph adaptive known family hidden edge intersection query hypergraph priors 2025",
+  "\"unique-edge covering\" hidden hypergraphs edge-detecting queries learning bounds at least one",
+  "\"circuit\" \"responsibility\" monotone DNF hitting set contingencies causal witnesses actual cause query responsibility arxiv",
+  "\"minimal hitting\" \"contingency set\" query causality responsibility hypergraph Datalog diagnosis Bertossi arxiv",
+  "bin packing problem fragile objects weight minimum fragility Chan Epstein approximation algorithm DOI publisher pdf",
+  "site:arxiv.org \"From causes for database\" repairs hitting sets responsibility Salimi Bertossi",
+  "site:arxiv.org \"edge detecting queries\" \"non-adaptive\" dense hidden antichain identify edges restricted subset query",
+  "site:arxiv.org group testing graph constrained hypergraph arbitrary prior correlated defects optimal tests disjunct separating sets distinguishability"
+ ],
+ "scope": "真值世界为已声明前提开关。先看活分支，之后每次从原状态重来。一次只答一个通道的一位。全局最小支撑与包含新提案的局部任务分别检查。",
+ "next": "为无法直接读出的条件创造数学来源，先按原始数据、可提问性、误差和成本逐一筛掉等价重述。",
+ "reading_log": {
+  "read": [
+   "paper:X51-src-AC",
+   "paper:X51-pc-arb",
+   "paper:X51-pc-arb2",
+   "paper:X51-pc-h",
+   "paper:X51-pc-diag",
+   "paper:X51-pc-mel",
+   "paper:X51-pc-res",
+   "paper:X51-pc-cover",
+   "paper:X51-pc-chan2",
+   "paper:X51-pc-model",
+   "paper:X51-pc-gid"
+  ],
+  "reused": [],
+  "pending": [
+   "paper:X51-pc-chan",
+   "paper:X51-pc-chan3",
+   "paper:X51-pc-bp",
+   "paper:X51-pc-clau",
+   "paper:X51-pc-hyper"
+  ]
+ },
+ "reading_notes": {
+  "independent": [
+   "experiments/X51/reviews/proof-check.json"
+  ],
+  "access": "代理分节阅读与复核记 secondary，主机直接核原文另开卡。题录、摘要、排除项以卡片和原表分层。"
+ },
+ "facts": [
+  {
+   "id": "closure",
+   "grade": "证过",
+   "relation": "local",
+   "statement": "支撑闭族按交叠分量作直积。让外部全活得到各局部对的精确最坏价，取保留支撑后打中对方全部可见支撑的横截数。",
+   "locator": "experiments/X51/intervention.md 与 reviews/proof-check.md §1",
+   "sources": [
+    "X51",
+    "paper:X51-src-AC",
+    "term:intervene51"
+   ]
+  },
+  {
+   "id": "filters",
+   "grade": "证过",
+   "relation": "local",
+   "statement": "固定 79 支撑表，恢复全部活支撑最小单次宽度依次为根 56、单分支与两两交 16、开放定向差 8。任意归属布尔筛选可同时达到宽 8、7 个额外通道、最坏 73 位。",
+   "locator": "experiments/X51/reviews/proof-check.md §§2–3、isolate.json",
+   "sources": [
+    "X51",
+    "term:filters51",
+    "fact:X51-proof.closure"
+   ],
+   "steps": [
+    {
+     "from": "fact:X51-proof.closure",
+     "kind": "repair",
+     "move": "在取或之前按单条支撑的分支归属筛选，实现私有前提的逐条隔离。",
+     "guard": "初始名单免费，一次重放只给一位。"
+    }
+   ]
+  },
+  {
+   "id": "scope",
+   "grade": "证过",
+   "relation": "local",
+   "statement": "单调目标可解当且仅当每个极小成功输入能被其包含的旧支撑并满。缺口由该输入和已覆盖部分直接见证。全部补问可在目标项交集上作精确覆盖。",
+   "locator": "experiments/X51/intervention.md §3 与 x/kg/visibility.py",
+   "sources": [
+    "X51",
+    "term:census51",
+    "term:scope51",
+    "fact:X51-proof.filters"
+   ],
+   "steps": [
+    {
+     "from": "fact:X51-proof.filters",
+     "kind": "break",
+     "move": "换目标，从恢复已知支撑改为恢复任意节点，找全局极小化之后丢失的前提。",
+     "guard": "允许任意撤回，原世界的前提开关自由。"
+    }
+   ]
+  },
+  {
+   "id": "live",
+   "grade": "数值",
+   "relation": "local",
+   "statement": "3ec7968 的 455 节点中，115 个可由现有读数直接判断，127 个需允许扩展，190 个有旧表没有的输入，23 个无有效式。全树需 285 项固定补问。X52、X53 增加三个不可见条件组合。",
+   "locator": "experiments/X51/nineteenth-plan.json、visible.json 与 visible.py",
+   "sources": [
+    "X51",
+    "fact:X51-proof.scope",
+    "term:census51"
+   ],
+   "steps": [
+    {
+     "from": "fact:X51-proof.scope",
+     "kind": "test",
+     "move": "保留正式树状态，在旁路给提案叶逐个命名，双版本差分。",
+     "guard": "独立开关，不把待查义务计为真。"
+    }
+   ]
+  },
+  {
+   "id": "prior",
+   "grade": "灵感",
+   "relation": "lead",
+   "statement": "同题的别名、已知工具、误配假设与独立审查记录。原文可用范围逐张见卡。",
+   "locator": "reading_notes.independent，另查各卡的 locator 与 gap",
+   "sources": [
+    "paper:X51-pc-arb",
+    "paper:X51-pc-arb2",
+    "paper:X51-pc-h",
+    "paper:X51-pc-diag",
+    "paper:X51-pc-mel",
+    "paper:X51-pc-res",
+    "paper:X51-pc-cover",
+    "paper:X51-pc-chan2",
+    "paper:X51-pc-model",
+    "paper:X51-pc-gid"
+   ]
+  },
+  {
+   "id": "pending",
+   "grade": "灵感",
+   "relation": "lead",
+   "statement": "排除项及待查范围，保留不同对象、版本和未查正文的线索。",
+   "locator": "reading_log.pending 逐卡的 gap",
+   "sources": [
+    "paper:X51-pc-chan",
+    "paper:X51-pc-chan3",
+    "paper:X51-pc-bp",
+    "paper:X51-pc-clau",
+    "paper:X51-pc-hyper"
+   ]
+  }
+ ]
+}

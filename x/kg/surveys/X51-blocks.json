@@ -1,0 +1,294 @@
+{
+ "id": "X51-blocks",
+ "date": "2026-12-16",
+ "question": "能否把分拆的盲区在同一个偶数上做成主量级的互不重复真行？",
+ "targets": [
+  "X51",
+  "X50",
+  "X52"
+ ],
+ "aliases": [
+  "反射乘积",
+  "素数图形",
+  "PET",
+  "KKL",
+  "concatenation",
+  "置换轮回",
+  "重合上界",
+  "固定多项式",
+  "Type I"
+ ],
+ "queries": [
+  "multiplicatively independent shifted primes p+a large prime divisor rank shifted primes lower bound",
+  "Goldbach conjecture multiplicative rank log gcd matrix subsets primes difference shifted integers pairwise coprime",
+  "large multiplicatively independent set primes p−1 rank large prime factors shifted primes Legendre symbol square classes",
+  "logarithmic gcd matrix eigenvalues log gcd(i,j) von Mangoldt rank PSD",
+  "Artin constant squarefree shifted primes p-1 average Bombieri Vinogradov Heath Brown Mirsky",
+  "individual N representation p+aq average Goldbach coefficient a Barban Davenport Halberstam theorem sieve Artin constant squarefree",
+  "Möbius inversion divisibility matrix recovery prime count partial divisibility marginal frequencies",
+  "Jack symmetric functions coefficient power sum p_n Stanley evaluation formula duality Cauchy eigenvalue Macdonald e_n g_n Pieri PDF",
+  "arXiv Jack characters full cycle explicit formula alpha arm colength p_n Jack symmetric functions product formula coefficient",
+  "generalized Grassmannian ideal Jack polynomials inside rectangle power sum quotient Jack relations rational Catalan algebra truncated polynomial negative powers F^k",
+  "fractional divisor functions z^omega parity sieve exact inequalities Harman converse prime number theorem level of distribution correlation",
+  "polynomial patterns primes 2026 Tao Ziegler distinct leading forms multiplicative configurations primes multivariate correlations asymptotic",
+  "2025 2026 primes polynomial progressions asymptotics Kuca Leng Sarah Peluse Tao Ziegler all polynomials leading terms Bateman Horn multivariate primes",
+  "2026 prime values systems polynomials primes several variables circle method homogeneous high rank primes simultaneous representation polynomials arxiv",
+  "2026 quantitative polynomial progressions primes asymptotic arbitrary polynomials prime Tao Ziegler von Neumann Gowers quantitative Leng Peluse Kuca site:arxiv.org",
+  "2026 polynomial patterns in the primes asymptotic error Leng Kuca Peluse site:arxiv.org",
+  "Peluse Bounds for sets with no polynomial progressions arxiv theorem 6.1 leading coefficients PET",
+  "site:arxiv.org quantitative bounds gowers uniformity norms Möbius von Mangoldt Tao Teräväinen theorem 2.5 Siegel",
+  "site:arxiv.org Leng Efficient equidistribution of nilsequences theorem Gowers Theorem 6 Siegel Cramer version 2024",
+  "site:arxiv.org Quantitative asymptotics for polynomial patterns in the primes v1 v2 v3 author revision",
+  "quantitative concatenation theorem Gowers box norms polynomial average directions Kuca Kravitz Leng generalized polynomial PET linear multidimensional intervals 2026",
+  "average Gowers norms arithmetic progressions large common difference averaging concatenation theorem Peluse 2025 Kuca primes shifted",
+  "permutation cycles alternating sum common cycles parity signed permutations determinant partition lattice Möbius cycle factor inclusion exclusion sieve parity principle Buchstab Type I primitive trades",
+  "permutation prime factor analog sieve parity approximation Möbius support Ford Granville permutations parity prime numbers sieve conjecture parity problem Type I model combinatorics",
+  "Ford Maynard optimal sieve parity limits type I II prime detection nonnegative sequences equal type I arithmetic constructions prime factors 2025 arxiv",
+  "site:arxiv.org \"polynomial box norms\" \"von Mangoldt\" polynomial patterns primes nonlinear additive forms products bilinear arithmetic progressions 2026",
+  "\"Kravitz\" \"Kuca\" \"Leng\" prime monomial polynomial systems transfer sieve almost all multivariate polynomials primes 2026",
+  "\"Quantitative concatenation for polynomial box norms\" errata corrigendum Kuca 2026",
+  "\"Efficient Equidistribution of Nilsequences\" Leng error correction Gowers norms primes 2026",
+  "\"quantitative\" \"Theorem 7\" Leng Siegel Gowers 2026 logarithm correction nilsequence",
+  "\"Kravitz\" \"Theorem 1.10\" \"box norms\" degree concatenation",
+  "\"Type II-in-I\" sieve Harman prime parity largest prime factor Ford Maynard",
+  "sieve \"Type II\" \"in Type I\" Harman optimal limits Type I/II Ford Maynard 2026 prime-producing sieves gaps",
+  "\"Type II\" sieve Harman \"Type I\" \"parity problem\" counterexamples largest prime factor primes 2026",
+  "\"Ford\" \"Maynard\" \"prime producing sieves\" 2026 optimal sieve parity counterexamples unpublished new 2026",
+  "\"Type II\" \"parity problem\" \"sieve\" largest prime factor Ford Granville parity breaking 2026 arxiv",
+  "Ford \"Sieve\" counterexample truncated Linnik function parity weighted partitions exact divisor sums 2025 2026",
+  "\"Type II-in-I\" prime sieve",
+  "Harman \"Type II in Type I\" sieve",
+  "\"Type II within Type I\" Harman sieve Type II over Type I Goldbach greatest prime factor",
+  "\"Type II in\" Harman sieve larger prime parity Koukoulopoulos Friedlander Iwaniec asymmetric bilinear sums",
+  "\"largest prime factor\" \"Harman\" Type I Type II sieve weights bilinear sum level distribution prime detection breaking parity",
+  "\"Type I\" \"Type II\" Harman sieve limitation additional information prime weighted \"Ford\" Maynard Type II ranges 2026 preprint",
+  "Zhening Li sieve prime producing sieves Harman limitations Type I level distribution twisted parity asymptotic sieve prime factor",
+  "Harman prime detecting sieves pdf Type I/II Type Ij sums convolution Type I chapters 1 3 Type II information",
+  "\"Type I/II estimates\" \"Harman\" sieve Type Ij prime-detecting sieves Type I/II ranges convolution",
+  "site:arxiv.org Harman sieve limitations additional prime weighted Type I sums Type II parity largest prime factor sieve problem",
+  "\"largest prime factor\" multiplicative functions parity asymptotic sieve Ford counterexample weighted sums log divisor sum largest prime",
+  "\"On the parity\" Ford sieve asymptotic prime producing sieve Hooley limitations counterexample Type I parity 2026",
+  "\"Type II\" Type I sieves approximate constraints Hooley twisted \"prime\" hexagonmath Ford",
+  "\"partition\" \"prime-producing sieves\" \"Linnik\" Ford Maynard partitions convolution fragmentation Bell polynomial",
+  "Bell polynomial symmetric function quotient h_n e_n complete symmetric polynomial Newton power sums generating series Macdonald MIT lectures",
+  "\"absolute\" Banzhaf \"weighted voting\" absolute signed sum dictator identity sum Rademacher weights swing"
+ ],
+ "scope": "固定有限族、正指数远离零，在 X 到 2X 间除去任意对数幂例外，允许先固定所有形状再令 X 增长。",
+ "next": "测试增长的形状族与稀疏例外。先核查差分阶数和每个形状的局部因子。",
+ "reading_log": {
+  "read": [
+   "paper:X51-src-TZ",
+   "paper:X51-src-MTW",
+   "paper:X51-src-KKL",
+   "paper:X51-src-FM",
+   "paper:X51-src-Sieve",
+   "paper:X51-permutation-prior-1",
+   "paper:X51-permutation-prior-2",
+   "paper:X51-permutation-prior-3",
+   "paper:X51-permutation-prior-4",
+   "paper:X51-permutation-prior-5",
+   "paper:X51-permutation-prior-6",
+   "paper:X51-permutation-prior-7",
+   "paper:X51-permutation-prior-8",
+   "paper:X51-permutation-prior-9",
+   "paper:X51-permutation-prior-10",
+   "paper:X51-permutation-prior-11",
+   "paper:X51-permutation-check-1",
+   "paper:X51-permutation-check-2",
+   "paper:X51-permutation-check-3",
+   "paper:X51-permutation-check-4",
+   "paper:X51-permutation-check-5",
+   "paper:X51-permutation-check-6",
+   "paper:X51-permutation-check-7",
+   "paper:X51-permutation-check-8",
+   "paper:X51-prf-kkl-v",
+   "paper:X51-prf-pet",
+   "paper:X51-prf-pet-html",
+   "paper:X51-prf-concat",
+   "paper:X51-prf-kkl-j",
+   "paper:X51-prf-leng-v",
+   "paper:X51-prf-leng",
+   "paper:X51-prf-leng-html",
+   "paper:X51-prf-tt",
+   "paper:X51-prf-mtw",
+   "paper:X51-prf-bv",
+   "paper:X51-prf-sieve",
+   "paper:X51-sim-fm",
+   "paper:X51-sim-fm-comb",
+   "paper:X51-sim-fm-alt",
+   "paper:X51-sim-fm-history",
+   "paper:X51-sim-fm-list",
+   "paper:X51-sim-h1",
+   "paper:X51-sim-h2",
+   "paper:X51-sim-ford",
+   "paper:X51-sim-hoo",
+   "paper:X51-sim-mac"
+  ],
+  "reused": [
+   "paper:Ford-Maynard"
+  ],
+  "pending": [
+   "paper:X51-permutation-prior-12",
+   "paper:X51-permutation-prior-13",
+   "paper:X51-permutation-prior-14",
+   "paper:X51-permutation-check-9",
+   "paper:X51-simultaneous-prior-11",
+   "paper:X51-simultaneous-prior-12",
+   "paper:X51-simultaneous-prior-13"
+  ]
+ },
+ "reading_notes": {
+  "independent": [
+   "experiments/X51/reviews/permutation-prior.json",
+   "experiments/X51/reviews/permutation-check.json",
+   "experiments/X51/reviews/permutation-referee.json",
+   "experiments/X51/reviews/simultaneous-prior.json"
+  ],
+  "access": "代理分节阅读与复核记 secondary，主机直接核原文另开卡。题录、摘要、排除项以卡片和原表分层。"
+ },
+ "facts": [
+  {
+   "id": "pet",
+   "grade": "推过",
+   "relation": "component",
+   "statement": "反射素数权的平均替换可将固定单项式族按不同首项次数编码。重复方向用有限差分和两次串接，不能略去短边界及系数平均。",
+   "locator": "experiments/X51/blocks.md §1、reviews/permutation-referee.md §§2–5",
+   "sources": [
+    "X51",
+    "paper:X51-src-TZ",
+    "paper:X51-src-MTW",
+    "paper:X51-src-KKL",
+    "paper:X51-prf-pet",
+    "paper:X51-prf-concat",
+    "paper:X51-prf-leng",
+    "paper:X51-prf-tt"
+   ]
+  },
+  {
+   "id": "pack",
+   "grade": "推过",
+   "relation": "local",
+   "statement": "固定有限个标号形状和克隆。近定指数网格、按自由体积的倒数加权、固定一行后的最大度界给出 ≫ S(N)N/log²N 个行不交实例。",
+   "locator": "experiments/X51/blocks.md §§2–3 与 reviews/permutation-check.md",
+   "sources": [
+    "X51",
+    "paper:X51-src-Sieve",
+    "fact:X51-blocks.pet"
+   ],
+   "steps": [
+    {
+     "from": "fact:X51-blocks.pet",
+     "kind": "derive",
+     "move": "先按每个网格的体积归一化，再逐行扣除所有冲突实例。",
+     "guard": "固定素数形状支撑，指数满足每条边和为一。"
+    }
+   ]
+  },
+  {
+   "id": "simultaneous",
+   "grade": "推过",
+   "relation": "boundary",
+   "statement": "全部短除数同时保持与合取短于指定总长度的长因子标记同时保持，仍容许素数行主量级差。商区间一并小误差的版本另计，需与 Type II 区分。",
+   "locator": "experiments/X51/reviews/simultaneous-prior.md 与 simultaneous-sharp.md",
+   "sources": [
+    "X51",
+    "paper:X51-src-FM",
+    "paper:Ford-Maynard",
+    "fact:X51-blocks.pack"
+   ]
+  },
+  {
+   "id": "clone",
+   "grade": "推过",
+   "relation": "local",
+   "statement": "多份置换合并含锚轮回，可同时保持固定有限组正有理 z 的 ω^h z^ω、短除数，以及 dy≤N^(1−ε) 时与最大因子超过 y 的合取。",
+   "locator": "experiments/X51/reviews/clone-check.md §§2–4",
+   "sources": [
+    "X51",
+    "fact:X51-blocks.pack",
+    "fact:X51-blocks.simultaneous"
+   ],
+   "steps": [
+    {
+     "from": "fact:X51-blocks.simultaneous",
+     "kind": "repair",
+     "move": "把需重根的置换副本的含锚轮回合成一枚素数，保留单块质量。",
+     "guard": "固定 ε 与有限组正有理权，典型 N，平方自由的真子袋。"
+    }
+   ]
+  },
+  {
+   "id": "instance",
+   "grade": "数值",
+   "relation": "local",
+   "statement": "7420738134810 上两袋各 96 行，N^0.70 以下短除数和首轮幸存数相同。先问幸存且被 313 整除即可解这 192 行的任意混合。",
+   "locator": "experiments/X51/permutation.md、permutation-audit.json 和 synthesis.json",
+   "sources": [
+    "X51",
+    "fact:X51-blocks.pack"
+   ]
+  },
+  {
+   "id": "prior",
+   "grade": "灵感",
+   "relation": "lead",
+   "statement": "同题的别名、已知工具、误配假设与独立审查记录。原文可用范围逐张见卡。",
+   "locator": "reading_notes.independent，另查各卡的 locator 与 gap",
+   "sources": [
+    "paper:X51-permutation-prior-1",
+    "paper:X51-permutation-prior-2",
+    "paper:X51-permutation-prior-3",
+    "paper:X51-permutation-prior-4",
+    "paper:X51-permutation-prior-5",
+    "paper:X51-permutation-prior-6",
+    "paper:X51-permutation-prior-7",
+    "paper:X51-permutation-prior-8",
+    "paper:X51-permutation-prior-9",
+    "paper:X51-permutation-prior-10",
+    "paper:X51-permutation-prior-11",
+    "paper:X51-permutation-check-1",
+    "paper:X51-permutation-check-2",
+    "paper:X51-permutation-check-3",
+    "paper:X51-permutation-check-4",
+    "paper:X51-permutation-check-5",
+    "paper:X51-permutation-check-6",
+    "paper:X51-permutation-check-7",
+    "paper:X51-permutation-check-8",
+    "paper:X51-prf-kkl-v",
+    "paper:X51-prf-pet-html",
+    "paper:X51-prf-kkl-j",
+    "paper:X51-prf-leng-v",
+    "paper:X51-prf-leng-html",
+    "paper:X51-prf-mtw",
+    "paper:X51-prf-bv",
+    "paper:X51-prf-sieve",
+    "paper:X51-sim-fm",
+    "paper:X51-sim-fm-comb",
+    "paper:X51-sim-fm-alt",
+    "paper:X51-sim-fm-history",
+    "paper:X51-sim-fm-list",
+    "paper:X51-sim-h1",
+    "paper:X51-sim-h2",
+    "paper:X51-sim-ford",
+    "paper:X51-sim-hoo",
+    "paper:X51-sim-mac"
+   ]
+  },
+  {
+   "id": "pending",
+   "grade": "灵感",
+   "relation": "lead",
+   "statement": "排除项及待查范围，保留不同对象、版本和未查正文的线索。",
+   "locator": "reading_log.pending 逐卡的 gap",
+   "sources": [
+    "paper:X51-permutation-prior-12",
+    "paper:X51-permutation-prior-13",
+    "paper:X51-permutation-prior-14",
+    "paper:X51-permutation-check-9",
+    "paper:X51-simultaneous-prior-11",
+    "paper:X51-simultaneous-prior-12",
+    "paper:X51-simultaneous-prior-13"
+   ]
+  }
+ ]
+}

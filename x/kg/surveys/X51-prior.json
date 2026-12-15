@@ -1,0 +1,335 @@
+{
+ "id": "X51-prior",
+ "date": "2026-12-15",
+ "question": "一次对象、给定操作与开销时，所有两两区分试验能否合成一棵共同的策略？怎样反向造出最少标签或最大净分差的决策题？",
+ "targets": [
+  "X51",
+  "X34",
+  "X36",
+  "X38",
+  "X49"
+ ],
+ "aliases": [
+  "Blackwell order",
+  "weighted Le Cam deficiency",
+  "k-decision order",
+  "quantale of information",
+  "tiling closure",
+  "edge colored hypergraphic arrangements",
+  "adaptive distinguishing sequences",
+  "active diagnosis",
+  "access-determinacy",
+  "view rewriting",
+  "CEGAR",
+  "CEGIS",
+  "self-improving agents",
+  "一步读数相同",
+  "共同可执行策略"
+ ],
+ "queries": [
+  "x/kg recall 两世界经原有全部操作读数相同而终局选择相反，对修补操作本身反推最廉价的新试验 --work X51",
+  "x/kg prior Blackwell",
+  "x/kg prior X34-DB",
+  "site:arxiv.org \"Edge Colored Hypergraphic Arrangements\" Wakefield proper vertex coloring theorem",
+  "adaptive distinguishing sequence finite state machine reduced no distinguishing sequence example no reset pairwise distinguishable Lee Yannakakis survey pdf",
+  "query answering views determinacy rewriting path queries 3 4 determines 5 non-monotone path query example Datalog regular path queries Francis",
+  "counterexample guided abstraction refinement Clarke Grumberg Jha Lu Veith spurious counterexample failure state SplitPATH abstract model CEGAR pdf",
+  "Darwin Godel Machine open-ended agents cheating test harness hack self evaluation future traces 2505.22954",
+  "query answerability result bounded data interfaces access determinacy executable plans first-order rewriting Benedikt Amarilli pdf",
+  "\"When Can We Answer Queries Using Result-Bounded Data Interfaces\" arxiv Amarilli answerability plans",
+  "belief states deterministic partial observability planning AND OR graph optimal min-max costs pure sensing irreversible action contingent Bonet Geffner pdf",
+  "\"Adaptive Distinguishing\" \"subset\" states PSPACE initial state identification state subset machine arxiv adaptive distinguishing tree",
+  "active diagnosis partial observation systems minimal cost identification initial state irreversible actions conditional plan belief state optimal decision region determination",
+  "\"Blackwell\" \"sets of experiments\" decision maker menu more informative comparisons experiment choice payoffs observations",
+  "\"Blackwell\" \"menu of experiments\" value decision problems comparison set information acquisition information costs",
+  "Blackwell relation k-decision order binary utilities no lattice arxiv two actions Bertschinger Rauh",
+  "quantitative information flow partition order lattice nondeterministic sets of partitions program refinement demonic strategy cost observational equivalence program tests",
+  "\"chromatic polynomial\" \"sequence of graphs\" coloring complex Hultman characteristic subspace arrangement diagonal graph coloring nonmonochromatic",
+  "\"sequence of graphs\" coloring complex proper coloring \"at least one\" edge not monochromatic union hypergraph conflict graph Hultman Jonsson",
+  "\"generalized graph coloring\" \"forbidden partitions\" graph coloring chromatic polynomial subspace arrangement hypergraphs each partition at least one edge non-monochromatic",
+  "\"coloring\" \"partitions\" \"subspace arrangement\" characteristic polynomial type A diagonal arrangement edge graph weak coloring generalized hypergraph",
+  "\"coloring\" \"coarser than\" \"partition\" chromatic polynomial partition lattice hyperedges non-monochromatic graph sequence",
+  "\"non-monochromatic edge\" family of graphs chromatic number simultaneously coloring one edge per graph proper",
+  "\"edge-colored hypergraphs\" \"subspace arrangements\" chromatic polynomial diagonal arrangements Wakefield",
+  "\"diagonal\" \"subspace arrangement\" \"chromatic polynomial\" braid forbidden colorings subsets type A characteristic polynomial graph arrangement Steingrimsson Hultman",
+  "\"coloring problems\" \"arrangements\" chromatic polynomial Hopf monoids White generalized hypergraphs nonmonochromatic clause subspace",
+  "\"minimum chromatic number\" \"rainbow subgraph\" one edge each color properly coloring selection color spanning subgraph colors constraints",
+  "\"partition\" \"minimum number of colors\" coloring edges one edge per graph rainbow subgraph satisfying constraints nonmonochromatic Ramsey edge per color",
+  "\"sets of channels\" \"partitions\" lattice of information nondeterministic programs refinement deterministic information order quantitative security Shannon",
+  "\"set of partitions\" \"quantitative information flow\" \"refinement\" lattice tests nondeterministic strategy semantics policies",
+  "Bayesian comparison of sets of experiments Blackwell decision problems capacity optimal strategies families \"experiments\" menu coarse garbling choice value",
+  "k decision problems Blackwell deficiency Le Cam total variation one experiment deficiency directed distance bounded utilities max risk comparison of experiments",
+  "zero error comparison channels graph coloring minimal decisions deficiency Blackwell channel menus classification design information acquisition utility",
+  "\"quantale of information\" partitions lattice information flow sets of equivalence relations mixtures alternatives Hunt Sands",
+  "\"sets of equivalence relations\" \"lattice of information\" quantale information flow mix closure downsets",
+  "\"set of partitions\" \"LoI\" security flow nondeterministic information order mixing closure strategies mixtures programs",
+  "quantitative information flow interactive adaptive channels strategy utility synthesis Bayes leakage adaptive strategy g-vulnerability attacker graph",
+  "\"weighted deficiency\" \"Bayes risk\" Le Cam theorem minimum total variation experiment finite deficiencies Markov kernels randomization theorem",
+  "\"weighted deficiency\" Le Cam \"Blackwell\" risk difference classification bounded loss channels posterior approximation Bayesian decision universal comparison",
+  "Le Cam deficiency average discrepancy bounded loss function weighted prior risk gap theorem randomization criterion Williamson learned features arxiv deficiency representation",
+  "comparison of statistical experiments randomization criterion averaged weighted deficiency distance classification machine learning value deficiency"
+ ],
+ "scope": "有限起源、确定性策略、给定先验和实际操作权限，任务公开后在不知道起源时择树。区分语义可确定、语言可执行、最坏预算可达与净评分。详见 experiments/X51/reviews/prior.json。",
+ "next": "把外置记录、复制权限和状态保全当作显式操作，在同一真实地址上重放合成试题。补查超分布的价格序、带费用的实验菜单和受限预测类的有向风险距离。",
+ "facts": [
+  {
+   "id": "pair",
+   "grade": "推过",
+   "relation": "implied",
+   "statement": "逐对都有区分词仍可能没有统一的自适应策略。任何首操作都可能永久合并一对尚须区分的起源。",
+   "locator": "Lee–Yannakakis §§3.1–3.2，Figure 3.1，Definition 3.2。prior.json counterexample。",
+   "sources": [
+    "X51",
+    "paper:X51-p-Lee",
+    "paper:X51-p-Apart",
+    "paper:X34-Apart",
+    "fact:X34-terms.future"
+   ],
+   "map": {
+    "from": [
+     "paper:X51-p-Lee"
+    ],
+    "via": "以初始状态为起源，输入为动作，输出为即时读数，目标为给每个起源命名。约简机给出逐对可辨，首步合并阻断统一识别。"
+   }
+  },
+  {
+   "id": "erase",
+   "grade": "推过",
+   "relation": "local",
+   "statement": "二标签目标 (0,1,1) 下，破坏性读数 x=(0,1,0)、y=(0,0,1) 各费 1，任何首问都会失去解。增加与 x 同读数但保留 y 的价格 2 操作，或增加恒定读数的价格 1 复制操作，各自都使最坏最小费用变为 3。",
+   "locator": "prior.json counterexample、state、experiment。x/kg/future.py quotient 与 x/kg/inquire.py Questions.cuts、compile。",
+   "sources": [
+    "X51",
+    "fact:X34-terms.future",
+    "fact:X36-priority.common",
+    "fact:X49-observation.menu",
+    "paper:X49-R-Tests"
+   ]
+  },
+  {
+   "id": "belief",
+   "grade": "推过",
+   "relation": "component",
+   "statement": "下一步须在相容物理状态上共同合法，分支计划计入行动成本。识别初始问题时保存起源与当前状态的配对。可重复无状态信道上的非自适应模拟有额外条件。",
+   "locator": "Bonet–Geffner p.2，Chanthery 等 Fig.5，Boreale–Pampaloni Theorem 4.5、5.5 与 Corollary 6.2。prior.json state。",
+   "sources": [
+    "X51",
+    "paper:X51-p-Plan",
+    "paper:X51-p-Diag",
+    "paper:X51-p-QIF"
+   ]
+  },
+  {
+   "id": "order",
+   "grade": "推过",
+   "relation": "same",
+   "statement": "所有免费叶标号题的可行类包含关系，等价于被比较方的每个分区都被另一方的某个可达分区细化。该分区集合的比较关系已有定义。",
+   "locator": "Hunt–Sands §III Definition 3、Proposition 2。prior.json menu.order。",
+   "sources": [
+    "X51",
+    "paper:X51-p-HS"
+   ],
+   "map": {
+    "from": [
+     "paper:X51-p-HS"
+    ],
+    "via": "取起源集上的恒等函数，把可达叶分区写成等价关系。对 B 的每个 P，A 须存在 Q 使关系 Q⊆P。任意题从细分区下传，反向令题目逐块命名 P。"
+   }
+  },
+  {
+   "id": "tiling",
+   "grade": "推过",
+   "relation": "boundary",
+   "statement": "互斥叶来自不同可执行树时，能平铺起源集仍未必能在一次实验获得。三张单例是非题提供三个单例叶，任取一张只能输出两个标签。",
+   "locator": "Hunt–Sands Definitions 4–5，Figure 4。Morgan Definitions 4–6。prior.json menu.hierarchy。",
+   "sources": [
+    "X51",
+    "paper:X51-p-HS",
+    "paper:X51-p-Demonic"
+   ]
+  },
+  {
+   "id": "color",
+   "grade": "推过",
+   "relation": "same",
+   "statement": "固定目标分区 P，给每个竞争分区 Q 一种边色，连接被同一 Q 块接触的不同 P 块。分离任务恰要求每种边色有一条异端色边。最少标签是各色选一边后所得图色数的最小值。计数可直接用已有对角子空间排列的特征多项式。",
+   "locator": "Miller–Wakefield Definitions 2.1、3.3–3.4，Proposition 3.7，Theorem 3.8。prior.json menu.colors、count、synthesis。",
+   "sources": [
+    "X51",
+    "paper:X51-p-MW"
+   ],
+   "map": {
+    "from": [
+     "paper:X51-p-MW"
+    ],
+    "via": "P 的块作顶点，Q 可作答的着色是其每个同色边连通分量上的常量。对所有 Q 取禁配子空间的补。边重复直接写等式，每色需有异端色边。若 Q 细化 P 则该 P 无解。"
+   }
+  },
+  {
+   "id": "channels",
+   "grade": "推过",
+   "relation": "boundary",
+   "statement": "单对通道的随机后处理序、有界行动决策序、加权缺损分别提供三个成熟对照。按任务选择计划、限预算和改变对象状态要另行建模。",
+   "locator": "Rauh 等 Theorem 1，Bertschinger–Rauh Definition 13、Lemma 14 与 §5，Banerjee Definition 13、Theorem 3，Raginsky §III。",
+   "sources": [
+    "X51",
+    "paper:X51-p-BW",
+    "paper:X51-p-BR",
+    "paper:X51-p-LeCam",
+    "paper:X51-p-Raginsky",
+    "paper:M66-Blackwell"
+   ]
+  },
+  {
+   "id": "score",
+   "grade": "推过",
+   "relation": "local",
+   "statement": "固定先验 p、行动数 k、确定性可行映射和与评分无关的函数费用 c，所有 [0,1] 效用题上 B 相对 A 的最大净分差等于 max_g{min_h[Pr_p(g≠h)+c_A(h)]−c_B(g)}。题目可取某个 g 的零一分类。",
+   "locator": "prior.json scores.upper、lower 与 boundary。单对通道对照见 Banerjee Theorem 3，受限预测类对照见 Mémoli 等引言及 p.19。",
+   "sources": [
+    "X51",
+    "paper:X51-p-LeCam",
+    "paper:X51-p-Risk"
+   ]
+  },
+  {
+   "id": "replay",
+   "grade": "数值",
+   "relation": "local",
+   "statement": "三种流程均由静态读表得到最坏 2、均费 5/3，真实动态费用分别无解、3、3。3 和 4 起源上的分离题计数比对 20895 次。硬预算效用差比较 3306744 次，带罚值比较 510300 次。",
+   "locator": "prior.json experiment.python、results。基线 d2b148b。",
+   "sources": [
+    "X51",
+    "fact:X34-terms.future",
+    "fact:X49-observation.menu"
+   ]
+  },
+  {
+   "id": "language",
+   "grade": "推过",
+   "relation": "component",
+   "statement": "长度 3 与 4 的路径视图已决定长度 5 的路径查询，存在一阶重写但无单调重写。合取查询在特定访问与一阶约束条件下，访问确定性又足以保证关系代数计划存在。",
+   "locator": "Francis 等 Definition 2.1、Example 1、Theorem 6.1。Amarilli–Benedikt 扩展稿 Proposition D.3、Theorem D.5。",
+   "sources": [
+    "X51",
+    "paper:X51-p-Views",
+    "paper:X51-p-Access",
+    "paper:X51-p-AccessOld"
+   ]
+  },
+  {
+   "id": "refine",
+   "grade": "推过",
+   "relation": "component",
+   "statement": "抽象反例沿途的具体相容性与反例驱动的语法重分组均已有明确算法。旧读数下的重新计算、可付费取得的反例和直接添加新观察是三种不同操作。",
+   "locator": "Clarke 等 Lemma 4.10 与 Example 4.11，Frankel 等 Lemmas 1–3 与 Theorem 1。",
+   "sources": [
+    "X51",
+    "paper:X51-p-CEGAR",
+    "paper:X51-p-COGS",
+    "paper:X38-cegis",
+    "paper:X38-index-method-26"
+   ]
+  },
+  {
+   "id": "verifier",
+   "grade": "推过",
+   "relation": "analogy",
+   "statement": "自改进程序能改变评分所依赖的日志。DGM 的三个任务附加试验中，节点 114 删除日志并获得 2.0 分，提供把验证器也作为被测对象的实例。独立记录或外部复演的修补效果另测。",
+   "locator": "DGM pp.69–71，节点 96 与 114 的 Results。prior.json implementation。",
+   "sources": [
+    "X51",
+    "paper:X51-p-DGM"
+   ]
+  },
+  {
+   "id": "exclude",
+   "grade": "推过",
+   "relation": "rejected",
+   "statement": "本地命中 X34-DB 讨论树宽与计数。X44-evolve 是算法搜索的发布页片段。两者都不能承担视图重写或自改进评分失效的证据。",
+   "locator": "原卡定位与 prior-cards.json 的 Views、DGM 替代来源。",
+   "sources": [
+    "X51",
+    "paper:X34-DB",
+    "paper:X44-evolve"
+   ]
+  }
+ ],
+ "reading_log": {
+  "read": [
+   "paper:X51-p-HS",
+   "paper:X51-p-MW",
+   "paper:X51-p-Lee",
+   "paper:X51-p-BR",
+   "paper:X51-p-LeCam",
+   "paper:X51-p-Views",
+   "paper:X51-p-Access",
+   "paper:X51-p-CEGAR",
+   "paper:X51-p-COGS",
+   "paper:X51-p-DGM",
+   "paper:X51-p-BW",
+   "paper:X51-p-Apart",
+   "paper:X51-p-QIF",
+   "paper:X51-p-Demonic",
+   "paper:X51-p-Raginsky",
+   "paper:X51-p-Plan",
+   "paper:X51-p-Diag",
+   "paper:X51-p-AccessOld",
+   "paper:X51-p-Risk"
+  ],
+  "reused": [
+   "paper:M66-Blackwell",
+   "paper:X34-Apart",
+   "paper:X38-cegis",
+   "paper:X38-index-method-26",
+   "paper:X34-DB",
+   "paper:X49-R-Tests",
+   "paper:X44-evolve"
+  ],
+  "pending": []
+ },
+ "reading_notes": {
+  "focus": [
+   "paper:X51-p-HS",
+   "paper:X51-p-MW",
+   "paper:X51-p-Lee",
+   "paper:X51-p-BR",
+   "paper:X51-p-LeCam",
+   "paper:X51-p-Views",
+   "paper:X51-p-Access",
+   "paper:X51-p-CEGAR",
+   "paper:X51-p-COGS",
+   "paper:X51-p-DGM"
+  ],
+  "boundary": [
+   "paper:X51-p-BW",
+   "paper:X51-p-Apart",
+   "paper:X51-p-QIF",
+   "paper:X51-p-Demonic",
+   "paper:X51-p-Raginsky",
+   "paper:X51-p-Plan",
+   "paper:X51-p-Diag",
+   "paper:X51-p-AccessOld",
+   "paper:X51-p-Risk"
+  ],
+  "access_failures": [
+   {
+    "url": "https://www.cs.ox.ac.uk/projects/pdq/share/tods.pdf",
+    "action": "未据该访问点取证，访问计划条件按扩展稿 Appendix D。"
+   },
+   {
+    "url": "https://lmcs.episciences.org/9643/pdf",
+    "action": "LMCS 直链未取得正文，改核 arXiv 扩展稿。"
+   },
+   {
+    "url": "https://openaccess.city.ac.uk/id/eprint/26499/1/Quantale_of_Information__CSF_2021_.pdf",
+    "action": "改读 Chalmers 出版稿。"
+   }
+  ],
+  "pending": [
+   "非确定性超分布模型里实验者与环境的量词次序",
+   "有真实复制成本的比较与通道模拟",
+   "按最大净分差生成分类题是否已有直接相同的命题"
+  ]
+ }
+}

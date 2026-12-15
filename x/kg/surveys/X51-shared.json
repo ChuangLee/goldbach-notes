@@ -1,0 +1,209 @@
+{
+ "id": "X51-shared",
+ "date": "2026-12-16",
+ "question": "已确认旧读数存在盲区后，能否在同一组条件变动下同时找回全部见证？",
+ "targets": [
+  "X51",
+  "X54"
+ ],
+ "aliases": [
+  "单侧诱导匹配覆盖",
+  "ImCov",
+  "radio aggregation",
+  "Set Basis",
+  "NAADT",
+  "共同置入",
+  "合取",
+  "静态",
+  "可自适应",
+  "分工反转",
+  "动态价格"
+ ],
+ "queries": [
+  "monotone conjunction observed all tests Boolean matrix hidden subset AND interventions minimum key query determinacy pinning variables",
+  "learning hidden subgraph known hypergraph induced vertex activation queries masks identify defective vertices multi output group testing disjunct isolation",
+  "simultaneous testing flip input positive assignment conjunction sensors interference graph coloring selective families",
+  "hypergraph coloring each vertex unique color in some edge \"every vertex\" unique maximum conflict free soft hypergraph coloring",
+  "weakly selective families graph contention resolution known topology transmitter one of neighbors selectors reception coloring wireless networks conflict free",
+  "test generation constrained faults multiple output circuits simultaneous compatible test cubes graph coloring compaction minimum pattern",
+  "\"induced matching cover\" bipartite minimum cost activation rounds side constraints vertices radio aggregation scheduling",
+  "positive intervention Boolean conjunction observers superimposed codes Pareto weighted test cover input cost compatible cubes benefit grouping jobs minimize number of tests",
+  "\"induced matchings\" \"cover the vertices\" bipartite induced matching vertex partition strong matching vertex cover minimum",
+  "\"induced matching cover\" vertices covering all vertices \"induced matchings\" vertex cover chromatic covering graph strongly matched",
+  "\"open irredundant\" \"chromatic\" graph vertex class open irredundance coloring independent private neighbor bipartite graph",
+  "\"private neighbor\" \"color class\" \"open irredundant\" graph bipartite chromatic number graph coloring partitions",
+  "hypergraph \"irredundant\" coloring covers set systems partition each member has a private element cover-free proper conflict hypergraph",
+  "hitting set projection basis set basis problem minimum union of subsets Boolean matrix factorization biclique cover canonical union generators intersections of rows",
+  "\"separable\" \"private\" Boolean OR singleton constraints group testing high prevalence parallel channels identification masks exact support star directed graph",
+  "hypergraph coloring \"each vertex\" \"unique color\" \"incident edge\" one hyperedge vertex unique in some edge conflict free",
+  "hypergraph coloring \"every vertex\" \"unique colour\" \"some hyperedge\" conflict free hypergraph locally vertex-centered incidence colouring",
+  "\"each vertex\" has a \"private neighbor\" color class hypergraph coloring vertices irredundant colorings open irredundant sets graph chromatic number coloring",
+  "graph \"irredundant coloring\" chromatic number partitions into irredundant vertex sets private neighbours closed neighborhood incidence graph",
+  "\"functional group testing\" computing monotone boolean functions OR queries testing exact requirement function computation identification hypergraph",
+  "database view determinacy monotone DNF certain answers conjunction monotone rewriting Boolean determinacy query monotone CNF views positive conjunctive view atom cover",
+  "combinatorial group testing \"conflict-free coloring\" unique singleton query masks selective family local selection identity sensor networks interference neighbor color unique",
+  "Stockmeyer set basis problem is NP complete Boolean matrix factorization data partition provable NP completeness theorem Set Basis IBM pdf",
+  "theorem minimum biclique cover partition NP-hardness set basis problem reducing bipartite hardness boolean matrix factorization theorem arxiv",
+  "radio broadcast bipartite schedule each transmitter heard by some listener one private neighbor each sender successful minimum schedule induced matching letters",
+  "monotone functions conjunction queries nonadaptive AND decision tree complexity OR decision tree monotone Boolean function nonadaptive basis rank",
+  "radio networks bipartite induced matchings cover vertices receivers senders each sender radio aggregation private neighbors partition",
+  "\"induced matchings\" \"one side\" CSIM cover vertices bipartite Radio Aggregation Scheduling one side partition cover problem",
+  "\"covering\" \"one side\" \"induced matchings\" vertices bipartite CSIM \"radio\" lower bounds Half-duplex scheduling",
+  "\"Radio Aggregation Scheduling\" matching set vertices cover one side approximation bipartite graph radio scheduling induced matching problem",
+  "bipartite \"radio\" \"senders\" \"at least one\" receiver each sender heard by at least one receiver schedule aggregation radio minimum schedule length",
+  "\"AND-decision trees\" nonadaptive monotone functions OR-decision trees minimal support AND queries monotone Boolean function set basis",
+  "\"set basis\" \"NP-complete\" theorem Stockmeyer pdf set basis partition theorem NP hard problem proof Boolean matrix graph",
+  "\"ImCov\" bipartite graph induced matching cover radio approximation scheduling induced matching cover minimum vertex",
+  "\"non-adaptive AND decision\" monotone function span sparsity AND queries deterministic nonadaptive AND decision trees cover set basis minterms",
+  "\"monotone\" \"AND-decision tree\" non-adaptive exponential separation address function monotone AND-depth query complexity non-adaptive",
+  "monotone Boolean functions address monotone addressing function variable decision tree query function r-subsets variables address anti-chain monotone complexity",
+  "\"Radio Aggregation Scheduling\" Konrad pdf \"Induced Matching Cover\" yes n^epsilon graph reduction induced",
+  "Wegener Wellens \"addressing\" monotone function middle layer address function monotone Boolean decision tree variables pdf",
+  "\"non-adaptive AND\" complexity Möbius AND decision tree span support Boolean nonadaptive set system monotone depth address function",
+  "Zuckerman NP-hard graph approximating chromatic number independent set epsilon graph NP hard distinguish extractor paper Feige Kilian",
+  "Wellens many variables decision tree complexity monotone Wegener arxiv address function Boolean depth",
+  "hypergraph irredundant sets private edge",
+  "irredundance coloring",
+  "partition hypergraph vertices private edges",
+  "induced matching covering left vertices",
+  "conflict free hypergraph coloring"
+ ],
+ "scope": "预先选附加合取。初始空置入免费。未知前提向量相同，一次选 D 均置一后重读整个向量。单点全为目标的假设单列。",
+ "next": "转到一份可在不接触各个开关的情况下取得的数学读数，查同址增益和直接重编。",
+ "reading_log": {
+  "read": [
+   "paper:X51-src-Radio",
+   "paper:X51-src-MFCS",
+   "paper:X51-src-Mande",
+   "paper:X51-scope-ras",
+   "paper:X51-scope-adt",
+   "paper:X51-scope-broadcast",
+   "paper:X51-scope-zuck",
+   "paper:X51-scope-gj",
+   "paper:X51-scope-bmf",
+   "paper:X51-scope-addr",
+   "paper:X51-scope-openirr",
+   "paper:X51-scope-cf",
+   "paper:X51-scope-radio",
+   "paper:X51-scope-irr"
+  ],
+  "reused": [],
+  "pending": [
+   "paper:X51-scope-stock",
+   "paper:X51-sc-enum"
+  ]
+ },
+ "reading_notes": {
+  "independent": [
+   "experiments/X51/reviews/scope-prior.json"
+  ],
+  "access": "代理分节阅读与复核记 secondary，主机直接核原文另开卡。题录、摘要、排除项以卡片和原表分层。"
+ },
+ "facts": [
+  {
+   "id": "known",
+   "grade": "推过",
+   "relation": "component",
+   "statement": "极小真项并覆盖是非自适应 AND 决策树的支撑条件在单调目标上的特例。全部单点的并行轮数就是 ImCov。给出带地址的单调目标后，固定与自适应之差可无界。",
+   "locator": "experiments/X51/reviews/scope-prior.md 与 intervention.md §§3–4",
+   "sources": [
+    "X51",
+    "paper:X51-src-Mande",
+    "paper:X51-src-Radio",
+    "paper:X51-src-MFCS",
+    "paper:X51-scope-adt",
+    "paper:X51-scope-ras",
+    "fact:X51-proof.scope"
+   ]
+  },
+  {
+   "id": "dual",
+   "grade": "证过",
+   "relation": "local",
+   "statement": "全单点时空世界的路径已是通用静态方案。旧表总置入最少 181、最少六轮、峰值 31 同时达到。单轮上限 5、6、7 和至少 8 时累计分别为 186、184、182、181。",
+   "locator": "experiments/X51/reviews/scope-check.md 与 reviews/scope-prior.json",
+   "sources": [
+    "X51",
+    "term:expose51",
+    "fact:X51-shared.known"
+   ],
+   "steps": [
+    {
+     "from": "fact:X51-proof.scope",
+     "kind": "repair",
+     "move": "变更一次可见的量，任一支撑残留一个原子时直接取该值。",
+     "guard": "所有需恢复的原子各有单点任务，固定世界反复重置。"
+    }
+   ]
+  },
+  {
+   "id": "cross",
+   "grade": "推过",
+   "relation": "local",
+   "statement": "旧 79 个合取不变，外来原子 n，附加合取 s，六轮。4s≤n≤6s 时分开最小总费 181+max(8n−20s,10n−30s)。开放新旧混合再减 min(2,(5s−n)正部)，允许对手重编纯旧合取。",
+   "locator": "experiments/X51/bridge.md §§1–4",
+   "sources": [
+    "X51",
+    "term:expose51",
+    "fact:X51-shared.dual"
+   ],
+   "steps": [
+    {
+     "from": "fact:X51-shared.dual",
+     "kind": "derive",
+     "move": "给每个单点挑一份见证，把跨侧费用按原子拆开，删除不用的原子轮次。",
+     "guard": "仅对该旧表的对偶、投影与六次共同置入。"
+    }
+   ]
+  },
+  {
+   "id": "prediction",
+   "grade": "数值",
+   "relation": "local",
+   "statement": "137 档同时达到累计和平均向上取整峰值。b4f3d36 引入 4 个节点、2 个外来原子，436 任务。s=30 累计 1061、峰值 177，s=36 混合 883、分开 885。",
+   "locator": "experiments/X51/twenty-second-plan.json 与 bridge.json appendix",
+   "sources": [
+    "X51",
+    "fact:X51-shared.cross",
+    "rev:QT54"
+   ],
+   "steps": [
+    {
+     "from": "fact:X51-shared.cross",
+     "kind": "test",
+     "move": "先固定输入个数的预测函数，再读新版本的提案内容。",
+     "guard": "同一旧支撑、所有单点、布尔世界可行。"
+    }
+   ]
+  },
+  {
+   "id": "prior",
+   "grade": "灵感",
+   "relation": "lead",
+   "statement": "同题的别名、已知工具、误配假设与独立审查记录。原文可用范围逐张见卡。",
+   "locator": "reading_notes.independent，另查各卡的 locator 与 gap",
+   "sources": [
+    "paper:X51-scope-broadcast",
+    "paper:X51-scope-zuck",
+    "paper:X51-scope-gj",
+    "paper:X51-scope-bmf",
+    "paper:X51-scope-addr",
+    "paper:X51-scope-openirr",
+    "paper:X51-scope-cf",
+    "paper:X51-scope-radio",
+    "paper:X51-scope-irr"
+   ]
+  },
+  {
+   "id": "pending",
+   "grade": "灵感",
+   "relation": "lead",
+   "statement": "排除项及待查范围，保留不同对象、版本和未查正文的线索。",
+   "locator": "reading_log.pending 逐卡的 gap",
+   "sources": [
+    "paper:X51-scope-stock",
+    "paper:X51-sc-enum"
+   ]
+  }
+ ]
+}

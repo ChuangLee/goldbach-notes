@@ -1,0 +1,170 @@
+{
+ "id": "X51-moves",
+ "date": "2026-12-16",
+ "question": "二元高阶边缘固定，所有格容量均为正时一步可强制跳多少？",
+ "targets": [
+  "X51",
+  "X42"
+ ],
+ "aliases": [
+  "Graver",
+  "Davenport",
+  "d−2 marginals",
+  "Markov basis",
+  "anti-Hadamard",
+  "整数纤维",
+  "高阶边缘",
+  "统一容量",
+  "Lawrence lift"
+ ],
+ "queries": [
+  "Alon Vu anti-Hadamard matrices counterexample inverse maximum entry all n theorem anti Hadamard pdf",
+  "Alon Vu inverse anti-hadamard super exponential all n lower bound improved 0-1 matrices inverse entries weight threshold gates Hansen",
+  "improved bound anti-Hadamard matrices Alon Vu all n lower bound inverse 2025 2026 n^(n/2) Hansen fall in patience matrix games",
+  "maximum absolute value entry inverse 0 1 matrix improved bound Alon Vu large coefficients binary circuits anti-hadamard",
+  "hyperplane coefficient size 0/1 polytopes determinant lower bound asymptotics Ziegler anti Hadamard improved bound power of two",
+  "binary hierarchical models (n-2) margins Markov complexity Graver basis Lawrence lifting Graver complexity download",
+  "Markov bases codimension two binary hierarchical models complete skeleton all n-2 dimensional margins lower bounds degrees Kahle",
+  "d-way tables all d-2 margins Graver basis growth size circuits no-three-factor interaction Hosten Sullivant",
+  "Graver basis hierarchical binary k-skeleton d-2 margins Graver complexity binary matrix anti-Hadamard hypercube entries toric",
+  "\"Graver basis\" 0-1 polynomial binary entries \"superexponential\" lower bound circuits Eisenbrand",
+  "maximum entry in Graver basis binary matrix dimension anti Hadamard coefficients hypercube lower bound 2025",
+  "site:arxiv.org binary hierarchical model Alexander dual Graver Lawrence unimodular hierarchical matrix Gale dual Sullivant",
+  "\"Markov basis\" \"binary\" \"d-2\" marginals hierarchical models Graver basis Alexander dual hypergraph no three factor interaction highest order interaction",
+  "\"Markov bases\" bounded contingency tables strictly positive upper bounds higher dimensional table \"Graver\" connectivity Lawrence lift required move primitive values",
+  "\"Gale dual\" \"hierarchical models\" binary no three way interaction (n-2) simplicial complex n-3 skeleton complete binary Graver matrix minimal generators",
+  "\"Markov\" \"binary\" hierarchical models n-2 marginals lower bounds large coefficients moves indispensable non-squarefree exponential Gröbner complexity no k-way interactions",
+  "\"Graver basis\" \"binary hierarchical models\" coefficients growth n-2 margins determinant degree unbounded Markov width toric ideal 0 1 circuits",
+  "\"Davenport Constants of High-Dimensional Integer Sets\" improvement lower bounds gamma Kuhlmann Oertel Wengiel sign cube integer matrix",
+  "\"bounded contingency tables\" \"Markov\" all cell bounds positive Hara Takemura Rapallo Yoshida connectivity",
+  "\"positive bounds\" \"Markov basis\" Graver all lower and upper cell bounds 3-way tables bounded cells squarefree",
+  "\"positive upper bounds\" \"Markov\" subbasis contingency tables bounds saturation Lawrence lifting",
+  "\"proper subbasis\" Markov basis positive cell bounds hierarchical loglinear contingency tables",
+  "\"square-free\" \"Markov basis\" zero-one tables higher dimensional Hara Takemura Graver connectivity",
+  "\"threshold functions\" \"Hilbert basis\" integer weights chamber hyperplane cube integer irreducible indecomposable threshold Boolean variables",
+  "\"Graver\" \"threshold functions\" cube integer affine cone decomposable subset sums hyperplanes",
+  "\"binary\" \"Graver basis\" \"Gale\" dual cube hyperplane arrangement irreducible oriented matroid zonotope threshold function",
+  "\"hypercube\" \"hyperplanes\" coefficients maximum primitive vector of 0/1 cube spanned by vertices facets threshold linear form minima coefficients Alon Vu Ziegler",
+  "Graver bases incremental algorithm completion project and lift positive orthant Hilbert bases sums opposite signs Hemmecke algorithm 2003 pdf",
+  "normaliz algorithm dual Hilbert basis sums positive negative Pottier hyperplane cutting cones Bruns Ichim incremental Hilbert basis pdf",
+  "\"hyperplanes\" \"rectangles\" cube integer vectors Las Vergnas matroid orientability threshold hypercube hyperplanes integer vectors conditions rank all spanned",
+  "\"Classifying Hyperplanes in Hypercubes\" Aichholzer Aurenhammer hyperplanes eight classes d8 pdf",
+  "\"recursivity and geometry of the hypercube\" Silva signed hypercube 8 143 hyperplanes formula",
+  "\"8\" \"143\" hyperplanes cube equivalence classes affine real hypercube H8 n=8 hyperplanes combinatorics largest weights 42",
+  "\"normal vectors\" \"hyperplanes\" cube Aichholzer maximal coefficients facets binary hyperplane coefficients integer d=8"
+ ],
+ "scope": "全部 d−2 坐标投影，任意保持边缘的整数步，最坏单格跳幅。",
+ "next": "测试最小维数上统一正容量与不对称容量的差异。",
+ "reading_log": {
+  "read": [
+   "paper:X51-src-KOW",
+   "paper:X51-src-AV",
+   "paper:X51-src-Ziegler",
+   "paper:X51-src-BS",
+   "paper:X51-a-GS",
+   "paper:X51-a-AA",
+   "paper:X51-a-Dual",
+   "paper:X51-a-RY",
+   "paper:X51-a-HT",
+   "paper:X51-a-BO"
+  ],
+  "reused": [
+   "paper:RY-bounded",
+   "paper:BS-octahedron",
+   "paper:BO-Graver",
+   "paper:X34-Hara"
+  ],
+  "pending": [
+   "paper:X51-src-Silva"
+  ]
+ },
+ "reading_notes": {
+  "independent": [],
+  "access": "代理分节阅读与复核记 secondary，主机直接核原文另开卡。题录、摘要、排除项以卡片和原表分层。"
+ },
+ "facts": [
+  {
+   "id": "kernel",
+   "grade": "推过",
+   "relation": "local",
+   "statement": "差表必为棋盘符号乘整数仿射函数，符号相容原始方向给任意正容量纤维的连通上界。",
+   "locator": "experiments/X51/reviews/intrinsic.md §§1–4",
+   "sources": [
+    "X51",
+    "paper:X51-src-BS",
+    "paper:X51-a-BO",
+    "paper:X51-a-HT",
+    "paper:X51-a-RY"
+   ]
+  },
+  {
+   "id": "two",
+   "grade": "推过",
+   "relation": "local",
+   "statement": "任意非常数的整数仿射原始方向添两个哑位，在统一正容量纤维中可强制仅有起终两表。",
+   "locator": "experiments/X51/moves.md §2 与 reviews/audit-math.json",
+   "sources": [
+    "X51",
+    "fact:X51-moves.kernel"
+   ],
+   "steps": [
+    {
+     "from": "fact:X51-moves.kernel",
+     "kind": "repair",
+     "move": "两位对角求均值，分出向下和向上取整两个相容整数方向。",
+     "guard": "原始性用全格逐点符号，不限于最小支持。"
+    }
+   ]
+  },
+  {
+   "id": "rate",
+   "grade": "推过",
+   "relation": "component",
+   "statement": "依赖 Kuhlmann–Oertel–Wengiel 的符号矩阵构造，统一和任意正容量的 log₂ 最坏步幅均是 d log₂ d/2−d+o(d)。",
+   "locator": "experiments/X51/moves.md §3 与 reviews/intrinsic.md §5",
+   "sources": [
+    "X51",
+    "paper:X51-src-KOW",
+    "paper:X51-src-AV",
+    "paper:X51-src-Ziegler",
+    "fact:X51-moves.two"
+   ]
+  },
+  {
+   "id": "eight",
+   "grade": "数值",
+   "relation": "local",
+   "statement": "八维检查发现不在最小支持方向中的原始例，单格幅度 16。",
+   "locator": "experiments/X51/reviews/audit-math.json computation",
+   "sources": [
+    "X51",
+    "paper:X51-a-GS",
+    "paper:X51-a-AA",
+    "paper:X51-a-Dual"
+   ]
+  },
+  {
+   "id": "prior",
+   "grade": "灵感",
+   "relation": "lead",
+   "statement": "同题的别名、已知工具、误配假设与独立审查记录。原文可用范围逐张见卡。",
+   "locator": "reading_notes.independent，另查各卡的 locator 与 gap",
+   "sources": [
+    "paper:RY-bounded",
+    "paper:BS-octahedron",
+    "paper:BO-Graver",
+    "paper:X34-Hara"
+   ]
+  },
+  {
+   "id": "pending",
+   "grade": "灵感",
+   "relation": "lead",
+   "statement": "排除项及待查范围，保留不同对象、版本和未查正文的线索。",
+   "locator": "reading_log.pending 逐卡的 gap",
+   "sources": [
+    "paper:X51-src-Silva"
+   ]
+  }
+ ]
+}

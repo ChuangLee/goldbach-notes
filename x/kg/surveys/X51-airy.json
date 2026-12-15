@@ -1,0 +1,263 @@
+{
+ "id": "X51-airy",
+ "date": "2026-12-15",
+ "targets": [
+  "X51",
+  "X50",
+  "M65"
+ ],
+ "question": "已知 Poisson 逐格容量和前 k 阶矩，恢复零格的最坏歧义在何处由常数降至小量？有号估计如何计价？",
+ "aliases": [
+  "optimal polynomial approximants",
+  "analytic Wiener algebra",
+  "Poisson–Charlier",
+  "Christoffel function",
+  "truncated moment problem",
+  "bounded density",
+  "k-wise independent bits",
+  "resilience",
+  "Toeplitz determinant",
+  "discrete Bessel kernel",
+  "Airy kernel",
+  "逐格容量",
+  "第一格",
+  "反射星形矩"
+ ],
+ "queries": [
+  "Poisson 层逐格允许删任意质量，低阶矩相同能否把零层全部翻转？离散 Charlier 端点绝对逼近与独立性",
+  "\"Poisson\" \"k-wise\" independent \"Charlier\" maximal probability all ones biased Bernoulli endpoint moments k-wise min zero",
+  "\"Charlier polynomials\" \"moment problem\" on integer lattice zero mass Poisson discrete truncated moment problem nonnegative integer support k-wise independence",
+  "\"L1\" approximate degree OR biased product measure Krawtchouk polynomials zero endpoint low degree k-wise uniform product Poisson parity",
+  "\"maximum probability\" k-wise independent bits all 0 biased p Bonferroni Poisson under moment matching k-wise extremes complete independence threshold asymptotics Peled Yadin Yehudayoff",
+  "\"Krawtchouk\" weighted \"L1\" minimal approximation Kronecker delta binomial measure polynomial q-wise independence resilience OR",
+  "\"resilient\" \"L1\" biased \"approximate\" boolean functions AND OR low degree correlation immune function",
+  "\"Poisson distribution\" truncated moment problem support on nonnegative integers polynomial prescribed moments Infusino Kuna Lebowitz Speer",
+  "\"biased\" \"resilient functions\" product measures k-wise order correlation immune Boolean function unbiased bit extractors conditional perfect privacy",
+  "\"e^z\" \"weighted Chebyshev\" unit circle external field equilibrium measure e^n z polynomial approximation Gross Witten Wadia transition arc capacity",
+  "\"Poisson\" \"weighted\" monic orthogonal polynomials unit circle discrete Bessel e^(t cos) Toeplitz determinants equilibrium measure 2t longest increasing subsequence Baik Deift Johansson",
+  "\"polynomial\" \"e^z\" \"Wiener algebra\" weighted approximation Taylor coefficients absolute minimization entire functions Poisson polynomial exp(z) endpoint",
+  "\"Poisson\" \"L1\" \"Christoffel function\" discrete Charlier approximation minimal weighted polynomial endpoint extremal difference",
+  "\"Baik\" \"Deift\" \"Johansson\" orthogonal polynomials unit circle Bessel generating function Riemann Hilbert determinant generating Poisson asymptotic arxiv large deviation",
+  "\"Borodin\" \"Okounkov\" Toeplitz determinant discrete Bessel kernel orthogonal polynomials Airy arxiv Wiener Hopf",
+  "\"weighted polynomial approximation\" \"Wiener algebra\" Poisson distribution Chebyshev Taylor sum approximation exp z entire functions unit disk weight e^z",
+  "\"Cubic\" \"k-wise\" Poisson prior Charlier moment bound OR absolute error 1/3 Bessel",
+  "\"Wiener\" \"Poisson\" polynomial approximation \"Charlier\" moments weighted uniform approximation weighted L1",
+  "\"symmetric\" bounded k-wise independent distribution biased all zero Charlier moment maximal probability lower bounds \"Peled\" arxiv",
+  "\"Gessel\" \"Bessel\" \"Toeplitz\" Wiener algebra orthogonal polynomials circle exponential weights steepest descent Baik Deift Johansson uniform estimates",
+  "\"Charlier\" \"discrete moment problem\" upper lower bounds zero probability moment equations binomial concentration Poisson approximation k-wise Bernoulli arithmetic polynomial",
+  "\"L1\" \"Poisson-Charlier\" endpoint approximation polynomial degree error algebraic polynomials discrete Poisson weighted approximation",
+  "site:arxiv.org maximal probability k-wise independent bits all ones Peled 2008 exact expressions 2024",
+  "site:arxiv.org Baik Deift Johansson length longest increasing subsequence random permutations 1999",
+  "site:arxiv.org truncated moment problem non-negative integers Infusino Kuna Lebowitz Speer realizability Poisson",
+  "site:dlmf.nist.gov Bessel uniform Airy asymptotic transition 10.19 generating function 10.12",
+  "\"Wiener algebra\" \"optimal polynomial approximants\" coefficients l1 extremal approximation polynomials inverse Wiener norms analytic functions",
+  "\"Wiener norm\" \"functions\" \"optimal\" polynomial approximation inverse analytic l1 Fourier coefficients 1/f Hardy l^1",
+  "\"optimal polynomial approximants\" coefficient spaces p=1 root zero Banach analytic inverse exponential function Wiener algebra",
+  "\"coefficient\" \"weighted Chebyshev\" extremal polynomial minimization Wiener algebra e^z Hankel Toeplitz exponential unit circle",
+  "\"The maximal probability\" \"Peled\" \"Yadin\" \"Yehudayoff\" arxiv k-wise all 1 bound",
+  "\"bounded\" \"density\" \"k-wise independent\" distribution biased bits extremal all zero polynomial approximation under product measure",
+  "\"bounded density\" moment problem Lasserre moment poisson moment problem density approximation 2",
+  "\"optimal polynomial approximants\" \"Wiener algebra\" exponential coefficients ℓ1 A norm polynomial",
+  "\"Polynomial approach to cyclicity\" \"p\" \"1\" arxiv Seco approximants",
+  "\"optimal polynomial approximants\" \"Wiener\" ℓ_A^1 weighted coefficients p = 1 approximants",
+  "\"bounded density\" \"truncated moment\" \"finite\" Lasserre k moments prescribed bounded density measure Markov",
+  "\"poisson\" \"resilient functions\" \"L1\" biased product \"degree\" uniform OR duality polynomial witness correlation immune approximate resilience",
+  "\"optimal polynomial approximants\" \"exponential function\" \"Wiener\" varying exponential e^z polynomial inverse Fourier l1 fixed rates",
+  "\"weighted polynomial approximation\" \"Wiener norm\" monic exponential e^(tz) trigonometric coefficients approximation polynomial exponential on the unit circle",
+  "\"optimal\" \"l1 norm\" \"deconvolution\" Poisson distribution finite response filter exponential attenuation inverse Poisson Taylor polynomial",
+  "\"truncated moment problem\" \"bounded density\" Markov finite L1 polynomial approximation bounded densities Poisson generating function"
+ ],
+ "scope": "λ→∞，每格 0≤b_j≤λ^j/j!，前矩含零阶。有限 J≥max(⌈λ²⌉,2(k+1)) 或无限支撑。反射图一侧只给星形矩上界。证明、原稿审计与移植见 experiments/X51/reviews/graph-review-{airy.md,prior.json}。",
+ "next": "判断临界 t=(k−2λ)/λ^{1/3} 固定时的完整极限和满翻最右值；检查 λ 与维数同增时 k 重独立位的同类极限。",
+ "reading_log": {
+  "read": [
+   "paper:X51-airy-Sec",
+   "paper:X51-airy-BC",
+   "paper:X51-airy-CRS",
+   "paper:X51-airy-BO",
+   "paper:X51-airy-BOO",
+   "paper:X51-airy-BDJ",
+   "paper:X51-airy-IKLS",
+   "paper:X51-airy-JB",
+   "paper:X51-airy-PYY",
+   "paper:X51-airy-BEKK",
+   "paper:X51-airy-Char",
+   "paper:X51-airy-CharGen",
+   "paper:X51-airy-BGen",
+   "paper:X51-airy-BEdge",
+   "paper:X51-airy-AInt",
+   "paper:X51-airy-AZeros"
+  ],
+  "reused": [
+   "paper:M65-Min",
+   "paper:M65-Uni",
+   "paper:KT-BV"
+  ],
+  "pending": [
+   "paper:M65-DMP"
+  ]
+ },
+ "reading_notes": {
+  "recall": [
+   "il:ffc4b5",
+   "il:30a255",
+   "il:0f448c",
+   "il:1142bf",
+   "il:e7ebf1"
+  ],
+  "prior": [
+   "Charlier",
+   "Christoffel",
+   "k-wise independent",
+   "Poisson moment",
+   "approximate degree OR",
+   "Krawtchouk",
+   "Bonferroni",
+   "M65-moments",
+   "M66-priority"
+  ],
+  "pending": "M65-DMP 为书目定位。另待查带最大密度的 k 重独立位全零概率、随 λ 移动的 ℓ_A¹ 指数函数最优近似逆，及符号核在 Wiener 算子范数的已知估计。",
+  "excluded": "未采用一般反卷积、缺少密度限制的单表极值或随机排列概率来推出逐格歧义。"
+ },
+ "facts": [
+  {
+   "id": "opa",
+   "grade": "推过",
+   "relation": "same",
+   "statement": "无限表歧义恰等于 Seco–Téllez 所定义最优逆逼近的最优范数。其固定圆周零点多项式收敛率未给移动指数族结果。",
+   "locator": "Seco–Téllez Definitions 1.1、1.3，Theorem 1.5。graph-review-prior.json equivalences[2]。",
+   "sources": [
+    "X51",
+    "paper:X51-airy-Sec"
+   ],
+   "map": {
+    "from": [
+     "paper:X51-airy-Sec"
+    ],
+    "via": "p=1、ω≡1、f=e^{λz}，下降阶乘变换给 e^{λz}P，常数项自由时取 min_c |1−c|+|c|E。"
+   }
+  },
+  {
+   "id": "spaces",
+   "grade": "推过",
+   "relation": "boundary",
+   "statement": "加权 Hardy 最小二乘及 1<p<∞ 的零点结果分别在损失和参数范围上有差异。",
+   "locator": "Bénéteau–Centner pp.1–2，Cheng–Ross–Seco p.1。",
+   "sources": [
+    "X51",
+    "paper:X51-airy-BC",
+    "paper:X51-airy-CRS"
+   ]
+  },
+  {
+   "id": "bound",
+   "grade": "推过",
+   "relation": "boundary",
+   "statement": "逐格条件等价于参考 Poisson 分布两倍密度下的零格可达区间。全矩密度定理、一般离散截断矩可实现性和单峰性约束分别改变了已知矩集合或形状。",
+   "locator": "graph-review-prior.json equivalences[0]。Lasserre Theorem 4。Infusino 等 Theorems 3.1–3.2。",
+   "sources": [
+    "X51",
+    "paper:X51-airy-IKLS",
+    "paper:X51-airy-JB",
+    "paper:M65-Min",
+    "paper:M65-Uni",
+    "fact:M65-moments.lattice"
+   ]
+  },
+  {
+   "id": "index",
+   "grade": "灵感",
+   "relation": "lead",
+   "statement": "Prékopa 的一般离散矩书目留作追查定界层质量的入口。",
+   "locator": "M65-DMP 旧卡，原文未核。",
+   "sources": [
+    "X51",
+    "paper:M65-DMP"
+   ]
+  },
+  {
+   "id": "bits",
+   "grade": "推过",
+   "relation": "analogy",
+   "statement": "额外要求整体密度≤独立律两倍，k 重独立位全零概率相对独立律的最坏偏差，在维数先趋无穷且 λ、k 固定时趋 δ_{k,∞}。不含密度条件的已知单端点界只覆盖相关松弛。",
+   "locator": "graph-review-prior.json equivalences[1]。PYY (1.2)–(1.5)。BEKK pp.2–3。",
+   "sources": [
+    "X51",
+    "paper:X51-airy-PYY",
+    "paper:X51-airy-BEKK"
+   ]
+  },
+  {
+   "id": "square",
+   "grade": "推过",
+   "relation": "component",
+   "statement": "在整个非负半轴非负且 p(0)=1 的次数≤2m 多项式中，正格 Poisson 权绝对损失最小值为 e^λ/H_m−1。",
+   "locator": "graph-transfer.md §2.1，DLMF Table 18.19.1、18.23.5。",
+   "sources": [
+    "X51",
+    "paper:X51-airy-Char",
+    "paper:X51-airy-CharGen"
+   ]
+  },
+  {
+   "id": "kernel",
+   "grade": "推过",
+   "relation": "component",
+   "statement": "硬截断的半轴 Gram 核为离散 Bessel 核，BOO 已证缩放后迹范数收敛。最长递增子序列有同一 2λ 中心与 λ^{1/3} 尺度。",
+   "locator": "BO Example 1，BOO Proposition 4.3，BDJ Theorem 1.1，graph-review-airy.md §10。",
+   "sources": [
+    "X51",
+    "paper:X51-airy-BO",
+    "paper:X51-airy-BOO",
+    "paper:X51-airy-BDJ"
+   ]
+  },
+  {
+   "id": "sharp",
+   "grade": "推过",
+   "relation": "local",
+   "statement": "n=k+1，Ψ=0 对 n≤2λ，否则 Ψ=n arcosh(n/(2λ))−√(n²−4λ²)。最坏歧义在 scope 范围一致 ≍√(λ/(λ+n)) exp(−Ψ)，允许任意非线性恢复的最优一致误差是其一半。",
+   "locator": "graph-review-airy.md §§1–5，偶步 Bessel 差分、有限插值修补和平滑截断 Wiener 列估计。",
+   "sources": [
+    "X51",
+    "paper:X51-airy-BGen"
+   ]
+  },
+  {
+   "id": "full",
+   "grade": "推过",
+   "relation": "local",
+   "statement": "若 limsup(k−2λ)/λ^{1/3}<a′₁≈−1.01879，满翻零格 0 与 1。取固定紧区间的转折极限，远带另用非驻相与鞍点估计。",
+   "locator": "graph-review-airy.md §6。DLMF 10.19.8、9.5.1、Table 9.9.1。",
+   "sources": [
+    "X51",
+    "paper:X51-airy-BEdge",
+    "paper:X51-airy-AInt",
+    "paper:X51-airy-AZeros"
+   ]
+  },
+  {
+   "id": "price",
+   "grade": "推过",
+   "relation": "local",
+   "statement": "原稿算术估计允许有号滤波，星形阶可用 2λ+Cλ^{1/3}(logλ)^{2/3}，任一固定 C>15^{2/3} 足够。截止乘 c 引起的短段主量仍是 2log c 倍 M/L，统一 1≤c≤首个不整除 N 的素数。",
+   "locator": "graph-review-airy.md §8，graph-transfer.md §§2、4，graph-review-prior.json audit。",
+   "sources": [
+    "X51",
+    "paper:KT-BV",
+    "fact:X50-window.tail",
+    "fact:M66-priority.sieve"
+   ]
+  },
+  {
+   "id": "check",
+   "grade": "数值",
+   "relation": "local",
+   "statement": "J=λ²、λ∈{8,16,24} 各三档给出 9 个不同的整数或有理证书。",
+   "locator": "graph-review-airy.py --check 与 graph-review-airy.json。",
+   "sources": [
+    "X51"
+   ]
+  }
+ ]
+}
