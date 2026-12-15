@@ -1,0 +1,3602 @@
+{
+  "N": 7420738134810,
+  "checked": 518,
+  "counts": [
+    96,
+    96
+  ],
+  "first_d": [
+    2933527969,
+    1,
+    0
+  ],
+  "groups": [
+    {
+      "first": 12083657687,
+      "m": 5,
+      "prime": [
+        24,
+        0
+      ],
+      "white": [
+        44,
+        50
+      ]
+    },
+    {
+      "first": 2983782569,
+      "m": 4,
+      "prime": [
+        0,
+        6
+      ],
+      "white": [
+        8,
+        6
+      ]
+    },
+    {
+      "first": 2950290731,
+      "m": 4,
+      "prime": [
+        0,
+        6
+      ],
+      "white": [
+        8,
+        6
+      ]
+    },
+    {
+      "first": 2933527969,
+      "m": 4,
+      "prime": [
+        0,
+        6
+      ],
+      "white": [
+        8,
+        6
+      ]
+    }
+  ],
+  "joint": [
+    313,
+    8,
+    6
+  ],
+  "misses": [],
+  "prime": [
+    24,
+    18
+  ],
+  "rows": [
+    {
+      "escape": null,
+      "factors": [
+        337,
+        331,
+        347,
+        349,
+        313
+      ],
+      "group": 0,
+      "n": 4228215694733,
+      "next": false,
+      "p": 3192522440077,
+      "prime": false,
+      "side": 0,
+      "white": false
+    },
+    {
+      "escape": null,
+      "factors": [
+        337,
+        331,
+        347,
+        109133
+      ],
+      "group": 0,
+      "n": 4224190186597,
+      "next": false,
+      "p": 3196547948213,
+      "prime": false,
+      "side": 1,
+      "white": false
+    },
+    {
+      "escape": null,
+      "factors": [
+        337,
+        331,
+        121181,
+        313
+      ],
+      "group": 0,
+      "n": 4230939003191,
+      "next": false,
+      "p": 3189799131619,
+      "prime": false,
+      "side": 1,
+      "white": false
+    },
+    {
+      "escape": null,
+      "factors": [
+        337,
+        331,
+        110039,
+        349
+      ],
+      "group": 0,
+      "n": 4283807596217,
+      "next": false,
+      "p": 3136930538593,
+      "prime": false,
+      "side": 1,
+      "white": false
+    },
+    {
+      "escape": [
+        1,
+        [
+          73,
+          311237,
+          326611
+        ]
+      ],
+      "factors": [
+        337,
+        331,
+        37904899
+      ],
+      "group": 0,
+      "n": 4228177768753,
+      "next": false,
+      "p": 3192560366057,
+      "prime": false,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": [
+        13,
+        [
+          13,
+          73,
+          5981,
+          1307309
+        ]
+      ],
+      "factors": [
+        337,
+        331,
+        37905953
+      ],
+      "group": 0,
+      "n": 4228295339291,
+      "next": false,
+      "p": 3192442795519,
+      "prime": false,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": null,
+      "factors": [
+        337,
+        114761,
+        349,
+        313
+      ],
+      "group": 0,
+      "n": 4224681659309,
+      "next": false,
+      "p": 3196056475501,
+      "prime": false,
+      "side": 1,
+      "white": false
+    },
+    {
+      "escape": null,
+      "factors": [
+        337,
+        114761,
+        109133
+      ],
+      "group": 0,
+      "n": 4220659515781,
+      "next": false,
+      "p": 3200078619029,
+      "prime": false,
+      "side": 0,
+      "white": false
+    },
+    {
+      "escape": null,
+      "factors": [
+        337,
+        115361,
+        347,
+        313
+      ],
+      "group": 0,
+      "n": 4222432593427,
+      "next": false,
+      "p": 3198305541383,
+      "prime": false,
+      "side": 1,
+      "white": false
+    },
+    {
+      "escape": null,
+      "factors": [
+        337,
+        115361,
+        110039
+      ],
+      "group": 0,
+      "n": 4277948459623,
+      "next": false,
+      "p": 3142789675187,
+      "prime": false,
+      "side": 0,
+      "white": false
+    },
+    {
+      "escape": null,
+      "factors": [
+        337,
+        103333,
+        347,
+        349
+      ],
+      "group": 0,
+      "n": 4217196532763,
+      "next": false,
+      "p": 3203541602047,
+      "prime": false,
+      "side": 1,
+      "white": false
+    },
+    {
+      "escape": null,
+      "factors": [
+        337,
+        103333,
+        121181
+      ],
+      "group": 0,
+      "n": 4219912744001,
+      "next": false,
+      "p": 3200825390809,
+      "prime": false,
+      "side": 0,
+      "white": false
+    },
+    {
+      "escape": [
+        19,
+        [
+          19,
+          457,
+          20369,
+          41953
+        ]
+      ],
+      "factors": [
+        337,
+        40084741,
+        313
+      ],
+      "group": 0,
+      "n": 4228178565421,
+      "next": false,
+      "p": 3192559569389,
+      "prime": false,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": [
+        3,
+        [
+          3,
+          3,
+          149,
+          47569,
+          116329
+        ]
+      ],
+      "factors": [
+        337,
+        35950423,
+        349
+      ],
+      "group": 0,
+      "n": 4228237100299,
+      "next": false,
+      "p": 3192501034511,
+      "prime": false,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": [
+        5,
+        [
+          5,
+          421,
+          10559,
+          333857
+        ]
+      ],
+      "factors": [
+        337,
+        40084439,
+        313
+      ],
+      "group": 0,
+      "n": 4228146710159,
+      "next": false,
+      "p": 3192591424651,
+      "prime": false,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": [
+        15,
+        [
+          3,
+          5,
+          733,
+          21227,
+          31793
+        ]
+      ],
+      "factors": [
+        337,
+        36157591,
+        347
+      ],
+      "group": 0,
+      "n": 4228232533949,
+      "next": false,
+      "p": 3192505600861,
+      "prime": false,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": [
+        15,
+        [
+          3,
+          3,
+          3,
+          3,
+          5,
+          107,
+          1901,
+          90073
+        ]
+      ],
+      "factors": [
+        337,
+        35950457,
+        349
+      ],
+      "group": 0,
+      "n": 4228241099141,
+      "next": false,
+      "p": 3192497035669,
+      "prime": false,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": [
+        9,
+        [
+          3,
+          179,
+          71437,
+          193433
+        ]
+      ],
+      "factors": [
+        337,
+        36157237,
+        347
+      ],
+      "group": 0,
+      "n": 4228191137543,
+      "next": false,
+      "p": 3192546997267,
+      "prime": false,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": [
+        1,
+        [
+          311,
+          359,
+          6911,
+          9601
+        ]
+      ],
+      "factors": [
+        337,
+        12546634171
+      ],
+      "group": 0,
+      "n": 4228215715627,
+      "next": false,
+      "p": 3192522419183,
+      "prime": false,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": [
+        3,
+        [
+          3,
+          43,
+          29027,
+          1971727
+        ]
+      ],
+      "factors": [
+        337,
+        12546634223
+      ],
+      "group": 0,
+      "n": 4228215733151,
+      "next": false,
+      "p": 3192522401659,
+      "prime": false,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": [
+        3,
+        [
+          3,
+          719,
+          1427,
+          2398637
+        ]
+      ],
+      "factors": [
+        337,
+        12546633989
+      ],
+      "group": 0,
+      "n": 4228215654293,
+      "next": false,
+      "p": 3192522480517,
+      "prime": false,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": [
+        7,
+        [
+          7,
+          113,
+          11027,
+          840703
+        ]
+      ],
+      "factors": [
+        337,
+        12546633977
+      ],
+      "group": 0,
+      "n": 4228215650249,
+      "next": false,
+      "p": 3192522484561,
+      "prime": false,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": [
+        9,
+        [
+          3,
+          103,
+          11689,
+          2023261
+        ]
+      ],
+      "factors": [
+        337,
+        12546633961
+      ],
+      "group": 0,
+      "n": 4228215644857,
+      "next": false,
+      "p": 3192522489953,
+      "prime": false,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": [
+        1,
+        [
+          1399,
+          3119,
+          1697771
+        ]
+      ],
+      "factors": [
+        337,
+        12546633959
+      ],
+      "group": 0,
+      "n": 4228215644183,
+      "next": false,
+      "p": 3192522490627,
+      "prime": false,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": null,
+      "factors": [
+        111599,
+        347,
+        349,
+        313
+      ],
+      "group": 0,
+      "n": 4230186767161,
+      "next": false,
+      "p": 3190551367649,
+      "prime": false,
+      "side": 1,
+      "white": false
+    },
+    {
+      "escape": null,
+      "factors": [
+        111599,
+        347,
+        109133
+      ],
+      "group": 0,
+      "n": 4226159382449,
+      "next": false,
+      "p": 3194578752361,
+      "prime": false,
+      "side": 0,
+      "white": false
+    },
+    {
+      "escape": null,
+      "factors": [
+        111599,
+        121181,
+        313
+      ],
+      "group": 0,
+      "n": 4232911345147,
+      "next": false,
+      "p": 3187826789663,
+      "prime": false,
+      "side": 0,
+      "white": false
+    },
+    {
+      "escape": null,
+      "factors": [
+        111599,
+        110039,
+        349
+      ],
+      "group": 0,
+      "n": 4285804583989,
+      "next": false,
+      "p": 3134933550821,
+      "prime": false,
+      "side": 0,
+      "white": false
+    },
+    {
+      "escape": [
+        1,
+        [
+          73,
+          311237,
+          326611
+        ]
+      ],
+      "factors": [
+        111599,
+        37904899
+      ],
+      "group": 0,
+      "n": 4230148823501,
+      "next": false,
+      "p": 3190589311309,
+      "prime": false,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": [
+        13,
+        [
+          13,
+          73,
+          5981,
+          1307309
+        ]
+      ],
+      "factors": [
+        111599,
+        37905953
+      ],
+      "group": 0,
+      "n": 4230266448847,
+      "next": false,
+      "p": 3190471685963,
+      "prime": false,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": null,
+      "factors": [
+        117193,
+        331,
+        349,
+        313
+      ],
+      "group": 0,
+      "n": 4237399686271,
+      "next": false,
+      "p": 3183338448539,
+      "prime": false,
+      "side": 1,
+      "white": false
+    },
+    {
+      "escape": null,
+      "factors": [
+        117193,
+        331,
+        109133
+      ],
+      "group": 0,
+      "n": 4233365434439,
+      "next": false,
+      "p": 3187372700371,
+      "prime": false,
+      "side": 0,
+      "white": false
+    },
+    {
+      "escape": null,
+      "factors": [
+        117193,
+        115361,
+        313
+      ],
+      "group": 0,
+      "n": 4231604023649,
+      "next": false,
+      "p": 3189134111161,
+      "prime": false,
+      "side": 0,
+      "white": false
+    },
+    {
+      "escape": null,
+      "factors": [
+        117193,
+        103333,
+        349
+      ],
+      "group": 0,
+      "n": 4226356589881,
+      "next": false,
+      "p": 3194381544929,
+      "prime": false,
+      "side": 0,
+      "white": false
+    },
+    {
+      "escape": [
+        15,
+        [
+          3,
+          5,
+          733,
+          21227,
+          31793
+        ]
+      ],
+      "factors": [
+        117193,
+        36157591
+      ],
+      "group": 0,
+      "n": 4237416562063,
+      "next": false,
+      "p": 3183321572747,
+      "prime": false,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": [
+        9,
+        [
+          3,
+          179,
+          71437,
+          193433
+        ]
+      ],
+      "factors": [
+        117193,
+        36157237
+      ],
+      "group": 0,
+      "n": 4237375075741,
+      "next": false,
+      "p": 3183363059069,
+      "prime": false,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": null,
+      "factors": [
+        117539,
+        331,
+        347,
+        313
+      ],
+      "group": 0,
+      "n": 4225555376899,
+      "next": false,
+      "p": 3195182757911,
+      "prime": false,
+      "side": 1,
+      "white": false
+    },
+    {
+      "escape": null,
+      "factors": [
+        117539,
+        331,
+        110039
+      ],
+      "group": 0,
+      "n": 4281112300951,
+      "next": false,
+      "p": 3139625833859,
+      "prime": false,
+      "side": 0,
+      "white": false
+    },
+    {
+      "escape": null,
+      "factors": [
+        117539,
+        114761,
+        313
+      ],
+      "group": 0,
+      "n": 4222023565027,
+      "next": false,
+      "p": 3198714569783,
+      "prime": false,
+      "side": 0,
+      "white": false
+    },
+    {
+      "escape": null,
+      "factors": [
+        117539,
+        103333,
+        347
+      ],
+      "group": 0,
+      "n": 4214543147989,
+      "next": false,
+      "p": 3206194986821,
+      "prime": false,
+      "side": 0,
+      "white": false
+    },
+    {
+      "escape": [
+        3,
+        [
+          3,
+          3,
+          149,
+          47569,
+          116329
+        ]
+      ],
+      "factors": [
+        117539,
+        35950423
+      ],
+      "group": 0,
+      "n": 4225576768997,
+      "next": false,
+      "p": 3195161365813,
+      "prime": false,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": [
+        15,
+        [
+          3,
+          3,
+          3,
+          3,
+          5,
+          107,
+          1901,
+          90073
+        ]
+      ],
+      "factors": [
+        117539,
+        35950457
+      ],
+      "group": 0,
+      "n": 4225580765323,
+      "next": false,
+      "p": 3195157369487,
+      "prime": false,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": null,
+      "factors": [
+        105397,
+        331,
+        347,
+        349
+      ],
+      "group": 0,
+      "n": 4224848546921,
+      "next": false,
+      "p": 3195889587889,
+      "prime": false,
+      "side": 1,
+      "white": false
+    },
+    {
+      "escape": null,
+      "factors": [
+        105397,
+        331,
+        121181
+      ],
+      "group": 0,
+      "n": 4227569686667,
+      "next": false,
+      "p": 3193168448143,
+      "prime": false,
+      "side": 0,
+      "white": false
+    },
+    {
+      "escape": null,
+      "factors": [
+        105397,
+        114761,
+        349
+      ],
+      "group": 0,
+      "n": 4221317325833,
+      "next": false,
+      "p": 3199420808977,
+      "prime": false,
+      "side": 0,
+      "white": false
+    },
+    {
+      "escape": null,
+      "factors": [
+        105397,
+        115361,
+        347
+      ],
+      "group": 0,
+      "n": 4219070050999,
+      "next": false,
+      "p": 3201668083811,
+      "prime": false,
+      "side": 0,
+      "white": false
+    },
+    {
+      "escape": [
+        19,
+        [
+          19,
+          457,
+          20369,
+          41953
+        ]
+      ],
+      "factors": [
+        105397,
+        40084741
+      ],
+      "group": 0,
+      "n": 4224811447177,
+      "next": false,
+      "p": 3195926687633,
+      "prime": false,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": [
+        5,
+        [
+          5,
+          421,
+          10559,
+          333857
+        ]
+      ],
+      "factors": [
+        105397,
+        40084439
+      ],
+      "group": 0,
+      "n": 4224779617283,
+      "next": false,
+      "p": 3195958517527,
+      "prime": false,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": [
+        9,
+        [
+          3,
+          811,
+          27011,
+          112913
+        ]
+      ],
+      "factors": [
+        38706799,
+        349,
+        313
+      ],
+      "group": 0,
+      "n": 4228214602363,
+      "next": false,
+      "p": 3192523532447,
+      "prime": false,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": [
+        9,
+        [
+          3,
+          811,
+          27011,
+          112913
+        ]
+      ],
+      "factors": [
+        38706799,
+        109133
+      ],
+      "group": 0,
+      "n": 4224189095267,
+      "next": false,
+      "p": 3196549039543,
+      "prime": false,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": [
+        9,
+        [
+          3,
+          113,
+          239,
+          607,
+          150883
+        ]
+      ],
+      "factors": [
+        38929801,
+        347,
+        313
+      ],
+      "group": 0,
+      "n": 4228204616411,
+      "next": false,
+      "p": 3192533518399,
+      "prime": false,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": [
+        9,
+        [
+          3,
+          113,
+          239,
+          607,
+          150883
+        ]
+      ],
+      "factors": [
+        38929801,
+        110039
+      ],
+      "group": 0,
+      "n": 4283796372239,
+      "next": false,
+      "p": 3136941762571,
+      "prime": false,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": [
+        7,
+        [
+          7,
+          7,
+          41,
+          22811,
+          161923
+        ]
+      ],
+      "factors": [
+        34914119,
+        347,
+        349
+      ],
+      "group": 0,
+      "n": 4228204553257,
+      "next": false,
+      "p": 3192533581553,
+      "prime": false,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": [
+        7,
+        [
+          7,
+          7,
+          41,
+          22811,
+          161923
+        ]
+      ],
+      "factors": [
+        34914119,
+        121181
+      ],
+      "group": 0,
+      "n": 4230927854539,
+      "next": false,
+      "p": 3189810280271,
+      "prime": false,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": [
+        7,
+        [
+          7,
+          7,
+          113,
+          1433,
+          935213
+        ]
+      ],
+      "factors": [
+        38706691,
+        349,
+        313
+      ],
+      "group": 0,
+      "n": 4228202804767,
+      "next": false,
+      "p": 3192535330043,
+      "prime": false,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": [
+        7,
+        [
+          7,
+          7,
+          113,
+          1433,
+          935213
+        ]
+      ],
+      "factors": [
+        38706691,
+        109133
+      ],
+      "group": 0,
+      "n": 4224177308903,
+      "next": false,
+      "p": 3196560825907,
+      "prime": false,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": [
+        11,
+        [
+          11,
+          857,
+          1489,
+          528631
+        ]
+      ],
+      "factors": [
+        40811647,
+        331,
+        313
+      ],
+      "group": 0,
+      "n": 4228209064141,
+      "next": false,
+      "p": 3192529070669,
+      "prime": false,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": [
+        11,
+        [
+          11,
+          857,
+          1489,
+          528631
+        ]
+      ],
+      "factors": [
+        40811647,
+        103333
+      ],
+      "group": 0,
+      "n": 4217189919451,
+      "next": false,
+      "p": 3203548215359,
+      "prime": false,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": [
+        5,
+        [
+          5,
+          5,
+          5,
+          189437,
+          313373
+        ]
+      ],
+      "factors": [
+        36601937,
+        331,
+        349
+      ],
+      "group": 0,
+      "n": 4228219160303,
+      "next": false,
+      "p": 3192518974507,
+      "prime": false,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": [
+        5,
+        [
+          5,
+          5,
+          5,
+          189437,
+          313373
+        ]
+      ],
+      "factors": [
+        36601937,
+        115361
+      ],
+      "group": 0,
+      "n": 4222436054257,
+      "next": false,
+      "p": 3198302080553,
+      "prime": false,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": [
+        5,
+        [
+          5,
+          313,
+          43151,
+          109883
+        ]
+      ],
+      "factors": [
+        38929733,
+        347,
+        313
+      ],
+      "group": 0,
+      "n": 4228197230863,
+      "next": false,
+      "p": 3192540903947,
+      "prime": false,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": [
+        5,
+        [
+          5,
+          313,
+          43151,
+          109883
+        ]
+      ],
+      "factors": [
+        38929733,
+        110039
+      ],
+      "group": 0,
+      "n": 4283788889587,
+      "next": false,
+      "p": 3136949245223,
+      "prime": false,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": [
+        19,
+        [
+          19,
+          191227,
+          2042203
+        ]
+      ],
+      "factors": [
+        40811909,
+        331,
+        313
+      ],
+      "group": 0,
+      "n": 4228236208127,
+      "next": false,
+      "p": 3192501926683,
+      "prime": false,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": [
+        19,
+        [
+          19,
+          191227,
+          2042203
+        ]
+      ],
+      "factors": [
+        40811909,
+        103333
+      ],
+      "group": 0,
+      "n": 4217216992697,
+      "next": false,
+      "p": 3203521142113,
+      "prime": false,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": [
+        9,
+        [
+          3,
+          61,
+          31159,
+          1301347
+        ]
+      ],
+      "factors": [
+        36812239,
+        331,
+        347
+      ],
+      "group": 0,
+      "n": 4228143334823,
+      "next": false,
+      "p": 3192594799987,
+      "prime": false,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": [
+        9,
+        [
+          3,
+          61,
+          31159,
+          1301347
+        ]
+      ],
+      "factors": [
+        36812239,
+        114761
+      ],
+      "group": 0,
+      "n": 4224609359879,
+      "next": false,
+      "p": 3196128774931,
+      "prime": false,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": [
+        5,
+        [
+          5,
+          5,
+          5,
+          5,
+          139,
+          947,
+          90197
+        ]
+      ],
+      "factors": [
+        34914337,
+        347,
+        349
+      ],
+      "group": 0,
+      "n": 4228230953711,
+      "next": false,
+      "p": 3192507181099,
+      "prime": false,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": [
+        5,
+        [
+          5,
+          5,
+          5,
+          5,
+          139,
+          947,
+          90197
+        ]
+      ],
+      "factors": [
+        34914337,
+        121181
+      ],
+      "group": 0,
+      "n": 4230954271997,
+      "next": false,
+      "p": 3189783862813,
+      "prime": false,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": [
+        3,
+        [
+          3,
+          3,
+          83,
+          38287,
+          259459
+        ]
+      ],
+      "factors": [
+        36601753,
+        331,
+        349
+      ],
+      "group": 0,
+      "n": 4228197904807,
+      "next": false,
+      "p": 3192540230003,
+      "prime": false,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": [
+        3,
+        [
+          3,
+          3,
+          83,
+          38287,
+          259459
+        ]
+      ],
+      "factors": [
+        36601753,
+        115361
+      ],
+      "group": 0,
+      "n": 4222414827833,
+      "next": false,
+      "p": 3198323306977,
+      "prime": false,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": [
+        17,
+        [
+          17,
+          232451,
+          1877717
+        ]
+      ],
+      "factors": [
+        36813563,
+        331,
+        347
+      ],
+      "group": 0,
+      "n": 4228295405491,
+      "next": false,
+      "p": 3192442729319,
+      "prime": false,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": [
+        17,
+        [
+          17,
+          232451,
+          1877717
+        ]
+      ],
+      "factors": [
+        36813563,
+        114761
+      ],
+      "group": 0,
+      "n": 4224761303443,
+      "next": false,
+      "p": 3195976831367,
+      "prime": false,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": [
+        19,
+        [
+          19,
+          149,
+          151,
+          4049,
+          4139
+        ]
+      ],
+      "factors": [
+        13508676301,
+        313
+      ],
+      "group": 0,
+      "n": 4228215682213,
+      "next": false,
+      "p": 3192522452597,
+      "prime": false,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": [
+        1,
+        [
+          397,
+          127601,
+          146249
+        ]
+      ],
+      "factors": [
+        12115231157,
+        349
+      ],
+      "group": 0,
+      "n": 4228215673793,
+      "next": false,
+      "p": 3192522461017,
+      "prime": false,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": [
+        3,
+        [
+          3,
+          211,
+          467,
+          479,
+          52121
+        ]
+      ],
+      "factors": [
+        13508676287,
+        313
+      ],
+      "group": 0,
+      "n": 4228215677831,
+      "next": false,
+      "p": 3192522456979,
+      "prime": false,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": [
+        1,
+        [
+          61,
+          103,
+          647,
+          1822477
+        ]
+      ],
+      "factors": [
+        12185059633,
+        347
+      ],
+      "group": 0,
+      "n": 4228215692651,
+      "next": false,
+      "p": 3192522442159,
+      "prime": false,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": [
+        1,
+        [
+          607,
+          10453,
+          1167637
+        ]
+      ],
+      "factors": [
+        12115231283,
+        349
+      ],
+      "group": 0,
+      "n": 4228215717767,
+      "next": false,
+      "p": 3192522417043,
+      "prime": false,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": [
+        3,
+        [
+          3,
+          2969,
+          3359,
+          246809
+        ]
+      ],
+      "factors": [
+        12185059631,
+        347
+      ],
+      "group": 0,
+      "n": 4228215691957,
+      "next": false,
+      "p": 3192522442853,
+      "prime": false,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": [
+        13,
+        [
+          13,
+          409,
+          2797,
+          487177
+        ]
+      ],
+      "factors": [
+        13508676149,
+        313
+      ],
+      "group": 0,
+      "n": 4228215634637,
+      "next": false,
+      "p": 3192522500173,
+      "prime": false,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": [
+        21,
+        [
+          3,
+          7,
+          224233,
+          1521869
+        ]
+      ],
+      "factors": [
+        12115231133,
+        349
+      ],
+      "group": 0,
+      "n": 4228215665417,
+      "next": false,
+      "p": 3192522469393,
+      "prime": false,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": [
+        9,
+        [
+          3,
+          67,
+          347,
+          4513,
+          23189
+        ]
+      ],
+      "factors": [
+        13508676659,
+        313
+      ],
+      "group": 0,
+      "n": 4228215794267,
+      "next": false,
+      "p": 3192522340543,
+      "prime": false,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": [
+        3,
+        [
+          3,
+          3,
+          6229,
+          10477,
+          12569
+        ]
+      ],
+      "factors": [
+        12774065539,
+        331
+      ],
+      "group": 0,
+      "n": 4228215693409,
+      "next": false,
+      "p": 3192522441401,
+      "prime": false,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": [
+        5,
+        [
+          5,
+          5,
+          154097,
+          1910527
+        ]
+      ],
+      "factors": [
+        12115231367,
+        349
+      ],
+      "group": 0,
+      "n": 4228215747083,
+      "next": false,
+      "p": 3192522387727,
+      "prime": false,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": [
+        9,
+        [
+          3,
+          163,
+          8707,
+          1715887
+        ]
+      ],
+      "factors": [
+        12774065501,
+        331
+      ],
+      "group": 0,
+      "n": 4228215680831,
+      "next": false,
+      "p": 3192522453979,
+      "prime": false,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": [
+        7,
+        [
+          7,
+          431,
+          16883,
+          143831
+        ]
+      ],
+      "factors": [
+        13508676667,
+        313
+      ],
+      "group": 0,
+      "n": 4228215796771,
+      "next": false,
+      "p": 3192522338039,
+      "prime": false,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": [
+        3,
+        [
+          3,
+          1339433,
+          1837639
+        ]
+      ],
+      "factors": [
+        12185059583,
+        347
+      ],
+      "group": 0,
+      "n": 4228215675301,
+      "next": false,
+      "p": 3192522459509,
+      "prime": false,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": [
+        3,
+        [
+          3,
+          3,
+          167,
+          227,
+          349,
+          61981
+        ]
+      ],
+      "factors": [
+        13508676007,
+        313
+      ],
+      "group": 0,
+      "n": 4228215590191,
+      "next": false,
+      "p": 3192522544619,
+      "prime": false,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": [
+        13,
+        [
+          13,
+          643,
+          14621,
+          59359
+        ]
+      ],
+      "factors": [
+        12774065593,
+        331
+      ],
+      "group": 0,
+      "n": 4228215711283,
+      "next": false,
+      "p": 3192522423527,
+      "prime": false,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": [
+        5,
+        [
+          5,
+          5,
+          43,
+          521,
+          757,
+          17359
+        ]
+      ],
+      "factors": [
+        12185059517,
+        347
+      ],
+      "group": 0,
+      "n": 4228215652399,
+      "next": false,
+      "p": 3192522482411,
+      "prime": false,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": [
+        3,
+        [
+          3,
+          2251,
+          2819,
+          387799
+        ]
+      ],
+      "factors": [
+        12774065639,
+        331
+      ],
+      "group": 0,
+      "n": 4228215726509,
+      "next": false,
+      "p": 3192522408301,
+      "prime": false,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": [
+        1,
+        [
+          67,
+          83,
+          6337,
+          210233
+        ]
+      ],
+      "factors": [
+        12115231529,
+        349
+      ],
+      "group": 0,
+      "n": 4228215803621,
+      "next": false,
+      "p": 3192522331189,
+      "prime": false,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": [
+        1,
+        [
+          113,
+          31051,
+          2111443
+        ]
+      ],
+      "factors": [
+        12185059801,
+        347
+      ],
+      "group": 0,
+      "n": 4228215750947,
+      "next": false,
+      "p": 3192522383863,
+      "prime": false,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": [
+        9,
+        [
+          3,
+          401,
+          4019,
+          1512289
+        ]
+      ],
+      "factors": [
+        12115230793,
+        349
+      ],
+      "group": 0,
+      "n": 4228215546757,
+      "next": false,
+      "p": 3192522588053,
+      "prime": false,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": [
+        5,
+        [
+          5,
+          103,
+          26017,
+          549071
+        ]
+      ],
+      "factors": [
+        12774065641,
+        331
+      ],
+      "group": 0,
+      "n": 4228215727171,
+      "next": false,
+      "p": 3192522407639,
+      "prime": false,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": [
+        3,
+        [
+          3,
+          71,
+          1259,
+          4871,
+          5653
+        ]
+      ],
+      "factors": [
+        12185059463,
+        347
+      ],
+      "group": 0,
+      "n": 4228215633661,
+      "next": false,
+      "p": 3192522501149,
+      "prime": false,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": [
+        7,
+        [
+          7,
+          541,
+          2003,
+          966509
+        ]
+      ],
+      "factors": [
+        12774065723,
+        331
+      ],
+      "group": 0,
+      "n": 4228215754313,
+      "next": false,
+      "p": 3192522380497,
+      "prime": false,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": null,
+      "factors": [
+        4228215694643
+      ],
+      "group": 0,
+      "n": 4228215694643,
+      "next": true,
+      "p": 3192522440167,
+      "prime": true,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": null,
+      "factors": [
+        4228215694601
+      ],
+      "group": 0,
+      "n": 4228215694601,
+      "next": true,
+      "p": 3192522440209,
+      "prime": true,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": null,
+      "factors": [
+        4228215694567
+      ],
+      "group": 0,
+      "n": 4228215694567,
+      "next": true,
+      "p": 3192522440243,
+      "prime": true,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": null,
+      "factors": [
+        4228215694921
+      ],
+      "group": 0,
+      "n": 4228215694921,
+      "next": true,
+      "p": 3192522439889,
+      "prime": true,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": null,
+      "factors": [
+        4228215694531
+      ],
+      "group": 0,
+      "n": 4228215694531,
+      "next": true,
+      "p": 3192522440279,
+      "prime": true,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": null,
+      "factors": [
+        4228215694453
+      ],
+      "group": 0,
+      "n": 4228215694453,
+      "next": true,
+      "p": 3192522440357,
+      "prime": true,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": null,
+      "factors": [
+        4228215694321
+      ],
+      "group": 0,
+      "n": 4228215694321,
+      "next": true,
+      "p": 3192522440489,
+      "prime": true,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": null,
+      "factors": [
+        4228215695261
+      ],
+      "group": 0,
+      "n": 4228215695261,
+      "next": true,
+      "p": 3192522439549,
+      "prime": true,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": null,
+      "factors": [
+        4228215694187
+      ],
+      "group": 0,
+      "n": 4228215694187,
+      "next": true,
+      "p": 3192522440623,
+      "prime": true,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": null,
+      "factors": [
+        4228215694051
+      ],
+      "group": 0,
+      "n": 4228215694051,
+      "next": true,
+      "p": 3192522440759,
+      "prime": true,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": null,
+      "factors": [
+        4228215695441
+      ],
+      "group": 0,
+      "n": 4228215695441,
+      "next": true,
+      "p": 3192522439369,
+      "prime": true,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": null,
+      "factors": [
+        4228215695479
+      ],
+      "group": 0,
+      "n": 4228215695479,
+      "next": true,
+      "p": 3192522439331,
+      "prime": true,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": null,
+      "factors": [
+        4228215693973
+      ],
+      "group": 0,
+      "n": 4228215693973,
+      "next": true,
+      "p": 3192522440837,
+      "prime": true,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": null,
+      "factors": [
+        4228215693941
+      ],
+      "group": 0,
+      "n": 4228215693941,
+      "next": true,
+      "p": 3192522440869,
+      "prime": true,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": null,
+      "factors": [
+        4228215695603
+      ],
+      "group": 0,
+      "n": 4228215695603,
+      "next": true,
+      "p": 3192522439207,
+      "prime": true,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": null,
+      "factors": [
+        4228215695623
+      ],
+      "group": 0,
+      "n": 4228215695623,
+      "next": true,
+      "p": 3192522439187,
+      "prime": true,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": null,
+      "factors": [
+        4228215695633
+      ],
+      "group": 0,
+      "n": 4228215695633,
+      "next": true,
+      "p": 3192522439177,
+      "prime": true,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": null,
+      "factors": [
+        4228215695663
+      ],
+      "group": 0,
+      "n": 4228215695663,
+      "next": true,
+      "p": 3192522439147,
+      "prime": true,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": null,
+      "factors": [
+        4228215693649
+      ],
+      "group": 0,
+      "n": 4228215693649,
+      "next": true,
+      "p": 3192522441161,
+      "prime": true,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": null,
+      "factors": [
+        4228215695881
+      ],
+      "group": 0,
+      "n": 4228215695881,
+      "next": true,
+      "p": 3192522438929,
+      "prime": true,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": null,
+      "factors": [
+        4228215693479
+      ],
+      "group": 0,
+      "n": 4228215693479,
+      "next": true,
+      "p": 3192522441331,
+      "prime": true,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": null,
+      "factors": [
+        4228215696077
+      ],
+      "group": 0,
+      "n": 4228215696077,
+      "next": true,
+      "p": 3192522438733,
+      "prime": true,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": null,
+      "factors": [
+        4228215696209
+      ],
+      "group": 0,
+      "n": 4228215696209,
+      "next": true,
+      "p": 3192522438601,
+      "prime": true,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": null,
+      "factors": [
+        4228215693193
+      ],
+      "group": 0,
+      "n": 4228215693193,
+      "next": true,
+      "p": 3192522441617,
+      "prime": true,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": null,
+      "factors": [
+        1439,
+        1447,
+        1433,
+        1489
+      ],
+      "group": 1,
+      "n": 4442937594721,
+      "next": false,
+      "p": 2977800540089,
+      "prime": false,
+      "side": 0,
+      "white": false
+    },
+    {
+      "escape": null,
+      "factors": [
+        1439,
+        1447,
+        2134021
+      ],
+      "group": 1,
+      "n": 4443528948893,
+      "next": false,
+      "p": 2977209185917,
+      "prime": false,
+      "side": 1,
+      "white": false
+    },
+    {
+      "escape": null,
+      "factors": [
+        1439,
+        2073667,
+        1489
+      ],
+      "group": 1,
+      "n": 4443186144557,
+      "next": false,
+      "p": 2977551990253,
+      "prime": false,
+      "side": 1,
+      "white": false
+    },
+    {
+      "escape": null,
+      "factors": [
+        1439,
+        2154643,
+        1433
+      ],
+      "group": 1,
+      "n": 4443061319941,
+      "next": false,
+      "p": 2977676814869,
+      "prime": false,
+      "side": 1,
+      "white": false
+    },
+    {
+      "escape": [
+        11,
+        [
+          11,
+          11,
+          647,
+          7043,
+          13397
+        ]
+      ],
+      "factors": [
+        1439,
+        3087517403
+      ],
+      "group": 1,
+      "n": 4442937542917,
+      "next": false,
+      "p": 2977800591893,
+      "prime": false,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": [
+        9,
+        [
+          3,
+          2243,
+          6829,
+          160883
+        ]
+      ],
+      "factors": [
+        1439,
+        3087517523
+      ],
+      "group": 1,
+      "n": 4442937715597,
+      "next": false,
+      "p": 2977800419213,
+      "prime": false,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": null,
+      "factors": [
+        2082193,
+        1433,
+        1489
+      ],
+      "group": 1,
+      "n": 4442852245241,
+      "next": false,
+      "p": 2977885889569,
+      "prime": false,
+      "side": 1,
+      "white": false
+    },
+    {
+      "escape": null,
+      "factors": [
+        2082193,
+        2134021
+      ],
+      "group": 1,
+      "n": 4443443588053,
+      "next": false,
+      "p": 2977294546757,
+      "prime": false,
+      "side": 0,
+      "white": false
+    },
+    {
+      "escape": null,
+      "factors": [
+        2062069,
+        1447,
+        1489
+      ],
+      "group": 1,
+      "n": 4442898812227,
+      "next": false,
+      "p": 2977839322583,
+      "prime": false,
+      "side": 1,
+      "white": false
+    },
+    {
+      "escape": null,
+      "factors": [
+        2062069,
+        2154643
+      ],
+      "group": 1,
+      "n": 4443022536367,
+      "next": false,
+      "p": 2977715598443,
+      "prime": false,
+      "side": 0,
+      "white": false
+    },
+    {
+      "escape": null,
+      "factors": [
+        2142659,
+        1447,
+        1433
+      ],
+      "group": 1,
+      "n": 4442912712109,
+      "next": false,
+      "p": 2977825422701,
+      "prime": false,
+      "side": 1,
+      "white": false
+    },
+    {
+      "escape": null,
+      "factors": [
+        2142659,
+        2073667
+      ],
+      "group": 1,
+      "n": 4443161260553,
+      "next": false,
+      "p": 2977576874257,
+      "prime": false,
+      "side": 0,
+      "white": false
+    },
+    {
+      "escape": [
+        13,
+        [
+          13,
+          466043,
+          1218433
+        ]
+      ],
+      "factors": [
+        2983839751,
+        1489
+      ],
+      "group": 1,
+      "n": 4442937389239,
+      "next": false,
+      "p": 2977800745571,
+      "prime": false,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": [
+        11,
+        [
+          11,
+          179,
+          313,
+          1279,
+          9371
+        ]
+      ],
+      "factors": [
+        3100444967,
+        1433
+      ],
+      "group": 1,
+      "n": 4442937637711,
+      "next": false,
+      "p": 2977800497099,
+      "prime": false,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": [
+        5,
+        [
+          5,
+          5,
+          5,
+          131671,
+          449959
+        ]
+      ],
+      "factors": [
+        2983839737,
+        1489
+      ],
+      "group": 1,
+      "n": 4442937368393,
+      "next": false,
+      "p": 2977800766417,
+      "prime": false,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": [
+        11,
+        [
+          11,
+          41,
+          15913,
+          1029289
+        ]
+      ],
+      "factors": [
+        3070447573,
+        1447
+      ],
+      "group": 1,
+      "n": 4442937638131,
+      "next": false,
+      "p": 2977800496679,
+      "prime": false,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": [
+        3,
+        [
+          3,
+          3,
+          691,
+          20477,
+          58199
+        ]
+      ],
+      "factors": [
+        3100444891,
+        1433
+      ],
+      "group": 1,
+      "n": 4442937528803,
+      "next": false,
+      "p": 2977800606007,
+      "prime": false,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": [
+        7,
+        [
+          7,
+          1289,
+          2029,
+          404161
+        ]
+      ],
+      "factors": [
+        3070447489,
+        1447
+      ],
+      "group": 1,
+      "n": 4442937516583,
+      "next": false,
+      "p": 2977800618227,
+      "prime": false,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": null,
+      "factors": [
+        4442937594737
+      ],
+      "group": 1,
+      "n": 4442937594737,
+      "next": true,
+      "p": 2977800540073,
+      "prime": true,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": null,
+      "factors": [
+        4442937594769
+      ],
+      "group": 1,
+      "n": 4442937594769,
+      "next": true,
+      "p": 2977800540041,
+      "prime": true,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": null,
+      "factors": [
+        4442937594673
+      ],
+      "group": 1,
+      "n": 4442937594673,
+      "next": true,
+      "p": 2977800540137,
+      "prime": true,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": null,
+      "factors": [
+        4442937594923
+      ],
+      "group": 1,
+      "n": 4442937594923,
+      "next": true,
+      "p": 2977800539887,
+      "prime": true,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": null,
+      "factors": [
+        4442937594509
+      ],
+      "group": 1,
+      "n": 4442937594509,
+      "next": true,
+      "p": 2977800540301,
+      "prime": true,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": null,
+      "factors": [
+        4442937594989
+      ],
+      "group": 1,
+      "n": 4442937594989,
+      "next": true,
+      "p": 2977800539821,
+      "prime": true,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": null,
+      "factors": [
+        1451,
+        1429,
+        1453,
+        1423
+      ],
+      "group": 2,
+      "n": 4287164576501,
+      "next": false,
+      "p": 3133573558309,
+      "prime": false,
+      "side": 0,
+      "white": false
+    },
+    {
+      "escape": null,
+      "factors": [
+        1451,
+        1429,
+        2067781
+      ],
+      "group": 2,
+      "n": 4287500480099,
+      "next": false,
+      "p": 3133237654711,
+      "prime": false,
+      "side": 1,
+      "white": false
+    },
+    {
+      "escape": null,
+      "factors": [
+        1451,
+        2076367,
+        1423
+      ],
+      "group": 2,
+      "n": 4287226519691,
+      "next": false,
+      "p": 3133511615119,
+      "prime": false,
+      "side": 1,
+      "white": false
+    },
+    {
+      "escape": null,
+      "factors": [
+        1451,
+        2033281,
+        1453
+      ],
+      "group": 2,
+      "n": 4286772432143,
+      "next": false,
+      "p": 3133965702667,
+      "prime": false,
+      "side": 1,
+      "white": false
+    },
+    {
+      "escape": [
+        3,
+        [
+          3,
+          61,
+          17783,
+          2277571
+        ]
+      ],
+      "factors": [
+        1451,
+        2954627597
+      ],
+      "group": 2,
+      "n": 4287164643247,
+      "next": false,
+      "p": 3133573491563,
+      "prime": false,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": [
+        13,
+        [
+          13,
+          109,
+          601,
+          2251,
+          3851
+        ]
+      ],
+      "factors": [
+        1451,
+        2954627461
+      ],
+      "group": 2,
+      "n": 4287164445911,
+      "next": false,
+      "p": 3133573688899,
+      "prime": false,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": null,
+      "factors": [
+        2073359,
+        1453,
+        1423
+      ],
+      "group": 2,
+      "n": 4286916462221,
+      "next": false,
+      "p": 3133821672589,
+      "prime": false,
+      "side": 1,
+      "white": false
+    },
+    {
+      "escape": null,
+      "factors": [
+        2073359,
+        2067781
+      ],
+      "group": 2,
+      "n": 4287252346379,
+      "next": false,
+      "p": 3133485788431,
+      "prime": false,
+      "side": 0,
+      "white": false
+    },
+    {
+      "escape": null,
+      "factors": [
+        2108299,
+        1429,
+        1423
+      ],
+      "group": 2,
+      "n": 4287156442633,
+      "next": false,
+      "p": 3133581692177,
+      "prime": false,
+      "side": 1,
+      "white": false
+    },
+    {
+      "escape": null,
+      "factors": [
+        2108299,
+        2033281
+      ],
+      "group": 2,
+      "n": 4286764299019,
+      "next": false,
+      "p": 3133973835791,
+      "prime": false,
+      "side": 0,
+      "white": false
+    },
+    {
+      "escape": null,
+      "factors": [
+        2064767,
+        1429,
+        1453
+      ],
+      "group": 2,
+      "n": 4287152118479,
+      "next": false,
+      "p": 3133586016331,
+      "prime": false,
+      "side": 1,
+      "white": false
+    },
+    {
+      "escape": null,
+      "factors": [
+        2064767,
+        2076367
+      ],
+      "group": 2,
+      "n": 4287214061489,
+      "next": false,
+      "p": 3133524073321,
+      "prime": false,
+      "side": 0,
+      "white": false
+    },
+    {
+      "escape": [
+        3,
+        [
+          3,
+          3,
+          3,
+          3,
+          727,
+          5231,
+          24061
+        ]
+      ],
+      "factors": [
+        3012765031,
+        1423
+      ],
+      "group": 2,
+      "n": 4287164639113,
+      "next": false,
+      "p": 3133573495697,
+      "prime": false,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": [
+        3,
+        [
+          3,
+          3,
+          241,
+          28277,
+          120847
+        ]
+      ],
+      "factors": [
+        2950560733,
+        1453
+      ],
+      "group": 2,
+      "n": 4287164745049,
+      "next": false,
+      "p": 3133573389761,
+      "prime": false,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": [
+        3,
+        [
+          3,
+          3,
+          359,
+          5519,
+          415643
+        ]
+      ],
+      "factors": [
+        3012765061,
+        1423
+      ],
+      "group": 2,
+      "n": 4287164681803,
+      "next": false,
+      "p": 3133573453007,
+      "prime": false,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": [
+        3,
+        [
+          3,
+          43,
+          36529,
+          1572869
+        ]
+      ],
+      "factors": [
+        3000115127,
+        1429
+      ],
+      "group": 2,
+      "n": 4287164516483,
+      "next": false,
+      "p": 3133573618327,
+      "prime": false,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": [
+        27,
+        [
+          3,
+          541,
+          6359,
+          711299
+        ]
+      ],
+      "factors": [
+        2950560421,
+        1453
+      ],
+      "group": 2,
+      "n": 4287164291713,
+      "next": false,
+      "p": 3133573843097,
+      "prime": false,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": [
+        1,
+        [
+          61,
+          207191,
+          586909
+        ]
+      ],
+      "factors": [
+        3000115051,
+        1429
+      ],
+      "group": 2,
+      "n": 4287164407879,
+      "next": false,
+      "p": 3133573726931,
+      "prime": false,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": null,
+      "factors": [
+        4287164576507
+      ],
+      "group": 2,
+      "n": 4287164576507,
+      "next": true,
+      "p": 3133573558303,
+      "prime": true,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": null,
+      "factors": [
+        4287164576477
+      ],
+      "group": 2,
+      "n": 4287164576477,
+      "next": true,
+      "p": 3133573558333,
+      "prime": true,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": null,
+      "factors": [
+        4287164576533
+      ],
+      "group": 2,
+      "n": 4287164576533,
+      "next": true,
+      "p": 3133573558277,
+      "prime": true,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": null,
+      "factors": [
+        4287164576417
+      ],
+      "group": 2,
+      "n": 4287164576417,
+      "next": true,
+      "p": 3133573558393,
+      "prime": true,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": null,
+      "factors": [
+        4287164576293
+      ],
+      "group": 2,
+      "n": 4287164576293,
+      "next": true,
+      "p": 3133573558517,
+      "prime": true,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": null,
+      "factors": [
+        4287164576287
+      ],
+      "group": 2,
+      "n": 4287164576287,
+      "next": true,
+      "p": 3133573558523,
+      "prime": true,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": null,
+      "factors": [
+        1427,
+        1459,
+        1471,
+        1409
+      ],
+      "group": 3,
+      "n": 4315219889527,
+      "next": false,
+      "p": 3105518245283,
+      "prime": false,
+      "side": 0,
+      "white": false
+    },
+    {
+      "escape": null,
+      "factors": [
+        1427,
+        1459,
+        2072573
+      ],
+      "group": 3,
+      "n": 4315082477989,
+      "next": false,
+      "p": 3105655656821,
+      "prime": false,
+      "side": 1,
+      "white": false
+    },
+    {
+      "escape": null,
+      "factors": [
+        1427,
+        2146483,
+        1409
+      ],
+      "group": 3,
+      "n": 4315811018569,
+      "next": false,
+      "p": 3104927116241,
+      "prime": false,
+      "side": 1,
+      "white": false
+    },
+    {
+      "escape": null,
+      "factors": [
+        1427,
+        2056147,
+        1471
+      ],
+      "group": 3,
+      "n": 4316093122199,
+      "next": false,
+      "p": 3104645012611,
+      "prime": false,
+      "side": 1,
+      "white": false
+    },
+    {
+      "escape": [
+        23,
+        [
+          23,
+          203627,
+          1569619
+        ]
+      ],
+      "factors": [
+        1427,
+        3023980357
+      ],
+      "group": 3,
+      "n": 4315219969439,
+      "next": false,
+      "p": 3105518165371,
+      "prime": false,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": [
+        19,
+        [
+          19,
+          809,
+          5791,
+          82721
+        ]
+      ],
+      "factors": [
+        1427,
+        3023980391
+      ],
+      "group": 3,
+      "n": 4315220017957,
+      "next": false,
+      "p": 3105518116853,
+      "prime": false,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": null,
+      "factors": [
+        2082019,
+        1471,
+        1409
+      ],
+      "group": 3,
+      "n": 4315273778141,
+      "next": false,
+      "p": 3105464356669,
+      "prime": false,
+      "side": 1,
+      "white": false
+    },
+    {
+      "escape": null,
+      "factors": [
+        2082019,
+        2072573
+      ],
+      "group": 3,
+      "n": 4315136364887,
+      "next": false,
+      "p": 3105601769923,
+      "prime": false,
+      "side": 0,
+      "white": false
+    },
+    {
+      "escape": null,
+      "factors": [
+        2099093,
+        1459,
+        1409
+      ],
+      "group": 3,
+      "n": 4315170551983,
+      "next": false,
+      "p": 3105567582827,
+      "prime": false,
+      "side": 1,
+      "white": false
+    },
+    {
+      "escape": null,
+      "factors": [
+        2099093,
+        2056147
+      ],
+      "group": 3,
+      "n": 4316043774671,
+      "next": false,
+      "p": 3104694360139,
+      "prime": false,
+      "side": 0,
+      "white": false
+    },
+    {
+      "escape": null,
+      "factors": [
+        2010647,
+        1459,
+        1471
+      ],
+      "group": 3,
+      "n": 4315228474283,
+      "next": false,
+      "p": 3105509660527,
+      "prime": false,
+      "side": 1,
+      "white": false
+    },
+    {
+      "escape": null,
+      "factors": [
+        2010647,
+        2146483
+      ],
+      "group": 3,
+      "n": 4315819604501,
+      "next": false,
+      "p": 3104918530309,
+      "prime": false,
+      "side": 0,
+      "white": false
+    },
+    {
+      "escape": [
+        7,
+        [
+          7,
+          7,
+          7,
+          131,
+          6827,
+          24121
+        ]
+      ],
+      "factors": [
+        3062611757,
+        1409
+      ],
+      "group": 3,
+      "n": 4315219965613,
+      "next": false,
+      "p": 3105518169197,
+      "prime": false,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": [
+        3,
+        [
+          3,
+          3,
+          1481,
+          1531,
+          363211
+        ]
+      ],
+      "factors": [
+        2933528107,
+        1471
+      ],
+      "group": 3,
+      "n": 4315219845397,
+      "next": false,
+      "p": 3105518289413,
+      "prime": false,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": [
+        7,
+        [
+          7,
+          383,
+          773,
+          1171,
+          3049
+        ]
+      ],
+      "factors": [
+        3062611469,
+        1409
+      ],
+      "group": 3,
+      "n": 4315219559821,
+      "next": false,
+      "p": 3105518574989,
+      "prime": false,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": [
+        7,
+        [
+          7,
+          7,
+          317,
+          1879,
+          253543
+        ]
+      ],
+      "factors": [
+        2957655787,
+        1459
+      ],
+      "group": 3,
+      "n": 4315219793233,
+      "next": false,
+      "p": 3105518341577,
+      "prime": false,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": [
+        7,
+        [
+          7,
+          359,
+          1669,
+          1764391
+        ]
+      ],
+      "factors": [
+        2933527969,
+        1471
+      ],
+      "group": 3,
+      "n": 4315219642399,
+      "next": false,
+      "p": 3105518492411,
+      "prime": false,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": [
+        7,
+        [
+          7,
+          797,
+          10799,
+          122827
+        ]
+      ],
+      "factors": [
+        2957655749,
+        1459
+      ],
+      "group": 3,
+      "n": 4315219737791,
+      "next": false,
+      "p": 3105518397019,
+      "prime": false,
+      "side": 0,
+      "white": true
+    },
+    {
+      "escape": null,
+      "factors": [
+        4315219889429
+      ],
+      "group": 3,
+      "n": 4315219889429,
+      "next": true,
+      "p": 3105518245381,
+      "prime": true,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": null,
+      "factors": [
+        4315219889399
+      ],
+      "group": 3,
+      "n": 4315219889399,
+      "next": true,
+      "p": 3105518245411,
+      "prime": true,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": null,
+      "factors": [
+        4315219889359
+      ],
+      "group": 3,
+      "n": 4315219889359,
+      "next": true,
+      "p": 3105518245451,
+      "prime": true,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": null,
+      "factors": [
+        4315219889699
+      ],
+      "group": 3,
+      "n": 4315219889699,
+      "next": true,
+      "p": 3105518245111,
+      "prime": true,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": null,
+      "factors": [
+        4315219889797
+      ],
+      "group": 3,
+      "n": 4315219889797,
+      "next": true,
+      "p": 3105518245013,
+      "prime": true,
+      "side": 1,
+      "white": true
+    },
+    {
+      "escape": null,
+      "factors": [
+        4315219889209
+      ],
+      "group": 3,
+      "n": 4315219889209,
+      "next": true,
+      "p": 3105518245601,
+      "prime": true,
+      "side": 1,
+      "white": true
+    }
+  ],
+  "second": [
+    24,
+    18
+  ],
+  "used_primes": 161,
+  "white": [
+    68,
+    68
+  ]
+}

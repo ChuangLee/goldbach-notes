@@ -26,3 +26,7 @@
 ?7 X51 => 一次逆向传播容量能闭合首批九十张，另一批四千题会出现多轴争用 | settle:重放冻结曲线，按次序保留首次联合损失和反例 | src:experiments/X51/eighth-plan.json
 ~ X51 => 一次反传使 90 张曲线吻合。新四千题中 52 次合用损失，64 次须细化，枚举受限制的剩余区域后全部确定 | was:df8c86 | outcome:hit | src:experiments/X51/contend.json experiments/X51/resolve.json
 ?8 X51 => 组合 3 个四轮回族与 1 个五轮回族可在首个冻结大偶数同时填实，首轮总数与 N^0.70 次数全同，次轮逐行分出 | settle:筛出 192 枚互异真地址，检查所有因子和染黑过程，失败保留 | src:experiments/X51/ninth-plan.json
+~ X51 => 首选 N=7420738134810 同长两表首轮均 68，首个不同的除数为 2933527969，二轮判对全体。自动新问是一轮白且被 313 整除，足以恢复 192 行的任意混合 | was:53695e | outcome:hit | src:experiments/X51/permutation-audit.json experiments/X51/synthesis.json
+> X51 => 一个近均匀分拆可抹去全部 d≤N^(1−ε) 与 d≤N^(1/2−ε) 的一轮合取，整类合取的失效迫使换观察 | via:53695e | src:experiments/X51/tenth-plan.json
+?8 X51 => 普通与负有理权的联合分辨界是矩形中避开一格的最大面积 | settle:冻结 2 到 10 标号的六种权、全部两侧截止，逐例输出有理解或整数核，独立复验 | src:experiments/X51/tenth-plan.json
+?8 X51 => 两种锁块条件从七标号起缩一格就能恢复单块 | settle:测试奇数 5 至 15 的普通和过半标记锁形，另核对最小例外 | src:experiments/X51/tenth-plan.json

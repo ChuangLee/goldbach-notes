@@ -44,3 +44,7 @@
 ["term:dispute51","literal",[],"N=824, p in (N/3,N/2), first white, d up to 10",{"caps":[4,0,2,0,2,0,2,0,3,0,2,0,0,0,2,0,1,0,0],"known":[0,1,2,3,4,5,6,7,8,9],"matrix":"divisors"},null,["X51"]]
 ["term:freedom51","freedom",["term:dispute51"],"simultaneous axes from one initial report",null,"the upper and lower bounds disagree",["X51"]]
 ["term:slabs51","freedom",["term:dispute51"],"optimal adaptive distinction after every initial report and each budget","exact","width 4 before a new read, 3 afterwards",["X51"]]
+["term:permutations51","json",[],"two 96-row subbags on one central window N=7420738134810",{"file":"experiments/X51/joint-address.json","sha256":"7f0fbf667f49647087d45c5098a2e2c99a6fb1a0fda0cfc6c96a421e622d6ce1"},null,["X51"]]
+["term:readings51","take",["term:permutations51"],"old marginals and allowed products, no signs or cycle IDs",["input"],null,["X51"]]
+["term:outcomes51","take",["term:permutations51"],"target value per address",["target"],null,["X51"]]
+["term:mixtures51","mixtures",["term:readings51","term:outcomes51"],"exact prime count on every mixture of 192 addresses",null,"same old projection",["il:53695e"]]
