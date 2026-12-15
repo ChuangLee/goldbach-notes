@@ -30,3 +30,6 @@
 > X51 => 一个近均匀分拆可抹去全部 d≤N^(1−ε) 与 d≤N^(1/2−ε) 的一轮合取，整类合取的失效迫使换观察 | via:53695e | src:experiments/X51/tenth-plan.json
 ?8 X51 => 普通与负有理权的联合分辨界是矩形中避开一格的最大面积 | settle:冻结 2 到 10 标号的六种权、全部两侧截止，逐例输出有理解或整数核，独立复验 | src:experiments/X51/tenth-plan.json
 ?8 X51 => 两种锁块条件从七标号起缩一格就能恢复单块 | settle:测试奇数 5 至 15 的普通和过半标记锁形，另核对最小例外 | src:experiments/X51/tenth-plan.json
+~ X51 => 2304 次负有理读数的分辨预言与精确消元全同，附 1536 次正对照与 432 行 0/1 展开 | was:5176ca | outcome:hit | src:experiments/X51/tiles.json
+~ X51 => 七至十五各奇数均两侧同锐，五枚标号提高长块锁一步仍可混淆 | was:e878a7 | outcome:hit | src:experiments/X51/tiles.json
+?8 X51 => 十种权在四标签真池仅 −1 通关，扩到五标签后 −1 失败，再给一个权的总量可修 | settle:冻结同址整数候选族，核验 0/1 击穿，按全混合与合取预算复算 | src:experiments/X51/eleventh-plan.json
