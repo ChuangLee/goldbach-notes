@@ -10,7 +10,7 @@ import terms
 import withdraw
 
 PUBLIC={'reach','gap','examine','repair','respond','quotient','cheapest','guard',
-        'support','withdraw','survival','joint','closure','retest','resolution'}
+        'support','withdraw','survival','joint','closure','retest','resolution','freedom'}
 
 
 def run(data):
@@ -97,6 +97,12 @@ def desk(db):
         report=terms.evaluate(db,'term:resolution51')['value']
         out['language']['moments']=dict(order=report['order'],diameter=report['diameter'],
             error=report['radius'],run='term:resolution51')
+        if db.execute("select 1 from node where id='term:freedom51'").fetchone():
+            joint=terms.evaluate(db,'term:freedom51')['value']
+            true=terms.evaluate(db,'term:slabs51')['value']
+            out['validation']['competition']=dict(lower=joint['lower']['diameter'],
+                upper=joint['upper']['diameter'],joint=true['diameter'],
+                run=['term:freedom51','term:slabs51'])
     out['inventory_only']={k:inv.get(k,0) for k in (
         'knowledge','rule','reverse','term','procedure','instrument','il','world','certificate')}
     out['scope']='按声明的接口和世界检验。库存计数不计入已测能力。'

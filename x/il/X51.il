@@ -24,3 +24,5 @@
 ?8 X51 => 在首轮白色位界面上 .65 取样全额居多，.40 有容量不足 | settle:预设十五窗六档，直接验证原整数和增加问数时的最大差 | src:experiments/X51/seventh-plan.json
 ~ X51 => 九十张曲线中八十四张同时达到各后继上界，六次不足全是独占一格，无多轴合用损失 | was:4360f9 | outcome:hit | src:experiments/X51/border.json
 ?7 X51 => 一次逆向传播容量能闭合首批九十张，另一批四千题会出现多轴争用 | settle:重放冻结曲线，按次序保留首次联合损失和反例 | src:experiments/X51/eighth-plan.json
+~ X51 => 一次反传使 90 张曲线吻合。新四千题中 52 次合用损失，64 次须细化，枚举受限制的剩余区域后全部确定 | was:df8c86 | outcome:hit | src:experiments/X51/contend.json experiments/X51/resolve.json
+?8 X51 => 组合 3 个四轮回族与 1 个五轮回族可在首个冻结大偶数同时填实，首轮总数与 N^0.70 次数全同，次轮逐行分出 | settle:筛出 192 枚互异真地址，检查所有因子和染黑过程，失败保留 | src:experiments/X51/ninth-plan.json

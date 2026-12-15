@@ -23,7 +23,7 @@ ARITY = {'branches':1,'layer':1,'encode':1,'revise':1,'balance':0,'recover':2,'c
          'reach':1,'gap':2,'examine':None,'repair':1,'respond':2,
          'quotient':1,'support':2,'cheapest':1,'guard':2,
          'withdraw':1,'survival':2,'joint':1,
-         'closure':1,'retest':2,'resolution':1}
+         'closure':1,'retest':2,'resolution':1,'freedom':1}
 
 
 def code(v):
@@ -214,6 +214,11 @@ def run_op(t, xs, db):
     if op=='resolution':
         import resolution
         return resolution.solve(*xs)
+    if op=='freedom':
+        import independent
+        if p not in (None,'exact'):
+            raise ValueError('expected null or exact')
+        return (independent.solve if p is None else independent.exact)(*xs)
     if op in ('reach','gap','examine'):
         import ability
         if op=='examine':
@@ -472,6 +477,8 @@ def revision(db,key):
             modules.update(['ability','recombine','repair','panel'])
         if t[1]=='resolution':
             modules.update(['resolution','quotient'])
+        if t[1]=='freedom':
+            modules.update(['ability','independent'])
         if t[1] in ('cheapest','quotient','support','guard'):
             modules.add('quotient')
         if t[1] in ('missing','branches'):

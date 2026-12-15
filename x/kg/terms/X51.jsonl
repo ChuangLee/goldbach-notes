@@ -41,3 +41,6 @@
 ["term:retest51","retest",["term:closure51","term:prime51"],"count prime rows",null,"even a full edge graph fails",["X51"]]
 ["term:caps51","literal",[],"4^j/j!, j=0..20",{"order":8,"caps":["1","4","8","32/3","32/3","128/15","256/45","1024/315","512/315","2048/2835","4096/14175","16384/155925","16384/467775","65536/6081075","131072/42567525","524288/638512875","131072/638512875","524288/10854718875","1048576/97692469875","4194304/1856156927625","4194304/9280784638125"]},null,["X51"]]
 ["term:resolution51","resolution",["term:caps51"],"arbitrary nonnegative rational mass inside the box, equal moments",null,"residual diameter at zero",["X51"]]
+["term:dispute51","literal",[],"N=824, p in (N/3,N/2), first white, d up to 10",{"caps":[4,0,2,0,2,0,2,0,3,0,2,0,0,0,2,0,1,0,0],"known":[0,1,2,3,4,5,6,7,8,9],"matrix":"divisors"},null,["X51"]]
+["term:freedom51","freedom",["term:dispute51"],"simultaneous axes from one initial report",null,"the upper and lower bounds disagree",["X51"]]
+["term:slabs51","freedom",["term:dispute51"],"optimal adaptive distinction after every initial report and each budget","exact","width 4 before a new read, 3 afterwards",["X51"]]

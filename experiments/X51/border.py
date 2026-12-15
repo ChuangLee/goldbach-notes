@@ -84,7 +84,7 @@ def block(N,p,save):
     for c in (40,50,58,60,63,65):
         R=isqrt(N*c*c)//100
         spec=dict(caps=caps,matrix='divisors',known=list(range(R)))
-        r=independent.solve(spec)
+        r=independent.solve(spec,tighten=False)
         top=r['upper']
         base=r['lower']
         assert len(caps)<=2*R
