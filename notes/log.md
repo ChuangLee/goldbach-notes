@@ -2362,3 +2362,13 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [推过] [放大](../x/kg/research-X59.md) 反复把 $Q$ 改成 $jQ$，保留相同的第二端标签和正比例有序乘积。360 层后共用 Fourier 测度，只须一个大素数标记支付末端。用 OpenAI 联合 Dickman 稿辅助引理与 Dirichlet GRH 的 (T1)，逐个 $N$ 的 $n,N\pm n$ 有两份独立 PD(1) 及两个独立均匀的 $\Omega\bmod k$，固定内窗及固定模。只知道第一端删去中段后的[整个整数](../experiments/X59/FIBRE.md)，另一端固定形状网格与两个余数仍按组大小加权趋于同一律。单行素数落在可忽略的一群。
 
 [数值] [复核](../experiments/X59/AUDIT.md) 343848 项局部读数，55978 条实边。留出 $1000034$ 的 4540 对可全部错位，双边际及和模 30 不变。运行 `sh experiments/X59/replay.sh`，查 `python3 x/kg prior X59-lag`。X63 双侧同时保留剩余整数，X60 转真实素数首端。
+
+### [B] X51 · 把研究方法当作未知对象，bus 334、351
+
+[证过] [一次能做哪些决定](../experiments/X51/interview.md) 有限确定策略按预算保留可达分区的极大元。逐对能分，整组仍可能无解。多给底层题一个输出标签，有一族方法的最坏问数由 $m-1$ 降到 $\lceil\log_2m\rceil$。把出题程序再次当作题目。
+
+[数值] [现树](../experiments/X51/joint.md) 436 个有效式的 1626 个相关对均能同翻，2357 个三元中 `I7` 有两组被 `CN3 TW3` 提前满足。等宽换位保留全部成对结果却消除两组障碍。置入 `Bq` 检出并修复全局支撑与 `LIO` 局部剪枝的次序错误。重放 134 个前提和 79 个支撑。来源扩展后，老奇偶判据在原程序中失效。
+
+[推过] [反射](../experiments/X51/tail.md) 两点白分量双门在 581 个偶数上全过，放大到四组各 105 个偶数失手 7、20、64、68，极限密度 $68/105$。先同址相乘再合计即可恢复。另见[带权短除数的分界](../experiments/X51/jack.md)。[灵感] 首选不逐行取目标的全窗同址估计，次选临界带多块耦合。
+
+[开工](../x/kg/research-X51.md) `python3 x/kg think blind`，`python3 x/kg think blind together o:I7`。[复演](../experiments/X51/RESULTS.md) `sh experiments/X51/replay.sh all`。五组复核，16 份调研，28 预测均结算。
