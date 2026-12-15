@@ -1,0 +1,86 @@
+{
+  "control": {
+    "n": 6,
+    "separate": 30,
+    "shared": 9
+  },
+  "exchange": [
+    {
+      "augmented": [
+        "67/6",
+        "67/6"
+      ],
+      "k": 2,
+      "seed": 11,
+      "unaugmented": [
+        "13/2",
+        "161/24"
+      ]
+    },
+    {
+      "augmented": [
+        "47/6",
+        "47/6"
+      ],
+      "k": 3,
+      "seed": 54,
+      "unaugmented": [
+        "25/6",
+        "23/6"
+      ]
+    },
+    {
+      "augmented": [
+        "131/18",
+        "131/18"
+      ],
+      "k": 3,
+      "seed": 171,
+      "unaugmented": [
+        "7/2",
+        "269/72"
+      ]
+    }
+  ],
+  "shared": [
+    {
+      "N": 6,
+      "k": 2,
+      "m": 2,
+      "mean_H": "1187/1080",
+      "mean_directed": [
+        "187/180",
+        "143/135"
+      ],
+      "population": 54,
+      "q": 4,
+      "samples": 15
+    },
+    {
+      "N": 6,
+      "k": 3,
+      "m": 2,
+      "mean_H": "943/1080",
+      "mean_directed": [
+        "49/72",
+        "943/1080"
+      ],
+      "population": 53,
+      "q": 4,
+      "samples": 15
+    },
+    {
+      "N": 5,
+      "k": 2,
+      "m": 3,
+      "mean_H": "176/75",
+      "mean_directed": [
+        "74/45",
+        "176/75"
+      ],
+      "population": 234,
+      "q": 3,
+      "samples": 10
+    }
+  ]
+}

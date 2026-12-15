@@ -1,0 +1,416 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=26mm,top=25mm,bottom=24mm]{geometry}
+\usepackage{amsmath}
+\usepackage{newtxtext,newtxmath}
+\usepackage{microtype,xcolor}
+\definecolor{ink}{HTML}{102D40}
+\definecolor{teal}{HTML}{006660}
+\definecolor{rulecolor}{HTML}{B2CFCC}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal,bookmarksopen=true,pdfauthor={Goldbach Notes, X71},pdftitle={Sequential product states and optimal particle sampling}]{hyperref}
+\pagestyle{empty}
+\setlength\parindent{0pt}
+\setlength\parskip{6.2pt plus 1pt minus 1pt}
+\setlength{\abovedisplayskip}{8pt}
+\setlength{\belowdisplayskip}{8pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{4pt}
+\renewcommand{\baselinestretch}{1.13}
+\raggedbottom
+\allowdisplaybreaks
+\newcommand{\E}{\mathbb E}
+\newcommand{\R}{\mathbb R}
+\newcommand{\id}{\mathbb I}
+\newcommand{\calF}{\mathcal F}
+\newcommand{\norm}[1]{\lVert#1\rVert}
+\newcommand{\tn}[1]{\norm{#1}_1}
+\newcommand{\hs}[1]{\norm{#1}_2}
+\newcommand{\op}[1]{\norm{#1}_{\mathrm{op}}}
+\DeclareMathOperator{\Tr}{Tr}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\Var}{Var}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\ket}[1]{|#1\rangle}
+\newcommand{\bra}[1]{\langle#1|}
+\newcommand{\ot}{\otimes}
+\newcommand{\explain}[1]{\par\smallskip{\color{teal}\sffamily\bfseries #1}\enspace}
+\newcommand{\topsec}[2]{\clearpage\pdfbookmark[1]{#1. #2}{sec#1}{\color{teal}\sffamily\bfseries\small #1\hspace{1em}\textcolor{rulecolor}{\rule[.4ex]{28mm}{.75pt}}}\par\vspace{1pt}{\LARGE\bfseries\color{ink}#2}\par\medskip}
+\newcommand{\refp}[2]{\hyperlink{#1}{[#2]}}
+\newcommand{\art}[2]{\href{https://arxiv.org/pdf/#1}{#2}}
+\newcommand{\starred}[1]{{\bfseries\color{ink}#1.}\enspace}
+\newcommand{\fin}{\hfill$\square$}
+\begin{document}
+\color{ink}
+\pdfbookmark[1]{Results}{results}
+{\small\sffamily\bfseries\color{teal} QUANTUM INFORMATION \quad / \quad RESEARCH NOTE \quad / \quad X71}\par
+\vspace{8pt}
+{\fontsize{29}{32}\selectfont\bfseries Sequential product states and\\[2pt] optimal particle sampling\par}
+\vspace{4pt}
+{\large\itshape One separable state for all orders of local marginals\par}
+\vspace{8pt}
+{\color{rulecolor}\hrule height .85pt}
+\vspace{7pt}
+
+\starred{Abstract}
+For an arbitrary multipartite state, measure sites one at a time and record each conditional one-site state \emph{before} its own measurement. Mixing the products of these records preserves the one-site marginals exactly. For each fixed set of future sites the sum of squared correlation errors is bounded by the total increase of conditional purity. This gives a dimension-free Hilbert--Schmidt bound over every family of supports, and a square-root error bound for dense local Hamiltonians. Together with the product-state sampling lemma of Bei and Wu \refp{bw}{1}, this gives the exponent $2$ asked for in their final question. We also give a direct proof uniform in temperature and a sharp dimension exponent for two-site trace errors.
+
+\explain{The sampling statement}
+Let $H=\sum_{1\le |e|\le k} h_e$ act on $N$ sites of local dimension $d\ge2$, with one Hermitian term per support and $\op{h_e}\le1$. Let $U$ be a uniformly chosen $q$-subset of the sites, and let $H_U$ contain the terms supported inside $U$. Write $E_0$ for the smallest eigenvalue. For fixed $k\ge2$ and $d$, with probability at least $0.99$,
+\[
+ \boxed{\displaystyle
+   \left|\frac{E_0(H_U)}{q^k}-\frac{E_0(H)}{N^k}\right|
+                          \le \frac{C_{k,d}}{\sqrt q}.}                   \tag{1}
+\]
+Thus $\min(N,\lceil C_{k,d}^2/\epsilon^2\rceil)$ particles suffice. The accuracy exponent is necessary even for scalar local terms. This concerns the amount of input inspected. The induced Hamiltonian can be computationally hard to optimize.
+
+\explain{At one site}
+A single step saves the marginal and then changes the conditioning information for future sites.
+\[
+\underbrace{Z_{<i}}_{\text{past outcomes}}\quad
+\longrightarrow\quad\underbrace{\rho_{i\mid Z_{<i}}}_{\text{store this factor}}
+\quad\longrightarrow\quad\underbrace{Z_i}_{\text{measure site }i}
+\quad\longrightarrow\quad\underbrace{\rho_{J\mid Z_{\le i}}}_{\text{update each future }J}.
+\]
+\explain{Structure of the proof}
+Sections 1--3 prove (1) using \refp{bw}{1}, Lemma 7.1. Sections 4--6 give a second proof, including a common sample for an entire family of Hamiltonians and temperatures. Sections 7--8 show that one can make the root mean square trace error over all pairs $O(\sqrt{d/N})$. Section 9 gives three lower bounds distinguishing input sampling, product-state error and dimension dependence.
+
+\explain{Conventions}
+All spaces are finite dimensional. $\|X\|_p$ is the unnormalized Schatten norm, including the trace norm without a factor $1/2$. Entropy $S$ uses natural logarithms. Constants $C$ without subscripts are absolute. Every displayed assertion concerns existence or sampling unless an algorithm is specified.
+
+\topsec{1}{Record each site before measuring it}
+Fix a permutation, written as $1,\ldots,N$. At site $i$, given the previous classical outcomes $Z_{<i}$, record $\tau_i=\rho_{i\mid Z_{<i}}$, then perform a local measurement. The measurement may depend on that history. Define
+\[
+                 \sigma=\E_Z\bigotimes_{i=1}^N \tau_i .                 \tag{2}
+\]
+This is a mathematical construction using the conditional states of $\rho$. It requires no physical copy of an unknown state. Every single-site marginal is exact, since averaging the outcomes of any local measurement leaves the unmeasured marginal unchanged.
+
+\explain{One measurement}
+Write the current state of site $i$ and any unmeasured set $J$ as $\eta$, its marginals as $A,B$, and $C=\eta-A\otimes B$. Diagonalize $A$ with eigenvalues $\lambda_a$, and use this basis for blocks $C_{ab}$. Let $B_z$ denote the conditional state on $J$. The following measurement depends only on $A$.
+
+\starred{With probability $1/3$}
+Measure in the eigenbasis. Then $B_a-B=C_{aa}/\lambda_a$ for positive probabilities, and the other diagonal blocks vanish by positivity. Hence
+\[
+ \E_{\rm diag}\hs{B_a-B}^2
+ =\sum_{\lambda_a>0}\frac{\hs{C_{aa}}^2}{\lambda_a}
+ \ \ge\ \left(\sum_a\hs{C_{aa}}\right)^2
+ \ \ge\ 2\sum_a\hs{C_{aa}}^2.
+\]
+The last step follows from $\sum_a C_{aa}=0$, so no summand in the norm sum exceeds half the sum.
+
+\starred{With probability $2/3$}
+If the dimension at $i$ is $m$, use the $3^m$ effects $3^{-m}\ket{w}\bra{w}$ where the entries of $w$ independently range over cube roots of unity. They sum to the identity. Each outcome in this branch has probability $3^{-m}$. Distinct ordered pairs $a\ne b$ give distinct characters $\bar w_a w_b$, so
+\[
+ B_w-B=\sum_{a\ne b}\bar w_a w_b C_{ab},\qquad
+ \E_{\rm phase}\hs{B_w-B}^2=\sum_{a\ne b}\hs{C_{ab}}^2 .
+\]
+Combining the branches gives $\hs{C}^2\le\frac32\E_z\hs{B_z-B}^2$ for every $J$ at once. Two real signs would identify the two orientations of an off-diagonal block.
+
+\explain{A fixed target}
+For $i<\min J$, put $C_{i,J}=\rho_{iJ\mid Z_{<i}}-\tau_i\otimes\rho_{J\mid Z_{<i}}$. The conditional state $B_h=\rho_{J\mid Z_{\le h}}$, $0\le h<\min J$, is a matrix martingale. Orthogonality of its Hilbert--Schmidt increments gives
+\[
+ \boxed{\displaystyle\sum_{i<\min J}\E\hs{C_{i,J}}^2
+    \le \tfrac32\big(\E\tr B_{\min J-1}^2-\tr\rho_J^2\big)
+    \le\tfrac32(1-\tr\rho_J^2).}                                       \tag{3}
+\]
+The same sequence of outcomes works for all future subsets. One may take the partial trace onto a given subset either before or after applying a measurement to a different site.
+\topsec{2}{A single state for every family of marginals}
+For any $k$-uniform family $\calF$ of supports, let $\partial\calF$ consist of all distinct $(k-1)$-sets obtained by deleting one site from a member. The following statement is deterministic.
+
+\starred{Theorem 1}
+The single separable state (2) using the measurements of Section 1 satisfies, simultaneously for all $2\le k\le N$ and all families $\calF$,
+\[
+ \boxed{\displaystyle
+    \left(\sum_{I\in\calF}\hs{\rho_I-\sigma_I}^2\right)^{1/2}
+       \le \sqrt{3/2}\,(k-1)\sqrt{|\partial\calF|}.}                     \tag{4}
+\]
+For the full family one can replace $|\partial\calF|$ by $\binom{N-1}{k-1}$. Neither the local dimensions nor an assumption of permutation symmetry enter this estimate.
+
+\explain{Proof}
+For $I=\{i_1<\cdots<i_k\}$ and $J_t=\{i_{t+1},\ldots,i_k\}$ we have the exact formula
+\[
+  \rho_I-\sigma_I =
+       \sum_{t=1}^{k-1}\E\left[
+             \left(\bigotimes_{a<t}\tau_{i_a}\right)\otimes C_{i_t,J_t}
+                        \right].                                       \tag{5}
+\]
+Indeed, telescope from the original joint marginal to the product. After replacing the joint state on $\{i_t\}\cup J_t$ by $\tau_{i_t}$ times its marginal on $J_t$, advance the conditioning history from $Z_{<i_t}$ to $Z_{<i_{t+1}}$. All factors already extracted, including $\tau_{i_t}$, are measurable before the first of these measurements. Averaging the later history leaves the expression unchanged. This identity uses the time at which each factor is saved.
+
+Fix $t$ and group the supports by $D=I\setminus\{i_t\}$. Within one group the first $t-1$ elements of $D$ are the earlier sites, and the rest give a common target $J_t$. Each possible insertion $i_t$ precedes $\min J_t$. By Jensen, multiplicativity of the Hilbert--Schmidt norm and $\hs{\tau_i}\le1$, the sum of squared norms of the $t$-th term in (5) over this group is at most $3/2$ by (3). Sum over groups and apply the triangle inequality in the Euclidean sum over $I$.
+
+For the full family, write $D=\{d_1<\cdots<d_{k-1}\}$ and $d_0=0$. A group is nonempty exactly when $d_t\ge d_{t-1}+2$. Subtracting one from $d_t,\ldots,d_{k-1}$ identifies these groups bijectively with the $(k-1)$-subsets of $[N-1]$.\fin
+
+\explain{Weighted pairs}
+For any nonnegative weights, the same argument before summing over targets gives
+\[
+ \sum_{i<j}w_{ij}\hs{\rho_{ij}-\sigma_{ij}}
+ \le \sqrt{3/2}\sum_j\sqrt{1-\tr\rho_j^2}\left(\sum_{i<j}w_{ij}^2\right)^{1/2}.
+\]
+Thus a star can place its centre last, and a $D$-regular graph pays $O(D^{-1/2})$ per edge. The order can be fixed before the state is constructed. Sections 7--8 give a different choice of state for a sharper dimension dependence in trace norm.
+
+\topsec{3}{From local errors to ground states}
+Let $H=\sum_{I\in\calF}h_I$ have one Hermitian term per support, identities on all other sites being implicit. Write $P(H)$ for the least energy over product states. Their factors may be mixed. Apply Theorem 1 to a ground state of $H$. Each product in (2) has energy at least $P(H)$, so Cauchy--Schwarz gives
+\[
+  0\le P(H)-E_0(H)
+   \le \sqrt{3/2}\,(k-1)
+             \left(|\partial\calF|\sum_{I\in\calF}\hs{h_I}^2\right)^{1/2}.       \tag{6}
+\]
+Only the local dimensions enter $\hs{h_I}$. A nonuniform family is handled by summing over its layers, since (2) works for all of them, including the exact singleton layer. With $m$ terms of order $k$, bounded by one in operator norm, the bound is $O_{k,d}(\sqrt{mN^{k-1}})$. Compare the $O_{k,d}(m^{2/3}N^{(k-1)/3})$ bound in \refp{berg}{2}. Sparse instances can always use the trivial range bound.
+
+\explain{Temperature}
+The same error bounds the difference between the minima of $\tr H\rho-T S(\rho)$ over product states and arbitrary states, for every $T\ge0$. Apply (2) to a minimizing state. The previous measurement record is obtained by a channel on the preceding particles only. Data processing for mutual information and the entropy chain rule imply
+\[
+  \E \sum_{i=1}^N S(\tau_i)=\sum_{i=1}^N S(Q_i\mid Z_{<i})
+    \ \ge\ \sum_{i=1}^N S(Q_i\mid Q_{<i})=S(\rho).                       \tag{7}
+\]
+In this argument the entropy is averaged over the individual product states. The entropy of their mixture alone would give no such conclusion.
+
+\explain{Short proof of (1)}
+For any restriction to $a$ particles, sum (6) over all orders up to $k$. Since the norm of an order-$j$ local term is at most $d^{j/2}$ in Hilbert--Schmidt norm, the deterministic discrepancy is at most $c_k d^{k/2}a^{k-1/2}$. On the event of \refp{bw}{1}, Lemma 7.1, equation (39), of probability at least $0.99$,
+\[
+ \left| P(H_U)/q^k-P(H)/N^k \right|\le C_k d^{k/2}/\sqrt q .
+\]
+It suffices to apply that result to the top layer. Lower orders alter each normalized value by at most $O_k(1/a)$. Applying the deterministic estimate to $a=q,N$ proves (1). If $q<k$, changing the constant and bounding the total norm suffices.\fin
+
+\explain{Why an induced sample is enough}
+The only random input in this argument is the approximation for product states. The cost of replacing the actual ground state is of the same order at the sample size as the sampling error itself. Section 9 gives separate lower bounds for the two scales.
+\topsec{4}{A one-sided estimate in trace norm}
+A second construction uses a fixed weighted complex projective $3$-design at each site. For dimension $m$, write $P=\ket{z}\bra{z}$ for a rank-one projector with design law $\nu$. Its first three tensor moments are the Haar moments. The $r$-th is the sum of permutations on $r$ factors divided by $m(m+1)\cdots(m+r-1)$, by unitary invariance on the symmetric subspace and trace normalization. A finite design follows by convexity in the finite real space of Hermitian matrices on that subspace. Use the measurement $mP\,\dd\nu(P)$. The next moment argument has a direct precedent in \refp{haar}{5}.
+
+Write $C=\eta-A\otimes B$ as in Section 1. For any Hermitian $V$ put $X=V-\id\otimes\Tr_A V/m$ and $X_P=(\bra{z}\otimes\id)X(\ket{z}\otimes\id)$. Both $\eta$ and $A\otimes B$ yield the same actual outcome law, denoted by $\E_z$. The second moment gives
+\[
+       \tr VC=(m+1)\E_z\tr X_P(B_z-B).                                 \tag{8}
+\]
+For any positive semidefinite $G$, put $T_G=\Tr_A(X(\id\otimes G)X)$. The third moment gives
+\[
+ m\E_\nu P\otimes X_P G X_P
+ =\frac{\id\otimes T_G+X(\id\otimes G)X+L}{(m+1)(m+2)},
+ \qquad L_{ij}=\sum_a X_{aj} G X_{ia}.                                  \tag{9}
+\]
+Indeed, pair $z_i z_b z_e$ with $\bar z_j\bar z_a\bar z_c$ against $X_{ab}G X_{ce}$. Three permutations vanish by $\Tr_A X=0$ and the other three give the displayed terms. For $v=(v_i)$, Cauchy--Schwarz applied to $\sum_{ija}\langle G^{1/2}X_{ja}v_i,G^{1/2}X_{ia}v_j\rangle$ gives $|\langle v,Lv\rangle|\le\langle v,(\id\otimes T_G)v\rangle$.
+
+\explain{A dimension bound}
+Set $V=\operatorname{sign}C$ and $G=\id$. Then $\op{X}\le2$ and $T_G=\Tr_A V^2-(\Tr_A V)^2/m\preceq m\id$. Measure the spectrum of $X_P$ on the second subsystem and let $p,q$ be the joint laws from $\eta,A\otimes B$. The observed eigenvalue $v$ has second moment at most $2/(m+1)$ under both laws by (9). Its mean difference is $\tn{C}/(m+1)$ by (8). For $q_t=q+t(p-q)$, Cauchy--Schwarz bounds the squared mean difference by $\frac{2}{m+1}\sum(p-q)^2/q_t$. Integrating with weight $1-t$ and using data processing yields
+\[
+   \tn C^2\le4(m+1)D(p\Vert q)
+       \le 4(m+1)\big(S(B)-\E_z S(B_z)\big).                            \tag{10}
+\]
+Here $\int_0^1 (1-t)\sum(p-q)^2/q_t\,\dd t=D(p\Vert q)$ by Taylor's formula. Zero atoms can be removed, with endpoint values taken by limits.
+
+For a fixed $J$ the right side telescopes as in (3), with entropy budget $S(\rho_J)\le |J|\log d$. Repeating the grouping in (5) and using trace norm one of the earlier factors, the all-support bound is
+\[
+  \left(\binom Nk^{-1}\sum_{|I|=k}\tn{\rho_I-\sigma_I}^2\right)^{1/2}
+       \le 2\sqrt{\frac{(d+1)k\log d}{N}}\sum_{s=1}^{k-1}\sqrt s.         \tag{11}
+\]
+The measurement here differs from Section 1. Within either construction the state is fixed for every support family and every order.
+
+\topsec{5}{A sample for all temperatures}
+Let $W^\ell(\mathbf x)$, $1\le\ell\le L$, be Hermitian interactions on ordered $k$-tuples, of operator norm at most one and zero on tuples with repetitions. Embed each in the stated order. For a set $A$ with $a=|A|$, a real vector $\|\beta\|_1\le1$ and $T\ge0$, put
+\[
+ H_A(\beta)=a^{-k}\sum_{\mathbf x\in A^k,\ell}\beta_\ell W^\ell(\mathbf x),
+ \qquad F_A(\beta,T)=\max_\rho\{\tr H_A(\beta)\rho+T S(\rho)/a\}.
+\]
+We maximize for convenience. Write $P_A$ for the same maximum over products of local density matrices and $\mu_A$ for averaging over vertices. The entropy is normalized per site.
+
+\starred{Theorem 2}
+For one uniform $q$-subset $U$ of $V=[N]$, $2\le k\le q\le N$,
+\[
+ \boxed{\displaystyle
+ \E\sup_{\beta,T}|F_U(\beta,T)-F_V(\beta,T)|
+       \le C k^{3/2}\sqrt{d\log(2Ld^{k-1})/q}.}                         \tag{12}
+\]
+The bound holds also for $P$. Indeed, for a maximizing state, (7) and (11) imply
+$0\le F_A-P_A\le C k^2\sqrt{d\log d/a}$, since each unordered support gets weight at most $k!/a^k$ and there are $\binom ak$ supports. This is absorbed by (12). For (1), take $L=1$, place the negative of each top-order term on its increasing tuple, and use the lower-order norm bound from Section 3.
+
+\explain{Reduce the product problem to a one-site response}
+Write a product labelling as $f(x)$ with positive trace-one matrices at each vertex. For each position $r$, define a class of tests $h_r(x)$ by
+\[
+  \tr(h_r(x)D)=\E_{\mathbf y}\sum_\ell\beta_\ell\tr\left[
+ W^\ell(y_1,\dots,x,\dots,y_k)\bigotimes_{j=1}^k D_j\right],
+ \quad D_r=D,\quad D_j=u_j(y_j)\quad(j\ne r).
+\]
+Use independent uniform $y_j$ in $U$ before $r$ and in $V$ after it. Allow arbitrary positive labels $u_j$ of trace at most one, separately for each slot. Take $\mathcal H$ to be the convex hull of all sums $\sum_r h_r$ with independent choices for the tests, including $\beta$.
+
+For any product labels $f,g$ on $U,V$, telescope the energy discrepancy by changing one slot at a time. It is bounded above by $\sup_{h\in\mathcal H}\{\mu_U\tr(hf)-\mu_V\tr(hg)\}$. Add the corresponding entropy difference. For fixed $f$, the expression is convex in $g$ and affine in $h$. Compact convex minimax exchanges the infimum over $g$ with the supremum over $h$. Maximizing over $f$ now separates all vertices. The reverse inequality follows from the same tests with signs reversed. Thus
+\[
+ \sup_{\beta,T}|P_U-P_V|\le\sup_{h\in\mathcal H,T\ge0}
+   |(\mu_U-\mu_V)\psi_T(h)|,\quad
+ \psi_T(D)=T\log\left(d^{-1}\tr e^{D/T}\right).                         \tag{13}
+\]
+The function is the maximal one-site score plus $T$ times $S(\tau)-\log d$. Its value at zero temperature is $\lambda_{\max}(D)$. Both sides use the same label in all slots.
+\topsec{6a}{Exchange a fraction of the differing pairs}
+\explain{Symmetrization without replacement}
+By Jensen, replace $\mu_V$ outside the response in (13) by the average on an independent $q$-subset $U'$, keeping the original tests. Match the $M=|U\setminus U'|$ discrepant vertices of each sample uniformly in pairs. Ignore $M=0$. Select $s=\lceil M/k\rceil$ pairs uniformly. The full difference sum is the expected selected sum times $M/s$. Move the supremum inside this expectation.
+
+For slots before $r$ in each test, enlarge the summation set from $U$ to $U$ plus the $s$ selected partners, keeping denominator $q$. Zero labels are allowed, so this class $\mathcal H^+$ contains the original one. It is invariant under independent swaps of the selected pairs. Given the intersection, unselected oriented pairs and selected unordered pairs, the orientations are independent fair signs. This is the augmented-sample idea used in \refp{bk}{4}, Lemma 2.7. Here the expansion costs at most $(1+s/q)^{k-1}\le e^2$.
+
+Split the two sides of the signed differences, then split an absolute supremum into two one-sided suprema. Writing $X_i$ for the first members with random orientations and $\epsilon_i$ for fresh independent signs, the result is bounded in expectation by the average of
+\[
+       \frac{4M}{sq}\E_\epsilon\sup_{h\in\mathcal H^+,T\ge0}
+                            \sum_{i=1}^s\epsilon_i\psi_T(h(X_i)).        \tag{14}
+\]
+Every expanded $h$ has operator norm at most $B=e^2 k$.
+
+\explain{One extra Gaussian for temperature}
+For fixed $T$, $\psi_T$ is 1-Lipschitz in operator norm. For $\op D\le B$ the negative temperature derivative is $D_{\rm rel}(e^{D/T}/\tr e^{D/T}\Vert \id/d)$, bounded by $\min(\log d,B^2/(2T^2))$. For the second bound, set $a(t)=\log(d^{-1}\tr e^{tD})$. The entropy difference is $ta'(t)-a(t)$ at $t=1/T$, with derivative $ta''(t)\le tB^2$ by the variance formula. Denote the integral of the minimum from zero to $T$ by $u(T)$. Then $u(\infty)=B\sqrt{2\log d}$ and
+\[
+        |\psi_T(D)-\psi_{T'}(D')|\le\hs{D-D'}+|u(T)-u(T')|.
+\]
+Let $E_a$ be a real Hilbert--Schmidt orthonormal basis of Hermitian $d$-by-$d$ matrices. Replace signs in (14) by standard Gaussians at cost $\sqrt{\pi/2}$ by Jensen conditional on their signs. By the last display, the increments of that Gaussian process have second moments bounded by those of
+\[
+   \sqrt2\left(\sum_{i,a}g_{ia}\tr(E_a h(X_i))+\sqrt s\,g_0 u(T)\right)    \tag{15}
+\]
+with independent standard Gaussians. Sudakov--Fernique therefore bounds the expected supremum by that of (15). Compactness follows by taking $\psi_\infty(D)=\tr D/d$. The extra direction costs at most $C B\sqrt{s\log d}$ in expectation.
+
+\topsec{6b}{Sum the matrix directions before taking norms}
+The first term in (15) is linear in $h$. Thus the convex hull can be dropped, the sum separated into $k$ positions, and the supremum moved inside each average over the other sites. For fixed other indices move the selected position to the first tensor factor. Let $W_i^\ell$ denote the resulting ordered interaction with $X_i$ inserted, and put
+\[
+          D_{ia}^\ell=\Tr_1\big((E_a\otimes\id)W_i^\ell\big).
+\]
+Each coefficient is Hermitian. Expanding $W_i^\ell=\sum_a E_a\otimes D_{ia}^\ell$, orthonormality gives the useful identity
+\[
+             \boxed{\displaystyle
+   \sum_a (D_{ia}^\ell)^2=\Tr_1[(W_i^\ell)^2]\preceq d\id.}               \tag{16}
+\]
+Since the product of the other labels has trace norm at most one and $\|\beta\|_1\le1$, this part of the supremum costs at most
+\[
+  \E\max_{\ell\le L}\left\|\sum_{i,a}g_{ia}D_{ia}^\ell\right\|_{\mathrm{op}}
+                   \le C\sqrt{sd\log(2Ld^{k-1})}.
+\]
+For the last step put the $L$ sums on a block diagonal. Equation (16) bounds the norm of the sum of squared coefficients by $sd$ in dimension $Ld^{k-1}$.
+
+\explain{Gaussian estimates used here}
+If $Z=\sum_j g_j A_j$ in dimension $D$, with Hermitian $A_j$ and $\op{\sum_j A_j^2}\le v$, Gaussian integration by parts gives
+\[
+ \E\tr Z^{2p}=\sum_j\sum_{a=0}^{2p-2}
+        \E\tr(A_j Z^a A_j Z^{2p-2-a})
+       \le (2p-1)v\,\E\tr Z^{2p-2}.
+\]
+Here the sum runs over all $j$ and $0\le a\le 2p-2$. In the eigenbasis of $Z$, apply weighted arithmetic--geometric mean to $|\lambda_b|^a|\lambda_c|^{2p-2-a}$ and use the symmetric weights $|(A_j)_{bc}|^2$. The case $p=1$ is immediate. Iterate with $p=\lceil\log(2D)\rceil$.
+
+For completeness, for independent centred finite Gaussian processes $X,Y$, interpolate $\sqrt{1-t}X+\sqrt tY$ and take the expectation of $\lambda^{-1}\log\sum_i e^{\lambda x_i}$. Gaussian integration by parts gives the derivative
+\[
+  \frac{\lambda}{4}\E\sum_{ij} p_i p_j
+        \big(\E(Y_i-Y_j)^2-\E(X_i-X_j)^2\big),
+\]
+where $p_i$ are the exponential weights. If the increments are ordered this is nonnegative. Taking $\lambda\to\infty$ and then a dense union of finite sets proves the comparison in Section 6.
+
+\explain{Finish}
+The $k$ positions and the bounded expansion factor cost at most $Ck$. Use $M/\sqrt s\le\sqrt{kq}$ in (14). This proves (12), including the supremum over all temperatures on one sample.\fin
+\topsec{7}{A two-sided estimate for pairs}
+The logarithm of the local dimension in (11) can be removed for pairs. We give a weighted statement in which the choice of state does not depend on the weights.
+
+\starred{Theorem 3}
+For local dimensions at most $d$, a single fully separable $\sigma$ with exact single-site marginals satisfies, for every nonnegative set of pair weights with $w_j^*=\max_{i\ne j} w_{ij}$,
+\[
+ \boxed{\displaystyle
+   \sum_{i<j}w_{ij}\tn{\rho_{ij}-\sigma_{ij}}^2
+      \le 116\sqrt d\sum_j w_j^*(\tr\sqrt{\rho_j}-1)
+      \le 116d\sum_j w_j^*.}                                           \tag{17}
+\]
+Use a uniform random order and the fixed design of Section 4, mixing over both order and outcomes in (2). This state also satisfies (7) in the sense of its path decomposition.
+
+\explain{A square-root potential}
+For the pair $\eta$ of Section 4, put $\delta_{A\to B}=\tr\sqrt B-\E_z\tr\sqrt{B_z}$ and $Y_z=\sqrt{B_z}-\sqrt B$. On the support of $B$,
+\[
+       \E_z\tr B^{-1/2}Y_z^2=2\delta_{A\to B}.
+\]
+This follows by expanding the square and using $\E_z B_z=B$. In $B_z-B=Y_z\sqrt{B_z}+\sqrt B Y_z$, apply the Hilbert--Schmidt inequality to the traces of
+$(B^{-1/4}Y_z)(\sqrt{B_z} X_P B^{1/4})$ and $(Y_z B^{-1/4})(B^{1/4}X_P\sqrt B)$. This gives
+\[
+  |\E_z\tr X_P(B_z-B)|^2
+   \le4\delta_{A\to B}\,\E_z\tr G X_P(B_z+B)X_P,\qquad G=\sqrt B.
+\]
+
+For a Hermitian $V$ set $V_0=\Tr_A V/m$, $h=\op V$, $u^2=\tr B V_0 G V_0$, and
+$R(V)=\tr[(\id\otimes B)V(\id\otimes G)V]$. Orthogonal projection gives $R(X)=R(V)-m u^2$. Take traces of (9) against $\eta$ and $A\otimes B$. Together the first and third terms of its numerator contribute at most $4R(X)$. For its middle term, the product state contributes at most $R(X)$ since $A\preceq\id$. The state $\eta$ contributes at most $(h+u)^2$ by the triangle inequality for $\hs{(\id\otimes G^{1/2})X\sqrt\eta}$. Thus the combined numerator is bounded by
+\[
+   5(R(V)-m u^2)+(h+u)^2\le5R(V)+\frac{5m}{5m-1} h^2.
+\]
+By (8), keeping the factor $(m+1)/(m+2)$, we conclude
+\[
+        |\tr VC|^2\le4\big(5R(V)+\op V^2\big)\delta_{A\to B}.             \tag{18}
+\]
+This estimate will be used twice with different entries of the same witness. No change to the measurement is involved.
+
+\topsec{8}{Assign each matrix entry to a direction}
+Let $U=\operatorname{sign}C$. In eigenbases of $A,B$ write the positive eigenvalues as $\mu_i,\lambda_a$, extending the witness by zero outside the joint support. Split $U=V+W$ into Hermitian matrices by
+\[
+      V_{ia,jb}=U_{ia,jb}\,{\bf1}_{\lambda_a\lambda_b\le\mu_i\mu_j}.
+\]
+Use (18) on $V$ and use it with the two sites exchanged on $W$. By the indicated inequality, then H\"older with exponents $4/3,4$ and the row and column square sums of $U$,
+\begin{align*}
+ R(V)&=\sum_{ia,jb}|V_{ia,jb}|^2\lambda_a\sqrt{\lambda_b}\\
+ &\le\sum_{ia,jb}|U_{ia,jb}|^2(\lambda_a^{3/4}\mu_i^{1/4})(\lambda_b\mu_j)^{1/4}\\
+ &\le\left(\sum_{ia}\lambda_a\mu_i^{1/3}\right)^{3/4}
+                 \left(\sum_{jb}\lambda_b\mu_j\right)^{1/4}\le\sqrt d .
+\end{align*}
+The reversed estimate for $W$ is identical.
+
+\explain{The norm of the mask}
+Sort the columns by descending $\mu_j/\lambda_b$. The mask keeps a prefix of length $r$ in each row. With $M\le d^2$ columns, it equals $h(r-j)$ on column number $1\le j\le M$, where $h$ is the indicator of $[0,M-1]$ modulo $2M$. Each Fourier mode multiplies the matrix on the left and right by diagonal unitaries. The complementary mask has the same absolute Fourier coefficients. For $M\ge2$,
+\begin{align*}
+ \max(\op V,\op W)&\le\|\widehat h\|_1
+  =\tfrac12+\sum_{\substack{1\le l<2M\\l\ \mathrm{odd}}}
+                  \frac{1}{2M\sin(\pi l/(2M))}\\
+ &\le\tfrac12+\frac{1}{M\sin(\pi/(2M))}
+                   +\pi^{-1}\log\cot(\pi/(2M))\le1.1+\tfrac23\log d.
+\end{align*}
+Keep the two end terms and bound the other midpoints by half the integral of the convex function $1/\sin(\pi x)$ on $[1/M,1-1/M]$. The last step uses $M\sin(\pi/(2M))\ge\sqrt2$. For $M=1$ the norm is one. Maximizing $(1.1+2x/3)^2e^{-x/2}$ over $x\ge0$ gives less than $9/4$. Equation (18) therefore gives
+\[
+        \tn C^2\le58\sqrt d\,(\delta_{A\to B}+\delta_{B\to A}).
+\]
+
+\explain{Average the next choice}
+Condition on the measured prefix and its outcomes. The next site is uniform among the remaining set $R$. By (5) and Jensen, we can pay each pair's squared error when it is first touched. Its conditional probability of being touched is $2/|R|$. Thus the expected charge this step is at most
+$116\sqrt d\,|R|^{-1}\sum_{i\in R}\sum_{j\in R\setminus\{i\}} w_j^*\delta_{i\to j}$.
+Apart from $116\sqrt d$ this is at most the expected decrease of $\sum_{j\in R}w_j^*(\tr\sqrt{\rho_{j\mid\rm prefix}}-1)$. Removing the measured site only increases the decrease. Summing proves (17).\fin
+\topsec{9}{Three obstructions to a smaller error}
+\explain{Particle sampling}
+Even if an estimator can process the whole induced subinstance in any way, $\Omega_k(\epsilon^{-2})$ sampled particles are necessary in the worst case. See also \refp{bw}{1}, Corollary A.6, for a query-model lower bound. Choose labels $b_i\in\{-1,1\}$ and set each $k$-term equal to $(k^{-1}\sum_{i\in e}b_i)\id$. The normalized energy is $\binom Nk N^{-k}\bar b$.
+
+Take two independent-label priors with means $\pm\delta$ where $\delta=8k!\epsilon\le1/2$. For sufficiently large $N$, the prefactor is at least $1/(2k!)$, and the population mean $\bar b$ differs from its prior mean by at most $\delta/2$ with probability at least $0.99$. An additive $\epsilon$ estimator successful with probability $0.99$ for each instance thus distinguishes these experiments with probability at least $0.98$. Reveal even the $q$ sampled labels themselves. They remain independent under each prior, giving relative entropy $q\delta\log((1+\delta)/(1-\delta))\le4q\delta^2$. For $q\le1/(32\delta^2)$ Pinsker gives total variation at most $1/4$, a contradiction.
+
+\explain{Product energy}
+Take $n$ a power of two, with $n$ qubits on each side. Write $J_{ij}=(-1)^{i\cdot j}$ for the binary Walsh matrix, so $JJ^\top=n\id$. With Pauli matrices $X,Y,Z$ maximize
+\[
+ K=\sum_{i,j}J_{ij}X_i X'_j+\sqrt n\sum_{v=1}^{2n}Z_v
+   =\sum_{i,j}\big(J_{ij}X_i X'_j+(Z_i+Z'_j)/\sqrt n\big).
+\]
+Each term has norm at most three. For a product state let $x_i=\langle X_i\rangle$ and define $x'_j$ likewise. Then $x^\top Jx'\le\sqrt n(\norm x^2+\norm {x'}^2)/2$ and $\langle Z_i\rangle\le1-x_i^2/2$. Thus the product maximum is $2n^{3/2}$, attained by the all-zero state.
+
+Apply the commuting gates $\exp(-\mathrm i\theta J_{ij}Y_i X'_j/\sqrt n)$ to that state. Put $c=\cos(2\theta/\sqrt n)$ and $s=\sin(2\theta/\sqrt n)$. Conjugating $Z_v$ gives expectation $c^n$, since any sine term leaves a transverse Pauli at a distinct neighbour. For $X_iX'_j$ only row $i$ acts and only the sine from column $j$ survives. This leaves $J_{ij}s c^{n-1}Z_i$. Hence
+\[
+ n^{-3/2}\langle K\rangle=2c^n+\sqrt n\,s c^{n-1}
+       \longrightarrow (2+2\theta)e^{-2\theta^2}>2\qquad(\theta=1/5).
+\]
+Negate and divide by three. Padding every edge by identities on its $k$-supersets and dividing by $\binom k2$ gives a unit-term gap $\Omega_k(N^{k-1/2})$ for every fixed $k\ge2$.
+
+\explain{Dimension}
+Partition $N$ sites into blocks of $d$ when $d\mid N$. Use the fully antisymmetric state on each block, independently. On each within-block pair, swap has expectation $-1$, versus $\tr(AB)\ge0$ on a product and hence a nonnegative expectation on a separable state. The root mean square error is at least $\sqrt{(d-1)/(N-1)}$. This proves sharpness for that metric.
+
+\topsec{10}{A common prefix and relation to prior work}
+\explain{One common prefix}
+In the setting of Brand\~ao and Harrow \refp{bh}{3}, Theorem 17, let $1\le t\le N-k$. Choose a random ordered prefix $J$ of length $m$ disjoint from a random ordered $k$-tuple $I$. Measure $J$ by a fixed complex projective $4$-design at every site as in their Lemma 16. This includes the moments used in (8)--(10). Write $z$ for its outcomes. Some $m\in\{0,\ldots,t-1\}$ satisfies
+\[
+ \left(\E_{I,J,z}
+   \left\|\rho_{I\mid z}-\bigotimes_{i\in I}\rho_{i\mid z}\right\|_1^2
+                         \right)^{1/2}
+   \le 2\sqrt{\frac{(d+1)\log d}{t}}\sum_{s=1}^{k-1}\sqrt s .            \tag{19}
+\]
+Choose $m$ uniformly from the indicated range. At a split leaving an ordered suffix of size $s$, fix only that suffix. Marginalizing the earlier members of $I$, the prefix $J$ and the split site have the distribution of the first $m+1$ sites of a uniform permutation of the complement of the suffix. Apply (10) at the split. Summing over $m$ along the same permutation telescopes the conditional entropy of the suffix, at most $s\log d$. Divide by $t$, take the square root and sum over the splits by the triangle inequality. Some fixed $m$ meets the bound.
+
+This gives a polynomial dependence for the trace-norm question following (20) in \refp{bh}{3}. Every factor in (19) uses the same past. For (2), the past differs from site to site. That difference allows a single separable state on the entire system and avoids losing the measured sites. The accuracy exponent in (1) addresses the question in \refp{bw}{1}, p.\ 32. These are mathematical comparisons with the indicated versions.
+
+\explain{Sources and scope}\par
+\begingroup\small
+\hypertarget{bw}{[1]} X. Bei and W. Wu, \art{2611.03468}{\emph{The Optimizer's Windfall}}, arXiv:2611.03468. Lemma 7.1, Theorem 6, Section 8 and Corollary A.6. Only the short route in Section 3 uses their product-state sampling lemma.
+
+\hypertarget{berg}{[2]} T. Bergamaschi, \art{2210.08680}{\emph{Improved Product-State Approximation Algorithms for Quantum Local Hamiltonians}}, arXiv:2210.08680, Theorems 2.1--2.2 and Section 4.
+
+\hypertarget{bh}{[3]} F. Brand\~ao and A. W. Harrow, \art{1310.0017}{\emph{Product-state Approximations to Quantum Ground States}}, arXiv:1310.0017, Theorems 3 and 17 and Lemma 16.
+
+\hypertarget{bk}{[4]} I. Bender and R. Krauthgamer, \art{2611.03205}{\emph{Optimal Sample Complexity for Max-Cut}}, arXiv:2611.03205, Lemma 2.7. The swap-invariant enlargement in Section 6 follows their method.
+
+\hypertarget{haar}{[5]} Agentic Information Theory, \href{https://github.com/gokhanmergen/agentic-information-theory/blob/a371129883e322271c724a97304bbce1ddf54378/attempts/quantum-squashed-entanglement-faithfulness/2026-12-03-codex-attack-squashed.md}{\emph{Quantum squashed entanglement faithfulness}}, 3 December 2026, commit a371129, Claims 1--2. This research note, marked unverified, uses a spherical score and relative entropy interpolation. Sections 4 and 7 include the moment calculations used here.
+\endgroup
+\end{document}

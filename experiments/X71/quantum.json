@@ -1,0 +1,82 @@
+{
+  "sharp": {
+    "complex_increment": 0.0416666667,
+    "correlation_hs_squared": 0.0625,
+    "real_sign_increment": 0
+  },
+  "trials": [
+    {
+      "dims": [
+        2,
+        2
+      ],
+      "entropy": 0.0,
+      "groups": 1,
+      "max_identity_residual_below": 3e-09,
+      "name": "bell-i",
+      "root_purity": 1.0
+    },
+    {
+      "dims": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "entropy": 0.0,
+      "groups": 79,
+      "max_identity_residual_below": 3e-09,
+      "name": "ghz",
+      "root_purity": 1.0
+    },
+    {
+      "dims": [
+        2,
+        2,
+        2
+      ],
+      "entropy": 0.0,
+      "groups": 8,
+      "max_identity_residual_below": 3e-09,
+      "name": "w",
+      "root_purity": 1.0
+    },
+    {
+      "dims": [
+        2,
+        2,
+        2
+      ],
+      "entropy": 0.54733622,
+      "groups": 8,
+      "max_identity_residual_below": 3e-09,
+      "name": "product",
+      "root_purity": 0.66911274
+    },
+    {
+      "dims": [
+        2,
+        2,
+        2,
+        2
+      ],
+      "entropy": 2.29880251,
+      "groups": 79,
+      "max_identity_residual_below": 3e-09,
+      "name": "qubit_mix",
+      "root_purity": 0.12097026
+    },
+    {
+      "dims": [
+        3,
+        2,
+        3
+      ],
+      "entropy": 2.41889956,
+      "groups": 8,
+      "max_identity_residual_below": 3e-09,
+      "name": "transfer",
+      "root_purity": 0.10503237
+    }
+  ]
+}

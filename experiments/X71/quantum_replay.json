@@ -1,0 +1,60 @@
+{
+  "ic": {
+    "basis_units": 16,
+    "coordinates_verified": 256
+  },
+  "incidence": {
+    "tested_triples": 680
+  },
+  "limit": 2.215479231327926,
+  "original": [
+    {
+      "gap_over_product": 0.231540330314,
+      "n": 1,
+      "scaled_energy": 2.231540330314,
+      "state_dimension": 4,
+      "theta": 0.2
+    },
+    {
+      "gap_over_product": 0.223226825587,
+      "n": 2,
+      "scaled_energy": 2.223226825587,
+      "state_dimension": 16,
+      "theta": 0.2
+    },
+    {
+      "gap_over_product": 0.219285865219,
+      "n": 4,
+      "scaled_energy": 2.219285865219,
+      "state_dimension": 256,
+      "theta": 0.2
+    },
+    {
+      "gap_over_product": 0.217366178588,
+      "n": 8,
+      "scaled_energy": 2.217366178588,
+      "state_dimension": 65536,
+      "theta": 0.2
+    }
+  ],
+  "other_failures": {
+    "averaging_marginals_first": 1,
+    "blind_axis_all_pairs": 1,
+    "exact_readout_mean_trace_distance": "1/32",
+    "exact_readout_pairs_affected": 63
+  },
+  "removed_sign_orthogonality": {
+    "explicit_product_against_all_ones": 2.5,
+    "n": 4,
+    "scaled_energy": 2.219285865219,
+    "state_dimension": 256,
+    "theta": 0.2
+  },
+  "transfer": {
+    "gap_over_product": 0.181866426462,
+    "n": 4,
+    "scaled_energy": 2.181866426462,
+    "state_dimension": 256,
+    "theta": 0.125
+  }
+}

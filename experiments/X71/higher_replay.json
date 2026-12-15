@@ -1,0 +1,656 @@
+{
+  "cases": [
+    {
+      "K": 2,
+      "kind": "initial",
+      "layers": [
+        {
+          "alpha": 0.54525387,
+          "commutator": 0.0,
+          "gap": 0.06039619,
+          "rank": 2.0,
+          "retained": 0.98547646,
+          "scale": 0.00030124
+        },
+        {
+          "alpha": 1.09050773,
+          "commutator": 0.41954126,
+          "gap": 0.06840266,
+          "rank": 1.0,
+          "retained": 0.07773112,
+          "scale": 0.00783134
+        },
+        {
+          "alpha": 2.18101547,
+          "commutator": 0.0,
+          "gap": 0.06204899,
+          "rank": 0.0,
+          "retained": 0.0,
+          "scale": 1.05e-05
+        }
+      ],
+      "r": 1
+    },
+    {
+      "K": 2,
+      "kind": "initial",
+      "layers": [
+        {
+          "alpha": 0.5,
+          "commutator": 0.0,
+          "gap": 0.09407634,
+          "rank": 1.0,
+          "retained": 0.97414429,
+          "scale": 2.19458722
+        },
+        {
+          "alpha": 1.0,
+          "commutator": 0.0,
+          "gap": 0.10102569,
+          "rank": 0.0,
+          "retained": 0.0,
+          "scale": 0.01414817
+        },
+        {
+          "alpha": 2.0,
+          "commutator": 0.0,
+          "gap": 0.07786265,
+          "rank": 0.0,
+          "retained": 0.0,
+          "scale": 0.0
+        }
+      ],
+      "r": 2
+    },
+    {
+      "K": 2,
+      "kind": "initial",
+      "layers": [
+        {
+          "alpha": 0.3824009,
+          "commutator": 0.0,
+          "gap": 0.04470381,
+          "rank": 2.0,
+          "retained": 0.99631147,
+          "scale": 7.83e-06
+        },
+        {
+          "alpha": 0.76480179,
+          "commutator": 0.43396584,
+          "gap": 0.07459291,
+          "rank": 1.0,
+          "retained": 0.03910084,
+          "scale": 0.00144762
+        },
+        {
+          "alpha": 1.52960359,
+          "commutator": 0.0,
+          "gap": 0.06212218,
+          "rank": 0.0,
+          "retained": 0.0,
+          "scale": 2.7e-07
+        },
+        {
+          "alpha": 3.05920717,
+          "commutator": 0.0,
+          "gap": 0.05646957,
+          "rank": 0.0,
+          "retained": 0.0,
+          "scale": 0.0
+        }
+      ],
+      "r": 1
+    },
+    {
+      "K": 2,
+      "kind": "initial",
+      "layers": [
+        {
+          "alpha": 0.35066317,
+          "commutator": 0.0,
+          "gap": 0.08161755,
+          "rank": 2.0,
+          "retained": 0.9999711,
+          "scale": 0.81416654
+        },
+        {
+          "alpha": 0.70132634,
+          "commutator": 0.41158436,
+          "gap": 0.0887568,
+          "rank": 2.0,
+          "retained": 0.56009776,
+          "scale": 0.04113017
+        },
+        {
+          "alpha": 1.40265267,
+          "commutator": 0.0,
+          "gap": 0.08500584,
+          "rank": 0.0,
+          "retained": 0.0,
+          "scale": 0.00315768
+        },
+        {
+          "alpha": 2.80530535,
+          "commutator": 0.0,
+          "gap": 0.06616634,
+          "rank": 0.0,
+          "retained": 0.0,
+          "scale": 0.0
+        }
+      ],
+      "r": 2
+    },
+    {
+      "K": 3,
+      "kind": "initial",
+      "layers": [
+        {
+          "alpha": 0.3824009,
+          "commutator": 0.0,
+          "gap": 0.10795283,
+          "rank": 2.0,
+          "retained": 0.99622013,
+          "scale": 0.04827638
+        },
+        {
+          "alpha": 0.76480179,
+          "commutator": 0.48075225,
+          "gap": 0.1311108,
+          "rank": 2.0,
+          "retained": 0.15696338,
+          "scale": 6.004e-05
+        },
+        {
+          "alpha": 1.52960359,
+          "commutator": 0.0,
+          "gap": 0.13523011,
+          "rank": 0.0,
+          "retained": 0.0,
+          "scale": 3.006e-05
+        },
+        {
+          "alpha": 3.05920717,
+          "commutator": 0.0,
+          "gap": 0.11733565,
+          "rank": 0.0,
+          "retained": 0.0,
+          "scale": 0.0
+        }
+      ],
+      "r": 1
+    },
+    {
+      "K": 3,
+      "kind": "initial",
+      "layers": [
+        {
+          "alpha": 0.33333333,
+          "commutator": 0.0,
+          "gap": 0.12111415,
+          "rank": 3.0,
+          "retained": 1.0,
+          "scale": 0.40977411
+        },
+        {
+          "alpha": 0.66666667,
+          "commutator": 0.49907665,
+          "gap": 0.14556967,
+          "rank": 1.0,
+          "retained": 0.30745394,
+          "scale": 0.09009765
+        },
+        {
+          "alpha": 1.33333333,
+          "commutator": 0.0,
+          "gap": 0.13876037,
+          "rank": 0.0,
+          "retained": 0.0,
+          "scale": 0.00039781
+        },
+        {
+          "alpha": 2.66666667,
+          "commutator": 0.0,
+          "gap": 0.1122108,
+          "rank": 0.0,
+          "retained": 0.0,
+          "scale": 0.0
+        }
+      ],
+      "r": 3
+    },
+    {
+      "K": 2,
+      "kind": "initial",
+      "layers": [
+        {
+          "alpha": 0.29730178,
+          "commutator": 0.0,
+          "gap": 0.18706112,
+          "rank": 3.0,
+          "retained": 0.99847588,
+          "scale": 6.15e-06
+        },
+        {
+          "alpha": 0.59460356,
+          "commutator": 0.49581111,
+          "gap": 0.2382479,
+          "rank": 1.0,
+          "retained": 0.10147837,
+          "scale": 0.00017844
+        },
+        {
+          "alpha": 1.18920712,
+          "commutator": 0.0,
+          "gap": 0.24604344,
+          "rank": 0.0,
+          "retained": 0.0,
+          "scale": 3.17e-06
+        },
+        {
+          "alpha": 2.37841423,
+          "commutator": 0.0,
+          "gap": 0.207919,
+          "rank": 0.0,
+          "retained": 0.0,
+          "scale": 0.0
+        }
+      ],
+      "r": 1
+    },
+    {
+      "K": 2,
+      "kind": "initial",
+      "layers": [
+        {
+          "alpha": 0.25,
+          "commutator": 0.0,
+          "gap": 0.18833381,
+          "rank": 4.0,
+          "retained": 1.0,
+          "scale": 0.22312942
+        },
+        {
+          "alpha": 0.5,
+          "commutator": 0.47738479,
+          "gap": 0.20708281,
+          "rank": 1.0,
+          "retained": 0.51964574,
+          "scale": 0.11239017
+        },
+        {
+          "alpha": 1.0,
+          "commutator": 0.0,
+          "gap": 0.19930916,
+          "rank": 0.0,
+          "retained": 0.0,
+          "scale": 3.824e-05
+        },
+        {
+          "alpha": 2.0,
+          "commutator": 0.0,
+          "gap": 0.15343953,
+          "rank": 0.0,
+          "retained": 0.0,
+          "scale": 0.0
+        }
+      ],
+      "r": 4
+    },
+    {
+      "K": 2,
+      "kind": "initial",
+      "layers": [
+        {
+          "alpha": 0.24456891,
+          "commutator": 0.0,
+          "gap": 0.16017686,
+          "rank": 3.0,
+          "retained": 0.99990323,
+          "scale": 0.00297061
+        },
+        {
+          "alpha": 0.48913782,
+          "commutator": 0.49646411,
+          "gap": 0.17005051,
+          "rank": 2.0,
+          "retained": 0.21347675,
+          "scale": 0.00022547
+        },
+        {
+          "alpha": 0.97827564,
+          "commutator": 0.0,
+          "gap": 0.22148401,
+          "rank": 0.0,
+          "retained": 0.0,
+          "scale": 1.082e-05
+        },
+        {
+          "alpha": 1.95655127,
+          "commutator": 0.0,
+          "gap": 0.17868055,
+          "rank": 0.0,
+          "retained": 0.0,
+          "scale": 0.0
+        },
+        {
+          "alpha": 3.91310254,
+          "commutator": 0.0,
+          "gap": 0.14040753,
+          "rank": 0.0,
+          "retained": 0.0,
+          "scale": 0.0
+        }
+      ],
+      "r": 1
+    },
+    {
+      "K": 2,
+      "kind": "initial",
+      "layers": [
+        {
+          "alpha": 0.2,
+          "commutator": 0.0,
+          "gap": 0.12775236,
+          "rank": 4.0,
+          "retained": 1.0,
+          "scale": 0.09454783
+        },
+        {
+          "alpha": 0.4,
+          "commutator": 0.39599407,
+          "gap": 0.15689773,
+          "rank": 2.0,
+          "retained": 0.94365692,
+          "scale": 0.06193597
+        },
+        {
+          "alpha": 0.8,
+          "commutator": 0.0,
+          "gap": 0.167303,
+          "rank": 0.0,
+          "retained": 0.0,
+          "scale": 0.00904903
+        },
+        {
+          "alpha": 1.6,
+          "commutator": 0.0,
+          "gap": 0.13616054,
+          "rank": 0.0,
+          "retained": 0.0,
+          "scale": 0.0
+        },
+        {
+          "alpha": 3.2,
+          "commutator": 0.0,
+          "gap": 0.10033786,
+          "rank": 0.0,
+          "retained": 0.0,
+          "scale": 0.0
+        }
+      ],
+      "r": 5
+    },
+    {
+      "K": 4,
+      "kind": "entangled_auxiliary",
+      "layers": [
+        {
+          "alpha": 0.50544464,
+          "commutator": 0.0,
+          "gap": 0.03637003,
+          "rank": 2.0,
+          "retained": 0.99568342,
+          "scale": 0.02082741
+        },
+        {
+          "alpha": 1.01088929,
+          "commutator": 0.04734703,
+          "gap": 0.03372228,
+          "rank": 2.0,
+          "retained": 0.00036787,
+          "scale": 0.00233324
+        },
+        {
+          "alpha": 2.02177857,
+          "commutator": 0.0,
+          "gap": 0.0288246,
+          "rank": 0.0,
+          "retained": 0.0,
+          "scale": 0.0
+        }
+      ],
+      "r": 1
+    },
+    {
+      "K": 4,
+      "kind": "entangled_auxiliary",
+      "layers": [
+        {
+          "alpha": 0.5,
+          "commutator": 0.0,
+          "gap": 0.03636503,
+          "rank": 2.0,
+          "retained": 0.99921117,
+          "scale": 0.21978979
+        },
+        {
+          "alpha": 1.0,
+          "commutator": 0.04734561,
+          "gap": 0.03376134,
+          "rank": 2.0,
+          "retained": 0.99420634,
+          "scale": 0.00998209
+        },
+        {
+          "alpha": 2.0,
+          "commutator": 0.0,
+          "gap": 0.02893515,
+          "rank": 0.0,
+          "retained": 0.0,
+          "scale": 0.0018676
+        }
+      ],
+      "r": 2
+    },
+    {
+      "K": 9,
+      "kind": "entangled_auxiliary",
+      "layers": [
+        {
+          "alpha": 0.33910467,
+          "commutator": 0.0,
+          "gap": 0.05434621,
+          "rank": 3.0,
+          "retained": 0.99711564,
+          "scale": 0.00471887
+        },
+        {
+          "alpha": 0.67820933,
+          "commutator": 0.04048298,
+          "gap": 0.06179701,
+          "rank": 3.0,
+          "retained": 0.10993074,
+          "scale": 0.00040881
+        },
+        {
+          "alpha": 1.35641866,
+          "commutator": 0.0392745,
+          "gap": 0.05987089,
+          "rank": 3.0,
+          "retained": 0.10967893,
+          "scale": 0.0
+        },
+        {
+          "alpha": 2.71283732,
+          "commutator": 0.0,
+          "gap": 0.05139696,
+          "rank": 0.0,
+          "retained": 0.0,
+          "scale": 1.597e-05
+        }
+      ],
+      "r": 1
+    },
+    {
+      "K": 9,
+      "kind": "entangled_auxiliary",
+      "layers": [
+        {
+          "alpha": 0.33333333,
+          "commutator": 0.0,
+          "gap": 0.0541166,
+          "rank": 3.0,
+          "retained": 0.99996272,
+          "scale": 0.2048885
+        },
+        {
+          "alpha": 0.66666667,
+          "commutator": 0.04047015,
+          "gap": 0.06174507,
+          "rank": 3.0,
+          "retained": 0.9964518,
+          "scale": 0.00528738
+        },
+        {
+          "alpha": 1.33333333,
+          "commutator": 0.03927285,
+          "gap": 0.05998236,
+          "rank": 3.0,
+          "retained": 0.99490027,
+          "scale": 9e-08
+        },
+        {
+          "alpha": 2.66666667,
+          "commutator": 0.0,
+          "gap": 0.05168123,
+          "rank": 0.0,
+          "retained": 0.0,
+          "scale": 0.00132882
+        }
+      ],
+      "r": 3
+    },
+    {
+      "K": 9,
+      "kind": "near_Bell_terminal",
+      "layers": [
+        {
+          "alpha": 0.33333333,
+          "commutator": 0.0,
+          "gap": 0.00142858,
+          "rank": 3.0,
+          "retained": 1.0,
+          "scale": 0.00233985
+        },
+        {
+          "alpha": 0.66666667,
+          "commutator": 0.00048241,
+          "gap": 0.00126858,
+          "rank": 3.0,
+          "retained": 0.9999994,
+          "scale": 0.00014876
+        },
+        {
+          "alpha": 1.33333333,
+          "commutator": 0.00046742,
+          "gap": 0.00108857,
+          "rank": 3.0,
+          "retained": 0.99999918,
+          "scale": 0.0
+        },
+        {
+          "alpha": 2.66666667,
+          "commutator": 0.00048975,
+          "gap": 0.00089297,
+          "rank": 3.0,
+          "retained": 0.99999894,
+          "scale": 0.0
+        }
+      ],
+      "r": 3
+    }
+  ],
+  "max_equality_residual": {
+    "H10_left": 2.7757e-16,
+    "H10_right": 2.9144e-16,
+    "H4_sylvester": 1.7208e-15,
+    "H5_gap": 1.4849e-15,
+    "H5_gradient": 4.2466e-15,
+    "H7": 2.7201e-15,
+    "H8_exact": 3.3307e-15,
+    "drop_Z_gap": 0.0,
+    "drop_Z_positive": 4.4409e-16,
+    "switch": 1.1105e-16
+  },
+  "max_ratio": {
+    "H11_exception": 0.04349903,
+    "H11_historical_scalar": 0.12416322,
+    "H11_norm": 8.586e-05,
+    "H11_partial": 4.15e-05,
+    "H11_regular_forward": 4.097e-05,
+    "H11_regular_reverse": 4.097e-05,
+    "H4_Duhamel": 0.0,
+    "H4_partial": 0.89737501,
+    "H4_positive": 0.0,
+    "H4_projection": 0.44490614,
+    "H4_unit": 0.89979074,
+    "H5_Jensen": 0.0,
+    "H6_double": 1.0,
+    "H6_first": 1.0,
+    "H6_second": 1.0,
+    "H7_i": 0.00100658,
+    "H7_ij": 0.00075496,
+    "H7_j": 0.00080964,
+    "H7_op": 0.31016895,
+    "H8_CS": 0.64028796,
+    "H8_scale": 0.00017138,
+    "H8_weighted": 0.62798491,
+    "switch_i": 0.51019143,
+    "switch_j": 0.16223996,
+    "terminal": 0.25001242
+  },
+  "numerical_tolerance": 1e-07,
+  "removed": {
+    "Jensen_gap": 0,
+    "without_Z_correction": 1.5
+  },
+  "seed": 577215664,
+  "shadow_checks": 83,
+  "tests": {
+    "H10_left": 28,
+    "H10_right": 28,
+    "H11_exception": 15,
+    "H11_historical_scalar": 28,
+    "H11_norm": 58,
+    "H11_partial": 58,
+    "H11_regular_forward": 58,
+    "H11_regular_reverse": 58,
+    "H4_Duhamel": 58,
+    "H4_partial": 58,
+    "H4_positive": 58,
+    "H4_projection": 58,
+    "H4_sylvester": 58,
+    "H4_unit": 58,
+    "H5_Jensen": 58,
+    "H5_gap": 58,
+    "H5_gradient": 58,
+    "H6_double": 58,
+    "H6_first": 58,
+    "H6_second": 58,
+    "H7": 58,
+    "H7_i": 58,
+    "H7_ij": 58,
+    "H7_j": 58,
+    "H7_op": 58,
+    "H8_CS": 58,
+    "H8_exact": 58,
+    "H8_scale": 58,
+    "H8_weighted": 58,
+    "drop_Z_gap": 1,
+    "drop_Z_positive": 1,
+    "switch": 58,
+    "switch_i": 58,
+    "switch_j": 58,
+    "terminal": 15
+  }
+}
