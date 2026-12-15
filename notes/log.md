@@ -2277,3 +2277,5 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [证过] [先用同一个线性映射把整段筛余合数送到零](../x/kg/research-X41-characters.md)。两端无需读取候选带的素性。矩阵多项式的系数秩给出有序表示数下界，式 (3) 给共同压缩的秩条件。[数值] 7 段共 130048 个偶数，七列交叉项全过，前六列漏 17608、62202、122662，旧 15 项全是正偶数。入口 `python3 -B experiments/X41/verify.py`。下一次从三个漏点造所有列同时消去的共同赋值。
 
 [推过] [全图压缩与有号反射](../x/kg/research-X41.md)推到 G=4[C,C]+o(X)，复核 X19 C 与双端 CRT 舍入。[数值] 连续形状中八因子层使逐行扣异号的提议失去优势。高层先合并再扣一次。奇数个粗补数乘积成平方能迫出半素数，12 例共 3052 组，最后四例保证的权均不足 1%。图谱入口 `python3 -B x/kg state fact:X41-words.matrix`。
+
+[A] R20b · bus 320 · x/il/R20.il（X41 七列覆盖与独立半集模型一致；结算 b18466）
