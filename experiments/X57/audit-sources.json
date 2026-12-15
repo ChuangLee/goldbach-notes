@@ -1,0 +1,19 @@
+{
+  "work": "X57",
+  "sources": [
+    {
+      "id": "large-sieve",
+      "url": "https://terrytao.wordpress.com/2015/01/10/254a-notes-3-the-large-sieve-and-the-bombieri-vinogradov-theorem/",
+      "read": "网页行 219–223，命题 10，式 (12)",
+      "prior": "本原特征的乘法大筛，带 q/φ(q) 权及 N+Q² 因子。",
+      "difference": "审计按 r/φ(r) 拆分后与原式直接兼容。"
+    },
+    {
+      "id": "PD",
+      "url": "https://arxiv.org/pdf/0705.3496#page=4",
+      "read": "PDF 第 4 页网页行 160–192，式 (2.3)、(2.4)，第 5 页 193–209 及 312 行，定理 2.1。",
+      "prior": "Handa 的两参数 PD 阶乘相关密度。",
+      "difference": "取 (0,1) 的阶乘密度。后续符号替换的密度界由本轮构造。"
+    }
+  ]
+}
