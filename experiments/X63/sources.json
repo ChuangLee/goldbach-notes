@@ -1,0 +1,54 @@
+[
+  {
+    "title": "The joint Dickman law for consecutive integers",
+    "author": "OpenAI",
+    "date": "2026-09-24",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-joint-Dickman-law-for-consecutive-integers-September-24-2026/paper.pdf",
+    "blob": "a213750a1589b891e36184313e16df52f14df5dd",
+    "pdf_sha256": "e66b4e8a1fe197d3bb2c195548cd3bdd3fba8595db1356e571205a6baab43cb3",
+    "line_basis": "pdftotext -layout jd.pdf jd.txt，按换页符分页，从 1 计",
+    "read": [
+      "p1 1–38,p2 1–16 原目标",
+      "p15 1–57,p16 1–36,49–65,p17 1–76,p18 1–67,p19 1–40,p20 7–59,p21 1–53 局部律、上筛及权",
+      "p22 49–50,p23 18–21,p24 5–27 (3.8),(3.9)",
+      "pp26–30 (4.1),(4.5),Lemmas 4.1,4.2 及首矩损失",
+      "pp31–36 各页至末 二阶矩、加权、换元",
+      "p37 1–63,p38 1–47,p39 1–54,p40 1–49,p41 1–57,p42 1–49 (5.2),(5.5),(5.10) 与 (6.1)",
+      "pp51–54 各页至末 (7.1)–(7.5),p55 2,22,26,37–49",
+      "p56 4–53,p57 1–60,p58 19–48,pp59–62 各页至末 (8.1)–(8.11)",
+      "pp65–73 各页至末 (8.17)–(8.20),(9.1),Lemmas 9.2–9.4,10.1",
+      "p74 55,p75 43–46,p76 42 周期逼近使用位置",
+      "另读 p22 1–页末,p23 1–页末,p24 40–56,p25 1–页末，特别是 (3.7),(3.8),(3.11) 的 p|j 处上筛和正则截断",
+      "另读 pp63–64 各页至末 (8.12)–(8.16)，重读 pp39–42,69–72 有关部分"
+    ],
+    "scope": "沿用前一分路记录的 JD 原件与阅读范围。本文增加变化稀疏公因子组及非单位剩余类。固定一般余类约束引出的 B'≡v c 需要三频率 (R7)，原 (8.12) 只覆盖 q=1。抽样改动仅用已陈述的 §6 行二阶矩，其内部未重证。"
+  },
+  {
+    "title": "254A Notes 2, Complex-analytic multiplicative number theory",
+    "author": "Terence Tao",
+    "url": "https://terrytao.wordpress.com/2014/12/09/254a-notes-2-complex-analytic-multiplicative-number-theory/",
+    "read": [
+      "HTML L1086–1115, Exercise 64 (57)",
+      "HTML L768–816, Exercises 45–48，特别是 Ex 45 (vi)，Ex 46 (ii),(iii)"
+    ],
+    "scope": "非主特征对 Λ 的统一平方根界使用 Ex 45(vi) 取 δ=1/2,T=x，Ex 46 印证。Ex 48 是单个剩余类的等式，单独用它不足以得出逐特征一致界。Ex 64 再用于通道余类的绝对误差。"
+  },
+  {
+    "title": "Partial Gaussian sums and the Pólya–Vinogradov inequality for primitive characters",
+    "author": "Matteo Bordignon",
+    "url": "https://arxiv.org/pdf/2001.05114#page=1",
+    "read": [
+      "p1 L0–45 摘要"
+    ],
+    "scope": "AUDIT (A5) 只用素模非主特征的 O(√q log q) 级数和。此处均为本原特征，明确常数无需用到。"
+  },
+  {
+    "title": "254A Notes 4, Some sieve theory",
+    "author": "Terence Tao",
+    "url": "https://terrytao.wordpress.com/2015/01/21/254a-notes-4-some-sieve-theory/",
+    "read": [
+      "HTML L530–619, (29)–(35), Exercise 28 and Lemma 29"
+    ],
+    "scope": "SIFT (S4) 所用平方和及 (S5) 前的系数、最优值均是标准 Selberg 上界筛。这里以 ω=1/(p−2) 为逐位移公共的最坏命中概率，比较真实条件样本与圆法投影后同一个 W_j 的期望，另在 (S6)–(S7) 估计变位移的周期化。"
+  }
+]

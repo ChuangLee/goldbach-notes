@@ -1,0 +1,63 @@
+{
+  "checks": {
+    "S10_killed": 138,
+    "S10_projected": 876,
+    "S4_majorized_inputs": 5845,
+    "S5_exact_optimum": 5,
+    "S9_composite": 825,
+    "S9_prime": 12936
+  },
+  "negative_controls": {
+    "erase_lag_dependence": {
+      "D": 6,
+      "S": [
+        5,
+        7
+      ],
+      "correct": "3/4",
+      "j": 5,
+      "wrong": "2/3"
+    },
+    "forgot_second_endpoint": {
+      "actual": "0",
+      "j": 1,
+      "p": 5,
+      "t": 4,
+      "wrong": "5/16"
+    },
+    "treat_majorant_as_indicator": {
+      "D": 6,
+      "S": [
+        5,
+        7
+      ],
+      "indicator": 0,
+      "m": 7,
+      "majorant": "1"
+    }
+  },
+  "one_sample": {
+    "G": "73/32",
+    "last_D": 160,
+    "last_S": [
+      5,
+      7,
+      11,
+      13
+    ],
+    "weights": {
+      "1": "1",
+      "11": "-333/365",
+      "13": "-66/73",
+      "143": "198/365",
+      "35": "60/73",
+      "5": "-354/365",
+      "55": "54/73",
+      "65": "264/365",
+      "7": "-69/73",
+      "77": "45/73",
+      "91": "44/73"
+    }
+  },
+  "status": "ok"
+}

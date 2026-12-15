@@ -1,0 +1,7 @@
+> X63 : under JD auxiliary estimates and Dirichlet GRH two arbitrary labels of the entire residual integers mix up to their gcd projections. A marked high prime leaves a harmonic product in the low band | fact:X63-mix.mix | src:experiments/X63/MIX.md
+> X63 : given common divisor d each p not dividing the centre quotient has one centered direction of eigenvalue -1/(p-1). Products give the exact local spectrum with operator norm truncation | fact:X63-mix.local | src:experiments/X63/LOCAL.md
+> X63 : rectangles have vanishing error but the full table is at total variation 1-o(1) from the conditional product. Interior prime indicators are already readable as single labels | fact:X63-mix.tv | src:experiments/X63/LOCAL.md
+> X63 : a character with bounded harmonic mismatch on the erased primes obstructs this mixing. Arbitrary multiplicative twists already fail at modulus four | fact:X63-mix.enemy | src:experiments/X63/AUDIT.md
+> X63 : the initial AP can be nonunit with modulus r at most L^.00002. Rescale the second integer by e and the step by r/e while keeping the exact reference interval | fact:X63-mix.res | src:experiments/X63/RESIDUE.md
+> X63 : presieve both endpoints through L^83. A positive square at the Cauchy step has the same projected density as the conditional residue sieve at each lag | fact:X63-mix.sift | src:experiments/X63/SIFT.md
+~ X63 : finite CRT model checks and exact integers, first centered half bound failure at 9240 | fact:X63-mix.audit | src:experiments/X63/spectral.json

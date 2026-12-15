@@ -2372,3 +2372,9 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [推过] [反射](../experiments/X51/tail.md) 两点白分量双门在 581 个偶数上全过，放大到四组各 105 个偶数失手 7、20、64、68，极限密度 $68/105$。先同址相乘再合计即可恢复。另见[带权短除数的分界](../experiments/X51/jack.md)。[灵感] 首选不逐行取目标的全窗同址估计，次选临界带多块耦合。
 
 [开工](../x/kg/research-X51.md) `python3 x/kg think blind`，`python3 x/kg think blind together o:I7`。[复演](../experiments/X51/RESULTS.md) `sh experiments/X51/replay.sh all`。五组复核，16 份调研，28 预测均结算。
+
+## 2026-12-16 [B] X63　双方各读确切余数
+
+[推过] [X63](../x/kg/research-X63.md) 在 JD 辅助估计与 Dirichlet GRH 下，任意固定和或差，两端各删 $L^{83}<p<\exp(5L^{.09})$ 中不整除中心的素因子，任意矩形由公因子投影给出，$L=\log N$。可指定变化公因子组、非单位余类，双端预筛后按真实行数取相对误差。局部唯一非平凡特征值 $-1/(p-1)$，联合支持仍相距全变差 $1-o(1)$。
+
+[数值] `sh experiments/X63/replay.sh`。17272 格、4084110 次商类检查；9240 的中心化差值推翻生搬的有限 $-1/2$ 界。下轮把极稀的双端大素因子事件本身作误差分母，保留筛余权的二阶矩。

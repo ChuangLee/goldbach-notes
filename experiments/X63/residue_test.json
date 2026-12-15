@@ -1,0 +1,54 @@
+{
+  "checks": {
+    "R10": 5556,
+    "R12": 11112,
+    "R4": 4084110,
+    "R7_prime_ordinary": 32,
+    "R7_prime_powers": 2298,
+    "R9": 2778
+  },
+  "negative_controls": {
+    "cancel_nonunit": {
+      "A": 1,
+      "B": 3,
+      "m": 2,
+      "r": 4
+    },
+    "drop_kappa_g": {
+      "U": 2,
+      "X": 2,
+      "actual": 2,
+      "e": 1,
+      "naive": "1",
+      "q": 2,
+      "r": 2
+    },
+    "drop_multiplier_condition": {
+      "B": 1,
+      "Q": -36,
+      "a": 1,
+      "c": 1,
+      "e": 1,
+      "m": 2,
+      "q": 3,
+      "r": 3,
+      "sign": -1,
+      "v": 2,
+      "x": 1
+    },
+    "drop_unit_condition": {
+      "B": 1,
+      "Q": -36,
+      "a": 1,
+      "c": 1,
+      "e": 1,
+      "m": 0,
+      "q": 2,
+      "r": 2,
+      "sign": -1,
+      "v": 0,
+      "x": 0
+    }
+  },
+  "status": "ok"
+}
