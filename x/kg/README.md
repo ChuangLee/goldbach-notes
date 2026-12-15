@@ -352,8 +352,8 @@ python3 x/kg state many-sums
 `think pack` 的默认 `mind` 仍取所有判断字段和全部文献卡的阅读状态、可用处、限制。`--papers primary` 排除二手题录，`--papers text` 只带正文和预印本卡，`--papers none` 只移走文献卡。三者均保留全部 IL、调研判断、方法、工具、程序、项及所选行之间的连接。包头列出省去的文献类别。完整出处留在 `think get fact:编号 --raw`。词元计价用含 tiktoken 的 Python，超限直接返回实测值。读整包前给当前推演留出空间。
 
 ~~~sh
-python3 x/kg think pack --papers primary --tokens 128000 > x/kg/.cache/primary.txt
-python3 x/kg think pack --papers text --literal-claims --tokens 128000 > x/kg/.cache/literal.txt
+python3 x/kg think pack --papers primary --tokens 150000 > x/kg/.cache/primary.txt
+python3 x/kg think pack --papers text --literal-claims --tokens 150000 > x/kg/.cache/literal.txt
 python3 x/kg think unpack term:meet-two fact:X42-eight.failure < x/kg/.cache/literal.txt
 python3 -B experiments/X34/context.py --tokens
 ~~~

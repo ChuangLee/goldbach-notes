@@ -261,6 +261,7 @@ def interior(q, target):
 def addresses():
     """重建 X44 的七列，匹配原 SHA-256。整数计数从同一张表重编。"""
     import subprocess
+    from pathlib import Path
     import hashlib
     import numpy as np
     from math import isqrt
@@ -340,8 +341,16 @@ def addresses():
         return dict(N=n, k=k, actual=profile(u, v), moved=profile(u[idx], v[idx]),
                     integer12=int(counts[0, 1]), visible=len(i))
 
-    src = '3f028e2:experiments/X44/results.json'
-    bands = json.loads(subprocess.check_output(['git', 'show', src]))['bands']
+    rel = 'experiments/X44/results.json'
+    root = Path(__file__).resolve().parents[3]
+    path = root / rel
+    expected = '885388366a559edf3ff6f0e585bd3146d73f3103a0e1bd13e352c4cd75034733'
+    raw = path.read_bytes() if path.exists() else b''
+    if hashlib.sha256(raw).hexdigest() != expected:
+        raw = subprocess.check_output(['git', 'show', '3f028e2:' + rel], cwd=root)
+        if hashlib.sha256(raw).hexdigest() != expected:
+            raise ValueError('unexpected X44 baseline')
+    bands = json.loads(raw)['bands']
     cases = {8192: (4098, 4), 2**15: (17608, 6), 2**16: (62202, 6),
              2**17: (122662, 6), 2**20: (536232, 7)}
     return [calc(labels(row), *cases[row['B']]) for row in bands if row['B'] in cases]
