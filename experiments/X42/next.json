@@ -1,0 +1,6 @@
+{
+  "source": "X38/transfer.json, part=prime, first eight student queries, the shift-free original upper and lower screens. Keep v=floor(5x/4)-2, k=5, plus the exact genuine prime count in central J=[49X/64,63X/64]. Original power screen unchanged.",
+  "pilot": "X=133480. Examined prefixes 6,8,10, several central margins and quotas. With d=1/64, threshold is 2489. The largest available central intersection avoiding two out of eight is 2381. One hole always fits above 5X/8. This pilot is part of design.",
+  "transfer": "Other 11 unshifted rows. Guess every table can miss at most one out of eight and all eight individual holes can be realized. If wrong, report first violation and actual empty-intersection depth or bracket. Re-evaluate absence on the whole tape, including self and two upper sites.",
+  "cost": "An independent set avoiding the requested sums yields a genuine alternative. Assign one legal alternative for every maximal avoidable group if attainable. Dropping upper-upper edges only bounds it. Include original-only total as control."
+}
