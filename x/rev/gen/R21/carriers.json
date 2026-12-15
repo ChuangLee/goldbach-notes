@@ -1,0 +1,165 @@
+{
+ "round": 36,
+ "world": "MF t=1, W2 for two-sided tables",
+ "rule": "a valid sufficient set has a leaf false in every prime-free world",
+ "result": "31 of 31 sets of rounds X16-X25, M50-M57 have such a leaf; none is made of audits only",
+ "carriers": {
+  "CVoff,CVsize": {
+   "leaf": "-",
+   "reading": "integer tables at one N, no row weight",
+   "note": "blind"
+  },
+  "MNband,MNrate": {
+   "leaf": "MNband",
+   "reading": "semiprime band ratio = 2",
+   "note": ""
+  },
+  "MNrate,MNthree": {
+   "leaf": "MNthree",
+   "reading": "m_3 = 0",
+   "note": "MNrate false in ST"
+  },
+  "RFbase,RFfit": {
+   "leaf": "RFfit",
+   "reading": "F_w in {0,2}, excess mass 1/2",
+   "note": ""
+  },
+  "RFbase,RFrough": {
+   "leaf": "RFrough",
+   "reading": "F_w in {0,2}",
+   "note": ""
+  },
+  "RFbase,RFtail": {
+   "leaf": "RFtail",
+   "reading": "F_w in {0,2}",
+   "note": ""
+  },
+  "SCbalanced,SCdist": {
+   "leaf": "SCbalanced",
+   "reading": "W2: Delta(F,F) = -lam(F)^2",
+   "note": "needs W2"
+  },
+  "SCdist,SCraw": {
+   "leaf": "SCraw",
+   "reading": "W2: Delta(C,C) = -lam(C)^2",
+   "note": "needs W2"
+  },
+  "SHY,SHmid": {
+   "leaf": "SHY",
+   "reading": "Y >= 3SX/4 when G = 0",
+   "note": ""
+  },
+  "EVcenter,EVhigh,EVtwo": {
+   "leaf": "EVtwo",
+   "reading": "semiprime mass 2 log 2",
+   "note": ""
+  },
+  "EVcenter,EVtail,EVvalues": {
+   "leaf": "EVvalues",
+   "reading": "F_N(z) = C(z) + C(-z) part",
+   "note": ""
+  },
+  "MKan7,MKcenter,MKtri": {
+   "leaf": "MKtri",
+   "reading": "j=0 difference 1",
+   "note": "MKan7 passes: marked rows ordinary"
+  },
+  "MKan7,MKlambda,MKmove": {
+   "leaf": "MKmove",
+   "reading": "B_0^(2) - A_1 = 1",
+   "note": "MKlambda passes: Lambda_2 mean is parity invariant"
+  },
+  "MNthree,MRrow,MRsum": {
+   "leaf": "MNthree",
+   "reading": "m_3 = 0",
+   "note": "MRsum, MRrow false in ST"
+  },
+  "RFbase,RFmix,RFplain": {
+   "leaf": "RFplain",
+   "reading": "P_1 - Y_1 = 1/2 scale",
+   "note": ""
+  },
+  "RFbase,RFmix,RFweighted": {
+   "leaf": "RFweighted",
+   "reading": "same",
+   "note": ""
+  },
+  "RXfreeze,RXmc,SCdist": {
+   "leaf": "RXmc",
+   "reading": "W2: graph bipartite by parity, MaxCut = W",
+   "note": "needs W2"
+  },
+  "SCbase,SCore,SCscreen": {
+   "leaf": "SCore",
+   "reading": "hit rate 0 or 2 by parity of C",
+   "note": "direction depends on parity of C"
+  },
+  "SCbase,SCratio,SCscreen": {
+   "leaf": "SCratio",
+   "reading": "ratio 0 or infinite",
+   "note": "direction depends on parity of C"
+  },
+  "SCbase,SCsame,SCscreen": {
+   "leaf": "SCsame",
+   "reading": "excess 1 on one parity",
+   "note": ""
+  },
+  "SHJ,SHcorner,SHmid": {
+   "leaf": "SHJ",
+   "reading": "J_D >= 3SX/4 when G = 0",
+   "note": ""
+  },
+  "EVcenter,EVeach,EVtail,EVtwo": {
+   "leaf": "EVtwo",
+   "reading": "2 log 2",
+   "note": ""
+  },
+  "MKabs,MKanchor,MKcenter,MKupper": {
+   "leaf": "MKabs",
+   "reading": "depth 0 difference 1",
+   "note": "MKanchor passes"
+  },
+  "MKan1,MKcenter,MKcost1,MKupper": {
+   "leaf": "MKcost1",
+   "reading": "H_0 = 1",
+   "note": ""
+  },
+  "MKan7,MKcenter,MKcost7,MKupper": {
+   "leaf": "MKcost7",
+   "reading": "H_0 = 1",
+   "note": ""
+  },
+  "MNloose,MNshift,MNthree,MNtransfer": {
+   "leaf": "MNthree",
+   "reading": "m_3 = 0",
+   "note": ""
+  },
+  "SCbase,SCboth,SCflip,SCscreen": {
+   "leaf": "SCboth",
+   "reading": "ratio 2 or 0",
+   "note": ""
+  },
+  "EVbias,EVcap,EVcenter,EVratio,EVtail": {
+   "leaf": "EVratio",
+   "reading": "2 log 2 > (9/8) log 2",
+   "note": ""
+  },
+  "MKan7,MKcenter,MKper,MKtail,MKupper": {
+   "leaf": "MKper",
+   "reading": "j=0 difference 1",
+   "note": ""
+  },
+  "MKanchor,MKcenter,MKlinear,MKtail,MKupper": {
+   "leaf": "MKlinear",
+   "reading": "M_0 - M_1 = 1",
+   "note": ""
+  },
+  "MKcenter,MKflat,MKmacro,MKonebox,MKtail": {
+   "leaf": "MKonebox",
+   "reading": "box density 2",
+   "note": "MKflat false in ST"
+  }
+ },
+ "common": "every carrier says: a mark-free class of one parity has relative density bounded away from the parity extreme (0 or 2). Unconditional sieve gives 4, level-one Type I gives 2, the weakest carriers (MNband, MKonebox) ask for any constant below 2 on one class.",
+ "W2": "pairs (n, N-n) with both sides mark-free weighted by 1 - t*lam(n)*lam(N-n); on rows n = N-p this is MF. Reading: [X,Y]_W2 = [X,Y] - t [lam X, lam Y]; for classes of pure parity eps_X, eps_Y the factor is 1 - t eps_X eps_Y; in general Delta(X,Y) = -t lam(X) lam(Y) with lam the signed ordinary mass."
+}

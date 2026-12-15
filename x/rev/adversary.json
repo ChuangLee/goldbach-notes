@@ -36,6 +36,21 @@
    ],
    "use": "a node that MF passes is read against ST as well: a condition true in MF and false in ST carries parity content at fixed scale",
    "src": "x/rev/gen/R20/audit.md"
+  },
+  {
+   "id": "world:W2",
+   "name": "two-sided parity world",
+   "def": "weights on pairs (n, N-n), both sides mark-free: 1 - t*lam(n)*lam(N-n), 0<t<=1; a marked side leaves the pair ordinary. Restricted to n = N-p prime rows it is MF. t=1 removes every pair of equal parity, in particular every prime pair, and doubles pairs of opposite parity.",
+   "respects": [
+    "one-sided sieve readings of either side: Delta(D,Z) = -t lam(D) lam(Z) with lam(Z) the Moebius mass of a sifted set",
+    "SCdist, RXfreeze"
+   ],
+   "breaks": [
+    "RXmc: the merged graph is bipartite by parity of Omega, MaxCut = W",
+    "SCraw iff lam(C)^2 > .99, SCbalanced iff lam(F)^2 > .99 in units of M"
+   ],
+   "use": "reading for reflected composite-composite tables (X22, X25, X27, X28)",
+   "src": "x/rev/gen/R21/carriers.json"
   }
  ]
 }

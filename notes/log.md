@@ -2279,3 +2279,5 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [推过] [全图压缩与有号反射](../x/kg/research-X41.md)推到 G=4[C,C]+o(X)，复核 X19 C 与双端 CRT 舍入。[数值] 连续形状中八因子层使逐行扣异号的提议失去优势。高层先合并再扣一次。奇数个粗补数乘积成平方能迫出半素数，12 例共 3052 组，最后四例保证的权均不足 1%。图谱入口 `python3 -B x/kg state fact:X41-words.matrix`。
 
 [A] R20b · bus 320 · x/il/R20.il（X41 七列覆盖与独立半集模型一致；结算 b18466）
+
+[A] R21 · bus 321 · x/rev/gen/R21/carriers.json · x/il/R21.il
