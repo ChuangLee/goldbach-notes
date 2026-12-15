@@ -1,0 +1,377 @@
+{
+  "id": "X52-motion",
+  "date": "2026-12-15",
+  "question": "固定全部奇数分拆与截断乘法，有限步后留下的自由度中，有多少能导出真实素数对？",
+  "targets": [
+    "X52",
+    "rev:R0",
+    "rev:DM52"
+  ],
+  "aliases": [
+    "arithmetic map",
+    "arithmetic neighbourhood",
+    "arithmetic derivations",
+    "gain graph",
+    "Goldbach factorization graph",
+    "finite propagation",
+    "multiplicative functions",
+    "白色分量",
+    "固定和乘法表",
+    "反射传播",
+    "3进提升",
+    "闭分量",
+    "Smith normal form"
+  ],
+  "queries": [
+    "simultaneously additive arithmetic derivations Pastén",
+    "Goldbach primes arithmetic maps rigidity finite relations directed graph terminal components",
+    "Green Tao Ziegler finite complexity theorem linear forms primes",
+    "modular hyperbolas box Kloosterman Theorem 13",
+    "Goldbach verification 2026 exceptional set",
+    "commute time identity hitting time small graph"
+  ],
+  "scope": "固定偶数，奇地址的内部和与积。只在判断无穷族的平均存在量时移动 N。前例图谱及独立查新分列。",
+  "next": "优先复核区间中心矩、高度数递推、不交分支与极端反例。随后攻 U_{j+1}>2C_j 的证书重复和整体下界。",
+  "facts": [
+    {
+      "id": "map",
+      "grade": "推过",
+      "relation": "boundary",
+      "statement": "全树 444 节点，22 支，两个口径的 79 组条件。例外集界仍容许单个坏点。旧检索到的全称初等证明已撤回。",
+      "locator": "research-X52 §§1–2、entry.json、landscape.json",
+      "sources": [
+        "kg:research-X52",
+        "paper:X52-withdraw",
+        "paper:X39-index-w3-10",
+        "paper:X30-Exception",
+        "paper:BG-exceptions",
+        "paper:X44-verify",
+        "paper:OHP-first",
+        "paper:X50-385",
+        "paper:X50-sim",
+        "paper:X50-height"
+      ]
+    },
+    {
+      "id": "origin",
+      "grade": "推过",
+      "relation": "same",
+      "statement": "保持内部和与积的有限映射和冻结后的图秩公式各有前例。",
+      "locator": "RESULTS §2，Tyszka p.1，Zaslavsky Thm.25(1)",
+      "sources": [
+        "kg:research-X52",
+        "paper:X52-ty",
+        "paper:X52-lep",
+        "paper:X52-gain",
+        "paper:X52-pasten",
+        "paper:X52-lan"
+      ],
+      "form": [
+        "rank",
+        "vertices",
+        [
+          "minus",
+          "balanced"
+        ]
+      ],
+      "map": {
+        "from": [
+          "paper:X52-ty",
+          "paper:X52-gain"
+        ],
+        "via": "A 取奇数地址和 N。顶点取未钉大素数，边 x_p=−(k/m)x_q，接钉边作半边。"
+      }
+    },
+    {
+      "id": "prior",
+      "grade": "推过",
+      "relation": "boundary",
+      "statement": "N−p 的素因子有向图只产生 m=1 的部分。全和、全部有界多项式关系、素数模及单个导子都改变前提。",
+      "locator": "research-X52 §2 及前例卡",
+      "sources": [
+        "kg:research-X52",
+        "paper:X52-kel",
+        "paper:Bozek-GFG",
+        "paper:Myers-path",
+        "paper:X52-elliott",
+        "paper:X52-ek",
+        "paper:X52-m1",
+        "paper:X52-m2",
+        "paper:X52-cc",
+        "paper:X52-park",
+        "paper:X52-grosu",
+        "paper:X52-cp",
+        "paper:X52-ip",
+        "paper:X52-kp",
+        "paper:X52-m3",
+        "paper:X52-pouly",
+        "paper:X52-other",
+        "paper:X52-chowla"
+      ]
+    },
+    {
+      "id": "motion",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "共同方程严格线性。最小绝对非零改变量给两素数。未约分环差是 N 的倍数，足够小的永白分量自动提升。",
+      "locator": "RESULTS §2",
+      "sources": [
+        "kg:research-X52"
+      ],
+      "form": [
+        "divides",
+        "N",
+        [
+          "difference",
+          "prod-m",
+          "signed-prod-k"
+        ]
+      ]
+    },
+    {
+      "id": "small",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "短乘积冻结至 N^.65，再在每个同余模内合并乘数事件做高次矩，五倍 loglog N 轮后高度数总质量至多 N exp(−c L/t)。",
+      "locator": "RESULTS §3，(5)",
+      "sources": [
+        "kg:research-X52",
+        "paper:IS-box13"
+      ]
+    },
+    {
+      "id": "paths",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "对固定随机带，重新访问已知顶点不支付新分支。起点的同余强制下一端的商，在不交区间上对 h 个素数条件同时筛。",
+      "locator": "RESULTS §4，(6)",
+      "sources": [
+        "kg:research-X52",
+        "paper:X52-lpw"
+      ]
+    },
+    {
+      "id": "tail",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "U_{ceil(10t)}−V ≪ N exp(−ct²)，U_{ceil(L/t)}−V ≪ N exp(−cL/t)。V 是能参与非零有理变形的原地址数。两界逐偶数，V 的正性开放。",
+      "locator": "RESULTS §§1–4",
+      "sources": [
+        "kg:research-X52"
+      ],
+      "form": [
+        "bound",
+        [
+          "minus",
+          "U-at-10t",
+          "V"
+        ],
+        [
+          "multiply",
+          "N",
+          "exp-neg-ct2"
+        ]
+      ]
+    },
+    {
+      "id": "lift",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "模3宽区间、模2首个新增位的二分性。固定 h 阶结果读出中心与三点分量，均值的次项系数为 C2/45。任意固定提升精度和传播次数在无穷多真实输入上都有漏项。",
+      "locator": "LIFTS §§1–3，(7)–(10)",
+      "sources": [
+        "kg:research-X52",
+        "paper:X52-sw",
+        "paper:GT-linear-17",
+        "paper:M60-SW",
+        "paper:GT-Dickson"
+      ]
+    },
+    {
+      "id": "diag",
+      "grade": "推过",
+      "relation": "rejected",
+      "statement": "谱隙 n_−(L*L−I/8) 精确恢复含对角素对数，给原矩阵时仅用对角也够。",
+      "locator": "LIFTS §4",
+      "sources": [
+        "kg:research-X52"
+      ]
+    },
+    {
+      "id": "finite",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "任何一轮有 r_N≥ceil((U_{j+1}−2C_j)/2)，C_j 是白色合数地址数。",
+      "locator": "RESULTS §6，(11)",
+      "sources": [
+        "kg:research-X52"
+      ],
+      "form": [
+        "gte",
+        "r",
+        [
+          "ceil-half",
+          [
+            "minus",
+            "U-next",
+            [
+              "multiply",
+              2,
+              "C"
+            ]
+          ]
+        ]
+      ]
+    },
+    {
+      "id": "checks",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "796 个小偶数里有 786 个在 j≤3 通过，另六个更大输入全过 j=2。交换同余乘积端保留精确素对及双端类型，白色数改变。",
+      "locator": "checks.json、escape.json、lower.json、probes.jsonl",
+      "sources": [
+        "kg:research-X52"
+      ]
+    },
+    {
+      "id": "next",
+      "grade": "灵感",
+      "relation": "lead",
+      "statement": "首先研究同一白色数的多个染黑证明在哪一步强制重合。对手再保留前两轮时间与所有标签转移。",
+      "locator": "research-X52 §5",
+      "sources": [
+        "kg:research-X52"
+      ]
+    },
+    {
+      "id": "leads",
+      "grade": "灵感",
+      "relation": "lead",
+      "statement": "线性型、乘法函数、固定和题录及编号误命中供后续查重。",
+      "locator": "reading_log.pending",
+      "sources": [
+        "kg:research-X52",
+        "paper:X52-err",
+        "paper:X52-index-0",
+        "paper:X52-index-2",
+        "paper:X52-index-3",
+        "paper:X52-index-5",
+        "paper:X52-index-6",
+        "paper:X52-index-7",
+        "paper:X52-index-10",
+        "paper:X52-index-11",
+        "paper:X52-index-12",
+        "paper:X52-index-14",
+        "paper:X52-index-15",
+        "paper:X52-index-16",
+        "paper:X52-index-18",
+        "paper:X52-index-29",
+        "paper:X52-index-32",
+        "paper:X52-index-34",
+        "paper:X52-index-37",
+        "paper:X52-index-48",
+        "paper:X52-index-49",
+        "paper:X52-index-50",
+        "paper:X52-index-51",
+        "paper:X52-index-52",
+        "paper:X52-index-53",
+        "paper:X52-index-54",
+        "paper:X52-index-55",
+        "paper:X52-index-56",
+        "paper:X52-index-57",
+        "paper:X52-index-59",
+        "paper:X52-index-78"
+      ]
+    }
+  ],
+  "reading_log": {
+    "read": [
+      "paper:X52-ty",
+      "paper:X52-lep",
+      "paper:X52-gain",
+      "paper:X52-pasten",
+      "paper:X52-lan",
+      "paper:X52-kel",
+      "paper:X52-sw",
+      "paper:X52-withdraw"
+    ],
+    "reused": [
+      "paper:X39-index-w3-10",
+      "paper:X30-Exception",
+      "paper:BG-exceptions",
+      "paper:X44-verify",
+      "paper:OHP-first",
+      "paper:X50-385",
+      "paper:X50-sim",
+      "paper:X50-height",
+      "paper:Bozek-GFG",
+      "paper:Myers-path",
+      "paper:IS-box13",
+      "paper:GT-linear-17",
+      "paper:M60-SW",
+      "paper:GT-Dickson"
+    ],
+    "pending": [
+      "paper:X52-lpw",
+      "paper:X52-elliott",
+      "paper:X52-ek",
+      "paper:X52-m1",
+      "paper:X52-m2",
+      "paper:X52-cc",
+      "paper:X52-park",
+      "paper:X52-grosu",
+      "paper:X52-cp",
+      "paper:X52-ip",
+      "paper:X52-kp",
+      "paper:X52-m3",
+      "paper:X52-pouly",
+      "paper:X52-other",
+      "paper:X52-chowla",
+      "paper:X52-err",
+      "paper:X52-index-0",
+      "paper:X52-index-2",
+      "paper:X52-index-3",
+      "paper:X52-index-5",
+      "paper:X52-index-6",
+      "paper:X52-index-7",
+      "paper:X52-index-10",
+      "paper:X52-index-11",
+      "paper:X52-index-12",
+      "paper:X52-index-14",
+      "paper:X52-index-15",
+      "paper:X52-index-16",
+      "paper:X52-index-18",
+      "paper:X52-index-29",
+      "paper:X52-index-32",
+      "paper:X52-index-34",
+      "paper:X52-index-37",
+      "paper:X52-index-48",
+      "paper:X52-index-49",
+      "paper:X52-index-50",
+      "paper:X52-index-51",
+      "paper:X52-index-52",
+      "paper:X52-index-53",
+      "paper:X52-index-54",
+      "paper:X52-index-55",
+      "paper:X52-index-56",
+      "paper:X52-index-57",
+      "paper:X52-index-59",
+      "paper:X52-index-78"
+    ]
+  },
+  "reading_notes": {
+    "excluded": [
+      "逐三元组单独取导子",
+      "全体总和要求",
+      "四项等和强制恒等",
+      "只用原 Gram 对角",
+      "不同站点同编号",
+      "2611.09007 撤回"
+    ],
+    "pending": [
+      "重访同一地址的恒等碰撞",
+      "固定和传播的独立查新",
+      "跨偶数的全黑扩散"
+    ]
+  }
+}

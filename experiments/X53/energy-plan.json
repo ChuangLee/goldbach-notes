@@ -1,0 +1,34 @@
+{
+  "id": "X53",
+  "training": [
+    18,
+    27,
+    33,
+    70,
+    105,
+    315,
+    1000
+  ],
+  "transfer": [
+    1155,
+    2310,
+    4096,
+    8191,
+    10010
+  ],
+  "scan_B": [
+    8,
+    180
+  ],
+  "subsets": [
+    "all odd primes below B",
+    "odd primes between B/2 and B",
+    "all odd primes permuted to adjacent odd row"
+  ],
+  "crossing": "5/6",
+  "observable": "upper odd reflected prime Gram on all old prime columns, denominator full lower half Gram",
+  "prediction": "as B grows each eigenvalue above 5/6 corresponds to one 3r or joint 3r,5r column. For a finite B count excess and first discrepancy.",
+  "rival": "omit rows q prime, interrupt multiplicativity at a single odd address, destroy odd reflection without changing number of rows",
+  "constant": "Doubles saturate at 2 for all composites, 1 on odd upper composites. Over all smooth stretches worst normalized direction should peak at 2.188611747, coefficient .317350505. Harmonic constant 1/3.",
+  "effort": "d number of old primes. Dense Gram pair and Cholesky d by d for small checks, exact rational bracket for Dickman maximum. No eigenvalue test used to select exponents."
+}

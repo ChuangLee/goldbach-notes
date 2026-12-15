@@ -336,6 +336,72 @@
 "round": "X50",
 "adv": "kills",
 "dropped_parents": []
+},
+{
+"id": "DM52",
+"round": "X52",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "DMpoint",
+"round": "X52",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "DMtail",
+"round": "X52",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "DMlive",
+"round": "X52",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "DMcut",
+"round": "X52",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "DMcount",
+"round": "X52",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "DMsign",
+"round": "X52",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "AG53",
+"round": "X53",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "AGbase",
+"round": "X53",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "AGineq",
+"round": "X53",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "AGexcess",
+"round": "X53",
+"adv": "blind",
+"dropped_parents": []
 }
 ],
 "no_adv": []

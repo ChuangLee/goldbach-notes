@@ -1,0 +1,49 @@
+{
+  "id": "X53",
+  "phase": "单位入射与完全乘法",
+  "asked": "先固定不含反射边的表，最少多少误差才能把 N 上所有真对同时挖空？",
+  "predictions": [
+    "k 从 1 到 4 的最坏指数为 1/2,4/7,3/5,8/13，极限 2/3。按段采取每个随机小端删率约 (p/N)^{2/(k+1)}，小段全删大端。",
+    "量词分开，端段下界用预先生成的单端表。上界只对预给多项式多张表。",
+    "比较 f≡1、按 k 校准、全体小端保留、错位后同权。对角、反射与共同大因子重复读另列。"
+  ],
+  "exact": [
+    26,
+    70,
+    110,
+    210,
+    442,
+    610,
+    1002
+  ],
+  "training": [
+    65536,
+    210210
+  ],
+  "transfer": [
+    524288,
+    1000002
+  ],
+  "degrees": [
+    1,
+    2,
+    3,
+    4
+  ],
+  "seed": 531971,
+  "binary": "独立样本见 hostile.json",
+  "measures": [
+    "dyadic price H",
+    "all products ≤N by factor recurrence",
+    "missing prime pairs",
+    "endpoint mass reconstructed from composite generators",
+    "disjoint Hadamard energy",
+    "maximum individual product over complementary addresses",
+    "unaltered controls and shifted orientation"
+  ],
+  "falsifiers": [
+    "某阶每个最优反射删除必使更大幂次的无反射低度表失衡",
+    "不读真对的端点恢复在正确生成和完全乘法下有超界误差",
+    "强行保留同因子或反射地址后误差仍和原类相同"
+  ]
+}

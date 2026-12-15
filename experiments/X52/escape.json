@@ -1,0 +1,274 @@
+{
+ "transfers": [
+  {
+   "N": 30004,
+   "depth": [
+    4466,
+    8390,
+    1841,
+    121,
+    8,
+    2
+   ],
+   "unreached": 174,
+   "beyond_two": 8,
+   "products": 2
+  },
+  {
+   "N": 39284,
+   "depth": [
+    5845,
+    10846,
+    2483,
+    210,
+    15,
+    1
+   ],
+   "unreached": 242,
+   "beyond_two": 20,
+   "products": 5
+  },
+  {
+   "N": 49648,
+   "depth": [
+    7097,
+    14249,
+    3033,
+    183,
+    8
+   ],
+   "unreached": 254,
+   "beyond_two": 20,
+   "products": 5
+  },
+  {
+   "N": 65536,
+   "depth": [
+    9537,
+    19058,
+    3643,
+    235,
+    16,
+    1
+   ],
+   "unreached": 278,
+   "beyond_two": 0,
+   "products": 0
+  },
+  {
+   "N": 100004,
+   "depth": [
+    14726,
+    28881,
+    5624,
+    326,
+    29,
+    4
+   ],
+   "unreached": 412,
+   "beyond_two": 16,
+   "products": 4
+  },
+  {
+   "N": 110332,
+   "depth": [
+    16079,
+    32332,
+    5950,
+    343,
+    21,
+    1
+   ],
+   "unreached": 440,
+   "beyond_two": 30,
+   "products": 8
+  }
+ ],
+ "same_readout": {
+  "1": [
+   {
+    "N": 28,
+    "depth": [
+     9,
+     3
+    ],
+    "unreached": 2,
+    "beyond_two": 0,
+    "products": 0
+   },
+   {
+    "N": 34,
+    "depth": [
+     8,
+     7,
+     2
+    ],
+    "unreached": 0,
+    "beyond_two": 0,
+    "products": 0
+   }
+  ],
+  "2": [
+   {
+    "N": 88,
+    "depth": [
+     19,
+     15,
+     5,
+     2,
+     1
+    ],
+    "unreached": 2,
+    "beyond_two": 0,
+    "products": 0
+   },
+   {
+    "N": 100,
+    "depth": [
+     15,
+     21,
+     9,
+     1
+    ],
+    "unreached": 4,
+    "beyond_two": 0,
+    "products": 0
+   }
+  ],
+  "3": [
+   {
+    "N": 152,
+    "depth": [
+     29,
+     28,
+     8,
+     2,
+     3,
+     3,
+     1
+    ],
+    "unreached": 2,
+    "beyond_two": 0,
+    "products": 0
+   },
+   {
+    "N": 170,
+    "depth": [
+     38,
+     26,
+     9,
+     3,
+     2,
+     1
+    ],
+    "unreached": 6,
+    "beyond_two": 0,
+    "products": 0
+   }
+  ],
+  "4": [
+   {
+    "N": 152,
+    "depth": [
+     29,
+     28,
+     8,
+     2,
+     3,
+     3,
+     1
+    ],
+    "unreached": 2,
+    "beyond_two": 0,
+    "products": 0
+   },
+   {
+    "N": 260,
+    "depth": [
+     40,
+     58,
+     21,
+     4,
+     1
+    ],
+    "unreached": 6,
+    "beyond_two": 0,
+    "products": 0
+   }
+  ],
+  "5": [
+   {
+    "N": 278,
+    "depth": [
+     43,
+     54,
+     14,
+     11,
+     5,
+     4,
+     3,
+     1
+    ],
+    "unreached": 4,
+    "beyond_two": 0,
+    "products": 0
+   },
+   {
+    "N": 380,
+    "depth": [
+     69,
+     83,
+     23,
+     4,
+     2,
+     1
+    ],
+    "unreached": 8,
+    "beyond_two": 0,
+    "products": 0
+   }
+  ],
+  "6": [
+   {
+    "N": 682,
+    "depth": [
+     119,
+     126,
+     49,
+     14,
+     8,
+     5,
+     3,
+     2,
+     2,
+     1
+    ],
+    "unreached": 12,
+    "beyond_two": 0,
+    "products": 0
+   },
+   {
+    "N": 1078,
+    "depth": [
+     171,
+     256,
+     77,
+     9,
+     4,
+     3,
+     2,
+     1
+    ],
+    "unreached": 16,
+    "beyond_two": 0,
+    "products": 0
+   }
+  ]
+ },
+ "rechecked": 802,
+ "totals": {
+  "unreached": 11494,
+  "beyond_two": 874,
+  "products": 249
+ }
+}

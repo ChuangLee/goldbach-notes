@@ -1,0 +1,12 @@
+{
+  "work":"X52", "base":"d2b148be735873997393a4d650165550d540667b",
+  "provenance":"B and three independent branches. The raw Python comparison is new. Early examples through 9998, the gap scan and mod 9 rule were seen in branch work.",
+  "observable":"odd multiplication incidences, pins and the matching. Recover Q, F2 and 3-adic lifts, then unmask factor labels",
+  "old":"mark destinations of products then inspect both ends, and the Gram diagonal",
+  "fake":"preserve every product, every odd vertex and every matching degree, force two directed 3-edges and remove all prime pairs",
+  "transfer":"N divisible by four; pair 4i+1 to 4i+3. Low displacement implies each closed mod 2 component contains a pair, no constant-sum hypothesis.",
+  "prediction":"Q always supplies a pair, mod 2 need not lift, every fixed 3-adic precision can overestimate rank. Removing the constant sum can also create a closed mod 2 component of size four with no pair.",
+  "budget":"O(N log N) raw sparse relations at one time. Exact modular and rational arithmetic. Small raw scan plus sparse disjoint transfers above 30000.",
+  "new_N":[30004,39284,49648,65536,100004,110332],
+  "external_N":[1000,2028,6548,30004,39284,49648,65536,100004,110332]
+}
