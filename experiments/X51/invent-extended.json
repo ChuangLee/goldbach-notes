@@ -1,0 +1,196 @@
+{
+  "expanded": {
+    "counts": [
+      [
+        0,
+        24886
+      ],
+      [
+        1,
+        6562
+      ],
+      [
+        2,
+        25
+      ],
+      [
+        3,
+        152
+      ],
+      [
+        4,
+        1
+      ]
+    ],
+    "design": {
+      "bits": {
+        "formulas": [
+          {
+            "gain": "-1",
+            "old": {
+              "all": "1"
+            }
+          }
+        ],
+        "outside": {
+          "total": 0
+        },
+        "selected": [
+          0
+        ],
+        "total": 2
+      },
+      "dimension": 3,
+      "keys": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "nonzero": [
+        [
+          [
+            0,
+            1
+          ],
+          [
+            3,
+            -4
+          ],
+          [
+            4,
+            3
+          ]
+        ]
+      ],
+      "outside": [
+        []
+      ],
+      "outside_possible": false,
+      "periods": [
+        {
+          "mod": 1,
+          "outside": {
+            "total": 0
+          },
+          "total": 0
+        },
+        {
+          "mod": 2,
+          "outside": {
+            "total": 0
+          },
+          "total": 0
+        },
+        {
+          "mod": 3,
+          "outside": {
+            "total": 0
+          },
+          "total": 0
+        }
+      ],
+      "possible": true,
+      "zero": [
+        [
+          [
+            1,
+            1
+          ],
+          [
+            3,
+            -3
+          ],
+          [
+            4,
+            2
+          ]
+        ],
+        [
+          [
+            2,
+            1
+          ],
+          [
+            3,
+            -2
+          ],
+          [
+            4,
+            1
+          ]
+        ]
+      ]
+    },
+    "examples": [
+      [
+        0,
+        [
+          "proc:M65-fails",
+          "proc:M66-auto"
+        ]
+      ],
+      [
+        1,
+        [
+          "proc:M65-fails",
+          "proc:M65-five"
+        ]
+      ],
+      [
+        2,
+        [
+          "term:action-law",
+          "term:action-switch"
+        ]
+      ],
+      [
+        3,
+        [
+          "term:branch-cost",
+          "term:branch-free"
+        ]
+      ],
+      [
+        4,
+        [
+          "term:route-depth",
+          "term:route-law"
+        ]
+      ]
+    ],
+    "parent": "d2b148b"
+  },
+  "rivals": [
+    [
+      [
+        "term:branch-cost",
+        "term:branch-free"
+      ],
+      [
+        "proc:M65-fails",
+        "proc:M66-auto"
+      ]
+    ],
+    [
+      [
+        "proc:M65-fails",
+        "proc:M65-five"
+      ],
+      [
+        "term:action-law",
+        "term:action-switch"
+      ]
+    ]
+  ],
+  "seen": [
+    2,
+    3,
+    1
+  ],
+  "targets": [
+    1,
+    2
+  ]
+}

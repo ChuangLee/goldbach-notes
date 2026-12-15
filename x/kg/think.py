@@ -95,8 +95,8 @@ def board(db,graph):
     negative=list(db.execute("select id from unit where sign='x' order by id"))
     return dict(agenda=header.get('agenda'),selected=header.get('focus'),
                 open_routes=len(frontier),unit_counts=count,negative=len(negative),fields=terms.KEYS,
-                entry=['think open','think horizon','think laws','think lift experiments/X46/example.json','think panel -','think review','think idea DRAFT --work ROUND --alias NAME','think run proc:X30-join','think schema','think pack --tier front','think pack --tier mind','think pack --tokens 128000','think unpack SLOT < packet',
-                       'think blind','think blind -','think pack --tier claims','think pack --tier core',
+                entry=['think open','think horizon','think laws','think lift experiments/X46/example.json','think panel -','think review','think idea DRAFT --work ROUND --alias NAME','think run proc:X30-join','think schema','think pack --tier front','think pack --tier mind','think pack --papers none --tokens 128000','think unpack SLOT < packet',
+                       'think blind','think blind together','think blind visible','think blind force','think blind -','think pack --tier claims','think pack --tier core',
                        'think read DRAFT --work ROUND','think follow ID','think search DRAFT --work ROUND --peer PRIOR','think get ID --raw','think compare ID ID',
                        'think match term:inverse','think run term:root','think run term:refine',
                        'think run term:branch-summary','think run term:now','think run term:tree-state',

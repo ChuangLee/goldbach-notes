@@ -51,14 +51,17 @@ def branch(m):
                 goal={tilings.key(w):int(len(w)==1) for w in shapes})
 
 
-def ancestry():
+def ancestry(*,external):
     data=json.loads((HERE/'intuition-input.json').read_text())
     paths=data['leaves'].copy()
     entries={}
     for k,path,op,args,source,usable in data['units']:
         paths[k]=path
         entries[k]=[k,op,args,None,dict(file=source),None,[]]
-    dep=horizon.dependencies(entries,paths)
+    # Include the external leaf as an item in both worlds. The historical
+    # projection omits only its attribution, not its place in the queue.
+    dep=horizon.dependencies(entries,paths,external=external)
+    assert set(dep)==set(entries)|set(data['leaves'])
     counts=Counter()
     sample={}
     for a,b in combinations(sorted(dep),2):
@@ -68,8 +71,27 @@ def ancestry():
     # Collapse equal rows. The unknown audit queue has arbitrary multiplicities.
     exp=dict(rows={str(j):dict(all=1,sources=j) for j in counts},
              key={str(j):j for j in counts},goal={str(j):int(j>0) for j in counts})
+    assert sum(counts.values())==len(dep)*(len(dep)-1)//2
     return dict(parent=data['parent'],counts=sorted(counts.items()),examples=sorted(sample.items()),
                 design=sensor.solve(dict(domains=[exp],periods=[1,2,3])))
+
+
+def expanded():
+    old,new=[ancestry(external=mode) for mode in (False,True)]
+    assert old['design']['periods'][1]['total']==2
+    assert new['design']['bits']['total']==2 and not any(
+        row['total'] for row in new['design']['periods'])
+    # The old parity repair fails on actual program pairs, without replacement.
+    sample=dict(new['examples'])
+    left,right=[3,0],[1,2]
+    used=[tuple(sample[i]) for i in left+right]
+    assert len(set(used))==4
+    def view(keys):
+        return [len(keys),sum(keys),sum(k%2 for k in keys)]
+    assert view(left)==view(right)
+    assert sum(k>0 for k in left)!=sum(k>0 for k in right)
+    return dict(expanded=new,rivals=[[sample[i] for i in s] for s in (left,right)],
+                seen=view(left),targets=[sum(k>0 for k in s) for s in (left,right)])
 
 
 def summary(domain):
@@ -105,17 +127,17 @@ def run():
     return data,dict(machine=first,transfer=list(map(summary,(a,b,c))),shapes=shapes,
             separate_calibration=sensor.solve(dict(domains=[a,b],periods=[2,3,4,5])),
             shared_calibration=sensor.solve(dict(domains=[c],periods=[2,3,4,5])),
-            auditing=ancestry())
+            auditing=ancestry(external=False))
 
 
 if __name__=='__main__':
     x,y=run()
     for name,reply in [('key-input',x),('joined-input',dict(domains=[raw()[2]],periods=[1,2,3,4,5])),
-                       ('invent',y)]:
+                       ('invent',y),('invent-extended',expanded())]:
         txt=json.dumps(reply,ensure_ascii=False,indent=2,sort_keys=True)+'\n'
         path=HERE/(name+'.json')
         if '--check' in sys.argv:
-            assert path.read_text()==txt
+            assert path.read_text()==txt, path
         else:
             path.write_text(txt)
     print(y['transfer'],y['auditing']['counts'])
