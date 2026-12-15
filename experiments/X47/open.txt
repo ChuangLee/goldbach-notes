@@ -1,0 +1,392 @@
+#{"expand":"think get ID --raw | think run term:root | think open --turn N","root":"rev:R0","routes":79,"rows":"rev: state then grade. ← one route under current assumptions. ↳ updates. No priority order.","turn":323}
+rev:R0 o i A N even>=N0: #{p+q=N}>0
+world:MF weights on n = N-p. If n has a prime factor in the mark range [C log L, exp(L^theta)], theta<1/2, L=log N: ordinary. If n is mark-free: weight times 1+(-1)^Omega(n)*t, 0<t<=1. t=1 removes every prime n. On N^(1/u)-rough n this is B's one-parameter family m_k = 1+(-1)^k(1-G) of M50 (P). ["every Type I / linear sieve reading at Bombieri-Vinogradov level (parity-blind)","MKzero: marked rows ordinary for any cofactor weight (arXiv:2610.20242 (4.6), arXiv:2612.15815 Thm 12)","total twisted sum: mark-free density L^(-theta) gives sum_p mu(N-p) << pi(N) L^(-1/2+eps) (arXiv:2611.28392 Thm 1.2)","(D) of M50 on the rough part"] ["rev:R0 at t=1","MKcarry","LDpp(c) at power-scale c","any same-layer comparison between a marked corner and the mark-free bulk"]
+term:branches CAP×6 CLS×1 CV16×2 EV19×4 GEN×4 HC17×2 HLp×12 HUA×2 II17×1 L0×1 LED×6 LIO×5 MK20×8 MN50×4 NW×1 PAN×3 RF21×5 SC22×7 SH18×2 TWO×1 W×19 ZH×1
+term:root [["o:BM44"],["o:CVmix"],["o:DM"],["o:Dg"],["o:G1_11"],["o:HCenergy"],["o:HCexcess"],["o:HLmu"],["o:HUAd"],["o:II17"],["o:K1"],["o:L0"],["o:LAY"],["o:M34a"],["o:MB41"],["o:NA46"],["o:NW"],["o:OCI"],["o:PANd"],["o:RATc"],["o:SNc"],["o:THETA"],["o:TSF"],["o:Wd"],["o:Z"],["c:CKp","o:Bq"],["c:CKp","o:EHs"],["c:WZS","o:OLa"],["c:WZS","o:OLd"],["o:CN3","o:TW3"],["o:CN3s","o:T5q"],["o:CVoff","o:CVsize"],["o:FIB","o:FIR"],["o:G1_03","o:G1_04"],["o:G1_07","o:G1_08"],["o:I7","o:TW4"],["o:MNband","o:MNrate"],["o:MNrate","o:MNthree"],["o:ODDc","o:T1P"],["o:OLw","o:WZSw"],["o:RFbase","o:RFfit"],["o:RFbase","o:RFrough"],["o:RFbase","o:RFtail"],["o:S14p","o:SOTH"],["o:SCbalanced","o:SCdist"],["o:SCdist","o:SCraw"],["o:SHY","o:SHmid"],["o:SPEC","o:TW3"],["o:T1s","o:W635"],["o:ZHa","o:ZHb"],["c:WZ3","o:MLB","o:OL4"],["o:CN2","o:CN3","o:I7"],["o:CN2r","o:CN3r","o:EH7"],["o:EVcenter","o:EVhigh","o:EVtwo"],["o:EVcenter","o:EVtail","o:EVvalues"],["o:I3w","o:I7","o:TW3"],["o:MKan7","o:MKcenter","o:MKtri"],["o:MKan7","o:MKlambda","o:MKmove"],["o:MNthree","o:MRrow","o:MRsum"],["o:RFbase","o:RFmix","o:RFplain"],["o:RFbase","o:RFmix","o:RFweighted"],["o:RXfreeze","o:RXmc","o:SCdist"],["o:SCbase","o:SCore","o:SCscreen"],["o:SCbase","o:SCratio","o:SCscreen"],["o:SCbase","o:SCsame","o:SCscreen"],["o:SHJ","o:SHcorner","o:SHmid"],["o:EVcenter","o:EVeach","o:EVtail","o:EVtwo"],["o:MKabs","o:MKanchor","o:MKcenter","o:MKupper"],["o:MKan1","o:MKcenter","o:MKcost1","o:MKupper"],["o:MKan7","o:MKcenter","o:MKcost7","o:MKupper"],["o:MNloose","o:MNshift","o:MNthree","o:MNtransfer"],["o:SCbase","o:SCboth","o:SCflip","o:SCscreen"],["o:EVbias","o:EVcap","o:EVcenter","o:EVratio","o:EVtail"],["o:MKan7","o:MKcenter","o:MKper","o:MKtail","o:MKupper"],["o:MKanchor","o:MKcenter","o:MKlinear","o:MKtail","o:MKupper"],["o:MKcenter","o:MKflat","o:MKmacro","o:MKonebox","o:MKtail"],["o:RC3a","o:RC3b","o:RC3c","o:RC3d","o:RLd"],["o:MGCr","o:RC3a","o:RC3b","o:RC3c","o:RC3d","o:TWd"],["o:T2c11","o:T2c12","o:T2c13","o:T2c22","o:T2c23","o:T2c33"]]
+← rev:HUA o:NA46
+rev:NA46 o p Phi'(N) = sum mu(a)mu(b)/a^2 sum_{r,l} r e((N/d-br)l/a) = o(C_N N/log^2 N)  (congruence b*b=1 removed)
+← rev:HC17 o:HCenergy
+rev:HCenergy o i Uniform over even N, limsup sum_q (t_q/q) min_A F_q(A) <= 3. F is the normalized off-diagonal translate energy in (4), A chosen separately per q.
+← rev:PAN o:PANd
+rev:PANd o i Pan triple sum bounded directly (one-sided)
+← rev:RF21 o:RFbase & o:RFmix & o:RFplain
+rev:RFbase o d Audit (R) on prime data. 4 log 3 lower sieve, 16 log(100/99) uncovered band, ordinary whole-column mass <= 89/25, including both boundary strips.
+rev:RFmix o d Audit (B). M_rho>=Y_rho-o(1) for the specified divisor squares, q[d,e,k] <= N^.499 log^40 N, one-sided truncation before expanding.
+rev:RFplain o i Signed aggregate over a single N. For the plain weight require limsup P_1-Y_1 <= 1/10. Moving prime row and 1/m_w normalisation as in (P).
+← rev:L0 o:L0
+rev:L0 o p r_{J0}(N) >> S(N) N/L^2 (wide window, long divisors)
+← rev:EV19 o:EVcenter & o:EVtail & o:EVvalues
+rev:EVcenter o d Audit C. Ordinary prime source A_* ~ S X with the moving square-root cutoff, using BV and the narrow central strip. No fixed power gap required.
+rev:EVtail o d Audit T on the actual prime source. Sum of absolute row weights on even squarefree complements with at least K>=4 factors is O(S X 2^(-K/100)). Check the three support counts and the moving kink.
+rev:EVvalues o i For each z in a set with an accumulation point inside |z|<2^(1/100), all z in that disk, F_N(z) converges to C(z) independently of G.
+← rev:NW o:NW
+rev:NW o p N-wall, GRH form: with H >= N log^7 N, sum_{r mod N} pi(H;N,r) pi(H;N,-r) is asymptotic (mean-square of primes over the classes of the single modulus N is << H log^4 H under GRH), so some multiple dN with d <= 2 log^7 N is a sum of two primes <= H; at H = N the classes are singletons and Cauchy-Schwarz on the class variance loses exactly log N. Goldbach for N = isolating d = 1 inside the N-periodic total
+↳[["rev:NW","reconsider","term:turn-intersection"]]
+term:turn-intersection {"at":"X42","hold":"在同一目标区间的多张表","vary":"先给表后取和，再让表依赖目标"} 上半区任一表有命中，何时有同一个和？ {"gain":"直接量化隐藏一个随机目标所需信息","stop":"预先指定的单点仍在例外许可中"} ["X38","X40","X42","rev:NW","rev:M34a","il:3025d7","il:10f69f"]
+← rev:CV16 o:CVmix
+rev:CVmix o i For each sufficiently large even N exhibit one joint slot mask E and certified single-view upper budgets for all labels on that same pool, with sum_q min_view upper(q,projection E) < lower(|E|). Independent estimates only.
+← rev:ZH o:ZHa & o:ZHb
+rev:ZHa o p A n>5 E r: (p_r,n)=1 and 2n-p_r coprime to every other 2n-p_j, p_j odd primes < n
+rev:ZHb o p p(k) < k^1.5 for all large k (least prime in progressions; GRH gives k^(2+eps))
+← rev:W o:RATc
+rev:RATc o i Ratios conjecture (CFZ recipe) for primitive Dirichlet L, uniform in conductor <= N
+← rev:HLp o:RATc
+← rev:SC22 o:RXfreeze & o:RXmc & o:SCdist
+rev:RXfreeze o d Audit the two upper sieves for exceptional B marks with u < sqrt(N) P^-(u)^12, bounded mark ratio and the adjustment of the original reflection.
+rev:RXmc o i limsup (MaxCut(G_N)-W/2)/M <= .2475 on the merged graph after deletion, W unordered total, M=S(N)N/log^2 N.
+rev:SCdist o d Audit (3) and ordinary masses at k=24, s=12, delta=10^-6 using fixed product boxes as sources and bounded overlap of q times a sieve modulus.
+← rev:II17 o:II17
+rev:II17 o i Type II for w_n = 1_P(N-n) - model: |sum_{N^eps<m<=N^nu, mn~N} xi_m kappa_n w_mn| <= N/log^B N for all 1-bounded xi, kappa, with nu >= 0.1663; together with Type I at level 1/2 (BV, known) gives C^-(1/2,0,nu) > 0, i.e. a positive proportion of the model count; C^-(1/2,0,1/5) = 0.362; at nu = 0.1616 C^- = 0
+← rev:LED o:ODDc & o:T1P
+rev:ODDc o n sum over odd k>=3 of #{p<N: Omega(N-p)=k} to +-e pi(N)/log N (each layer; relative accuracy (loglog N)^-(k-1) suffices)
+rev:T1P o n T_1(N)=sum_{p<N} lam(N-p) = O(kap pi(N)/log N), kap<2 (rate one log beyond o(pi(N))); real kappa=|T_1|log N/pi(N): max 1.28, .66, .47 over 1500 even N in each of [2^14,2^16), [2^16,2^18), [2^18,2^20) (gen/R8/target.json); T_1 has a negative centre ordered by S(N), see T1c
+← rev:CLS o:S14p & o:SOTH
+rev:S14p o i E estimator of C3*C11 from Type-I data of tau with error < G_{3,11}
+rev:SOTH o i analogous identities (or a reduction to class 14) for the other 7 even classes mod 16
+← rev:MN50 o:MNloose & o:MNshift & o:MNthree & o:MNtransfer
+rev:MNloose o i On each joint limit the unmarked k>=3 L1 error has liminf zero over integer u. Excludes both prime and semiprime inputs.
+rev:MNshift o i In every limiting table use the zero-rate test on the quotient for q of exponent in (1/5,1/4), j>=2, calibrated by unmarked m_(j+1).
+rev:MNthree o i (H) liminf m_3>0 for p+qrs=N, p in I, three distinct primes above N^(1/6).
+rev:MNtransfer o i For every other fixed rational subinterval of (0,1/2), normalized tagged L1 differences over composite quotients have liminf zero in v on each joint limit.
+← rev:MK20 o:MKan1 & o:MKcenter & o:MKcost1 & o:MKupper
+rev:MKan1 o i One prescribed polylogarithmic prime band with limsup A_1<=3/2 on the same source used for MKcost1.
+rev:MKcenter o d Audit M for all fixed polylogarithmic prefixes, including the empty prefix. Uniform centered BV estimate at the moving square-root cutoff.
+rev:MKcost1 o i For each j=0..12, limsup H_j<=1/16 with the same sequence of marks as MKan1.
+rev:MKupper o d Audit U for each fixed prefix. Need limsup A_j<=4, allowing clipping with o_j(1) loss.
+← rev:CAP o:CN2r & o:CN3r & o:EH7
+rev:CN2r o n #{p<N: Omega(N-p)=2} = main(N)(1+-0.1)
+rev:CN3r o n #{p<N: Omega(N-p)=3} = main(N)(1+-0.1)
+rev:EH7 o n Elliott-Halberstam in mean for the Goldbach class a=N, moduli d<=N^0.7 (0.6 suffices at N=16384): sum_d |pi(N;d,N)-pi(N)/phi(d)| <= eps*pi(N)
+← rev:TWO o:K1
+rev:K1 o i datum resolving the reflection-antisymmetric part f(p)-f(N-p) of the tape on G_N={p: N-p prime}: tape-linear data see it only at sqrt(|G_N|) scale, one-sided rows not at all; quadratic kernel on p+q in a window H needs relative error <k/H
+← rev:GEN o:G1_07 & o:G1_08
+rev:G1_07 o n forall even N>>1: SUM_p((1)*C(5,3)+(-1)*(Ipart[v0394](m)-((2215)*h+(1/2)/count_left))) <= (1+(1759/796))*(626)*SUM_p(h); h=H(N)/(H(153376)*count_left); H=singular_series(N)*N/log(N)^2
+rev:G1_08 o n forall even N>>1: SUM_p((-1/2)*D(5,1)) >= (1-(1759/796))*(170)*SUM_p(h); h=H(N)/(H(153376)*count_left); H=singular_series(N)*N/log(N)^2
+← rev:SH18 o:SHY & o:SHmid
+rev:SHY o i For arbitrarily small fixed eta>0 and all sufficiently large even N, Y_(eta log N)<=3 S X/4 on the fixed prime interval with the same switch.
+rev:SHmid o d Audit M0. Mean absolute value of the signed middle remainder on squarefree complements in the actual prime source is O(S N/log N (H/log N)^(1/100)). In particular check M3, M5 and M7.
+← rev:LIO o:MGCr & o:RC3a & o:RC3b & o:RC3c & o:RC3d & o:TWd
+rev:MGCr o n T_1(N)=sum_p lambda(N-p) << pi(N)/(log N)^(1+delta) at each large even N (upstream MGC is o(pi(N)): rate missing by one log)
+rev:RC3a o i Blue · Bound the upper error in an early triple-factor switch for the central rough sieve
+rev:RC3b o i Blue · Bound the rough triple switch with three large prime factors
+rev:RC3c o i Blue · Bound the rough triple switch with a small first factor and a large product
+rev:RC3d o i Blue · Bound the small-product triple-factor switch in the central fifth-root sieve
+rev:TWd o n TWBV(th2) directly, th2 in (0.5,0.6]
+fact:R19-marks.marking-lead lead Arneth 的摘要给出未筛标记和的 BV 渐近，带符号相关留作展开，与 X20 的 M 同型。 | 只读摘要。
+handoff:H1 OL4 for every large even N: sum_{p<N, P^-(N-p)>N^(1/4)} lam(N-p) <= 0  <=>  #{p<N: N-p=q1*q2, q1,q2>N^(1/4)} <= #{p<N: N-p prime} + #{p<N: N-p=q1*q2*q3, q_i>N^(1/4)}
+il:e50c6a ~ M55 from 2644336723287215318 to 2752472120508646898 = zero shared factors at matched 211 rows and 38 lack any source among all 3044 old products | via:06c074 | tool:M55-reuse | src:experiments/M55/graph.json
+proof:T28-matching-layers excerpt L7 ## 1　完整公式与取等量　[草稿，待独立审稿] 给每个双射 $\sigma$ 赋予总和 $a(\sigma)=\sum_i r_i\cdot s_{\sigma(i)}\in\mathbf F_p$。将总和为 $j$ 的偶匹配数减去奇匹配数，记为 $n_j\in\mathbf Z$。对 $0\le i<e$ 定义
+find:half-is-sign new DENh 密度 1/2 == M-D 变号
+law:K7h:T5q<T1s n every world holding T5q holds T1s (cover relation)
+coord:X37 撤掉一个优化目标，看相同报告能否容纳不同答案。按原地址共同换位。 {"fake":"N=261976 中心 1610 到 0，保留旧 21 个和的逐类读数。加平移二的颜色 11 则钉住一个。","price":{"accuracy":"零点与确实达到的下界配对，保留三次重试和中点错例。","input":"下半素数，六次根筛，模 30 总数，共同物理支撑。首屏对照另计字节。"},"real":{"actions":[81,51],"pages":[419,596,4],"private":[95,96],"recheck":[132,17701,1142]}}
+N12 数值 $N=2^{14}$ 上有一份权，素数层由 302 降到 6，全部 $d\le N$ 的整除行和与真实值相差不超过 $\sqrt{A_d}$，权不超过 2。粗糙半素数由 225 升到 380。它守住 MLB 与 WZ3，其余九片账本叶全破，扭行残差为容差的 4.7 至 26 倍。 | 权上限降到 1.29 以下时不存在。任何一条平方根精度的扭行都看得见它。 → 造同时贴住整除行和扭行的世界，读它需要的上限。
+tool:X17-comb X16 + van der Corput + integer occupancy → 任给平移集，只看实际用到的距离上界，用同格碰撞的整数最小值反解容量。
+"eq:G15 fixed start measure and factor graph" [[["exists-k","G15-test"],["reachable","unit-row"]]]
+rev:EXC1 e p E(2X)-E(X) < 1 for all large X
+X14 改向。把单标记样本对筛选的反应作为主攻目标  [借用] 写到 X13 时收到了 [A] 的 [R11](../rev/gen/R11/x01all.json) 与总线 168。对方在真实表与一个指定靶世界之间分摊差额。双标记修正 $2T_\theta$ 约占 4%，单标记 $D$ 与总量 $M$ 才是主要差别。该占比只针对这组表及其归一化。X10 保留为充分条件，优先级转向 $M-D$。同一时间 [M45](../../experiments/M45/RESULTS.md) 在两份材料上发现单独动作看不见、同时动作能看见的差别。把这两个启发放在同一批整数上。  [灵感] 固定 $N$，取奇素数 $p<N-1$，$m=N-p$。给每个 $m$ 一张白票，再按重数给它 $$b(m)=\sum_{N^\beta<q\le \sqrt N,\ q\text{ 素}} v_q(m)$$ 张蓝票。一次操作删去有不超过 $N^\beta$ 素因子的整数。白票总量和存活量记作 $M_0,M_s$，蓝票用 $D_0,D_s$。做一次比较 $$\mu=D_0/M_0,\qquad \Gamma=(D_s/D_0)/(M_s/M_0).$$ 每个存活的合数都有一枚不超过平方根的因子。因此只要 $\mu\Gamma<1$ 且 $M_s>0$，就有一张没有蓝票的白票。对应的 $m$ 是大于 $\sqrt N$ 的素数。若 $D_0=0$ 直接使用 $M_s>0$。反例且 $D_0M_s>0$ 时，必有 $\Gamma\ge1/\mu$。  [数值 · 只读归档] `python3 x/kg drift` 用 [R11 已舍入的两份总量](../rev/gen/R11/x01all.json) 回读比值。原门槛是 $1/4$。  | $N$ | 真实 $\Gamma$ | 靶 65536 | 靶 16384 | |---:|---:|---:|---:| | $2^{16}$ | 0.978 | 1.856 | 1.721 | | $2^{18}$ | 1.002 | 1.829 | 1.756 | | $2^{20}$ | 0.996 | 1.838 | 1.814 |  **反向把门槛向下挪。** 新路线固定 $\beta=6/25$。选择它有两个同时生效的理由。  1. 筛级可取 $N^{0.49}$，$\log D_{\rm sieve}/\log(N^\beta)=49/24>2$。按[二元哥德巴赫的一维下筛，第 4.3 节](https://prime.sdu.edu.cn/__local/3/07/0F/32C1A34A2B081008AF70E53CBBB_B422122B_9C4B8.pdf#page=35)和 [Bombieri–Vinogradov](https://personal.science.psu.edu/rcv4/Bombieri.pdf) 的输入，借用 $M_s\gg N/\log^2N$。筛除与 $N$ 不互素的例外素数、去掉 $m=1$ 不影响这一量级。这里没有把临界 $1/4$ 的下界默认为真。 2. 在未筛母体上借用 $\mu=\log(25/12)+o(1)$。读法为每个 $q$ 看 $p\equiv N\bmod q$。在 $\sqrt N/(\log N)^B$ 以下用平均分布，顶部窄条用 [Brun–Titchmarsh](https://personal.math.ubc.ca/~dghioca/papers/plane_curves_giving_rise_to_blocking_sets.pdf#page=6)，其倒素数和为 $o(1)$。$q\mid N$ 只可能有 $p=q$，额外重数用 $\sum_{q>N^\beta}N/q^2$ 级别处理。主项由 $\sum 1/(q-1)$ 给出。故充分大时 $\mu<3/4$。  [灵感] **待攻的一条比较。** 对每个充分大偶数，在这个新门槛证明 $\Gamma\le4/3$。反例必须使标记后的存活率相对原存活率增加至少 $1/\log(25/12)-1-o(1)$，约 36%。这是量级明确的缺口。上表没有测 $6/25$。即使得到充分大结论，接 G00 还需衔接有效起点和有限范围。  **自我审查。** $\mu\Gamma=D_s/M_s$，因此只对最后一行做代数化简会回到 Kuhn 权和筛法的奇偶障碍。值得接续的是找能限制两路相对变化的独立操作。若这种操作不能排除已知靶世界，停掉标量比值优化。
+rev:MKcarry n i mark removal at fixed total Omega: the multiplier of layer k is the same on the corner (K factors in the bands P_i) and on the bulk (all factors > N^(1/u)). Needed precision o(1) as u->inf after N->inf, relative to marked mass, not 1/log N. With B's (D) (research-minimum.md) the bulk multipliers are 1+(-1)^k(1-G); MKzero puts the corner at 1 for both parities of k; equality forces G->1. Equivalent one-step form: B's (S) in research-mark.md for 0<=j<K with the anchor A_K=1 supplied by MKzero. Same statement as extending the dilation window of arXiv:2610.20242 from exp(L^(1/5)) to N^(1/u) with saving o(1).
+il:031979 x M50 product cycles => prime row | by:delete all weights at prime arguments and every edge is unchanged | src:experiments/M50/RESULTS.md
+fact:R19-marks.shift-gap boundary 平移与 x 同阶（哥德巴赫的 N−p）只有 LWW Remark 3 的一句声称，条件为 Dirichlet L 的拟 RH，无证明。 | LWW 的 (4.13) 用 |bmn−ars|≪Y。Hughes Remark 44 未做 |ν|≤L^C。 对应 x/rev/gen/R19/nodes.jsonl 的 MKzero / MKcarry（尚未进树）。
+paper:Granville-Siegel text 筛上下函数的和差分别用 Buchstab 与 Dickman 函数表示，奇偶样本达到两端。 | 普通整数一列的极端行为没有规定反射配对。
+gp:deep-moment-refutation Deep fourth-moment refutation ["frontier-moment-antispike"] {"closed":0,"n":1,"refuted":0}
+event:8 pair open bus:168 据 R11 改向单标记与共同筛选，保留 1/4 和 6/25 的不同量词。
+method:5 closure law in the leaves' own units (fit the LP response linearly in the tolerance, then solve for the threshold) → eps*(kappa), K8a: (1-delta)(rho0-.353 eps log N) > 2 kappa J(4) P/M, predicted then confirmed by LP at 4 points
+case:M64-132272 M64 · 132272 定向相消 按可行字限制单侧投影函数和，允许同字重复计权。 experiments/M64/cases/132272.json
+proc:M65-raw ["start","reading"] 固定表，筛到 7，区间从 ceil(N/4) 到 N/2 之前。表内至多七次命中。 [["hitgrid",[[40838,71560,20126,21643,6104,213,0,0],[66971,116095,31175,35618,9692,269,0,0],[18964,31532,7829,9433,2171,57,0,0],[23199,39793,10451,12596,3141,84,0,0],[5441,8729,1866,2652,527,5,0,0],[136,192,31,51,2,0,0,0],[0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0]]],["report","total",5],["minor",[1,2,3,4,5]]]
+src:A2 [Buium 的整数微分](https://www.math.unm.edu/~buium/statupdated.pdf#page=4) 和[算术微分几何](https://www.math.unm.edu/~buium/resdes2.pdf#page=1) 是 Fermat 商、算术微分的直接前例。[Leinster，Entropy modulo a prime](https://arxiv.org/abs/1903.06961) 提供有限域函数方程的另一条线索，未给出本库要求的高度增益。
+fact:X37-exchange.sieve 推过 component 区间上每素数至多排除有限类时，筛权的主项相对误差由筛水平与筛限的对数比控制。取整项独立支付。 | Tao 引理 17、推论 19。Ford 讲义页面受限，沿用旧索引。素数在进程中的分布另用 KT 的 (2.8) 及定理 8。
+handoff:H2 MLB M_S = #{p<N: P^-(N-p)>N^(1/4)} >= 2*kappa*J(4)*S(N)N/log^2 N with kappa = K/2 = 3.39 (or any kappa at which WZ3(kappa) is known); budget form rho0(N) - .353*eps*log N >= 2 kappa J(4) P/M
+il:fe96bf > M50 rev:MNinfo : single mark excludes constant lifts at v=18 | why:remaining normalized discrepancy >= rho(4)/log(5/3) - 6 rho(5) | src:experiments/M50/shadow.md | tool:M50-shadow
+memo:rotations excerpt L48 ## 三　模三一类只翻一次，得到次数固定的投影 [灵感] 这将全局的无解性质压到固定次数，却仍需对每行使用精确约数信息。下一步把最小约数选择换成所有允许出口的平均。零空间比较仍可用第一节，但固定次数投影会丢失。试在无解假设下证明某个小次数的范数严格衰减，同时从与素数对无关的算术信息给出反向界。
+find:gp:fourier infra  定义与搬运 ; 缺口 13
+law:K8a d {"delta_star_K2":{"1048576":{"e03":0.2804,"e10":-0.4063,"inv_log":-0.0188},"16384":{"e03":0.3409,"e10":0.0697,"inv_log":0.0531},"262144":{"e03":0.3575,"e10":-0.0612,"inv_log":0.1047},"65536":{"e03":0.3773,"e10":0.0727,"inv_log":0.1321}},"form":"{OL4(delta), MLB-budget(eps), WZ3(kappa)} has no prime-free world  <=>  (1-delta)*(rho0(N) - .353*eps*log N) > 2*kappa*J(4)*P/M_S","lp_check":[{"N":16384,"dead_up_to":0.06,"eps":0.1,"first_alive":0.08,"pred":0.0666},{"N":16384,"dead_up_to":0.3,"eps":0.03,"first_alive":0.4,"pred":0.3387},{"N":16384,"dead_up_to":null,"eps":0.3,"first_alive":0.0,"pred":-3.0414},{"N":65536,"dead_up_to":0.06,"eps":0.1,"first_alive":0.08,"pred":0.0727}],"units":["delta","eps*log N","kappa"]}
+coord:G15 root {"real":{"bound":0.7303,"rho(Q_1/2)":[0.095,0.178]},"why":"mu Q^k 1 <= (8/15)^(k/2) unconditional; excess = sum mu Q^j e"}
+F01 推过 从 $\ell(xy)=\ell(x)+\ell(y)$ 得 $E_\ell[n]=\ell(n)[n]$。令每个素因子出现的位置各带一票。对生成函数求 $j$ 次导数，就数有序且互异的 $j$ 个位置。 | $p^m$ 只给一种素数标签，按不同素因子计数会丢失重数。乘法权重本身也看不见 $a+b=N$。 → 同一组标记分别按素数大小、左右侧和出现次数分组，找出哪一种能支持逐个 $N$ 的估计。
+tool:glift A → 素数子集世界改标后读双侧统计量
+"eq:S4, m=N-p>1, least factor>N^(1/4), weighted consistently" [["M",["sum","C1","C2","C3"]],["L",["sub",["twice","C2"],"M"]],[["nonpositive","L"],["le",["twice","C2"],"M"]],[["le",["twice","C2"],"M"],["le","C2",["sum","C1","C3"]]]]
+rev:HUA o p Phi(N) = sum_{d|(H,N)} sum_{a,b|H/d, a,b<=N/d, (a,b)=1} mu(a)mu(b)(1/2-{b* N/(ad)}) = o(C_N N/log^2 N), H=prod_{p<=sqrt N} p
+X12 让真正的障碍在两个假世界之间显形  [推过] 取一个只读直方图的有符号函数 $$W(h)=h(h-4)(h-6)(h-7)(h-8)(h-9)(11-h).$$ 在可能读数上 $W(h)\le1440\,1_{h=10}$。亮点最多两个时恰好相等。因此 $\sum_m W(H_m)>0$ 也足够，且负项只能来自三点以上的重叠。多项式可与 [F01](../ideas/cards/F01.md) 的标记及 [G02](../ideas/cards/G02.md) 的低阶矩路线对接。  **两张可直接推翻坏想法的表。** 只使用一对标签 $A_0,B_0$，其他标签全空。左边的两个时刻依次亮 A、亮 B，右边依次全空、同时亮 AB。每一条边在两次中被命中的总数，左右完全一致。左边的 $H$ 是 6、4，右边是 0、10。甚至任意不同时依赖这两个标签的局部函数的均值都一样。由此停止把二十个单独的估计逐一加紧作为主攻方向。这个反例只在抽象字母表中，真实整数还有共用平移的限制。  **比“都没问中心”更重要的审查。** 七次式展开成布尔多项式，二次部分已经含有 $1440\sum_i A_i B_i$。它在所有单点和其余两点配置上为零。若直接估这个二次系数，就走回了原问题。直方图把目标藏在联合分布里，并没有自动降低难度。`signal` 同时吐出这对反模型，防止以后把相同的换名当突破。  **下一赌。** 不要允许两个时刻随意拼接。真实表在每条差 $d_j-d_i$ 上都要满足 $A_i(m)=A_j(m+d_j-d_i)$，B 同样成立，且 $B_i(m)=A_i(N-m+2d_i)$。试把 M44 的中途换位限制到这些同一个整数的所有副本上。保留所有二十条边的总响应、同一余数类的总数与真除数标记，能否仍把读数 10 全擦掉？首先找一种廉价约束，能区分上述两张表延长后的世界。只靠换一个多项式或事后挑平移仍应暂停。  ```sh python3 x/kg signal python3 x/kg signal --hist '{"4":1,"6":1}' python3 x/kg signal --hist '{"0":1,"10":1}' ```  后两条是形式对照。只有把同一 $N$ 和同一组偏移的真实直方图送入，ordered_pair_lower 才有算术意义。
+rev:RXpsd n d Sufficient for RXmc: A+diag(d) PSD, limsup sum(d)/M <= .99. A quotient grouping only like signs suffices for the prescribed cut alone.
+il:96d4e8 ~ X36 : 23156 is excluded on 2 of 38976 strict phases for both 1/2 and 3/4 on the 2310 period, only one exceptional layout, no common order | was:4004e3 | outcome:miss | src:experiments/X36/period.json
+fact:X37-exchange.other 推过 boundary 密度形式要区分两端都删、真素数一端和允许任意粗数三种条件。联合符号的预测困难有单独的位移和权重条件。 | 保留证明和预印本摘要的层次，符号预测不直接约束固定和。
+paper:PSW-recovery text 随机深度容斥的生存概率与点概率写法相同。泊松深度给 Laguerre 一致界。 | 读 f(j) 时去掉外层 ε^j。定理 17 估总体恢复的样本量，套到标记筛还要过模数与层尾。
+gp:vilenkin-dirichlet-pairing Vilenkin–Dirichlet cross-basis pairing [] {"closed":0,"n":3,"refuted":0}
+event:1 walk park bus:150 R10 对固定支撑的复核，增加步数等价于已知可达性。
+rev:HCexcess o i Uniform over even N, sum_q E_q/q=o(1) for minimum positive excess on small-modulus balanced translates. Sufficient via sparse representatives or frequency of exceptional AP shifts.
+method:1 capacity LP: every leaf as a constraint on the object-free polytope, price = displacement of the min cap B* → one unit for all leaves; phase line th1+th2=1 (later matched to Huang-Li, a theorem the LP did not know); LP-found cuts; 'pi=0 alone, dead together' (prices are not additive)
+case:M66-first 同址三分的首张表，二分 1153，整表 2210 33554882，最小格八，非负边际的自由二值重填。 experiments/M66/first.json
+term:turn-old {"at":"X37","hold":"同一偶数，取能藏住目标的赋值","vary":"模数，因子层，读数族"} 哪个改变了可行世界集合？ {"gain":"留下令极值跨零的独立读数","stop":"相同的证明义务换名"} ["note:00-status","note:23-modulus-ladder","note:34-order-mechanism","note:41-lambda-module","note:56-spectrum-theorems","note:57-reverse-tree","bus:137","bus:157","bus:186","bus:240"]
+proc:M66-near ["start","reading"] 134217600，阈值 59、89、127、211。问号读取本组缺口，随后独立核对全部报告。 [["panel",134217600],["sectors",[59,89,127,211],"real"],["binary","0?11"]]
+src:O5 **手稿**　[Dedekind ζ 的两个估计](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/build/main.tex#L445-L518)、[为什么要分开下标](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-extended-Riemann-hypothesis-for-Dedekind-zeta-functions-December-11-2026/build/main.tex#L793-L814)。同一位置已能计算出的附加数字不一定带来信息增量。  ## 哥德巴赫与最近邻
+fact:X38-box.range 推过 component 选小素数积，必要时略去例外因子，按同一模数的单个互素类在下段取素数。 | Freiberg Lemma 4.2 只用 D=1，端点分别满足范围。
+il:146b44 ?6 X36 : one shared priority order among 120 covers every free optimum at all three biases | if:optimize each raw test after fixing the order, select using 37 representatives | settle:intersect the permissible priorities before duplicates, then with all new ones and report any losses | src:experiments/X36/policies.json
+↳[["il:146b44","settles","il:96e5aa"]]
+il:96e5aa ~ X36 : 96 optimal priorities on 37 layouts shrink to 32 on all 185, first 21356 loses once on layout 139 at 1/4 | was:146b44 | outcome:mixed | src:experiments/X36/orders.json
+note:05-chebyshev-pairs excerpt L25 ## 1　(M) 的量词、素数和误差 $$ \begin{aligned} P_{u,t,j}  &=\sum_{p\nmid2q}\sum_{h\ge1}   (1-\chi_d(p^h))\log p\,   \big(a/p^h-w_{u,j}(i_t(p^h))\big)_+,\\ M_{u,t,j}  &=a\big(\log a-1-\gamma+c_d-\langle\log w_{u,j}\rangle\big),\qquad c_d=\frac{L'}{L}(1,\chi_d),\qquad \langle\log w\rangle=\frac1{2n}\sum_i\log w(i). \end{aligned} $$
+find:LL-1.4 near A14 WEH(.999) => (1+1.4)
+law:K8c n {"form":"the min-cap prime-free world (l=0, parity 011) is an N-portable cell program: on S_4 it is 95-98% rough semiprimes with C2_w/C2 constant in N","rows":[{"C2_w_over_C2":1.4248,"E2":1.3614,"L_w_over_M_w":0.9118,"N":16384,"T1_w_kappa":1.988,"cells_hit":0.79,"mass_ratio":1.0059,"rho_S":0.6131},{"C2_w_over_C2":1.422,"E2":1.2925,"L_w_over_M_w":0.9013,"N":65536,"T1_w_kappa":2.532,"cells_hit":0.867,"mass_ratio":0.9827,"rho_S":0.6598},{"C2_w_over_C2":1.4235,"E2":1.2699,"L_w_over_M_w":0.9103,"N":262144,"T1_w_kappa":2.825,"cells_hit":0.857,"mass_ratio":0.9715,"rho_S":0.6861},{"C2_w_over_C2":1.4246,"E2":1.2498,"L_w_over_M_w":0.9239,"N":1048576,"T1_w_kappa":2.84,"cells_hit":0.857,"mass_ratio":0.9618,"rho_S":0.6757}]}
+coord:S:RFadapt least positive-part residual {"fake":"small G requires cost >=.12747 given audits","price":{"accuracy":"signed short coefficients, fitted square <=1/10","input":"prime rows sharing one w, q*w composite"},"real":"open, one even N on (N/4,3N/4]"}
+G02 推过 设 $r_j=F^{(j+1)}(1)/F^{(j)}(1)$，分母均正。$r_0,r_2\le5/4$ 且 $r_1\ge3/4$ 蕴含 $F(0)/F(1)\ge11/256$。旧判据只给 $3/128$。 | 整数非负分布在 $0,1,3,4$ 上依次放质量 $(11,210,30,5)/256$ 就取等。没有额外结构时停止优化该常数。 → 最坏分布缺失第 2 层。引入这一层或换尺度，看看能否用更容易得到的输入。
+tool:M62-weigh 布尔混合差分、增益图与有容量的整数表 → 对左权列出同址位置、全部自由分量及可达最优值。对两份边际和给出最少配对和达到表。
+"eq:V=2..N-2,even N>=4,unordered,diagonal included" [[["nullity-Q","XDR-ZX"],"g"],[["nullity-Q","I-B"],"g"],[["positive","g"],"gb"],[["positive",["nullity-Q","XDR-ZX"]],"kernel-nonzero"]]
+rev:MAJ k p positive linear major-arc floor
+X15 一份票表，两个同时动作，哪一段负责跨过门槛  [灵感] 固定蓝票区间不动，按小素数区间逐段删行，始终追踪同一 $m$。定义第 $j$ 段删去的白、蓝比例分别为 $h_j,\widehat h_j$。两条总量都非零时， $$\log\Gamma=\sum_j\log\frac{1-\widehat h_j}{1-h_j},\quad J_j=D_j-D_{j-1}M_j/M_{j-1}.$$ 标记后更容易留下的那段有 $J_j>0$。若蓝票全灭而白票仍在，直接成功。单看删行总数和原始蓝票数无法决定 $J_j$。M45 的作用在这里是提出同一输入上的联合问题。此处固定权下的乘法和指示量交换，不能把 M45 的非交换现象直接当算术定理。  **两种方向。** 若不超过 $k$ 个预先固定的区间分完所有小素数，无解会迫使至少一段的存活比超过 $(4/3)^{1/k}$，且整条路径增益超过 $4/3$。反向可允许个别区间严重超支，只求带符号总和不超过 $\log(4/3)$。正向找两张通过相同单项测试的表，要求它们同一行的“最早删除区间”和“蓝票数”同时改变。把一行 $m$ 的所有副本绑在一起，不能分别在每个标记表上搬运。用 `drift --path` 输入一路固定票制的嵌套数据，输出第一处联合偏差和各段对数贡献。  **改用单标记表时，价格的方向也要反过来。** 对每个中等素数 $q$，写 $m=qs$。要求 $s$ 同样没有小因子。读 $p+qs=N$ 时给权 $1+v_q(s)$，总计为 $D_s$。本次需要的是它的**上界**。对任何三列子表 $X$，用相同的格子上限构造 $Y=U-X$，三套边际都以总容量减去原边际。在目标格上对 $Y$ 取 X08 下界，就得到 $X$ 的上界。读取斜率取 $\ell=q$，辅助斜率 $r$ 预先固定并避开 $q$。若每列价格不同，按重数层拆分、保留共同底表，或直接把重数写入表和相应的上限。未覆盖部分另付上界。松弛到不同 $q$ 各用一张独立底表会高估；要观察在哪个最小的 $q$ 集合上共享约束才产生严格节省。  **下一步只赌这个分离。** 对每个被删的 $m$ 指定最小素因子区间，再选一份中等素因子票。两种单独直方图一致的前提下，哪种由真实整除关系强迫的联合限制能排除把蓝票大量堆到最后未删行的操作？若只是重新计算 $D_s$，就没有取得独立信息。
+rev:RXgcd n d Cramer on a nonzero rectangle. |k| equals gcd of the four replacement minors and k is even. The first possible magnitude 2 occurs at N=27934.
+il:2fd322 x X34 both complete scale-three reports must survive when physical repetitions are forbidden -/> valid unconditional comparison | by:10 real and 18 rotated stars admit no such full assignment even with hits allowed | src:experiments/X34/twins-check.json
+fact:X38-box.prior 推过 boundary 正则变化的预定增长、无限素数加法补集和有限区间内的逐位重写有三组不同量词。 | 原始逆问题用整数或允许正负元，子基定理另需加权表示渐近。
+paper:Pinkham-coeff text 将 I+M 的行列式写成各阶主子式和的总和，含常数项。 | 模七分离特定换名族是有限表的性质，公式本身不限制整数填法。
+gp:arc-perturbation Propagate major-arc approximation into the binary coefficient ["arc-budget"] {"closed":0,"n":7,"refuted":0}
+event:4 slice finish X04 抽象三列与两列嵌套，独立时宽表可改一条斜线，共享后由两列锁定。剩余问题接到 pair。
+method:4 tolerance shift (random scale -> theorem shape G1 -> mean budget BV(eps)) and N shift (2^14 -> 2^20) → removed {I3,CNT3,T0}, downgraded {CNT3,T.3}, exposed which cuts are identity-level (dead at every tolerance), moved MLB from 'automatic' to 'active leaf' at 2^20
+case:X28-minorant 两维核的最优下逼近 X27 八行上第一行指示。 experiments/X28/cases/minorant.json
+term:turn-family {"at":"X38","hold":"上端总量与下端真表","vary":"从一个解到整个可达读数族"} 能以多少个同时询问迫使每张表命中？ {"gain":"先在一组和上命中，再问哪一个和","stop":"目标顺序若读过隐藏上端，重选"} ["X37","X38","il:85b81e","il:5cf2c3"]
+proc:X29-global ["start","reading"] 起点及地址固定。只有 real 的中心素位来自原始同一偶数。 [["panel",33554754],["key",1],["split",211,211],["control","global"],["forget"],["filter",8],["couple"],["price"]]
+src:M5 [等差数列素数定理](https://terrytao.wordpress.com/wp-content/uploads/2012/12/mbk-77-tao4-epsilon2.pdf#page=114) 用于固定模数的局部陷阱。[Landau 固定素因子个数定理，定理 21](https://uwaterloo.ca/pure-mathematics/sites/default/files/uploads/documents/pmath440notes_0.pdf#page=28) 用于偶数区间上的平均。短区间上界用 [Montgomery–Vaughan 型 Brun–Titchmarsh 不等式的引述，式 (6.10)](https://arxiv.org/pdf/1708.04122#page=24)。[迁移障碍笔记](notes/limits.md) 中将这些输入拼合的推理是本轮纸面工作，没有把文献的平均结果改称逐点定理。  **新增检索词**　Mecke formula、size bias、Goldbach Liouville dilation、Stern–Brocot Euclidean algorithm、Farey adjacent denominators、Kloosterman fractions、additive divisor problem。已确认上述方法前例。没有据此断言本库提出的具体比较、权重或容量界为文献首创。  ## 新接入的树与相邻工作
+fact:X34-decode.six 数值 local 63367 的固定还原需 30 位。保留原来两种问题，按回答选下一问，最坏恰为六。规范代表 7934 的下界只用 43 个隐藏状态。 | N 为 132042 的第 234 段。所有子集同一策略。
+↳[["fact:X34-decode.six","grow:break","fact:X34-decode.depth"]]
+fact:X34-decode.depth 数值 boundary 5384 个缩成两种的字母表中 5192 个仍要超过三次回答。新网格 148 段，固定读 5072，最坏深度最优树实读 774，原问全读 444，先问一倍并适时停止为 202，加入六倍为 183。 | 保留第一份达到最小最坏深度的树。样本代价另计。
+il:e223f8 > X31 compose ternary change of basis == direct selector matrix | via:db5b6c | why:integer matrix product | fact:X31-unify.ternary M67-zero.invert | tool:X31-conclusion
+proof:T30-audit-and-trials excerpt L37 ## 2　压缩力试运行 每一「步」算一项数学操作，两列按相同的操作计数。各实验保留原约化的无限前提，用有限基例启动传播。定义见证集的记号不另计。
+find:TCS-ETH near TCSr 定宽 #SAT 次指数计数 ; 无原文
+law:K7i:T1s=TSF n T1s and TSF are held by the same worlds
+coord:R13:I-T law {}
+R03 灵感 若一个假想偏离迫使约束后的信息增量有上界，就反向寻找同一批数据上的下界。附加数字由两个位置合起来决定时，要分开这两个位置才可能看到增量。 | 把两个输入预先合并后复制结果不增加普通秩。项目的有限域幂和界也没有自动给出经典 ζ 的无限零点与解析延拓。 → 先在有限域固定允许的复制和分组操作。比较 Stepanov 所需的非零核和带重数插值所需的零核，抽出同一条目标像估计。
+tool:X18-fold Huang-Li + X17 + Aquila odd profile → 改变除数展开中的对数原点，使长边翻转后权重只依赖短除数和目标。用独立有限恒等式检查中央余量、倾斜概率与指数。
+rev:NEG x n t=1/2: S(t) < -t^3 M
+X11 四个平移，二十次单独都不问中心的询问  [灵感] 另一条路来自 M44 的二幂混合。只借平移结构。取四个互异固定偶数 $d_i$，例如从 $2^a+2^b$ 取 $6,12,18,24$。固定偶数 $N\ge6$，$P$ 是 $[3,N-3]$ 的奇素数指示，区间外补零。让 $m$ 走过 $[3+\min d_i,N-3+\max d_i]$ 的奇数，记 $$A_i=P(m-d_i),\qquad B_i=P(N-m+d_i).$$  做一张八点图，每条边只问两端是否至少一点为 1。把回答为是的边数记为 $H_m$。保留的读数只有 $H$ 的直方图。  - 四个 A 之间取全部六条边。 - B 之间只连 01 和 23 两条边。 - A 到 B 取十二条异号下标边 $i\ne j$。每条的两个整数之和为 $N+d_j-d_i$，都偏离中心。禁止 $A_iB_i$ 这四条边。  [推过] **恰好十次命中，等价于八位里只有同一位置的 $A_i,B_i$ 为 1。** 一个点亮 6 或 4 条边。两点时 AA 亮 11 条，BB 亮 7 或 8 条，异标 AB 亮 9 条，同标 AB 亮 10 条。三点起至少 11 条。BBB 中至多一条内边，ABB 最多扣掉三条内边，其余情形更多。程序穷尽的是 256 个布尔字。  令 $B_N$ 为读数 10 的频数，$R_N$ 是有序奇素数分拆数。一个有序对可生成四个平移，每次若有别的位置亮起便不被计入。故 $B_N\le4R_N$。对角分拆同样适用。若 $B_N>0$ 就有解。**无解世界则在所有偏移模板上都永久缺少读数 10。** 一个模板读不到 10 无法证明无解。  [借用 + 灵感] 失去的每一票至少带有第三个亮点。对 $p,N-p$ 再出现 $p+h$ 或 $N-p-h$ 为素，$h$ 是固定非零差。对大于所有固定差的 $N$，这是三条互异一次式。按[Green–Tao 筛限制估计定理 1.1](https://arxiv.org/pdf/math/0405581#page=4)的三线形式用法，在零频长约 $1/N$ 的区间取任意固定指数 $>2$。局部不可容许时另外计入小素数例外。奇异级数损失来自整除 $hN(N\pm h)$ 的素数，按固定次幂的 $\log\log N$ 预留。由此预期或可得固定模板的尺度 $$0\le4R_N-B_N\ll_d N(\log\log N)^{O(1)}/\log^3 N.$$ 这只限制遮挡量，不能单独提供 $B_N$ 的正下界。可变模板的常数另验。关于二幂平移的密度工作见 [Linnik–Goldbach 与 Romanov](https://arxiv.org/abs/2605.17825)。没有把单侧密度换成同一位置的双命中率。
+rev:SClayer n d With SCflip and the central envelopes, sparse central G forces a fixed reflected composite layer j in 2..15 above .0002 on a subsequence.
+il:8d928e x X30 raw seven levels -/> one free chord position | by:the period shares 3 with 30030, missing adjacent edges pin all 16 links | via:f335c3 | src:experiments/X30/rows.json
+paper:EGKL-Parikh abstract 忘掉顺序前先把相邻依赖写进状态。 | 本轮原模型本身已是有限状态，不用文法转换。
+gp:farey-inverse-sieve New route · Farey denominator pairs and the inverse sieve ["representations"] {"closed":0,"n":37,"refuted":0}
+event:13 swap open il:109d92 X37 在固定下端和全部分色边际下完成共同改写。跟踪能排掉整个可改写族的乘法约束。
+method:11 fixed named fake worlds (liouville, random, rough, hole, odd, rough100/300) as killers → 4 leaf kills in round 1, 2 cut kills in round 2, none later; all named worlds fail the base data under a mean budget (1.3-41x)
+case:M64-real M64 · 65580 真实窗口 按可行字限制单侧投影函数和，允许同字重复计权。 experiments/M64/cases/real.json
+term:turn-higher {"at":"X40","hold":"整组可接受答案及所依赖的地址","vary":"交换行动和选题的次序，再把输出放回输入"} 递归之后保留什么共同项？ {"gain":"在新分支预测可以共享的操作","stop":"共享输入当成独立输入时改用原来的赋值"} ["X40","il:0c84c9","il:c42f11"]
+↳[["term:turn-higher","reconsider","term:turn-invention"]]
+term:turn-invention {"at":"X45","hold":"不同分支的原例、规律与失效现场","vary":"用一个领域的变换观察另一条规律如何改变，再改变产生这些变换的方法"} 哪种共同变化能首次提出一个旧问题列表里没有的检验？ {"gain":"工具在第二个环境中改变后回到原问题，产生新预测","stop":"只改说法就撤回该迁移，保留反例"} ["X45","X35","X40","X42","F13","F15","term:turn-higher","il:8df3e4","il:fc0473","il:3e4791"]
+proc:M67-overlap ["start","reading"] 按底层整数计。 [["fiber","M64-real"],["balance"],["span",4,210],["arms",[["16395","16401","16903","17527","16549","16693","17461","17069","17317","16973","16481","16579","17251","16477","17671","16691","17561","16763","16997","17341"],["16513","17423","17807","17617","17081","17257","16459","16501","16871","16717","17713","17347","16847","17659","17221","17209","17677","17431","16423","17539"]]]]
+src:T5 [Stanley，Smith 标准形综述](https://arxiv.org/abs/1602.00166)、[Stacks，Fitting 理想](https://stacks.math.columbia.edu/download/book.pdf#page=1203) 给出整数与多元环两种比较语言。[中心对称集的自相关重构，摘要](https://www.sciencedirect.com/science/article/pii/S0893965909001505) 表明该重构方向已存在。本文直接利用反射配对模二消去。检索词为 hollow matrix、missing diagonal、rank additivity、symmetric autocorrelation、Goldbach matrix Smith form。没有核到同一套双位置读数的优先权结论。
+fact:X24-sign.sat same 每个 q 选一个方向。给每行写出两端所有允许的小素因子文字。最少未付行数等于最少不满足子句数。 | 奇素数 q≤√N，两端 >√N。空子句永不满足。q|N 时非空的 q 子句可含相反文字。
+il:c95b53 +9 X23 optimize a finite rank response subject to the actual cost of using depth r | need:check bounded-support population recovery duals against signed sieve error | via:f2cab7 | src:x/kg/surveys/X23-rank.json
+memo:goldbach excerpt L88 ## 4　判清一条已经到头的路 $$ \pi_0\ \ge\ 1-r_0+\frac{r_0r_1(5-r_2)}{12} \ \ge\ 1-\frac54\left(1-\frac{(3/4)(5-5/4)}{12}\right) =\frac{11}{256}. $$
+find:TRF-ledger ledger TRFw TRF == 粗层清零不补偿 ; d=1 行 10.7..40.6 倍容差
+law:K7p n {"form":"eps<=.1: OL4 xor WZ3, MLB=1 (one bit); eps=.3: all states except 111 (the ledger identity at u=4) -> two bits minus one point","states (OL4,WZ3,MLB) by table":{"16384|0.1":["011","101"],"16384|0.3":["011","101","110"],"65536|0.1":["011","101"]}}
+coord:S:MKsecond MKlambda and MKmove and MKan7 {"fake":"unread","price":{"accuracy":"mean 2+o(1), one-sided adjacent cost <=1/16","input":"Lambda2 mean plus adjacent semiprime transfer"},"real":"unread"}
+N03 推过 原始质量 $W(x)$ 与 $W(-x^{-1})$ 的重叠占比趋零。若零层为空又通过 G11 第一项，则至少 $5/6-o(1)$ 的质量在第 1 层且负逆像超过任意预先固定层数。 | 一般的重叠界同样适用于有解偶数。扩充四因子后对称的 $J$ 和此处的 $W$ 取样不同。 → 在相同的 $p$ 块上同时读原权、扩充权和负逆像的层数。
+tool:X20-transfer X19 simplex constants and common small-prime prefixes → 有理区间验证三角逆、有限多项式的全部系数和无限尾。给定奇数距离、远端上界和单侧误差，返回条件性下界。
+rev:Oq c p z=N^(1/4): odd mass >= half & B3/M<0.4993 => positive proportion
+X01 research.md 的 M−D+2Tθ>0，依赖同一个 N 和指定样本。
+rev:SPf n i near (known): Frobenius bound c<=||R||_F/s_K ~ sqrt(rows); mean over N of |alpha^T R_N beta|^2 by the minor-arc bound (exceptional-set form): SPEC for almost all N
+il:cede7c x M46 边际 ^ 三元余数表 => M-D > 0 | by:experiments/M47/silent.z | src:experiments/M47/result.json
+fact:X24-sign.gap rejected N=86，x=25,27,29,31 的负责文字依次是 5左、3左、3右、5右。G=0、C=2，自由平移的最小剩余数为 0。 | Q={3,5,7}，仅四行。不能从自由覆盖还原一个固定和的定向。
+paper:PHBB-cov abstract 对比先做非线性操作和先混合产生的差别。 | 这里是一个整数词上的四次计数和二次式，没有调用 Bell 模型。
+gp:character-arc-windows Characters and extended arcs ["frontier-grh-and-zero-chains","frontier-medium-arc-scales","odd-character-interference"] {"closed":0,"n":9,"refuted":0}
+event:6 edge-only park X13 两张完整整数平移表保持所有二十项计数，中心相差 2K。
+method:2 anatomy of the strongest surviving world (where the removed mass goes, which rows bind, bang-bang share) → ledger law P=(M-L)/2-W_odd (five cuts = one identity); vacated mass = budget (rho = rho0 - .353 eps log N); hidden layer Omega=2 -> 3 -> 5; killed the ladder law by reading that the hidden mass is not rough
+case:X28-cap 无素数对时 R8、R9 的最大交叉质量 只在声明的六格表内取最大。 experiments/X28/cases/cap.json
+proc:X30-rank ["start","reading"] 七组独立复测段首个偶数。 [["panel",33554978],["rankladder",7,211,128,8],["relabel","real"],["seal"],["chord"]]
+src:N4 [Landau 固定素因子数计数](https://uwaterloo.ca/pure-mathematics/sites/default/files/uploads/documents/pmath440notes_0.pdf#page=28)、[定量陈氏定理](https://arxiv.org/pdf/2207.09452#page=2)、[Plücker 关系](https://math.mit.edu/~apost/courses/18.318/lectures.pdf#page=3) 分别用于单侧质量、低层供给和四点相容性。与 [Henriot 的多项式乘性函数界](https://arxiv.org/abs/1102.1643) 对照。[Li–Liu 的条件例外集](https://arxiv.org/abs/2610.26756) 从四次矩得到稀疏性，本文说的是单个例外指向多少个有解伙伴。两个计数的集合、权重和量词不同。[Tao 的奇偶障碍](https://terrytao.wordpress.com/2014/11/21/a-general-parity-problem-obstruction/) 用来检查何时把联合估计误当单侧筛。仍缺带符号的逐目标输入。
+fact:M63-reserve.count 推过 local [推过] 若对侧为光滑数，则两数只来自光滑分母与带符号光滑偏移的组合，候选至多是固定次对数幂。 | 分母中每个大于 987 的素因子都必须整除 ±p，且分母小于 p。
+il:af12db ~ X34 : active root 134 bits to 79 at zero erasures and 93 at one, losing MKper exposure depth six | was:465c35 | outcome:hit | src:experiments/X34/revision.json
+note:18-weight-interpolation excerpt L3 # T15 · 从整数权除数恒等式到 Li–Liu 还隔着什么 2026-12-09。**草稿，未经独立审稿。** 固定偶数 $N\ge4$，令 $M=N-1,\ L=\log N$。文中按有序对计数。新推导均标草稿。对外部输入沿用工程的探索阶段引用规则。
+find:OA-zero-detector closed  零点探测 Re s > 7/8 ; RH 已定理
+law:K7r n {"16384|0.1":{"distinct":8,"gf2_rank":4,"relations":[["HLmu"],["TSF"],["T1P","T1s"],["ODDc","W635"],["T1P","ODDc","CN3s","T5q"],["T1P","ODDc","OL4","WZ3"],["T1P","ODDc","MLB"],["T1P","ODDc","1"]],"rows":11,"worlds":6},"16384|0.3":{"distinct":10,"gf2_rank":9,"relations":[["TSF","T1s"],["OL4","WZ3","MLB"],["TSF","W635","1"]],"rows":11,"worlds":20},"65536|0.1":{"distinct":10,"gf2_rank":5,"relations":[["HLmu"],["TSF"],["T1P","ODDc","T1s","W635"],["T1P","ODDc","CN3s","T5q"],["T1P","ODDc","OL4","WZ3"],["T1P","ODDc","MLB"],["T1P","ODDc","1"]],"rows":11,"worlds":8}}
+coord:N:MRdual Sharp exponent of uniform positive-rank suppression when J_X/X tends to infinity and cumulative Poisson depth cost tends to zero. {"fake":"Absolute term pricing can exceed one when order pricing stays below one. Exponential depth norm leaves the interval (pi/(3 sqrt(3)),log 2] open.","price":{"accuracy":"same exponent for vanishing net cost under subexponential depth norm","input":"signed depths sum to one"},"real":"Operator bound independent of arithmetic. Direct finite recurrences at 75 and 110 decimal digits."}
+F19 推过 以 $r+ms=N$ 为边，记成本 $m$。非单位路径从 $r$ 出发，乘积小于 $\min(N-r,N/2)$ 时终点互异。固定长度非单位闭路的总倒数权至多 $N^{-1+o(1)}$。 | 固定长度的估计不能随意推广到增长的长度。去掉单位边后，有解世界也遵守分叉界。 → 让闭路和开放路径使用同一列标签，比较从不同起点入射的质量。
+tool:neighbour-energy B → M47 相邻能量行
+rev:CV1 e n CVsize collapses to a first moment: E2 = (marks)^2/L within 1% on real N, so the gate E2 < 2.47 s^2 reads marks < 0.99 s, i.e. #E2E2 slots < #PP slots; parity class (PP vs E2E2), root
+X02 research.md 的三套共同边际、正 b 和对整张冻结表的严格平方误差预算。
+rev:KLO n i near (Kloosterman / dispersion levels): well-factorable level 4/7 (BFI) usable in lower-bound sieve for N=p+rq; triply well-factorable 3/5 only for upper-bound sieves; level > 1/2 for the reflected class a = N with linear-sieve weights is the open datum
+il:ebe5ec ~ X42 : separated tables on initial and final thirteenths for small fixed eta. Even two have no common sum | was:49e232 | outcome:miss | src:experiments/X42/insight.md
+fact:M63-reserve.stress 数值 boundary [数值] 不看真实行的算术充分条件在 T=32、320、3200 时都留零列，在 32000 时留 67 列。 | 固定 D=47。与直接看真实位置得到的 138 不能混算。
+paper:CIZ-odd text 分母限制改变普通 Farey 邻接对的和界。 | 相邻分母和与两行同中心反射式中的 q+p 各有前提。
+gp:finite-rfc-third Finite-range coverage III ["representations"] {"closed":0,"n":50,"refuted":0}
+event:5 unequal finish X06 基本圈与列系数判定，response 输出有理系数或非零改写。
+method:13 generic rows: random bilinear coefficients (256), named bilinear directions (24 pairs), representation-number rows r_-4, r_-8, shared selector across dilations/translations, log-power savings → displacement 0 (or no finite shadow)
+case:M64-32768 M64 · 32768 九起点两组 按可行字限制单侧投影函数和，允许同字重复计权。 experiments/M64/cases/32768.json
+term:turn-rank {"at":"X37","hold":"同一层的校准","vary":"无标记的余因子"} 既有按秩转移能否独立交付 MRsum？ {"gain":"有能分开 ST 的同层输入再开","stop":"R20 下转移目标已撤，树内残留的条件只作条件"} ["rev:MRrow","rev:MRsum","bus:263","bus:275","M57"]
+proc:cut8 ["reports","reading"] 输入为同一批中心上的整数表。要求两个边际向量分别非负。 [["filter",8],["couple"],["price"]]
+src:P2 **源码**　[ParityGenerating](https://github.com/oovm/FormalDerivative/blob/913014e739f570eca2645a325dab061650cf7c33/projects/formal-derivative.lean/formal-derivative-goldbach-theorem/FormalDerivativeParity/Estimates/ParityGenerating.lean#L7-L44) 和[正性判据](https://github.com/oovm/FormalDerivative/blob/913014e739f570eca2645a325dab061650cf7c33/projects/formal-derivative.lean/formal-derivative-goldbach-theorem/FormalDerivativeParity/Estimates/ParityGenerating.lean#L167-L201) 的权重先选素数一侧，再截断另一侧。[平衡半素数窗口](https://github.com/oovm/FormalDerivative/blob/913014e739f570eca2645a325dab061650cf7c33/projects/formal-derivative.lean/formal-derivative-goldbach-theorem/FormalDerivativeParity/Estimates/BalancedSemiprime.lean#L6-L36) 仅覆盖特定区域。[不可辨识例子](https://github.com/oovm/FormalDerivative/blob/913014e739f570eca2645a325dab061650cf7c33/projects/formal-derivative.lean/formal-derivative-goldbach-theorem/FormalDerivativeParity/Sieve/Indistinguishable.lean#L85-L103) 给出符号投影碰撞。本库另给同一偶数内的例子。
+fact:X36-prepare.keys 数值 local 6035 个出现过的非空组合共 31961 项，保留相容任务只需 6036 项。另有 11127 对没有共同任务。 | 旧快照中 152 个已分配操作。每个组合按其最短子集计价。
+↳[["fact:X36-prepare.keys","grow:break","fact:X36-prepare.empty"]]
+fact:X36-prepare.empty 数值 rejected 删光操作后取回全库会污染未分配的操作。201 项受影响的候选记录次数从 35386 降至 734。 | 同一快照，仍取直接证据。
+il:928966 ~ X24 M55 : transversal=packing on all nine price tables yet the 2,3,133 restriction has prices 1 < 3/2 < 2 | via:ced2f8 | tool:X24-cover | src:x/rev/gen/X24/windows.json
+proof:T22-logconcave excerpt L84 ## 4　用正权控制超预算的因子图样，证明 (2) 1. **层间的代价。** Mertens 给 $\sum_T h_q\le\log(k+1)+O(1)$。$w<2$ 时由 $\log z<(k+1)\log2$ 同样成立。任意至多 $k+1$ 个 $h_q$ 之和又是 $O(\log(k+2))$，因为按大小递减的第 $i$ 项至多 $1/i$。由 $k\le A\lambda$，从 $S$ 删除任意 $i\le k$ 个顶点后的总权至少为 $k/(2A)$。逐个增广 $i$ 元集并计数 $(i+1)$ 次，得 $(i+1)E_{i+1}\ge E_i k/(2A)$。所以 $E_j>0$ 且 $E_i/E_j\le B^{j-i}$ 对 $0\le i\le j\le k+1$ 成立，可取 $B=4(1+A)$。特别，$P_j\ge V_S V_T E_j$，且 $1/V_T\ll(k+2)^{C}$，后式由 $-\log(1-g_q)\le h_q$ 得到。
+find:glift-G14 new GLIFT G14 +.057 -> -.25..-.52 变号
+law:K7s n {"dead pairs (L-pin, odd pin) by table":{"HLmu,CN3s":["16384|0.1","65536|0.1"],"HLmu,ODDc":["16384|0.1","65536|0.1"],"HLmu,W635":["16384|0.1","65536|0.1"],"T1P,ODDc":["16384|0.1","16384|0.3","65536|0.1"],"T1P,W635":["16384|0.1"],"T1s,ODDc":["16384|0.1","16384|0.3","65536|0.1"],"T1s,W635":["16384|0.1","16384|0.3","65536|0.1"],"T5q,CN3s":["16384|0.1","65536|0.1"],"T5q,ODDc":["16384|0.1","16384|0.3","65536|0.1"],"T5q,W635":["16384|0.1","16384|0.3","65536|0.1"],"TSF,CN3s":["16384|0.1","65536|0.1"],"TSF,ODDc":["16384|0.1","16384|0.3","65536|0.1"],"TSF,W635":["16384|0.1","16384|0.3","65536|0.1"]},"form":"{L_i, O_j} dead iff depth(L_i) >= height(O_j); depth T1P<T1s<T5q<TSF=HLmu; height ODDc<=W635<CN3s"}
+coord:R12:world_R_14 min S_X01, all divisor rows d<=N within sqrt(A_d), cap 2 {}
+G07 推过 若正阶比值看起来极好，先比较 $e^s$ 与 $e^s-1$。若只有大正参数上的相对估计，比较 $e^s$ 与 $2\sinh s$。若需要有限分布，取只支撑 $1,3,5$ 的那一例。 | 这些模型只反驳声称由相应读数推出目标的普遍逻辑。真实分拆必须满足固定和、总量和整数系数等额外约束。 → 每当增加观测，指出它排除了哪一个假模型。若仍无法区分，就写出具体缺少的算术性质。
+tool:X32-order 版本空间、单调函数重建与分组查询 → 从签名的目标翻转提取有序码，按蕴含删查询，恢复完整答复或下一点，比较两种接口必问的位置。
+rev:RFclip o d Direct upper-tail threshold in the plain column measure, no Gram conversion.
+X10 从三因子窗口接回一个偶数  [灵感] 先沿用 [X01 的原样本](research.md)。$M$ 是粗糙余项数，$D$ 数不超过 $\sqrt N$ 的素因子票，$T_\theta$ 登记满足 $qr\le N^\theta$ 的有序大小三元组 $q\le r\le s$。记 $C_1$ 为样本中的素数余项数。已有 $C_1\ge M-D+2T_\theta$。  在每个固定 $r$ 的窗口内，先按 X04 的自然边界切带，再把同一带里的列分成互不重叠的三列组，剩余列可丢掉。每组都先固定自己的合法倍率集 $Q$，用 X08 的 $L=\{qr:q\in Q\}$。真表为 $P(p)P(s)$，存在性与容量必须独立成立。每个 $(p,s)$ 对指定 $N$ 至多对应一个正 $q$，三元组按大小只登记一次，分组间不重计。用 $B_i$ 记每组在边际误差扣除后强迫留在目标上的整数下界，负值归零。  **有解方向。** 若独立得到 $M-D\ge L_0$ 和 $L_0+2\sum_i B_i>0$，就得到这一偶数的表示。**无解方向。** 所有分组方案都必须同时满足 $2\sum_i B_i\le D-M$。同一列换组时各方案可以取最大值，不能重复相加。这给无解世界增加了一族装箱限制。  **真正的缺口。** 大量逐点边际已经透露了素数位置。若三列都是已知素数且格子上限为 1，行和可能把整表直接写死。可先放宽到统一上限 2，或只保留无需逐格问素性的价格族。要在同一批粗边际上支付足够低的误差，才可能得到逐偶数的新估计。不能将网格判别器本身当作这一步。
+rev:RFdual n d Given (R), G=o(SX/L^2) forces positive energy >=0.12747-o(1) simultaneously for all short squares. The least cost yields a signed residual annihilating all tested divisors.
+il:bc5f75 x rev:DHLs : the proposed GRH bound on G(it) -/> a saving at exact dilation resolution | was:7ae526 | outcome:miss | by:the specific large-sieve route withdrawn in 8a5aee, at t of order N | via:8a5aee | src:x/il/talk-R18.il
+paper:X29-Cond abstract 置换的分布要考虑条件信息。 | 本次为两个确定性置换和一个最小重叠构造，未做显著性检验。
+gp:exception-density-bridge Minor-arc moments and binary Goldbach exceptions ["exceptions","arc-budget"] {"closed":0,"n":3,"refuted":0}
+event:3 pair open kg:research 由 M42 最小补集得到有序二因子窗口。跨过平方根的估计仍缺。
+rev:CVsize o i For every sufficiently large even N, |S| > 3 sqrt(N) and sum_{N^(1/3)<q<=sqrt(N),q prime} 1/q <= 5/12. The pool lower bound is the open part.
+method:12 hand costs 1..9 on leaves → replaced by pi
+case:X28-floor R8、R9 的无附加条件最低质量 六格表下界。 experiments/X28/cases/floor.json
+term:turn-physical {"at":"X37","hold":"对照的原始地址和任务不变","vary":"换词，改联合条件，再给旧程序相同信息"} 新的观察是否排除共同表上的一个旧解？ {"gain":"留存反向读数和首次物理冲突","stop":"只改变已有分组内的标价"} ["M63","X28","M64","X29","M66","M65","M67","X30","X31","X32"]
+proc:M65-shift ["start","reading"] 固定表，筛到 7，区间从 ceil(N/4) 到 N/2 之前。表内至多七次命中。 [["hitgrid",[[40286,71143,20189,22232,6441,193,0,0],[67229,116083,31081,35588,9536,303,0,0],[18857,31820,7827,9300,2130,52,0,0],[23392,39989,10497,12222,3090,74,0,0],[5650,8678,1848,2605,433,6,0,0],[135,188,36,46,7,0,0,0],[0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0]]],["report","total",5],["minor",[1,3,4,6,7]]]
+src:G2 **预印本摘要**　[Wang、Zhu、Song](https://arxiv.org/abs/2612.04863) 在特定素因子区间加入二次计数，余数允许至多两个素因子。可借鉴按区间分配二次标记的想法，不能直接把该下界放到恰好两个或恰好一个因子上。
+fact:M58-joint.cell 推过 local [推过] 两棵预选不共边树在 X=Y=4 下，零配对 140 个词覆盖 15 格，唯一遗漏 (2,2)。到该格的全部 78 个词都恰有两对。 | 七点，两个六边和模四。1225 个相容词，抽样种子 7 的第 47 号，从 0 计。
+↳[["fact:M58-joint.cell","grow:break","fact:M58-joint.remove"],["fact:M58-joint.remove","grow:repair","fact:M58-joint.compress"],["fact:M58-joint.remove","grow:repair","fact:M61-chain.cut"]]
+fact:M58-joint.remove 推过 local [推过] 取消 X=Y=4 后有 60 个零配对词命中 (2,2)。只保留和为 8、两个偶性、左边为 4 时分别有 12、6、6 个。 | 全部 4^7 个词，目标格固定。
+fact:M58-joint.compress 推过 local [推过] 目标格不变时，X+4Y≡4 mod 8 保证至少一对，X+4Y≡8 mod 12 保证恰好两对，分别达到最小模数。 | 只比较一个模 m 的线性边缘合计，目标值取 4a+4b。遍历全部系数，保留原 78 词。
+fact:M61-chain.cut 推过 component [推过] 无配对且第一树恰有一条异色边时，第二树的异色计数等于该基本割在两树并图上的拥塞减一。 | 两树无共边，两块各自常色。允许同色出现在不连通位置，普通 lifted multicut 的逆推不能照搬。
+il:98f84c ~ X30 periods 2g 3g @32 fresh sums : 21 distinct N, 28 of 6112 trials, 1401 eligible, at most 3 sums per single g | was:83dffa | outcome:hit | expect:any 21/32 experiments/X30/search.json#4ddb19b4234fee6eff44c0244160f834f387f7a7873c8b1bce63ded942f5a81c verified.separated = 1 | src:experiments/X30/join-plan.json experiments/X30/join.json experiments/X30/search.json
+memo:star excerpt L49 ## 二　多处断开，为何信号不必逐处相乘 **最值得借用的一步**是让每个断点独立按同一分布 $\pi$ 选源。此时 $B=\mathbf1\pi^\top$，一次秩一行列式消去全部断点，
+find:gp:theta-reflection new  两侧或双线性对象，不在 I 型数据的张成里 ; 缺口 95
+law:K8b n {"by_class":{"(N,105)=1":{"S":1.0,"mean":-0.141,"n":2298,"var":0.946},"105|N":{"S":3.226,"mean":-4.346,"n":57,"var":1.149},"15|N":{"S":2.792,"mean":-2.737,"n":399,"var":1.665},"3!|N":{"S":1.116,"mean":-0.206,"n":4001,"var":0.918},"3|N":{"S":2.232,"mean":-1.522,"n":1999,"var":1.462},"5|N":{"S":1.859,"mean":-1.132,"n":1200,"var":2.342}},"corr_z_S":-0.597,"form":"T_1(N)=sum_{p<N} lam(N-p) = -c(N) sqrt(pi(N)) + unit-variance noise; c ordered by the singular series","top":[[67830,-7.19,3.2],[297570,-6.97,3.491],[939930,-6.48,2.667],[161070,-6.32,3.491],[1035300,-6.14,3.2],[512400,-6.1,3.2],[332310,-6.02,2.963],[963690,-5.88,3.491]]}
+coord:TRF primes minus {q: lpf(N-q)>z} {"fake":{"removed density":[0.502,0.258,0.132],"row d=1 dev/tol @2^16":[40.6,20.9,10.7]},"real":"n/a"}
+R02 推过 对 $\mathbb Q$ 线性无关的 $z_i$，考虑 $\omega_i=dz_i-d(e^{z_i})/e^{z_i}$。若能对任意目标向量找到一个有理基导子同时实现全部读数，则这些形式独立，坐标域的超越次数至少为元组长度。 | 这一步独立指定本身很强。项目 Ax 路线在常数域上工作，单个兼容导子会消掉这些偏差。$(1,2\pi i)$ 在有理数上独立，却不可能在模含 1 的常数域后保持独立。 → 选择一个有限指数图子结构，标出从全部导子到目标空间的像。用代数函数作负例，考察输入依赖如何降低像维数。
+tool:M59-share S 单位分组、每素数一类、三行匹配与覆盖证书 → 建两端共用的余数表，为固定候选表给出最少素数个数的上下界证书和可重放的互素进展。
+rev:RM k p M>0: central rough count lower bound
+X04 共享嵌套边际且 b₀>2R_wide，L 是独立下界。
+rev:EVmix n d Aggregate model with r4=1/16 and r6 around 3.92047535 passes U and EVtwo, violates EVratio and EVhigh. Only the older six-only overweight is removed by U.
+il:bdd940 x X32 same common core bit and residue mod 210 -/> valid right rotation across sieve levels | by:2097276 x=2293 gains the right label of 1047673 although the target complement is divisible by 11 | via:c6f584 | src:experiments/X32/repair-plan.json
+↳[["il:bdd940","grow:repair","fact:X32-order.shift"]]
+fact:X32-order.shift 数值 local 原错位在第二次留出打破 56880 个右端筛标记，分开资格后为零，合读才够的点数为 73。 | 同一右端置换贯穿两档筛限，仍可能改变周期报告。
+fact:X37-opening.price 数值 boundary 419 个首屏有 596 处边界或排除条目。保持原长度和原命中等约束时整页交换最多净损零。用满 4096 字节时净损四处，25 个留出页净损零。 | 冻结 X36 的候选、角色、回复和覆盖。不能据此判原方案已经丢失四条。
+paper:Franze-4 text 四维取 8.522，按 7^ω 计绝对余项。 | 先在所有未禁的小素数补足类，并分别检查 2、3、强制整除的素数。
+gp:theta-reflection Theta lifts and prime reflection ["representations"] {"closed":0,"n":95,"refuted":0}
+event:7 price park bus:168 R11 指定两世界的差额里，T 只解释约 4%，保留判别器转向 D 的上界。
+method:3 kill matrix: enumerate leaf subsets, maximal feasible = worlds, minimal infeasible = cuts; then row algebra (identical rows, complements, covers, GF(2) rank) → 11 leaves -> rank 4-5; world coordinates (l, parity triple); 3 dominated cuts removed; staircase rule depth+height>3
+case:M64-rolled M64 · 65580 循环错开 按可行字限制单侧投影函数和，允许同字重复计权。右端四位循环错开一个起点。 experiments/M64/cases/rolled.json
+term:turn-reading {"at":"X37","hold":"相同信息和固定输入","vary":"撤去现用的首屏目标与供给动作的轮次"} 研究体系在替自己改进什么？ {"gain":"打开旧轮的入口，试能使现有判断改变的对象","stop":"只有相同读数的获取成本改了"} ["X34","X35","X36","X37","il:114c0f","il:ccd483"]
+proc:M66-fixed ["start","reading"] 134217600，阈值 59、89、127、211。问号读取本组缺口，随后独立核对全部报告。 [["panel",134217600],["sectors",[59,89,127,211],"real"],["binary","0111"]]
+src:A1 [Pasten](https://arxiv.org/abs/2106.16165) 研究单条加法关系上的小导数和非退化条件，注意范数差异。[Laniewski 与 Müller，Lemma 4.1](https://arxiv.org/pdf/2610.26490#page=3) 已涉及 Wronskian 像格。[Linnik 型最小素数上界](https://www.impan.pl/shop/en/publication/transaction/download/product/83078#page=1) 用在未分流成本的无限族反例。
+fact:X37-opening.routes 数值 local 79 条极小路径有 134 个不同条件。51 个开放任务只有 16 个直接点名其中的条件。沿已指明的子树展开也只碰到 36 条路径。 | 仅计 target 与 uses 中的 rev 编号。触及不等于解决，未连线也不能判未研究。
+il:1a99af +4 Codex V4 回执裁决 | src:codex-tasks/V4-mlb-kappa-exchange.md
+note:07-abc-leverage excerpt L126 ## 3　例外集的大加性能量能否与乘法结构冲突 **[无条件，形状检验]** 取 $H=\lfloor X^{\theta_0}\rfloor$。由素数定理，$[X,2X]$ 有 $\gg X/\log X$ 个 $4p$，分成长度至多 $H$ 的区间，至少一段含 $\gg H/\log X$ 个。对这段中**任意子集** $B$，其 $k$ 项和至多取 $kH+1$ 个值，由 Cauchy 得 $E_k(B)\ge |B|^{2k}/(kH+1)$。对任意固定 $k,\eta$ 及充分大 $X$，它满足 (3) 的下界。这个集合的构造只用了乘法形状，已能满足 Droll 对所有子集的能量要求。至于实验所提的 $2p$，Droll 的表示允许两个素数相等，所以 $2p=p+p$ 直接排除了整族。
+find:OA-schanuel closed  Schanuel 经周期与单值 ; 与根无直接边
+law:K7c:T1P^W635 n every world holds exactly one of T1P, W635
+coord:G06 ledger {"fake":"unread","real":"unread"}
+N07 推过 无解时 $B=RD^{-1}X^{-1}ZX$ 满足 $\|B^2\|_\infty\le3/4$，每个封闭类须含小素数。 | 折扣直接作用于真除法。去掉单位行后正常世界的余块也满足此界。 → 改为模长为 1 的传递，测公共不动空间。
+tool:M53-prefix M50-min + binomial truncation → 先标一枚，再以随机深度排除更小坐标。常模圆上的系数界和使用各深度的概率把代价转成无权总变差。
+rev:TRF x i dead: transference / density input alone => all even N: for every eps>0 a subset of primes of relative density >= 1-eps with A+A missing a positive proportion of even integers (two-sided fake world: primes minus a structured eps-set)
+rev:SPe n d near (mechanism): SPEC(c) => (1/r) sum_{k~K} sum_l (w 1_C - rho)^2(kl) <= c^2 s_K^2 (||.||_F^2 <= r ||.||_op^2): mean-square Type-I datum for w^2; real world w^2=w. E2*(th2) = min sum w^2/|C| under I(1/2)+T(th2), R tolerance, N=2^14: 0.0:1.1854, 0.1:1.2591, 0.15:1.4671, 0.2:1.5373, 0.25:1.6393, 0.3:1.8489, 0.35:2.1333, 0.4:2.5048, 0.45:3.6473; ledger leaves: odd pins and WZ3 cost no energy, T1P 1.23, T1s 1.26, OL4 1.94, T5q 2.13, TSF 3.15
+il:5f4016 ~ X37 : private gives 95 of 96. At 262346 the rotated colored case lacks 29 in shift 2 residue 7. On M39 loss 3541 exceeds room 1945 | was:ef80fb | outcome:miss | src:experiments/X37/private.json
+fact:X25-rectangle.shift boundary Hughes 将估计写为固定 ν，Remark 44 明确不含随 x 长大的平移。Lü–Wang–Wu Remark 3 只在附加 Quasi-RH 下提出量级 x 的推广。 | 两者不能直接作为固定每个大 N、无额外假设的 MKzero 或 MKcarry 输入。未评判另行证明的一致版本。
+paper:CFM-East text 左邻为 0 才能翻位。交换 0 与 1 后给出本轮的后缀连通操作。 | 使用局部转移，去掉固定边界激发，不使用时间尺度结论。
+gp:rh-zero-blocks Truncated zero sums with multiplicity ["progressions"] {"closed":0,"n":10,"refuted":0}
+event:10 escape finish il:41f7d9 M57 用一个共同名次把指数下界从 1/8 提到 π/(3√3)。后续独立追查净阶价格和真实行上的校准转移。
+rev:Wd o i W directly (win by one integer)
+method:9 exact identity search (cost-weighted basis pursuit over 6186 atoms; integer null space of two-sided convolution tables) → the ledger family is the only sparse skeleton; no two-sided identity touches 1_P beyond C(1,1_P); one equivalence (L6i)
+case:X28-four-empty 四因子分支零素数对最高覆盖率 放松到六格，并不要求整数实现。 experiments/X28/cases/four-empty.json
+proc:X29-flip ["start","reading"] 33554818，右侧按地址翻转 7/8 类，坐标保持。 [["panel",33554818],["key",1],["split",211,211],["flip",7],["control","real"],["forget"],["filter",8],["couple"],["price"]]
+src:O7 **原稿陈述与方法**　[原文适用范围](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Monodromy-and-algebraic-relations-among-periods-December-11-2026/build/main.tex#L114-L131)、[轨道界](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Monodromy-and-algebraic-relations-among-periods-December-11-2026/build/main.tex#L188-L207)、[共同嵌入的原因](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Monodromy-and-algebraic-relations-among-periods-December-11-2026/build/main.tex#L233-L256)、[公共核与商空间上的过滤](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Monodromy-and-algebraic-relations-among-periods-December-11-2026/build/main.tex#L273-L300)。借用“让一族关系作用在同一个对象上，再看公共核”的方式。整数模逆元的有限作用由本库直接定义，未由周期定理推出。[分圆域的 Galois 群](https://math.stanford.edu/~conrad/121Page/handouts/cyclotomic.pdf#page=1) 给出这个有限群的另一种来源。
+fact:X25-rectangle.paths lead 因子路径与近 Goldbach 图的邻接关系可以作为更长闭路的检索入口。 | Myers 的公开地址本轮无法读取。Ghosh 仅核摘要。未据此推导。
+il:2aa3ef +8 X42 invert the common prime in several targets. Seek one common sum across different upper supports | via:a16436 f3185f | src:experiments/X42/entry.json
+proof:T23-dictionary excerpt L55 ## 2　外分布、MacWilliams 谱坐标与 Legendre 筛 $$  B^f_{x,e}=(A_ef)(x),\quad  D_d^f(x)=(B^f\mathsf Q)_{x,d},\quad  M_v^f(x)=\sum_{m\equiv x\ (v)}f(m),\qquad v\mid P . $$
+find:TCS-VPVNP near TCSr VP != VNP ; 无原文
+law:K7i:ODDc=W635 n ODDc and W635 are held by the same worlds
+coord:X20-R19 divided shift on labelled atoms precedes squarefree projection {"fake":"q^2 s survives after marking one q, not before","price":{"accuracy":"exact finite identity","input":"keep distinct variables and degree"},"real":{"H_over_L_min":0.05152,"audit":"outside M0 range","source":"bus:220"}}
+F10 推过 对互素 $P,Q$，以列和 $P,Q$ 构造正整数矩阵，行列式为 1。它把 $Pu+Qv=N$ 的正解一一送到指定 Farey 区间中的 $x/N$。同一个 Farey 阶内，不同分母对的开区间互不相交。 | 这个坐标变换不保能量。完整标记重数也不能因区间不交而忽略。直接用它运送全部权重仍有容量障碍。 → 以各个区间为计数单位，同时跟踪两个线性余因子。把对偶变换前后的两种读数放在同一张表。
+tool:M50-min X19 + R19 + Buchstab + Borel transform → 每层只校准一次，整数最小因子阈值的累计偏差控制负一处的奇性。换到带标记的商上，将整个系数序列平移一层。
+rev:G1_05 c p AND(G1_06,G1_07,G1_08) => SUM(phi[v0394])>=(1/2)*W>0
+rev:SHdrop n d Control. Deleting prime partner mass touches only d=1 among the T_d. It also changes ordinary data, hence cannot serve as an example matching all hypotheses.
+il:8bf8ca@intuit-R14.il:15 x 价格 LP 加 II 行（m<=N^.1663） => X01 @2^14 | by:无有限影子，ii.py | was:8bf8ca 585a68
+fact:X35-interrupt.entry 数值 boundary 合并前的三路各用了前三个操作中的一个。判断前五漏了三路共读的旧网格。 | 冻结开工帧。三个角色由一台机器分路填写，事后按地址比对。
+↳[["fact:X35-interrupt.entry","grow:repair","fact:X36-prepare.pilot"]]
+fact:X36-prepare.pilot 数值 local 给定三个动作，X35 开工用过的四条判断及更正，原长帧收全零条，JSON 页三条，共享字段页四条。 | 已知漏项。原帧 9914 字节，JSON 3905，紧凑页 4078。单独给任务的三角色帧也能取到读数。
+paper:ST-balance preprint 平衡超图中单位边最大匹配等于最小顶点覆盖。 | 全图有相等证书仍可在子图中出现强奇圈。
+gp:rh-residue-blocks From residue-class errors to frequency bounds ["progressions"] {"closed":0,"n":10,"refuted":0}
+event:9 pair open M46 [A] R11 把主差额定位到粗筛拆分。M46 保持两边各自的整份分布和平方根以内每个整除总量，仍能把粗筛后的 M−D 从 579 改到 −63。追问能独立限制同拍读数的输入。
+rev:BM44 o p P=exp(c sqrt(log N)): int_{m(N)} S(x)^2 e(-Nx) dx = o(N P^(-1/32)/log^2 N)
+method:8 LP dual certificate (Farkas vector as a minorant in the row dictionary) → certificate = lam*Lambda_R2 - Lambda_R1 (corr .86-.94): confirms the mechanism, produced no new leaf
+case:X28-cover-empty 素数对为零时的最高覆盖率 仅约束六格和筛界，增加 PP=0。 experiments/X28/cases/cover-empty.json
+proc:M67-transfer ["start","reading"] 重排标签，组长一。 [["fiber","X29-avoid"],["balance"],["match",1]]
+src:M4 [Farey 分数及相邻矩阵](https://arxiv.org/pdf/math/0408309#page=4) 与 [Stern–Brocot 路径](https://arxiv.org/pdf/2001.00086#page=15) 是经典背景，本库给出所需的行列式和分母下界证明。[Bettin 与 Chandee 的 Kloosterman 分数三线性和](https://arxiv.org/abs/1502.00769) 有分离系数结构，进位读数中的权重一般依赖多个变量。只有相位相似还不足以应用。
+fact:X35-interrupt.obstruction 推过 local 首位改变的一道原题若两侧都能继续，便可从该题开工。无合法开局必有一侧子问题封死它。 | 最优首位，两个子问题都能无中断完成。允许原题全体。
+il:30a255 > N=1 mod 3 ^ 非对端点 => 3 步到 3 | why:2 mod 3 的合数有 1 mod 3 的约数
+memo:modthree excerpt L9 ## 一　两边共用的三步法则 [推过] 固定 $N\ge10$ 偶且 $N\equiv1\bmod3$。顶点为 $2,\ldots,N-2$，从 $r$ 可走到任一 $y\ge2$ 满足 $y\mid N-r$。特别地，反射本身永远合法。每个起点满足下列二者之一。
+find:OA-signed-restriction new SRL 筛权 == 带符号宽 b 合取组合 ; 奇偶障碍的开关引理写法
+law:K7c:HLmu^MLB n every world holds exactly one of HLmu, MLB
+coord:LL GRH ^ spectral bound on <T_N v,v> => G(N)>0 ; c S - G = <T_N v,v> {"fake":"unread","real":"unread"}
+G10 推过 比较 $a+pv=N$ 与 $a+b=N$ 的总量、剩余标记数及第二尺度的剩余标记数。三项单侧预算为 $1/3,1/6,1/6$，若通过则 $F(0)\ge F(1)/162$。 | 三项本身未证。第一项含未标记总量。只对 $p$ 求和会回到原来的难点，独立信息须来自分素数误差估计。 → 转入 G12，仅保留第一和第三行。原第二行可作诊断。
+tool:X34-inquire 最优决策树、动作标签与查询价格 → 按已给候选频数求最小平均、再最小最坏价格的无误询问，保留同读数异标签冲突。
+rev:EO e p even/odd form of the count: r_Lambda(N) = (1/phi(N)) [ sum_{chi even} |psi(N,chi)|^2 - sum_{chi odd} |psi(N,chi)|^2 ] over characters mod N (exact). Under GRH the diagonal zero pairs give exactly -N log 2 through the gamma factors (digamma(1/2) - digamma(1) = -2 log 2); Goldbach(N) <=> off-diagonal even-minus-odd pair sum O(N) > log 2 - N/phi(N); Hardy-Littlewood value O(N) = S(N) - N/phi(N) + log 2 (= +0.013 at N = 2^k, threshold -1.307). The leading random-matrix terms of even and odd families cancel in the difference; the statement lives in the lower-order term at form-factor argument alpha = 1
+rev:M67null n d Consistent binary transversal histograms have a unique signed extension supported on zero intersections. It is integral for counts. Nonnegativity characterizes unrestricted zero-hit fillings. When one arm has no hits, at least 2^-d of the other arm has no hits, sharply.
+il:aca2fc x R20 X41 seven-column coverage as an arithmetic reading : equals the independent-halves model | by:A 15 pairs give 130048*2^-15 = 3.97 expected misses against 3 observed , 21 pairs give .06 against 0 ; x in V-perp is a free choice of a subset of the primes of J
+fact:M64-price.compare 数值 rejected [数值] 缺失量相同不足以定价。1048580 缺 7、11，价 15/16。1048620 缺 11、15，价 31/32。 | 四位步长 210，全体允许奇起点。
+paper:X30-Maynard text 将除数权重转到平凡估计。 | 本项目的两个模数及反射区间需另作处理。
+gp:rh-central-support Central support, multiplicity and pointwise gaps ["arc-budget"] {"closed":0,"n":11,"refuted":0}
+event:11 rank-transfer park bus:263 [A] R20 与 bus:275 已撤 M57 的无标记转移目标。保留原有条件，须先取得能区分 ST 的新同层信息。
+rev:SCsame o i limsup sum of positive excesses A_i at most .02 on the same prime q or a partition of q.
+method:7 asymptotic translation by a max-effort derivation task (finite LP law -> statement with all quantifiers) → V2 window law k=(log N)^a, V3 th^- <= 33/64 and kappa 2.04/2.86/3.16
+case:X28-chain 最小格容量 8，单次切分 32 三行三列，最少需要 40 个负单位。 experiments/X28/cases/chain.json
+proc:X30-avoid ["start","reading"] 五组，公开标记，原始容量至少八。 [["panel",33554882],["ladder",5,211,128,8],["relabel","avoid"],["seal"],["chord"]]
+src:T4 **原文**　[Dobes，定理 1](https://arxiv.org/pdf/2512.03093#page=4) 用于识别三次型。结合 [T3](#t3) 的展平和 [O6](#o6) 的比较思路。分母格、局部递推基、共同短周期和模二障碍见[本库的具体推演](notes/tool2.md)。  ## 双世界构造的文献对照  **复用规则**　从先例中直接借命题。若只确认摘要，明确记摘要。对传闻、猜测已有或未经复核的路线，可以先沿其结论构造，留检索词、所需精确版本和一旦撤去时受影响的分支。此轮的具体例子是 C2 分支借 abc，C3、C4 不依赖它。各组编号同时登记在 [条件树](forks.json)。
+fact:M64-price.upper 推过 local [推过] 缺失对角字独立数 α 给出 E≤k/4−α/2^(k+1)。 | k 正，任意可行字集。
+il:c0d9bb ~ X26 IL parent recall @65 drafts : hits in five = 25 25 31 37 38 with overlap, IDF, context, claim families, direct ids | tool:X26-recall | src:experiments/X26/history.json experiments/X26/replay.py
+note:31-truncation-profile excerpt L10 # 31 · 受限 bimatroid 相对秩能识别哪些双陪集 取 $w=1$ 就回答了恒等胞腔问题。更强的是，一个可实现秩型来自某个置换，当且仅当它固定任何一侧、在另一侧都满足模等式。对未给定置换的输入，也能只读至多 $4rs+2r$ 个秩值判定，其中 $r,s$ 是左右预序的等价类数。置换胞腔以外，同一张秩表可以容纳一个交比参数。[判据、构造与反例的证明](../proofs/T24-cells.md)
+find:audit-holes infra  充分条件 15 , 两世界读数齐 1 ; G 无 N 对照 12 ; 开且无谓词 57
+law:K7i:T1P=T1s n T1P and T1s are held by the same worlds
+coord:S:RFraw plain P-Y {"fake":"small G requires cost >=.12747 given audits","price":{"accuracy":"raw Gram, additive 1/10 at O(log N) scale","input":"prime rows sharing one w, q*w composite"},"real":"open, one even N on (N/4,3N/4]"}
+R04 灵感 优先从其他支线借回能区分候选工具的例子。带重数的素因子可压力测试标记，秩二矩阵的迹可压力测试信息丢失。 | 单位矩阵与非平凡幺幂 Jordan 块的各次幂迹相同。仅靠这些迹无法辨认幂零部分。对 Collatz 也未建立乘法权重与全轨道下降的桥。 → 只在能给 F01 或 F06 带回新估计或明确反例时扩展这些分支。
+tool:M63-scan X24 同余覆盖与 M59 余数表 → 用有理中心物理地址反求可用的 X 余数。常数方案和逐素数分配共用成本口径。
+rev:HC17 o d X17 central ordered representations. Sift N-p at N^(1/8) to get >=(4log3-o(1))B by BV and the linear sieve. On composite rows keep the least prime q and relax the opposite prime to N^(10/21)-rough. Bound the occupancy by pairs at chosen distances. Either cut gives liminf G_I/B>1/8.
+rev:T19 n p GRH => N=p+u, Omega(u)=1+k ceil(loglog N/k), 2<=k<=A loglog N
+il:1baf19 x M62 rev:MRsum -/> independent transfer route leaving the second corner open | by:B retires MRsum as an active entry in review 275, R20 fixes row side and under FX the remaining condition already fixes the small layers | was:4168fc | outcome:miss | via:0989f1 | src:x/rev/gen/R20/audit.md
+fact:M64-decoder.mincenter 数值 boundary [数值] 中心条件的 2598960 个五行组合中 16968 个能解码，保留八个互异非零非目标签名后为零。 | 每行选四个非目标地址，固定字 54，全部读二。
+paper:Bertsekas-network text 整数容量、需求与费用下有整数最优流。 | 要将反向流抵消再读实际表。
+gp:exceptions Control exceptional sets and track what averages imply [] {"closed":0,"n":110,"refuted":0}
+event:12 public-priority park fact:X36-priority.public 严格 2310 域已有共同最优提案，115 次实测总读数 377 降至 375。保持配对答案不动的继续调序暂缓，扩大原始域另看。
+method:14 second universe (two-sided tape) for blind leaves → window unit, price log^2 N for K1; 12 Fourier leaves become root-equivalent (no information); 11 blind cuts stay unpriced
+case:X28-noisy 一项有代价的联合格 联合读数单位代价 1/5，其他格免费。 experiments/X28/cases/noisy.json
+proc:M65-one ["start","reading"] 固定表，筛到 7，区间从 ceil(N/4) 到 N/2 之前。表内至多七次命中。 [["hitgrid",[[40838,71560,20126,21643,6104,213,0,0],[66971,116095,31175,35618,9692,269,0,0],[18964,31532,7829,9433,2171,57,0,0],[23199,39793,10451,12596,3141,84,0,0],[5441,8729,1866,2652,527,5,0,0],[136,192,31,51,2,0,0,0],[0,0,0,0,0,0,0,0],[0,0,0,0,0,0,0,0]]],["fold",[[0,0,"1"],[0,1,"-1"],[0,2,"1/2"],[0,5,"-1"],[1,0,"-1"],[1,1,"1"],[1,2,"-1/2"],[2,0,"3/4"],[2,1,"-5/6"],[2,2,"5/12"],[3,0,"-1/4"],[3,1,"1/2"],[3,2,"-1/4"],[4,0,"-1/2"],[5,0,"1/2"],[6,0,"-1/2"]]],["tighten"]]
+src:N5 [Bożek 定理 3.7](https://arxiv.org/pdf/1909.09900#page=9) 已分类双点非单位固定圈。三点以上借 [OpenAI 整数 abc 手稿](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/The-abc-conjecture-December-11-2026/build/main.tex#L117-L136) 与 [Siegel 整点定理](https://ricerca.mat.uniroma3.it/users/aturchet/files/PhD_Thesis-Turchet.pdf#page=29) 形成一支条件推演。合法交换借 [结构零的列联表](https://www.keisu.t.u-tokyo.ac.jp/data/2002/METR02-08.pdf)、[完美匹配重构](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.MFCS.2019.80) 与 [Linnik 的最小素数界](https://www.impan.pl/shop/publication/transaction/download/product/83078#page=1)。借行之后又归还的动作在扩充后的固定边际上进行，不更改原匹配问题的连通结论。
+fact:M64-decoder.cost 推过 local [推过] 全部双向都要求正，b 是中间层大小。超过 b 个顶点后，最低同址重合数 n−b+1。 | k≥2，允许不同顶点有同型集合，按交集大小计。
+il:c56ec4 ?8 X32 : one extra exclusion bit prevents any broken right labels on both new batches | if:rotation within mod 210 and fixed core and right eligibility | settle:verify zero violations at both sieve levels, no fixed points, compare all synthetic states with the independent allocation | via:bdd940 | src:experiments/X32/repair-plan.json
+↳[["il:c56ec4","settles","il:d9308e"]]
+il:d9308e ~ X32 : holdout shift violations 56880 -> 0 after the extra bit, derangements verified, 8192 answers checked | was:c56ec4 | outcome:hit | src:experiments/X32/holdout.json experiments/X32/periods.py
+proof:T26-truncation excerpt L30 # T26　真商占数能确定多少位赋值 [数值证据，精确算术] 小表逐对存 (5) 的截断值。对真商上的两个占数组可直接查询，超过精度时返回有证明的下界。全部大表单元与小表分类及 (6) 逐项核对。$M=27$ 时，小表只需 541,784 个数值格，在双方均非单位的严格有限情形中判定了 108,680,243,707,152 个有标号对。这里的判定用的是严格小于阈值的测试。已由单位条件取等的对另外计算。[小表查询](../experiments/T26-valuated/quotient.py) · [逐阶覆盖数](../experiments/T26-valuated/truncation.tsv)
+find:gp:representations infra  定义与搬运 ; 缺口 111
+law:K7c:OL4^WZ3 n every world holds exactly one of OL4, WZ3
+coord:M47 paired displacement energy of 010010 {"fake":{"M46:move":8809518,"M47:silent":649564.4837601},"price":{"energy_at_most_implies_positive":5172,"input":"M46 exact center constraints, cap 2, same p for 15013 offsets","three_factor_histograms":"insufficient"},"real":{"M-D":579,"energy":0}}
+N11 推过 增加带标记的人工退出，对确定性图只需 $\lceil\log_2(|C|+1)\rceil$ 次一位响应可区分首达断点或先停机。 | 漏掉原圈时空读数会混淆。 → 按返回系数与外部步数为每个登记源编码。
+tool:M51-step X16 + inverse of W in good local factors → 以一个 t 同时约束所有 x 的素因子覆盖，分开测每点可用参数数目与交集。
+rev:G1_10 k p finite_cells(phi[v0092])<=1_P; B=prefix_lower(u=3,theta=0.5); I_d=SUM([d|m]); W=I_1/count_left>0; sum(parts)=SUM(phi)-(1/2)*W [Buchstab,GRH/BV]
+rev:CVring n d Near only. k-cycle with one scarce projection. Full views force one hole, omitting any critical view allows exact cover. CRT realizes selected small labels but leaves the other divisors unpriced.
+il:9a0e20 x X16 absence of designated labels => prime pair | by:unlisted divisors, e.g. 9+125 avoids 7 and 11 | via:fb071d
+fact:M59-mask.two rejected 单个既约进展的最小素数界不能令两臂同时为素数。 | 间距是固定的 6，11 只给一份有限证书。
+paper:GKKK-trades text 二值坐标下三阶非空 trade 每侧至少八个。 | 在一个给定 N 上实现 16 个指定窗口及配对数须另行核对。
+gp:finite-and-ternary-bridges Finite verification, ternary representations, and exceptions ["arc-budget","exceptions","representations"] {"closed":0,"n":2,"refuted":0}
+event:2 fixed park bus:157 上一轮自检已经停止扩写指定圈目录。
+rev:T1s o n T_1(N) known to sqrt(pi(N)) around its true value (the LP datum is centred at the real T_1); read as T_1=0+-sqrt(pi(N)) it fails at real N: |T_1|/sqrt(pi) median .82, q95 2.8, max 7.8 on 4500 even N in [2^14,2^20) (gen/R8/target.json, t1var.json)
+method:6 source check of every cited implication against the paper text → six node statements corrected (FI, Lichtman 66/107 vs 153/256, Bombieri delta, WZS units, Lu-Wang-Wu remarks)
+case:X28-uniform 两维核的最优双侧误差 X27 八行上第一行指示。 experiments/X28/cases/uniform.json
+proc:M66-signed ["start","reading"] 只读九个容量和六个边际。 [["case","M66-first"],["filter",8],["layers"]]
+src:P4 **源码**　[DeltaObstruction](https://github.com/oovm/FormalDerivative/blob/913014e739f570eca2645a325dab061650cf7c33/projects/formal-derivative.lean/formal-derivative-fermat-theorem/FormalDerivativeFermat/Integer/DeltaObstruction.lean#L9-L50)、[SmallWeight](https://github.com/oovm/FormalDerivative/blob/913014e739f570eca2645a325dab061650cf7c33/projects/formal-derivative.lean/formal-derivative-fermat-theorem/FormalDerivativeFermat/Integer/SmallWeight.lean#L13-L53)、[OnePlusPowerCost](https://github.com/oovm/FormalDerivative/blob/913014e739f570eca2645a325dab061650cf7c33/projects/formal-derivative.lean/formal-derivative-fermat-theorem/FormalDerivativeFermat/Integer/OnePlusPowerCost.lean#L122-L179)。逐项区分假设推出高度界、逆否以及固定常数逆命题，见[审查 B](notes/audit.md)。
+fact:X28-price.fraction implied 正且有界的分母允许精确缩放区间行，令分母等于一。 | 下限严格为正。上限有限使缩放变量不能取零。
+il:6cf7a7 ~ X37 : holding all earlier replies at their genuine values leave exactly the pinned center minimum on the true path. The stronger shared box admits both earlier and later sums | was:5d7a1c | outcome:hit | src:experiments/X38/box.md
+memo:audit excerpt L25 ## B　项目中的逆否命题与逆命题 [DeltaObstruction 文件头与定理](../SOURCES.md#p4) 讨论一个权重存在性条件推出高度界，及高度界失败时不存在相应权重。逻辑上 $P\Rightarrow Q$ 与 $\neg Q\Rightarrow\neg P$ 是同一个方向。固定常数的 $Q\Rightarrow P$ 还欠构造。要逐一核对范数，不能把输入权重的代价与输出 Wronskian 的绝对值混为一谈。
+find:TRF-example dead TRF 密度 1-eps 的素数子集，和集漏正比例偶数
+law:K7i:HLmu=TSF n HLmu and TSF are held by the same worlds
+coord:S:M51gap N=mP, all splits far from all multiples of P at v=1..V. D_V > floor(P/(V+1)) suffices for a counterexample by pigeonhole. {"fake":{"no_PP":"infinite"},"price":{"accuracy":"m V R on logarithm squared scale reached in draft, linear scale sought","input":"whole bands with common P and m"},"real":{"D_V":272,"N":"31199108631074177036","P":"7799777157768544259","V":12}}
+F28 推过 全表交换流的生成式为 $P(st)(W(s)V(t)-V(s)W(t))$。除去公共因子后有 Plücker 四点关系。 | 裁剪后的表不一定保留因式分解。 → 固定同一真实除数表来约束所有伙伴。
+tool:M66-layers X28 容量割、整数势与分层网络 → 计算每层下界，附同价切分、流量和达到上界的整数填表。
+rev:G3_3 x n AND(I3w,CN3,TW2) => B*=inf at N=16384
+rev:M64read n n Five positive shifts of the fixed nine M60 sites recover the bit at 3 on all 512 right words. Four never suffice with distinct nonzero nuisance signatures. A centered six-read design rejects all binary fakes at word 54 even though fractional and signed integer fakes exist.
+il:9ed513 x $F ^ mass[mod 15015] => fixed sign of M-D | by:A,C | src:experiments/M48/trio.bin
+fact:X36-priority.wheel 数值 boundary 在 2310 的 38976 个严格相位中，23156 在二分之一与四分之三各失两次。改成十五种字时用 51236 则两轮都通过。 | 210 及 2310 的完整 96 格小素数筛。只测这三种偏置。
+↳[["fact:X36-priority.wheel","grow:break","fact:X36-priority.wide"],["fact:X36-priority.wide","grow:repair","fact:X36-priority.low"],["fact:X36-priority.wide","grow:repair","fact:X36-priority.sieve"]]
+fact:X36-priority.wide 数值 boundary 10149888 个严格重数布局里，十五字规则在半数和四分之三偏置下失 37536、30720 处。2880 个布局无跨偏置的共同优先级。 | 四列二元字，每字至多两个地址，先验取三值。暂去小素数筛。
+fact:X36-priority.low 数值 local 全部严格重数布局只需知道先验是否四分之一。是则取 23156，否则取 12356，均能达到自由最优均价。 | 优先级在五个问题的 120 种排列中选。题内按实际先验另求最优探针。
+fact:X36-priority.sieve 推过 local 下端避开 2、3、5、7、11 的倍数已经排除九类冲突。逐级排除的有标号布局数为 192、1920、768。 | 96 格对齐，奇地址按低四个可变位成字。上端和进一步删去的地址任意。
+paper:DLMF-Meixner text 参数 β=1，c_DLMF=c^(-2)。超几何级数在两个非正整数参数处终止且对称。 | 公式只认出二项混合的响应，未包含筛余项。
+gp:fourier Build the finite Fourier transform ["integrals"] {"closed":0,"n":13,"refuted":0}
+method:10 bulk ingestion of an upstream lemma graph (1406 frozen statements) by template → 40 nodes; 7 statements conclude the root; depth sits in lemma chains, not in sufficient conditions
+case:X28-four-minimum 四因子分支六格最低覆盖率 只给筛界。 experiments/X28/cases/four-minimum.json
+proc:X29-right ["start","reading"] 起点及地址固定。只有 real 的中心素位来自原始同一偶数。 [["panel",33554754],["key",1],["split",211,211],["control","right"],["forget"],["filter",8],["couple"],["price"]]
+src:G4 **正文核查**　[Caraccioli Abrego，v1](https://www.preprints.org/manuscript/202510.2442/v1/download#page=3)，[版本页](https://www.preprints.org/manuscript/202510.2442)。核查式 (1)、定理 1、命题 1。因权重归一化和系数条件存在问题，未采纳为正向证据。[可复查的量级反驳](notes/audit.md)。
+fact:X23-rank.smoothing component Smoothed Good–Toulmin 用随机截断的尾概率加权各阶，二项平滑包括 Efron–Thisted 的选取。 | 借用加权操作。未见种类数估计和筛测度变差采用不同损失函数。
+il:0bde06 > X21 rev:RFbase ^ rev:RFrough => rev:R0 | if:positive excess squared at most .1 in limsup on rough cofactors | src:x/kg/research-rows-sieve.md
+note:45-propagation-lemma excerpt L63 ## 4　分次见证半环需要怎样的增长输入 **章程障碍核对。** B1、B2 的二元逐点抵消与素因子奇偶信息都没有用来证明传播引理，(G-e) 明确把素性放在每个合并证书上。B3 没有从平均例外数推零。B4 的孪生对 \((p,p+2)\) 在合并后没有保持差 2 的恒等式。对 Liouville 假素数重定义证书，抽象引理仍成立，相应的 (G-e) 需在新模型重验。B5、B6 未使用复杂度或随机模型，B7 的固定维线性读出也未作为前件。以上判断只界定这条工具的输入。[障碍表 §3](01-landscape.md)
+find:mining-cards infra  每结果至多三件工具 + 四档判定 => x/kg/instruments.jsonl
+law:K7c:MLB^TSF n every world holds exactly one of MLB, TSF
+coord:N:MXpower minimum profile plus all low marked linear sieves imply a total variation growth exponent of at least 1/8 beyond every fixed prefix {"fake":{"finite_repair":"fails on (1/16,1/8] and up to two smaller coordinates","signed_gap":0.01218514},"price":{"accuracy":"beta arbitrarily close to 1/8 from below","input":"one joint law, N before U, random exclusion depth with identical residual threshold"},"real":"asymptotic upper and lower marked sieve constraints, full extension open"}
+tool:bet-calibration A → il 下注与 Brier 校准
+coord:G20 ledger {"same":"X01"}

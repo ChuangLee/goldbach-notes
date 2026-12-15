@@ -1,0 +1,167 @@
+{
+  "checks": {
+    "checked_through": 4096,
+    "odd_error": 2.1316282072803006e-14,
+    "without_squarefree_at_8": 0.6931471805599453,
+    "opposite_edge": [
+      74,
+      210,
+      0.6931471805599454,
+      -1.3862943611198906
+    ]
+  },
+  "rows": [
+    {
+      "N": 16777222,
+      "sites": 8388611,
+      "eight_factor_sites": 2,
+      "eight_factor_absolute_mass": 1.845030157348666e-06,
+      "real": {
+        "A": 0.4220705736,
+        "Z": 0.001368407,
+        "QQ": 0.0126252336,
+        "grouped": 0.4220705736,
+        "raw": 0.4212295009,
+        "C": 0.4360642143
+      },
+      "rolled": {
+        "A": 0.3133708497,
+        "Z": 0.0058815085,
+        "QQ": 0.0136125593,
+        "grouped": 0.3133708497,
+        "raw": 0.3116800126,
+        "C": 0.3328649175
+      },
+      "finite_audit": {
+        "C": 0.4360642143,
+        "D": 0.5844152285,
+        "positive": 0.5992499419,
+        "debit": 0.1631857277,
+        "restricted": 0.4212295009,
+        "BB": 1.7532123147,
+        "BP": 1.7557879697,
+        "threshold": -0.0025756549,
+        "exact": 0.4386398692,
+        "G": 1.7545594768,
+        "pair_count": 58262
+      },
+      "sign_floor": 0.0946717591,
+      "real_finite_margin": 0.4246462285,
+      "controls": "blocks.py rotation is used for grouped; folds.py rotation unused here"
+    },
+    {
+      "N": 16777434,
+      "sites": 8388717,
+      "eight_factor_sites": 2,
+      "eight_factor_absolute_mass": 1.8450068435097703e-06,
+      "real": {
+        "A": 0.6433247224,
+        "Z": 0.0012902981,
+        "QQ": 0.0101296654,
+        "grouped": 0.6433247224,
+        "raw": 0.6430145107,
+        "C": 0.6547446859
+      },
+      "rolled": {
+        "A": 0.7538005048,
+        "Z": 8.39542e-05,
+        "QQ": 0.0177177818,
+        "grouped": 0.7538005048,
+        "raw": 0.7525111375,
+        "C": 0.7716022408
+      },
+      "finite_audit": {
+        "C": 0.6547446859,
+        "D": 0.846593696,
+        "positive": 0.8583238712,
+        "debit": 0.2035791853,
+        "restricted": 0.6430145107,
+        "BB": 2.6286906369,
+        "BP": 2.6355514456,
+        "threshold": -0.0068608087,
+        "exact": 0.6616054946,
+        "G": 2.6464219782,
+        "pair_count": 87880
+      },
+      "sign_floor": 0.1808138509,
+      "real_finite_margin": 0.6501855311000001,
+      "controls": "blocks.py rotation is used for grouped; folds.py rotation unused here"
+    },
+    {
+      "N": 16777650,
+      "sites": 8388825,
+      "eight_factor_sites": 2,
+      "eight_factor_absolute_mass": 1.8449830903930823e-06,
+      "real": {
+        "A": 0.8557787092,
+        "Z": -3.33342e-05,
+        "QQ": 0.0138732827,
+        "grouped": 0.855745375,
+        "raw": 0.855336673,
+        "C": 0.8696186577
+      },
+      "rolled": {
+        "A": 0.8393002895,
+        "Z": -3.58958e-05,
+        "QQ": 0.0174414458,
+        "grouped": 0.8392643937,
+        "raw": 0.8383131905,
+        "C": 0.8567058395
+      },
+      "finite_audit": {
+        "C": 0.8696186577,
+        "D": 1.0315823058,
+        "positive": 1.0458642905,
+        "debit": 0.1762456327,
+        "restricted": 0.855336673,
+        "BB": 3.5447501116,
+        "BP": 3.5829017198,
+        "threshold": -0.0381516082,
+        "exact": 0.9077702659,
+        "G": 3.6310810637,
+        "pair_count": 120578
+      },
+      "sign_floor": 0.3183870084,
+      "real_finite_margin": 0.8938969832,
+      "controls": "blocks.py rotation is used for grouped; folds.py rotation unused here"
+    },
+    {
+      "N": 16777870,
+      "sites": 8388935,
+      "eight_factor_sites": 2,
+      "eight_factor_absolute_mass": 1.844958898032557e-06,
+      "real": {
+        "A": 0.4247342219,
+        "Z": 0.0022341676,
+        "QQ": 0.0111084368,
+        "grouped": 0.4247342219,
+        "raw": 0.4242148754,
+        "C": 0.4380768264
+      },
+      "rolled": {
+        "A": 0.4238585435,
+        "Z": 0.0022877595,
+        "QQ": 0.0136253734,
+        "grouped": 0.4238585435,
+        "raw": 0.4225795379,
+        "C": 0.4397716764
+      },
+      "finite_audit": {
+        "C": 0.4380768264,
+        "D": 0.6017909864,
+        "positive": 0.6156529373,
+        "debit": 0.1775761109,
+        "restricted": 0.4242148754,
+        "BB": 1.759194735,
+        "BP": 1.7595700145,
+        "threshold": -0.0003752794,
+        "exact": 0.4384521058,
+        "G": 1.7538084231,
+        "pair_count": 58240
+      },
+      "sign_floor": 0.0893540154,
+      "real_finite_margin": 0.42510950129999997,
+      "controls": "blocks.py rotation is used for grouped; folds.py rotation unused here"
+    }
+  ]
+}

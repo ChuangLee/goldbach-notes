@@ -1,0 +1,100 @@
+{
+  "work": "X47",
+  "grade": "灵感",
+  "basis": "研究投入排序；不作概率或证明难度分数",
+  "global": {
+    "nodes_at_entry": 11038,
+    "edges_at_entry": 26160,
+    "root_sets": 79,
+    "branches": 22
+  },
+  "harvested": [
+    {
+      "id": "mass",
+      "grade": "推过",
+      "result": "X22 ordinary parity masses answer R21 a2e58f",
+      "evidence": "experiments/X47/audit.json#/mass",
+      "fact": "fact:X47-fruit.mass"
+    },
+    {
+      "id": "matching",
+      "grade": "推过",
+      "result": "a common fixed-size table admits an isolated missing sum with relative O(1/addresses) change in all other distinct-site pair moments",
+      "evidence": "experiments/X47/audit.json#/matching",
+      "fact": "fact:X47-fruit.matching"
+    }
+  ],
+  "priorities": [
+    {
+      "rank": 1,
+      "target": "rev:SCsame",
+      "name": "同 q 条件正超额",
+      "status": "灵感",
+      "short_action": "冻结 q 指数带，用 X22 shell.py --compare 的六列格式，分列真实、同 q 保条件错位、W2。",
+      "new_input": "独立上界 sum A_i <= .02，保留 SCbase/SCscreen。",
+      "stop": "正超额只能通过原素数对计数回算。",
+      "sources": [
+        "x/kg/research-shell-pair.md",
+        "x/kg/research-X39.md"
+      ]
+    },
+    {
+      "rank": 2,
+      "target": "fact:X41-fold.block",
+      "name": "高层有号 Z",
+      "status": "灵感",
+      "short_action": "同一 N 按余因子 gcd 和固定高层带展开 Z，保留符号，复用 X39 的逆元逐格入口。",
+      "new_input": "Z 的独立下界与 A 的正预算；有限读数使用同一 X 归一化。",
+      "stop": "再逐行取绝对值；仅扩大真实和轮换均通过的样本。",
+      "sources": [
+        "experiments/X47/fold.json",
+        "x/kg/research-X41.md"
+      ]
+    },
+    {
+      "rank": 3,
+      "target": "rev:RXcut",
+      "name": "乘法限制改变共同表",
+      "status": "灵感",
+      "short_action": "用 X25、M65 或 X30 的真实约束，找匹配模型或 W2 首个不能保持的混合读数。",
+      "new_input": "同一整数的因子关系与指定有号方向的质量。",
+      "stop": "只要求共同标签、PSD 或低阶近独立。",
+      "sources": [
+        "experiments/X47/audit.json",
+        "x/kg/research-rectangle-cut.md"
+      ]
+    }
+  ],
+  "downgraded": [
+    {
+      "name": "K0-1 去标记",
+      "reason": "R21 已撤回门槛解释。",
+      "source": "x/il/R21.il"
+    },
+    {
+      "name": "X41/X44 全覆盖",
+      "reason": "固定表已有漏点，随机半集能解释原覆盖率。",
+      "source": "x/kg/research-X44.md"
+    },
+    {
+      "name": "C、F、多 h 是独立突破口",
+      "reason": "奇偶方向幅度相同，差分消去同一个目标。",
+      "source": "x/kg/research-mirror.md"
+    },
+    {
+      "name": "共同表自动传播坏点",
+      "reason": "固定总数的全局匹配分布保全部非目标二点矩至 O(1/地址数)。",
+      "source": "experiments/X47/audit.json"
+    },
+    {
+      "name": "两周期优于任意单表",
+      "reason": "公倍数细分表包含两报告，1048608 的旧例联读1、公倍数8。",
+      "source": "x/kg/research-X30.md"
+    },
+    {
+      "name": "同信息继续调度",
+      "reason": "X36 已收缩为377到375；不能改变可行答案。",
+      "source": "x/kg/research-X36.md"
+    }
+  ]
+}

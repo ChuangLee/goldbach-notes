@@ -1,0 +1,576 @@
+{
+  "work": "X47",
+  "revision": "3f028e2",
+  "stats": {
+    "hash": "e7d179660b8e95527edd3d34303bcf172ab597219d1d03988690f1362fe8a08c",
+    "nodes": 11039,
+    "edges": 26169,
+    "kinds": {
+      "adversary": 1,
+      "archive": 1,
+      "atom": 240,
+      "bus": 317,
+      "candidate": 79,
+      "card": 67,
+      "certificate": 23,
+      "construction": 35,
+      "coord": 126,
+      "equality": 3,
+      "event": 13,
+      "experiment": 67,
+      "fiber": 11,
+      "finding": 108,
+      "fork": 7,
+      "handoff": 2,
+      "hypothesis": 8,
+      "il": 1354,
+      "instrument": 196,
+      "interface": 21,
+      "kg": 53,
+      "knowledge": 767,
+      "law": 20,
+      "memo": 23,
+      "method": 14,
+      "note": 59,
+      "paper": 1370,
+      "procedure": 52,
+      "project": 62,
+      "proof": 116,
+      "reading": 67,
+      "reference": 304,
+      "reverse": 436,
+      "rule": 438,
+      "selected": 7,
+      "source": 43,
+      "survey": 95,
+      "term": 191,
+      "upstream": 938,
+      "upstream-folder": 16,
+      "upstream-track": 64,
+      "work": 3173,
+      "world": 52
+    }
+  },
+  "sha256": {
+    "x/rev/summary.json": "62684c9f9293ad94ac70810204050f0c46922ab82eb91b9ac8752e7d92ce60d2",
+    "x/rev/gen/R21/carriers.json": "2005c36d065aa0af491179030e797753b9464b03ba2e98b6c854ca48260e42c9",
+    "x/il/R21.il": "6017645c786eccfe428745e7b0940368731466e951f1dfe2f362e9b7561b3cd6",
+    "x/kg/research-mirror.md": "49c0757193f5f47b9a0ce13faf4fabf3ff6597318c2d205a45a8fe7d5745447c",
+    "x/kg/research-shell-pair.md": "8c5869ea99eed50a11b5a3f9247b8310dec1dcb74429c7cdb870c88272437782",
+    "x/kg/research-X41.md": "f59b0d3900037825d2630fa24554c8c3002cad2f090aa9bc8b3710ea9b330a64",
+    "x/kg/research-X44.md": "391da67827cd7d5519ea7e2298ebe227ffc23243fef674baf708b67d74b34576",
+    "x/ideas/cards/N10.md": "271d95047e8a9c62530298659ccd016669855b6fbeab6841445e653fa2ead703",
+    "experiments/X42/common.md": "8c867ca34095254b6da37e30c0a616b4dbc42e1f210205be43ac3e506c33e336",
+    "web/atlas/rankings.json": "f7b5cb04179ab200f9629f0a90bfad7264c3ed72a073221c46d482582e63934d"
+  },
+  "recall": [
+    {
+      "name": "mass",
+      "first_ten": [
+        "il:f41d9c",
+        "fact:M66-priority.sieve",
+        "X22",
+        "proc:X30-collision",
+        "il:d63bf5",
+        "il:ad2bbc",
+        "fact:X22-mirror.parity",
+        "il:66c78c",
+        "il:fe7339",
+        "tool:X22-mirror"
+      ],
+      "full_query_fields": {
+        "outside": {
+          "read": "tool:X22-mirror",
+          "removed": [
+            "X30"
+          ]
+        }
+      }
+    },
+    {
+      "name": "match",
+      "first_ten": [
+        "il:935bec",
+        "fact:X42-common.target",
+        "N10",
+        "proc:X30-profile",
+        "il:cede7c",
+        "term:turn-intersection",
+        "il:10f69f",
+        "fact:M66-depth.literature",
+        "proc:M66-signed",
+        "il:295a72"
+      ],
+      "full_query_fields": {
+        "outside": {
+          "read": "tool:M62-weigh",
+          "removed": [
+            "M66",
+            "X30"
+          ],
+          "run": "proc:M67-decode"
+        }
+      }
+    },
+    {
+      "name": "fold",
+      "first_ten": [
+        "il:935bec",
+        "fact:X41-fold.failure",
+        "proc:M66-near",
+        "il:be5a69",
+        "fact:X41-fold.block",
+        "tool:M66-sector",
+        "proc:M66-repair",
+        "il:7a1343",
+        "survey:X41-fold",
+        "proc:M66-auto"
+      ],
+      "full_query_fields": {
+        "outside": {
+          "read": "M63",
+          "removed": [
+            "M66",
+            "X34"
+          ],
+          "run": "proc:X30-avoid"
+        }
+      }
+    }
+  ],
+  "frames": {
+    "forward": {
+      "cards": {
+        "fact:X22-mirror.lift": [
+          "6d54087c430d61f8e92baad8",
+          "x/kg/surveys/X22-mirror.json",
+          [
+            "2026-12-14",
+            "local",
+            "[推过] 两张互逆表的平方迹等于调整截断后的反射和。分离素数集的最大值乘积低于平方根时，每个四边形由同一分解生成。",
+            "任一结论都没有给反射下界。商集重叠或乘积过大时单独标出例外。",
+            [
+              "kg:research-inverse",
+              "il:d0506a",
+              "il:a0165e"
+            ]
+          ]
+        ],
+        "fact:X39-pairs.inverse": [
+          "5ec0897211d233d328001a1f",
+          "x/kg/surveys/X39-pairs.json",
+          [
+            "2026-12-15",
+            "local",
+            "[推过] 写两端为最小因子乘余因子 au,bv。g=(u,v) 必整除 N，对 a 在模 v/g 下求逆再检查 b。α=9/20 的 W 中去掉 g>N^(1/20) 成本 o(N)，其余每格至多一个解。",
+            "对异号项用负端 Ω≥3，保留 g>1 的小公因子。",
+            [
+              "kg:research-X39",
+              "kg:research-inverse",
+              "paper:IS-inverse",
+              "paper:BC-inverse",
+              "paper:Pascadi-inverse"
+            ]
+          ]
+        ],
+        "il:1ee7f8": [
+          "540061536a2fd3c22b8c16ac",
+          "x/il/R11-R13.il#L19",
+          "?3 非线性读头（同一整数跨 q 一起动）给 $tau* > 1 | need:[B] M47 在 $worldR 上的区间"
+        ],
+        "il:2b7bf5": [
+          "51d9cb660df6eb8eb2bb0c4c",
+          "x/il/X22.il#L17",
+          "+9 X22 ask whether a shared product or a third read forces a change in parity transport | need:retain at least one profile with nonzero common component | via:f2cab7"
+        ],
+        "il:6c17bb": [
+          "db958b3d61e55367c9fb5757",
+          "x/il/intuit-R15.il#L5",
+          "x TRF => 无素数的账本世界 | by:d=1 行（总数）"
+        ],
+        "il:993b6e": [
+          "a007b145ba51b8f7cefe2d82",
+          "x/il/X22.il#L16",
+          "+9 X22 test simultaneous quotient congruences qrv+q'r'v'=N against the opposite parity coupling | need:an observable not recovered by separate source partitions or differences between profiles"
+        ],
+        "il:fcb684": [
+          "8c70839d28bfeedf1eca566d",
+          "x/il/X22.il#L22",
+          "+9 X22 test whether a joint parity filling can keep the inverse windows and all one-product rectangles | need:distinguish sparse subgraphs with the same degrees, respect the orientation of negative marks"
+        ],
+        "rev:SC22": [
+          "6cb7d3a701ec4cae971999df",
+          "x/rev/tree.jsonl",
+          [
+            "o",
+            "X22. Either central nonleast marks or independent full-interval transfer with the same weight at both ends."
+          ]
+        ],
+        "tool:M52-blind": [
+          "9046b966e39d7cbea1468ddd",
+          "experiments/M52/blind.py",
+          "隐藏左右位置对应，按共同地址抽组合。由同侧碰撞约束任意配法的命中数。"
+        ],
+        "tool:M53-trade": [
+          "4753c310268448a8467ce954",
+          "experiments/M53/find.py",
+          "固定四组素数，枚举偶数使一色反射端全素、另一色全合。单读低除数与商的最小因子逐格同值，联读恢复一比特。"
+        ],
+        "tool:M54-gram": [
+          "a796818ffe81c5c860bfc8c1",
+          "experiments/M54/ghost.py",
+          "同一批远步长，在左合和右素上分开读二阶矩。负方向计数，另对两列完整直方图定价。"
+        ],
+        "tool:X22-inverse": [
+          "d5d19879a5aa83c112a846b0",
+          "x/rev/gen/X22/inverse.py",
+          "同一对余因子恢复两枚商，逐对核对反射积、平方迹和四边形中重复标记的数量。"
+        ],
+        "tool:X22-mirror": [
+          "f250357e7e897bb948d2f881",
+          "x/rev/gen/X22/mirror.py",
+          "两端同权的反射差、窄带换端、有理误差上界、保留非负子格的奇偶填法。"
+        ],
+        "tool:X22-shell": [
+          "86d9090156a4f9c21079b752",
+          "x/rev/gen/X22/shell.py",
+          "在同一枚素因子上核算缺口，对照两组非最小标记的命中率与反射层。"
+        ]
+      },
+      "header": {
+        "agenda": {
+          "active": [
+            [
+              "B",
+              "X47",
+              324
+            ],
+            [
+              "B",
+              "X46",
+              323
+            ]
+          ],
+          "carried": [
+            36,
+            35,
+            30,
+            20,
+            17,
+            15,
+            8,
+            7,
+            4
+          ],
+          "due": [
+            "fc8307",
+            "45063f",
+            "1a668c",
+            "db4a1b",
+            "26ce37",
+            "ded0ff",
+            "61faea"
+          ],
+          "live": [
+            36,
+            79
+          ],
+          "open": 79,
+          "review": 275,
+          "selected": [
+            8,
+            7
+          ]
+        },
+        "brief": "同一对整数的联合分解中，有哪一项能排除把所有奇层配给偶层的填法？",
+        "focus": "task:mirror",
+        "goal": "变换同一对象，给出能重放的读数",
+        "limit": 4096,
+        "role": "forward",
+        "scope": "448c4a2b8be240d8d48d6b64",
+        "state": "open",
+        "stop": "只换参数或只细分一端，或者所有读数只依赖两种零均值表的差。",
+        "success": "找到强制总和为同一个 N 的附加读数，并在全区间把两端同权的反射积下界提高到 −.99。",
+        "target": "rev:SC22",
+        "v": 1,
+        "world": "world:MF"
+      },
+      "id": "2cdb979b24532d1fd6f8448c"
+    },
+    "reverse": {
+      "cards": {
+        "fact:X22-mirror.transfer": [
+          "20dc19837c23ec6eba16af65",
+          "x/kg/surveys/X22-mirror.json",
+          [
+            "2026-12-14",
+            "local",
+            "[推过 · 待复核] 以窄带做源，两端同权转移的候选误差为 0.001258 和 0.003340。",
+            "给定 SCdist。参数 24、12、10^-6，正负合并，误差单位为奇异级数乘 N/log²N。",
+            [
+              "kg:research-mirror",
+              "il:ce1804",
+              "il:12d2b4"
+            ]
+          ]
+        ],
+        "fact:X39-pairs.inverse": [
+          "5ec0897211d233d328001a1f",
+          "x/kg/surveys/X39-pairs.json",
+          [
+            "2026-12-15",
+            "local",
+            "[推过] 写两端为最小因子乘余因子 au,bv。g=(u,v) 必整除 N，对 a 在模 v/g 下求逆再检查 b。α=9/20 的 W 中去掉 g>N^(1/20) 成本 o(N)，其余每格至多一个解。",
+            "对异号项用负端 Ω≥3，保留 g>1 的小公因子。",
+            [
+              "kg:research-X39",
+              "kg:research-inverse",
+              "paper:IS-inverse",
+              "paper:BC-inverse",
+              "paper:Pascadi-inverse"
+            ]
+          ]
+        ],
+        "il:4c9545": [
+          "598e5551f5682b26d786b263",
+          "x/il/X25.il#L22",
+          "+9 X25 compress by cofactor and least-factor bands preserving prescribed signs and within-group edges | need:a diagonal payment for negative directions on the quotient and a check against the balanced urn | tool:X25-cut | src:x/kg/research-rectangle-cut.md"
+        ],
+        "il:4cddbf": [
+          "4ad9984242e3a2fdd46b22f1",
+          "x/il/X25.il#L16",
+          "?7 X25 rev:RXmany : fixed odd k and each word triple with j switches gives Y^6/log^(9+j) labels up to a constant for varying N | if:disjoint prime bands and fixed residue classes mod lcm(6,k^2) | settle:audit the two BV sums and gcd removal after aggregating auxiliary factors | src:x/kg/research-rectangle-odd.md"
+        ],
+        "il:b25130": [
+          "86ac3b3379adea34d2539431",
+          "x/il/X25.il#L6",
+          "?8 X25 rev:RXlift : every one of 81 ordered label patterns has at least N/log^(7+j) rectangles up to a constant for all sufficiently large even N | if:j switches, Green-Tao corollary 1.7 and the padded four dimensional lower sieve, X22 adjusted interval | need:audit uniformity after forced divisors | src:x/kg/research-rectangle-lift.md"
+        ],
+        "rev:RXcut": [
+          "4a91237f6206d6112f83ee54",
+          "x/rev/tree.jsonl",
+          [
+            "o",
+            "Fixed sum cut route: freeze signs except O(M/log N) ordered edges, then a weighted maximum cut inequality suffices for SCbalanced. MF alone does not define the cofactor graph."
+          ]
+        ],
+        "rev:RXfreeze": [
+          "c8108d072113a4af913dfcf7",
+          "x/rev/tree.jsonl",
+          [
+            "o",
+            "Audit the two upper sieves for exceptional B marks with u < sqrt(N) P^-(u)^12, bounded mark ratio and the adjustment of the original reflection."
+          ]
+        ],
+        "rev:RXmc": [
+          "39530a542bf6f887eac5d4d2",
+          "x/rev/tree.jsonl",
+          [
+            "o",
+            "limsup (MaxCut(G_N)-W/2)/M <= .2475 on the merged graph after deletion, W unordered total, M=S(N)N/log^2 N."
+          ]
+        ],
+        "rev:RXodd": [
+          "38b2c5356af22f5d176c603f",
+          "x/rev/tree.jsonl",
+          [
+            "n",
+            "After identifying cofactor copies, k=(prod q - (-1)^t prod r)/N has the parity of the cycle length. Every odd cycle forces at least one same-parity decomposition, not an asymptotic mass."
+          ]
+        ],
+        "tool:X25-cut": [
+          "067bcab8e9b6cb4fe7313dd7",
+          "x/rev/gen/X25/cut.py",
+          "给出有序反射、删除项、无向指定割、至多十二点的最大割和均衡抽样的局部边际。"
+        ],
+        "tool:X25-odd": [
+          "4fb9625d6c9f16d7cb646d35",
+          "x/rev/gen/X25/odd.py",
+          "相同余因子合并，重放三角形倍数、环长奇偶和同色分解，并生成固定奇数倍的模平方条件。"
+        ]
+      },
+      "header": {
+        "agenda": {
+          "active": [
+            [
+              "B",
+              "X47",
+              324
+            ],
+            [
+              "B",
+              "X46",
+              323
+            ]
+          ],
+          "carried": [
+            36,
+            35,
+            30,
+            20,
+            17,
+            15,
+            8,
+            7,
+            4
+          ],
+          "due": [
+            "fc8307",
+            "45063f",
+            "1a668c",
+            "db4a1b",
+            "26ce37",
+            "ded0ff",
+            "61faea"
+          ],
+          "live": [
+            36,
+            79
+          ],
+          "open": 79,
+          "review": 275,
+          "selected": [
+            8,
+            7
+          ]
+        },
+        "brief": "按余因子和最小素因子分带，同号压缩后能否以小于 .99M 的对角代价控制负方向？",
+        "focus": "task:cofactor-cut",
+        "goal": "从缺失前提倒推必须联读的量",
+        "limit": 4096,
+        "need": {
+          "first": [
+            "o:RXfreeze",
+            "o:RXmc"
+          ],
+          "goal": "rev:RXcut",
+          "routes": 1
+        },
+        "role": "reverse",
+        "scope": "1592fa81752fa550589d8db2",
+        "state": "open",
+        "stop": "只得到未加算术约束的至多 196 点局部相容性，或用两个符号组重述反射和。",
+        "success": "构造独立于待估反射和的 PSD 主项与单侧误差界。只保留指定割时直接连 SCbalanced。",
+        "target": "rev:RXcut",
+        "v": 1,
+        "world": "world:MF"
+      },
+      "id": "144d7cfa757586c04eb095eb"
+    },
+    "opponent": {
+      "cards": {
+        "adv:R19:MKcarry": [
+          "cabbb16a2126da471cea4806",
+          "x/rev/gen/R19/nodes.jsonl#L6",
+          [
+            "rev:MKcarry",
+            "kills",
+            "proposed"
+          ]
+        ],
+        "adv:R19:MKzero": [
+          "ba4d0d149b649dfbc9bddef8",
+          "x/rev/gen/R19/nodes.jsonl#L5",
+          [
+            "rev:MKzero",
+            "passes",
+            "proposed"
+          ]
+        ],
+        "fact:X42-common.target": [
+          "f9c3cd76cd61a2fad793eb28",
+          "x/kg/surveys/X42-common.json",
+          [
+            "2026-12-15",
+            "boundary",
+            "[推过] 指定一个和以后仍可保持总量和中段质量把它挖空。",
+            "δ 小于中段相对长度。未给上端乘法约束。",
+            [
+              "il:10f69f",
+              "X38"
+            ]
+          ]
+        ],
+        "world:MF": [
+          "bfcc150df2a77fa12d95f151",
+          "x/rev/adversary.json",
+          "weights on n = N-p. If n has a prime factor in the mark range [C log L, exp(L^theta)], theta<1/2, L=log N: ordinary. If n is mark-free: weight times 1+(-1)^Omega(n)*t, 0<t<=1. t=1 removes every prime n. On N^(1/u)-rough n this is B's one-parameter family m_k = 1+(-1)^k(1-G) of M50 (P)."
+        ]
+      },
+      "header": {
+        "admissions": {
+          "imported": 15,
+          "proposed": 48,
+          "rewritten": 4
+        },
+        "adv": {
+          "adv:R19:MKcarry": [
+            "rev:MKcarry",
+            "kills",
+            "proposed"
+          ],
+          "adv:R19:MKzero": [
+            "rev:MKzero",
+            "passes",
+            "proposed"
+          ]
+        },
+        "agenda": {
+          "active": [
+            [
+              "B",
+              "X47",
+              324
+            ],
+            [
+              "B",
+              "X46",
+              323
+            ]
+          ],
+          "carried": [
+            36,
+            35,
+            30,
+            20,
+            17,
+            15,
+            8,
+            7,
+            4
+          ],
+          "due": [
+            "fc8307",
+            "45063f",
+            "1a668c",
+            "db4a1b",
+            "26ce37",
+            "ded0ff",
+            "61faea"
+          ],
+          "live": [
+            36,
+            79
+          ],
+          "open": 79,
+          "review": 275,
+          "selected": [
+            8,
+            7
+          ]
+        },
+        "brief": "指定一个和以后仍可保持总量和中段质量把它挖空。",
+        "focus": "fact:X42-common.target",
+        "goal": "保持已交读数，给出反模型或最小冲突",
+        "limit": 4096,
+        "role": "opponent",
+        "scope": "c3c96d1df80cccb756e6069a",
+        "target": "fact:X42-common.target",
+        "v": 1,
+        "world": "world:MF"
+      },
+      "id": "d90d1df7ab8106fbeabfb8ac"
+    }
+  },
+  "roles": "同一会话分路阅读；未启动子代理"
+}

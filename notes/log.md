@@ -2309,3 +2309,9 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [证过] [两条路径](../x/kg/research-X44.md)把 X41 的筛余商空间接到任意赋号。放开素模数时可直接用 Wright 5.13，奇素数特例也能用旧 T18、笔记 07、12 拼出。指定表后每列至多有 2^d 种标记，d 为素数行商向量秩。图谱复查 `python3 -B x/kg grow fact:X41-words.quotient --to fact:X44-audit.encode`。
 
 [数值] [对照](../experiments/X44/RESULTS.md)。只给 X25 登记中文定理，原问题可带回赋号定理，英文卡需改用 Legendre symbols 等问法。X41 旧七列首次漏 536232，窗口内 4658 个有序素数对，七维矩阵全零，前两列整数计数 1172。九段 523264 个偶数前两列全过，置换后也全过。[推过] 补充 [A] 的 320，独立均匀字模型下第一交叉项全过的概率至少 98.29%。下一次先固定模数和真实查询成本，估零像删去的配对质量。
+
+### [B] X47 · 全图低垂果实，bus 324、325
+
+[推过] [全局评估](../x/kg/research-X47.md)沿树36的79条件组与22主分支。X22旧包络直接回答R21 `a2e58f`：`v(C)²≥.999990341`、`v(F)²≥.999988278`，均含o(1)。形状W2与实际地址重权分别保留。R21表按30个明确carrier和1个blind计。匹配图固定K元独立集在共用整表上挖空一和，所有其他不同地址二点矩相对只改`1/(地址数−2)`。[数值] 560与14784张表全量核对；X41四个2²⁴新目标原位、轮换均过，最小合并界.4220705736，16777650的Z为负，每窗八因子仅两行。
+
+[灵感] 首攻同q正超额，第二攻高层有号Z。新混合读数须使用实际乘法关系，能分开W2或匹配模型。停止按多参数、全覆盖率或共用标签重复计作独立推进。排序和下一次动作在[assessment.json](../experiments/X47/assessment.json)，复现`sh experiments/X47/replay.sh`，含新整数用`PYTHON=/usr/bin/python3 sh experiments/X47/replay.sh --fold`。

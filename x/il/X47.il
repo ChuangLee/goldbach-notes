@@ -1,0 +1,6 @@
++9 X47 : audit global low-cost gains using frozen X22 parity envelopes, matching tables and X41 new integers | src:experiments/X47/plan.json | via:ce1804 12d2b4 a2e58f
+> X47 : ordinary signed masses close R21 a2e58f, original v(C)^2 >= .999990341 and v(F)^2 >= .999988278 up to o(1) | fact:X47-fruit.mass X47-fruit.worlds | src:experiments/X47/audit.json | via:a2e58f
+> X47 : fixed-size common labels can kill one sum while every other distinct-site pair moment moves relatively by only 1/(2m-2) | fact:X47-fruit.matching X47-fruit.matching-test X47-fruit.fixed-size | src:experiments/X47/audit.json
+> X47 : four unseen folded integers pass the signed grouped bound and its rotation, one Z is negative, each window has only two eight-factor rows | fact:X47-fruit.fold | src:experiments/X47/fold.json
+~ X47 : R21 carrier table has 30 explicit leaves and one blind integer-table branch out of 31 | fact:X47-fruit.inventory | src:x/rev/gen/R21/carriers.json
++9 X47 : prioritize the same-q positive excess and signed high-layer Z, require a real multiplicative reading that separates W2 or the common matching distribution | fact:X47-fruit.mass X47-fruit.matching X47-fruit.fold | src:experiments/X47/assessment.json

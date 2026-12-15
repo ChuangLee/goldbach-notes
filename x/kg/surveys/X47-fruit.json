@@ -1,0 +1,197 @@
+{
+  "id": "X47-fruit",
+  "date": "2026-12-15",
+  "question": "全图中哪些低成本动作会改变研究投入，哪些只是在重述共同缺口？",
+  "targets": [
+    "X47",
+    "X22",
+    "X41",
+    "X42",
+    "rev:SCsame",
+    "rev:SCraw",
+    "rev:SCbalanced",
+    "rev:RXcut"
+  ],
+  "aliases": [
+    "低垂果实",
+    "全局评估",
+    "ordinary signed parity mass",
+    "common table",
+    "fixed size independent set",
+    "matching isolated missing sum",
+    "有号高层"
+  ],
+  "queries": [
+    "两端反射的奇偶假世界能否由一张共同整数表实现",
+    "已有合数权的奇偶均值可直接从逐行恒等式定量读出",
+    "固定总数且共用整张整数表仍能只挖空一个和而保持其他二点均值",
+    "跨过首次八因子整数后高层合并的正裕量是否保持",
+    "Polymath8b parity problem weight 1 lambda n lambda n+2",
+    "weighted sieves switching Matomaki Zuniga Alterman rho linear sieve 2024",
+    "every sufficiently large even integer sum of two E2 numbers exactly two primes semiprimes",
+    "hard core model independent sets matching graph fixed size k uniform distribution"
+  ],
+  "scope": "树36全局入口和最新纠正；三个已冻结小试验。普通奇偶模型、合成共同表与真整数读数分开。",
+  "next": "先攻同q正超额，其次独立估计高层Z；以真实乘法混合读数分开W2及匹配模型。",
+  "facts": [
+    {
+      "id": "mass",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "原参数下 v(C)^2>=.999990341+o(1)，v(F)^2>=.999988278+o(1)；形状 W2 的两条反射目标均在 t=1 失败。",
+      "scope": "X22 全区间权；v=-u_lambda；普通侧 1±lambda 筛包络。",
+      "locator": "research-X47 §1；audit.json mass",
+      "sources": [
+        "fact:X22-mirror.parity",
+        "kg:research-mirror",
+        "paper:MS-switch",
+        "kg:research-X47"
+      ],
+      "targets": [
+        "rev:SCraw",
+        "rev:SCbalanced"
+      ]
+    },
+    {
+      "id": "worlds",
+      "grade": "推过",
+      "relation": "boundary",
+      "statement": "实际地址重权给 [A,D]_w=[A,D]-t[lambda A,lambda D]；普通奇偶质量外积属于形状乘积模型。",
+      "scope": "两种对象分别读数；外积不由实际点权恒等式推出。",
+      "locator": "research-X47 §1",
+      "sources": [
+        "kg:research-mirror",
+        "paper:X47-parity-text",
+        "kg:research-X47"
+      ],
+      "targets": [
+        "rev:SCparity",
+        "rev:SCraw",
+        "rev:RXmc"
+      ]
+    },
+    {
+      "id": "inventory",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "R21 的31行中30行有明确 carrier，CVoff,CVsize 为 blind；开工树有79最小条件组。",
+      "scope": "原 JSON 逐项计数，保留 [A] 正文。",
+      "locator": "audit.json inventory",
+      "sources": [
+        "kg:research-X47"
+      ],
+      "targets": [
+        "rev:CVoff",
+        "rev:CVsize"
+      ]
+    },
+    {
+      "id": "matching",
+      "grade": "推过",
+      "relation": "component",
+      "statement": "m边匹配上均匀K元独立集逐次总数固定，目标和为零；非配对二点矩相对均匀K元子集只增1/(2m-2)。",
+      "scope": "2<=K<=m；真实整数地址，合成标签；可保固定小素数禁位。",
+      "locator": "research-X47 §2；audit.py matching",
+      "sources": [
+        "paper:X47-hardcore",
+        "N10",
+        "fact:X42-common.target",
+        "kg:research-X47"
+      ],
+      "targets": [
+        "rev:NW",
+        "rev:M34a",
+        "X42"
+      ]
+    },
+    {
+      "id": "matching-test",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "N=60,K=4 的560张表与N=90,K=5的14784张表全部符合一阶、二阶、全和公式。",
+      "scope": "原例与未参与构造的迁移例，2、3、5真禁位；所有非目标矩仅在分布平均中给出。",
+      "locator": "audit.json matching",
+      "sources": [
+        "fact:X47-fruit.matching"
+      ],
+      "targets": [
+        "X42",
+        "X47"
+      ]
+    },
+    {
+      "id": "fixed-size",
+      "grade": "推过",
+      "relation": "boundary",
+      "statement": "去掉固定总数后，每匹配边独立以p,p,1-2p选左、右、空，非目标二点矩精确保持p²。",
+      "scope": "0<=p<=1/2；对角矩保持p；不模拟真素数下端和完整乘法表。",
+      "locator": "research-X47 §2",
+      "sources": [
+        "paper:X47-hardcore",
+        "fact:X47-fruit.matching"
+      ],
+      "targets": [
+        "X42",
+        "rev:NW"
+      ]
+    },
+    {
+      "id": "fold",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "2^24附近四个预定目标的高层合并界最小.4220705736，轮换最小.3133708497；16777650的Z=-.0000333342。",
+      "scope": "按严格中窗地址数归一；每窗八因子行2个，质量约1.845e-6；同模轮换不保真因子。",
+      "locator": "fold.json rows",
+      "sources": [
+        "fact:X41-fold.block",
+        "fact:X41-fold.failure",
+        "kg:research-X47"
+      ],
+      "targets": [
+        "X41",
+        "rev:EVtwo"
+      ]
+    },
+    {
+      "id": "prior",
+      "grade": "推过",
+      "relation": "boundary",
+      "statement": "成对奇偶权、匹配独立集有经典前例；半素数表示预印本的平滑权陈述未交付本轮Z。",
+      "scope": "复读 Polymath8b §8、线性筛引理2.5、hard-core §3、半素数稿定理1。",
+      "locator": "reading_log",
+      "sources": [
+        "paper:X47-parity-text",
+        "paper:MS-switch",
+        "paper:X47-hardcore",
+        "paper:X39-e22"
+      ],
+      "targets": [
+        "X47",
+        "X41"
+      ]
+    }
+  ],
+  "reading_log": {
+    "read": [
+      "paper:X47-parity-text",
+      "paper:X47-hardcore"
+    ],
+    "reused": [
+      "paper:MS-switch",
+      "paper:X39-e22"
+    ],
+    "reread_locators": {
+      "paper:MS-switch": "arxiv html v2 §2.3 Lemma2.5",
+      "paper:X39-e22": "preprints v1 §2 Theorem1; §4 Proposition1"
+    },
+    "excluded_search_hits": [
+      "modular lambda function 同名误命中",
+      "两素数加二幂与单位分数没有交付本轮双端合数Z"
+    ],
+    "pending": [
+      "真实乘法表能排除匹配模型的首个混合读数",
+      "同q正超额的独立上界",
+      "高层Z的有号解析下界"
+    ]
+  }
+}

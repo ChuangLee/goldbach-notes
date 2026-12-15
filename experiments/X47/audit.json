@@ -1,0 +1,337 @@
+{
+  "inventory": {
+    "tree_round": 36,
+    "tree_nodes": 436,
+    "tree_leaves": 339,
+    "root_sufficient_sets": 79,
+    "old_atlas": {
+      "revision": "8a9a3140df79e270dd42fa8e8e9a40dfa08575f3",
+      "nodes": 9968,
+      "edges": 23311
+    },
+    "R21_sets": 31,
+    "R21_explicit_carriers": 30,
+    "R21_blind": [
+      "CVoff,CVsize"
+    ]
+  },
+  "mass": {
+    "units": "v(A)=-lim (log N/N) sum lambda(n) A(n); every interval includes o(1)",
+    "rules": [
+      "abs(v(C)-1)<=eps_Z/2+eps_K/2+u_E",
+      "abs(v(F)-1)<=abs(v(C)-1)+tau*eps_B/2"
+    ],
+    "rows": [
+      {
+        "k": 24,
+        "s": 12,
+        "inv": 1000000,
+        "err_C": "9659/2000000000",
+        "err_F": "2930401167323/500000000000000000",
+        "err_C_upper": 4.8295e-06,
+        "err_F_upper": 5.860802334646e-06,
+        "v_C_lower": 0.9999951705,
+        "v_F_lower": 0.9999941391976653,
+        "square_C_lower": 0.9999903410233241,
+        "square_F_lower": 0.9999882784296797,
+        "t_break_C_upper": 0.990009562479273,
+        "t_break_F_upper": 0.99001160449064,
+        "exceeds_point_99": true,
+        "inputs": {
+          "k": 24,
+          "s": 12,
+          "inv": 1000000,
+          "scale": 1000000000,
+          "upper": {
+            "T": 31040513301,
+            "Z": 13680000051,
+            "K": 212317111753,
+            "E": 4001,
+            "tau": 1325581407,
+            "eps_Z": 101,
+            "eps_K": 1556,
+            "eps_B": 1556,
+            "raw": 1257130,
+            "balanced": 3339381
+          }
+        }
+      },
+      {
+        "k": 24,
+        "s": 12,
+        "inv": 8916100448256,
+        "err_C": "1631/1000000000",
+        "err_F": "7449511664713/2000000000000000000",
+        "err_C_upper": 1.631e-06,
+        "err_F_upper": 3.7247558323565e-06,
+        "v_C_lower": 0.999998369,
+        "v_F_lower": 0.9999962752441677,
+        "square_C_lower": 0.9999967380026602,
+        "square_F_lower": 0.9999925505022091,
+        "t_break_C_upper": 0.9900032293879006,
+        "t_break_F_upper": 0.9900073750577535,
+        "exceeds_point_99": true,
+        "inputs": {
+          "k": 24,
+          "s": 12,
+          "inv": 8916100448256,
+          "scale": 1000000000,
+          "upper": {
+            "T": 63047255780,
+            "Z": 13680000051,
+            "K": 431243231111,
+            "E": 1,
+            "tau": 1325581407,
+            "eps_Z": 101,
+            "eps_K": 3159,
+            "eps_B": 3159,
+            "raw": 1408743,
+            "balanced": 6430009
+          }
+        }
+      },
+      {
+        "k": 32,
+        "s": 16,
+        "inv": 18446744073709551616,
+        "err_C": "1/500000000",
+        "err_F": "1331395349/500000000000000000",
+        "err_C_upper": 2e-09,
+        "err_F_upper": 2.662790698e-09,
+        "v_C_lower": 0.999999998,
+        "v_F_lower": 0.9999999973372093,
+        "square_C_lower": 0.999999996,
+        "square_F_lower": 0.9999999946744186,
+        "t_break_C_upper": 0.99000000396,
+        "t_break_F_upper": 0.9900000052723256,
+        "exceeds_point_99": true,
+        "inputs": {
+          "k": 32,
+          "s": 16,
+          "inv": 18446744073709551616,
+          "scale": 1000000000,
+          "upper": {
+            "T": 92752645153,
+            "Z": 18240000001,
+            "K": 845904123794,
+            "E": 1,
+            "tau": 1325581396,
+            "eps_Z": 1,
+            "eps_K": 1,
+            "eps_B": 1,
+            "raw": 123,
+            "balanced": 564
+          }
+        }
+      }
+    ]
+  },
+  "matching": [
+    {
+      "N": 60,
+      "K": 4,
+      "sites": [
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41,
+        43,
+        47,
+        49,
+        53
+      ],
+      "matching": [
+        [
+          7,
+          53
+        ],
+        [
+          11,
+          49
+        ],
+        [
+          13,
+          47
+        ],
+        [
+          17,
+          43
+        ],
+        [
+          19,
+          41
+        ],
+        [
+          23,
+          37
+        ],
+        [
+          29,
+          31
+        ]
+      ],
+      "states": 560,
+      "site_marginal": "2/7",
+      "target_pair_marginal": "0",
+      "other_pair_marginal": "1/14",
+      "uniform_K_baseline": "6/91",
+      "relative_other_pair_increase": "1/12",
+      "diagonal_moments": "unchanged, equal to site marginal",
+      "pair_checks": 91,
+      "examples": [
+        [
+          7,
+          11,
+          13,
+          17
+        ],
+        [
+          7,
+          11,
+          13,
+          43
+        ]
+      ],
+      "remove_no_double_constraint": {
+        "states": 1001,
+        "mean_target_pairs": "6/13"
+      },
+      "target_count_every_state": 0
+    },
+    {
+      "N": 90,
+      "K": 5,
+      "sites": [
+        7,
+        11,
+        13,
+        17,
+        19,
+        23,
+        29,
+        31,
+        37,
+        41,
+        43,
+        47,
+        49,
+        53,
+        59,
+        61,
+        67,
+        71,
+        73,
+        77,
+        79,
+        83
+      ],
+      "matching": [
+        [
+          7,
+          83
+        ],
+        [
+          11,
+          79
+        ],
+        [
+          13,
+          77
+        ],
+        [
+          17,
+          73
+        ],
+        [
+          19,
+          71
+        ],
+        [
+          23,
+          67
+        ],
+        [
+          29,
+          61
+        ],
+        [
+          31,
+          59
+        ],
+        [
+          37,
+          53
+        ],
+        [
+          41,
+          49
+        ],
+        [
+          43,
+          47
+        ]
+      ],
+      "states": 14784,
+      "site_marginal": "5/22",
+      "target_pair_marginal": "0",
+      "other_pair_marginal": "1/22",
+      "uniform_K_baseline": "10/231",
+      "relative_other_pair_increase": "1/20",
+      "diagonal_moments": "unchanged, equal to site marginal",
+      "pair_checks": 231,
+      "examples": [
+        [
+          7,
+          11,
+          13,
+          17,
+          19
+        ],
+        [
+          7,
+          11,
+          13,
+          17,
+          71
+        ]
+      ],
+      "remove_no_double_constraint": {
+        "states": 26334,
+        "mean_target_pairs": "10/21"
+      },
+      "target_count_every_state": 0
+    }
+  ],
+  "transfer": [
+    {
+      "N": 60060,
+      "addresses": 16014,
+      "K": 4003,
+      "relative_offtarget_change": "1/16012",
+      "expected_target_pairs_erased": "8010003/16013",
+      "offdiagonal_probability_change": "667/170954788"
+    },
+    {
+      "N": 120120,
+      "addresses": 32030,
+      "K": 8007,
+      "relative_offtarget_change": "1/32028",
+      "expected_target_pairs_erased": "32052021/32029",
+      "offdiagonal_probability_change": "4003/2051777740"
+    },
+    {
+      "N": 240240,
+      "addresses": 64062,
+      "K": 16015,
+      "relative_offtarget_change": "1/64060",
+      "expected_target_pairs_erased": "128232105/64061",
+      "offdiagonal_probability_change": "2669/2735917188"
+    }
+  ]
+}
