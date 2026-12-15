@@ -1,0 +1,518 @@
+[
+  {
+    "B_lower": [
+      0
+    ],
+    "b": 0,
+    "k": 0,
+    "r": 1,
+    "effective": 0,
+    "free_labels": 1
+  },
+  {
+    "B_lower": [
+      0
+    ],
+    "b": 0,
+    "k": 1,
+    "r": 1,
+    "effective": 1,
+    "free_labels": 1
+  },
+  {
+    "B_lower": [
+      0
+    ],
+    "b": 1,
+    "k": 0,
+    "r": 1,
+    "effective": 0,
+    "free_labels": 1
+  },
+  {
+    "B_lower": [
+      0
+    ],
+    "b": 1,
+    "k": 1,
+    "r": 1,
+    "effective": 1,
+    "free_labels": 1
+  },
+  {
+    "B_lower": [
+      0
+    ],
+    "b": 2,
+    "k": 0,
+    "r": 1,
+    "effective": 1,
+    "free_labels": 2
+  },
+  {
+    "B_lower": [
+      0
+    ],
+    "b": 2,
+    "k": 1,
+    "r": 1,
+    "effective": 1,
+    "free_labels": 1
+  },
+  {
+    "B_lower": [
+      0
+    ],
+    "b": 3,
+    "k": 0,
+    "r": 1,
+    "effective": 1,
+    "free_labels": 2
+  },
+  {
+    "B_lower": [
+      0
+    ],
+    "b": 3,
+    "k": 1,
+    "r": 1,
+    "effective": 1,
+    "free_labels": 1
+  },
+  {
+    "B_lower": [
+      0
+    ],
+    "b": 4,
+    "k": 0,
+    "r": 1,
+    "effective": 1,
+    "free_labels": 2
+  },
+  {
+    "B_lower": [
+      0
+    ],
+    "b": 4,
+    "k": 1,
+    "r": 1,
+    "effective": 2,
+    "free_labels": 2
+  },
+  {
+    "B_lower": [
+      0
+    ],
+    "b": 5,
+    "k": 0,
+    "r": 1,
+    "effective": 1,
+    "free_labels": 2
+  },
+  {
+    "B_lower": [
+      0
+    ],
+    "b": 5,
+    "k": 1,
+    "r": 1,
+    "effective": 2,
+    "free_labels": 2
+  },
+  {
+    "B_lower": [
+      0,
+      0
+    ],
+    "b": 0,
+    "k": 0,
+    "r": 2,
+    "effective": 0,
+    "free_labels": 1
+  },
+  {
+    "B_lower": [
+      0,
+      0
+    ],
+    "b": 0,
+    "k": 1,
+    "r": 2,
+    "effective": 1,
+    "free_labels": 1
+  },
+  {
+    "B_lower": [
+      0,
+      0
+    ],
+    "b": 1,
+    "k": 0,
+    "r": 2,
+    "effective": 0,
+    "free_labels": 1
+  },
+  {
+    "B_lower": [
+      0,
+      0
+    ],
+    "b": 1,
+    "k": 1,
+    "r": 2,
+    "effective": 1,
+    "free_labels": 1
+  },
+  {
+    "B_lower": [
+      0,
+      0
+    ],
+    "b": 2,
+    "k": 0,
+    "r": 2,
+    "effective": 1,
+    "free_labels": 2
+  },
+  {
+    "B_lower": [
+      0,
+      0
+    ],
+    "b": 2,
+    "k": 1,
+    "r": 2,
+    "effective": 1,
+    "free_labels": 1
+  },
+  {
+    "B_lower": [
+      0,
+      0
+    ],
+    "b": 3,
+    "k": 0,
+    "r": 2,
+    "effective": 1,
+    "free_labels": 2
+  },
+  {
+    "B_lower": [
+      0,
+      0
+    ],
+    "b": 3,
+    "k": 1,
+    "r": 2,
+    "effective": 1,
+    "free_labels": 1
+  },
+  {
+    "B_lower": [
+      0,
+      0
+    ],
+    "b": 4,
+    "k": 0,
+    "r": 2,
+    "effective": 2,
+    "free_labels": 4
+  },
+  {
+    "B_lower": [
+      0,
+      0
+    ],
+    "b": 4,
+    "k": 1,
+    "r": 2,
+    "effective": 2,
+    "free_labels": 2
+  },
+  {
+    "B_lower": [
+      0,
+      0
+    ],
+    "b": 5,
+    "k": 0,
+    "r": 2,
+    "effective": 2,
+    "free_labels": 4
+  },
+  {
+    "B_lower": [
+      0,
+      0
+    ],
+    "b": 5,
+    "k": 1,
+    "r": 2,
+    "effective": 3,
+    "free_labels": 4
+  },
+  {
+    "B_lower": [
+      2,
+      0
+    ],
+    "b": 0,
+    "k": 0,
+    "r": 2,
+    "effective": 0,
+    "free_labels": 1
+  },
+  {
+    "B_lower": [
+      2,
+      0
+    ],
+    "b": 0,
+    "k": 1,
+    "r": 2,
+    "effective": 1,
+    "free_labels": 1
+  },
+  {
+    "B_lower": [
+      2,
+      0
+    ],
+    "b": 1,
+    "k": 0,
+    "r": 2,
+    "effective": 0,
+    "free_labels": 1
+  },
+  {
+    "B_lower": [
+      2,
+      0
+    ],
+    "b": 1,
+    "k": 1,
+    "r": 2,
+    "effective": 1,
+    "free_labels": 1
+  },
+  {
+    "B_lower": [
+      2,
+      0
+    ],
+    "b": 2,
+    "k": 0,
+    "r": 2,
+    "effective": 1,
+    "free_labels": 2
+  },
+  {
+    "B_lower": [
+      2,
+      0
+    ],
+    "b": 2,
+    "k": 1,
+    "r": 2,
+    "effective": 1,
+    "free_labels": 1
+  },
+  {
+    "B_lower": [
+      2,
+      0
+    ],
+    "b": 3,
+    "k": 0,
+    "r": 2,
+    "effective": 1,
+    "free_labels": 2
+  },
+  {
+    "B_lower": [
+      2,
+      0
+    ],
+    "b": 3,
+    "k": 1,
+    "r": 2,
+    "effective": 1,
+    "free_labels": 1
+  },
+  {
+    "B_lower": [
+      2,
+      0
+    ],
+    "b": 4,
+    "k": 0,
+    "r": 2,
+    "effective": 2,
+    "free_labels": 4
+  },
+  {
+    "B_lower": [
+      2,
+      0
+    ],
+    "b": 4,
+    "k": 1,
+    "r": 2,
+    "effective": 2,
+    "free_labels": 2
+  },
+  {
+    "B_lower": [
+      2,
+      0
+    ],
+    "b": 5,
+    "k": 0,
+    "r": 2,
+    "effective": 2,
+    "free_labels": 4
+  },
+  {
+    "B_lower": [
+      2,
+      0
+    ],
+    "b": 5,
+    "k": 1,
+    "r": 2,
+    "effective": 3,
+    "free_labels": 4
+  },
+  {
+    "B_lower": [
+      1,
+      1
+    ],
+    "b": 0,
+    "k": 0,
+    "r": 2,
+    "effective": 0,
+    "free_labels": 1
+  },
+  {
+    "B_lower": [
+      1,
+      1
+    ],
+    "b": 0,
+    "k": 1,
+    "r": 2,
+    "effective": 1,
+    "free_labels": 1
+  },
+  {
+    "B_lower": [
+      1,
+      1
+    ],
+    "b": 1,
+    "k": 0,
+    "r": 2,
+    "effective": 0,
+    "free_labels": 1
+  },
+  {
+    "B_lower": [
+      1,
+      1
+    ],
+    "b": 1,
+    "k": 1,
+    "r": 2,
+    "effective": 1,
+    "free_labels": 1
+  },
+  {
+    "B_lower": [
+      1,
+      1
+    ],
+    "b": 2,
+    "k": 0,
+    "r": 2,
+    "effective": 1,
+    "free_labels": 2
+  },
+  {
+    "B_lower": [
+      1,
+      1
+    ],
+    "b": 2,
+    "k": 1,
+    "r": 2,
+    "effective": 1,
+    "free_labels": 1
+  },
+  {
+    "B_lower": [
+      1,
+      1
+    ],
+    "b": 3,
+    "k": 0,
+    "r": 2,
+    "effective": 1,
+    "free_labels": 2
+  },
+  {
+    "B_lower": [
+      1,
+      1
+    ],
+    "b": 3,
+    "k": 1,
+    "r": 2,
+    "effective": 1,
+    "free_labels": 1
+  },
+  {
+    "B_lower": [
+      1,
+      1
+    ],
+    "b": 4,
+    "k": 0,
+    "r": 2,
+    "effective": 2,
+    "free_labels": 4
+  },
+  {
+    "B_lower": [
+      1,
+      1
+    ],
+    "b": 4,
+    "k": 1,
+    "r": 2,
+    "effective": 2,
+    "free_labels": 2
+  },
+  {
+    "B_lower": [
+      1,
+      1
+    ],
+    "b": 5,
+    "k": 0,
+    "r": 2,
+    "effective": 2,
+    "free_labels": 4
+  },
+  {
+    "B_lower": [
+      1,
+      1
+    ],
+    "b": 5,
+    "k": 1,
+    "r": 2,
+    "effective": 3,
+    "free_labels": 4
+  }
+]

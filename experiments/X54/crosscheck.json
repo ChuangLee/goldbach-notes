@@ -1,0 +1,210 @@
+[
+  {
+    "meta": {
+      "X": 512,
+      "U": 22,
+      "bits": 131,
+      "D_bits": 42,
+      "AP_moduli": 10,
+      "AP_classes": 82,
+      "P_len": 20,
+      "cap": 4
+    },
+    "result": {
+      "X": 512,
+      "label": "original",
+      "h": 2,
+      "m": 2,
+      "largest_d": 19,
+      "num_moduli": 9,
+      "all_classes": 91,
+      "rank": 128,
+      "degree": 154,
+      "inverse_moments_per_class": 2,
+      "output_size": 20,
+      "sha256": "33d25b3e888c2bb05f3934766d2be86cff3d4c34fbcbb0d043ce7848a9030e4e"
+    }
+  },
+  {
+    "meta": {
+      "X": 512,
+      "U": 22,
+      "bits": 131,
+      "D_bits": 42,
+      "AP_moduli": 10,
+      "AP_classes": 82,
+      "P_len": 20,
+      "cap": 4
+    },
+    "result": {
+      "X": 512,
+      "label": "original",
+      "h": 64,
+      "m": 131,
+      "largest_d": 3,
+      "num_moduli": 2,
+      "all_classes": 4,
+      "rank": 128,
+      "degree": 192,
+      "inverse_moments_per_class": 64,
+      "output_size": 20,
+      "sha256": "33d25b3e888c2bb05f3934766d2be86cff3d4c34fbcbb0d043ce7848a9030e4e"
+    }
+  },
+  {
+    "meta": {
+      "X": 2048,
+      "U": 45,
+      "bits": 197,
+      "D_bits": 92,
+      "AP_moduli": 19,
+      "AP_classes": 345,
+      "P_len": 71,
+      "cap": 4
+    },
+    "result": {
+      "X": 2048,
+      "label": "original",
+      "h": 2,
+      "m": 2,
+      "largest_d": 39,
+      "num_moduli": 17,
+      "all_classes": 339,
+      "rank": 512,
+      "degree": 546,
+      "inverse_moments_per_class": 2,
+      "output_size": 71,
+      "sha256": "ba4e66313c21b6228352eb0e8a7ef45e09bba312e36ca34c91b4336b5017da94"
+    }
+  },
+  {
+    "meta": {
+      "X": 2048,
+      "U": 45,
+      "bits": 197,
+      "D_bits": 92,
+      "AP_moduli": 19,
+      "AP_classes": 345,
+      "P_len": 71,
+      "cap": 4
+    },
+    "result": {
+      "X": 2048,
+      "label": "original",
+      "h": 64,
+      "m": 197,
+      "largest_d": 7,
+      "num_moduli": 4,
+      "all_classes": 16,
+      "rank": 512,
+      "degree": 832,
+      "inverse_moments_per_class": 64,
+      "output_size": 71,
+      "sha256": "ba4e66313c21b6228352eb0e8a7ef45e09bba312e36ca34c91b4336b5017da94"
+    }
+  },
+  {
+    "meta": {
+      "X": 2048,
+      "U": 45,
+      "bits": 197,
+      "D_bits": 92,
+      "AP_moduli": 19,
+      "AP_classes": 317,
+      "P_len": 47,
+      "cap": 4
+    },
+    "result": {
+      "X": 2048,
+      "label": "original-omit",
+      "h": 2,
+      "m": 2,
+      "largest_d": 39,
+      "num_moduli": 17,
+      "all_classes": 339,
+      "rank": 512,
+      "degree": 546,
+      "inverse_moments_per_class": 2,
+      "output_size": 47,
+      "sha256": "8ae0e0e5abe3319da3848d4958de6e6decff6071d60bccaaa46bc5e1ca3346e6"
+    }
+  },
+  {
+    "meta": {
+      "X": 2048,
+      "U": 45,
+      "bits": 197,
+      "D_bits": 92,
+      "AP_moduli": 19,
+      "AP_classes": 317,
+      "P_len": 47,
+      "cap": 4
+    },
+    "result": {
+      "X": 2048,
+      "label": "original-omit",
+      "h": 64,
+      "m": 197,
+      "largest_d": 7,
+      "num_moduli": 4,
+      "all_classes": 16,
+      "rank": 512,
+      "degree": 832,
+      "inverse_moments_per_class": 64,
+      "output_size": 47,
+      "sha256": "8ae0e0e5abe3319da3848d4958de6e6decff6071d60bccaaa46bc5e1ca3346e6"
+    }
+  },
+  {
+    "meta": {
+      "X": 8192,
+      "U": 90,
+      "bits": 526,
+      "D_bits": 197,
+      "AP_moduli": 37,
+      "AP_classes": 1402,
+      "P_len": 231,
+      "cap": 12
+    },
+    "result": {
+      "X": 8192,
+      "label": "original",
+      "h": 2,
+      "m": 2,
+      "largest_d": 77,
+      "num_moduli": 32,
+      "all_classes": 1228,
+      "rank": 2048,
+      "degree": 2078,
+      "inverse_moments_per_class": 2,
+      "output_size": 231,
+      "sha256": "aa0ab2dd0da37320e0d5009a816c60a9a5569dd735344642333ca93a3141867c"
+    }
+  },
+  {
+    "meta": {
+      "X": 8192,
+      "U": 90,
+      "bits": 526,
+      "D_bits": 197,
+      "AP_moduli": 37,
+      "AP_classes": 1402,
+      "P_len": 231,
+      "cap": 12
+    },
+    "result": {
+      "X": 8192,
+      "label": "original",
+      "h": 256,
+      "m": 526,
+      "largest_d": 7,
+      "num_moduli": 4,
+      "all_classes": 16,
+      "rank": 2048,
+      "degree": 3328,
+      "inverse_moments_per_class": 256,
+      "output_size": 231,
+      "sha256": "aa0ab2dd0da37320e0d5009a816c60a9a5569dd735344642333ca93a3141867c"
+    }
+  }
+]

@@ -1,0 +1,498 @@
+[
+  {
+    "X": 1600,
+    "N": 2400,
+    "full": 112,
+    "G": 56,
+    "triple_pool": 4,
+    "pair_pool": 2,
+    "real": {
+      "size": 16,
+      "changed": 16,
+      "pair_switches": 2,
+      "before": 10,
+      "after": 0,
+      "example_x": [
+        [
+          1001,
+          1571,
+          1579
+        ],
+        [
+          1589,
+          1199,
+          1417
+        ]
+      ],
+      "histogram_sha256": "f39055ee1cb1cb98d2ced857d356ace9f224cc22eb659ddbd12580913cd64789",
+      "marked_C_terms_carry_G": [
+        [
+          0,
+          16,
+          4,
+          10
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "P2": {
+      "size": 112,
+      "changed": 12,
+      "pair_switches": 0,
+      "before": 56,
+      "after": 48,
+      "example_x": [
+        [
+          1001,
+          1571,
+          1579
+        ],
+        [
+          1477,
+          1529,
+          1261
+        ]
+      ],
+      "histogram_sha256": "50a75658730d16cfaee750c05f8d105c1a179937c4124a13a13afb6b0ac7731b",
+      "marked_C_terms_carry_G": [
+        [
+          41,
+          26,
+          4,
+          56
+        ],
+        [
+          41,
+          14,
+          3,
+          48
+        ]
+      ]
+    }
+  },
+  {
+    "X": 10000,
+    "N": 15000,
+    "full": 560,
+    "G": 228,
+    "triple_pool": 35,
+    "pair_pool": 13,
+    "real": {
+      "size": 117,
+      "changed": 117,
+      "pair_switches": 6,
+      "before": 76,
+      "after": 0,
+      "example_x": [
+        [
+          5117,
+          9941,
+          9949
+        ],
+        [
+          9989,
+          9979,
+          9847
+        ]
+      ],
+      "histogram_sha256": "2404b2ae27cb83dc62f8ab1508a0b62024e93a4c9d1cb323f535cbc7840af07e",
+      "marked_C_terms_carry_G": [
+        [
+          0,
+          117,
+          11,
+          76
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "P2": {
+      "size": 560,
+      "changed": 113,
+      "pair_switches": 4,
+      "before": 228,
+      "after": 154,
+      "example_x": [
+        [
+          5117,
+          9941,
+          9949
+        ],
+        [
+          9863,
+          9809,
+          9589
+        ]
+      ],
+      "histogram_sha256": "565e6f1cc2161921900d3c0b8a4c3b97ec5713711968c68f9b4302db3edfa786",
+      "marked_C_terms_carry_G": [
+        [
+          126,
+          175,
+          11,
+          228
+        ],
+        [
+          126,
+          62,
+          9,
+          154
+        ]
+      ]
+    }
+  },
+  {
+    "X": 65536,
+    "N": 98304,
+    "full": 3030,
+    "G": 750,
+    "triple_pool": 240,
+    "pair_pool": 38,
+    "real": {
+      "size": 638,
+      "changed": 638,
+      "pair_switches": 4,
+      "before": 424,
+      "after": 0,
+      "example_x": [
+        [
+          32785,
+          65393,
+          65521
+        ],
+        [
+          65515,
+          65333,
+          65321
+        ]
+      ],
+      "histogram_sha256": "55f4d663f4e5f3a43174ef0d443ad430f5b83e30c3453634abcd729f9d943e85",
+      "marked_C_terms_carry_G": [
+        [
+          0,
+          638,
+          26,
+          424
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "P2": {
+      "size": 3030,
+      "changed": 729,
+      "pair_switches": 6,
+      "before": 750,
+      "after": 266,
+      "example_x": [
+        [
+          32785,
+          65393,
+          65521
+        ],
+        [
+          65315,
+          64859,
+          64159
+        ]
+      ],
+      "histogram_sha256": "8cb5a19b71873fa1a34a71fcd3fc9845011260205b3df38e06934bfe50c29272",
+      "marked_C_terms_carry_G": [
+        [
+          67,
+          1534,
+          28,
+          750
+        ],
+        [
+          67,
+          805,
+          25,
+          266
+        ]
+      ]
+    }
+  },
+  {
+    "X": 100000,
+    "N": 158122,
+    "full": 3707,
+    "G": 446,
+    "triple_pool": 202,
+    "pair_pool": 17,
+    "real": {
+      "size": 305,
+      "changed": 305,
+      "pair_switches": 1,
+      "before": 203,
+      "after": 0,
+      "example_x": [
+        [
+          58499,
+          99929,
+          99971
+        ],
+        [
+          99743,
+          98393,
+          92201
+        ]
+      ],
+      "histogram_sha256": "c8b0543388ce93c1a95e62b28f4905b82265ddeb0bd30d096e48a3ec5ec5daa4",
+      "marked_C_terms_carry_G": [
+        [
+          0,
+          305,
+          29,
+          203
+        ],
+        [
+          0,
+          0,
+          0,
+          0
+        ]
+      ]
+    },
+    "P2": {
+      "size": 3707,
+      "changed": 551,
+      "pair_switches": 1,
+      "before": 446,
+      "after": 79,
+      "example_x": [
+        [
+          58499,
+          99929,
+          99971
+        ],
+        [
+          99449,
+          98149,
+          99599
+        ]
+      ],
+      "histogram_sha256": "5c87782efc4293b90d06046123c5d2f6be3d330abbf5db4411cf781da6ebe6e1",
+      "marked_C_terms_carry_G": [
+        [
+          -30,
+          2360,
+          28,
+          446
+        ],
+        [
+          -30,
+          1809,
+          32,
+          79
+        ]
+      ]
+    }
+  },
+  {
+    "X": 250000,
+    "N": 390000,
+    "full": 9034,
+    "G": 2930,
+    "triple_pool": 789,
+    "pair_pool": 127,
+    "real": {
+      "size": 2330,
+      "changed": 2330,
+      "pair_switches": 16,
+      "before": 1548,
+      "after": 0,
+      "example_x": [
+        [
+          140353,
+          249943,
+          249947
+        ],
+        [
+          249793,
+          246427,
+          249467
+        ]
+      ],
+      "histogram_sha256": "90eca5bdad8182e02e90306587edda5e77886588d66796082ab5b54474ca1af3"
+    },
+    "P2": {
+      "size": 9034,
+      "changed": 2444,
+      "pair_switches": 40,
+      "before": 2930,
+      "after": 1314,
+      "example_x": [
+        [
+          140353,
+          249943,
+          249947
+        ],
+        [
+          249869,
+          246593,
+          249289
+        ]
+      ],
+      "histogram_sha256": "27a7cf2f727229be6d2ec4e49e40ec6b19a8371600d07d19c5c1723059837aa4"
+    }
+  },
+  {
+    "X": 400000,
+    "N": 641012,
+    "full": 12559,
+    "G": 1306,
+    "triple_pool": 672,
+    "pair_pool": 45,
+    "real": {
+      "size": 1199,
+      "changed": 1199,
+      "pair_switches": 4,
+      "before": 798,
+      "after": 0,
+      "example_x": [
+        [
+          241273,
+          399691,
+          399871
+        ],
+        [
+          399559,
+          398911,
+          394399
+        ]
+      ],
+      "histogram_sha256": "6237f4ff0e90e10a820a9a15525329fcbd37a87840d0525f9d8c0b343c256338"
+    },
+    "P2": {
+      "size": 12559,
+      "changed": 1959,
+      "pair_switches": 0,
+      "before": 1306,
+      "after": 0,
+      "example_x": [
+        [
+          241273,
+          399691,
+          399871
+        ],
+        [
+          398443,
+          399599,
+          389693
+        ]
+      ],
+      "histogram_sha256": "c63c8d8aa905eb741c192dc2b90c2b005f9853ad2fe3d833ed2a27eb95d15d9b"
+    }
+  },
+  {
+    "X": 600000,
+    "N": 974482,
+    "full": 17238,
+    "G": 1770,
+    "triple_pool": 927,
+    "pair_pool": 65,
+    "real": {
+      "size": 1628,
+      "changed": 1628,
+      "pair_switches": 4,
+      "before": 1084,
+      "after": 0,
+      "example_x": [
+        [
+          374891,
+          599843,
+          599999
+        ],
+        [
+          599951,
+          586643,
+          581741
+        ]
+      ],
+      "histogram_sha256": "71e86bf6cfdd75517d53cac17e221e0af3a2f51c2a34b866302603e6b50b25c2"
+    },
+    "P2": {
+      "size": 17238,
+      "changed": 2495,
+      "pair_switches": 4,
+      "before": 1770,
+      "after": 108,
+      "example_x": [
+        [
+          374891,
+          599843,
+          599999
+        ],
+        [
+          599687,
+          598061,
+          598289
+        ]
+      ],
+      "histogram_sha256": "ed705a3ea8b015191e3c8badeae821f20664481d51672b8b3ec221eb48b94848"
+    }
+  },
+  {
+    "X": 1000000,
+    "N": 1501500,
+    "full": 36840,
+    "G": 13902,
+    "triple_pool": 3319,
+    "pair_pool": 587,
+    "real": {
+      "size": 10256,
+      "changed": 10256,
+      "pair_switches": 157,
+      "before": 6785,
+      "after": 0,
+      "example_x": [
+        [
+          501847,
+          999883,
+          999907
+        ],
+        [
+          999989,
+          999241,
+          999797
+        ]
+      ],
+      "histogram_sha256": "97941efd9550a3932ef2352823868b09e3f56b9b5626fed9d4f93b3d7f5b8279"
+    },
+    "P2": {
+      "size": 36840,
+      "changed": 10379,
+      "pair_switches": 211,
+      "before": 13902,
+      "after": 7053,
+      "example_x": [
+        [
+          501847,
+          999883,
+          999907
+        ],
+        [
+          999913,
+          998509,
+          992869
+        ]
+      ],
+      "histogram_sha256": "28556ad8a77c058338844e4537384c882b4100c15383aa2ae1484a7e74465706"
+    }
+  }
+]

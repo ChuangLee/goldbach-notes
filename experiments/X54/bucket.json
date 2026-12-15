@@ -1,0 +1,1646 @@
+[
+  {
+    "X": 1600,
+    "N": 2400,
+    "full": 112,
+    "G": 56,
+    "tests": [
+      {
+        "M": 2,
+        "mode": "real",
+        "odd_buckets": 0,
+        "swallowed": 10,
+        "changed": 16,
+        "triples": 4,
+        "pairs": 2,
+        "nonzero_cells": 9,
+        "digest": "eb381813462d6d9df77efdd7d4c91e975b03655cdbae547ed9cffcec56dede79",
+        "first": [
+          [
+            1001,
+            1571,
+            1579
+          ],
+          [
+            1589,
+            1199,
+            1417
+          ]
+        ]
+      },
+      {
+        "M": 2,
+        "mode": "P2",
+        "odd_buckets": 0,
+        "swallowed": 8,
+        "changed": 12,
+        "triples": 4,
+        "pairs": 0,
+        "nonzero_cells": 6,
+        "digest": "e4cec8597f27dda68f4b18c96f5800a750f4dffc8c218744b696ed262162c981",
+        "first": [
+          [
+            1001,
+            1571,
+            1579
+          ],
+          [
+            1477,
+            1529,
+            1261
+          ]
+        ]
+      },
+      {
+        "M": 4,
+        "mode": "real",
+        "odd_buckets": 0,
+        "swallowed": 10,
+        "changed": 16,
+        "triples": 4,
+        "pairs": 2,
+        "nonzero_cells": 15,
+        "digest": "022a313403a2d12d5ba61d7f7a8b9be6320f126281556e0a509ebe68e8ea6c36",
+        "first": [
+          [
+            1001,
+            1489,
+            1493
+          ],
+          [
+            1589,
+            1177,
+            1417
+          ]
+        ]
+      },
+      {
+        "M": 4,
+        "mode": "P2",
+        "odd_buckets": 0,
+        "swallowed": 8,
+        "changed": 12,
+        "triples": 4,
+        "pairs": 0,
+        "nonzero_cells": 11,
+        "digest": "721f25ee4c661b4bfb909cff430ca3e478eeabed1cad252463c6471a4e9ebfb3",
+        "first": [
+          [
+            1001,
+            1489,
+            1493
+          ],
+          [
+            1477,
+            1529,
+            1261
+          ]
+        ]
+      },
+      {
+        "M": 8,
+        "mode": "real",
+        "odd_buckets": 4,
+        "swallowed": 4,
+        "changed": 6,
+        "triples": 2,
+        "pairs": 0,
+        "nonzero_cells": 8,
+        "digest": "3368c09e44e6ea10a2a24a6ecbc6ab8b234740ff9aa44c59ad2d680a0af4fc19",
+        "first": [
+          [
+            1001,
+            1481,
+            1489
+          ],
+          [
+            1561,
+            1177,
+            1417
+          ]
+        ]
+      },
+      {
+        "M": 8,
+        "mode": "P2",
+        "odd_buckets": 4,
+        "swallowed": 4,
+        "changed": 6,
+        "triples": 2,
+        "pairs": 0,
+        "nonzero_cells": 8,
+        "digest": "efd2aee3a1249fba80c64e338ca82613a73f0bddbd680ba22d5bfa8516c6dd62",
+        "first": [
+          [
+            1547,
+            1571,
+            1579
+          ],
+          [
+            1267,
+            923,
+            1411
+          ]
+        ]
+      },
+      {
+        "M": 16,
+        "mode": "real",
+        "odd_buckets": 4,
+        "swallowed": 2,
+        "changed": 3,
+        "triples": 1,
+        "pairs": 0,
+        "nonzero_cells": 4,
+        "digest": "61180aaee5e5cdcb67150a6ad83e1cb7441aa37288761330c5be225a38392d6a",
+        "first": [
+          [
+            1001,
+            1433,
+            1481
+          ],
+          [
+            1561,
+            1177,
+            1417
+          ]
+        ]
+      },
+      {
+        "M": 16,
+        "mode": "P2",
+        "odd_buckets": 4,
+        "swallowed": 2,
+        "changed": 3,
+        "triples": 1,
+        "pairs": 0,
+        "nonzero_cells": 4,
+        "digest": "ecde6eb38e192ea8c6b6087f41ac3d19d08647182aa28fe7179af5033a1c57fa",
+        "first": [
+          [
+            1547,
+            1307,
+            1579
+          ],
+          [
+            1211,
+            923,
+            1003
+          ]
+        ]
+      },
+      {
+        "M": 32,
+        "mode": "real",
+        "odd_buckets": 8,
+        "swallowed": 0,
+        "changed": 0,
+        "triples": 0,
+        "pairs": 0,
+        "nonzero_cells": 0,
+        "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "first": null
+      },
+      {
+        "M": 32,
+        "mode": "P2",
+        "odd_buckets": 8,
+        "swallowed": 0,
+        "changed": 0,
+        "triples": 0,
+        "pairs": 0,
+        "nonzero_cells": 0,
+        "digest": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "first": null
+      }
+    ]
+  },
+  {
+    "X": 10000,
+    "N": 15000,
+    "full": 560,
+    "G": 228,
+    "tests": [
+      {
+        "M": 2,
+        "mode": "real",
+        "odd_buckets": 0,
+        "swallowed": 76,
+        "changed": 117,
+        "triples": 35,
+        "pairs": 6,
+        "nonzero_cells": 23,
+        "digest": "388155b8f180d31bd423cb70753085a3e134093de093f8634d8fe7310bcfdc34",
+        "first": [
+          [
+            5117,
+            9941,
+            9949
+          ],
+          [
+            9989,
+            9979,
+            9847
+          ]
+        ]
+      },
+      {
+        "M": 2,
+        "mode": "P2",
+        "odd_buckets": 0,
+        "swallowed": 74,
+        "changed": 113,
+        "triples": 35,
+        "pairs": 4,
+        "nonzero_cells": 21,
+        "digest": "8dd5f552bd7e74d6a298f29a4cb3f7d143d59f5acf8069e9f4029cbc20fe020e",
+        "first": [
+          [
+            5117,
+            9941,
+            9949
+          ],
+          [
+            9863,
+            9809,
+            9589
+          ]
+        ]
+      },
+      {
+        "M": 4,
+        "mode": "real",
+        "odd_buckets": 0,
+        "swallowed": 67,
+        "changed": 103,
+        "triples": 31,
+        "pairs": 5,
+        "nonzero_cells": 42,
+        "digest": "d25c1c0a836d3d85ac8d529bc4884686603af10e9d135b70803bb4bae638e454",
+        "first": [
+          [
+            5117,
+            9941,
+            9949
+          ],
+          [
+            9989,
+            9469,
+            9073
+          ]
+        ]
+      },
+      {
+        "M": 4,
+        "mode": "P2",
+        "odd_buckets": 0,
+        "swallowed": 70,
+        "changed": 106,
+        "triples": 34,
+        "pairs": 2,
+        "nonzero_cells": 39,
+        "digest": "4376b55d9d6c3a7d1b3a9e4c11ec962aeed5d80e7a5991d5ddcde6efda07a503",
+        "first": [
+          [
+            5117,
+            9941,
+            9949
+          ],
+          [
+            9793,
+            9809,
+            9589
+          ]
+        ]
+      },
+      {
+        "M": 8,
+        "mode": "real",
+        "odd_buckets": 0,
+        "swallowed": 56,
+        "changed": 85,
+        "triples": 27,
+        "pairs": 2,
+        "nonzero_cells": 58,
+        "digest": "f066edabea8e0b9110b48a1c610031bdd53782601c1776238f372c593d3643fc",
+        "first": [
+          [
+            5681,
+            9769,
+            9833
+          ],
+          [
+            9529,
+            9481,
+            9913
+          ]
+        ]
+      },
+      {
+        "M": 8,
+        "mode": "P2",
+        "odd_buckets": 0,
+        "swallowed": 53,
+        "changed": 80,
+        "triples": 26,
+        "pairs": 1,
+        "nonzero_cells": 52,
+        "digest": "52ce14b72c8b61a42b6e0b92528330bd43eb8b7cb6bccb1c021273be84b64267",
+        "first": [
+          [
+            5681,
+            9769,
+            9833
+          ],
+          [
+            8593,
+            9937,
+            8809
+          ]
+        ]
+      },
+      {
+        "M": 16,
+        "mode": "real",
+        "odd_buckets": 0,
+        "swallowed": 38,
+        "changed": 58,
+        "triples": 18,
+        "pairs": 2,
+        "nonzero_cells": 56,
+        "digest": "49e5cee744174f04e2a1b0d5a91972601f4df07e63114055430fbf0ff53a8e72",
+        "first": [
+          [
+            5681,
+            9649,
+            9697
+          ],
+          [
+            9217,
+            5377,
+            6049
+          ]
+        ]
+      },
+      {
+        "M": 16,
+        "mode": "P2",
+        "odd_buckets": 0,
+        "swallowed": 34,
+        "changed": 51,
+        "triples": 17,
+        "pairs": 0,
+        "nonzero_cells": 55,
+        "digest": "3d1f7ea41f80775f208e11dd70e161ee79d8e211d9954151b7ff6b9e20f33652",
+        "first": [
+          [
+            5681,
+            9649,
+            9697
+          ],
+          [
+            8593,
+            9937,
+            8257
+          ]
+        ]
+      },
+      {
+        "M": 32,
+        "mode": "real",
+        "odd_buckets": 4,
+        "swallowed": 9,
+        "changed": 14,
+        "triples": 4,
+        "pairs": 1,
+        "nonzero_cells": 17,
+        "digest": "b31d0433ddf287f7499efd59b6cab676371ca5d6537fcbbd0fb448c0d1cabd3f",
+        "first": [
+          [
+            6307,
+            9283,
+            9923
+          ],
+          [
+            9667,
+            5219,
+            8003
+          ]
+        ]
+      },
+      {
+        "M": 32,
+        "mode": "P2",
+        "odd_buckets": 4,
+        "swallowed": 18,
+        "changed": 27,
+        "triples": 9,
+        "pairs": 0,
+        "nonzero_cells": 33,
+        "digest": "3e812310576ecd7c40d90fc39f67c4181fdbab43e891fd9e21a20dc763d9dab9",
+        "first": [
+          [
+            5797,
+            9349,
+            9829
+          ],
+          [
+            8261,
+            6341,
+            8773
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "X": 65536,
+    "N": 98304,
+    "full": 3030,
+    "G": 750,
+    "tests": [
+      {
+        "M": 2,
+        "mode": "real",
+        "odd_buckets": 0,
+        "swallowed": 424,
+        "changed": 638,
+        "triples": 210,
+        "pairs": 4,
+        "nonzero_cells": 52,
+        "digest": "703821b2c016ff6d1127ec391a15962203e7563b7f57381acf2ef514edaeb3eb",
+        "first": [
+          [
+            32785,
+            65393,
+            65521
+          ],
+          [
+            65515,
+            65333,
+            65321
+          ]
+        ]
+      },
+      {
+        "M": 2,
+        "mode": "P2",
+        "odd_buckets": 0,
+        "swallowed": 484,
+        "changed": 729,
+        "triples": 239,
+        "pairs": 6,
+        "nonzero_cells": 51,
+        "digest": "1022bd1ea4189806ca12a7286fe5d0877b9b3cc97fcf34df7519646eb62a0598",
+        "first": [
+          [
+            32785,
+            65393,
+            65521
+          ],
+          [
+            65315,
+            64859,
+            64159
+          ]
+        ]
+      },
+      {
+        "M": 4,
+        "mode": "real",
+        "odd_buckets": 2,
+        "swallowed": 377,
+        "changed": 567,
+        "triples": 187,
+        "pairs": 3,
+        "nonzero_cells": 95,
+        "digest": "ab8c6c2e6e4b992f9506372a72bd87031907090841678289c8342629da048350",
+        "first": [
+          [
+            32785,
+            65393,
+            65521
+          ],
+          [
+            65465,
+            65333,
+            65321
+          ]
+        ]
+      },
+      {
+        "M": 4,
+        "mode": "P2",
+        "odd_buckets": 2,
+        "swallowed": 466,
+        "changed": 701,
+        "triples": 231,
+        "pairs": 4,
+        "nonzero_cells": 101,
+        "digest": "a3e8550b2c5050cb7cf7ddc65720a803a5cf713098a32d8866819250f6d0f794",
+        "first": [
+          [
+            32785,
+            65393,
+            65521
+          ],
+          [
+            65245,
+            57433,
+            62333
+          ]
+        ]
+      },
+      {
+        "M": 8,
+        "mode": "real",
+        "odd_buckets": 2,
+        "swallowed": 315,
+        "changed": 474,
+        "triples": 156,
+        "pairs": 3,
+        "nonzero_cells": 159,
+        "digest": "731e4ab5b0e61624c289f115acc8ed1b22b44426205f7a0666784d6f36a5651a",
+        "first": [
+          [
+            32785,
+            65393,
+            65521
+          ],
+          [
+            65465,
+            65017,
+            65321
+          ]
+        ]
+      },
+      {
+        "M": 8,
+        "mode": "P2",
+        "odd_buckets": 2,
+        "swallowed": 419,
+        "changed": 631,
+        "triples": 207,
+        "pairs": 5,
+        "nonzero_cells": 173,
+        "digest": "bb847a4bef1fc5e933b78b5cb4adc2a30e5925e91aabaf08d0a00c3d7041cabb",
+        "first": [
+          [
+            32785,
+            65393,
+            65521
+          ],
+          [
+            64585,
+            57433,
+            61337
+          ]
+        ]
+      },
+      {
+        "M": 16,
+        "mode": "real",
+        "odd_buckets": 2,
+        "swallowed": 224,
+        "changed": 336,
+        "triples": 112,
+        "pairs": 0,
+        "nonzero_cells": 216,
+        "digest": "73958fede3bac9a8f9bad5eb7a2860369120f0ebd65f451f106c44658e996c07",
+        "first": [
+          [
+            34465,
+            65393,
+            65521
+          ],
+          [
+            65185,
+            52033,
+            38081
+          ]
+        ]
+      },
+      {
+        "M": 16,
+        "mode": "P2",
+        "odd_buckets": 2,
+        "swallowed": 330,
+        "changed": 497,
+        "triples": 163,
+        "pairs": 4,
+        "nonzero_cells": 260,
+        "digest": "df63d0a5fc9e120f207f9bcfca57d6f805971b13c0d57ec1b747bb934bbe9ccf",
+        "first": [
+          [
+            32785,
+            65393,
+            65521
+          ],
+          [
+            63905,
+            47953,
+            51377
+          ]
+        ]
+      },
+      {
+        "M": 32,
+        "mode": "real",
+        "odd_buckets": 14,
+        "swallowed": 125,
+        "changed": 188,
+        "triples": 62,
+        "pairs": 1,
+        "nonzero_cells": 188,
+        "digest": "e703a3937d7ef8f09b4b6052bc9e60d79b5eac005f4deb4d66a8addd6ddd7af2",
+        "first": [
+          [
+            34465,
+            63617,
+            64513
+          ],
+          [
+            65185,
+            52033,
+            38081
+          ]
+        ]
+      },
+      {
+        "M": 32,
+        "mode": "P2",
+        "odd_buckets": 14,
+        "swallowed": 224,
+        "changed": 337,
+        "triples": 111,
+        "pairs": 2,
+        "nonzero_cells": 286,
+        "digest": "e3094bbf69150a45a50f46b2c514ad70742d9bfd310980a615e31b5554cca9a3",
+        "first": [
+          [
+            34465,
+            63617,
+            64513
+          ],
+          [
+            63905,
+            61793,
+            45313
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "X": 100000,
+    "N": 158122,
+    "full": 3707,
+    "G": 446,
+    "tests": [
+      {
+        "M": 2,
+        "mode": "real",
+        "odd_buckets": 0,
+        "swallowed": 203,
+        "changed": 305,
+        "triples": 101,
+        "pairs": 1,
+        "nonzero_cells": 58,
+        "digest": "564f19d1ad65bd1c0757119cd5981728fe6b669e2bbdb60e332297d0c629bafc",
+        "first": [
+          [
+            58499,
+            99929,
+            99971
+          ],
+          [
+            99743,
+            98393,
+            92201
+          ]
+        ]
+      },
+      {
+        "M": 2,
+        "mode": "P2",
+        "odd_buckets": 0,
+        "swallowed": 367,
+        "changed": 551,
+        "triples": 183,
+        "pairs": 1,
+        "nonzero_cells": 59,
+        "digest": "4e6508d39a9f8d34a818df977cc6970c36a11b73fd80d0e5c7eb0d6dfac400f0",
+        "first": [
+          [
+            58499,
+            99929,
+            99971
+          ],
+          [
+            99449,
+            98149,
+            99599
+          ]
+        ]
+      },
+      {
+        "M": 4,
+        "mode": "real",
+        "odd_buckets": 0,
+        "swallowed": 184,
+        "changed": 277,
+        "triples": 91,
+        "pairs": 2,
+        "nonzero_cells": 106,
+        "digest": "ae3f14e4a1e180256bb2b7e58b74caef0dca55a68cdd520ef997ecf5c129fddb",
+        "first": [
+          [
+            59081,
+            99809,
+            99929
+          ],
+          [
+            98681,
+            95981,
+            90521
+          ]
+        ]
+      },
+      {
+        "M": 4,
+        "mode": "P2",
+        "odd_buckets": 0,
+        "swallowed": 332,
+        "changed": 499,
+        "triples": 165,
+        "pairs": 2,
+        "nonzero_cells": 108,
+        "digest": "6ade68b6d40d619f1adf8c46900e77f60b54484157bf184c40c51d294861f856",
+        "first": [
+          [
+            59081,
+            99809,
+            99929
+          ],
+          [
+            99737,
+            97949,
+            98381
+          ]
+        ]
+      },
+      {
+        "M": 8,
+        "mode": "real",
+        "odd_buckets": 2,
+        "swallowed": 139,
+        "changed": 209,
+        "triples": 69,
+        "pairs": 1,
+        "nonzero_cells": 130,
+        "digest": "3642fd5f3507955aca28868562b103c8ed7ac877575b06f70fdfdd6011dfd595",
+        "first": [
+          [
+            59081,
+            99809,
+            99929
+          ],
+          [
+            98681,
+            93521,
+            90521
+          ]
+        ]
+      },
+      {
+        "M": 8,
+        "mode": "P2",
+        "odd_buckets": 2,
+        "swallowed": 297,
+        "changed": 447,
+        "triples": 147,
+        "pairs": 3,
+        "nonzero_cells": 187,
+        "digest": "34c4c61efc2a39afbfa7d49d4562c3a7ed5034a80446155e02f88e418ffe7c29",
+        "first": [
+          [
+            59081,
+            99809,
+            99929
+          ],
+          [
+            99737,
+            88601,
+            84233
+          ]
+        ]
+      },
+      {
+        "M": 16,
+        "mode": "real",
+        "odd_buckets": 4,
+        "swallowed": 76,
+        "changed": 114,
+        "triples": 38,
+        "pairs": 0,
+        "nonzero_cells": 107,
+        "digest": "788684c80cf4e0da594b8a4c4eb8e70fd20f80148b4dc6a81278855540860cae",
+        "first": [
+          [
+            61841,
+            99233,
+            99809
+          ],
+          [
+            98033,
+            68273,
+            92513
+          ]
+        ]
+      },
+      {
+        "M": 16,
+        "mode": "P2",
+        "odd_buckets": 4,
+        "swallowed": 222,
+        "changed": 333,
+        "triples": 111,
+        "pairs": 0,
+        "nonzero_cells": 235,
+        "digest": "93f90228869c975302b8c0478cce53fc15c70ebc428f3673cbe2d8c0bc117d07",
+        "first": [
+          [
+            61841,
+            99233,
+            99809
+          ],
+          [
+            98449,
+            87569,
+            93649
+          ]
+        ]
+      },
+      {
+        "M": 32,
+        "mode": "real",
+        "odd_buckets": 10,
+        "swallowed": 18,
+        "changed": 27,
+        "triples": 9,
+        "pairs": 0,
+        "nonzero_cells": 35,
+        "digest": "e0785bfbaba1974115aaafeedb9427d9e7a4bd63080ba818156743812f529836",
+        "first": [
+          [
+            63011,
+            96419,
+            99971
+          ],
+          [
+            89219,
+            59459,
+            88163
+          ]
+        ]
+      },
+      {
+        "M": 32,
+        "mode": "P2",
+        "odd_buckets": 10,
+        "swallowed": 112,
+        "changed": 168,
+        "triples": 56,
+        "pairs": 0,
+        "nonzero_cells": 172,
+        "digest": "67b24ce44892d0b7eb2e83675cc08e1e72958067fa2cc311f5c542d48676ba98",
+        "first": [
+          [
+            79553,
+            99233,
+            99809
+          ],
+          [
+            81377,
+            89729,
+            87137
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "X": 250000,
+    "N": 390000,
+    "full": 9034,
+    "G": 2930,
+    "tests": [
+      {
+        "M": 2,
+        "mode": "real",
+        "odd_buckets": 0,
+        "swallowed": 1548,
+        "changed": 2330,
+        "triples": 766,
+        "pairs": 16,
+        "nonzero_cells": 87,
+        "digest": "be3240a629f0cea2dfd4535a01dc8a9a8a576b78bbd2e98283e8d9873c8023f0",
+        "first": [
+          [
+            140353,
+            249943,
+            249947
+          ],
+          [
+            249793,
+            246427,
+            249467
+          ]
+        ]
+      },
+      {
+        "M": 2,
+        "mode": "P2",
+        "odd_buckets": 0,
+        "swallowed": 1616,
+        "changed": 2444,
+        "triples": 788,
+        "pairs": 40,
+        "nonzero_cells": 91,
+        "digest": "00cdbb2729619a87a258784aa8860e0521bc0aa4a2c3dda7bded12cf5176c544",
+        "first": [
+          [
+            140353,
+            249943,
+            249947
+          ],
+          [
+            249869,
+            246593,
+            249289
+          ]
+        ]
+      },
+      {
+        "M": 4,
+        "mode": "real",
+        "odd_buckets": 2,
+        "swallowed": 1508,
+        "changed": 2271,
+        "triples": 745,
+        "pairs": 18,
+        "nonzero_cells": 171,
+        "digest": "27305d9090da68106f393a632ac27d8d3d32dabce38088ce8ead2e3b991b87b0",
+        "first": [
+          [
+            140353,
+            249833,
+            249857
+          ],
+          [
+            249793,
+            245929,
+            248933
+          ]
+        ]
+      },
+      {
+        "M": 4,
+        "mode": "P2",
+        "odd_buckets": 2,
+        "swallowed": 1604,
+        "changed": 2425,
+        "triples": 783,
+        "pairs": 38,
+        "nonzero_cells": 179,
+        "digest": "dbe8b79acefd7254ff9d85a497be123686b8dc76a43777db51ce68bd17397cdd",
+        "first": [
+          [
+            140353,
+            249833,
+            249857
+          ],
+          [
+            249869,
+            246593,
+            249289
+          ]
+        ]
+      },
+      {
+        "M": 8,
+        "mode": "real",
+        "odd_buckets": 2,
+        "swallowed": 1298,
+        "changed": 1949,
+        "triples": 647,
+        "pairs": 4,
+        "nonzero_cells": 289,
+        "digest": "e0b872f514514b0300aeb152236c352253f71b67f4d72334af720e6ce0166ecd",
+        "first": [
+          [
+            140353,
+            249833,
+            249857
+          ],
+          [
+            249793,
+            245929,
+            245017
+          ]
+        ]
+      },
+      {
+        "M": 8,
+        "mode": "P2",
+        "odd_buckets": 2,
+        "swallowed": 1510,
+        "changed": 2278,
+        "triples": 742,
+        "pairs": 26,
+        "nonzero_cells": 318,
+        "digest": "ef63917deb98556b01d6d9ce154cdd1c9a0f7cb35f0d902d3b07b3decea37aad",
+        "first": [
+          [
+            140353,
+            249833,
+            249857
+          ],
+          [
+            248881,
+            246593,
+            249289
+          ]
+        ]
+      },
+      {
+        "M": 16,
+        "mode": "real",
+        "odd_buckets": 6,
+        "swallowed": 1133,
+        "changed": 1702,
+        "triples": 564,
+        "pairs": 5,
+        "nonzero_cells": 480,
+        "digest": "5862c72341b8edc98be8322a5d051e8d60a2c7be9ccecfa641b3be4247e1cd25",
+        "first": [
+          [
+            140353,
+            248737,
+            249857
+          ],
+          [
+            249793,
+            243937,
+            234337
+          ]
+        ]
+      },
+      {
+        "M": 16,
+        "mode": "P2",
+        "odd_buckets": 6,
+        "swallowed": 1370,
+        "changed": 2063,
+        "triples": 677,
+        "pairs": 16,
+        "nonzero_cells": 533,
+        "digest": "1c4b0d7b8c7566966082dfa44916fcbf1f710359603d5b6f97352fe8a243e01d",
+        "first": [
+          [
+            140353,
+            248737,
+            249857
+          ],
+          [
+            248881,
+            246593,
+            247153
+          ]
+        ]
+      },
+      {
+        "M": 32,
+        "mode": "real",
+        "odd_buckets": 10,
+        "swallowed": 847,
+        "changed": 1271,
+        "triples": 423,
+        "pairs": 1,
+        "nonzero_cells": 686,
+        "digest": "a44ffe42dcbf6d595f68a226b6153b2af1c876cf0f911e08ab42f096da8f3bc4",
+        "first": [
+          [
+            140353,
+            248737,
+            249857
+          ],
+          [
+            249793,
+            243937,
+            234337
+          ]
+        ]
+      },
+      {
+        "M": 32,
+        "mode": "P2",
+        "odd_buckets": 10,
+        "swallowed": 1147,
+        "changed": 1725,
+        "triples": 569,
+        "pairs": 9,
+        "nonzero_cells": 785,
+        "digest": "b8b037897e0db6510ea0e8c18e450a9cdb5f1ad4142f48b767e046c2ee7f0dd1",
+        "first": [
+          [
+            140353,
+            248737,
+            249857
+          ],
+          [
+            225473,
+            246593,
+            242881
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "X": 110751,
+    "N": 169980,
+    "full": 4523,
+    "G": 1400,
+    "tests": [
+      {
+        "M": 2,
+        "mode": "real",
+        "odd_buckets": 0,
+        "swallowed": 819,
+        "changed": 1233,
+        "triples": 405,
+        "pairs": 9,
+        "nonzero_cells": 64,
+        "digest": "0dd96de2a5ab3d61eb62f3b36f1765944437da27dfa426ead6e83f1f9932dc2c",
+        "first": [
+          [
+            59413,
+            110629,
+            110647
+          ],
+          [
+            110029,
+            110717,
+            110507
+          ]
+        ]
+      },
+      {
+        "M": 2,
+        "mode": "P2",
+        "odd_buckets": 0,
+        "swallowed": 843,
+        "changed": 1276,
+        "triples": 410,
+        "pairs": 23,
+        "nonzero_cells": 64,
+        "digest": "b4161cc05531d11fabc4acf0913b54f33045d66fe5365e4abeb10f17f8352a72",
+        "first": [
+          [
+            59413,
+            110629,
+            110647
+          ],
+          [
+            110447,
+            110293,
+            110743
+          ]
+        ]
+      },
+      {
+        "M": 4,
+        "mode": "real",
+        "odd_buckets": 0,
+        "swallowed": 768,
+        "changed": 1154,
+        "triples": 382,
+        "pairs": 4,
+        "nonzero_cells": 123,
+        "digest": "84de4c844edb8be3472e18b1ff934de4998ae4be583d718f33de3f42bca9e554",
+        "first": [
+          [
+            59413,
+            110581,
+            110629
+          ],
+          [
+            110029,
+            110717,
+            108973
+          ]
+        ]
+      },
+      {
+        "M": 4,
+        "mode": "P2",
+        "odd_buckets": 0,
+        "swallowed": 829,
+        "changed": 1253,
+        "triples": 405,
+        "pairs": 19,
+        "nonzero_cells": 126,
+        "digest": "62f68c581d4b38bd17e430007151c9240edc539b3c84320eacbac04d6310119a",
+        "first": [
+          [
+            59413,
+            110581,
+            110629
+          ],
+          [
+            110333,
+            110293,
+            110389
+          ]
+        ]
+      },
+      {
+        "M": 8,
+        "mode": "real",
+        "odd_buckets": 0,
+        "swallowed": 685,
+        "changed": 1030,
+        "triples": 340,
+        "pairs": 5,
+        "nonzero_cells": 215,
+        "digest": "e9262eaf1946ebb25cf37f603b9849cfad0ce974b32b24b0a71868e900e9be60",
+        "first": [
+          [
+            59489,
+            110321,
+            110441
+          ],
+          [
+            107977,
+            110329,
+            107969
+          ]
+        ]
+      },
+      {
+        "M": 8,
+        "mode": "P2",
+        "odd_buckets": 0,
+        "swallowed": 776,
+        "changed": 1172,
+        "triples": 380,
+        "pairs": 16,
+        "nonzero_cells": 228,
+        "digest": "d7f69ead156390f591cb405f74254b4114caf962cc096d6f18aeec7b0c1ed57a",
+        "first": [
+          [
+            59489,
+            110321,
+            110441
+          ],
+          [
+            109801,
+            108841,
+            110393
+          ]
+        ]
+      },
+      {
+        "M": 16,
+        "mode": "real",
+        "odd_buckets": 4,
+        "swallowed": 547,
+        "changed": 824,
+        "triples": 270,
+        "pairs": 7,
+        "nonzero_cells": 334,
+        "digest": "dbe244925c1bd0c0c27bdcd6879254027fa6bea5ee1481faee70f0ca64f483ef",
+        "first": [
+          [
+            59489,
+            110273,
+            110321
+          ],
+          [
+            107521,
+            104129,
+            107969
+          ]
+        ]
+      },
+      {
+        "M": 16,
+        "mode": "P2",
+        "odd_buckets": 4,
+        "swallowed": 690,
+        "changed": 1039,
+        "triples": 341,
+        "pairs": 8,
+        "nonzero_cells": 360,
+        "digest": "7e28b4199cfcf9fc7354fc7ad65ff7898357dc1e6c5ee2a6be93aed90256239b",
+        "first": [
+          [
+            59489,
+            110273,
+            110321
+          ],
+          [
+            104177,
+            105617,
+            95041
+          ]
+        ]
+      },
+      {
+        "M": 32,
+        "mode": "real",
+        "odd_buckets": 8,
+        "swallowed": 347,
+        "changed": 522,
+        "triples": 172,
+        "pairs": 3,
+        "nonzero_cells": 378,
+        "digest": "5c7873ad2a2afee7c5193738fabdfc9ca57b9bb5220b8e1b7e06d2c1e04781a1",
+        "first": [
+          [
+            59489,
+            109537,
+            110273
+          ],
+          [
+            107521,
+            104129,
+            107969
+          ]
+        ]
+      },
+      {
+        "M": 32,
+        "mode": "P2",
+        "odd_buckets": 8,
+        "swallowed": 513,
+        "changed": 773,
+        "triples": 253,
+        "pairs": 7,
+        "nonzero_cells": 482,
+        "digest": "797f498a8e6def84ed4422e285afaf4970985b36844ccbac00adebe883739b9f",
+        "first": [
+          [
+            59489,
+            109537,
+            110273
+          ],
+          [
+            98401,
+            105121,
+            95041
+          ]
+        ]
+      }
+    ]
+  },
+  {
+    "X": 212131,
+    "N": 330330,
+    "full": 7836,
+    "G": 3366,
+    "tests": [
+      {
+        "M": 2,
+        "mode": "real",
+        "odd_buckets": 0,
+        "swallowed": 1148,
+        "changed": 1746,
+        "triples": 550,
+        "pairs": 48,
+        "nonzero_cells": 83,
+        "digest": "a3f3d4c6a95d8e582a8f72615c8626a38435952513d4f82874c3a51dc6bf4e05",
+        "first": [
+          [
+            118637,
+            212081,
+            212117
+          ],
+          [
+            212071,
+            212119,
+            211019
+          ]
+        ]
+      },
+      {
+        "M": 2,
+        "mode": "P2",
+        "odd_buckets": 0,
+        "swallowed": 1141,
+        "changed": 1732,
+        "triples": 550,
+        "pairs": 41,
+        "nonzero_cells": 80,
+        "digest": "3d2938805c9270c4bbc578433723eacc053325730be686bf17935f43bf8481d5",
+        "first": [
+          [
+            118637,
+            212081,
+            212117
+          ],
+          [
+            211823,
+            210829,
+            211909
+          ]
+        ]
+      },
+      {
+        "M": 4,
+        "mode": "real",
+        "odd_buckets": 0,
+        "swallowed": 1135,
+        "changed": 1722,
+        "triples": 548,
+        "pairs": 39,
+        "nonzero_cells": 159,
+        "digest": "4a95b97c81006400c9fbc19e5e13a18000aa3b7110951c632847a762fdd758bb",
+        "first": [
+          [
+            118637,
+            212081,
+            212117
+          ],
+          [
+            210521,
+            212033,
+            209773
+          ]
+        ]
+      },
+      {
+        "M": 4,
+        "mode": "P2",
+        "odd_buckets": 0,
+        "swallowed": 1130,
+        "changed": 1711,
+        "triples": 549,
+        "pairs": 32,
+        "nonzero_cells": 155,
+        "digest": "939da921e456ffb1af80a19687eb9cbc2512fcb57449a9308ce376be20465a1e",
+        "first": [
+          [
+            118637,
+            212081,
+            212117
+          ],
+          [
+            211637,
+            210829,
+            211909
+          ]
+        ]
+      },
+      {
+        "M": 8,
+        "mode": "real",
+        "odd_buckets": 2,
+        "swallowed": 1110,
+        "changed": 1679,
+        "triples": 541,
+        "pairs": 28,
+        "nonzero_cells": 275,
+        "digest": "a168fb87fa0008a722f6170243eadeb8726c1d4f44e99489a4615c9c49e63904",
+        "first": [
+          [
+            119153,
+            212057,
+            212081
+          ],
+          [
+            210817,
+            212033,
+            205217
+          ]
+        ]
+      },
+      {
+        "M": 8,
+        "mode": "P2",
+        "odd_buckets": 2,
+        "swallowed": 1121,
+        "changed": 1695,
+        "triples": 547,
+        "pairs": 27,
+        "nonzero_cells": 273,
+        "digest": "20acafc9722abf0cfc99dcdfd408584de3148938502f78e1971bdf8c6acad37d",
+        "first": [
+          [
+            119153,
+            212057,
+            212081
+          ],
+          [
+            211769,
+            201713,
+            210433
+          ]
+        ]
+      },
+      {
+        "M": 16,
+        "mode": "real",
+        "odd_buckets": 4,
+        "swallowed": 1027,
+        "changed": 1551,
+        "triples": 503,
+        "pairs": 21,
+        "nonzero_cells": 428,
+        "digest": "e002502b246b1589583d9b63dbd6336ed2ba35861698191653b3daa62a98b38a",
+        "first": [
+          [
+            119153,
+            211969,
+            212081
+          ],
+          [
+            210817,
+            212033,
+            205217
+          ]
+        ]
+      },
+      {
+        "M": 16,
+        "mode": "P2",
+        "odd_buckets": 4,
+        "swallowed": 1076,
+        "changed": 1624,
+        "triples": 528,
+        "pairs": 20,
+        "nonzero_cells": 433,
+        "digest": "d9b12a2a8898f4561eb81b4dd392176ab62299b0fa2de5131fe84f71cb281a11",
+        "first": [
+          [
+            119153,
+            211969,
+            212081
+          ],
+          [
+            211361,
+            201713,
+            210433
+          ]
+        ]
+      },
+      {
+        "M": 32,
+        "mode": "real",
+        "odd_buckets": 8,
+        "swallowed": 869,
+        "changed": 1306,
+        "triples": 432,
+        "pairs": 5,
+        "nonzero_cells": 598,
+        "digest": "2bfb8c2944c0c816ebec06085b3bc9258919748c0beeb619bed61c20f906b37e",
+        "first": [
+          [
+            124321,
+            211873,
+            211969
+          ],
+          [
+            210817,
+            192481,
+            183649
+          ]
+        ]
+      },
+      {
+        "M": 32,
+        "mode": "P2",
+        "odd_buckets": 8,
+        "swallowed": 928,
+        "changed": 1397,
+        "triples": 459,
+        "pairs": 10,
+        "nonzero_cells": 618,
+        "digest": "1830635158668a59dca97a6f757f7b5a6ed50313fc1b896a32e5a0061d46317c",
+        "first": [
+          [
+            124321,
+            211873,
+            211969
+          ],
+          [
+            211361,
+            206113,
+            210017
+          ]
+        ]
+      }
+    ]
+  }
+]

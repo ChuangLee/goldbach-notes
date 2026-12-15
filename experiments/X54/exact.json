@@ -1,0 +1,691 @@
+{
+  "holdout": [
+    131072,
+    222222
+  ],
+  "cases": [
+    {
+      "X": 1600,
+      "B": 2,
+      "J": 2,
+      "T": [
+        1600,
+        40,
+        6
+      ],
+      "Y": [
+        40,
+        6,
+        2,
+        1
+      ],
+      "checks": {
+        "squarefree": 488,
+        "terminal": 0,
+        "high_in_finite": 30
+      },
+      "layers": [
+        {
+          "differentiated": 8,
+          "derivative_output": 8,
+          "derivative_error": 4,
+          "fixed_derivative": 4,
+          "endpoint_or_tie": 4
+        },
+        {
+          "differentiated": 0,
+          "derivative_output": 0,
+          "derivative_error": 0,
+          "fixed_derivative": 0,
+          "endpoint_or_tie": 5
+        }
+      ],
+      "support": 134,
+      "windows": [
+        {
+          "N": 2566,
+          "rows": 89,
+          "direct": 11,
+          "nonprime_errors": 1,
+          "abs_error": 1,
+          "max_abs": 1,
+          "without_derivative": 3,
+          "unmerged": 43,
+          "paid": 35,
+          "paired": [
+            [
+              [
+                47,
+                0,
+                23,
+                0,
+                12
+              ],
+              6
+            ],
+            [
+              [
+                47,
+                0,
+                23,
+                0,
+                12
+              ],
+              6
+            ]
+          ],
+          "first": [
+            [
+              1073,
+              1
+            ]
+          ],
+          "sha": "72a3ef1ac94afe04709d93ba3fd14c51c85dc47442c105a0ab7d12ca77ed21b9",
+          "query": [
+            [
+              1,
+              1
+            ],
+            [
+              3,
+              -1
+            ],
+            [
+              5,
+              -1
+            ],
+            [
+              7,
+              -1
+            ],
+            [
+              11,
+              -1
+            ],
+            [
+              13,
+              -1
+            ],
+            [
+              15,
+              1
+            ],
+            [
+              17,
+              -1
+            ],
+            [
+              19,
+              -1
+            ],
+            [
+              21,
+              1
+            ],
+            [
+              23,
+              -1
+            ],
+            [
+              29,
+              -1
+            ],
+            [
+              31,
+              -1
+            ],
+            [
+              33,
+              1
+            ],
+            [
+              35,
+              1
+            ],
+            [
+              37,
+              -1
+            ],
+            [
+              39,
+              1
+            ],
+            [
+              51,
+              1
+            ],
+            [
+              55,
+              1
+            ],
+            [
+              57,
+              1
+            ],
+            [
+              65,
+              -2
+            ],
+            [
+              69,
+              1
+            ],
+            [
+              77,
+              2
+            ],
+            [
+              87,
+              1
+            ],
+            [
+              91,
+              2
+            ],
+            [
+              93,
+              1
+            ],
+            [
+              105,
+              -1
+            ],
+            [
+              111,
+              1
+            ],
+            [
+              115,
+              1
+            ],
+            [
+              145,
+              1
+            ],
+            [
+              155,
+              1
+            ],
+            [
+              345,
+              -1
+            ],
+            [
+              465,
+              -1
+            ],
+            [
+              1073,
+              1
+            ],
+            [
+              1127,
+              1
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "X": 100000,
+      "B": 4,
+      "J": 2,
+      "T": [
+        100000,
+        316,
+        17
+      ],
+      "Y": [
+        17,
+        4,
+        2,
+        1
+      ],
+      "checks": {
+        "squarefree": 30393,
+        "terminal": 3,
+        "high_in_finite": 93
+      },
+      "layers": [
+        {
+          "differentiated": 1481,
+          "derivative_output": 1481,
+          "derivative_error": 75,
+          "fixed_derivative": 1406,
+          "endpoint_or_tie": 307
+        },
+        {
+          "differentiated": 1,
+          "derivative_output": 1,
+          "derivative_error": 1,
+          "fixed_derivative": 0,
+          "endpoint_or_tie": 971
+        }
+      ],
+      "support": 1669,
+      "windows": [
+        {
+          "N": 159236,
+          "rows": 3602,
+          "direct": 596,
+          "nonprime_errors": 110,
+          "abs_error": 205,
+          "max_abs": 9,
+          "without_derivative": 177,
+          "unmerged": 488,
+          "paid": 440,
+          "paired": [
+            [
+              [
+                1805,
+                0,
+                902,
+                0,
+                449
+              ],
+              306
+            ],
+            [
+              [
+                1805,
+                0,
+                902,
+                0,
+                449
+              ],
+              291
+            ]
+          ],
+          "first": [
+            [
+              59413,
+              -2
+            ],
+            [
+              59449,
+              1
+            ],
+            [
+              59527,
+              1
+            ],
+            [
+              59713,
+              1
+            ]
+          ],
+          "sha": "82cfad598afcfe1daf7f86f587c84d40f5d55ab76062e777283c6aac5cc12387"
+        },
+        {
+          "N": 150150,
+          "rows": 4442,
+          "direct": 2002,
+          "nonprime_errors": 162,
+          "abs_error": 209,
+          "max_abs": 4,
+          "without_derivative": 232,
+          "unmerged": 282,
+          "paid": 277,
+          "paired": [
+            [
+              [
+                2222,
+                0,
+                0,
+                0,
+                0
+              ],
+              1022
+            ],
+            [
+              [
+                2222,
+                0,
+                0,
+                0,
+                0
+              ],
+              981
+            ]
+          ],
+          "first": [
+            [
+              50429,
+              1
+            ],
+            [
+              50431,
+              -4
+            ],
+            [
+              50621,
+              1
+            ],
+            [
+              50653,
+              -1
+            ]
+          ],
+          "sha": "64d4d76dfc2045beefb7c73185d13c639ddf568576923ca1bdffe3aac34835b6"
+        }
+      ]
+    },
+    {
+      "X": 100000,
+      "B": 6,
+      "J": 1,
+      "T": [
+        100000,
+        316
+      ],
+      "Y": [
+        6,
+        2,
+        1
+      ],
+      "checks": {
+        "squarefree": 30393,
+        "terminal": 4059
+      },
+      "layers": [
+        {
+          "differentiated": 1130,
+          "derivative_output": 1130,
+          "derivative_error": 285,
+          "fixed_derivative": 845,
+          "endpoint_or_tie": 542
+        }
+      ],
+      "support": 366,
+      "windows": [
+        {
+          "N": 159236,
+          "rows": 3602,
+          "direct": 596,
+          "nonprime_errors": 522,
+          "abs_error": 776,
+          "max_abs": 4,
+          "without_derivative": 139,
+          "unmerged": 669,
+          "paid": 664,
+          "paired": [
+            [
+              [
+                1805,
+                0,
+                902,
+                0,
+                449
+              ],
+              306
+            ],
+            [
+              [
+                1805,
+                0,
+                902,
+                0,
+                449
+              ],
+              291
+            ]
+          ],
+          "first": [
+            [
+              59247,
+              1
+            ],
+            [
+              59413,
+              2
+            ],
+            [
+              59427,
+              -1
+            ],
+            [
+              59449,
+              1
+            ]
+          ],
+          "sha": "8c95fdc15a0e9f1a0d1e111cc4854b9a4de497728af79db969aba6f4c2cd4c8f"
+        },
+        {
+          "N": 150150,
+          "rows": 4442,
+          "direct": 2002,
+          "nonprime_errors": 408,
+          "abs_error": 650,
+          "max_abs": 2,
+          "without_derivative": 408,
+          "unmerged": 468,
+          "paid": 468,
+          "paired": [
+            [
+              [
+                2222,
+                0,
+                0,
+                0,
+                0
+              ],
+              1022
+            ],
+            [
+              [
+                2222,
+                0,
+                0,
+                0,
+                0
+              ],
+              981
+            ]
+          ],
+          "first": [
+            [
+              50179,
+              1
+            ],
+            [
+              50429,
+              1
+            ],
+            [
+              50431,
+              2
+            ],
+            [
+              50621,
+              1
+            ]
+          ],
+          "sha": "7c966b0ea850b8135a5fc9710718537257e2b1fb2acf07e638fb0dbacb07e376"
+        }
+      ]
+    },
+    {
+      "X": 131072,
+      "B": 3,
+      "J": 2,
+      "T": [
+        131072,
+        362,
+        19
+      ],
+      "Y": [
+        50,
+        7,
+        2,
+        1
+      ],
+      "checks": {
+        "squarefree": 39844,
+        "terminal": 13,
+        "high_in_finite": 393
+      },
+      "layers": [
+        {
+          "differentiated": 1376,
+          "derivative_output": 1376,
+          "derivative_error": 10,
+          "fixed_derivative": 1366,
+          "endpoint_or_tie": 280
+        },
+        {
+          "differentiated": 5,
+          "derivative_output": 5,
+          "derivative_error": 5,
+          "fixed_derivative": 0,
+          "endpoint_or_tie": 645
+        }
+      ],
+      "support": 3709,
+      "windows": [
+        {
+          "N": 196608,
+          "rows": 5709,
+          "direct": 1300,
+          "nonprime_errors": 222,
+          "abs_error": 523,
+          "max_abs": 30,
+          "without_derivative": 443,
+          "unmerged": 856,
+          "paid": 786,
+          "paired": [
+            [
+              [
+                2856,
+                0,
+                0,
+                0,
+                718
+              ],
+              623
+            ],
+            [
+              [
+                2856,
+                0,
+                0,
+                0,
+                718
+              ],
+              678
+            ]
+          ],
+          "first": [
+            [
+              65549,
+              -2
+            ],
+            [
+              65621,
+              1
+            ],
+            [
+              66091,
+              -4
+            ],
+            [
+              66139,
+              -1
+            ]
+          ],
+          "sha": "5b338a28066157fb229df4c85dc87c823ab591f73ee56ada69b973423e5cae3a"
+        }
+      ]
+    },
+    {
+      "X": 222222,
+      "B": 5,
+      "J": 2,
+      "T": [
+        222222,
+        471,
+        21
+      ],
+      "Y": [
+        11,
+        3,
+        1
+      ],
+      "checks": {
+        "squarefree": 67541,
+        "terminal": 9,
+        "high_in_finite": 34
+      },
+      "layers": [
+        {
+          "differentiated": 2187,
+          "derivative_output": 2187,
+          "derivative_error": 252,
+          "fixed_derivative": 1935,
+          "endpoint_or_tie": 742
+        },
+        {
+          "differentiated": 7,
+          "derivative_output": 7,
+          "derivative_error": 7,
+          "fixed_derivative": 0,
+          "endpoint_or_tie": 2323
+        }
+      ],
+      "support": 3033,
+      "windows": [
+        {
+          "N": 362000,
+          "rows": 6807,
+          "direct": 1036,
+          "nonprime_errors": 230,
+          "abs_error": 780,
+          "max_abs": 60,
+          "without_derivative": 294,
+          "unmerged": 1034,
+          "paid": 924,
+          "paired": [
+            [
+              [
+                3405,
+                0,
+                1695,
+                0,
+                0
+              ],
+              533
+            ],
+            [
+              [
+                3405,
+                0,
+                1695,
+                0,
+                0
+              ],
+              504
+            ]
+          ],
+          "first": [
+            [
+              140049,
+              -32
+            ],
+            [
+              140287,
+              1
+            ],
+            [
+              140491,
+              -2
+            ],
+            [
+              141097,
+              -2
+            ]
+          ],
+          "sha": "b4789ce47b0de66679c5d88b3fe3f0ba95f22850b005dc0bcf935b6f97e3b9fd"
+        }
+      ]
+    }
+  ]
+}

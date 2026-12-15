@@ -2344,3 +2344,9 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [推过] [全局取舍](../x/kg/research-X53.md)。整数完全乘法权隐藏指定和，k 阶单位入射预定表最坏幂 2k/(3k+1)。仅多给一张二倍表升至 (k+1)/(k+2)。[半区延拓](../experiments/X53/THRESHOLD.md) 的最坏放大与 1+exp(2T)/t 同阶，t=loglog B，前半均方根误差≤T/√t，T≤K log t。提取[联合截断二阶估计](../experiments/X53/HILBERT.md)与一次凸拟合。旧素点的反射谱高档离散，精确重数可由短倍数计算。全区间标定后 g(3)+g(5)=2g(2) 给 [5Q≤2D+3P](../experiments/X53/GAP.md)。如何独立取得 5Q>2D 仍开放。
 
 [数值] N=20020，去掉 329 个真对行后旧 Gram 逐项相同。近一 125 个，超一 2 个。合数极值加一条条件降到 .4。小规模失配与两批平方根素数的反例见 [CHECKS](../experiments/X53/CHECKS.md)。[灵感] 换向合数进位、单目标剩余类是否容许真实子表互换、保密抽样与预定表的次序。复现 `sh experiments/X53/replay.sh`、`python3 x/kg prior X53-transfer`、`python3 x/kg think review X53-transfer`。
+
+### [B] X54 · 真实单类计数、整数重建与最坏查询数，bus 339、342
+
+[推过] [全局取舍](../x/kg/research-X54.md)。每次只问 $d\mid N-p$ 的全窗计数，未知量是真素数首端的子表。几乎所有 $N\in[1.5X,1.65X]$ 的精确、模数、存在性、零对一最坏成本同为 $\Theta(\mathfrak S(N)X/\log^3 X)$。[环序与标记素因子](../experiments/X54/EXACT.md) 给每个中心一张整系数表，[全割](../experiments/X54/QUERY.md) 给自适应随机下界。分开离线代价与未知子表。[真行全换](../experiments/X54/PARITY.md) 保所有 $d\le X^{1/2+\nu}$ 的计数。精确整数矩与模有理矩在锁小因子及中段后，最少改动的含平方因子行数由 [Newton 位](../experiments/X54/MOMENTS.md) 决定。换全部类后两位逆幂可重建所有奇地址。
+
+[数值] 同 1050 个计数下 2372 换至 0。八例双真行模 8 到 16 须从零加到两条平方行，另有 3366 个真表示前八位全零。1373 条独立路径与同值割。[删条件和反例](../experiments/X54/EXAMPLES.md)。重放 `sh experiments/X54/replay.sh`。X55 转计算理论和自适应，X56 检验稀疏修正的绝对总重及逐行查询。

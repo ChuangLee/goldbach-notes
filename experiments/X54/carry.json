@@ -1,0 +1,93 @@
+[
+  {
+    "X": 1600,
+    "N": 2400,
+    "anti": false,
+    "input": 112,
+    "C": 41,
+    "marked_terms": 26,
+    "active_moduli": 9,
+    "carry": 4,
+    "without_carry": 52,
+    "recovered": 56,
+    "direct": 56
+  },
+  {
+    "X": 1600,
+    "N": 2400,
+    "anti": true,
+    "input": 56,
+    "C": -15,
+    "marked_terms": 26,
+    "active_moduli": 9,
+    "carry": 4,
+    "without_carry": 2044,
+    "recovered": 0,
+    "direct": 0
+  },
+  {
+    "X": 10000,
+    "N": 15000,
+    "anti": false,
+    "input": 560,
+    "C": 126,
+    "marked_terms": 175,
+    "active_moduli": 22,
+    "carry": 11,
+    "without_carry": 217,
+    "recovered": 228,
+    "direct": 228
+  },
+  {
+    "X": 65536,
+    "N": 98304,
+    "anti": false,
+    "input": 3030,
+    "C": 67,
+    "marked_terms": 1534,
+    "active_moduli": 52,
+    "carry": 28,
+    "without_carry": 722,
+    "recovered": 750,
+    "direct": 750
+  },
+  {
+    "X": 100000,
+    "N": 158122,
+    "anti": false,
+    "input": 3707,
+    "C": -30,
+    "marked_terms": 2360,
+    "active_moduli": 63,
+    "carry": 28,
+    "without_carry": 418,
+    "recovered": 446,
+    "direct": 446
+  },
+  {
+    "X": 100000,
+    "N": 158122,
+    "anti": true,
+    "input": 3261,
+    "C": -476,
+    "marked_terms": 2360,
+    "active_moduli": 63,
+    "carry": 28,
+    "without_carry": 131044,
+    "recovered": 0,
+    "direct": 0
+  },
+  {
+    "X": 250000,
+    "N": 390000,
+    "anti": false,
+    "input": 9034,
+    "C": 920,
+    "marked_terms": 3657,
+    "active_moduli": 91,
+    "carry": 49,
+    "without_carry": 2881,
+    "recovered": 2930,
+    "direct": 2930
+  }
+]

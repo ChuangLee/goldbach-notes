@@ -1,0 +1,226 @@
+{
+  "examples": {
+    "two_centers": [
+      {
+        "X": 8000,
+        "z": 20,
+        "narrow": false,
+        "P": [
+          5857,
+          4409,
+          4523
+        ],
+        "N": [
+          10020,
+          11106
+        ],
+        "complements": [
+          [
+            4163,
+            5611,
+            5497
+          ],
+          [
+            5249,
+            6697,
+            6583
+          ]
+        ],
+        "W": [
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0
+          ]
+        ]
+      },
+      {
+        "X": 390000,
+        "z": 73,
+        "narrow": true,
+        "P": [
+          313333,
+          301241,
+          293351
+        ],
+        "N": [
+          606564,
+          624702
+        ],
+        "complements": [
+          [
+            293231,
+            305323,
+            313213
+          ],
+          [
+            311369,
+            323461,
+            331351
+          ]
+        ],
+        "W": [
+          [
+            2,
+            0,
+            0
+          ],
+          [
+            2,
+            0,
+            0
+          ]
+        ]
+      }
+    ],
+    "no_rough": {
+      "X": 500,
+      "P": [
+        421,
+        251,
+        307
+      ],
+      "N": [
+        676,
+        706,
+        744
+      ],
+      "rough": [
+        false,
+        false,
+        true
+      ]
+    },
+    "no_size": {
+      "X": 100,
+      "P": [
+        89,
+        23,
+        53
+      ],
+      "N": 100,
+      "false_hit": 11
+    }
+  },
+  "baseline": [
+    {
+      "X": 4000,
+      "N": 6000,
+      "z": 15,
+      "narrow": false,
+      "addresses": 165,
+      "direct": 106,
+      "two_zero": 106,
+      "two_capacity": 12,
+      "triple_zero": 116,
+      "triple_capacity": 47,
+      "pair_lower": 94,
+      "triple_lower": 69,
+      "triples": 899,
+      "T": 0,
+      "rounds": [
+        116
+      ],
+      "cost": 47,
+      "robust_lower": 69,
+      "active_after_deleting_true_pairs": 899
+    },
+    {
+      "X": 16000,
+      "N": 24000,
+      "z": 25,
+      "narrow": false,
+      "addresses": 499,
+      "direct": 316,
+      "two_zero": 316,
+      "two_capacity": 21,
+      "triple_zero": 332,
+      "triple_capacity": 103,
+      "pair_lower": 295,
+      "triple_lower": 229,
+      "triples": 8277,
+      "T": 1,
+      "rounds": [
+        332
+      ],
+      "cost": 139,
+      "robust_lower": 193,
+      "active_after_deleting_true_pairs": 8277
+    },
+    {
+      "X": 64000,
+      "N": 96000,
+      "z": 40,
+      "narrow": false,
+      "addresses": 1565,
+      "direct": 952,
+      "two_zero": 952,
+      "two_capacity": 42,
+      "triple_zero": 987,
+      "triple_capacity": 234,
+      "pair_lower": 910,
+      "triple_lower": 753,
+      "triples": 84039,
+      "T": 4,
+      "rounds": [
+        987
+      ],
+      "cost": 454,
+      "robust_lower": 533,
+      "active_after_deleting_true_pairs": 84039
+    }
+  ],
+  "transfer": [
+    {
+      "X": 65536,
+      "N": 100002,
+      "z": 40,
+      "narrow": false,
+      "addresses": 1355,
+      "direct": 814,
+      "two_zero": 814,
+      "two_capacity": 42,
+      "triple_zero": 857,
+      "triple_capacity": 239,
+      "pair_lower": 772,
+      "triple_lower": 618,
+      "triples": 48345,
+      "T": 4,
+      "rounds": [
+        857
+      ],
+      "cost": 462,
+      "robust_lower": 395,
+      "active_after_deleting_true_pairs": 48345
+    },
+    {
+      "X": 390000,
+      "N": 624702,
+      "z": 73,
+      "narrow": true,
+      "addresses": 1128,
+      "direct": 708,
+      "two_zero": 710,
+      "two_capacity": 93,
+      "triple_zero": 900,
+      "triple_capacity": 677,
+      "pair_lower": 617,
+      "triple_lower": 223,
+      "triples": 3568,
+      "T": 14,
+      "rounds": [
+        1030,
+        88,
+        10
+      ],
+      "cost": 1837,
+      "robust_lower": 0,
+      "active_after_deleting_true_pairs": 3568
+    }
+  ]
+}

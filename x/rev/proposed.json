@@ -402,6 +402,30 @@
 "round": "X53",
 "adv": "blind",
 "dropped_parents": []
+},
+{
+"id": "QT54",
+"round": "X54",
+"adv": "kills",
+"dropped_parents": []
+},
+{
+"id": "QTsplit",
+"round": "X54",
+"adv": "kills",
+"dropped_parents": []
+},
+{
+"id": "QTlinear",
+"round": "X54",
+"adv": "passes",
+"dropped_parents": []
+},
+{
+"id": "QTnonzero",
+"round": "X54",
+"adv": "kills",
+"dropped_parents": []
 }
 ],
 "no_adv": []
