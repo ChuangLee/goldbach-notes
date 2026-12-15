@@ -1,0 +1,342 @@
+{
+  "id": "X51-audit-math",
+  "date": "2026-12-15",
+  "baseline": "d2b148b",
+  "role": "[B] 对 intrinsic.md 的独立数学审核与增量检验",
+  "scope": "每格独立非负整数表，全部 d−2 阶完整边际，d≥3。容量上界任取正整数或统一正整数，允许任何保边际的整数步，按一步单格最大绝对值计。",
+  "verdict": "[推过] 主文一般上下界与 KOW 矩阵输入成立。首两项是对数渐近，未给出渐近比值。P_d 本身精确重现 KOW 符号立方体最大回路长度的一半。实质问题是所有格均有正容量时，何种移动仍强制不可绕过。独立数值穷举到 d=8，K_d^= = K_d^+ = P_d^∘，依次为 1,2,3,5,11,24。此等式未推到一般维。",
+  "grades": {
+    "logic": "推过",
+    "finite": "数值",
+    "beyond": "灵感"
+  },
+  "checks": [
+    "二维面交错和为零等价于各坐标一阶差分别恒定，这给出全部差 z=εf 的整数参数化。维数 d+1，在 0 和 e_i 取值还原，整数性不丢失。翻位或整体改符号对计数表问题的影响可由格置换及 n_x↦C_x−n_x 实现。",
+    "原稿四位小例无误。b=−1 时 a_i≤1 且任何一对之和至少 1，因此至少三个等于 1，重三格减 2 非法。b=−2 时所有对和至少 2，再与 1111 的上界合并得到四个系数全为 1。",
+    "零行一侧强制等价于行关系空间含一个满支撑向量。实数域上有限个真子空间不覆盖全空间。删除任何一行都不降秩与此同义。独占行可单独被线性泛函取非零值，说明必要性只适用于单用这些实数单侧条件。",
+    "给满秩零集上的满支撑关系 λ，按 λε 选该格空或满。其余格置原差负部。统一 C≥M，全部可行差只能为整倍 t εf。εf 总和零，非零正负项分别令 t≥0、t≤1，所以两端点是整个计数纤维。C 增长要重置满格，不能固定原表不动。",
+    "给定同向锥的极射线，零约束行秩必须等于 d。其余活跃约束均是零行，取值映射单射排除直线。锥式 Carathéodory 给至多 d+1 项，系数有一项 ≥1 时减其本原射线，余项同向且整数。否则整步小于 (d+1)P_d。Hadamard 放大 2^d、行长 √(d+1) 均正确。",
+    "定量链可插入 G_d。允许零容量的通用跳幅恰是最大 Graver 幅度 G_d。上界按同向整分解，下界对任一 Graver 差取容量 |z|、源表 z⁻。任何中间表会产生非平凡同向整分解。于是 P_{d−1}≤P_d^∘≤K_d^=≤K_d^+≤G_d≤(d+1)P_d。",
+    "若声明“任意统一正容量”，须保持量词。下界是针对每个 C≥强制幅度，存在依赖 C 的困难纤维。若 C 固定为 1，任意两表直接相连，一步幅度不超过 1。一般正容量上界按最坏纤维计。不同格关联地址、额外匹配或只许特定移动会改变问题。",
+    "重放 python3 -B experiments/X51/reviews/intrinsic.py --check 得 OK fixed X42 [7,10]。此次未重播 --scan 的筛选顺序。可行表的地址实现是同标号、同余类中交换标记，整体配对数不变，不等价于生成另一套自然素数。"
+  ],
+  "kow": {
+    "url": "https://arxiv.org/pdf/2611.14140#page=10",
+    "title": "Kuhlmann, Oertel & Wengiel · Davenport Constants of High-Dimensional Integer Sets",
+    "access": "preprint",
+    "scope": "复核所引用输入、矩阵形状、事件交集和从输入到结论的推导。Theorem 3.2 作为外部定理使用，未逐行独立重证 Appendix A。",
+    "locators": [
+      "§2 式 (2.1)–(2.2)，PDF pp.6–7，最大本原回路 ℓ1 长 γ(X)。",
+      "§3.1 p.8 Theorem 3.2，n×(n+1) 逐项独立仿射 Bernoulli 整满射，0<ε<1/6。",
+      "§3.1 p.9 抽文 611–637 行，引用 Hadamard 阶间距 O(d^{1/6}) 及嵌入。",
+      "§3.1 p.10 抽文 639–691 行，符号立方体部分先构造 B，再给 γ(S_h) 下界。"
+    ],
+    "transfer": "Hadamard 阶 h 取 H 首行为全 1。设 q=(h−1)^{−1/6+ε}，下 h−1 行独立翻号得到 A。B=(1−A_{2:h})/2=(1−H_{2:h})/2+H_{2:h}ξ 是 (h−1)×h 二值矩阵。Theorem 3.2 取 n=h−1，给整满射概率趋向正常数。第 10 页对 (A−EA)/2 的算子范数控制使 |det A|≥h^{h/2}2^{−o(h)} 的概率趋向 1。两事件可同时成立，不需要独立。整右逆结合 Cauchy–Binet 使 B 的最大余子式公因数为 1。A 下行用首行减去本行，展开得 |det A|=2^{h−1}|Σq_i|，此处 q_i 是 B 的带符号最大余子式。矩阵转化无缺项。",
+    "direct": "更短的输入是 p.10 直接给出的 γ(S_h)≥2^{−o(h)}h^{h/2}/2^{h−1}。第 9 页的等距补坐标嵌入不改已有列关系，不删除既有回路，由 h≤d 最大 Hadamard 阶推到全部大 d。仅引用 Theorem 1.1 的 Davenport 常数下界不足以倒推此式，要引用第 10 页证明中的回路下界。"
+  },
+  "identity": {
+    "grade": "推过",
+    "statement": "P_d=γ(S_d)/2。这里 S_d={−1,1}^d，γ 是以这些互异向量为列的矩阵的最大本原回路 ℓ1 长度。",
+    "forward": "设 f=b+a·x 本原，零行秩 d。令 q=(a,−2b−Σa_i)。因有整零点，gcd(a)=gcd(a,b)=1。d 个独立零行 (1,x) 经可逆线性变换成为 (2x−1,−1) 组成符号矩阵 T，Tq=0。T 有 d+1 列且秩 d。因此 q 是本原回路，||q||₁=2M，因为同时反号不改变绝对值。若 T 有重复列，唯一回路即其差，长度 2，由全符号立方体中的反点对实现。",
+    "reverse": "任取符号立方体回路，扩张其列至 d+1 列且秩 d，缺坐标补零，核仍由本原 q 张成。逐行改号使最后一列 −1。所有行均为符号，故 Σq_i 偶。f(x)=q·(2x−1,−1)/2 整仿射且本原，因为系数和常数的公因数也整除 q。矩阵各行给 d 个独立零行，M=||q||₁/2。无需假设所有余子式非零。",
+    "symmetry": "更一般地整数仿射函数格同构于 D_{d+1}={q∈Z^{d+1}:Σq_i 为偶数}。可换最后一列 +1，即取 q=(a,2b+Σa_i) 与 f=q·(2x−1,1)/2。对 q 作任意变号和坐标置换，把每格值送至另一格值或其相反数。乘回 ε 后仍为带符号的格置换，负号通过逐格补数 n↦C−n 实现。它保持 Graver 性、最大格幅、零行秩和独占性，且保持正容量类别。射影法向 q 的最后坐标也可参与排序，见 paper:X51-a-GS Theorem A。"
+  },
+  "shift": {
+    "grade": "推过",
+    "positive": "K_{d+1}^+≥G_d。任取幅度 >1 的 Graver f。单侧非负或非正的整数仿射函数可翻位后拆成非负位与常量，故 f 变号。在新增位 t 上复制 f，差为 ε_x(−1)^t f(x)，任一中间差记作 ε_x(−1)^t g_t(x)。g_1−g_0 是常数。若无零点，取两层容量 |f|、源表差的负部，则两层 g_t 均逐格夹在 0 与 f 之间。每层只能取 0 或 f，非常数迫两者相同。若有零点，下面的统一容量版本更强。",
+    "one": "对任一有零点 z 的 Graver f，任意统一 C≥M 都能在 d+1 位强制两点纤维。设 L=min(0,f)，U=max(0,f)。在所有 x≠z，令 g_0≥L、g_1≤U，在 z 则令 g_0≤0≤g_1。每条所需单边界都可通过选择该格源值实现。例如约束 g≥L 时，若该格的符号为正则 n=−L，若为负则 n=C+L。约束 g≤U 时符号正取 n=C−U，负取 n=U。两端点均合法。于是 g_0≤g_1 在所有 x 成立，h=g_0−g_0(z)=g_1−g_1(z) 在 z 零，在其它格都夹于两者之间。Graver 迫 h=0 或 f。若 h=0，正负两类非零格分别迫 g_0(z)=0、g_1(z)=0。若 h=f，正负两类非零格的作用交换。故两层相同且无其他表。单侧的单位幅度可由原模型任意可行单位差给出。",
+    "two": "复核主机的两哑位构造通过。对任一非常数 Graver f，统一 C≥M，在 t,u 层按总符号乘 f 后取负部为源表。总符号为正时 g≥L，为负时 g≤U。两对角的均值相同，故 g_c 处处夹于 L,U。其斜率是整数，向下和向上取整各仍为整仿射并夹于 L,U。两者只能分别取 0 或 f，非常数迫相同。若 g_c=0，ε_x f(x)>0 的格使主对角两端等于零，ε_x f(x)<0 的格使副对角两端等于零。若 g_c=f，两类交换。两类都存在，因此两个哑位斜率之和与差皆零。K_{d+2}^=≥G_d。"
+  },
+  "descent": {
+    "grade": "推过",
+    "statement": "单零格两步降幅。若幅度 M>r 的每个 Graver f 都能找一零点 z 和整仿射 g，满足 g(z)=1、其余格 min(0,f)≤g≤max(0,f)，且 M(g),M(f−g)<M，则 K_d^+≤r，亦适于统一正容量。",
+    "proof": "任意两表的差可同向拆成 Graver 步，每步都在原盒内。对一大步，在 z 处两端相同。因容量为正，能向至少一个方向动一份。g 与 f−g 在 z 处对应相反的单位改动，所以可选先走哪一条。在其它格二者都夹在两端之间。对每个较小步再作同向 Graver 拆解并按幅度归纳。无须每一步都和原差同向。与强制下界 P_d^∘ 配合可得精确值。",
+    "limit": "实数独占行未必可单位释放。若存在模 p 的零行关系在该独占行上系数非零，保持其它零格不动便不可能把该格单独改一份。有限维检查没有给出对所有 d 的一般降幅定理。",
+    "counterexamples": [
+      "d=7 时 f=(1,1,2,2,3,3,4)·x−5，零行秩 7 且无独占行，强制幅度 11，大于 P_6=9。d=8 时 f=(3,4,4,5,5,6,6,7)·x−16，强制幅度 24，大于 P_7=18。",
+      "d=8 首见非回路 Graver。取 A=x1+…+x4，B=x5+x6+x7，C=x8，f=2A+3B+5C−6。零点只有 C=0 且 (A,B)=(3,0) 或 (0,2)，共七行。任一在零点全消失的整仿射函数必为 t(2A+3B−6)+sC，t,s 为整数。由原点约束得 t=0 或 1。若 t=0，C=1 时 f 在 A=0,1 且 B=0 处分别为 −1,+1，迫 s=0。若 t=1，考察补差。故 f 为 Graver，零行秩 7<8。"
+    ]
+  },
+  "computation": {
+    "grade": "数值",
+    "replay": "python3 -B -c 'import json;d=json.load(open(\"experiments/X51/reviews/audit-math.json\"));exec(d[\"computation\"][\"python\"])'",
+    "execution": "标准库、整数运算、需开启 assert。逐行输出与 results 比较。sha256 是本程序排序后的全部轨道记录与所找到证书的摘要，非外部题库。数值表仅覆盖 d=3…8。",
+    "notation": "每条记录 (M,k,a,rank,force) 表示 f=a·x−k，a 递增，M=Σa−k。扩充对称群还令 M−k 为最后一个且不小于 a 的 q 坐标。h_orbits 只数回路。old_orbits 是按原 d 项排列、翻位和整体改号的 Graver 轨道数，每个扩充轨恰按 q 中独立的绝对值个数拆分。P0 表 P_d^∘，G 表最大 Graver 幅度。witnesses 是所有幅度超过 P0 的轨道数。",
+    "algorithm": [
+      "固定 q 有序非负。令 u 为 q 的连续增量，则 u≥0，Σq_i=Σ(d+1−i)u_i 为偶数，i 从 0 起。偶权坐标的单位向量和两枚奇权坐标单位向量之和（可相同）生成此幺半群。",
+      "对每一格的整数线性式 H_x=q·(2x−1,−1)/2 逐次处理。若初始生成元上 H_x 全非正则无需切分。在当前表里，过去各式符号相容且本式异号的每一对取和。按 u 及已处理的所有 H 值逐格同向减去可减的表项，将非零余项加入表中并继续检查新配对。这是 Pottier 式双侧增量法，见 paper:X51-a-Dual §7。",
+      "覆盖性归纳。处理 H 前所有目标都有关于过去各式的同向分解。处理后在此类分解中取 Σ|H| 最小者。若有本式异号对，生成步骤已提供替换该对的同向和，严格降低该和。矛盾。删掉的生成元均有更小 Σu 的同向替代，故同时删除不损覆盖。新加入项不被已有项同向支配，拆符号为非负坐标后由 Dickson 引理得终止。",
+      "在另一半立方体取最后符号 +1，与之前诸 H 的反号重排等价。此时 k=Σq/2−q_last，M=Σa−k。k≤0 时除单个单位位外均能分解。常数 1 也能拆成 x_i 和 1−x_i。若 k>0 且 a_i>k，则 x_i 已是非平凡同向子差。其余使用 integral 逐位枚举所有同向子差，原点常数可用互补性只检查一半。",
+      "对留下的 Graver 元素用精确整数消元求零行秩和逐行删除秩。再对 M>P0 的每条调用 split，先逆转 a 的次序以较快收紧区间，逐位枚举证书并逐格复核。只要找到任一证书即可。某一轨道若未找到，assert 会中断，不会自动把它当下界。"
+    ],
+    "results": [
+      {
+        "G": 2,
+        "P": 2,
+        "P0": 1,
+        "d": 3,
+        "forced": [
+          1,
+          0,
+          [
+            0,
+            0,
+            1
+          ],
+          3,
+          true
+        ],
+        "forms": 2,
+        "graver_orbits": 2,
+        "h_orbits": 2,
+        "n_tested": 6,
+        "no_coloop_orbits": 1,
+        "no_zero": [],
+        "noncircuit_count": 0,
+        "noncircuit_example": null,
+        "old_orbits": 3,
+        "peak": 6,
+        "sha256": "90e66759a62ad101b38d1993b7af61bd2a61770517524c0070f7c55ca3e097b7",
+        "witnesses": 1
+      },
+      {
+        "G": 3,
+        "P": 3,
+        "P0": 2,
+        "d": 4,
+        "forced": [
+          2,
+          1,
+          [
+            0,
+            1,
+            1,
+            1
+          ],
+          4,
+          true
+        ],
+        "forms": 6,
+        "graver_orbits": 3,
+        "h_orbits": 3,
+        "n_tested": 11,
+        "no_coloop_orbits": 2,
+        "no_zero": [],
+        "noncircuit_count": 0,
+        "noncircuit_example": null,
+        "old_orbits": 6,
+        "peak": 11,
+        "sha256": "5d20547fe8488babd7bf581a4a9f356e60494f9539185347a16106316e3c1547",
+        "witnesses": 1
+      },
+      {
+        "G": 5,
+        "P": 5,
+        "P0": 3,
+        "d": 5,
+        "forced": [
+          3,
+          2,
+          [
+            1,
+            1,
+            1,
+            1,
+            1
+          ],
+          5,
+          true
+        ],
+        "forms": 12,
+        "graver_orbits": 7,
+        "h_orbits": 7,
+        "n_tested": 18,
+        "no_coloop_orbits": 4,
+        "no_zero": [],
+        "noncircuit_count": 0,
+        "noncircuit_example": null,
+        "old_orbits": 15,
+        "peak": 18,
+        "sha256": "631aab7ec9647270dbaa7731984374f1462ca43430caf6a80577edb0db55de10",
+        "witnesses": 3
+      },
+      {
+        "G": 9,
+        "P": 9,
+        "P0": 5,
+        "d": 6,
+        "forced": [
+          5,
+          3,
+          [
+            1,
+            1,
+            1,
+            1,
+            2,
+            2
+          ],
+          6,
+          true
+        ],
+        "forms": 29,
+        "graver_orbits": 21,
+        "h_orbits": 21,
+        "n_tested": 48,
+        "no_coloop_orbits": 9,
+        "no_zero": [],
+        "noncircuit_count": 0,
+        "noncircuit_example": null,
+        "old_orbits": 63,
+        "peak": 48,
+        "sha256": "ce6c9a15e2534c50be08ba398302d6e831de6818175b002b86ff340e70fc19da",
+        "witnesses": 10
+      },
+      {
+        "G": 18,
+        "P": 18,
+        "P0": 11,
+        "d": 7,
+        "forced": [
+          11,
+          5,
+          [
+            1,
+            1,
+            2,
+            2,
+            3,
+            3,
+            4
+          ],
+          7,
+          true
+        ],
+        "forms": 58,
+        "graver_orbits": 143,
+        "h_orbits": 143,
+        "n_tested": 216,
+        "no_coloop_orbits": 36,
+        "no_zero": [],
+        "noncircuit_count": 0,
+        "noncircuit_example": null,
+        "old_orbits": 623,
+        "peak": 216,
+        "sha256": "741d374c22a7c74139fecbd674e85f33aa92a7c7977a39a074afa96f7e70c555",
+        "witnesses": 53
+      },
+      {
+        "G": 42,
+        "P": 42,
+        "P0": 24,
+        "d": 8,
+        "forced": [
+          24,
+          16,
+          [
+            3,
+            4,
+            4,
+            5,
+            5,
+            6,
+            6,
+            7
+          ],
+          8,
+          true
+        ],
+        "forms": 130,
+        "graver_orbits": 3526,
+        "h_orbits": 3430,
+        "n_tested": 4138,
+        "no_coloop_orbits": 382,
+        "no_zero": [],
+        "noncircuit_count": 96,
+        "noncircuit_example": [
+          16,
+          6,
+          [
+            2,
+            2,
+            2,
+            2,
+            3,
+            3,
+            3,
+            5
+          ],
+          7,
+          false
+        ],
+        "old_orbits": 23104,
+        "peak": 4138,
+        "sha256": "097c9226a078ad657351cf0d7bb6e57c176481f030900ee4e304639a24290af1",
+        "witnesses": 1171
+      }
+    ],
+    "python": "# Python 3.8+ standard library, no external packages or writes.\nfrom collections import Counter\nfrom itertools import accumulate, combinations_with_replacement\nimport hashlib, json\ndef vector(u):\n    q=tuple(accumulate(u))\n    assert sum(q)%2==0\n    v=[-sum(q)//2]\n    for a in q[:-1]:v+=[s+a for s in v]\n    return tuple(v)\n\ndef hilbert(d):\n    n=d+1\n    odd=[i for i in range(n) if (n-i)%2]\n    rays=[tuple(int(j==i) for j in range(n)) for i in range(n) if (n-i)%2==0]\n    rays+=[tuple(int(j==i)+int(j==h) for j in range(n)) for i,h in combinations_with_replacement(odd,2)]\n    # Nonnegative increments of sorted q, with even total sum of q.\n    forms=[]\n    stat=[]\n    valid=[j for j in range(1,2**d) if max(vector(v)[j] for v in rays)>0]\n    for j in sorted(valid,key=lambda i:(-bin(i).count('1'),i)):\n        forms.append(j)\n        vec=[]; P=[]; N=[]; rows=[]; sizes=[]\n        def append(w):\n            ev=vector(w)\n            row=w+tuple(ev[k] for k in forms)\n            p=sum(1<<i for i,x in enumerate(row) if x>0)\n            q=sum(1<<i for i,x in enumerate(row) if x<0)\n            vec.append(w); rows.append(row); P.append(p); N.append(q); sizes.append(sum(w))\n        for w in rays:append(w)\n        def mask(row):\n            return (sum(1<<i for i,x in enumerate(row) if x>0),sum(1<<i for i,x in enumerate(row) if x<0))\n        def dec(row,skip=-1):\n            while any(row):\n                p,q=mask(row)\n                size=sum(row[:n])\n                for i,t in enumerate(rows):\n                    if i!=skip and sizes[i]<=size and not (P[i]&~p or N[i]&~q) and all(abs(a)<=abs(b) for a,b in zip(t,row)):\n                        row=tuple(b-a for a,b in zip(t,row));break\n                else:\n                    return row\n            return ()\n        i=0\n        top=(1<<(len(forms)+n-1))-1\n        while i<len(vec):\n            for h in range(i):\n                if rows[i][-1]*rows[h][-1]<0 and not (((P[i]&N[h])|(N[i]&P[h]))&top):\n                    rem=dec(tuple(x+y for x,y in zip(rows[i],rows[h])))\n                    if rem:append(rem[:n])\n            i+=1\n        rays=[w for i,w in enumerate(vec) if i<len(rays) or dec(rows[i],skip=i)]\n        stat.append((j,len(vec),len(rays)))\n    def norm(w):\n        a=[]\n        y=0\n        for x in w:\n            y+=x;a.append(y)\n        return tuple(a[:-1]),sum(a)//2-a[-1]\n    return [norm(w) for w in rays],len(forms),max(s[1] for s in stat)\ndef subsets(a):\n    v=[0]\n    for x in a:v+=[x+y for y in v]\n    return v\ndef integral(a,k):\n    v=subsets(a)\n    L=[min(0,t-k) for t in v]\n    U=[max(0,t-k) for t in v]\n    def work(g,j):\n        if j==len(a):\n            return any(g) and any(t-k!=y for t,y in zip(v,g))\n        l=max(L[i+len(g)]-t for i,t in enumerate(g))\n        u=min(U[i+len(g)]-t for i,t in enumerate(g))\n        return any(work(g+[y+x for y in g],j+1) for x in range(l,u+1))\n    return any(work([-b],0) for b in range(k//2,-1,-1))\ndef split(a,k,M):\n    F=[v-k for v in subsets(a)]\n    for special,r in enumerate(F):\n        if r:continue\n        L=[max(-M,min(0,x),x-M) for x in F]\n        U=[min(M,max(0,x),x+M) for x in F]\n        L[special]=U[special]=1\n        def dfs(g,j):\n            if j==len(a):\n                return (g[0],[g[1<<i]-g[0] for i in range(j)],special)\n            lo=max(L[i+len(g)]-t for i,t in enumerate(g))\n            hi=min(U[i+len(g)]-t for i,t in enumerate(g))\n            for r in range(lo,hi+1):\n                v=dfs(g+[t+r for t in g],j+1)\n                if v:return v\n        for i in range(L[0],U[0]+1):\n            v=dfs([i],0)\n            if v:return v\n\ndef rank(rows):\n    B={}\n    for row in rows:\n        for i,col in B.items():\n            if row[i]:\n                row=[x*col[i]-row[i]*y for x,y in zip(row,col)]\n        p=next((i for i,x in enumerate(row) if x),None)\n        if p!=None:B[p]=row\n    return len(B)\ndef profile(d):\n    todo, processed, peak=hilbert(d)\n    records=[]\n    for a,k in todo:\n        M=sum(a)-k\n        if k<=0:\n            if k==0 and M==1:\n                assert a[-1]==1\n            else:\n                continue\n        elif k>M or a[-1]>k or integral(a[::-1],k):\n            continue\n        values=subsets(a)\n        Z=[[1]+[(x>>i)&1 for i in range(d)] for x,v in enumerate(values) if v==k]\n        r=rank(Z)\n        force=(r==d and all(rank(Z[:j]+Z[j+1:])==d for j in range(len(Z))))\n        records.append((M,k,a,r,force))\n    records.sort()\n    assert len(records)==len(set(records))\n    forced=max(q for q in records if q[4])\n    threshold=forced[0]\n    witnesses=[]\n    for M,k,a,r,b in records:\n        if M<=threshold:continue\n        y=split(a[::-1],k,M-1)\n        assert y, (d,M,k,a)\n        g0,slope,zz=y\n        F=[v-k for v in subsets(a[::-1])]\n        G=[v+g0 for v in subsets(slope)]\n        assert F[zz]==0 and G[zz]==1\n        for x,(f,g) in enumerate(zip(F,G)):\n            assert abs(g)<M and abs(f-g)<M\n            assert x==zz or min(0,f)<=g<=max(0,f)\n        witnesses.append((M,k,a,y))\n    nc=[x for x in records if x[3]<d]\n    return dict(d=d,n_tested=len(todo),forms=processed,peak=peak,\n                graver_orbits=len(records),noncircuit_count=len(nc),\n                noncircuit_example=nc[0] if nc else None,\n                h_orbits=sum(x[3]==d for x in records),\n                old_orbits=sum(len(set(x[2]+(x[0]-x[1],))) for x in records),\n                no_coloop_orbits=sum(x[4] for x in records),\n                P=max(x[0] for x in records if x[3]==d),G=records[-1][0],\n                P0=threshold,forced=forced,witnesses=len(witnesses),\n                no_zero=[x for x in records if x[3]==0],\n                sha256=hashlib.sha256(json.dumps([records,witnesses],separators=(',',':')).encode()).hexdigest())\nif not __debug__:raise RuntimeError('Enable assertions')\nfor d in range(3,9):print(json.dumps(profile(d),sort_keys=True),flush=True)\n"
+  },
+  "survey": {
+    "cards": "audit-cards.json",
+    "new": [
+      "paper:X51-a-GS",
+      "paper:X51-a-AA",
+      "paper:X51-a-Dual",
+      "paper:X51-a-RY",
+      "paper:X51-a-HT",
+      "paper:X51-a-BO"
+    ],
+    "reuse": [
+      "paper:RY-bounded",
+      "paper:BS-octahedron",
+      "paper:BO-Graver",
+      "paper:X34-Hara"
+    ],
+    "primary_held_by_parent": [
+      "Kuhlmann–Oertel–Wengiel arXiv:2611.14140",
+      "Bernstein–Sullivant 2015",
+      "Alon–Vũ",
+      "Ziegler",
+      "Markov bases: a 25 year update"
+    ],
+    "local": [
+      "x/kg recall 固定二元表全部次高二阶边缘，所有格统一正容量下的最小通用逐格跳幅由超立方体法向量控制 --work X51",
+      "x/kg prior Markov basis",
+      "x/kg prior Graver",
+      "x/kg prior hierarchical model",
+      "x/kg prior Gale dual",
+      "x/kg prior Hadamard"
+    ],
+    "queries": [
+      "\"Markov basis\" \"binary\" \"d-2\" marginals hierarchical models Graver basis Alexander dual hypergraph no three factor interaction highest order interaction",
+      "\"Markov bases\" bounded contingency tables strictly positive upper bounds higher dimensional table \"Graver\" connectivity Lawrence lift required move primitive values",
+      "\"Gale dual\" \"hierarchical models\" binary no three way interaction (n-2) simplicial complex n-3 skeleton complete binary Graver matrix minimal generators",
+      "\"Markov\" \"binary\" hierarchical models n-2 marginals lower bounds large coefficients moves indispensable non-squarefree exponential Gröbner complexity no k-way interactions",
+      "\"Graver basis\" \"binary hierarchical models\" coefficients growth n-2 margins determinant degree unbounded Markov width toric ideal 0 1 circuits",
+      "\"Davenport Constants of High-Dimensional Integer Sets\" improvement lower bounds gamma Kuhlmann Oertel Wengiel sign cube integer matrix",
+      "\"bounded contingency tables\" \"Markov\" all cell bounds positive Hara Takemura Rapallo Yoshida connectivity",
+      "\"positive bounds\" \"Markov basis\" Graver all lower and upper cell bounds 3-way tables bounded cells squarefree",
+      "\"positive upper bounds\" \"Markov\" subbasis contingency tables bounds saturation Lawrence lifting",
+      "\"proper subbasis\" Markov basis positive cell bounds hierarchical loglinear contingency tables",
+      "\"square-free\" \"Markov basis\" zero-one tables higher dimensional Hara Takemura Graver connectivity",
+      "\"threshold functions\" \"Hilbert basis\" integer weights chamber hyperplane cube integer irreducible indecomposable threshold Boolean variables",
+      "\"Graver\" \"threshold functions\" cube integer affine cone decomposable subset sums hyperplanes",
+      "\"binary\" \"Graver basis\" \"Gale\" dual cube hyperplane arrangement irreducible oriented matroid zonotope threshold function",
+      "\"hypercube\" \"hyperplanes\" coefficients maximum primitive vector of 0/1 cube spanned by vertices facets threshold linear form minima coefficients Alon Vu Ziegler",
+      "Graver bases incremental algorithm completion project and lift positive orthant Hilbert bases sums opposite signs Hemmecke algorithm 2003 pdf",
+      "normaliz algorithm dual Hilbert basis sums positive negative Pottier hyperplane cutting cones Bruns Ichim incremental Hilbert basis pdf",
+      "\"hyperplanes\" \"rectangles\" cube integer vectors Las Vergnas matroid orientability threshold hypercube hyperplanes integer vectors conditions rank all spanned",
+      "\"Classifying Hyperplanes in Hypercubes\" Aichholzer Aurenhammer hyperplanes eight classes d8 pdf",
+      "\"recursivity and geometry of the hypercube\" Silva signed hypercube 8 143 hyperplanes formula",
+      "\"8\" \"143\" hyperplanes cube equivalence classes affine real hypercube H8 n=8 hyperplanes combinatorics largest weights 42",
+      "\"normal vectors\" \"hyperplanes\" cube Aichholzer maximal coefficients facets binary hyperplane coefficients integer d=8"
+    ],
+    "excluded": [
+      "Rapallo–Yoshida Theorem 3 只处理固定行列和的二维表。Hara–Takemura Theorem 2 已覆盖 d=3 的正容量。Bernstein–O’Neill 幺模分类不覆盖本矩阵。",
+      "Gioan–Silva Theorem A 与 Aichholzer–Aurenhammer 摘要直接排除小维超平面枚举本身的新颖性。Silva 2005 的出版页 https://www.sciencedirect.com/science/article/pii/S0024379504004562 未取得可用正文，采用 Gioan–Silva 的明示定理。",
+      "没有在所核原文中看到统一正容量和任意正容量时按单步 ℓ∞ 计且 d−2 交互阶同时增长的同一结果。四位小例、Hilbert 算法和两步对角构造与相邻工作仍应分别定价。"
+    ],
+    "next": "优先追正响应边际下 Lawrence 提升的最小移动、八维后零格模障碍，及不对称正容量与统一容量能否分开的最小维数。"
+  }
+}

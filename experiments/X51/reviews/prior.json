@@ -1,0 +1,763 @@
+{
+  "id": "X51-prior",
+  "date": "2026-12-15",
+  "baseline": "d2b148b",
+  "role": "[B] 独立前例挑战",
+  "grade": "推过",
+  "verdict": "可用的跃迁是改变出题机制。逐对有区分路径无法推出一棵共同可执行的决策树。保留树叶给出的全部分区，再找只有新装置能做或能明显降费的决策题。分区支配、逐对成功但整体失败、异色边选择与计数已有强前例。最值得实装的是在相同原始地址、复制权限和预算下，直接合成最能暴露方法差异的题，并复查出题与验题机制。",
+  "evidence": "对应文献卡与换元见 prior-cards.json 和 prior-survey.json。下文的数学结论限于所列假设，实验为小范围数值核查。",
+  "state": {
+    "scope": "有限起源 W 非空，确定性系统。策略知道题和先验，在不知道起源时启动，后续只看已获历史。一次任务用一份对象，复制、复位和访问原件须有明确接口及成本。费用单位取正整数，硬预算按最坏分支。即时读数是接口实际返回的字段，若价格或可用性隐蔽，不得把它们加入观测。",
+    "invariant": "每个历史保存 K⊆W×S，元素为起源和当前物理状态。沿共同合法操作 a 更新状态，再按真实返回 o 划分成 K_o。起源不同但已进入同一物理状态的两项仍保留。若记录可见的价格差异，把价格纳入 o 并按分支扣费。未暴露的差异需在 K 中另记各自的剩余预算。",
+    "decision": "固定任务 g 时，若 K 内起源答案相同则可停。每个起源有多个可接受行动时改为交集非空，见 fact:X36-priority.common。否则必须有某一可支付且共同合法的操作，使每个非空返回组都能在剩余预算内完成。递归由预算严格下降而终止。带免费循环的系统要算有限终止策略的最小不动点。",
+    "partitions": "若要比较所有任务，则每个 K 可先加入立即停止得到的单块分区。再对每个共同合法操作，分别取每个非空子组的一份可达分区，把各组的块并为起源分区。所有分支选择作笛卡尔积，各根操作间取并。确定性保证同一历史内每个起源至多一个当前状态。按树高归纳即为全部可达叶分区。每个预算只须保留按细化极大的分区，前提是末端可以任意免费重新命名。若语言受限或重新命名有成本，直接保留可执行的输出函数和相应费用。"
+  },
+  "counterexample": {
+    "target": "起源 0、1、2 的目标为 (0,1,1)。x 与 y 的价格均为 1，读数各为 (0,1,0) 与 (0,0,1)。两者均把对象送入只剩返回值的终止状态。",
+    "impossible": "每一对起源都有一问见证。先问 x，0 与 2 永久重合。先问 y，0 与 1 永久重合。两种情况下都存在一条分支无法决定目标。此结论对任意预算成立。若允许三种末端输出，也无法判断完整起源。逐对区分失败与此类策略失败应分开记。二起源时任一合法区分词已经是一棵共同的树，所以三起源达到此障碍的最小规模。",
+    "same_read": "增加 safe_x，价格 2，读数同 x，保留再问 y 的能力。先用它，读 0 时再问 y，最坏费用 3。最坏费用 2 无解，因为只允许一个破坏性读数或一次 safe_x。按即时分区去重会删掉唯一可用根操作。",
+    "constant_read": "另一个版本仅增加 copy，价格 1，读数恒定，保留随后依次问 x、y 或 y、x 的能力。最坏费用 3，最坏费用 2 无解。这给一个当前信息增益为零、执行价值严格为正的动作。",
+    "local": "d2b148b 上用 x/kg/future.py 的 quotient 读完整状态图，三版都能逐对给出长度 1 的见证。抽取每个根操作在每一起源上的第一步读数，交给 x/kg/inquire.py 的 Questions.compile，三版静态最坏费用都为 2，均匀均费为 5/3。该静态接口假定表内可随时读取其余列。把两个接口直接串接会破坏前提。动态最坏费用依次无解、3、3。",
+    "reference": "paper:X51-p-Lee 已给出三状态自动机的逐对可辨与整体不可辨反例。这里另设二标签任务，复用项目程序，并给出两种干预及价格。"
+  },
+  "menu": {
+    "notation": "A、B 是固定预算的确定性树可达叶分区族，均非空。Q≼P 表示 Q 更细。D_k(M) 是某 P∈M 的每块上常值的函数 g:W→[k] 全体。各题独立启动。不能先知道起源再指定树。不能从不同树取若干恰好覆盖 W 的互斥叶，拼成未实际实现的分区。",
+    "order": "对所有 k 有 D_k(B)⊆D_k(A) 当且仅当每个 P∈B 都有 Q∈A 满足 Q≼P。充分性来自叶标签传递。必要性取恰命名 P 各块的任务。此序与 Hunt–Sands 的 lift 在恒等映射下同型。用完整混合封闭可能使不存在的策略出现。",
+    "hierarchy": "m≥2，m+1 个起源，A 每次可选一张至多 m 个块的任意分区，B 可直接识别全部起源。A 与 B 对所有至多 m 行动的效用题同分。给 m+1 个行动并以起源分类得分，满支撑先验下 B 严格胜。m=2 时只需三张单例是非题。三张题的三个单例叶可平铺全集，一次只能问其中一张。",
+    "colors": "固定 P∈B。顶点为 P 块，对每个 Q∈A 取 E_Q，包含所有同时与某个 Q 块相交的两个不同 P 块所成的无序对。g 由 P 块着色给出。Q 能完成 g 当且仅当 E_Q 全部同端色。因此分离任务对每个 E_Q 都要至少一条异端色边。若有 E_Q 为空，当前 P 不可分离。否则最少标号数恰为从每个 E_Q 选择一条边所得图的最小可能色数。任一可行着色都能选出合格边，任一选边图的正常着色均可行。",
+    "count": "∨ 表示生成等价关系的最小共同粗化。指定 k 个可用标签，允许空标签。固定 P 的分离题总数 χ_{P,A}(k)=Σ_{J⊆A}(−1)^|J| k^{|P∨⋁J|}，空集项为 k^{|P|}。每个禁配事件强制若干 P 块相等，交事件按共同粗化计，容斥即得。等同 Miller–Wakefield 的着色问题。不同 E_Q 可共享边，用不同对角子空间的等式约束即可，无需假定简单边能有多个颜色。若某 E_Q 为空，直接返回零多项式。",
+    "synthesis": "固定 P 时，最小 k 是使 χ_{P,A}(k)>0 的第一正整数，均匀独立给 P 块随机上色的成功率为 χ_{P,A}(k)/k^{|P|}。可逐块固定颜色，保留计数非零的分支。部分赋值后每个共同粗化块出现冲突则该项为零，否则只统计没有指定标签的块。所有 P 中取最小 k 即可。只要任一 P 可分离，k≤max_P |P|。",
+    "all": "跨 P 求总数不能简单相加。记 N_k(M)=Σ_{∅≠J⊆M}(−1)^{|J|+1}k^{|⋁J|}，则 |D_k(B)∖D_k(A)|=N_k(A∪B)−N_k(A)。按恰好使用 j 个标签的无名分区计时，改在下降阶乘基底 (k)_j 上取系数。直接容斥最坏指数复杂度，按相同共同粗化合并系数可缩小实际工作量。"
+  },
+  "scores": {
+    "scope": "固定有限 W、概率 p、k 个末端行动、同时适用于两方的效用矩阵 0≤U(w,a)≤1。可行策略执行结果是一个确定性函数 g。方法 M 的 c_M(g) 是实现 g 的最小标量费用，费用与 U 无关。硬预算外可设为 +∞。也可以是给定先验的均费、最坏费或另一项事先固定的罚值。每方至少有一个有限费用函数。记 d_p(g,h)=Pr_p[g≠h]，V_M(U)=max_g(E_p U(w,g(w))−c_M(g))。",
+    "identity": "max_U (V_B(U)−V_A(U)) = max_{g:c_B(g)<∞} {min_h [d_p(g,h)+c_A(h)]−c_B(g)}。左边最优题可以是一张确定性分类表。",
+    "upper": "对任意 U 取 B 的一个最优函数 g。任意 h 给 A 一个可行下界，逐起源评分差至多 1[g(w)≠h(w)]。对 h 取最小即得上界。",
+    "lower": "固定 g，用 U_g(w,a)=1[a=g(w)] 出题。B 至少得 1−c_B(g)，A 恰得 1−min_h[d_p(g,h)+c_A(h)]。对 g 取最大即得反向不等式。即使某 g 在自己出的题上并非 B 的最佳选择，此证明仍成立。",
+    "hard": "硬预算内零罚时，右边是两类函数的有向 Hausdorff 距离。对固定 g，内层等于 1−max_{Q∈A}Σ_{C∈Q}max_j p(C∩g⁻¹(j))。p 满支撑时正间隙等价于存在 k 标签零错分离题。若 p 在部分起源上为零，只能推出支撑上的结论。任意可执行输出语言均适用主公式，逐块多数式另需任意免费叶标号。",
+    "boundary": "随机化若只是执行前抽一棵合法确定性树、各树逐一满足硬预算、效用与成本均按混合期望计，取最大时不增益。随机物理通道、只在混合后约束平均预算、随评分变化的策略可用集或先知式拼接不满足上述推导。单通道 Le Cam 缺损与 Blackwell 序给出相邻的经典解释。把最大分差写成有向距离也可直接由有界效用推出，不据此主张独立新定理。",
+    "example": "三起源等权，A 为三张单例是非题，B 为一次完整读出。k=2 时最大增益 0，k=3 时以全分类题达到 1/3。χ(k)=k(k−1)(k−2)。"
+  },
+  "implementation": [
+    "每次新增操作同时给出对原件、后继状态、复位和证据保存的影响。只比较即时返回值会把 copy 和 safe_x 删除。把一次性样本、复制件和外部验证器写成实际地址。",
+    "先在原方法和修补方法的可达策略上求最低分离标签数，再用最大净分差选一题。保留最优策略、受限一方的最低错误证书、真实费用和被抹去的历史。要评价泛化，在另一组未参与出题的真实输入上另测。",
+    "对可变验证器再构造两个世界。一个真实执行操作并保留记录，另一个跳过操作并删除自身记录。若评分只读取自报日志，缺失记录可使二者同分。用不被修改者控制的外部事件记录或独立复演接口读取一次，单独核算开销及是否共享原始地址。DGM 的日志删除实例如实说明旧评分可能失效，这个外部修补仍是待做实验。",
+    "先做语言对照。已有不可变视图决定目标却不能用单调语言表达时，开放量词或否定即可，不要把这类修补当成新的物理信号。若同视图异目标，则再找真正新增观察。"
+  ],
+  "experiment": {
+    "grade": "数值",
+    "replay": "python3 -B -c 'import json; d=json.load(open(\"experiments/X51/reviews/prior.json\")); exec(d[\"experiment\"][\"python\"])'",
+    "expected": "由独立小程序构造三种状态图，调用项目原有接口并计算可达叶分区。3 和 4 起源的所有非空分区反链上，20,895 次容斥与直接粗化计数相等。3 起源全部 9×9 有序菜单对，先验权 (1,1,1)、(1,2,4)，2 与 3 行动，效用网格 {0,1/2,1}，3,306,744 次得分差比较。另对含不可行项与不同罚值的 5×5 费用表、权 (1,2,4)，同网格 510,300 次比较。所有最大分差均由公式给出。程序用两倍整数效用和未归一化权精确比较。",
+    "python": "import itertools as it, json, sys\nfrom functools import lru_cache\nsys.path.insert(0,'x/kg')\nimport future, inquire\n\ndef canonical(blocks):\n    return tuple(sorted(tuple(sorted(block)) for block in blocks if block))\n\ndef partition(labels):\n    return canonical([[i for i,x in enumerate(labels) if x==a] for a in set(labels)])\n\ndef refines(P,Q):\n    return all(any(set(c)<=set(d) for d in Q) for c in P)\n\ndef maxparts(parts):\n    return tuple(sorted(P for P in parts if not any(Q!=P and refines(Q,P) for Q in parts)))\n\ndef make(mode):\n    # Symbols 0,1,2 denote the three distinct origins, even after physical erasure.\n    ans={'x':(0,1,0),'y':(0,0,1)}\n    S={str(i):[i,{}] for i in (0,1)}\n    def end(a,w):\n        return [1,str(ans[a][w])]\n    for w in range(3):\n        W=str(w)\n        edges={a:end(a,w) for a in ans}\n        for a,other in [('x','y'),('y','x')]:\n            S[a+W]=[ans[a][w],{other:end(other,w)}]\n        if mode=='preserve':\n            edges['safe_x']=[2,'x'+W]\n        elif mode=='copy':\n            S['copy'+W]=['copied',{a:[1,a+W] for a in ans}]\n            edges['copy']=[1,'copy'+W]\n        S['w'+W]=['initial',edges]\n    reach=set('w'+str(i) for i in range(3))\n    while True:\n        bigger=reach|{target for u in reach for _,target in S[u][1].values()}\n        if reach==bigger:\n            break\n        reach=bigger\n    origins=tuple((i,'w'+str(i)) for i in range(3))\n    return {k:S[k] for k in sorted(reach)},origins\n\ndef replay(mode):\n    S,O=make(mode)\n    target=(0,1,1)\n    @lru_cache(None)\n    def menu(K,b):\n        reached={canonical([[i for i,s in K]])}\n        for a in sorted(set.intersection(*(set(S[s][1]) for i,s in K))):\n            prices={S[s][1][a][0] for i,s in K}\n            assert len(prices)==1\n            cost=next(iter(prices))\n            if cost>b:\n                continue\n            arms={}\n            for i,s in K:\n                v=S[s][1][a][1]\n                arms.setdefault(S[v][0],[]).append((i,v))\n            choices=[menu(tuple(g),b-cost) for g in arms.values()]\n            for leaves in it.product(*choices):\n                reached.add(canonical(sum(leaves,())))\n        return maxparts(reached)\n    starts=[s for _,s in O]\n    actions=list(S[starts[0]][1])\n    prices=[S[starts[0]][1][a][0] for a in actions]\n    matrix=[[S[S[s][1][a][1]][0] for a in actions] for s in starts]\n    static=inquire.Questions(matrix,prices).compile(target)\n    obs=future.quotient({'states':S,'pairs':[list(z) for z in it.combinations(starts,2)]})\n    tasks=[menu(O,b) for b in range(4)]\n    minb=next((b for b,T in enumerate(tasks) if any(refines(P,partition(target)) for P in T)),None)\n    assert all(len(z['path'])==1 for z in obs['tests'])\n    assert static['worst']==2 and static['loss']==5\n    assert minb==(None if mode=='erase' else 3)\n    return dict(actions=actions,raw=matrix,prices=prices,static=static,\n                pair_tests=obs['tests'],menus_by_budget=tasks,min_worst=minb,max_budget=3)\n\ndef partitions(n):\n    def grow(w):\n        if len(w)==n:\n            yield partition(w)\n        else:\n            for x in range(max(w)+2):\n                yield from grow(w+(x,))\n    return tuple(grow((0,)))\n\ndef antichains(Ps):\n    def grow(A,candidates):\n        for i,P in enumerate(candidates):\n            yield A+(P,)\n            rest=tuple(Q for Q in candidates[i+1:] if not refines(P,Q) and not refines(Q,P))\n            yield from grow(A+(P,),rest)\n    return tuple(grow((),Ps))\n\ndef join(P,Q):\n    blocks=list(map(set,P))\n    for C in Q:\n        U=set(C)\n        new=[]\n        for D in blocks:\n            if U&D:\n                U |= D\n            else:\n                new.append(D)\n        blocks=new+[U]\n    return canonical(blocks)\n\ndef polynomial(P,A):\n    weights={P:1}\n    for Q in A:\n        for W,m in list(weights.items()):\n            J=join(W,Q)\n            weights[J]=weights.get(J,0)-m\n        weights={W:m for W,m in weights.items() if m}\n    return [sum(m for W,m in weights.items() if len(W)==d) for d in range(len(P)+1)]\n\ndef count_eval(coef,k):\n    return sum(c*k**i for i,c in enumerate(coef))\n\ndef counts(n):\n    Ps=partitions(n)\n    menus=antichains(Ps)\n    refinements={P:{Q for Q in Ps if refines(P,Q)} for P in Ps}\n    def falling(k,j):\n        v=1\n        for i in range(j):\n            v*=k-i\n        return v\n    measured=0\n    for A in menus:\n        known=set().union(*(refinements[Q] for Q in A))\n        for P in Ps:\n            coef=polynomial(P,A)\n            for k in range(1,n+1):\n                direct=sum(falling(k,len(R)) for R in refinements[P]-known)\n                assert direct==count_eval(coef,k)\n                measured+=1\n    return dict(worlds=n,partitions=len(Ps),antichains=len(menus),count_checks=measured)\n\ndef utility_gap(k,w):\n    n=len(w)\n    Ps=partitions(n)\n    menus=antichains(Ps)\n    pairs=list(it.product(range(len(menus)),repeat=2))\n    gain=[0]*len(pairs)\n    for U in it.product((0,1,2),repeat=n*k):\n        best={P:sum(max(sum(w[i]*U[i*k+j] for i in C) for j in range(k)) for C in P) for P in Ps}\n        V=[max(best[P] for P in A) for A in menus]\n        for z,(a,b) in enumerate(pairs):\n            gain[z]=max(gain[z],V[b]-V[a])\n    exact=[0]*len(pairs)\n    for g in it.product(range(k),repeat=n):\n        scores={P:sum(max(sum(w[i] for i in C if g[i]==j) for j in range(k)) for C in P) for P in Ps}\n        loss=[sum(w)-max(scores[P] for P in A) for A in menus]\n        for z,(a,b) in enumerate(pairs):\n            if loss[b]==0:\n                exact[z]=max(exact[z],loss[a])\n    assert gain==[2*x for x in exact]\n    return dict(k=k,weights=w,matrix_count=3**(n*k),ordered_menu_pairs=len(pairs))\n\ndef soft_check(k,w):\n    # Utilities use scale 2*sum(w), so costs below use matching integer units.\n    n=len(w)\n    G=tuple(it.product(range(k),repeat=n))\n    menus=[]\n    for m in range(5):\n        def cost(g):\n            if m==0:\n                return 0 if len(set(g))==1 else None\n            if m==1:\n                return 2*(len(set(g))-1)\n            if m==2:\n                return 0 if len(set(g))==1 else (5 if g[1]==g[2] else None)\n            if m==3:\n                return 0 if len(set(g))==1 else (3 if g[0]==g[2] else None)\n            return 0 if len(set(g))==1 else (sum((i+1)*(a+1) for i,a in enumerate(g))%10)\n        menus.append({g:cost(g) for g in G if cost(g)!=None})\n    pairs=list(it.product(range(len(menus)),repeat=2))\n    def evaluate(U):\n        scores={g:sum(w[i]*U[i*k+j] for i,j in enumerate(g)) for g in G}\n        return [max(scores[g]-c for g,c in M.items()) for M in menus]\n    gap=[0]*len(pairs)\n    for U in it.product((0,1,2),repeat=n*k):\n        V=evaluate(U)\n        for z,(a,b) in enumerate(pairs):\n            gap[z]=max(gap[z],V[b]-V[a])\n    exact=[max(min(2*sum(w[i] for i in range(n) if g[i]!=h[i])+ca for h,ca in menus[a].items())-cb for g,cb in menus[b].items()) for a,b in pairs]\n    assert gap==exact\n    return dict(k=k,weights=w,matrix_count=3**(n*k),ordered_menu_pairs=len(pairs),gaps=gap,denominator=2*sum(w))\n\nthree=partitions(3)\nsingles=tuple(P for P in three if len(P)==2)\ncoef=polynomial(partition((0,1,2)),singles)\nassert coef==[0,2,-3,1]\nout={'case':{m:replay(m) for m in ['erase','preserve','copy']},\n     'soft_checks':[soft_check(k,(1,2,4)) for k in (2,3)],\n     'count_checks':[counts(n) for n in (3,4)],\n     'utility_checks':[utility_gap(k,w) for k in (2,3) for w in [(1,1,1),(1,2,4)]],\n     'three_singleton_tests_polynomial':coef}\nprint(json.dumps(out,sort_keys=True))\n",
+    "results": {
+      "case": {
+        "copy": {
+          "actions": [
+            "x",
+            "y",
+            "copy"
+          ],
+          "max_budget": 3,
+          "menus_by_budget": [
+            [
+              [
+                [
+                  0,
+                  1,
+                  2
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  2
+                ]
+              ],
+              [
+                [
+                  0,
+                  2
+                ],
+                [
+                  1
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  2
+                ]
+              ],
+              [
+                [
+                  0,
+                  2
+                ],
+                [
+                  1
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  0
+                ],
+                [
+                  1
+                ],
+                [
+                  2
+                ]
+              ]
+            ]
+          ],
+          "min_worst": 3,
+          "pair_tests": [
+            {
+              "kind": "read",
+              "path": [
+                "x"
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            {
+              "kind": "read",
+              "path": [
+                "y"
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            {
+              "kind": "read",
+              "path": [
+                "x"
+              ],
+              "values": [
+                1,
+                0
+              ]
+            }
+          ],
+          "prices": [
+            1,
+            1,
+            1
+          ],
+          "raw": [
+            [
+              0,
+              0,
+              "copied"
+            ],
+            [
+              1,
+              0,
+              "copied"
+            ],
+            [
+              0,
+              1,
+              "copied"
+            ]
+          ],
+          "static": {
+            "collision": null,
+            "loss": 5,
+            "mass": 3,
+            "subproblems": 6,
+            "tree": {
+              "arms": [
+                [
+                  0,
+                  {
+                    "arms": [
+                      [
+                        0,
+                        {
+                          "out": 0
+                        }
+                      ],
+                      [
+                        1,
+                        {
+                          "out": 1
+                        }
+                      ]
+                    ],
+                    "ask": 1,
+                    "cost": 1
+                  }
+                ],
+                [
+                  1,
+                  {
+                    "out": 1
+                  }
+                ]
+              ],
+              "ask": 0,
+              "cost": 1
+            },
+            "worst": 2
+          }
+        },
+        "erase": {
+          "actions": [
+            "x",
+            "y"
+          ],
+          "max_budget": 3,
+          "menus_by_budget": [
+            [
+              [
+                [
+                  0,
+                  1,
+                  2
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  2
+                ]
+              ],
+              [
+                [
+                  0,
+                  2
+                ],
+                [
+                  1
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  2
+                ]
+              ],
+              [
+                [
+                  0,
+                  2
+                ],
+                [
+                  1
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  2
+                ]
+              ],
+              [
+                [
+                  0,
+                  2
+                ],
+                [
+                  1
+                ]
+              ]
+            ]
+          ],
+          "min_worst": null,
+          "pair_tests": [
+            {
+              "kind": "read",
+              "path": [
+                "x"
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            {
+              "kind": "read",
+              "path": [
+                "y"
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            {
+              "kind": "read",
+              "path": [
+                "x"
+              ],
+              "values": [
+                1,
+                0
+              ]
+            }
+          ],
+          "prices": [
+            1,
+            1
+          ],
+          "raw": [
+            [
+              0,
+              0
+            ],
+            [
+              1,
+              0
+            ],
+            [
+              0,
+              1
+            ]
+          ],
+          "static": {
+            "collision": null,
+            "loss": 5,
+            "mass": 3,
+            "subproblems": 6,
+            "tree": {
+              "arms": [
+                [
+                  0,
+                  {
+                    "arms": [
+                      [
+                        0,
+                        {
+                          "out": 0
+                        }
+                      ],
+                      [
+                        1,
+                        {
+                          "out": 1
+                        }
+                      ]
+                    ],
+                    "ask": 1,
+                    "cost": 1
+                  }
+                ],
+                [
+                  1,
+                  {
+                    "out": 1
+                  }
+                ]
+              ],
+              "ask": 0,
+              "cost": 1
+            },
+            "worst": 2
+          }
+        },
+        "preserve": {
+          "actions": [
+            "x",
+            "y",
+            "safe_x"
+          ],
+          "max_budget": 3,
+          "menus_by_budget": [
+            [
+              [
+                [
+                  0,
+                  1,
+                  2
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  2
+                ]
+              ],
+              [
+                [
+                  0,
+                  2
+                ],
+                [
+                  1
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  0,
+                  1
+                ],
+                [
+                  2
+                ]
+              ],
+              [
+                [
+                  0,
+                  2
+                ],
+                [
+                  1
+                ]
+              ]
+            ],
+            [
+              [
+                [
+                  0
+                ],
+                [
+                  1
+                ],
+                [
+                  2
+                ]
+              ]
+            ]
+          ],
+          "min_worst": 3,
+          "pair_tests": [
+            {
+              "kind": "read",
+              "path": [
+                "safe_x"
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            {
+              "kind": "read",
+              "path": [
+                "y"
+              ],
+              "values": [
+                0,
+                1
+              ]
+            },
+            {
+              "kind": "read",
+              "path": [
+                "safe_x"
+              ],
+              "values": [
+                1,
+                0
+              ]
+            }
+          ],
+          "prices": [
+            1,
+            1,
+            2
+          ],
+          "raw": [
+            [
+              0,
+              0,
+              0
+            ],
+            [
+              1,
+              0,
+              1
+            ],
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "static": {
+            "collision": null,
+            "loss": 5,
+            "mass": 3,
+            "subproblems": 6,
+            "tree": {
+              "arms": [
+                [
+                  0,
+                  {
+                    "arms": [
+                      [
+                        0,
+                        {
+                          "out": 0
+                        }
+                      ],
+                      [
+                        1,
+                        {
+                          "out": 1
+                        }
+                      ]
+                    ],
+                    "ask": 1,
+                    "cost": 1
+                  }
+                ],
+                [
+                  1,
+                  {
+                    "out": 1
+                  }
+                ]
+              ],
+              "ask": 0,
+              "cost": 1
+            },
+            "worst": 2
+          }
+        }
+      },
+      "count_checks": [
+        {
+          "antichains": 9,
+          "count_checks": 135,
+          "partitions": 5,
+          "worlds": 3
+        },
+        {
+          "antichains": 346,
+          "count_checks": 20760,
+          "partitions": 15,
+          "worlds": 4
+        }
+      ],
+      "soft_checks": [
+        {
+          "denominator": 14,
+          "gaps": [
+            0,
+            4,
+            0,
+            1,
+            4,
+            0,
+            0,
+            0,
+            0,
+            2,
+            0,
+            4,
+            0,
+            1,
+            4,
+            0,
+            3,
+            0,
+            0,
+            3,
+            0,
+            4,
+            0,
+            1,
+            0
+          ],
+          "k": 2,
+          "matrix_count": 729,
+          "ordered_menu_pairs": 25,
+          "weights": [
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "denominator": 14,
+          "gaps": [
+            0,
+            4,
+            0,
+            1,
+            6,
+            0,
+            0,
+            0,
+            0,
+            4,
+            0,
+            4,
+            0,
+            1,
+            6,
+            0,
+            3,
+            0,
+            0,
+            5,
+            0,
+            3,
+            0,
+            1,
+            0
+          ],
+          "k": 3,
+          "matrix_count": 19683,
+          "ordered_menu_pairs": 25,
+          "weights": [
+            1,
+            2,
+            4
+          ]
+        }
+      ],
+      "three_singleton_tests_polynomial": [
+        0,
+        2,
+        -3,
+        1
+      ],
+      "utility_checks": [
+        {
+          "k": 2,
+          "matrix_count": 729,
+          "ordered_menu_pairs": 81,
+          "weights": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "k": 2,
+          "matrix_count": 729,
+          "ordered_menu_pairs": 81,
+          "weights": [
+            1,
+            2,
+            4
+          ]
+        },
+        {
+          "k": 3,
+          "matrix_count": 19683,
+          "ordered_menu_pairs": 81,
+          "weights": [
+            1,
+            1,
+            1
+          ]
+        },
+        {
+          "k": 3,
+          "matrix_count": 19683,
+          "ordered_menu_pairs": 81,
+          "weights": [
+            1,
+            2,
+            4
+          ]
+        }
+      ]
+    }
+  },
+  "search": {
+    "recall": "python3 -B x/kg recall 两世界经原有全部操作读数相同而终局选择相反，对修补操作本身反推最廉价的新试验 --work X51",
+    "prior": [
+      "Blackwell",
+      "X34-DB",
+      "view determinacy",
+      "database rewritability",
+      "CEGAR",
+      "CEGIS",
+      "distinguishing sequences",
+      "active automata",
+      "Angluin",
+      "algorithm discovery",
+      "AI scientist",
+      "FunSearch",
+      "Le Cam",
+      "bisimulation",
+      "decision region determination",
+      "adaptive submodularity",
+      "common action",
+      "irreversible actions"
+    ],
+    "web": [
+      "adaptive distinguishing sequence finite state machine reduced no distinguishing sequence example no reset pairwise distinguishable Lee Yannakakis survey pdf",
+      "query answering views determinacy rewriting path queries 3 4 determines 5 non-monotone path query example Datalog regular path queries Francis",
+      "counterexample guided abstraction refinement Clarke Grumberg Jha Lu Veith spurious counterexample failure state SplitPATH abstract model CEGAR pdf",
+      "Darwin Godel Machine open-ended agents cheating test harness hack self evaluation future traces 2505.22954",
+      "query answerability result bounded data interfaces access determinacy executable plans first-order rewriting Benedikt Amarilli pdf",
+      "\"When Can We Answer Queries Using Result-Bounded Data Interfaces\" arxiv Amarilli answerability plans",
+      "belief states deterministic partial observability planning AND OR graph optimal min-max costs pure sensing irreversible action contingent Bonet Geffner pdf",
+      "\"Adaptive Distinguishing\" \"subset\" states PSPACE initial state identification state subset machine arxiv adaptive distinguishing tree",
+      "active diagnosis partial observation systems minimal cost identification initial state irreversible actions conditional plan belief state optimal decision region determination",
+      "\"Blackwell\" \"sets of experiments\" decision maker menu more informative comparisons experiment choice payoffs observations",
+      "\"Blackwell\" \"menu of experiments\" value decision problems comparison set information acquisition information costs",
+      "Blackwell relation k-decision order binary utilities no lattice arxiv two actions Bertschinger Rauh",
+      "quantitative information flow partition order lattice nondeterministic sets of partitions program refinement demonic strategy cost observational equivalence program tests",
+      "\"chromatic polynomial\" \"sequence of graphs\" coloring complex Hultman characteristic subspace arrangement diagonal graph coloring nonmonochromatic",
+      "\"sequence of graphs\" coloring complex proper coloring \"at least one\" edge not monochromatic union hypergraph conflict graph Hultman Jonsson",
+      "\"generalized graph coloring\" \"forbidden partitions\" graph coloring chromatic polynomial subspace arrangement hypergraphs each partition at least one edge non-monochromatic",
+      "\"coloring\" \"partitions\" \"subspace arrangement\" characteristic polynomial type A diagonal arrangement edge graph weak coloring generalized hypergraph",
+      "\"coloring\" \"coarser than\" \"partition\" chromatic polynomial partition lattice hyperedges non-monochromatic graph sequence",
+      "\"non-monochromatic edge\" family of graphs chromatic number simultaneously coloring one edge per graph proper",
+      "\"edge-colored hypergraphs\" \"subspace arrangements\" chromatic polynomial diagonal arrangements Wakefield",
+      "\"diagonal\" \"subspace arrangement\" \"chromatic polynomial\" braid forbidden colorings subsets type A characteristic polynomial graph arrangement Steingrimsson Hultman",
+      "\"coloring problems\" \"arrangements\" chromatic polynomial Hopf monoids White generalized hypergraphs nonmonochromatic clause subspace",
+      "\"minimum chromatic number\" \"rainbow subgraph\" one edge each color properly coloring selection color spanning subgraph colors constraints",
+      "\"partition\" \"minimum number of colors\" coloring edges one edge per graph rainbow subgraph satisfying constraints nonmonochromatic Ramsey edge per color",
+      "\"sets of channels\" \"partitions\" lattice of information nondeterministic programs refinement deterministic information order quantitative security Shannon",
+      "\"set of partitions\" \"quantitative information flow\" \"refinement\" lattice tests nondeterministic strategy semantics policies",
+      "Bayesian comparison of sets of experiments Blackwell decision problems capacity optimal strategies families \"experiments\" menu coarse garbling choice value",
+      "k decision problems Blackwell deficiency Le Cam total variation one experiment deficiency directed distance bounded utilities max risk comparison of experiments",
+      "zero error comparison channels graph coloring minimal decisions deficiency Blackwell channel menus classification design information acquisition utility",
+      "\"quantale of information\" partitions lattice information flow sets of equivalence relations mixtures alternatives Hunt Sands",
+      "\"sets of equivalence relations\" \"lattice of information\" quantale information flow mix closure downsets",
+      "\"set of partitions\" \"LoI\" security flow nondeterministic information order mixing closure strategies mixtures programs",
+      "quantitative information flow interactive adaptive channels strategy utility synthesis Bayes leakage adaptive strategy g-vulnerability attacker graph",
+      "\"weighted deficiency\" \"Bayes risk\" Le Cam theorem minimum total variation experiment finite deficiencies Markov kernels randomization theorem",
+      "\"weighted deficiency\" Le Cam \"Blackwell\" risk difference classification bounded loss channels posterior approximation Bayesian decision universal comparison",
+      "Le Cam deficiency average discrepancy bounded loss function weighted prior risk gap theorem randomization criterion Williamson learned features arxiv deficiency representation",
+      "comparison of statistical experiments randomization criterion averaged weighted deficiency distance classification machine learning value deficiency",
+      "site:arxiv.org \"Edge Colored Hypergraphic Arrangements\" Wakefield proper vertex coloring theorem"
+    ]
+  }
+}

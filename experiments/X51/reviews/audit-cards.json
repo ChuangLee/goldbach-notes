@@ -1,0 +1,86 @@
+[
+  {
+    "id": "X51-a-GS",
+    "title": "Gioan & Silva · Rectangles, integer vectors and hyperplanes of the hypercube",
+    "url": "https://arxiv.org/pdf/2009.14275#page=11",
+    "locator": "Definition 3.1 与 Theorem A，PDF pp.11–12，末节 p.15 和 [1],[6]",
+    "access": "preprint",
+    "borrow": "把仿射立方体超平面的法向与截距一起取绝对值排序，构成 H_n。文内列 n≤7 的 H_n，转述 Silva 的先前分类，并指向 n=8 已有计算。",
+    "gap": "本原法向对应支撑极小差。一般 Graver 元素、所有正容量路径与最大单步幅度须另验。",
+    "links": {
+      "method": [
+        "X51"
+      ]
+    }
+  },
+  {
+    "id": "X51-a-AA",
+    "title": "Aichholzer & Aurenhammer · Classifying Hyperplanes in Hypercubes",
+    "url": "https://epubs.siam.org/doi/abs/10.1137/S089548019426348X?journalCode=sjdmec",
+    "locator": "SIAM J. Discrete Math. 9 (1996) 225–232，作者摘要，另核 Graz 题录",
+    "access": "abstract",
+    "borrow": "摘要明确已有到八维的超立方体顶点张成超平面枚举。",
+    "gap": "只核到枚举范围，不把具体轨道计数、最大幅度或 Graver 性质归给该文。",
+    "links": {
+      "method": [
+        "X51"
+      ]
+    }
+  },
+  {
+    "id": "X51-a-Dual",
+    "title": "Bruns & Ichim · Normaliz: Algorithms for Affine Monoids and Rational Cones",
+    "url": "https://arxiv.org/pdf/0910.2845#page=13",
+    "locator": "§7 Dual algorithm，pp.13–14，步骤 D1–D8 与 Lemma 15",
+    "access": "preprint",
+    "borrow": "Pottier 型逐超平面算法对新线性式正负异号的生成元求和，按新锥约化并迭代至封闭。",
+    "gap": "项目把所有符号区域合存在一张表，并用有序坐标增量的偶和格。覆盖性用分解中最小的绝对值和独立说明。",
+    "links": {
+      "method": [
+        "X51"
+      ]
+    }
+  },
+  {
+    "id": "X51-a-RY",
+    "title": "Rapallo & Yoshida · Markov bases and subbases for bounded contingency tables",
+    "url": "https://arxiv.org/pdf/0905.4841#page=15",
+    "locator": "Theorem 3，PDF pp.15–16，讨论 p.20，比 RY-bounded 多读证明与适用域",
+    "access": "preprint",
+    "borrow": "两向表固定行列和且格上界全正时，一组基本换位就能连通。严格正上界能减少所需移动已是明确主题。",
+    "gap": "两向独立模型。多个二值变量并保留全部 d−2 阶投影的约束更强。",
+    "links": {
+      "method": [
+        "X51"
+      ]
+    }
+  },
+  {
+    "id": "X51-a-HT",
+    "title": "Hara & Takemura · Connecting Tables with Zero-One Entries by a Subset of a Markov Basis",
+    "url": "https://www.keisu.t.u-tokyo.ac.jp/data/2009/METR09-35.pdf#page=13",
+    "locator": "§§3.3–3.4，PDF pp.12–14，Lemma 1、Theorem 2、Corollary 1，比 X34-Hara 多读正响应边际情形",
+    "access": "text",
+    "borrow": "Lawrence 提升把逐格容量写成响应边际。三个二值协变量的正响应边际给出相应纤维的单位移动连通，涵盖本题 d=3。",
+    "gap": "协变量的一级边际与 d=3 对应。推广到 d≥4 时要同时提高所保留交互阶数。",
+    "links": {
+      "method": [
+        "X51"
+      ]
+    }
+  },
+  {
+    "id": "X51-a-BO",
+    "title": "Bernstein & O’Neill · Unimodular hierarchical models and their Graver bases",
+    "url": "https://arxiv.org/pdf/1704.09018#page=8",
+    "locator": "Theorem 4.3，§5 与 Proposition 5.1 前，PDF pp.8–10，比 BO-Graver 多读结构范围",
+    "access": "preprint",
+    "borrow": "对幺模层次模型有分类，Graver 元素与回路重合且各坐标为 0 或 ±1。",
+    "gap": "本模型 d=3 已有幅度 2 的回路，故不在此覆盖域。八维的非回路 Graver 元素也与其条件相符。",
+    "links": {
+      "method": [
+        "X51"
+      ]
+    }
+  }
+]
