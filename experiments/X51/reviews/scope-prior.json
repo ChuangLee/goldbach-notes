@@ -1,0 +1,985 @@
+{
+  "id": "X51-scope-prior",
+  "date": "2026-12-16",
+  "status": "证过",
+  "proof": "scope-prior.md",
+  "question": "固定共同补入集后逐行读取旧支撑，最少多少轮能鉴别全部可补读目标？",
+  "scope": "每轮重置，初次 D 空免费，任意后处理，已知单调 DNF，未知自由布尔集。",
+  "local": [
+    "python3 -B x/kg recall '对未知布尔集统一补入若干前提后同时读全部旧支撑真值，识别一族目标单调公式' --work X51",
+    "python3 -B x/kg prior 'monotone DNF'",
+    "python3 -B x/kg prior 'functional group testing'",
+    "python3 -B x/kg prior 'test cover'",
+    "python3 -B x/kg prior 'separating systems'",
+    "python3 -B x/kg prior 'superimposed codes'",
+    "python3 -B x/kg prior 'independent family'",
+    "python3 -B x/kg prior 'pattern covering'"
+  ],
+  "queries": [
+    "\"induced matchings\" \"cover the vertices\" bipartite induced matching vertex partition strong matching vertex cover minimum",
+    "\"induced matching cover\" vertices covering all vertices \"induced matchings\" vertex cover chromatic covering graph strongly matched",
+    "\"open irredundant\" \"chromatic\" graph vertex class open irredundance coloring independent private neighbor bipartite graph",
+    "\"private neighbor\" \"color class\" \"open irredundant\" graph bipartite chromatic number graph coloring partitions",
+    "hypergraph \"irredundant\" coloring covers set systems partition each member has a private element cover-free proper conflict hypergraph",
+    "hitting set projection basis set basis problem minimum union of subsets Boolean matrix factorization biclique cover canonical union generators intersections of rows",
+    "\"separable\" \"private\" Boolean OR singleton constraints group testing high prevalence parallel channels identification masks exact support star directed graph",
+    "hypergraph coloring \"each vertex\" \"unique color\" \"incident edge\" one hyperedge vertex unique in some edge conflict free",
+    "hypergraph coloring \"every vertex\" \"unique colour\" \"some hyperedge\" conflict free hypergraph locally vertex-centered incidence colouring",
+    "\"each vertex\" has a \"private neighbor\" color class hypergraph coloring vertices irredundant colorings open irredundant sets graph chromatic number coloring",
+    "graph \"irredundant coloring\" chromatic number partitions into irredundant vertex sets private neighbours closed neighborhood incidence graph",
+    "\"functional group testing\" computing monotone boolean functions OR queries testing exact requirement function computation identification hypergraph",
+    "database view determinacy monotone DNF certain answers conjunction monotone rewriting Boolean determinacy query monotone CNF views positive conjunctive view atom cover",
+    "combinatorial group testing \"conflict-free coloring\" unique singleton query masks selective family local selection identity sensor networks interference neighbor color unique",
+    "Stockmeyer set basis problem is NP complete Boolean matrix factorization data partition provable NP completeness theorem Set Basis IBM pdf",
+    "theorem minimum biclique cover partition NP-hardness set basis problem reducing bipartite hardness boolean matrix factorization theorem arxiv",
+    "radio broadcast bipartite schedule each transmitter heard by some listener one private neighbor each sender successful minimum schedule induced matching letters",
+    "monotone functions conjunction queries nonadaptive AND decision tree complexity OR decision tree monotone Boolean function nonadaptive basis rank",
+    "radio networks bipartite induced matchings cover vertices receivers senders each sender radio aggregation private neighbors partition",
+    "\"induced matchings\" \"one side\" CSIM cover vertices bipartite Radio Aggregation Scheduling one side partition cover problem",
+    "\"covering\" \"one side\" \"induced matchings\" vertices bipartite CSIM \"radio\" lower bounds Half-duplex scheduling",
+    "\"Radio Aggregation Scheduling\" matching set vertices cover one side approximation bipartite graph radio scheduling induced matching problem",
+    "bipartite \"radio\" \"senders\" \"at least one\" receiver each sender heard by at least one receiver schedule aggregation radio minimum schedule length",
+    "\"AND-decision trees\" nonadaptive monotone functions OR-decision trees minimal support AND queries monotone Boolean function set basis",
+    "\"set basis\" \"NP-complete\" theorem Stockmeyer pdf set basis partition theorem NP hard problem proof Boolean matrix graph",
+    "\"ImCov\" bipartite graph induced matching cover radio approximation scheduling induced matching cover minimum vertex",
+    "\"non-adaptive AND decision\" monotone function span sparsity AND queries deterministic nonadaptive AND decision trees cover set basis minterms",
+    "\"monotone\" \"AND-decision tree\" non-adaptive exponential separation address function monotone AND-depth query complexity non-adaptive",
+    "monotone Boolean functions address monotone addressing function variable decision tree query function r-subsets variables address anti-chain monotone complexity",
+    "\"Radio Aggregation Scheduling\" Konrad pdf \"Induced Matching Cover\" yes n^epsilon graph reduction induced",
+    "Wegener Wellens \"addressing\" monotone function middle layer address function monotone Boolean decision tree variables pdf",
+    "\"non-adaptive AND\" complexity Möbius AND decision tree span support Boolean nonadaptive set system monotone depth address function",
+    "Zuckerman NP-hard graph approximating chromatic number independent set epsilon graph NP hard distinguish extractor paper Feige Kilian",
+    "Wellens many variables decision tree complexity monotone Wegener arxiv address function Boolean depth"
+  ],
+  "read": [
+    {
+      "id": "X51-scope-ras",
+      "title": "Gandhi, Halldórsson, Konrad, Kortsarz & Oh · Radio Aggregation Scheduling",
+      "url": "https://www.cs.cmu.edu/~hooh/pub/RAS.pdf#page=6",
+      "locator": "§3 pp.6–7 Observation 1, Claims 2–3, Theorem 4；Appendix A p.15 证明",
+      "borrow": "ImCov 定义逐字同为仅覆盖二部图一侧的最少诱导匹配数。取原规约中间图即得强近似缺口。",
+      "gap": "原文末端目标为 RAS。本文只取中间图，积着色只用 ≤，不用式 (1) 等号或式 (3) 的指数。",
+      "access": "preprint",
+      "links": {
+        "method": [
+          "X51"
+        ]
+      },
+      "aliases": [
+        "https://crab.rutgers.edu/users/rajivg/publications/algosensors15.pdf#page=6"
+      ]
+    },
+    {
+      "id": "X51-scope-adt",
+      "title": "Mande & Sanyal · One-way communication complexity and non-adaptive decision trees",
+      "url": "https://eccc.weizmann.ac.il/report/2021/065/revision/1/download/#page=8",
+      "locator": "ECCC TR21-065 Rev.1 p.8 Definition 2.7, Claim 2.9 及证明，§4.1 L574 应用",
+      "borrow": "任意布尔任务的 Möbius 支撑逐个应由非自适应 AND 读数按并生成。",
+      "gap": "原模型按单一 AND 个数收费，未计同一补入集批量生成的残行。",
+      "access": "preprint",
+      "links": {
+        "method": [
+          "X51"
+        ]
+      },
+      "aliases": [
+        "https://www.researchgate.net/publication/351354888_One-way_communication_complexity_and_non-adaptive_decision_trees"
+      ]
+    },
+    {
+      "id": "X51-scope-broadcast",
+      "title": "Iglesias, Rajaraman, Ravi & Sundaram · Rumors Across Radio, Wireless, and Telephone",
+      "url": "https://www.khoury.northeastern.edu/home/rraj/Pubs/broadcast.pdf#page=5",
+      "locator": "2015-07-13 稿，§2 pp.5–6 Definition 1, Theorem 1 及复制论证",
+      "borrow": "复制 n+1 份使最优诱导匹配覆盖必含每类的直连证人。",
+      "gap": "原 CSIM 覆盖两侧全部顶点。本文一侧复制义务并为各可选证据另造右点。",
+      "access": "preprint",
+      "links": {
+        "method": [
+          "X51"
+        ]
+      }
+    },
+    {
+      "id": "X51-scope-zuck",
+      "title": "Zuckerman · Linear Degree Extractors and the Inapproximability of Max Clique and Chromatic Number",
+      "url": "https://toc.cs.uchicago.edu/articles/v003a006/v003a006.pdf#page=16",
+      "locator": "Theory of Computing 3 (2007) p.118 Theorem 1.2 proof, L636–644",
+      "borrow": "证明中直接给 yes 的分数色数上界和 no 的独立数上界，指数留余量后吸收对数。",
+      "gap": "用到证明内的强缺口，单引题面的色数近似困难不自动给独立数。",
+      "access": "text",
+      "links": {
+        "input": [
+          "X51"
+        ]
+      }
+    },
+    {
+      "id": "X51-scope-gj",
+      "title": "Garey & Johnson · Computers and Intractability",
+      "url": "https://perso.limos.fr/~palafour/PAPERS/PDF/Garey-Johnson79.pdf#page=117",
+      "locator": "附录 A3.1 p.222，SP6 Minimum Test Set、SP7 Set Basis，L3879–3888",
+      "borrow": "SP7 按精确并生成最少集合基，记载 Stockmeyer 的 NP 完全性，甚至输入行各不超过三元。",
+      "gap": "SP6 覆盖所有世界对，题内仅区分不同目标的世界；SP7 对应独立单合取或一个大旧行。",
+      "access": "text",
+      "links": {
+        "input": [
+          "X51"
+        ]
+      }
+    },
+    {
+      "id": "X51-scope-bmf",
+      "title": "Miettinen & Neumann · Recent Developments in Boolean Matrix Factorization",
+      "url": "https://www.ijcai.org/proceedings/2020/0685.pdf#page=2",
+      "locator": "IJCAI 2020 §2.2 Problem 3 及式 (4)，§4.1 首段",
+      "borrow": "误差为零时集合基、布尔矩阵分解和二部图边的完全二部子图覆盖等价。",
+      "gap": "恰好解释按单合取购买的情形。多个残行共享一次补入集会产生额外制约。",
+      "access": "text",
+      "links": {
+        "method": [
+          "X51"
+        ]
+      }
+    },
+    {
+      "id": "X51-scope-addr",
+      "title": "CslibFrontier.Computability.DecisionTree.MonotoneAddress",
+      "url": "https://www.cslib.io/cslib-frontier/CslibFrontier/Computability/DecisionTree/MonotoneAddress.html",
+      "locator": "The sharp last-level bound for monotone decision trees，文档 L23–26",
+      "borrow": "中层地址选数据单点，越过中层恒真，低于中层恒假。",
+      "gap": "这是现成寻址构造，未涉及一次返回旧表和在数据位处嵌入任意集合基。",
+      "access": "secondary",
+      "links": {
+        "method": [
+          "X51"
+        ]
+      }
+    },
+    {
+      "id": "X51-scope-openirr",
+      "title": "Muthulakshmi & Subramanian · Independent Open Irredundant Colorings of Graphs",
+      "url": "https://fs.unm.edu/IJMC/IndependentOpenIrredundantColorings.pdf",
+      "locator": "International J. Math. Combin. 4 (2018), p.96 摘要与 §1",
+      "borrow": "单轮可读头组成同一侧上每个顶点都有私有外邻点的独立集。",
+      "gap": "原文要求全图顶点分割，本题只覆盖一侧。",
+      "access": "text",
+      "links": {
+        "countermodel": [
+          "X51"
+        ]
+      }
+    },
+    {
+      "id": "X51-scope-cf",
+      "title": "Pach & Tardos · Conflict-Free Colourings of Graphs and Hypergraphs",
+      "url": "https://www.cambridge.org/core/journals/combinatorics-probability-and-computing/article/abs/conflictfree-colourings-of-graphs-and-hypergraphs/71B6E147BC2B8747B78C49ACABFC373B",
+      "locator": "Cambridge 2009 摘要第一定义",
+      "borrow": "冲突自由着色要求每条超边内有唯一色顶点。",
+      "gap": "本题要求每个顶点能在某条边内唯一。仅一个 m 元边时，m≥3，前者需 2 色，后者需 m 色。",
+      "access": "abstract",
+      "links": {
+        "countermodel": [
+          "X51"
+        ]
+      }
+    },
+    {
+      "id": "X51-scope-radio",
+      "title": "Bounds on Contention Management in Radio Networks",
+      "url": "https://groups.csail.mit.edu/tds/papers/Ghaffari/disc12.pdf#page=9",
+      "locator": "PDF L113, L147–149 one-shot setting 及 transmission schedule 定义",
+      "borrow": "发射集合按轮选择，按邻点干扰判成功。",
+      "gap": "该段要求每个接收者都收到每个相邻发送者的信息，覆盖的是全部关联。",
+      "access": "preprint",
+      "links": {
+        "countermodel": [
+          "X51"
+        ]
+      }
+    },
+    {
+      "id": "X51-scope-stock",
+      "title": "Stockmeyer · The Set Basis Problem is NP-complete",
+      "url": "https://books.google.com/books/about/The_Set_Basis_Problem_is_Np_complete.html?id=NtDmtgAACAAJ",
+      "locator": "1975，Google Books 仅书目；RC-5431 号见 Garey–Johnson 参考文献",
+      "borrow": "核题名与报告归属。",
+      "gap": "未获原文，NP 完全性采用 Garey–Johnson SP7。",
+      "access": "secondary",
+      "links": {
+        "lead": [
+          "X51"
+        ]
+      }
+    },
+    {
+      "id": "X51-scope-irr",
+      "title": "On irredundance coloring and irredundance compelling coloring of graphs",
+      "url": "https://www.sciencedirect.com/science/article/pii/S0166218X25001519",
+      "locator": "ScienceDirect 摘要检索片段开头，全文页访问失败",
+      "borrow": "其着色要求某个极大不可约集取互异色。",
+      "gap": "量词与每个色类各自有私邻点不同，排除同名。",
+      "access": "secondary",
+      "links": {
+        "countermodel": [
+          "X51"
+        ]
+      }
+    }
+  ],
+  "reused": [
+    "survey:X34-revise",
+    "survey:X51-proof",
+    "survey:X51-index",
+    "survey:X51-decision",
+    "survey:X24-cover"
+  ],
+  "pending": [
+    "Stockmeyer RC-5431 正文仅凭书目与 SP7 定位，未读原件。",
+    "Cslib 文档所引 Wegener 及 Wellens §5 p.17 的历史优先权未追溯原文。",
+    "一侧 ImCov 加每轮补入量上限与累计价、一般义务复制规约、单调寻址合成集合基的直接同构检索未尽。"
+  ],
+  "experiment": {
+    "input": "experiments/X51/visible-input.json",
+    "version": "Python >= 3.10",
+    "run": "/opt/homebrew/bin/python3 -B -c 'import json;exec(json.load(open(\"experiments/X51/reviews/scope-prior.json\"))[\"experiment\"][\"python\"])'",
+    "python": "import json, sys\nsys.path.insert(0,'x/kg')\nimport visibility\ny=visibility.scan(json.load(open('experiments/X51/visible-input.json')))\na=y['tree']\nS=list(map(frozenset,a['old']))\nV=frozenset().union(*S)\nR={j for v in a['tasks'].values() if v['kind']=='extension' for j in v['terms']}\nT=[frozenset(a['table'][j]['term']) for j in sorted(R) if a['table'][j]['hidden']]\nO=[(x,t) for t in T for x in t if not any(x in s and s<=t for s in S)]\nH={x for x,t in O}\nassert H=={x for x,t in O if len(t)==1}\nC=[]\nfor s in S:\n    if not s:continue\n    U=s.union(*(c for c in C if c&s))\n    C=[c for c in C if not c&s]+[U]\nimport functools\ndef local(c,k,budget):\n    L=sorted(c)\n    F=sum(1<<i for i,x in enumerate(L) if x in H)\n    edge=[sum(1<<i for i,x in enumerate(L) if x in s) for s in S if c&s]\n    eff={}\n    for d in range(1<<len(L)):\n        if d.bit_count()>budget:continue\n        z=0\n        for s in edge:\n            u=s&~d\n            if not u&(u-1):\n                z|=u\n        z&=F\n        if z and (z not in eff or (d.bit_count(),d)<eff[z]):\n            eff[z]=(d.bit_count(),d)\n    at={1<<i:[] for i,x in enumerate(L) if x in H}\n    for z,(p,d) in eff.items():\n        for bit in at:\n            if bit&z:\n                at[bit].append((z,p,d))\n    order=sorted(at,key=lambda x:len(at[x]))\n    @functools.lru_cache(None)\n    def solve(f,l):\n        if not f:return (0,())\n        if l<1:return (10**6,())\n        pivot=next(x for x in order if f&x)\n        val=(10**6,())\n        for z,p,d in at[pivot]:\n            m,a=solve(f&~z,l-1)\n            val=min(val,(p+m,(d,)+a))\n        return val\n    out=[]\n    for b in range(1,k+1):\n        p,a=solve(F,b)\n        out.append(None if p>=10**6 else p)\n    unbounded=solve(F,len(L))[0]\n    if unbounded!=out[-1]:\n        for b in range(k+1,len(L)+1):\n            p,a=solve(F,b)\n            out.append(None if p>=10**6 else p)\n            if p==unbounded:break\n    return dict(component=L,cost=out,masks=[[x for i,x in enumerate(L) if d>>i&1] for d in a])\nassert y['summary']['full_unrestricted']\nassert [len(S),len(V),len(T),len(O),len(H)]==[79,134,119,131,109]\nassert all(t<=V for t in T)\nassert all(v['kind']!='extension' or all(not a['table'][i]['outside'] for i in v['terms']) for v in a['tasks'].values())\nassert (u:={x for x in V if x.startswith('o:T2c')})<=H and len(u)==6\nassert [s for s in S if s&u]==[u]\nassert all(any(s=={x} for s in S) for x in V-H)\nans={}\ncost={}\nfor b in [5,6,7,8,max(map(len,C))]:\n    ans[b]=[local(c,6,b) for c in C if c&H]\n    cost[b]=sum(v['cost'][-1] for v in ans[b])\n    assert len(ans[b])==24\nassert list(cost.values())==[186,184,182,181,181]\ncert={}\nfor cap in range(5,32):\n    b=min(cap,8)\n    k=max(6,(cost[b]+cap-1)//cap)\n    rounds=[[] for _ in range(k)]\n    for row in sorted(ans[b],key=lambda z:max(map(len,z['masks'])),reverse=True):\n        assert len(row['masks'])<=k\n        for r,d in zip(sorted(rounds,key=len),sorted(row['masks'],key=len,reverse=True)):\n            r.extend(d)\n    assert max(map(len,rounds))<=cap and sum(map(len,rounds))==cost[b]\n    assert all(any(s-set(d)=={x} for s in S for d in rounds) for x in H)\n    cert[cap]=dict(k=k,cost=cost[b],sizes=list(map(len,rounds)))\nprint(json.dumps(dict(result=cert,rounds=rounds,unbounded=cost)))\n",
+    "expected": {
+      "result": {
+        "5": {
+          "k": 38,
+          "cost": 186,
+          "sizes": [
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            5,
+            4,
+            4,
+            4,
+            4
+          ]
+        },
+        "6": {
+          "k": 31,
+          "cost": 184,
+          "sizes": [
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            6,
+            5,
+            5
+          ]
+        },
+        "7": {
+          "k": 26,
+          "cost": 182,
+          "sizes": [
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7,
+            7
+          ]
+        },
+        "8": {
+          "k": 23,
+          "cost": 181,
+          "sizes": [
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            7,
+            7,
+            7
+          ]
+        },
+        "9": {
+          "k": 21,
+          "cost": 181,
+          "sizes": [
+            9,
+            9,
+            9,
+            9,
+            9,
+            9,
+            9,
+            9,
+            9,
+            9,
+            9,
+            9,
+            9,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8,
+            8
+          ]
+        },
+        "10": {
+          "k": 19,
+          "cost": 181,
+          "sizes": [
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10,
+            9,
+            9,
+            9,
+            9,
+            9,
+            9,
+            9,
+            9,
+            9
+          ]
+        },
+        "11": {
+          "k": 17,
+          "cost": 181,
+          "sizes": [
+            11,
+            11,
+            11,
+            11,
+            11,
+            11,
+            11,
+            11,
+            11,
+            11,
+            11,
+            10,
+            10,
+            10,
+            10,
+            10,
+            10
+          ]
+        },
+        "12": {
+          "k": 16,
+          "cost": 181,
+          "sizes": [
+            12,
+            12,
+            12,
+            12,
+            12,
+            11,
+            11,
+            11,
+            11,
+            11,
+            11,
+            11,
+            11,
+            11,
+            11,
+            11
+          ]
+        },
+        "13": {
+          "k": 14,
+          "cost": 181,
+          "sizes": [
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            13,
+            12
+          ]
+        },
+        "14": {
+          "k": 13,
+          "cost": 181,
+          "sizes": [
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            13
+          ]
+        },
+        "15": {
+          "k": 13,
+          "cost": 181,
+          "sizes": [
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            14,
+            13
+          ]
+        },
+        "16": {
+          "k": 12,
+          "cost": 181,
+          "sizes": [
+            16,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15,
+            15
+          ]
+        },
+        "17": {
+          "k": 11,
+          "cost": 181,
+          "sizes": [
+            17,
+            17,
+            17,
+            17,
+            17,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16
+          ]
+        },
+        "18": {
+          "k": 11,
+          "cost": 181,
+          "sizes": [
+            17,
+            17,
+            17,
+            17,
+            17,
+            16,
+            16,
+            16,
+            16,
+            16,
+            16
+          ]
+        },
+        "19": {
+          "k": 10,
+          "cost": 181,
+          "sizes": [
+            19,
+            18,
+            18,
+            18,
+            18,
+            18,
+            18,
+            18,
+            18,
+            18
+          ]
+        },
+        "20": {
+          "k": 10,
+          "cost": 181,
+          "sizes": [
+            19,
+            18,
+            18,
+            18,
+            18,
+            18,
+            18,
+            18,
+            18,
+            18
+          ]
+        },
+        "21": {
+          "k": 9,
+          "cost": 181,
+          "sizes": [
+            21,
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            20
+          ]
+        },
+        "22": {
+          "k": 9,
+          "cost": 181,
+          "sizes": [
+            21,
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            20,
+            20
+          ]
+        },
+        "23": {
+          "k": 8,
+          "cost": 181,
+          "sizes": [
+            23,
+            23,
+            23,
+            23,
+            23,
+            22,
+            22,
+            22
+          ]
+        },
+        "24": {
+          "k": 8,
+          "cost": 181,
+          "sizes": [
+            23,
+            23,
+            23,
+            23,
+            23,
+            22,
+            22,
+            22
+          ]
+        },
+        "25": {
+          "k": 8,
+          "cost": 181,
+          "sizes": [
+            23,
+            23,
+            23,
+            23,
+            23,
+            22,
+            22,
+            22
+          ]
+        },
+        "26": {
+          "k": 7,
+          "cost": 181,
+          "sizes": [
+            26,
+            26,
+            26,
+            26,
+            26,
+            26,
+            25
+          ]
+        },
+        "27": {
+          "k": 7,
+          "cost": 181,
+          "sizes": [
+            26,
+            26,
+            26,
+            26,
+            26,
+            26,
+            25
+          ]
+        },
+        "28": {
+          "k": 7,
+          "cost": 181,
+          "sizes": [
+            26,
+            26,
+            26,
+            26,
+            26,
+            26,
+            25
+          ]
+        },
+        "29": {
+          "k": 7,
+          "cost": 181,
+          "sizes": [
+            26,
+            26,
+            26,
+            26,
+            26,
+            26,
+            25
+          ]
+        },
+        "30": {
+          "k": 7,
+          "cost": 181,
+          "sizes": [
+            26,
+            26,
+            26,
+            26,
+            26,
+            26,
+            25
+          ]
+        },
+        "31": {
+          "k": 6,
+          "cost": 181,
+          "sizes": [
+            31,
+            30,
+            30,
+            30,
+            30,
+            30
+          ]
+        }
+      },
+      "rounds": [
+        [
+          "o:MKan1",
+          "o:MKan7",
+          "o:MKanchor",
+          "o:MKcenter",
+          "o:MKmacro",
+          "o:MKonebox",
+          "o:MKtail",
+          "o:MKupper",
+          "o:RC3b",
+          "o:RC3c",
+          "o:RC3d",
+          "o:RLd",
+          "o:T2c11",
+          "o:T2c13",
+          "o:T2c22",
+          "o:T2c23",
+          "o:T2c33",
+          "o:MNloose",
+          "o:MNshift",
+          "o:MNthree",
+          "o:MRsum",
+          "c:WZ3",
+          "o:OL4",
+          "o:I7",
+          "o:TW3",
+          "o:SHcorner",
+          "o:SHmid",
+          "o:CN3s",
+          "o:G1_03",
+          "o:OLw",
+          "o:ZHa"
+        ],
+        [
+          "o:MKan7",
+          "o:MKcenter",
+          "o:MKcost7",
+          "o:MKflat",
+          "o:MKlambda",
+          "o:MKmacro",
+          "o:MKtail",
+          "o:EVhigh",
+          "o:EVtwo",
+          "o:RC3a",
+          "o:RC3c",
+          "o:RC3d",
+          "o:RLd",
+          "o:T2c11",
+          "o:T2c12",
+          "o:T2c13",
+          "o:T2c23",
+          "o:T2c33",
+          "o:MNrate",
+          "o:SCore",
+          "o:SCscreen",
+          "c:WZ3",
+          "o:MLB",
+          "o:TW4",
+          "o:RXmc",
+          "o:SCdist",
+          "c:CKp",
+          "o:CVsize",
+          "o:G1_08",
+          "o:SOTH"
+        ],
+        [
+          "o:MKabs",
+          "o:MKan7",
+          "o:MKcenter",
+          "o:MKcost1",
+          "o:MKmove",
+          "o:MKper",
+          "o:MKupper",
+          "o:EVcenter",
+          "o:EVvalues",
+          "o:RC3a",
+          "o:RC3b",
+          "o:RC3d",
+          "o:RLd",
+          "o:T2c11",
+          "o:T2c12",
+          "o:T2c13",
+          "o:T2c22",
+          "o:T2c33",
+          "o:SCbase",
+          "o:SCflip",
+          "o:SCscreen",
+          "o:CN3r",
+          "o:EH7",
+          "o:RFbase",
+          "o:RFplain",
+          "o:SHJ",
+          "o:SHmid",
+          "o:CVoff",
+          "o:G1_07",
+          "o:S14p"
+        ],
+        [
+          "o:MKcenter",
+          "o:MKflat",
+          "o:MKonebox",
+          "o:MKtail",
+          "o:MKtri",
+          "o:EVcap",
+          "o:EVcenter",
+          "o:EVratio",
+          "o:EVtail",
+          "o:RC3a",
+          "o:RC3b",
+          "o:RC3c",
+          "o:RLd",
+          "o:T2c11",
+          "o:T2c12",
+          "o:T2c13",
+          "o:T2c22",
+          "o:T2c23",
+          "o:SCbase",
+          "o:SCboth",
+          "o:SCscreen",
+          "o:CN2r",
+          "o:EH7",
+          "o:RFbase",
+          "o:RFmix",
+          "o:SHY",
+          "o:OLa",
+          "o:FIR",
+          "o:T1P",
+          "o:W635"
+        ],
+        [
+          "o:MKan7",
+          "o:MKtri",
+          "o:EVbias",
+          "o:EVcenter",
+          "o:EVratio",
+          "o:EVtail",
+          "o:EVtwo",
+          "o:MGCr",
+          "o:RC3a",
+          "o:RC3b",
+          "o:RC3c",
+          "o:RC3d",
+          "o:T2c11",
+          "o:T2c12",
+          "o:T2c22",
+          "o:T2c23",
+          "o:T2c33",
+          "o:MNshift",
+          "o:MNthree",
+          "o:MNtransfer",
+          "o:MLB",
+          "o:OL4",
+          "o:CN3",
+          "o:I7",
+          "o:RXfreeze",
+          "o:SCdist",
+          "c:WZS",
+          "o:FIB",
+          "o:ODDc",
+          "o:T1s"
+        ],
+        [
+          "o:EVbias",
+          "o:EVcap",
+          "o:EVcenter",
+          "o:EVeach",
+          "o:EVtail",
+          "o:RC3a",
+          "o:RC3b",
+          "o:RC3c",
+          "o:RC3d",
+          "o:TWd",
+          "o:T2c12",
+          "o:T2c13",
+          "o:T2c22",
+          "o:T2c23",
+          "o:T2c33",
+          "o:MNloose",
+          "o:MNthree",
+          "o:MNtransfer",
+          "o:MRrow",
+          "o:SCbase",
+          "o:SCore",
+          "o:CN2r",
+          "o:CN3r",
+          "o:RFfit",
+          "o:SCbalanced",
+          "o:Bq",
+          "o:T5q",
+          "o:G1_04",
+          "o:WZSw",
+          "o:ZHb"
+        ]
+      ],
+      "unbounded": {
+        "5": 186,
+        "6": 184,
+        "7": 182,
+        "8": 181,
+        "17": 181
+      }
+    },
+    "portable_run": "python3 -B -c 'import json;exec(json.load(open(\"experiments/X51/reviews/scope-prior.json\"))[\"experiment\"][\"python\"])'"
+  }
+}
