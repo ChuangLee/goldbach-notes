@@ -59,7 +59,25 @@ def lines(rows,category,goal):
             weights[k]=a
         for i,x in rest.items():
             blocked[i][k]=x
-    return dict(eq=list(blocked.values()),keys=set(bits),a=weights,rep=known)
+    # A direct change of notation can use the target and old columns which
+    # already depend only on the sensor key. Record exactly that subspace.
+    raw=Span()
+    for name,col in [*old.items(),(None,t)]:
+        sample={}
+        for k,ids in bits.items():
+            v={col.get(i,0) for i in ids}
+            if len(v)>1:
+                break
+            if (x:=v.pop()):
+                sample[k]=x
+        else:
+            raw.insert(name,sample)
+    outside=defaultdict(dict)
+    for k in bits:
+        for i,x in raw.reduce({k:1})[0].items():
+            outside[i][k]=x
+    return dict(eq=list(blocked.values()),keys=set(bits),a=weights,rep=known,
+                outside=list(outside.values()))
 
 
 def compact(rows):
@@ -80,21 +98,26 @@ def compact(rows):
 def certificate(lines):
     E=compact(chain.from_iterable(v['eq'] for v in lines))
     out=[]
+    distinct=[]
+    def modulo(row):
+        a=dict(row)
+        for j,b in E.items():
+            if j in a:
+                add(a,b,-a[j])
+        return a
     for data in lines:
         if 'free' not in data:
-            a=dict(data['a'])
-            for j,b in E.items():
-                if j in a:
-                    add(a,b,-a[j])
-            out.append(normalize(a))
-    return list(map(normalize,E.values())),out
+            out.append(normalize(modulo(data['a'])))
+            distinct.append([normalize(row) for row in
+                             compact(map(modulo,data['outside'])).values()])
+    return list(map(normalize,E.values())),out,distinct
 
 
 def packed(x):
     return [[k,v] for k,v in sorted(x.items())]
 
 
-def binary(keys,eq,neq,period=None):
+def binary(keys,eq,neq,period=None,groups=()):
     """Count and minimize accepted Boolean rules by joining two half-sums."""
     symbols=sorted({k if period is None else k%period for k in keys})
     def merge(row):
@@ -102,8 +125,14 @@ def binary(keys,eq,neq,period=None):
         for k,x in row.items():
             v[k if period is None else k%period]+=x
         return v
-    matrix=[merge(row) for row in eq+neq]
-    if any(not any(row.values()) for row in matrix[len(eq):]):
+    tests=[[row] for row in neq]+list(groups)
+    matrix=[merge(row) for row in eq+list(chain.from_iterable(tests))]
+    ranges=[]
+    start=0
+    for g in tests:
+        ranges.append(range(start,start+len(g)))
+        start+=len(g)
+    if any(not any(any(matrix[len(eq)+j].values()) for j in ix) for ix in ranges):
         return dict(total=0)
     cols={k:tuple(row[k] for row in matrix) for k in symbols}
     def subsets(xs):
@@ -120,7 +149,7 @@ def binary(keys,eq,neq,period=None):
     best=None
     for sel,v,w in subsets(symbols[mid:]):
         for u,(cnt,first) in left.get(tuple(-x for x in v),{}).items():
-            if all(x+y for x,y in zip(w,u)):
+            if all(any(w[j]+u[j] for j in ix) for ix in ranges):
                 total+=cnt
                 candidate=len(first)+len(sel),first+sel
                 if best is None or candidate<best:
@@ -159,15 +188,20 @@ def solve(data):
             or len(periods)!=len(set(periods))):
         raise ValueError('expected distinct positive periods')
     keys=sorted(set.union(*(v['keys'] for v in trials)))
-    eq,neq=certificate(trials)
+    eq,neq,distinct=certificate(trials)
     out=dict(keys=keys,zero=[packed(row) for row in eq],nonzero=[packed(row) for row in neq],
-             possible=all(neq),dimension=len(keys)-len(eq),periods=[])
+             possible=all(neq),dimension=len(keys)-len(eq),periods=[],
+             outside=[list(map(packed,g)) for g in distinct],
+             outside_possible=bool(neq) and all(neq) and all(distinct))
     for p in ([None] if not data.get('skip_bits') else [])+sorted(periods):
         result=binary(keys,eq,neq,p)
-        if result['total']:
-            active={i for i in keys if (i if p is None else i%p) in result['selected']}
-            result['formulas']=[formula(t,active) for t in trials]
-            for d,h in zip(data['domains'],result['formulas']):
+        result['outside']=binary(keys,eq,neq,p,distinct) if out['outside_possible'] else dict(total=0)
+        for option in [result,result['outside']]:
+            if not option['total']:
+                continue
+            active={i for i in keys if (i if p is None else i%p) in option['selected']}
+            option['formulas']=[formula(t,active) for t in trials]
+            for d,h in zip(data['domains'],option['formulas']):
                 for i,row in d['rows'].items():
                     x=sum(Fraction(x)*number(row.get(k,0)) for k,x in h['old'].items())
                     x+=Fraction(h['gain'])*(d['key'][i] in active)

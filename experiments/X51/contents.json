@@ -1,0 +1,106 @@
+{
+  "large": {
+    "common": [
+      2,
+      1
+    ],
+    "contrast": {
+      "1": -1,
+      "3": 1
+    },
+    "dimension": 1000001,
+    "generator": [
+      0,
+      -1,
+      0,
+      1
+    ],
+    "m": 1000003,
+    "old": {
+      "area": 1250001,
+      "avoid": [
+        2,
+        2
+      ],
+      "columns": 625001,
+      "possible": false,
+      "rows": 625001
+    },
+    "possible": false,
+    "roots": [
+      [
+        "-1",
+        1
+      ],
+      [
+        "0",
+        1
+      ],
+      [
+        "1",
+        1
+      ]
+    ]
+  },
+  "records": {
+    "-1": {
+      "cases": 384,
+      "nullity": 2251,
+      "projected": 895,
+      "sha256": "95867de52081adaa572fbc697f691813d556b7ab86ad927df2a7acb40fe246e2"
+    },
+    "-1/2": {
+      "cases": 384,
+      "nullity": 2251,
+      "projected": 895,
+      "sha256": "c61deb82fd3cafddcf1c004c44c6b9a91ae973d5273ffaa9e95d432ac8927dec"
+    },
+    "-2": {
+      "cases": 384,
+      "nullity": 2251,
+      "projected": 895,
+      "sha256": "5d39e7c492167ee311030f55cec63445564da5772acef417a0b84942d986e45f"
+    },
+    "-2/3": {
+      "cases": 384,
+      "nullity": 2251,
+      "projected": 895,
+      "sha256": "2e69a25f0d82832bf859d2422cef9fe1dc875aaf9ed3df0c4842716b276aab9d"
+    },
+    "-3/2": {
+      "cases": 384,
+      "nullity": 2251,
+      "projected": 895,
+      "sha256": "5b88ccf037390deb38255a64e44e042bbffd01621eaf6a4470062c6c215dfab9"
+    },
+    "-4/3": {
+      "cases": 384,
+      "nullity": 2251,
+      "projected": 895,
+      "sha256": "db5d3854fa709a9bba42f31c5c5a30c209b2416102ac46be54a43b33924f663f"
+    }
+  },
+  "residues": {
+    "histogram": [
+      15,
+      0,
+      0,
+      0,
+      0,
+      0,
+      -15
+    ],
+    "m": 7,
+    "through": 2,
+    "weights": {
+      "1,1,1,1,1,1,1": -15,
+      "2,2,1,1,1": 1,
+      "3,1,1,1,1": -3,
+      "3,2,2": 4,
+      "4,2,1": -10,
+      "5,1,1": 30,
+      "7": 15
+    }
+  },
+  "total": 2304
+}

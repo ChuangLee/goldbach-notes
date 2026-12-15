@@ -91,7 +91,8 @@ def summary(domain):
                 bits=v['bits']['total'],derived=v['bits']['total']-direct,
                 min_period=next((r['mod'] for r in v['periods'] if r['total']),None),
                 multiples_of_three=allowed([int(k%3==0) for k in range(m+1)]),
-                only_trivial_rational=not free and v['dimension']==2)
+                outside=v['bits']['outside']['total'],
+                only_trivial_rational=not free and not v['outside_possible'])
 
 
 def run():
@@ -109,7 +110,8 @@ def run():
 
 if __name__=='__main__':
     x,y=run()
-    for name,reply in [('key-input',x),('invent',y)]:
+    for name,reply in [('key-input',x),('joined-input',dict(domains=[raw()[2]],periods=[1,2,3,4,5])),
+                       ('invent',y)]:
         txt=json.dumps(reply,ensure_ascii=False,indent=2,sort_keys=True)+'\n'
         path=HERE/(name+'.json')
         if '--check' in sys.argv:

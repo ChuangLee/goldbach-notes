@@ -23,7 +23,8 @@ ARITY = {'branches':1,'layer':1,'encode':1,'revise':1,'balance':0,'recover':2,'c
          'reach':1,'gap':2,'examine':None,'repair':1,'respond':2,
          'quotient':1,'support':2,'cheapest':1,'guard':2,
          'withdraw':1,'survival':2,'joint':1,
-         'closure':1,'retest':2,'resolution':1,'freedom':1,'mixtures':2}
+         'closure':1,'retest':2,'resolution':1,'freedom':1,'mixtures':2,
+         'tilings':1,'sensor':1,'histogram':1}
 
 
 def code(v):
@@ -206,11 +207,21 @@ def run_op(t, xs, db):
     name,op,inputs,domain,p,rival,via=t
     if op in ('literal','assert','ask','reject'):
         return p
-    if op in ('reach','repair','respond','withdraw','survival','joint','closure','retest','resolution','mixtures') and p is not None:
+    if op in ('reach','repair','respond','withdraw','survival','joint','closure','retest',
+              'resolution','mixtures','tilings','sensor','histogram') and p is not None:
         raise ValueError('unexpected parameter '+op)
     if op=='mixtures':
         import mixtures
         return mixtures.solve(*xs)
+    if op=='tilings':
+        import tilings
+        return tilings.solve(*xs)
+    if op=='sensor':
+        import sensor
+        return sensor.solve(*xs)
+    if op=='histogram':
+        import histogram
+        return histogram.solve(*xs)
     if op in ('closure','retest'):
         import recombine
         return (recombine.generate if op=='closure' else recombine.evaluate)(*xs)
@@ -484,6 +495,10 @@ def revision(db,key):
             modules.update(['ability','independent'])
         if t[1]=='mixtures':
             modules.update(['ability','mixtures','quotient','panel'])
+        if t[1] in ('tilings','sensor','histogram'):
+            modules.update([t[1],'quotient'])
+        if t[1]=='histogram':
+            modules.update(['ability','tilings','mixtures','panel'])
         if t[1] in ('cheapest','quotient','support','guard'):
             modules.add('quotient')
         if t[1] in ('missing','branches'):

@@ -24,6 +24,9 @@
             }
           }
         ],
+        "outside": {
+          "total": 0
+        },
         "selected": [
           0
         ],
@@ -51,9 +54,16 @@
           ]
         ]
       ],
+      "outside": [
+        []
+      ],
+      "outside_possible": false,
       "periods": [
         {
           "mod": 1,
+          "outside": {
+            "total": 0
+          },
           "total": 0
         },
         {
@@ -67,6 +77,9 @@
             }
           ],
           "mod": 2,
+          "outside": {
+            "total": 0
+          },
           "selected": [
             0
           ],
@@ -82,6 +95,9 @@
             }
           ],
           "mod": 3,
+          "outside": {
+            "total": 0
+          },
           "selected": [
             0
           ],
@@ -124,6 +140,42 @@
           "old": {}
         }
       ],
+      "outside": {
+        "formulas": [
+          {
+            "gain": "-4/5",
+            "old": {
+              "p1": "-1/2",
+              "p1069": "1/10",
+              "p1163": "1/10",
+              "p1223": "1/10",
+              "p1259": "1/10",
+              "p1289": "1/10",
+              "p1291": "1/10",
+              "p1373": "1/10",
+              "p1399": "1/10",
+              "p331": "1/5",
+              "p337": "1/5",
+              "p347": "1/5",
+              "p349": "1/5",
+              "p359": "1/5",
+              "u1": "1/2",
+              "u1069": "-1/10",
+              "u1163": "-1/10",
+              "u1223": "-1/10",
+              "u1259": "-1/10",
+              "u1289": "-1/10",
+              "u1291": "-1/10",
+              "u1373": "-1/10",
+              "u1399": "-1/10"
+            }
+          }
+        ],
+        "selected": [
+          3
+        ],
+        "total": 8
+      },
       "selected": [
         1
       ],
@@ -153,13 +205,34 @@
         ]
       ]
     ],
+    "outside": [
+      [
+        [
+          [
+            3,
+            1
+          ],
+          [
+            5,
+            -1
+          ]
+        ]
+      ]
+    ],
+    "outside_possible": true,
     "periods": [
       {
         "mod": 1,
+        "outside": {
+          "total": 0
+        },
         "total": 0
       },
       {
         "mod": 2,
+        "outside": {
+          "total": 0
+        },
         "total": 0
       },
       {
@@ -194,6 +267,42 @@
           }
         ],
         "mod": 3,
+        "outside": {
+          "formulas": [
+            {
+              "gain": "-4/5",
+              "old": {
+                "p1": "-1/2",
+                "p1069": "1/10",
+                "p1163": "1/10",
+                "p1223": "1/10",
+                "p1259": "1/10",
+                "p1289": "1/10",
+                "p1291": "1/10",
+                "p1373": "1/10",
+                "p1399": "1/10",
+                "p331": "1/5",
+                "p337": "1/5",
+                "p347": "1/5",
+                "p349": "1/5",
+                "p359": "1/5",
+                "u1": "1/2",
+                "u1069": "-1/10",
+                "u1163": "-1/10",
+                "u1223": "-1/10",
+                "u1259": "-1/10",
+                "u1289": "-1/10",
+                "u1291": "-1/10",
+                "u1373": "-1/10",
+                "u1399": "-1/10"
+              }
+            }
+          ],
+          "selected": [
+            0
+          ],
+          "total": 2
+        },
         "selected": [
           0
         ],
@@ -231,6 +340,42 @@
           }
         ],
         "mod": 4,
+        "outside": {
+          "formulas": [
+            {
+              "gain": "4/5",
+              "old": {
+                "p1": "-1/10",
+                "p1069": "1/10",
+                "p1163": "1/10",
+                "p1223": "1/10",
+                "p1259": "1/10",
+                "p1289": "1/10",
+                "p1291": "1/10",
+                "p1373": "1/10",
+                "p1399": "1/10",
+                "p331": "1/5",
+                "p337": "1/5",
+                "p347": "1/5",
+                "p349": "1/5",
+                "p359": "1/5",
+                "u1": "1/10",
+                "u1069": "-1/10",
+                "u1163": "-1/10",
+                "u1223": "-1/10",
+                "u1259": "-1/10",
+                "u1289": "-1/10",
+                "u1291": "-1/10",
+                "u1373": "-1/10",
+                "u1399": "-1/10"
+              }
+            }
+          ],
+          "selected": [
+            1
+          ],
+          "total": 4
+        },
         "selected": [
           1
         ],
@@ -268,6 +413,42 @@
           }
         ],
         "mod": 5,
+        "outside": {
+          "formulas": [
+            {
+              "gain": "4",
+              "old": {
+                "p1": "-1/2",
+                "p1069": "1/2",
+                "p1163": "1/2",
+                "p1223": "1/2",
+                "p1259": "1/2",
+                "p1289": "1/2",
+                "p1291": "1/2",
+                "p1373": "1/2",
+                "p1399": "1/2",
+                "p331": "1",
+                "p337": "1",
+                "p347": "1",
+                "p349": "1",
+                "p359": "1",
+                "u1": "1/2",
+                "u1069": "-1/2",
+                "u1163": "-1/2",
+                "u1223": "-1/2",
+                "u1259": "-1/2",
+                "u1289": "-1/2",
+                "u1291": "-1/2",
+                "u1373": "-1/2",
+                "u1399": "-1/2"
+              }
+            }
+          ],
+          "selected": [
+            0
+          ],
+          "total": 8
+        },
         "selected": [
           0
         ],
@@ -300,6 +481,9 @@
           "old": {}
         }
       ],
+      "outside": {
+        "total": 0
+      },
       "selected": [
         1
       ],
@@ -335,17 +519,31 @@
         ]
       ]
     ],
+    "outside": [
+      [],
+      []
+    ],
+    "outside_possible": false,
     "periods": [
       {
         "mod": 2,
+        "outside": {
+          "total": 0
+        },
         "total": 0
       },
       {
         "mod": 3,
+        "outside": {
+          "total": 0
+        },
         "total": 0
       },
       {
         "mod": 4,
+        "outside": {
+          "total": 0
+        },
         "total": 0
       },
       {
@@ -360,6 +558,9 @@
           }
         ],
         "mod": 5,
+        "outside": {
+          "total": 0
+        },
         "selected": [
           1
         ],
@@ -400,6 +601,7 @@
       "multiples_of_three": true,
       "nonzero": [],
       "only_trivial_rational": false,
+      "outside": 0,
       "rows": 5,
       "zero": []
     },
@@ -422,7 +624,8 @@
           ]
         ]
       ],
-      "only_trivial_rational": false,
+      "only_trivial_rational": true,
+      "outside": 0,
       "rows": 7,
       "zero": [
         [
@@ -456,6 +659,7 @@
       "multiples_of_three": true,
       "nonzero": [],
       "only_trivial_rational": false,
+      "outside": 0,
       "rows": 11,
       "zero": []
     },
@@ -478,7 +682,8 @@
           ]
         ]
       ],
-      "only_trivial_rational": false,
+      "only_trivial_rational": true,
+      "outside": 0,
       "rows": 15,
       "zero": [
         [
@@ -532,6 +737,7 @@
       "multiples_of_three": true,
       "nonzero": [],
       "only_trivial_rational": false,
+      "outside": 0,
       "rows": 22,
       "zero": []
     },
@@ -554,7 +760,8 @@
           ]
         ]
       ],
-      "only_trivial_rational": false,
+      "only_trivial_rational": true,
+      "outside": 0,
       "rows": 30,
       "zero": [
         [
@@ -638,7 +845,8 @@
           ]
         ]
       ],
-      "only_trivial_rational": false,
+      "only_trivial_rational": true,
+      "outside": 0,
       "rows": 42,
       "zero": [
         [
@@ -732,7 +940,8 @@
           ]
         ]
       ],
-      "only_trivial_rational": false,
+      "only_trivial_rational": true,
+      "outside": 0,
       "rows": 56,
       "zero": [
         [
@@ -836,7 +1045,8 @@
           ]
         ]
       ],
-      "only_trivial_rational": false,
+      "only_trivial_rational": true,
+      "outside": 0,
       "rows": 77,
       "zero": [
         [
@@ -950,7 +1160,8 @@
           ]
         ]
       ],
-      "only_trivial_rational": false,
+      "only_trivial_rational": true,
+      "outside": 0,
       "rows": 101,
       "zero": [
         [
@@ -1074,7 +1285,8 @@
           ]
         ]
       ],
-      "only_trivial_rational": false,
+      "only_trivial_rational": true,
+      "outside": 0,
       "rows": 135,
       "zero": [
         [
@@ -1208,7 +1420,8 @@
           ]
         ]
       ],
-      "only_trivial_rational": false,
+      "only_trivial_rational": true,
+      "outside": 0,
       "rows": 176,
       "zero": [
         [
@@ -1352,7 +1565,8 @@
           ]
         ]
       ],
-      "only_trivial_rational": false,
+      "only_trivial_rational": true,
+      "outside": 0,
       "rows": 231,
       "zero": [
         [
@@ -1496,6 +1710,9 @@
           "old": {}
         }
       ],
+      "outside": {
+        "total": 0
+      },
       "selected": [
         1
       ],
@@ -1521,17 +1738,30 @@
         ]
       ]
     ],
+    "outside": [
+      []
+    ],
+    "outside_possible": false,
     "periods": [
       {
         "mod": 2,
+        "outside": {
+          "total": 0
+        },
         "total": 0
       },
       {
         "mod": 3,
+        "outside": {
+          "total": 0
+        },
         "total": 0
       },
       {
         "mod": 4,
+        "outside": {
+          "total": 0
+        },
         "total": 0
       },
       {
@@ -1542,6 +1772,9 @@
           }
         ],
         "mod": 5,
+        "outside": {
+          "total": 0
+        },
         "selected": [
           1
         ],
@@ -1597,6 +1830,7 @@
         ]
       ],
       "only_trivial_rational": false,
+      "outside": 8,
       "rows": 188,
       "zero": [
         [
@@ -1630,7 +1864,8 @@
           ]
         ]
       ],
-      "only_trivial_rational": false,
+      "only_trivial_rational": true,
+      "outside": 0,
       "rows": 192,
       "zero": [
         [
@@ -1674,7 +1909,8 @@
           ]
         ]
       ],
-      "only_trivial_rational": false,
+      "only_trivial_rational": true,
+      "outside": 0,
       "rows": 380,
       "zero": [
         [

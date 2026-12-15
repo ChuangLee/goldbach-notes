@@ -10,7 +10,8 @@ import terms
 import withdraw
 
 PUBLIC={'reach','gap','examine','repair','respond','quotient','cheapest','guard',
-        'support','withdraw','survival','joint','closure','retest','resolution','freedom','mixtures'}
+        'support','withdraw','survival','joint','closure','retest','resolution','freedom','mixtures',
+        'tilings','sensor','histogram'}
 
 
 def run(data):
@@ -108,6 +109,19 @@ def desk(db):
         formula=terms.evaluate(db,'term:mixtures51')['value']
         out['tool']['all_mixtures']=dict(rows=len(read['rows']),known=len(read['known']),
                 joint=formula['query'],terms=len(formula['formula']),run='term:mixtures51')
+    if db.execute("select 1 from node where id='term:sensor51'").fetchone():
+        probe=terms.evaluate(db,'term:sensor51')['value']
+        area=terms.evaluate(db,'term:histogram51')['value']
+        hit=next(x for x in probe['periods'] if x['outside']['total'])
+        larger=terms.evaluate(db,'term:reopen51')['value']
+        out['language']['invent']=dict(zero=probe['zero'],nonzero=probe['nonzero'],
+            rule=[hit['mod'],hit['outside']['selected']],run='term:sensor51')
+        out['validation']['after_growth']=dict(answers=larger['bits']['total'],
+            outside=[x['bits']['outside']['total'] for x in (probe,larger)],
+            new_equations=[eq for eq in larger['zero'] if eq not in probe['zero']],
+            run='term:reopen51')
+        out['validation']['larger_domain']=dict(m=area['m'],missing=area['dimension'],
+            generator=area['generator'],run=['term:tilings51','term:histogram51'])
     out['inventory_only']={k:inv.get(k,0) for k in (
         'knowledge','rule','reverse','term','procedure','instrument','il','world','certificate')}
     out['scope']='按声明的接口和世界检验。库存计数不计入已测能力。'
