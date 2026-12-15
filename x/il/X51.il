@@ -51,3 +51,4 @@
 ~ X51 => 可达空间自动给出最低二阶同址乘法。共用未读出的指数干扰后，任意有限次多项式都失败，另读该干扰二阶可行。三个字母未见任务恰要三阶 | was:a8d1eb | outcome:hit | src:experiments/X51/product.json
 ~ X51 => 当前 79 条路径拆成 49 个分量。根读数最少同时撤回 56 项。开放各分支只能到 16，允许同一支撑的分支差可到 8，保留屏蔽前后的实测记录 | was:fc3204 | outcome:mixed | src:experiments/X51/proof.json
 > X51 => 按单条支撑的分支归属先选后问，原 79 支撑树同时达到撤回宽度 8，7 个筛选、73 个单比特答复。九世界隐藏在 69 个恒真问题后给次数下界 | via:fc3204 | src:experiments/X51/isolate.json
+?9 X51 => 现场主树的新支撑被当前最小支撑接口彻底合并，开放任意撤回仍然如此。新增三个局部条件组合至少要三份合取补问 | settle:按十九号计划在双版本差分和全树重算，另在小对象枚举 | src:experiments/X51/nineteenth-plan.json
