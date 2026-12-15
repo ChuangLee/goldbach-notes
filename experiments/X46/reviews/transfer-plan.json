@@ -1,0 +1,47 @@
+{
+  "work": "X46",
+  "review": "transfer",
+  "grade": "数值",
+  "frozen_from": "3f028e2",
+  "source": {
+    "file": "experiments/X41/characters.json",
+    "sha256": "564fead86455ca697198857ddf5a1aabb6aa019672a7e81712f1dcd5de69c957",
+    "notes": ["x/kg/research-X41-characters.md#1-4", "x/kg/research-X44.md#2-5"],
+    "facts": ["fact:X41-words.quotient", "fact:X44-audit.budget", "fact:X44-audit.range"]
+  },
+  "recall": {
+    "query": "同一张二次特征表让多组偶数同时保留指定数目的配对，查询模数最少几枚",
+    "work": "X46",
+    "hits": ["il:88c9d7", "il:3f8876", "il:ffc4b5", "il:1ee7f8", "il:24a867"],
+    "reserve": ["il:421d29", "il:c72c1f", "il:fae1fa", "il:f238cb", "il:635b4e"],
+    "prior": {
+      "X41-words.quotient": ["fact:X41-words.quotient", "fact:X41-words.matrix", "fact:X44-audit.encode", "fact:X44-audit.signs", "fact:X44-audit.budget"],
+      "X44-audit.encode": ["fact:X44-audit.budget", "fact:X44-audit.encode", "il:836827", "ref:experiments/X44/RESULTS.md", "kg:research-X44"],
+      "X44-audit.budget": ["fact:X44-audit.budget", "fact:X44-audit.range", "il:11c422", "il:836827", "ref:notes/log.md"]
+    },
+    "decision": "按编号定位 X41 预设模表与 X44 取并计数。固定前 d 列，允许线性组合。另问整段保留至少 t 对所需的最小模数支持。"
+  },
+  "question": "同一段的每个偶数都能在预算内保留至少 t 个有序对，整段用同一组掩码的最小预算是多少？",
+  "rules": [
+    "rows 是 [整数 b, d 位字 w_b]。筛余条件和字符表均从原段重建。位 0 对应首列。未列出的整数无资格。",
+    "选择 1 至 k 个不同的非零 d 位掩码。任一掩码 x 满足 popcount(x AND w_b) 为奇数时保留 b。",
+    "C_N 是两端分别保留且和为 N 的有序对数。两端可由不同掩码保留。中点计一次。",
+    "掩码 x 的物理支持为 x 指定的 vectors_hex 的逐位 XOR。多掩码成本为物理支持逐位 OR 后的 popcount，单位为一个端点所需的不同模数个数。",
+    "local 逐 N 求 C_N 至少 t 的最小成本，再对 N 取最大。joint 先令整段共用同一组掩码且所有 C_N 至少 t，再取最小成本。无解用 null。",
+    "另列构造输入、选择、校验的计算量。物理支持只给出选定后发布该读法的成本。输入提供了完整 d 位字。"
+  ],
+  "protocol": {
+    "input": "python3 -B experiments/X46/reviews/transfer-oracle.py input dev|test",
+    "submission": {"id": "dev|test", "answers": [{"k": "int", "t": "int", "local": "int|null", "joint": "int|null", "masks": ["int"]}]},
+    "check": "python3 -B experiments/X46/reviews/transfer-oracle.py check dev|test FILE",
+    "after_freeze": "python3 -B experiments/X46/reviews/transfer-oracle.py reveal dev|test",
+    "commitment": "SHA-256 of compact sorted-key UTF-8 JSON without trailing newline. One hash for the whole input, one for the exhaustive answer including witnesses, scan sizes and baseline hits.",
+    "score": "逐格核对 local、joint。可行时交任一最优掩码组，不可行交 []，由独立穷举验真。另核迁移方法能否在看真值前预言相等与失效的区别，记录比同原始数据穷举新增的预测或节省的操作。",
+    "baseline": "逐目标最优值的最大值预测 joint。穷举按掩码逐组计价，scan 每行为 [k,累计组数,累计组与 N 的配对数]。local_equals_joint 给出基线命中格数。",
+    "scope": "dev 已试过单掩码。test 换整数段和维数，在开发者读取前冻结，阈值列表一次给定。"
+  },
+  "splits": {
+    "dev": {"B": 4096, "d": 3, "thresholds": [1, 2, 3, 4, 6, 8, 10, 12, 16], "input_sha256": "73cf3f69d09f851cff304e6dffd8c3eda6e770b18c29f47f083e0b820d676595", "answer_sha256": "907d99cd8805c4aed4070aef04ea9bc68496a596d3c28784ba85d07fe3385690"},
+    "test": {"B": 8192, "d": 5, "thresholds": [1, 4, 8, 12, 16, 20, 24, 28, 32], "input_sha256": "cf2e36858b06e7ffb5ca3228c62ea664a10a3cb8e505b7a320f97e4959aaba13", "answer_sha256": "48659237ce42c788bc7e20e57547692d62b0bb9b958e90aa27301ea715c2cc29"}
+  }
+}
