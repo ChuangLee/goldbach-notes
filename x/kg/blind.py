@@ -11,7 +11,7 @@ import withdraw
 
 PUBLIC={'reach','gap','examine','repair','respond','quotient','cheapest','guard',
         'support','withdraw','survival','joint','closure','retest','resolution','freedom','mixtures',
-        'tilings','sensor','histogram','continuation'}
+        'tilings','sensor','histogram','continuation','bounded'}
 
 
 def run(data):
@@ -131,6 +131,11 @@ def desk(db):
             run=['term:eventual51','term:offset51'])
         out['validation']['all_depths']=dict(N=212,rank=rival['rank'],
             rivals=rival['decision']['cuts'][-1],run='term:allwalks51')
+    if db.execute("select 1 from node where id='term:uniques51'").fetchone():
+        single=terms.evaluate(db,'term:uniques51')['value']
+        out['validation']['no_repetition']=dict(N=212,diameter=single['diameter'],
+            exit_histograms=single['worlds'],run='term:uniques51',
+            next='experiments/X51/branches.py --check')
     out['inventory_only']={k:inv.get(k,0) for k in (
         'knowledge','rule','reverse','term','procedure','instrument','il','world','certificate')}
     out['scope']='按声明的接口和世界检验。库存计数不计入已测能力。'

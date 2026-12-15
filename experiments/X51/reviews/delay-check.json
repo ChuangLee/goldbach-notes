@@ -1,0 +1,200 @@
+{
+  "id": "X51-delay-check",
+  "date": "2026-12-15",
+  "status": "推过",
+  "source": "独立复核。已见题面给出的 W2、W3 上界和 s=3 正密度构造。先算 X52 全图，再取任意无放回子袋。本稿在 X51 副本中，未改共享图谱。",
+  "local": [
+    "git -C /Users/lichuang/.codex/worktrees/gbx51/goldbach-notes show origin/main:experiments/X52/RESULTS.md",
+    "git -C /Users/lichuang/.codex/worktrees/gbx51/goldbach-notes show origin/main:experiments/X52/LIFTS.md",
+    "origin/main=95aa63eef40cbbb4fd599e0017d1afbc96089118。前者读取 §§1–3 与后续有限判据段，后者读取 §§1–4。X50/RESULTS.md §1 核对 S。",
+    "python3 -B x/kg recall '传播白点在全图先定，再从任意匿名子袋测第一轮与后继素数计数' --work X51",
+    "python3 -B x/kg prior 'zero forcing' | 'large sieve' | 'reflected prime' | 'sieve shift'",
+    "il:6640a6 提示首轮全同与二轮可分。fact:M63-cost.miss、survey:M59-reverse、survey:X42-common、survey:X50-window 为邻近入口。"
+  ],
+  "aliases": [
+    "white propagation",
+    "large sieve for missing residues",
+    "multiplicative energy of intervals",
+    "friable linear forms",
+    "smooth numbers and nilsequences",
+    "W-tricked primes",
+    "relative generalized von Neumann",
+    "Selberg upper bound sieve",
+    "adaptive divisibility queries",
+    "Möbius inversion on squarefree divisors"
+  ],
+  "queries": [
+    "Gowers uniformity norm smooth numbers friable numbers positive density quantitative prime factors linear systems nilsequence 2026 arxiv",
+    "smooth numbers in linear forms asymptotic Gowers norms nilsequences weighted smooth numbers significant fraction greatest prime factor",
+    "Lachand smooth numbers finite linear systems mixed primes friables nilsequences arxiv finite complexity primes mixed representation",
+    "Lachand on the representation of friable integers by linear forms Gowers arxiv pdf",
+    "Green Tao linear equations primes appendix generalized von neumann theorem proposition 7.1 convex K pseudorandom majorant W forms arxiv",
+    "analytic large sieve inequality additive e(alpha n) separated fractions N Q squared theorem pdf Kedlaya large sieve inequalities",
+    "Selberg sieve positive quadratic upper bound dimension multiplicative omega lambda G(z) elementary chapter pdf gcd Mertens",
+    "linear equations in primes erratum Green Tao generalized von Neumann Proposition 7.1 error correction transference 2026",
+    "Lachand friable integers linear forms proof mistake erratum smooth numbers higher uniformity Lachand Matthiesen Wang"
+  ],
+  "read": [
+    {
+      "title": "G. Harcos, The additive and multiplicative large sieve inequality",
+      "url": "https://users.renyi.hu/~gharcos/large_sieve.pdf#page=1",
+      "at": "Theorem 1, (1)",
+      "used": "既约模素数非零分数的最小间距给缺类二矩。乘法表的二范数用方盒能量另算。"
+    },
+    {
+      "title": "A. Lachand, On the representation of friable integers by linear forms",
+      "url": "https://arxiv.org/pdf/1609.08872#page=3",
+      "at": "Theorem 1.1 pp.3–4 及 pp.5–6 的归约。原刊 https://www.impan.pl/en/publishing-house/journals-and-series/acta-arithmetica/all/181/2/111290/on-the-representation-of-friable-integers-by-linear-forms 。",
+      "used": "固定系数、两两仿射独立线性式、凸窗、各有界光滑参数。对每个固定 W 的立方各子族使用，得到所有剩余类上的定性 Gowers 小量。",
+      "limit": "该论文的结论没有同时放素数和大因子权，混合需下列主化转移。"
+    },
+    {
+      "title": "L. Matthiesen, M. Wang, Smooth numbers are orthogonal to nilsequences",
+      "url": "https://arxiv.org/pdf/2211.16892#page=5",
+      "at": "p.5 Previous work 段及 p.6 Lachand 的 nilsequence 估计，另读 §1 的 Theorems 1.1, 1.3 适用域。",
+      "used": "密度尺度的大因子条件可用 Lachand。更稀疏的上下两端素因子限制未作为直接输入。"
+    },
+    {
+      "title": "B. Green, T. Tao, Linear equations in primes",
+      "url": "https://arxiv.org/pdf/math/0606088#page=19",
+      "at": "Lemma 4.4 pp.19–20，p.21 Important convention。",
+      "used": "加冗余变量转正规式。w 可趋向无穷并取任意足够慢增长，允许固定 W 后对角选择。"
+    },
+    {
+      "title": "B. Green, T. Tao, Linear equations in primes",
+      "url": "https://arxiv.org/pdf/math/0606088#page=25",
+      "at": "Prop 6.4 p.25、Prop 7.1 p.26、Thm 7.2 p.27，另见 Appendix C。",
+      "used": "同一伪随机主化函数控制常数与有限个经 W 归一的素数权。支撑短端需先截去。相对广义 von Neumann 定理只要求其中一项 Gowers 小。",
+      "limit": "第 7.2 条在该文本按当时条件写出，本文给出直接用 Leng 定理 5 的立方替代。"
+    },
+    {
+      "title": "J. Leng, Efficient Equidistribution of Nilsequences, v5",
+      "url": "https://arxiv.org/pdf/2312.10772#page=6",
+      "at": "Theorem 5，已在同轮 permutation-prior 查阅该原件。",
+      "used": "按固定 W 的任意立方子族取线性型素数渐近。所有大素数上的两两独立给统一尾积。"
+    }
+  ],
+  "unread": [
+    {
+      "url": "https://kskedlaya.org/ant/chap-selberg.html",
+      "reason": "搜索可见，直读失败，未据其断言。正上界权和对角化已在正文 §3.1 给出。"
+    },
+    {
+      "url": "https://kskedlaya.org/ant/chap-largesieve.html",
+      "reason": "未打开，改用 Harcos 的直接陈述。"
+    }
+  ],
+  "findings": [
+    {
+      "at": "(2), (10)",
+      "scope": "W2 任意固定 s 的绝对平均级渐近及全分布联合误差。双线 CRT 消去非对角筛权，限于 N 与另一坐标一起平均。"
+    },
+    {
+      "at": "(3), (4)",
+      "scope": "总量外任意固定次数的自适应 A_d。在极限成本函数中漏掉的最早平方自由数 D 给 e^(−γD) D^(−2+o(1))，全 K 同时加性收敛。"
+    },
+    {
+      "at": "(17), (18)",
+      "scope": "W3 总数在几乎所有偶数上足以恢复到 o(T)，N/log³N 主误差受 3|N 控制，主支含 X52 三点永久白之外的 k>1。"
+    },
+    {
+      "at": "(19)–(21)",
+      "scope": "W3 固定类真下界先提取所有小素数的幂，再要求商素。首漏除数 D 的容量一半等于固定次数最坏误差的主项。固定 s 全系数可由伴边乘数、局部密度和测试方向数还原。"
+    }
+  ],
+  "boundaries": "计算与取袋不可换序。只收费单个除数频次，不把任意线性组合算作一次。正比例下界常数允许依指定密度损失，不能取固定 cT 覆盖几乎所有偶数。未声称有定性混合估计的显式速率。没有逐个偶数的混合下界。",
+  "experiment": {
+    "status": "数值",
+    "method": "标准库。直接构造原始奇数并查集三轮，另筛最大素因子逐点核验。枚举小平方自由除数的有符号交换。2atanh(1/3) 有理上下界夹住 F0 的最大值。scaled_1e14 两端均除以 10^14。",
+    "replay": "python3 -B -c \"import json; x=json.load(open('experiments/X51/reviews/delay-check.json')); exec(x['experiment']['python'])\"",
+    "python": "from collections import Counter\nfrom math import isqrt,gcd,prod\nfrom fractions import Fraction as F\nimport json\n# Pure rational enclosure via 2*atanh(1/3)\nz=24\na=sum(F(2,(2*i+1)*3**(2*i+1)) for i in range(z))\nb=a+F(9,4*(2*z+1)*3**(2*z+1))\nassert b<F(7,10)\ndef prime(n):\n    return n>=2 and all(n%j for j in range(2,isqrt(n)+1))\ndef class_coefficient(s,rho):\n    f=sum(max(F(0),min(F(2,3*s),F(1,2*j-1))-max(F(1,2*s),F(1,2*j+1)))*rho**(j-1) for j in range(1,s+1))\n    return f*prod(F(p-1,p-2) for p in range(3,s+1,2) if prime(p) and s%p==0)\nlow=sum(class_coefficient(s,a) for s in range(3,200,2))\nhigh=sum(class_coefficient(s,b) for s in range(3,200,2))+F(7,10)**100*F(10,18)\nassert high<F(85657,10**6)\nassert class_coefficient(3,b)==2*b/45+b*b/15\ndef hull(x,y):return [int(x*10**14),int(y*10**14)+1]\ndef check(N):\n    # Recreate the original multiplicative table without a primality oracle.\n    parent=list(range(N))\n    def root(x):\n        while parent[x]!=x:\n            parent[x]=parent[parent[x]]\n            x=parent[x]\n        return x\n    odds=range(1,N,2)\n    S=isqrt(N)\n    for u in range(3,S+1,2):\n        for v in range(u,(N-1)//u+1,2):\n            parent[root(u*v)]=root(v)\n    black={root(x) for x in odds if x<=S or N%x==0}\n    depths=[black]\n    for _ in range(3):\n        black=black|{root(N-x) for x in odds if root(x) in black}\n        depths.append(black)\n    # Independently compute largest prime factor by sieving.\n    lp=[1]*N\n    for x in range(2,N):\n        if lp[x]==1:\n            for y in range(x,N,x):\n                lp[y]=x\n    def ok(R): return all(lp[N-m*R]>S for m in range(1,(N-1)//R+1,2))\n    cells=[Counter() for _ in range(3)]\n    k3=Counter()\n    for p in range(N//3+1,N//2):\n        if lp[p]!=p:continue\n        n=N-p\n        Q=lp[n]\n        s=n//Q\n        W1=Q>S\n        W2=W1 and ok(Q)\n        W3=W2 and all(ok(lp[N-m*Q]) for m in range(1,(N-1)//Q+1,2))\n        assert [W1,W2,W3]==[root(p) not in x for x in depths[1:]]\n        assert (s==1)==(lp[n]==n)\n        for c,w in zip(cells,(W1,W2,W3)):\n            if w:c[s]+=1\n        if W3 and s>1:\n            A=[i for i in range(1,(N-1)//Q+1,2) if i!=s]\n            K={i:(N-i*Q)//lp[N-i*Q] for i in A}\n            assert all((j-i)%gcd(K[i],K[j])==0 for i in A for j in A)\n            assert 1+len(A)>=(3*s+2)//4\n            if len(A)==1:\n                assert s==3 and A==[1] and N<5*Q and 9*Q<2*N\n                k3[K[1]]+=1\n    return dict(N=N,tally=[sum(x.values()) for x in cells],central=cells[1][1],s3=cells[1][3],s5=cells[1][5],degree_two_W3=k3)\ndef kernels():\n    tests=0\n    for d in range(3,500,2):\n        P=[p for p in range(3,d+1,2) if d%p==0 and prime(p)]\n        if prod(P)!=d:continue\n        v={s:(-1)**sum(s%p==0 for p in P) for s in range(1,d+1) if d%s==0}\n        for e in range(1,d+1):\n            got=sum(x for s,x in v.items() if s%e==0)\n            assert got==(v[d] if d==e else 0)\n            tests+=1\n    return tests\nprint(json.dumps(dict(upper_scaled_1e14=hull(low,high),s3_scaled_1e14=hull(class_coefficient(3,a),class_coefficient(3,b)),kernel_equalities=kernels(),graph=[check(n) for n in [30004,110332,490854,1155000,1155002]]),sort_keys=True))",
+    "result": {
+      "graph": [
+        {
+          "N": 30004,
+          "central": 83,
+          "degree_two_W3": {
+            "1": 2,
+            "3": 2
+          },
+          "s3": 28,
+          "s5": 6,
+          "tally": [
+            375,
+            120,
+            87
+          ]
+        },
+        {
+          "N": 110332,
+          "central": 205,
+          "degree_two_W3": {
+            "1": 6,
+            "3": 3,
+            "5": 1,
+            "7": 2
+          },
+          "s3": 75,
+          "s5": 13,
+          "tally": [
+            1193,
+            302,
+            218
+          ]
+        },
+        {
+          "N": 490854,
+          "central": 1988,
+          "degree_two_W3": {},
+          "s3": 0,
+          "s5": 155,
+          "tally": [
+            5551,
+            2150,
+            1988
+          ]
+        },
+        {
+          "N": 1155000,
+          "central": 5209,
+          "degree_two_W3": {},
+          "s3": 0,
+          "s5": 0,
+          "tally": [
+            12369,
+            5225,
+            5209
+          ]
+        },
+        {
+          "N": 1155002,
+          "central": 1467,
+          "degree_two_W3": {
+            "1": 39,
+            "3": 23,
+            "5": 6,
+            "7": 2,
+            "13": 1,
+            "21": 1
+          },
+          "s3": 523,
+          "s5": 90,
+          "tally": [
+            10401,
+            2133,
+            1542
+          ]
+        }
+      ],
+      "kernel_equalities": 51081,
+      "s3_scaled_1e14": [
+        6283674228609,
+        6283674228610
+      ],
+      "upper_scaled_1e14": [
+        8565626281832,
+        8565626281833
+      ]
+    }
+  }
+}

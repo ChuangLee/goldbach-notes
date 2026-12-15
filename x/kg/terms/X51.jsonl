@@ -62,3 +62,7 @@
 ["term:offset51","continuation",["term:tails51"],"recover one block at every order",null,"one shifted residue is an affine copy of the goal",["il:88f4b3"]]
 ["term:exits51","json",[],"N=212, repeat either kind of walk",{"file":"experiments/X51/exits.json","sha256":"cb5301183485927a07dbdecc337dd54ddc05bc631df80a94efe0a740d3b29b3e"},null,["il:88f4b3"]]
 ["term:allwalks51","continuation",["term:exits51"],"all lengths and mixtures of central primes",null,"allow a gate at a single address",["il:88f4b3"]]
+["term:pairsites51","json",[],"N=212, one copy per center p",{"file":"experiments/X51/white-input.json","sha256":"b610df071285e93836c140481880608415b19376fdd1d09c79efaacd51e268f3"},null,["il:6f742b"]]
+["term:exitmoments51","take",["term:pairsites51"],"capacities and at most one black exit",[0],null,["il:6f742b"]]
+["term:pairedgoal51","take",["term:pairsites51"],"zero exits on two-vertex components",[1],null,["il:6f742b"]]
+["term:uniques51","bounded",["term:exitmoments51","term:pairedgoal51"],"one copy per center p",null,"increase the total exit budget",["il:6f742b"]]
