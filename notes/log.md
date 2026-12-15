@@ -2338,3 +2338,9 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [推过] [全盘困难](../x/kg/research-X52.md)按 22 支和 79 组条件重排。保留内部和与积，冻结小因子与 N 的因子。每个非零有理变形都在最小非零改变量处给真素对。[有限传播](../experiments/X52/RESULTS.md)以 t=loglog N 计，ceil(10t) 轮后白色地址数超过可有理变形支撑的部分 ≪N exp(−ct²)，ceil(log N/t) 轮后 ≪N exp(−c log N/t)，逐点待复核。下一轮白数大于两倍本轮白色合数数即可。[反向](../experiments/X52/LIFTS.md)一族素数链给每个固定轮数和每个 3 进精度无穷多漏项。
 
 [数值] 小偶数 786/796 通过有限判据，另六个真实输入在 j=2 全过。同一配对类型表及逐对真素数信息仍可容纳不同的黑化时间。[灵感] 主攻 U 的逐点下界。先查同一地址被多个源染黑时，哪些重合由仿射恒等强制，哪些只在单个输入成立。对手再保留前两轮时间。复现 `sh experiments/X52/replay.sh`，单例 `python3 -B experiments/X52/probe.py 34 52 682 110332`，交叉检查 `python3 x/kg prior X52-motion`。
+
+### [B] X53 · 单点缺失、跨段误差与固定反射谱，bus 337、338
+
+[推过] [全局取舍](../x/kg/research-X53.md)。整数完全乘法权隐藏指定和，k 阶单位入射预定表最坏幂 2k/(3k+1)。仅多给一张二倍表升至 (k+1)/(k+2)。[半区延拓](../experiments/X53/THRESHOLD.md) 的最坏放大与 1+exp(2T)/t 同阶，t=loglog B，前半均方根误差≤T/√t，T≤K log t。提取[联合截断二阶估计](../experiments/X53/HILBERT.md)与一次凸拟合。旧素点的反射谱高档离散，精确重数可由短倍数计算。全区间标定后 g(3)+g(5)=2g(2) 给 [5Q≤2D+3P](../experiments/X53/GAP.md)。如何独立取得 5Q>2D 仍开放。
+
+[数值] N=20020，去掉 329 个真对行后旧 Gram 逐项相同。近一 125 个，超一 2 个。合数极值加一条条件降到 .4。小规模失配与两批平方根素数的反例见 [CHECKS](../experiments/X53/CHECKS.md)。[灵感] 换向合数进位、单目标剩余类是否容许真实子表互换、保密抽样与预定表的次序。复现 `sh experiments/X53/replay.sh`、`python3 x/kg prior X53-transfer`、`python3 x/kg think review X53-transfer`。

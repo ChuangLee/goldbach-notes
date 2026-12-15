@@ -378,6 +378,30 @@
 "round": "X52",
 "adv": "blind",
 "dropped_parents": []
+},
+{
+"id": "AG53",
+"round": "X53",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "AGbase",
+"round": "X53",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "AGineq",
+"round": "X53",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "AGexcess",
+"round": "X53",
+"adv": "blind",
+"dropped_parents": []
 }
 ],
 "no_adv": []
