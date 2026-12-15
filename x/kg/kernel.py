@@ -119,7 +119,25 @@ def decode_body(kind,body,strip):
     return json.loads(body[0])
 
 
-def heading(rows,papers='all',reuse=False):
+def scope_key(value,seen,slot):
+    """A leading '=' escapes itself. Only scopes are interned here."""
+    first=seen.setdefault(value,slot)
+    if first!=slot and len(value.encode())>len(str(first))+1:
+        return '='+str(first)
+    return '='+value if value.startswith('=') else value
+
+
+def expand_scope(value,slots):
+    if not value.startswith('='):
+        return value
+    if value.startswith('=='):
+        return value[1:]
+    if not re.fullmatch(r'=(0|[1-9]\d*)',value) or int(value[1:]) not in slots:
+        raise ValueError('unknown fact scope')
+    return slots[int(value[1:])]
+
+
+def heading(rows,papers='all',reuse=False,scopes=False):
     meta=dict(tier='mind',id=terms.digest(rows),rows=len(rows),
                 counts=dict(Counter(flip(KINDS)[k.split(':')[0]+':'] for k,v,e in rows)),
                 edges=dict(Counter(r for k,v,edges in rows for r,u in edges)),
@@ -128,6 +146,8 @@ def heading(rows,papers='all',reuse=False):
               grade=flip(GRADE),rel=flip(REL),access=flip(ACCESS),status=flip(STATUS),guard=flip(GUARD),edge=flip(STEPS))
     if reuse:
         meta['same_paper_fields']='=slot copies access, borrow and gap only. ID and edges stay local.'
+    if scopes:
+        meta['same_scope']='A fact scope =slot copies that earlier scope. == escapes a leading =.'
     if papers!='all':
         if papers not in PAPERS or any(k.startswith('paper:') and v[0] not in PAPERS[papers]
                                        for k,v,_ in rows):
@@ -147,7 +167,8 @@ def render(graph,budget=900000,papers='all'):
     # Large bibliographic searches can have thousands of different titles
     # with the same pending verdict. Keep every address and every source edge.
     seen={}
-    header=heading(rows,papers,True)
+    scopes={}
+    header=heading(rows,papers,True,True)
     lines=['#'+terms.code(header)]
     for (kind,prefix,strip),block in groups.items():
         for i,(k,val,edges) in enumerate(block):
@@ -166,6 +187,8 @@ def render(graph,budget=900000,papers='all'):
                 fields[0]=str(ordinal[k])+sub[6:]+fields[0]
             else:
                 fields=encode_body(kind,val,strip)
+                if kind=='knowledge':
+                    fields[1]=scope_key(fields[1],scopes,ordinal[k])
                 if kind=='paper':
                     first=seen.setdefault(tuple(fields),ordinal[k])
                     if first!=ordinal[k]:
@@ -192,6 +215,7 @@ def parse(data):
             import lexicon
             data=lexicon.expand(data)
         rows=[]
+        scopes={}
         lines=data.split('\n')
         if not lines[0].startswith('#') or lines[-1]:
             raise ValueError('missing packet boundary')
@@ -224,6 +248,9 @@ def parse(data):
                 if ''.join(k+i for k,i in parts)!=tail:
                     raise ValueError('invalid short edge')
                 links=[[flip(STEPS)[k],int(i)] for k,i in parts]
+            if kind=='knowledge' and 'same_scope' in meta:
+                body[1]=expand_scope(body[1],scopes)
+                scopes[len(rows)]=body[1]
             if kind=='paper' and 'same_paper_fields' in meta and body[0].startswith('='):
                 if len(body)!=1 or not re.fullmatch(r'=(0|[1-9]\d*)',body[0]):
                     raise ValueError('invalid paper field reference')
@@ -245,7 +272,8 @@ def parse(data):
                 v[2]['was']=' '.join(s[3:] for s in refs)
             for e in edges:
                 e[1]=rows[e[1]][0]
-        if len({r[0] for r in rows})!=len(rows) or heading(rows,meta.get('papers','all'),'same_paper_fields' in meta)!=meta:
+        if len({r[0] for r in rows})!=len(rows) or heading(
+                rows,meta.get('papers','all'),'same_paper_fields' in meta,'same_scope' in meta)!=meta:
             raise ValueError('missing or modified decision or address')
         return meta,rows
     except (IndexError,KeyError,TypeError,AttributeError) as exc:

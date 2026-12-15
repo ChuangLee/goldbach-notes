@@ -204,12 +204,15 @@ def fold_decisions(header,names,labels,data):
     if len(keys)>len(ascii_letters):
         raise ValueError('too many IL keys to fold')
     field=dict(zip(keys,ascii_letters))
+    scopes={}
     info=dict(header,fold=1,grade=kernel.flip(kernel.GRADE),rel=kernel.flip(kernel.REL),
               keys=kernel.flip(field),check=terms.digest(data),
+              same_scope='Fact scope =N repeats scope at zero-based data row N. == escapes leading =.',
               fields='>prefix TAB columns, suffix TAB body. IL grade SP claim then TAB key+value. '
                      'fact grade+rel SP statement TAB scope [TAB supersedes]. Escaped as in JSON '
                      'for backslash/tab/CR/LF. Other bodies JSON.')
     parts=['#'+code(info)]
+    slot=0
     for kind,p in names.items():
         prefix=None
         for k,v in data.items():
@@ -225,14 +228,17 @@ def fold_decisions(header,names,labels,data):
                 g,s,f=v
                 body=g+' '+kernel.esc(s)+''.join('\t'+field[key]+kernel.esc(a) for key,a in sorted(f.items()))
             elif kind=='knowledge':
-                body='\t'.join(kernel.encode_body(kind,v,''))
+                columns=kernel.encode_body(kind,v,'')
+                columns[1]=kernel.scope_key(columns[1],scopes,slot)
+                body='\t'.join(columns)
             else:
                 body=code(v)
             parts.append(k[len(prefix):]+'\t'+body)
+            slot+=1
     return '\n'.join(parts)+'\n'
 
 
-def unfold_decision(prefix,body,head):
+def unfold_decision(prefix,body,head,scopes,slot):
     import kernel
     if prefix=='il:':
         row,*meta=body.split('\t')
@@ -246,6 +252,11 @@ def unfold_decision(prefix,body,head):
         return [g,kernel.unesc(s),fields]
     if prefix.startswith('fact:'):
         fields=body.split('\t')
+        if len(fields) not in (2,3):
+            raise ValueError('missing fact scope')
+        if 'same_scope' in head:
+            fields[1]=kernel.expand_scope(fields[1],scopes)
+            scopes[slot]=fields[1]
         result=kernel.decode_body('knowledge',fields,'')
         if fields!=kernel.encode_body('knowledge',result,''):
             raise ValueError('invalid fact')
@@ -261,6 +272,7 @@ def read_decisions(text):
     if head['tier'] not in ('claims','decisions'):
         raise ValueError('expected decisions')
     entries={}
+    scopes={}
     prefix=None
     for line in lines[1:-1]:
         k,body=line.split('\t',1)
@@ -269,7 +281,7 @@ def read_decisions(text):
             continue
         if not prefix or not k or prefix+k in entries:
             raise ValueError('bad or repeated decision')
-        row=unfold_decision(prefix,body,head) if head.get('fold')==1 else decode(body)
+        row=unfold_decision(prefix,body,head,scopes,len(entries)) if head.get('fold')==1 else decode(body)
         if not isinstance(row,list):
             raise ValueError('malformed decision')
         entries[prefix+k]=row

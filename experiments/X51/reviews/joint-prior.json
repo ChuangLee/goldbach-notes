@@ -1,0 +1,259 @@
+{
+  "id": "X51-joint-prior",
+  "date": "2026-12-16",
+  "status": "证过",
+  "proof": "joint-prior.md",
+  "question": "共享位的联合敏感神经复形及单正项宽度受限时的上下文位数。",
+  "local": [
+    "python3 -B x/kg recall '共同翻转同一个布尔位同时改变哪些目标，敏感区为偏序凸集，合并可见面需要多少上下文位' --work X51",
+    "python3 -B x/kg prior 'neural codes'",
+    "python3 -B x/kg prior 'nerve'",
+    "python3 -B x/kg prior 'order convex'",
+    "python3 -B x/kg prior 'boolean derivative'",
+    "python3 -B x/kg prior 'Sperner'",
+    "python3 -B x/kg prior 'two largest levels'",
+    "python3 -B x/kg prior 'k-generator'",
+    "python3 -B x/kg prior 'disjoint union generators'",
+    "python3 -B x/kg prior 'set basis'"
+  ],
+  "queries": [
+    "\"order-convex\" \"monotone\" Boolean function derivative positive negative sensitivity poset convex sets boundary Boolean lattice influence game pivotal coalitions",
+    "neural codes convex codes simplicial complexes \"order convex\" boolean lattice poset embedding minimum boolean dimension nerve code realization",
+    "\"Boolean derivative\" \"convex\" monotone functions positive boolean function boolean lattice derivatives monotone partial derivative order convex",
+    "\"convex\" pivotal \"swings\" simple game characterization arbitrary sets swings coalition order convex monotone families power index",
+    "Erdos result sum of k largest binomial coefficients chain free Boolean lattice k Sperner theorem proof original arxiv",
+    "realization \"nerve\" order convex sets poset Boolean lattice simplicial complex embedding nerves discrete convex sets",
+    "\"simultaneously pivotal\" monotone Boolean functions multioutput joint sensitivity pivotal sets common influence voter",
+    "\"order-convex\" \"VC-dimension\" posets convex sets concepts Boolean lattice combinatorial convexity dimension convex independence",
+    "\"convex sets\" \"poset\" \"VC dimension\" chains independent subsets order-convex antichain poset interval convexity",
+    "\"convexity\" \"convex independence\" poset order convexity maximum independent sets Boolean lattice longest chain 2 independent order convex sets",
+    "simplicial complex every simplicial complex realized as \"neural code\" convex nerve dimension maximal codewords Curto arxiv",
+    "\"2-monotone\" \"Boolean\" interval functions 0 1 0 convex set 2-monotonicity theorem difference monotone functions Boolean lattice order alternation 2-monotone",
+    "\"order convex\" \"difference\" monotone Boolean functions k-monotone learning maximum k chain free families",
+    "\"Sperner\" \"largest\" chain-free Erdős k largest binomial coefficients theorem arxiv k-Sperner k+1-chain linear poset",
+    "cover free family d=2 disjunct strong superimposed codes k-disjunct random binary matrices pdf group testing arxiv",
+    "\"Helly number\" \"order convexity\" posets convex sets order-convex distributive lattice",
+    "\"Helly number\" \"order-convex\" posets chains poset convex hull extremal convexity Helly number Boolean lattices",
+    "\"Helly number\" nerve complexes facets universal \"simplicial complex\" Helly faces realization every complex convex family representable number of facets",
+    "\"Helly number\" poset \"order convex\" Caratheodory rank independent sets chain abstract convexity poset interval convexities",
+    "\"Helly number\" \"order convexity\" lattice graph interval convexity Dilworth order-convex sets Helly theorem order convex hull",
+    "\"Helly number\" simplicial complexes \"facets\" \"nerve\" convex representability any complex with at most facets intersection closure Helly dimension",
+    "\"Helly number\" \"free set\" convex geometries Edelman Jamison Helly dimension free sets finite convex geometry poset",
+    "\"convex geometries\" \"Helly number\" \"free\" largest free sets Edelman Jamison convex shelling interval poset order convexity",
+    "\"k-monotone\" \"parity\" functions chain monotone negations 2-monotone Boolean function testing Grigorescu representation theorem arxiv",
+    "\"maximal codewords\" convex embeddings nerve intersection complete maximal codeword minimum embedding dimension convex codes Jeffs arxiv",
+    "\"Boolean derivative\" influence coherent systems binary structure function Birnbaum importance pivotal components monotone differential probability derivative pdf",
+    "Jamison \"Helly number\" \"free sets\" 1982 convex geometry theorem 7 order convexity posets antimatroids poset width",
+    "Jamison \"Helly\" \"order convexity\" poset Helly number extremal free sets convex geometries antichains order convex alignment",
+    "\"free sets\" \"order convex\" poset Helly number \"antichain\" poset convex geometries order convexity width maximum free sets",
+    "\"convex subsets\" poset order convexity Helly number width Dilworth Helly numbers ordered sets anti-exchange antichain poset",
+    "\"Helly\" \"poset convexity\" order convexity antichains convex geometries maximum free subsets Dilworth width poset",
+    "Monotone 3 SAT NP complete Orlin Gold 3SAT all positive all negative clause at most size two Schaefer deterministic pdf monotone 3 Sat arxiv",
+    "polynomial 2SAT satisfiability problem Krom 3SAT NP completeness 2SAT Schaefer dichotomy POSITIVE clauses NEGATIVE clauses lecture notes pdf",
+    "Monotone SAT (2,3) monotone positive size 2 negative size 3 NP complete clauses 2-and-3 Schaefer arxiv",
+    "\"Pierre Duchet\" Convexity survey abstract convexity \"WSAA\" 1986 Helly finite graph separation",
+    "k generating family unions k sets may overlap k union generators n disjoint unions Frein Lévêque Sebő Ellis generators Boolean lattice Conjecture overlap Yao",
+    "\"k-generator\" Boolean lattice \"disjoint\" \"without\" generators conjecture n sets union overlapping Frein Ellis arxiv",
+    "\"k-basis\" \"k-generator\" sets union at most k non-disjoint subsets Boolean lattice bases unions Erdős OR union generator recent 2025 2026",
+    "\"k-union\" \"generators\" all subsets Boolean cube unions k sets k-generating families OR basis Alon existential stable lower bound",
+    "\"2-base\" \"Ellis\" \"Sudakov\" Frein Erdős subsets 2026 k-bases all generating bounded unions not necessarily disjoint conjecture solved",
+    "\"Frein\" \"Lévêque\" \"Sebő\" bounded unions k-generator conjecture solved 2025 2026 2-base Erdős problem arbitrary unions arxiv",
+    "site:erdosproblems.com union two sets family n sets all subsets 2^n/2 Ellis Sudakov base Frein not necessarily disjoint generator"
+  ],
+  "read": [
+    {
+      "id": "X51-joint-jw",
+      "title": "Robert E. Jamison-Waldner · Partition Numbers for Trees and Ordered Sets",
+      "url": "https://msp.org/pjm/1981/96-1/pjm-v96-n1-p10-s.pdf#page=23",
+      "locator": "Pacific J. Math. 96(1), 1981，p.127 Theorems 7–8，§6 Ordered sets，pp.136–137 Proposition 14，L603–660, 878–886, 1054–1072",
+      "borrow": "有限 ED 几何 Helly 数等于最大自由集大小。幂集偏序的秩与 Helly 数均为升一维中项。",
+      "gap": "已覆盖核心数值和一般收缩。翻译成同一输入的联合敏感性、正项宽度代价另需处理。",
+      "access": "text",
+      "links": {
+        "input": [
+          "X51"
+        ]
+      },
+      "aliases": [
+        "https://msp.org/pjm/1981/96-1/pjm-v96-n1-p10-s.pdf#page=14"
+      ]
+    },
+    {
+      "id": "X51-joint-ej",
+      "title": "Edelman & Jamison · The theory of convex geometries",
+      "url": "https://www.researchgate.net/profile/Paul-Edelman/publication/225269790_The_theory_of_convex_geometries/links/54eb2a300cf2f7aa4d5a6ff5/The-theory-of-convex-geometries.pdf#page=13",
+      "locator": "§3 order convex alignment，式 (††) L187–192；p.259 Theorem 4.6 L320–321",
+      "borrow": "偏序凸包的区间并公式、极点和一般 Helly 数定理，回指 [27, Th.7]。",
+      "gap": "自由集须整集及所有子集都凸，只禁止三点链在一般偏序不足。",
+      "access": "text",
+      "links": {
+        "method": [
+          "X51"
+        ]
+      }
+    },
+    {
+      "id": "X51-joint-dz",
+      "title": "Pierre Duchet · Convexity in combinatorial structures",
+      "url": "https://dml.cz/bitstream/handle/10338.dmlcz/701901/WSAA_14-1986-1_21.pdf#page=9",
+      "locator": "1987 §4.2, §5.4，L153–161, 298",
+      "borrow": "再核抽象凸几何的 Helly 数与 clique。",
+      "gap": "该稿 free 与 clique 术语分别用在独立与全子集凸，引用依具体定义。",
+      "access": "text",
+      "links": {
+        "method": [
+          "X51"
+        ]
+      }
+    },
+    {
+      "id": "X51-joint-kmon",
+      "title": "Canonne, Grigorescu, Guo, Kumar & Wimmer · Testing k-Monotonicity. The Rise and Fall of Boolean Functions",
+      "url": "https://theoryofcomputing.org/articles/v015a001/v015a001.pdf#page=2",
+      "locator": "Theory of Computing 15(1), 2019 §1 L40–43",
+      "borrow": "精确定义代 k=2 禁止上升链上出现 101。",
+      "gap": "研究的是测试单函数性质，未定联合神经复形。",
+      "access": "text",
+      "links": {
+        "method": [
+          "X51"
+        ]
+      }
+    },
+    {
+      "id": "X51-joint-neuro3",
+      "title": "Johnston, Shiu & Spinner · Neural codes with three maximal codewords. Convexity and minimal embedding dimension",
+      "url": "https://arxiv.org/pdf/2008.13192#page=3",
+      "locator": "arXiv:2008.13192 pp.2–3 Definition 2.6 后 L84–93",
+      "borrow": "码的下闭包由极大码字完全确定。",
+      "gap": "文章主问题为欧氏开凸集逐码字实现，条件和度量不同。",
+      "access": "preprint",
+      "links": {
+        "method": [
+          "X51"
+        ]
+      }
+    },
+    {
+      "id": "X51-joint-birn",
+      "title": "Zaitseva, Levashenko & Kostolny · Application of logical differential calculus and binary decision diagram in importance analysis",
+      "url": "https://pdfs.semanticscholar.org/4598/10ace40a3b79e4608c57a6840bdede19ec05.pdf#page=5",
+      "locator": "2015，Definition 1 L377–380 及相邻例子",
+      "borrow": "直接偏布尔导数记录一个输入改变时输出发生指定翻转。",
+      "gap": "重要性计数聚合单目标，不能据此恢复各目标同址交集。",
+      "access": "text",
+      "links": {
+        "method": [
+          "X51"
+        ]
+      }
+    },
+    {
+      "id": "X51-joint-sper",
+      "title": "Gerbner, Methuku & Tompkins · Intersecting P-free families",
+      "url": "https://arxiv.org/pdf/1506.00864#page=2",
+      "locator": "arXiv:1506.00864 p.2 Theorem 2 引 Erdős，L47–54",
+      "borrow": "无 k+1 链的族不超过 k 个最大层之和。",
+      "gap": "用 k=2 只需通用上界；正文另有交集条件的结果未使用。",
+      "access": "preprint",
+      "links": {
+        "input": [
+          "X51"
+        ]
+      }
+    },
+    {
+      "id": "X51-joint-gtest",
+      "title": "Mahajan & Chopra · Two Exact Values and an All-Dimensions Upper Bound for Binary 2-Cover-Free Families",
+      "url": "https://oeis.org/A286874/a286874_1.pdf#page=1",
+      "locator": "稿本 2026，L30–39，定义段",
+      "borrow": "二覆盖自由族的标准量词。",
+      "gap": "只用定义，未引用其精确数值或验证计算。",
+      "access": "preprint",
+      "links": {
+        "method": [
+          "X51"
+        ]
+      }
+    },
+    {
+      "id": "X51-joint-csp",
+      "title": "Cornell CS6810 · CSP notes, Dichotomy in Boolean CSPs",
+      "url": "https://courses.cs.cornell.edu/cs6810/2023fa/CSP.pdf#page=10",
+      "locator": "§6 Theorem 6.1 L269–277",
+      "borrow": "2-CNF 分支和布尔 CSP 分界。",
+      "gap": "讲义全零分支文字有误，不依赖该处；难侧直接给规约。",
+      "access": "secondary",
+      "links": {
+        "method": [
+          "X51"
+        ]
+      }
+    },
+    {
+      "id": "X51-joint-sat",
+      "title": "Janosch Döcker · Monotone 3-Sat-(2,2) is NP-complete",
+      "url": "https://arxiv.org/abs/1912.08032",
+      "locator": "arXiv:1912.08032 摘要 L0–4",
+      "borrow": "即使限制字面出现次数，单调三子句 SAT 仍有强困难先例。",
+      "gap": "(2,2) 计出现次数，与题中 DNF 项数和项宽不同。",
+      "access": "abstract",
+      "links": {
+        "countermodel": [
+          "X51"
+        ]
+      }
+    },
+    {
+      "id": "X51-joint-flo",
+      "title": "Frein, Lévêque & Sebő · Generating All Sets With Bounded Unions",
+      "url": "https://pagesperso.g-scop.grenoble-inp.fr/~seboa/sebo_files/papers/combprobcomp08diversity.pdf#page=3",
+      "locator": "Combin. Probab. Comput. 17 (2008) pp.641–644，§1 Theorem 1.1、§2 Conjectures 2.1–2.2，L15–39,82–114",
+      "borrow": "平衡分块、互不交约束与可重叠版本。",
+      "gap": "全子集生成比只需每对互补至少精确一方更强。",
+      "access": "text",
+      "links": {
+        "method": [
+          "X51"
+        ]
+      },
+      "aliases": [
+        "https://www.cambridge.org/core/journals/combinatorics-probability-and-computing/article/abs/generating-all-sets-with-bounded-unions/0978B3363E223E29CF8704A185EDE55F"
+      ]
+    },
+    {
+      "id": "X51-joint-es",
+      "title": "Ellis & Sudakov · Generating all subsets of a finite set with disjoint unions",
+      "url": "https://people.math.ethz.ch/~sudakovb/disjoint-unions.pdf#page=2",
+      "locator": "JCTA 118 (2011) pp.2319–2320，Conjectures 1–3，Theorems 4–5 及计数下界 L39–90",
+      "borrow": "k-base 允许重叠，k-generator 要求不交；分块上界和二项计数法。",
+      "gap": "精确定理 4–5 的大规模结论限 k-generator。此处所需下界涉及可重叠基和附加共存约束。",
+      "access": "text",
+      "links": {
+        "input": [
+          "X51"
+        ]
+      }
+    }
+  ],
+  "pending": [
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6768430/",
+      "title": "On open and closed convex codes",
+      "locator": "检索线索，PMC 打开为验证码页",
+      "gap": "未读，不引结论。"
+    },
+    "未全面追溯近期 k-base 猜想进展。只按已读论文陈述当时命题。"
+  ],
+  "experiment": {
+    "run": "python3 -B -c 'import json;exec(json.load(open(\"experiments/X51/reviews/joint-prior.json\"))[\"experiment\"][\"python\"])'",
+    "python": "from itertools import combinations\nfrom collections import Counter\nout=Counter()\nfor n in range(1,6):\n    edges=list(combinations(range(n),2))\n    B=range(1<<n)\n    for mask in range(1<<len(edges)):\n        R={(i,i) for i in range(n)}|{p for j,p in enumerate(edges) if mask>>j&1}\n        if any((a,d) not in R for a,b in R for c,d in R if b==c): continue\n        I={(a,b):sum(1<<z for z in range(n) if (a,z) in R and (z,b) in R) for a,b in R}\n        def cl(s):\n            y=0\n            for (a,b),interval in I.items():\n                if (s>>a)&(s>>b)&1:y|=interval\n            return y\n        def witness(s):\n            meet=(1<<n)-1\n            for i in range(n):\n                if s>>i&1:meet &= cl(s^(1<<i))\n            return meet==0\n        def free(s):\n            return not any((s>>a)&(s>>b)&1 and bin(interval).count(\"1\")>2 for (a,b),interval in I.items())\n        def local(s):\n            for z in range(n):\n                lo=sum((a,z) in R and a!=z for a in range(n) if s>>a&1)\n                hi=sum((z,a) in R and a!=z for a in range(n) if s>>a&1)\n                if min(lo,hi)>(0 if s>>z&1 else 1):return False\n            return True\n        assert all(witness(s)==local(s) for s in B if s)\n        assert max(bin(s).count(\"1\") for s in B if witness(s))==max(bin(s).count(\"1\") for s in B if free(s))\n        out[n]+=1\nprint(dict(out))\n",
+    "expected": {
+      "1": 1,
+      "2": 2,
+      "3": 7,
+      "4": 40,
+      "5": 357
+    }
+  }
+}

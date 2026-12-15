@@ -9,6 +9,17 @@ import terms
 
 
 class ExactPackets(unittest.TestCase):
+    def test_repeated_scopes(self):
+        a=kernel.scope_key('=2500',{},1)
+        self.assertEqual(kernel.expand_scope(a,{}),'=2500')
+        seen={}
+        self.assertEqual(kernel.scope_key('longer',seen,3),'longer')
+        self.assertEqual(kernel.scope_key('longer',seen,5),'=3')
+        self.assertEqual(kernel.expand_scope('=3',{3:'longer'}),'longer')
+        for bad in ['=','=-1','=03','=3','=nonfact']:
+            with self.assertRaises(ValueError):
+                kernel.expand_scope(bad,{})
+
     def test_independent_paper_addresses(self):
         graph=sqlite3.connect(':memory:')
         self.addCleanup(graph.close)
