@@ -1,0 +1,222 @@
+{
+  "frequency": [
+    {
+      "box": [
+        6,
+        8
+      ],
+      "last": 20,
+      "frequencies": 960,
+      "distinct_products": 27,
+      "tuples": 48,
+      "max_multiplicity": 4,
+      "half_circle_dense_points": 15,
+      "max_small_denominator": 4,
+      "max_scaled_error": 6,
+      "max_witness": [
+        6,
+        2,
+        477,
+        21
+      ],
+      "moving_frequencies_missed": 18
+    },
+    {
+      "box": [
+        11,
+        12
+      ],
+      "last": 29,
+      "frequencies": 3828,
+      "distinct_products": 58,
+      "tuples": 132,
+      "max_multiplicity": 5,
+      "half_circle_dense_points": 19,
+      "max_small_denominator": 4,
+      "max_scaled_error": 6,
+      "max_witness": [
+        6,
+        3,
+        1278,
+        55
+      ],
+      "moving_frequencies_missed": 91
+    },
+    {
+      "box": [
+        7,
+        8,
+        9
+      ],
+      "last": 31,
+      "frequencies": 15624,
+      "distinct_products": 92,
+      "tuples": 504,
+      "max_multiplicity": 19,
+      "half_circle_dense_points": 58,
+      "max_small_denominator": 8,
+      "max_scaled_error": 20,
+      "max_witness": [
+        20,
+        4,
+        3911,
+        203
+      ],
+      "moving_frequencies_missed": 420
+    },
+    {
+      "box": [
+        6,
+        9,
+        10,
+        11
+      ],
+      "last": 41,
+      "frequencies": 243540,
+      "distinct_products": 336,
+      "tuples": 5940,
+      "max_multiplicity": 111,
+      "half_circle_dense_points": 309,
+      "max_small_denominator": 13,
+      "max_scaled_error": 13532,
+      "max_witness": [
+        13532,
+        1,
+        13532,
+        2413
+      ],
+      "moving_frequencies_missed": 0
+    }
+  ],
+  "labels": [
+    {
+      "N": 30030,
+      "role": "wheel",
+      "prime_band": [
+        3,
+        47
+      ],
+      "k": 2,
+      "rows": 7507,
+      "prime_pairs": 846,
+      "after": 0,
+      "changed": 1692,
+      "true": {
+        "cells": 4033,
+        "singletons": 3347,
+        "exact_tv": "36209890/56355049",
+        "tv": 0.6425314260661897,
+        "large_groups": 55,
+        "large_rows": 1472,
+        "large_tv": 0.3562782752
+      },
+      "swapped": {
+        "cells": 4033,
+        "singletons": 3347,
+        "exact_tv": "72411867/112710098",
+        "tv": 0.6424612194020096,
+        "large_groups": 55,
+        "large_rows": 1472,
+        "large_tv": 0.3452612254
+      },
+      "tv_change_bound": "1692/7507"
+    },
+    {
+      "N": 524288,
+      "role": "power",
+      "prime_band": [
+        3,
+        47
+      ],
+      "k": 2,
+      "rows": 131072,
+      "prime_pairs": 2230,
+      "after": 0,
+      "changed": 4460,
+      "true": {
+        "cells": 70946,
+        "singletons": 59311,
+        "exact_tv": "10761249901/17179869184",
+        "tv": 0.6263871852424927,
+        "large_groups": 1002,
+        "large_rows": 28424,
+        "large_tv": 0.2776383221
+      },
+      "swapped": {
+        "cells": 70946,
+        "singletons": 59311,
+        "exact_tv": "21529689765/34359738368",
+        "tv": 0.6265964407066349,
+        "large_groups": 1002,
+        "large_rows": 28424,
+        "large_tv": 0.2775888004
+      },
+      "tv_change_bound": "1115/32768"
+    },
+    {
+      "N": 1000034,
+      "role": "holdout-large-band",
+      "prime_band": [
+        7,
+        89
+      ],
+      "k": 3,
+      "rows": 250009,
+      "prime_pairs": 4540,
+      "after": 0,
+      "changed": 9080,
+      "true": {
+        "cells": 150990,
+        "singletons": 135652,
+        "exact_tv": "52057026445/62504500081",
+        "tv": 0.8328524566637434,
+        "large_groups": 1843,
+        "large_rows": 46258,
+        "large_tv": 0.6432756435
+      },
+      "swapped": {
+        "cells": 150990,
+        "singletons": 135652,
+        "exact_tv": "468382908764/562540500729",
+        "tv": 0.832620776916541,
+        "large_groups": 1843,
+        "large_rows": 46258,
+        "large_tv": 0.6432750633
+      },
+      "tv_change_bound": "9080/250009"
+    },
+    {
+      "N": 1428578,
+      "role": "holdout-narrow-band",
+      "prime_band": [
+        13,
+        59
+      ],
+      "k": 2,
+      "rows": 357145,
+      "prime_pairs": 5678,
+      "after": 0,
+      "changed": 11356,
+      "true": {
+        "cells": 270267,
+        "singletons": 251811,
+        "exact_tv": "19688945774/25510510205",
+        "tv": 0.7717974127440623,
+        "large_groups": 553,
+        "large_rows": 16729,
+        "large_tv": 0.501457716
+      },
+      "swapped": {
+        "cells": 270267,
+        "singletons": 251811,
+        "exact_tv": "78766469083/102042040820",
+        "tv": 0.7719021341600016,
+        "large_groups": 553,
+        "large_rows": 16729,
+        "large_tv": 0.5016762002
+      },
+      "tv_change_bound": "11356/357145"
+    }
+  ],
+  "assumption": "Exact finite strip-only test. Conditional TV uses the empirical frequency of exceeding sqrt(N), with uniform residues. Removing true pairs preserves both marginals and sums mod 30, not the exact sum."
+}

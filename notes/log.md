@@ -2356,3 +2356,9 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [推过] [三路交叉](../x/kg/research-X57.md)。每个充分大的偶数在任一固定内窗中有正比例的奇分拆 $N=ap+bq$，两素数都大于 $N^{.761}$，两奇余因子小于 $N^{.239}$。二维基线 $3/4+1/2508$。[短除数投影](../experiments/X57/PROJECT.md) 只用乘法大筛到 .756，[延拓](../experiments/X57/TRACE.md) 至 .757，[单标记](../experiments/X57/SINGLE.md) 和 [双标记](../experiments/X57/BEYOND.md) 合到 .761。另有[条件前例](../experiments/X57/PRIOR.md)。
 
 [数值] [616200 盒](../experiments/X57/PD.md) 核准半长全部混合读数可排除双 .996。在 23 元置换保 3506 种短读数可排掉双长循环。真实 $524288$ 内窗的双 .761 行 18350，模 210 错位后 18848。[灵感] 换成固定反射放大后的 $jN$，再做一轮。重放 `sh experiments/X57/replay.sh`，查 `python3 x/kg prior X57-shape` 与 `python3 x/kg think review X57-shape`。
+
+### [B] X59 · 乘积位移与条件分布，bus 344、349
+
+[推过] [放大](../x/kg/research-X59.md) 反复把 $Q$ 改成 $jQ$，保留相同的第二端标签和正比例有序乘积。360 层后共用 Fourier 测度，只须一个大素数标记支付末端。用 OpenAI 联合 Dickman 稿辅助引理与 Dirichlet GRH 的 (T1)，逐个 $N$ 的 $n,N\pm n$ 有两份独立 PD(1) 及两个独立均匀的 $\Omega\bmod k$，固定内窗及固定模。只知道第一端删去中段后的[整个整数](../experiments/X59/FIBRE.md)，另一端固定形状网格与两个余数仍按组大小加权趋于同一律。单行素数落在可忽略的一群。
+
+[数值] [复核](../experiments/X59/AUDIT.md) 343848 项局部读数，55978 条实边。留出 $1000034$ 的 4540 对可全部错位，双边际及和模 30 不变。运行 `sh experiments/X59/replay.sh`，查 `python3 x/kg prior X59-lag`。X63 双侧同时保留剩余整数，X60 转真实素数首端。

@@ -1,0 +1,47 @@
+{
+  "counts": {
+    "prime_candidates": 726,
+    "digit_checks": 343848,
+    "root_absent": 66,
+    "excluded_degenerate": 78,
+    "second_digit_required": 132,
+    "residue_checks": 1136,
+    "spurious_after_missing_class_split": 274,
+    "excluded_by_gcd": 13
+  },
+  "witness": {
+    "digit": {
+      "a": 23,
+      "b": 17,
+      "c": 3,
+      "Q": 20,
+      "i": 0,
+      "p": 17,
+      "j": 2,
+      "first_digit": 0,
+      "divisible": [
+        false,
+        true
+      ]
+    },
+    "wrong_class": {
+      "a": 23,
+      "b": 17,
+      "c": 3,
+      "Q": 20,
+      "m0": 4,
+      "m": 2,
+      "sigma": 1,
+      "j": 2,
+      "residue": 2
+    },
+    "c_prime": {
+      "a": 23,
+      "b": 17,
+      "c": 3,
+      "j": 2,
+      "Q": 3
+    }
+  },
+  "scope": "小例只验局部恒等式和去条件失败，不假定系数在渐近窗口。"
+}
