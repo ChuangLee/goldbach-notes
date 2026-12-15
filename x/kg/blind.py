@@ -12,7 +12,7 @@ import withdraw
 PUBLIC={'reach','gap','examine','repair','respond','quotient','cheapest','guard',
         'support','withdraw','survival','joint','closure','retest','resolution','freedom','mixtures',
         'tilings','sensor','histogram','continuation','bounded','tailspace','intervene','routes','filters',
-        'visibility','uncover'}
+        'visibility','uncover','stimulus','identify'}
 
 
 def run(data):
@@ -85,6 +85,10 @@ def desk(db):
         report=terms.evaluate(db,'term:census51')['value']
         out['proof']['visibility']=dict(report['summary'],run='think blind visible',
              direct_unseen=report['frontier'])
+        if db.execute("select 1 from node where id='term:expose51'").fetchone():
+            plan=terms.evaluate(db,'term:expose51')['value']
+            out['proof']['parallel']=dict(plan['summary'],run='think blind force',
+                 scope='每次同时读全部合取，目标是所有原子')
     if db.execute("select 1 from node where id='term:intervene51'").fetchone():
         design=terms.evaluate(db,'term:intervene51')['value']
         before=design['root_rival']
@@ -167,6 +171,9 @@ def desk(db):
 
 
 def main(args):
+    if args==['force']:
+        import stimulus,visibility
+        return stimulus.solve(visibility.scan(atlas.dataset())['tree'])
     if args and args[0]=='visible':
         import visibility
         return visibility.detail(visibility.scan(atlas.dataset()),args[1:])

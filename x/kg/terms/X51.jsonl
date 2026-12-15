@@ -74,3 +74,5 @@
 ["term:filters51","filters",["term:branches"],"permanent Boolean filters on branch membership, width eight",8,"allow larger simultaneous withdrawals",["il:fc3204"]]
 ["term:census51","census",["rev:R0"],"registered root plus proposed conditions in a separate layer",null,"new direct branches can have no active support",["il:413e53"]]
 ["term:scope51","take",["term:census51"],"named tasks at direct children, including proposals",["direct"],null,["il:413e53"]]
+["term:allgoals51","take",["term:census51"],"all formal node expressions, plus proposed obligations",["tree"],null,["X51"]]
+["term:expose51","stimulus",["term:allgoals51"],"all switches by repeatable positive interventions, every probe bit in each round",null,"allow mixed probe types, count additions and initial information",["il:08b685"]]
