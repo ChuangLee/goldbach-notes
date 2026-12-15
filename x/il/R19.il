@@ -36,3 +36,4 @@ x R19 Lu-Wang-Wu averaged over moduli d <= N^(1/2-eta) => signed input of rev:SH
 x R19 bet 4d39d5 = miss : the weight a_D of rev:SHJ lives on D-rough N-p and a dilation leaves that support | by:B X18 weight support | was:4d39d5 | outcome:miss
 x R19 bet af1f52 = miss : mark exponent stays below 1/2 inside the dilation-operator architecture | by:arXiv:2612.15815 Remark 41 and the Holder loss in arXiv:2610.20242 | was:af1f52 | outcome:miss
 ?1 R19 rev:MKcarry : reachable through a certificate outside operator-norm bounds on dilation edges | smell:needs SL2 roots equidistributed to moduli that are not powers of x , or fewer prescribed residues | settle:a preprint or a B round giving a signed same-layer estimate at marks of size N^(1/u) , or a ceiling theorem covering all certificates
+x R19 bet b18466 = miss : marks stay below exponent 1/2 , rough rows sit in the set estimated absolutely | by:arXiv:2612.15815 Remark 41 Remark 42 | was:b18466 | outcome:miss

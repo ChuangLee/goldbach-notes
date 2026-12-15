@@ -2297,3 +2297,9 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [灵感] 314 更正 313，只回看研究体系。外部新工具作为参照，未开展定向数学移植。目标是找规律，递归比较不同规律和发现它们的方法。压缩可用于估计效率。[回看](../x/kg/research-X45.md)区分产生假说和筛选假说。[推过] X40 的预案已写出后来的胜出操作。在单一旧摘要上反复计算无法分开它合并了的两种情况。
 
 [灵感] 不同任务中可用相同变换暴露共性。研究分路本身也可能共用一个盲点。允许独立生长的工具在别的问题里改变，再用原题之外自然出现的机会检验它能否提出新观察。应用失败与工具去留分开判断。入口 `python3 x/kg think get term:turn-invention --raw`，见[原例和可能推翻预测的观察](../experiments/X45/review.json)。
+
+[A] R20b · bus 320 · x/il/R20.il（X41 七列覆盖与独立半集模型一致；结算 b18466）
+
+[A] R21 · bus 321 · x/rev/gen/R21/carriers.json · x/il/R21.il
+
+[A] R21b · bus 322 · x/kg/surveys/R21-novelty.json（R20、R21 灵感的前例补查）

@@ -6,3 +6,5 @@ x R20 transfer of W_h from marked quotients to the unmarked row (7db69c) : nothi
 +8 R20 [B] confirm Liu-Park-Song Thm 3.2 has max over residues : SCdist uses the class N mod d
 +9 R20 push zero bias upward from >= K0 marked bands to fewer marks : first target rows with exactly K0-1 marked bands , same layer , signed
 ?1 R20 rev:MRsum : gets a proof that leaves m_2 undetermined | smell:every tool that controls small fixed exponents proves ordinariness there , not persistence of a bias | settle:a B round deriving (E) from inputs that hold in some world with m_2 != 1 other than MF , or B retiring MRsum
+x R20 bet 4168fc = miss : B retired MRsum as an independent entry | by:B M62 bus 272 | was:4168fc | outcome:miss
+x R20 X41 seven-column coverage as an arithmetic reading : equals the independent-halves model | by:A 15 pairs give 130048*2^-15 = 3.97 expected misses against 3 observed , 21 pairs give .06 against 0 ; x in V-perp is a free choice of a subset of the primes of J

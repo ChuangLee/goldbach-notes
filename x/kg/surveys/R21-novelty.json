@@ -1,0 +1,84 @@
+{
+ "id": "R21-novelty",
+ "date": "2026-12-14",
+ "question": "R20、R21 的四条灵感（ST、W2、统一承重叶、极光滑伸缩）是否已有前例，对无标记行有无用处？",
+ "targets": [
+  "rev:MKcarry",
+  "rev:RXmc",
+  "rev:MRsum",
+  "rev:MKonebox"
+ ],
+ "aliases": [
+  "two-sided parity weight",
+  "1-λ(n)λ(N-n)",
+  "asymptotic sieve fixed level",
+  "smooth dilations",
+  "weighted dilation graph",
+  "Goldbach upper bound constant"
+ ],
+ "queries": [
+  "parity problem sieve two-sided example weight 1 - λ(n)λ(N-n) binary Goldbach",
+  "Bombieri asymptotic sieve level of distribution less than 1 extremal sequences",
+  "Type II sums primes smooth moduli dilations Chowla shifted primes arbitrary coefficients 2026",
+  "Goldbach upper bound sieve constant semiprimes parity barrier factor 2"
+ ],
+ "scope": "四次 extended 检索，2026-12-14。WDG-totient 由 [A] 读文本；其余三篇只见检索摘要，记 secondary。",
+ "next": "固定半素数盒上界常数的现有最好值；Polymath8b 奇偶段原文。",
+ "facts": [
+  {
+   "id": "w2-known",
+   "relation": "same",
+   "map": "Polymath8b 的 (1-λ(n)λ(n+2)) ↔ W2 的 1-tλ(n)λ(N-n)；W2 只多了「带标记的一端不加权」。",
+   "statement": "成对奇偶权是筛法奇偶障碍的标准反例。",
+   "scope": "孪生型元组；固定和情形未见明文。",
+   "locator": "arXiv:1407.4897 parity section",
+   "sources": [
+    "paper:Polymath8b-parity"
+   ],
+   "targets": [
+    "rev:RXmc"
+   ]
+  },
+  {
+   "id": "st-known",
+   "relation": "same",
+   "map": "Ford 固定水平反例与 Tao 的评注 ↔ ST 使 (E) 为假。",
+   "statement": "分布水平低于 1 时，各层倍率不由一个标量决定。",
+   "scope": "抽象序列。",
+   "locator": "Ford-05 Theorem 1; Tao notes",
+   "sources": [
+    "paper:Ford-05",
+    "paper:Tao-Bombieri-notes"
+   ],
+   "targets": [
+    "rev:MRsum"
+   ]
+  },
+  {
+   "id": "smooth-dilation-exists",
+   "relation": "boundary",
+   "statement": "幂大小的全标记伸缩已被处理，任意有界余因子权，代价是行集密度 x^(-o(1))。",
+   "scope": "带素数 ≤ exp(L^0.47)。",
+   "locator": "WDG-totient Theorem 1.2, Theorem 6.1",
+   "sources": [
+    "paper:WDG-totient"
+   ],
+   "targets": [
+    "rev:MKcarry"
+   ]
+  },
+  {
+   "id": "constant",
+   "relation": "boundary",
+   "statement": "素数对上界现有常数 3.40，奇偶极限 2。",
+   "scope": "素数对；半素数盒未查。",
+   "locator": "arXiv:2309.08522",
+   "sources": [
+    "paper:Lichtman-sqrt"
+   ],
+   "targets": [
+    "rev:MKonebox"
+   ]
+  }
+ ]
+}
