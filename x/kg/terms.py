@@ -26,7 +26,7 @@ ARITY = {'branches':1,'layer':1,'encode':1,'revise':1,'balance':0,'recover':2,'c
          'closure':1,'retest':2,'resolution':1,'freedom':1,'mixtures':2,
          'tilings':1,'sensor':1,'histogram':1,'continuation':1,'bounded':2,'tailspace':1,
          'intervene':1,'routes':2,'filters':1,'visibility':1,'uncover':2,'census':1,
-         'stimulus':1,'identify':2}
+         'stimulus':1,'identify':2,'copivot':1,'replica':1}
 
 
 def code(v):
@@ -211,8 +211,15 @@ def run_op(t, xs, db):
         return p
     if op in ('reach','repair','respond','withdraw','survival','joint','closure','retest',
               'resolution','mixtures','tilings','sensor','histogram','continuation','bounded',
-              'tailspace','routes','visibility','uncover','census','identify') and p is not None:
+              'tailspace','routes','visibility','uncover','census','identify','replica') and p is not None:
         raise ValueError('unexpected parameter '+op)
+    if op in ('copivot','replica'):
+        import copivot
+        if op=='replica':
+            return copivot.replica(xs[0])
+        if isinstance(xs[0],dict) and {'summary','tree','frontier'}<=xs[0].keys():
+            return copivot.project(xs[0],p)
+        return copivot.solve(xs[0],p)
     if op in ('stimulus','identify'):
         import stimulus
         return stimulus.solve(xs[0],p) if op=='stimulus' else stimulus.read(*xs)
@@ -543,7 +550,9 @@ def revision(db,key):
             modules.add('quotient')
         if t[1] in ('stimulus','identify'):
             modules.update(['stimulus','intervene','ability'])
-        if t[1] in ('visibility','census','uncover','stimulus','identify'):
+        if t[1] in ('copivot','replica'):
+            modules.add('copivot')
+        if t[1] in ('visibility','census','uncover','stimulus','identify','copivot','replica'):
             modules.update(['visibility','withdraw','panel','observer','logic','pivotal'])
         if t[1] in ('missing','branches','census'):
             inputs['tree']=digest(atlas.dataset())

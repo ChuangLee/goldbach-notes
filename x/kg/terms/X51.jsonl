@@ -76,3 +76,6 @@
 ["term:scope51","take",["term:census51"],"named tasks at direct children, including proposals",["direct"],null,["il:413e53"]]
 ["term:allgoals51","take",["term:census51"],"all formal node expressions, plus proposed obligations",["tree"],null,["X51"]]
 ["term:expose51","stimulus",["term:allgoals51"],"all switches by repeatable positive interventions, every probe bit in each round",null,"allow mixed probe types, count additions and initial information",["il:08b685"]]
+["term:coupled51","copivot",["term:census51"],"all simultaneous flips on the whole formal task family",null,"treat common inputs or all pairwise flips as sufficient",["il:bffe41"]]
+["term:rebuild51","literal",[],"three effects that can occur in pairs, never in full",{"maximal":[["p","q"],["q","r"],["p","r"]]},null,["il:94d793"]]
+["term:replica51","replica",["term:rebuild51"],"make a monotone instrument with the specified joint responses",null,"only one positive trigger per goal",["il:94d793"]]

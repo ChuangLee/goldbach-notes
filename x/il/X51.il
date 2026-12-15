@@ -61,3 +61,5 @@
 ~ X51 => 176..184 的 137 档全中，X54 在冻结公式后得 n=178。459 个节点有 436 项有效式，30 探针时总量 1061 峰值 177，36 枚混合 883 对分开 885 | was:8c16f7 | outcome:hit | src:experiments/X51/bridge.json
 ?8 X51 => 原按轮次依赖分开的两项可能因同一处置入同时改变。允许共翻的族可实现任意下闭族，现树至少一对共享前提却不能同翻 | settle:重放旧题和 X54，逐程序追无轮号的原始输入。真树逐对找共享位的共同翻转和受阻现场，小族用独立真值表核 | src:experiments/X51/twenty-third-plan.json
 ?8 X51 => 等宽换位可使一个真禁三元变为可行，仍保全各目标前提按宽出现次数和每个位的成对共翻表 | settle:在 CAP 先穷举，再试 R0 同一换位，独立复算所有共翻和最小干预。与两层上下文的通用合成比较 | src:experiments/X51/twenty-fourth-plan.json
+~ X51 => 轮次去重后漏 51 对共用数据，置入 Bq 改变四程序，134 次单独置入恰有 Bq 揭开先验剪枝错误。任意下闭族可实现。1626 对共享位都能同翻，I7 首次卡在三元，恰两组 | was:bffe41 | outcome:mixed | src:experiments/X51/joint-sources.json experiments/X51/joint_effect.json experiments/X51/reviews/joint-check.md
+~ X51 => CN3、OLw 在 TW3、WZSw 两项间换位，CAP 和 R0 同改，每一位的成对表、出现频次和项宽全同，I7 下两组禁三元都可翻。单含触发项可用 r−1 位重现任意 r 极大面 | was:94d793 | outcome:hit | src:experiments/X51/joint_effect.json experiments/X51/reviews/joint-check.md

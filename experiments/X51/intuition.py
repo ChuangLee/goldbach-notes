@@ -50,7 +50,7 @@ def freeze(path):
         episodes=obs)
 
 
-def replay(data):
+def replay(data,*,external=False):
     import horizon
     paths=data['leaves'].copy()
     entries={}
@@ -60,7 +60,9 @@ def replay(data):
         entries[k]=[k,op,args,None,dict(file=source),None,[]]
         if usable:
             library[k]=entries[k]
-    lineage=horizon.dependencies(entries,paths)
+    # Original experiment only tracked inputs attributed to an owner.
+    # joint_sources.py evaluates the extended projection on the same input.
+    lineage=horizon.dependencies(entries,paths,external=external)
     pairs=[]
     for k in sorted(library):
         for t in sorted(library):

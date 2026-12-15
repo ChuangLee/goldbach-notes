@@ -35,8 +35,13 @@ def owner(key,path):
     return None
 
 
-def dependencies(entries, paths):
-    """One shortest declared input chain per source. Evidence is not input."""
+def dependencies(entries, paths, *, external=True):
+    """One shortest declared input chain per source. Evidence is not input.
+
+    An unowned source such as rev:R0 can still be the same input. The
+    additional dataset key also covers callers naming different reverse goals.
+    The old projection is kept for replaying frozen recommendation tests.
+    """
     memo={}
     active=set()
     def visit(k):
@@ -47,13 +52,19 @@ def dependencies(entries, paths):
         active.add(k)
         source=owner(k,paths.get(k,''))
         seen={source:[k]} if source else {}
+        if external and k not in entries and not source:
+            seen[k]=[k]
         if k in entries and k.startswith('term:'):
             t=entries[k]
+            if external and t[1] in ('missing','branches','census'):
+                seen['dataset:x/rev']=[k,'dataset:x/rev']
             if t[1]=='json':
                 path=t[4]['file']
                 key=owner('',path)
                 if key:
                     seen[key]=[k,path]
+                elif external:
+                    seen['file:'+path]=[k,path]
             for j in t[2]:
                 for key,chain in visit(j).items():
                     if key not in seen or len(chain)+1<len(seen[key]):

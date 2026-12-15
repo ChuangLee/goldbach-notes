@@ -12,7 +12,7 @@ import withdraw
 PUBLIC={'reach','gap','examine','repair','respond','quotient','cheapest','guard',
         'support','withdraw','survival','joint','closure','retest','resolution','freedom','mixtures',
         'tilings','sensor','histogram','continuation','bounded','tailspace','intervene','routes','filters',
-        'visibility','uncover','stimulus','identify'}
+        'visibility','uncover','stimulus','identify','copivot','replica'}
 
 
 def run(data):
@@ -37,11 +37,11 @@ def run(data):
     return terms.run_op(t,data['args'],None)
 
 
-def inputs(db):
+def inputs(db,*,external=True):
     rows=list(db.execute("select id,kind,path from node where kind in ('term','procedure') order by id"))
     paths=dict(db.execute('select id,path from node'))
     entries={k:terms.load(db,k) for k,kind,path in rows}
-    lineage=horizon.dependencies(entries,paths)
+    lineage=horizon.dependencies(entries,paths,external=external)
     programs={k for k,t in entries.items() if
               (k.startswith('term:') and t[1] not in horizon.DATA) or
               (k.startswith('proc:') and t[3][0]==['start','reading'])}
@@ -85,6 +85,8 @@ def desk(db):
         report=terms.evaluate(db,'term:census51')['value']
         out['proof']['visibility']=dict(report['summary'],run='think blind visible',
              direct_unseen=report['frontier'])
+        if report['summary']['full_unrestricted']:
+            out['proof']['together']=dict(compact_joint(report),run='think blind together')
         if db.execute("select 1 from node where id='term:expose51'").fetchone():
             plan=terms.evaluate(db,'term:expose51')['value']
             out['proof']['parallel']=dict(plan['summary'],run='think blind force',
@@ -164,13 +166,25 @@ def desk(db):
     out['inventory_only']={k:inv.get(k,0) for k in (
         'knowledge','rule','reverse','term','procedure','instrument','il','world','certificate')}
     out['scope']='按声明的接口和世界检验。库存计数不计入已测能力。'
-    out['entry']=['think blind visible','think blind filters','think blind tree',
+    out['entry']=['think blind visible','think blind together','think blind filters','think blind tree',
                   'think blind term:probe49 term:meet-seven','think blind -',
                   'think run term:joint51','think run term:pair51']
     return out
 
 
+def compact_joint(report):
+    import copivot
+    result=copivot.project(report)
+    return dict(result['summary'],examples=result['exceptions'][:3])
+
+
 def main(args):
+    if args and args[0]=='together':
+        import copivot,visibility
+        report=visibility.scan(atlas.dataset())
+        if len(args)>2:
+            raise ValueError('expected at most one premise')
+        return copivot.project(report,args[1]) if len(args)==2 else compact_joint(report)
     if args==['force']:
         import stimulus,visibility
         return stimulus.solve(visibility.scan(atlas.dataset())['tree'])

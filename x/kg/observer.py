@@ -22,10 +22,15 @@ def branches(data):
     goal='rev:R0'
     root=pivotal.checked_context(ctx,goal)
     active=set(map(frozenset,root))
+    # The cut is on the original proof, before removing available premises.
+    # A discarded proof in a child may become strictly shorter on projection.
+    # Minimizing that child first would erase a surviving route to the root.
+    retained={t for t in ctx.labels[goal] if ctx.feasible(t) and (t-ctx.env) in active}
     groups={}
     for k,v in sorted(data[1].items()):
         if 'R0' in v['parents']:
-            groups['rev:'+k]=[sorted(p) for p in ctx.missing('rev:'+k) if p in active]
+            sources={t-ctx.env for t in ctx.labels['rev:'+k] if t in retained}
+            groups['rev:'+k]=[row for row in root if frozenset(row) in sources]
     if {frozenset(p) for g in groups.values() for p in g}!=active:
         raise ValueError('child paths do not cover the live root')
     return groups
