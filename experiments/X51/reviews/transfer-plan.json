@@ -1,0 +1,213 @@
+{
+  "work": "[B] X51:334 · 独立留题",
+  "base": "d2b148b",
+  "status": "数值",
+  "name": "把因子加标校正交给旧除数估计，还是另立一项",
+  "decision": "X50 第 8 节把按 q 加标的线性项按 e=qd 重组，折回旧权。对一个只能调用整行的校正程序，先判定在本题的有限输入上任意样本袋的总校正能否由旧报告唯一确定。若能，放回旧路。若不能，给出直接争取独立估计的反例。分别在形状、整数地址作决定。",
+  "scope": [
+    "原式、原小窗和原首因子分界取自 experiments/X50/RESULTS.md 第 1、8 节、plan.json、rows.json 和 split.py。地址部分逐个重建 N/4<p≤N/3 的真素数 p，保留 n=N−p 平方自由的所有行。两组 N 均为 X50 的 pilot。next 是本题的迁移范围，原项目已看过这两个 N。",
+    "长度分解、离散权、缩短的全局截止、隐程序和盲测组合由出题者构造。实际整数使用完整 d 作旧核下标，权长用整数位长。有限试验仅考察哪一步丢失信息。能交回旧报告不等于已有其解析估计，不能交回也不蕴含得到哥德巴赫下界。"
+  ],
+  "old": [
+    "输入为一个样本袋，行可重复，均在同一 case。地址行的 ID 为实际 p，形状行的 ID 为逗号相隔的递增长度。对一行 r 的每个因子子集 D 含空集，记 ε_D=(−1)^|D|。仅用 2u(d)<L 的格。",
+    "shape 与 shape-next 的 r 是和为 L、至多 K 个互异正整数的严格递增分解。d=Σ_{i∈D}r_i，u(d)=d，x_i=r_i。address 与 address-next 的 r 是 n 的递增素因子表。d=∏_{i∈D}r_i，u(d)=⌊log₂d⌋，x_i=⌊log₂ r_i⌋。空集分别取 0 和 1。",
+    "普通读数为 Σ_{行}Σ_D ε_D g(d)。g 可为任意有理值函数，同一 case 内固定，旧端在判定样本袋时免费给出所有 g 的读数。等价于每个 d 的有号频数。不能另按行名、层数、因子分别取数。"
+  ],
+  "unknown": [
+    "每个 case 重新指定一个未知程序。它在一行上的精确输出 Y(r)=Σ_D ε_D f(d)+Σ_j θ_j W_j(r)，其中 f 是任意未知有理值核，θ_j 为任意未知有理数，均对本 case 全局固定。答题须对这一整个类成立。观察者只可询问某行 Y，不能读其子集贡献、系数或命中位。",
+    "W_j(r)=Σ_{D≠∅} −ε_D (L−2u(d))² M_j(D,r)。所有供尝试的 M 来自以下公开菜单。对每个正整数非降序列 α，Σα≤m，Pα 对 D 中互异的有序下标 i₁,…,i_s 取 ∏_{h=1}^s x_{i_h}^{α_h} 之和，s=|α|。即使位长重复也按下标区分。",
+    "令 τ=(1−1/√2)/2。allRight 为 D 中满足 x_i>Lτ 的 x_i 之和。allThird 改为 x_i>L/3。least 为整行最小因子所属的 x_1 乘 [1∈D]。leastRight 再乘 [x_1>Lτ]。所有比较均用精确整数。",
+    "source(case) 返回 rows,base。免费初始材料含每个 base 行上的 Y，取 g₀(d)=(L−2u(d))² 的普通读数。只考虑吻合这些初值的 f,θ。形状 base 是所有一、二因子行。真实地址 base 对每个可能的 d 取 p 最小、满足 n=dq 且 q 为最大素因子、q≥2^(L/2)、d<2^(L/2) 的一行。逐例由原始输入生成。"
+  ],
+  "asks": [
+    "任问一个非 base 行，价格为 2u(d)<L 的子集数，含空集，合并重复 d 前逐格计。只返回一个有理数 Y(r)。按单个未知程序计总价，另报问数和初值的已付成本。public source、inspect、marks、labels 可免费计算，不能直接调用私下程序。常规计算量与黑盒价格分开。",
+    "提交每个 case 的固定询问 ID 列表和判定算法。起点为同一 base。力求最小总价并给出可复核下界。问法不得依赖未知程序或先前答复。可先仅提交报价、方案及可复核算法，由出题者在封存的盲测上答复。无需读全体标签。",
+    "若判定可折回，给出足以重现 Y 的普通核或等价证明。若不能，给两个非空正整数样本袋，旧端全部读数相同，Y 总和不同，并从允许的读数复核差值。选一个早期读数看不出的失败，说明重复哪类试验仍然无效。检查从形状换到真实地址时，哪些决定能迁移。",
+    "先在 shape 与 address 生成程序。两个 next 用同一算法，允许按公开参数重新生成计划。若时间有限先交 address 与 shape。每种方案与同起点穷举及只用小层比较。"
+  ],
+  "public": {
+    "entry": "python3 -B experiments/X51/reviews/transfer.py",
+    "api": "从 transfer.py 导入 SPECS,source,inspect,marks,labels,baseline。inspect(case,rows[id]) 给价格和旧核有号频数，marks 给公开方案的 W 向量，均不含封存输出。",
+    "format": "每个 case 传一列字符串 ID。形状如 1,2,21，真实地址为 p 的十进制字符串。价格只算所需的 Y，公开菜单离线运算量另列。",
+    "rows_hash": "sha256(json.dumps([rows,base],sort_keys=True,separators=(',',':')).encode())"
+  },
+  "prior": {
+    "commands": [
+      "python3 -B x/kg prior \"从互不区分的研究方法中查找失去证据的推理步骤\"",
+      "python3 -B x/kg prior \"反例世界 保留分布 放大失败\"",
+      "python3 -B x/kg prior \"proof audit invalid step\"",
+      "python3 -B x/kg prior \"同一目标 验证方法 消去 残差\"",
+      "python3 -B x/kg prior \"旧读数相同 真实地址 失败\"",
+      "python3 -B x/kg prior \"X50-window\"",
+      "python3 -B x/kg prior \"校正 折回 余因子\"",
+      "python3 -B x/kg prior \"divisor weights factor tagging split\"",
+      "python3 -B x/kg prior \"截断广义 von Mangoldt\""
+    ],
+    "used": [
+      "fact:X50-window.split",
+      "fact:X50-window.weight",
+      "experiments/X50/RESULTS.md §1、§8",
+      "experiments/X50/plan.json",
+      "experiments/X50/rows.json",
+      "experiments/X50/split.py:checks"
+    ],
+    "rejected": [
+      "M64 的有界编码和 X49 的矩阵恢复属于前一类任务。这里改用实际因子分解与除数核的代换。",
+      "X47 固定边模型按位置移动，当前题固定素数与补数。"
+    ],
+    "limits": "本地出题，只读先前资料。未联网，未读本轮其他解答。"
+  },
+  "seal": {
+    "meaning": "四组独立的有理数问题。每组八个预先选定的盲测程序仅用于复核，包括已付初值、隐藏系数及真值。通用评分针对题面的全体有理系数组合。",
+    "public_sha256": "8243fe8f437fa04df057095350cf06ce39dce59043678c44621acf72f92b7a82",
+    "key_sha256": "a19996a5d73474fa5d2311f7e62c2d42eab6b81d64252e4f733b6b1a46240ddc",
+    "solver_sha256": "d5be9b9c5dcaaacaccbcb4be5dd6c6c1616fe23e9588a269393fa97f3fa75e41",
+    "release": "先提交程序和问单，后由出题者揭晓 transfer-key.json 和 transfer-solver.py。公开数据完全由 transfer.py 生成，不读私下文件。"
+  },
+  "data": {
+    "shape": {
+      "L": 24,
+      "K": 5,
+      "m": 4,
+      "rows": 119,
+      "calibration": 12,
+      "calibration_cost": 23,
+      "by_layer": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          11
+        ],
+        [
+          3,
+          37
+        ],
+        [
+          4,
+          47
+        ],
+        [
+          5,
+          23
+        ]
+      ],
+      "exhaustive": [
+        107,
+        852
+      ],
+      "rows_sha256": "757ca442edd3b197ef8982e27deb8a9277883b82793be43f8ec7f65dbee2554f"
+    },
+    "shape-next": {
+      "L": 37,
+      "K": 6,
+      "m": 5,
+      "rows": 731,
+      "calibration": 19,
+      "calibration_cost": 37,
+      "by_layer": [
+        [
+          1,
+          1
+        ],
+        [
+          2,
+          18
+        ],
+        [
+          3,
+          96
+        ],
+        [
+          4,
+          225
+        ],
+        [
+          5,
+          255
+        ],
+        [
+          6,
+          136
+        ]
+      ],
+      "exhaustive": [
+        712,
+        10616
+      ],
+      "rows_sha256": "c9e5da94c433dcb89e800a5deaa0fd3cd465ae5bf3eb1c9f178c94924f31ffa8"
+    },
+    "address": {
+      "L": 14,
+      "N": 262144,
+      "m": 4,
+      "rows": 1456,
+      "calibration": 52,
+      "calibration_cost": 149,
+      "by_layer": [
+        [
+          1,
+          202
+        ],
+        [
+          2,
+          553
+        ],
+        [
+          3,
+          510
+        ],
+        [
+          4,
+          175
+        ],
+        [
+          5,
+          16
+        ]
+      ],
+      "exhaustive": [
+        1404,
+        4090
+      ],
+      "rows_sha256": "da99a63d970942e27264d2c81517baeef3de3bf026b915b202fd5aa171eec0a8"
+    },
+    "address-next": {
+      "L": 18,
+      "N": 1048578,
+      "m": 5,
+      "rows": 6217,
+      "calibration": 157,
+      "calibration_cost": 443,
+      "by_layer": [
+        [
+          1,
+          1382
+        ],
+        [
+          2,
+          2666
+        ],
+        [
+          3,
+          1755
+        ],
+        [
+          4,
+          389
+        ],
+        [
+          5,
+          25
+        ]
+      ],
+      "exhaustive": [
+        6060,
+        15803
+      ],
+      "rows_sha256": "30577d2d8a01740d0c7dd4278b8fefda3dfef990f4eb26bf0d2c676613538a21"
+    }
+  }
+}
