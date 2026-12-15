@@ -1,0 +1,189 @@
+{
+ "id": "X41-words",
+ "date": "2026-12-15",
+ "question": "能否把整段合数同时送到零，再用同一批二次特征在所有次数找非消失？",
+ "targets": [
+  "X41",
+  "F02",
+  "F20",
+  "X25",
+  "rev:RXodd",
+  "rev:R0"
+ ],
+ "aliases": [
+  "二次特征",
+  "二元秩",
+  "平方类",
+  "素因子超图",
+  "奇数个补数乘积为平方",
+  "Legendre symbols",
+  "pseudosquares",
+  "odd square subproducts",
+  "GF(2) rank",
+  "共同次数",
+  "共同缺项"
+ ],
+ "queries": [
+  "\"square products\" \"subsequence\" parity dependencies hypergraph making squares arxiv random squares prime factors incidence matrix",
+  "\"Goldbach\" \"square product\" Liouville parity rough semiprime fixed sum multiplicative sign odd square dependency",
+  "\"odd\" square product integers GF(2) set even subset multiplicative signs odd subset perfect square product linear algebra",
+  "site:arxiv.org making squares in a random sequence Balister Bollobas Morris incidence hypergraph smooth numbers square dependence",
+  "\"multiplicative\" \"shifted primes\" multiplicative rank independent shifted primes large prime factors product shifted primes Legendre symbols rank",
+  "\"Goldbach\" quadratic residue \"rank\" Legendre symbols reflected primes square classes binary Goldbach rough primes matrix",
+  "\"Legendre symbols\" \"rank\" square classes multiplicatively independent matrix simultaneous prescribed patterns Chebotarev",
+  "\"pseudosquares\" \"quadratic nonresidue\" primes residues modulo all primes testing pseudosquare arxiv",
+  "\"Goldbach\" pseudosquares quadratic nonresidue least prime Goldbach sum pseudosquare signatures",
+  "pseudosquares primes pseudosquare primality testing quadratic nonresidue definition Pomerance Shparlinski arxiv"
+ ],
+ "scope": "同一个二倍区间上预先消元，单端秩、双端乘积、随机压缩与奇长度关系分别验算。",
+ "next": "强制固定次数的商空间矩阵有一个非零元。先比较三次完全相消与跨目标共享同一组符号的限制。",
+ "facts": [
+  {
+   "id": "quotient",
+   "statement": "取 z=⌊(3B/4)^(1/3)⌋，筛余合数均为两枚指定区间素数之积。Legendre 字模掉这些素数两两之差后全为零。",
+   "scope": "大于 B 的固定奇素数作模数。一个特征在所有候选因子上同值即可。",
+   "grade": "证过",
+   "locator": "X41 共同二次特征 §1",
+   "sources": [
+    "kg:research-X41-characters",
+    "F02",
+    "paper:X41-pseudo"
+   ],
+   "targets": [
+    "X41",
+    "F20",
+    "rev:R0"
+   ],
+   "relation": "local"
+  },
+  {
+   "id": "matrix",
+   "statement": "令 F 为整段粗数的商向量多项式。H_N=[T^N] FFᵀ 的二元秩不超过有序表示数。一对异列系数为 1 即够。",
+   "scope": "素数也可能落在零向量。两端相同滤镜的平方会消去非中点。",
+   "grade": "证过",
+   "locator": "X41 共同二次特征 §2",
+   "sources": [
+    "kg:research-X41-characters",
+    "F20",
+    "N10",
+    "fact:X41-words.quotient"
+   ],
+   "targets": [
+    "rev:R0",
+    "X41"
+   ],
+   "relation": "local"
+  },
+  {
+   "id": "compression",
+   "statement": "对 M 张秩至少 r 的二元矩阵，若 M(2^(−k(k−1)/2)+(2^(k−1)−1)2^(−r))<1，同一批 k 个向量能在每一张上看到非零交叉项。",
+   "scope": "不要求矩阵独立。秩是额外输入。",
+   "grade": "证过",
+   "locator": "X41 共同二次特征 §3",
+   "sources": [
+    "kg:research-X41-characters",
+    "fact:X41-words.matrix"
+   ],
+   "targets": [
+    "X41",
+    "F20"
+   ],
+   "relation": "local"
+  },
+  {
+   "id": "test",
+   "statement": "七个二次特征的两两乘积在 2050 到 262144 的 130048 个偶数上逐次命中。前六列漏掉 17608、62202、122662。",
+   "scope": "每段固定核基次序。旧 15 项都是正偶数。首段去筛误报 513，去同值限制误报 527。",
+   "grade": "数值",
+   "locator": "X41 共同二次特征 §4，verify.json、characters.json",
+   "sources": [
+    "kg:research-X41-characters",
+    "fact:X41-words.matrix"
+   ],
+   "targets": [
+    "X41",
+    "rev:R0"
+   ],
+   "relation": "local"
+  },
+  {
+   "id": "square",
+   "statement": "取 a=pq，b=N−a 粗至四次根且非平方。奇数个不同 b 的乘积为平方，必有一个 b 是互异两素数乘积。",
+   "scope": "逐组不可重用有序行。改为找 b 为素数时平方关系自动避开这些行。",
+   "grade": "证过",
+   "locator": "X41 共同二次特征 §5",
+   "sources": [
+    "kg:research-X41-characters",
+    "fact:X25-odd.pack",
+    "fact:X25-odd.merge",
+    "paper:X41-squares"
+   ],
+   "targets": [
+    "X41",
+    "rev:RXodd",
+    "X25"
+   ],
+   "relation": "local"
+  },
+  {
+   "id": "pack",
+   "statement": "12 个目标共 3052 组行不重复的整数证书。1477 组有三因子行。",
+   "scope": "最后 4 个目标保证的权只占 [D,D] 的 .380% 至 .861%。",
+   "grade": "数值",
+   "locator": "X41 共同二次特征 §5，circuits.json",
+   "sources": [
+    "kg:research-X41-characters",
+    "fact:X41-words.square",
+    "fact:X41-fold.block"
+   ],
+   "targets": [
+    "rev:RXodd",
+    "X41"
+   ],
+   "relation": "local"
+  },
+  {
+   "id": "related",
+   "statement": "分解算法、随机平方积、平移素数乘法函数、类群矩阵及伪平方的检索片段仅作方法或对象对照。",
+   "scope": "所读题录未给同一组二次特征对所有 N 的非消失。",
+   "grade": "灵感",
+   "locator": "题录卡",
+   "sources": [
+    "paper:X41-index-oddres-1",
+    "paper:X41-index-oddres-5",
+    "paper:X41-index-oddres-9",
+    "paper:X41-index-w41leg-0",
+    "paper:X41-index-w41leg-2",
+    "paper:X41-index-w41leg-4",
+    "paper:X41-index-w41leg-7",
+    "paper:X41-index-w41leg-8",
+    "paper:X41-index-w41leg-10",
+    "paper:X41-index-w41leg-12",
+    "paper:X41-index-w41ps-4"
+   ],
+   "targets": [
+    "X41"
+   ],
+   "relation": "rejected"
+  }
+ ],
+ "reading_log": {
+  "read": [
+   "paper:X41-pseudo",
+   "paper:X41-squares",
+   "paper:X41-index-oddres-1",
+   "paper:X41-index-oddres-5",
+   "paper:X41-index-oddres-9",
+   "paper:X41-index-w41leg-0",
+   "paper:X41-index-w41leg-2",
+   "paper:X41-index-w41leg-4",
+   "paper:X41-index-w41leg-7",
+   "paper:X41-index-w41leg-8",
+   "paper:X41-index-w41leg-10",
+   "paper:X41-index-w41leg-12",
+   "paper:X41-index-w41ps-4"
+  ],
+  "reused": [],
+  "pending": []
+ }
+}

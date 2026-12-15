@@ -1,0 +1,11 @@
+{
+ "root":"rev:R0",
+ "range":"N/4 < n < 3N/4. Ordered reflection, midpoint fixed.",
+ "reference":[146,840,1504,2310,262346,1048608],
+ "transfer":[524288,524314,524346,524460,524510,524616,524744,524954,2097152,2097202,2097234,2097310,2097438,2097530,2097660,2097834],
+ "fresh":"2^22+30*i+2*(i%7)+6, i=0..15",
+ "definition":"B(n)=mu(n)^2 sum_{d|n} mu(d) log^+(sqrt(n)/d), C=B on even squarefree composites and zero elsewhere, D=C on semiprimes. G counts pairs weighted by log on each end.",
+ "prediction":"On 16 fresh inputs the ordered [D,D] minus every opposite-sign cost will be positive for at least 12. An adversary that reverses the order in each upper class modulo 30 can make [C,C] nonpositive on at least one.",
+ "controls":["rotate all upper records by one within each class modulo 30","minimize [C,C] by opposite sorting the upper records against the lower values separately in each class modulo 30","minimize only inside a fixed upper Omega and squarefree class, preserving each prime site","test a nonsquarefree input before projecting and a negative edge before dropping the debit"],
+ "sequence":"Read C and D from factorization before G. Separate fixed-threshold positivity, finite error and known-G audit. Controls use synthetic assignments of labels to positions."
+}
