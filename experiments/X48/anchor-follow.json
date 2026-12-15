@@ -1,0 +1,6 @@
+{
+  "replay": "First example in the preregistered search, N=1048578, k=8, periods 35,119,85, full refinement minimum 5. Test the next ten even N. Repeat for the first k=6 success, 45,99,55.",
+  "first_failure": [[8,77,187,119],[6,99,143,117]],
+  "new_question": "Find an actual integer N and three pair projections such that every two allow zero, and all three force a pair by one upper-capacity inequality. Use a new search. Check all pairwise flows as integral tables on the original addresses.",
+  "first_search": "even N=65536+2*i, k=6 or 8, three small relatively prime factors with pair projections. Reject immediate single and two-report obstructions."
+}

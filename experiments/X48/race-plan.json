@@ -1,0 +1,7 @@
+{
+  "setting": "Same strict middle third as cover. Put true x on the left, rotate x by one step inside each class mod 210. Ordinary and paired y are identical in both runs.",
+  "u=4,j=12": "B = y=q*r, primes, N^(1/4)<q<=r, q<=N^(29/61). Test [R12,B] >= [R12,P] directly and relative to ordinary B:P >= 999/1000. Use the same pair of tests for the wider 39/82 band (except relative threshold to be recalculated).",
+  "u=5,j=8": "B = y=q*r, primes, N^(1/5)<q<=r. Test 4[R8,B]>=5[R8,P]. Also test relative to ordinary B:P, tolerance 9/10. Keep a no-rotation flag for rows without the full shift if needed.",
+  "forecast": "Fixed majority in the thin band is likely to fail at finite size. The relative version may fail too. The broad 9/10 relative inequality should be robust on both real and rotated pairings. Compare pushed labels under exact three-count preservation.",
+  "cases": "All even from 64 to 8192, matched N from cover-real above 2^20 (including 2^32+70), ten new 2^23+2*(313*i+113) for 0<=i<10 and two new multiples of 30030 at 2^22,2^25 rounded down. Leave the largest four for transfer diagnostics."
+}

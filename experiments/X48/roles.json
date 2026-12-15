@@ -1,0 +1,37 @@
+{
+  "focus": "task:mirror",
+  "proposals": {
+    "forward": {
+      "base": "fca279976bb68d1e7fb016fa",
+      "reads": [
+        "tool:X22-shell",
+        "fact:X22-mirror.lift"
+      ],
+      "grade": "灵感",
+      "say": "把每组条件超额写成实际命中数减去组内总命中的份额，比较原子、指数带和全体。",
+      "next": "同信息重算凹性差、负部及筛余项。"
+    },
+    "opponent": {
+      "base": "4f11a9945a4dd93f02458f48",
+      "reads": [
+        "world:MF",
+        "fact:X22-mirror.parity"
+      ],
+      "grade": "灵感",
+      "say": "普通短除数能与无素数的奇偶模型同时相容。需要保留总量约束仍不同号的两个赋值。",
+      "next": "区分合成表、计重整数、同条件错位和真正无表示。"
+    },
+    "reverse": {
+      "base": "59b5cee5aa62ce103e9c8e9c",
+      "reads": [
+        "rev:SC22",
+        "fact:X22-mirror.transfer"
+      ],
+      "grade": "灵感",
+      "say": "零表示时形状相关的主偏差在各参数上相同。换成有四层的粗补数，求所有零表示都要越过的负点值。",
+      "next": "用整层上界和一枚最小因子计算最坏正号。"
+    }
+  },
+  "shared": [],
+  "write": "review in IL"
+}

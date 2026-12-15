@@ -1,0 +1,5 @@
+{
+ "previous": "tri.py --search, 96500 assignments yielded zero three-way witnesses. Most large refinements lose a two-way test beforehand.",
+ "change": "Use a large shared factor g. Read 6g,15g,10g with h=30g. Within each base residue the digits have sizes 2,3,5. Intersect the two column bounds before testing the sum.",
+ "planned": "Use actual X30 masks for N near 2^16,2^17,2^18. Scan even common factors and keep the earliest three-way witness with all three pairs feasible as integer tables on the same addresses."
+}

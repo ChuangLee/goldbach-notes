@@ -1,0 +1,6 @@
+{
+  "selected": "Take t in [.09,.19], s<t, r<s, r>=.04. T=(1+t)/2. T>t+3s. Improve third marked upper by treating the last two marks as a single selected product with cap v(s+r), on legal boxes only. The baseline is the one-mark deduction at t, unchanged on boxes not selected.",
+  "forecast": "Numerical gain near .034. The first test uses a lower Riemann certificate at grid 1000. Aim for a certified gain above .0275 with finer grids, enough for beta=.271 in the central rough prime or semiprime alternative.",
+  "contrast": "Check all three complete squares and the complement square on each accepted box. Compare no gain and selecting {1,3} instead. Test the first failure if a .272 cutoff is too high. Compare with expansion at two marks.",
+  "source": "Wang Zhu Song (3.6), (3.9), (3.37), (4.3), Proposition 4.1. All m residues inferred through a very small residual cutoff approach only where positive."
+}

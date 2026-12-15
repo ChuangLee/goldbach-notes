@@ -1,0 +1,201 @@
+{
+ "round": "X48",
+ "start": "3f028e2",
+ "received": "cbb430f",
+ "claim": 326,
+ "agenda": {
+  "active": [
+   [
+    "B",
+    "X47",
+    324
+   ],
+   [
+    "B",
+    "X46",
+    323
+   ]
+  ],
+  "carried": [
+   36,
+   35,
+   30,
+   20,
+   17,
+   15,
+   8,
+   7,
+   4
+  ],
+  "due": [
+   "fc8307",
+   "45063f",
+   "1a668c",
+   "db4a1b",
+   "26ce37",
+   "ded0ff",
+   "61faea"
+  ],
+  "live": [
+   36,
+   79
+  ],
+  "open": 82,
+  "review": 275,
+  "selected": [
+   8,
+   7
+  ]
+ },
+ "root": {
+  "always": [],
+  "ports": 134,
+  "rho": 2,
+  "steps": [
+   [
+    79,
+    1
+   ],
+   [
+    1,
+    0
+   ]
+  ],
+  "width": 6
+ },
+ "ideas": [
+  {
+   "recall": [
+    "il:7a1343",
+    "il:88c9d7",
+    "il:b683f6",
+    "il:253f6c",
+    "il:3664c7"
+   ],
+   "outside": {
+    "read": "tool:X28-parity",
+    "removed": [
+     "X30",
+     "X34"
+    ],
+    "run": "term:box38"
+   },
+   "run": [
+    [
+     "term:branch-raw",
+     "order",
+     []
+    ],
+    [
+     "proc:X30-orbits",
+     "procedure",
+     []
+    ],
+    [
+     "proc:X30-refine",
+     "procedure",
+     []
+    ],
+    [
+     "proc:X30-single-312",
+     "procedure",
+     []
+    ],
+    [
+     "proc:X30-single-468",
+     "procedure",
+     []
+    ]
+   ]
+  },
+  {
+   "recall": [
+    "il:7a1343",
+    "il:88c9d7",
+    "il:b40b1b",
+    "il:c0fd76",
+    "il:bf87b4"
+   ],
+   "outside": {
+    "read": "note:00-status",
+    "removed": [
+     "X30",
+     "X34"
+    ],
+    "run": "proc:X29-drop"
+   },
+   "run": [
+    [
+     "term:d1",
+     "dilate",
+     []
+    ],
+    [
+     "term:d2",
+     "dilate",
+     []
+    ],
+    [
+     "term:d3",
+     "dilate",
+     []
+    ],
+    [
+     "term:d4",
+     "dilate",
+     []
+    ],
+    [
+     "proc:X30-join",
+     "procedure",
+     []
+    ]
+   ]
+  },
+  {
+   "recall": [
+    "il:c865a7",
+    "il:4c519c",
+    "il:b40b1b",
+    "il:c0fd76",
+    "il:421d29"
+   ],
+   "outside": {
+    "read": "note:25-factor-polynomial",
+    "removed": [
+     "X29",
+     "X30",
+     "X34"
+    ],
+    "run": "term:move38"
+   },
+   "run": [
+    [
+     "proc:X30-join",
+     "procedure",
+     []
+    ],
+    [
+     "proc:X30-joint-test",
+     "procedure",
+     []
+    ],
+    [
+     "proc:X29-transfer",
+     "procedure",
+     []
+    ],
+    [
+     "proc:X30-independent",
+     "procedure",
+     []
+    ],
+    [
+     "term:d1",
+     "dilate",
+     []
+    ]
+   ]
+  }
+ ]
+}

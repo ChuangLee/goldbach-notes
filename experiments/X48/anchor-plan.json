@@ -1,0 +1,7 @@
+{
+  "domain": "X30 fourth section. Three bands. All lower labels and marks fixed.",
+  "idea": "Use only the actual upper count of each fine cell initially. Move integer excess off full cells by preserving all three overlapping pair projections. Dynamic success must be checked on the original addresses and not inferred from the abstract proof.",
+  "primary": "Search N=1048578 k=8 and k=6. Factors selected from 3,4,5,7,8,9,11,13,16,17,19,23,25,27,29. Require at least 3 possible residues for each coordinate. Find a full refinement forcing >=1 with all pair projections unforced jointly. Preserve the first search failure too.",
+  "holdout": "Freeze one example and run the same greedy rule on the next 10 even numbers. Try a second shape with nested prime powers for the algebraic checks.",
+  "limits": "A failed search is undecided. If one projection already forces a positive result, record the certificate."
+}

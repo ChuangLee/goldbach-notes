@@ -1,0 +1,9 @@
+{
+ "origin": "Half weight on u=22/5 and ordinary recentering. Return to the uncolored X28 table. Real label tests use the strict middle third for both ends.",
+ "u": 5,
+ "v": 7,
+ "input": "X=number of pairs x+y=N with x composite, P^-(x)>N^(1/7), P^-(y)>N^(1/5). T=those with y composite; i.e. having an explicit divisor >1 up to sqrt(y).",
+ "forecast": "T/X above 4/7 on large batches and its residue shift. Relative to the ordinary composite fraction among rough y, T/X is above 8/9. The product prediction and W2 fall on different sides.",
+ "unseen": "N=2^22+2*(247*i+29), i=0..9. Transfer after changing 5 to 6 and 7 to 8 per X28. Also test a fixed central subset of the original cohorts and large segmented series.",
+ "controls": "Compare rotation by 210, literal deletion of all prime pairs (input unaffected), pure-shape W2 and a zero table near the optimum. For N<=8192 keep first failure. Bound constants before any new row is read."
+}

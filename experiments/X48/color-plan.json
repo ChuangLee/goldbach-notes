@@ -1,0 +1,6 @@
+{
+ "window": "x+y=N, N/3 < x,y < 2N/3. x composite with least factor > N^(1/10). y rough above N^(5/22). For each prime-power factor q^e || y add e signs (+1 on a zero of the Legendre symbol).",
+ "preselected": "Fixed prime 257. Use all 257 translates. Among qualifying pairs, the neutral proportion is expected to be smaller than the independent asymptotic value .27272 on small samples. The proposed sufficient threshold is 4/15. Compare neutral frequency with exact layer weights, rotations and a synthetic parity model.",
+ "inputs": "One per earlier scale 1048582, 16777230, 67108926. New 2^23+2*(223*i+41), i=0..7. Retain range and first misses. Reuse reflected x values after one cyclic shift per residue modulo 210 in the same strict interval. Audit with 17, 61, 257, 1021. Test polylogarithmic reading separately from the fixed-prime assertion.",
+ "units": "Exact integers. Pairs with y prime need no sign evaluation. The layers are counted to verify the reduction and withheld from the selector."
+}

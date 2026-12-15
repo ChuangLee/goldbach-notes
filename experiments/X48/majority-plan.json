@@ -1,0 +1,7 @@
+{
+ "motivation": "Independent opposition proposed using the same screen on both ends. Count W=all surviving ordered pairs,T=both composite. Use the unchanged integer y and the next x in its class modulo 210.",
+ "priorities": "Test u=13/2, T>=W/2. Alternative u=6 uses T>=2PR. Classical BV control u=9 uses T>=5W/8. The cutoff N^(2/13) also occurs in a sign theorem for the opposite summand.",
+ "forecast": "At moderate sizes extra prime density will make the absolute half test fail often. Compare the exact ordinary squared fraction among rough rows to its limit. A 94% relative comparison should be stable at the larger scales even after rotation.",
+ "synthetic": "For each pair of residue classes mod 210, discard the two true labels on one PP edge, put the two labels on different edges with two composite ends. Each lost PP edge needs two RR edges. Keep a single label vector, leave the midpoint untouched. Verify every count from a direct integer construction on small samples.",
+ "new": "First reuse race cohorts. Then test new 2^25+2*(317*i+97), i=0..7, and 2^30,2^32 rounded down to multiples of 30030."
+}
