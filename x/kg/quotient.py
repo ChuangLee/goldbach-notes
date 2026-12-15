@@ -298,3 +298,35 @@ def optimize(data,limit=20000):
     if not proposal['complete'] or proposal['rank']!=r:
         raise ValueError('flat replay failed')
     return dict(proposal,nullity=d,layers=layers,optimal=sum(key(t)==key(ids) for t in choices))
+
+def guard(data,ids,maximum=1):
+    """Promote the *whole* former model to the null hypothesis.
+
+    Return its existing checks and the cheapest extra rows predictable
+    individually from the original list. Never inspect any hidden output
+    or any proposed alternative. A missing single-row test need not mean
+    that a joint test is impossible.
+    """
+    design=uncalibrated(data)
+    if (type(maximum)!=int or maximum<0 or not isinstance(ids,list) or
+            not all(isinstance(k,str) for k in ids) or len(set(ids))!=len(ids)
+            or not set(ids)<=design.cost.keys()):
+        raise ValueError('expected distinct known question ids and a nonnegative limit')
+    support=Span()
+    def model(i):
+        return ({('a',k):v for k,v in design.old[i].items()} |
+                {('w',k):v for k,v in design.new[i].items()})
+    checks=[]
+    for i in ids:
+        if not support.insert(i,model(i)):
+            checks.append(bags(i,support.reduce(model(i))[1]))
+    candidates=[]
+    offered=0
+    for price,i in sorted((design.cost[k],k) for k in design.cost.keys()-set(ids)):
+        rem,coef=support.reduce(model(i))
+        if not rem:
+            offered+=1
+            if len(candidates)<maximum:
+                candidates.append(dict(id=i,price=price,test=bags(i,coef)))
+    return dict(query=ids,model_rank=len(support.pivots),checks=checks,
+                unconstrained=not checks,available=offered,extra=candidates)
