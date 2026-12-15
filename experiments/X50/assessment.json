@@ -1,0 +1,833 @@
+{
+  "base": "8d7b21e",
+  "start_kg": {
+    "nodes": 11088,
+    "edges": 26372,
+    "sha256": "50d7c4b507f32923693203da6c77cff6fe3f2f90e8e42d5b0b81b3835693729f"
+  },
+  "release": {
+    "date": "2026-12-14",
+    "group": "385",
+    "github_blobs": [
+      {
+        "tex": "https://github.com/openai/math/blob/main/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex",
+        "sha1": "0a77d073455e0aad605714aed0fc009598b633a6"
+      },
+      {
+        "tex": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/build/main.tex",
+        "sha1": "45b9668f2eb9f6341586a3dc16d1b65d7ddaf8f5",
+        "pdf": "4ac22917c6350102009d13c0cfc752031cce68da"
+      },
+      {
+        "tex": "https://github.com/openai/math/blob/main/preprints/The-Erdos-Mollin-Walsh-conjecture-and-gaps-in-powerful-progressions-December-14-2026/build/main.tex",
+        "sha1": "0c61c5d1d951daec7e452352a0f42b4109a1d6a0",
+        "pdf": "7abd35ac6c69e0e8583b3dfab8f68014dffbd9dc"
+      },
+      {
+        "tex": "https://github.com/openai/math/blob/main/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/build/main.tex",
+        "sha1": "440a38e44279db31aef0cc1d03dd94debf1e7a81",
+        "pdf": "5dcc41feb6cfc201c1fe3c93bf2bb8a5de74cfbf"
+      },
+      {
+        "tex": "https://github.com/openai/math/blob/main/preprints/Absolute-spectral-height-inequalities-on-the-projective-line-December-14-2026/build/main.tex",
+        "sha1": "35e2df39e877a246ec713b755ec3d49077cfd6c3",
+        "pdf": "45f394bf58f3f027c66693ba81d364f7a7e49c59"
+      },
+      {
+        "tex": "https://github.com/openai/math/blob/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026/build/main.tex",
+        "sha1": "724e7c8cb2e5fa6f7045d4698225bab7dc5f214b"
+      },
+      {
+        "tex": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/build/main.tex",
+        "sha1": "4dc9f5c516b8fef5c179042fa4d6c59762000377"
+      },
+      {
+        "tex": "https://github.com/openai/math/blob/main/preprints/The-logarithmic-exponent-of-integer-multiplication-on-tapes-November-24-2026/build/main.tex",
+        "sha1": "8df7c228880289a8aa14a5ec567f16959d72b435"
+      },
+      {
+        "tex": "https://github.com/openai/math/blob/main/preprints/The-logarithmic-exponent-of-finite-Fourier-transforms-November-24-2026/build/main.tex",
+        "sha1": "3b5251e7ff10a294354ac978ca57b30a70f25827"
+      }
+    ]
+  },
+  "actions": [
+    [
+      "第一",
+      "X50",
+      "复核总量和上界。先攻 x>x* 的 H2 贡献 ≤2.10，其余 ≤1.38，另保留内域 H3。"
+    ],
+    [
+      "第二",
+      "SCsame",
+      "同 q 约束，先看正部和 .02。"
+    ],
+    [
+      "继续",
+      "X41",
+      "有号 Z 或强制多处缺陷的算术约束。"
+    ],
+    [
+      "A",
+      "R22",
+      "MKzero 审计已另领。"
+    ],
+    [
+      "暂停",
+      "385",
+      "单标记、仅按单行大素因子的跨槽收益。对接重开要出现多行的共同可计损失。"
+    ]
+  ],
+  "replay": "sh experiments/X50/replay.sh",
+  "tree": 36,
+  "tree_nodes": 436,
+  "sets": 79,
+  "references": 184,
+  "cuts": [
+    [
+      "o:BM44"
+    ],
+    [
+      "o:CVmix"
+    ],
+    [
+      "o:DM"
+    ],
+    [
+      "o:Dg"
+    ],
+    [
+      "o:G1_11"
+    ],
+    [
+      "o:HCenergy"
+    ],
+    [
+      "o:HCexcess"
+    ],
+    [
+      "o:HLmu"
+    ],
+    [
+      "o:HUAd"
+    ],
+    [
+      "o:II17"
+    ],
+    [
+      "o:K1"
+    ],
+    [
+      "o:L0"
+    ],
+    [
+      "o:LAY"
+    ],
+    [
+      "o:M34a"
+    ],
+    [
+      "o:MB41"
+    ],
+    [
+      "o:NA46"
+    ],
+    [
+      "o:NW"
+    ],
+    [
+      "o:OCI"
+    ],
+    [
+      "o:PANd"
+    ],
+    [
+      "o:RATc"
+    ],
+    [
+      "o:SNc"
+    ],
+    [
+      "o:THETA"
+    ],
+    [
+      "o:TSF"
+    ],
+    [
+      "o:Wd"
+    ],
+    [
+      "o:Z"
+    ],
+    [
+      "c:CKp",
+      "o:Bq"
+    ],
+    [
+      "c:CKp",
+      "o:EHs"
+    ],
+    [
+      "c:WZS",
+      "o:OLa"
+    ],
+    [
+      "c:WZS",
+      "o:OLd"
+    ],
+    [
+      "o:CN3",
+      "o:TW3"
+    ],
+    [
+      "o:CN3s",
+      "o:T5q"
+    ],
+    [
+      "o:CVoff",
+      "o:CVsize"
+    ],
+    [
+      "o:FIB",
+      "o:FIR"
+    ],
+    [
+      "o:G1_03",
+      "o:G1_04"
+    ],
+    [
+      "o:G1_07",
+      "o:G1_08"
+    ],
+    [
+      "o:I7",
+      "o:TW4"
+    ],
+    [
+      "o:MNband",
+      "o:MNrate"
+    ],
+    [
+      "o:MNrate",
+      "o:MNthree"
+    ],
+    [
+      "o:ODDc",
+      "o:T1P"
+    ],
+    [
+      "o:OLw",
+      "o:WZSw"
+    ],
+    [
+      "o:RFbase",
+      "o:RFfit"
+    ],
+    [
+      "o:RFbase",
+      "o:RFrough"
+    ],
+    [
+      "o:RFbase",
+      "o:RFtail"
+    ],
+    [
+      "o:S14p",
+      "o:SOTH"
+    ],
+    [
+      "o:SCbalanced",
+      "o:SCdist"
+    ],
+    [
+      "o:SCdist",
+      "o:SCraw"
+    ],
+    [
+      "o:SHY",
+      "o:SHmid"
+    ],
+    [
+      "o:SPEC",
+      "o:TW3"
+    ],
+    [
+      "o:T1s",
+      "o:W635"
+    ],
+    [
+      "o:ZHa",
+      "o:ZHb"
+    ],
+    [
+      "c:WZ3",
+      "o:MLB",
+      "o:OL4"
+    ],
+    [
+      "o:CN2",
+      "o:CN3",
+      "o:I7"
+    ],
+    [
+      "o:CN2r",
+      "o:CN3r",
+      "o:EH7"
+    ],
+    [
+      "o:EVcenter",
+      "o:EVhigh",
+      "o:EVtwo"
+    ],
+    [
+      "o:EVcenter",
+      "o:EVtail",
+      "o:EVvalues"
+    ],
+    [
+      "o:I3w",
+      "o:I7",
+      "o:TW3"
+    ],
+    [
+      "o:MKan7",
+      "o:MKcenter",
+      "o:MKtri"
+    ],
+    [
+      "o:MKan7",
+      "o:MKlambda",
+      "o:MKmove"
+    ],
+    [
+      "o:MNthree",
+      "o:MRrow",
+      "o:MRsum"
+    ],
+    [
+      "o:RFbase",
+      "o:RFmix",
+      "o:RFplain"
+    ],
+    [
+      "o:RFbase",
+      "o:RFmix",
+      "o:RFweighted"
+    ],
+    [
+      "o:RXfreeze",
+      "o:RXmc",
+      "o:SCdist"
+    ],
+    [
+      "o:SCbase",
+      "o:SCore",
+      "o:SCscreen"
+    ],
+    [
+      "o:SCbase",
+      "o:SCratio",
+      "o:SCscreen"
+    ],
+    [
+      "o:SCbase",
+      "o:SCsame",
+      "o:SCscreen"
+    ],
+    [
+      "o:SHJ",
+      "o:SHcorner",
+      "o:SHmid"
+    ],
+    [
+      "o:EVcenter",
+      "o:EVeach",
+      "o:EVtail",
+      "o:EVtwo"
+    ],
+    [
+      "o:MKabs",
+      "o:MKanchor",
+      "o:MKcenter",
+      "o:MKupper"
+    ],
+    [
+      "o:MKan1",
+      "o:MKcenter",
+      "o:MKcost1",
+      "o:MKupper"
+    ],
+    [
+      "o:MKan7",
+      "o:MKcenter",
+      "o:MKcost7",
+      "o:MKupper"
+    ],
+    [
+      "o:MNloose",
+      "o:MNshift",
+      "o:MNthree",
+      "o:MNtransfer"
+    ],
+    [
+      "o:SCbase",
+      "o:SCboth",
+      "o:SCflip",
+      "o:SCscreen"
+    ],
+    [
+      "o:EVbias",
+      "o:EVcap",
+      "o:EVcenter",
+      "o:EVratio",
+      "o:EVtail"
+    ],
+    [
+      "o:MKan7",
+      "o:MKcenter",
+      "o:MKper",
+      "o:MKtail",
+      "o:MKupper"
+    ],
+    [
+      "o:MKanchor",
+      "o:MKcenter",
+      "o:MKlinear",
+      "o:MKtail",
+      "o:MKupper"
+    ],
+    [
+      "o:MKcenter",
+      "o:MKflat",
+      "o:MKmacro",
+      "o:MKonebox",
+      "o:MKtail"
+    ],
+    [
+      "o:RC3a",
+      "o:RC3b",
+      "o:RC3c",
+      "o:RC3d",
+      "o:RLd"
+    ],
+    [
+      "o:MGCr",
+      "o:RC3a",
+      "o:RC3b",
+      "o:RC3c",
+      "o:RC3d",
+      "o:TWd"
+    ],
+    [
+      "o:T2c11",
+      "o:T2c12",
+      "o:T2c13",
+      "o:T2c22",
+      "o:T2c23",
+      "o:T2c33"
+    ]
+  ],
+  "laws": {
+    "branches": {
+      "rev:CAP": {
+        "always": [],
+        "ports": 11,
+        "rho": 2,
+        "steps": [
+          [
+            6,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "width": 3
+      },
+      "rev:CLS": {
+        "always": [
+          "o:S14p",
+          "o:SOTH"
+        ],
+        "ports": 2,
+        "rho": null,
+        "steps": [
+          [
+            1,
+            2
+          ]
+        ],
+        "width": 2
+      },
+      "rev:CV16": {
+        "always": [],
+        "ports": 3,
+        "rho": 2,
+        "steps": [
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "width": 2
+      },
+      "rev:EV19": {
+        "always": [
+          "o:EVcenter"
+        ],
+        "ports": 9,
+        "rho": null,
+        "steps": [
+          [
+            4,
+            3
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "width": 5
+      },
+      "rev:GEN": {
+        "always": [],
+        "ports": 6,
+        "rho": 2,
+        "steps": [
+          [
+            4,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "width": 2
+      },
+      "rev:HC17": {
+        "always": [],
+        "ports": 2,
+        "rho": 2,
+        "steps": [
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "width": 1
+      },
+      "rev:HLp": {
+        "always": [],
+        "ports": 20,
+        "rho": 2,
+        "steps": [
+          [
+            12,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "width": 6
+      },
+      "rev:HUA": {
+        "always": [],
+        "ports": 2,
+        "rho": 2,
+        "steps": [
+          [
+            2,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "width": 1
+      },
+      "rev:II17": {
+        "always": [
+          "o:II17"
+        ],
+        "ports": 1,
+        "rho": null,
+        "steps": [
+          [
+            1,
+            1
+          ]
+        ],
+        "width": 1
+      },
+      "rev:L0": {
+        "always": [
+          "o:L0"
+        ],
+        "ports": 1,
+        "rho": null,
+        "steps": [
+          [
+            1,
+            1
+          ]
+        ],
+        "width": 1
+      },
+      "rev:LED": {
+        "always": [],
+        "ports": 11,
+        "rho": 2,
+        "steps": [
+          [
+            6,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "width": 3
+      },
+      "rev:LIO": {
+        "always": [],
+        "ports": 11,
+        "rho": 2,
+        "steps": [
+          [
+            5,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "width": 6
+      },
+      "rev:MK20": {
+        "always": [],
+        "ports": 17,
+        "rho": 2,
+        "steps": [
+          [
+            8,
+            3
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "width": 5
+      },
+      "rev:MN50": {
+        "always": [],
+        "ports": 8,
+        "rho": 2,
+        "steps": [
+          [
+            4,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "width": 4
+      },
+      "rev:NW": {
+        "always": [
+          "o:NW"
+        ],
+        "ports": 1,
+        "rho": null,
+        "steps": [
+          [
+            1,
+            1
+          ]
+        ],
+        "width": 1
+      },
+      "rev:PAN": {
+        "always": [],
+        "ports": 4,
+        "rho": 2,
+        "steps": [
+          [
+            3,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "width": 2
+      },
+      "rev:RF21": {
+        "always": [
+          "o:RFbase"
+        ],
+        "ports": 7,
+        "rho": null,
+        "steps": [
+          [
+            5,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "width": 3
+      },
+      "rev:SC22": {
+        "always": [],
+        "ports": 12,
+        "rho": 2,
+        "steps": [
+          [
+            7,
+            2
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "width": 4
+      },
+      "rev:SH18": {
+        "always": [
+          "o:SHmid"
+        ],
+        "ports": 4,
+        "rho": null,
+        "steps": [
+          [
+            2,
+            2
+          ],
+          [
+            1,
+            1
+          ]
+        ],
+        "width": 3
+      },
+      "rev:TWO": {
+        "always": [
+          "o:K1"
+        ],
+        "ports": 1,
+        "rho": null,
+        "steps": [
+          [
+            1,
+            1
+          ]
+        ],
+        "width": 1
+      },
+      "rev:W": {
+        "always": [],
+        "ports": 28,
+        "rho": 2,
+        "steps": [
+          [
+            19,
+            1
+          ],
+          [
+            1,
+            0
+          ]
+        ],
+        "width": 6
+      },
+      "rev:ZH": {
+        "always": [
+          "o:ZHa",
+          "o:ZHb"
+        ],
+        "ports": 2,
+        "rho": null,
+        "steps": [
+          [
+            1,
+            2
+          ]
+        ],
+        "width": 2
+      }
+    },
+    "disjoint": [
+      "rev:CAP",
+      "rev:CV16",
+      "rev:GEN",
+      "rev:HC17",
+      "rev:HLp",
+      "rev:HUA",
+      "rev:LED",
+      "rev:LIO",
+      "rev:MK20",
+      "rev:MN50",
+      "rev:PAN",
+      "rev:SC22",
+      "rev:W"
+    ],
+    "fixed": {
+      "rev:EV19": [
+        "o:EVcenter"
+      ],
+      "rev:RF21": [
+        "o:RFbase"
+      ],
+      "rev:SH18": [
+        "o:SHmid"
+      ]
+    },
+    "root": {
+      "always": [],
+      "ports": 134,
+      "rho": 2,
+      "steps": [
+        [
+          79,
+          1
+        ],
+        [
+          1,
+          0
+        ]
+      ],
+      "width": 6
+    }
+  },
+  "after_review": {
+    "xstar": "(1-1/sqrt(2))/2",
+    "alternative_core": [
+      3.33,
+      5.57
+    ],
+    "observations": "split.json",
+    "roles": "x/kg/reviews.jsonl#X50-window"
+  }
+}

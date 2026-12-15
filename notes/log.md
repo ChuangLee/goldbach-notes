@@ -2326,3 +2326,9 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 ### [B] X49 · 规律回到研究方法，bus 329、332
 
 [推过] [允许问什么](../experiments/X49/RESULTS.md)决定能同时检出哪些例外。120 问降为 15 问，条带总量不降。再改 X40 的提问接口，得到[可观测的下闭包与最小区分题](../experiments/X49/shadow.md)。[数值] M66 七种预测在 128 个低维例全同，换两类题各一次全分开。X42 的五组同宽输入合成异质试题后分开。下一步把试题放回共用地址。`sh experiments/X49/replay.sh`，`python3 x/kg think review`，`python3 x/kg think run term:probe49`。[分路和查新](../x/kg/research-X49.md)记独立评估的已见材料、既有前例与后继问题。
+
+### [B] X50 · 385 四稿与固定反射，bus 330、333
+
+[推过] [全图与原文定位](../x/kg/research-X50.md)。385 式 (2.7) 对一行中所有大于 $N^\delta$ 的素因子，跨槽项合计 $o(E_a)$。有限素数集上常量标记即可同时逼近伸缩范数上界。[合数层归约](../experiments/X50/RESULTS.md) 用已有的截断广义 von Mangoldt 权，所有因子共享一个 Fourier 变量。二次七层起与三次八层起的正部上界为 .512511、.034379。待复核总量、固定层容量和式 (7)。若逐偶数至少有一项 $H_2\le3.48+o(1), H_3\le5.96+o(1)$，则 $\liminf G\ge.005621$。固定内域版本门槛 3.33、5.57。两种输入均开放。
+
+[数值] 13 个目标、24021 个整数差分。六例预留目标与模 210 轮换都过。156165034 有八因子正支出。[灵感] 按 [MF 变号点](../experiments/X50/split.json) $x_*=(1-1/\sqrt2)/2$ 切最小因子长度。下一击先攻二次右侧 2.10，给左侧留 1.38。保留 X22 同 q 条件超额。全体因子上的线性校正按式 (8) 退回旧权。复现 `sh experiments/X50/replay.sh`，查 `python3 x/kg prior X50-window` 和 `python3 x/kg think review X50-window`。

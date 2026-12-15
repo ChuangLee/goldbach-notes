@@ -199,3 +199,4 @@
 {"id":"X49-panel","verdict":"combo","from":"最小测试覆盖和 X46 的反向排除","does":"提问前按预测区分竞争规律，保留任意多问也消不掉的同值类。","src":"x/kg/panel.py"}
 {"id":"X49-probe","verdict":"combo","from":"异质换序的可见部分与最小命中集","does":"从两条同名端口的规律中直接构造区分试题，返回最小列数和可再执行的各行规律。","src":"x/kg/higher.py"}
 {"id":"X49-review","verdict":"combo","from":"同一提案向各角色给出不同输入","does":"为独立评估生成最少必要材料，分别保留数学判断、前例、用途与下一变异。","src":"x/kg/review.py"}
+{"id":"X50-budget","verdict":"combo","from":"交错除数、均匀卷积、四倍容量和整数上和","does":"求二次七因子、三次八因子起全部正部的显式上界。","src":"experiments/X50/budget.py"}

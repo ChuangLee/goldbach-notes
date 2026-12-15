@@ -288,6 +288,54 @@
 "round": "X30",
 "adv": "blind",
 "dropped_parents": []
+},
+{
+"id": "PW50",
+"round": "X50",
+"adv": "kills",
+"dropped_parents": []
+},
+{
+"id": "PWprice",
+"round": "X50",
+"adv": "passes",
+"dropped_parents": []
+},
+{
+"id": "PWchoice",
+"round": "X50",
+"adv": "kills",
+"dropped_parents": []
+},
+{
+"id": "PWlow",
+"round": "X50",
+"adv": "kills",
+"dropped_parents": []
+},
+{
+"id": "PWcore",
+"round": "X50",
+"adv": "kills",
+"dropped_parents": []
+},
+{
+"id": "PWsplit",
+"round": "X50",
+"adv": "kills",
+"dropped_parents": []
+},
+{
+"id": "PWleft",
+"round": "X50",
+"adv": "passes",
+"dropped_parents": []
+},
+{
+"id": "PWright",
+"round": "X50",
+"adv": "kills",
+"dropped_parents": []
 }
 ],
 "no_adv": []

@@ -1,0 +1,402 @@
+{
+  "id": "X50-window",
+  "date": "2026-12-15",
+  "question": "共用多个尺度能否在固定反射上辨认无标记奇偶偏差，或把待估对象压缩到有限个合数层？",
+  "targets": [
+    "X50",
+    "X19",
+    "X22",
+    "rev:EVcenter",
+    "rev:PW50"
+  ],
+  "aliases": [
+    "absolute spectral height",
+    "simultaneous adelic comparison",
+    "two covers",
+    "box splines",
+    "Borwein integral",
+    "截断广义 von Mangoldt",
+    "最小因子分界",
+    "sieve weights and their smoothings",
+    "fixed shift N minus p"
+  ],
+  "queries": [
+    "openai math history 385 frequency slots scalar input projected Fourier list",
+    "dilation operator spectral radius L2 simultaneous dilation",
+    "Goldbach N-p higher divisor sums band prime cofactors Chen weighted sieve parity",
+    "non-identical uniforms product of sines density",
+    "explicit reciprocal Riemann zeta half-plane",
+    "Nair Tenenbaum uniform discriminant shifted primes corrigendum"
+  ],
+  "scope": "固定偶数，真实反射与普通单纯形、奇偶形状、错位标签分列。385 只进入跨槽测算。",
+  "next": "先审查权总量和正部常数，攻最小因子大于 n^0.1464466 的精确分段上界。禁止在线性伸缩中丢掉最小因子限制。",
+  "facts": [
+    {
+      "id": "release",
+      "grade": "推过",
+      "relation": "component",
+      "statement": "385 四稿含两项数论应用和两项工具。Beal 的三重代价及强数的简单因子积都允许辨认重数。Lean 目录的结论范围另列。",
+      "locator": "research-X50 §1，四稿定理 1.1、1.2、1.3、2.1",
+      "sources": [
+        "paper:X50-385",
+        "paper:X50-lean",
+        "paper:X50-beal",
+        "paper:X50-emw",
+        "paper:X50-sim",
+        "paper:X50-height"
+      ]
+    },
+    {
+      "id": "rank",
+      "grade": "推过",
+      "relation": "boundary",
+      "statement": "I_m 删除一个指定对角元的相对平方损失 1/m，在双误差秩下界取 b=0、整除误差为零、q 趋无穷时达到极限。o(m) 张量幂的相对损失仍趋零。",
+      "locator": "research-X50 §1",
+      "sources": [
+        "paper:X45-atg",
+        "paper:X45-euc",
+        "paper:X50-rank",
+        "paper:X50-mm",
+        "paper:X50-tape",
+        "paper:X50-fft",
+        "kg:research-X50"
+      ]
+    },
+    {
+      "id": "contact",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "相同原件上的跨槽增益绝对值之和至多 E_a/2 乘 ∑ log p/(√p−1)。对任何有限素数集，固定标记加同一整数阶梯可同时逼近。大于 N^δ 且整除单行 m≤N 的素数只有 o(E_a)。",
+      "locator": "research-X50 §2 (A)，checks.json contact_sharpness",
+      "sources": [
+        "paper:X50-height",
+        "kg:research-X50"
+      ]
+    },
+    {
+      "id": "single",
+      "grade": "推过",
+      "relation": "boundary",
+      "statement": "一阶窄支撑下，标记 [n:p] 对应 n、p、N 三组互素旗线。固定组总权后按对数赋值分配即在所有频率达到上界，每组只留下 log m。",
+      "locator": "research-X50 §2",
+      "sources": [
+        "paper:X50-height",
+        "kg:research-X50"
+      ]
+    },
+    {
+      "id": "weight",
+      "grade": "推过",
+      "relation": "same",
+      "statement": "二次和三次除数权本身是已有截断权。高层与不等长均匀卷积的中心导数成比例。",
+      "locator": "RESULTS §2，GPY (2.11) 后与 Bradley–Gupta 定理 1",
+      "sources": [
+        "paper:X50-gpy",
+        "paper:X50-density",
+        "paper:X39-gy",
+        "paper:GKM-smooth"
+      ],
+      "map": {
+        "from": [
+          "paper:X50-gpy"
+        ],
+        "via": "取 R=√n，k=r，(2.11) 后除数和除 (log R)^r，先限平方自由行。"
+      },
+      "form": [
+        "sum",
+        "mu",
+        [
+          "positive-power",
+          [
+            "subtract",
+            1,
+            [
+              "multiply",
+              2,
+              "logd/logn"
+            ]
+          ],
+          "$r"
+        ]
+      ]
+    },
+    {
+      "id": "limits",
+      "grade": "推过",
+      "relation": "boundary",
+      "statement": "GKM 的全整数高层偶矩允许移动 R 仍少反射上的一个对数。完整 Λ_k、带状余素数与至多两因子下界均未直接给出两个 H_r 的所需方向。",
+      "locator": "RESULTS §4，定理 1.6 与相应定义",
+      "sources": [
+        "paper:X50-gkm",
+        "paper:X50-gkm-copy",
+        "paper:X50-ford-copy",
+        "paper:Ford-05",
+        "paper:Ford-Maynard",
+        "paper:X39-band",
+        "paper:WZS-26",
+        "paper:X39-small"
+      ]
+    },
+    {
+      "id": "tail",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "真实素数反射上，按 b^k 计的 k>r 层 b_r 绝对值总和一致有界，1<b<πr/4。剥最大因子后用倒数 ζ，或 Henriot 定理 7 及素数定理。",
+      "locator": "RESULTS §3–4，(3)–(6)",
+      "sources": [
+        "paper:KT-BV",
+        "paper:X50-bt",
+        "paper:M60-Ford",
+        "paper:X50-zeta",
+        "paper:X50-henriot",
+        "paper:X50-hen-err",
+        "kg:research-even-bounds"
+      ]
+    },
+    {
+      "id": "price",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "固定层的四倍容量与径向积分给 k≥7 的二次正部上极限 .512511 及 k≥8 的三次正部上极限 .034379，二者均为上界。",
+      "locator": "RESULTS §5 (7)，budget.json",
+      "sources": [
+        "paper:BV-products",
+        "paper:MS-switch",
+        "kg:research-even-box",
+        "fact:X50-window.tail"
+      ]
+    },
+    {
+      "id": "reduce",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "若 limsup min(H2−3.48,H3−5.96)≤0，则 liminf G≥.005621。只看 t1>1/256 时换成 3.33 和 5.57，仍得 liminf G>.008。低层输入开放。",
+      "locator": "RESULTS §1、§6",
+      "sources": [
+        "fact:X50-window.weight",
+        "fact:X50-window.tail",
+        "fact:X50-window.price",
+        "kg:research-X50"
+      ]
+    },
+    {
+      "id": "model",
+      "grade": "推过",
+      "relation": "boundary",
+      "statement": "MF 在 t=1 给 G=0、H2=4、H3≈6.073343 且两条总量不变。光滑单权若 F′(0+)=0 且 F′(1−)>0 必保留正的三因子开集。",
+      "locator": "RESULTS §6",
+      "sources": [
+        "fact:X50-window.reduce",
+        "kg:research-even"
+      ]
+    },
+    {
+      "id": "check",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "24,021 例整数差分及 13 个偶数。预留六个目标和模 210 轮换均过两界。N=156165034 的八因子正部不为零。",
+      "locator": "RESULTS §7，checks.json，high.json",
+      "sources": [
+        "kg:research-X50",
+        "fact:X50-window.reduce"
+      ]
+    },
+    {
+      "id": "split",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "x 为最小素因子长度。H2 的 MF 偏差在 (1−1/√2)/2 唯一换号。对所有因子的线性余因子校正恰得 b_(r+1)−b_r。",
+      "locator": "RESULTS §8，split.json",
+      "sources": [
+        "kg:research-X50",
+        "fact:X50-window.model"
+      ]
+    },
+    {
+      "id": "sinc",
+      "grade": "推过",
+      "relation": "rejected",
+      "statement": "每个正弦各带一个分母的简式仅直接覆盖 k=r+1，其他层仍要读密度导数。",
+      "locator": "Bradley–Gupta §2 与检索片段",
+      "sources": [
+        "paper:X50-sinc",
+        "paper:X50-borwein",
+        "paper:X50-density"
+      ]
+    },
+    {
+      "id": "index",
+      "grade": "灵感",
+      "relation": "lead",
+      "statement": "反射计数、ζ 倒数、伸缩算子与同名主题的题录，保留为查重和补查线索。",
+      "locator": "reading_log.pending",
+      "sources": [
+        "paper:X50-index-1",
+        "paper:X50-index-2",
+        "paper:X50-index-3",
+        "paper:X50-index-4",
+        "paper:X50-index-5",
+        "paper:X50-index-6",
+        "paper:X50-index-7",
+        "paper:X50-index-8",
+        "paper:X50-index-9",
+        "paper:X50-index-10",
+        "paper:X50-index-11",
+        "paper:X50-index-12",
+        "paper:X50-index-13",
+        "paper:X50-index-14",
+        "paper:X50-index-15",
+        "paper:X50-index-16",
+        "paper:X50-index-17",
+        "paper:X50-index-18",
+        "paper:X50-index-19",
+        "paper:X50-index-20",
+        "paper:X50-index-21",
+        "paper:X50-index-22",
+        "paper:X50-index-23",
+        "paper:X50-index-24",
+        "paper:X50-index-25",
+        "paper:X50-index-26",
+        "paper:X50-index-27",
+        "paper:X50-index-28",
+        "paper:X50-index-29",
+        "paper:X50-index-30",
+        "paper:X50-index-31",
+        "paper:X50-index-32",
+        "paper:X50-index-33",
+        "paper:X50-index-34",
+        "paper:X50-index-35",
+        "paper:X50-index-36",
+        "paper:X50-index-37",
+        "paper:X50-index-38",
+        "paper:X50-index-39",
+        "paper:X50-index-40",
+        "paper:X50-index-41",
+        "paper:X50-index-42",
+        "paper:X50-index-43",
+        "paper:X50-index-44",
+        "paper:X50-index-45",
+        "paper:X50-index-46",
+        "paper:X50-index-47",
+        "paper:X50-index-48",
+        "paper:X50-index-49",
+        "paper:X50-index-50",
+        "paper:X50-index-51",
+        "paper:X50-index-52",
+        "paper:X50-index-53",
+        "paper:X50-index-54",
+        "paper:X50-index-55"
+      ]
+    }
+  ],
+  "reading_log": {
+    "read": [
+      "paper:X50-385",
+      "paper:X50-lean",
+      "paper:X50-beal",
+      "paper:X50-emw",
+      "paper:X50-sim",
+      "paper:X50-height",
+      "paper:X50-rank",
+      "paper:X50-mm",
+      "paper:X50-tape",
+      "paper:X50-fft",
+      "paper:X50-zeta",
+      "paper:X50-bt",
+      "paper:X50-density",
+      "paper:X50-gpy",
+      "paper:X50-gkm",
+      "paper:X50-gkm-copy",
+      "paper:X50-ford-copy",
+      "paper:X50-borwein",
+      "paper:X50-henriot",
+      "paper:X50-hen-err",
+      "paper:X50-sinc"
+    ],
+    "reused": [
+      "paper:X45-atg",
+      "paper:X45-euc",
+      "paper:X39-gy",
+      "paper:GKM-smooth",
+      "paper:Ford-05",
+      "paper:Ford-Maynard",
+      "paper:X39-band",
+      "paper:WZS-26",
+      "paper:X39-small",
+      "paper:KT-BV",
+      "paper:M60-Ford",
+      "paper:BV-products",
+      "paper:MS-switch"
+    ],
+    "pending": [
+      "paper:X50-index-1",
+      "paper:X50-index-2",
+      "paper:X50-index-3",
+      "paper:X50-index-4",
+      "paper:X50-index-5",
+      "paper:X50-index-6",
+      "paper:X50-index-7",
+      "paper:X50-index-8",
+      "paper:X50-index-9",
+      "paper:X50-index-10",
+      "paper:X50-index-11",
+      "paper:X50-index-12",
+      "paper:X50-index-13",
+      "paper:X50-index-14",
+      "paper:X50-index-15",
+      "paper:X50-index-16",
+      "paper:X50-index-17",
+      "paper:X50-index-18",
+      "paper:X50-index-19",
+      "paper:X50-index-20",
+      "paper:X50-index-21",
+      "paper:X50-index-22",
+      "paper:X50-index-23",
+      "paper:X50-index-24",
+      "paper:X50-index-25",
+      "paper:X50-index-26",
+      "paper:X50-index-27",
+      "paper:X50-index-28",
+      "paper:X50-index-29",
+      "paper:X50-index-30",
+      "paper:X50-index-31",
+      "paper:X50-index-32",
+      "paper:X50-index-33",
+      "paper:X50-index-34",
+      "paper:X50-index-35",
+      "paper:X50-index-36",
+      "paper:X50-index-37",
+      "paper:X50-index-38",
+      "paper:X50-index-39",
+      "paper:X50-index-40",
+      "paper:X50-index-41",
+      "paper:X50-index-42",
+      "paper:X50-index-43",
+      "paper:X50-index-44",
+      "paper:X50-index-45",
+      "paper:X50-index-46",
+      "paper:X50-index-47",
+      "paper:X50-index-48",
+      "paper:X50-index-49",
+      "paper:X50-index-50",
+      "paper:X50-index-51",
+      "paper:X50-index-52",
+      "paper:X50-index-53",
+      "paper:X50-index-54",
+      "paper:X50-index-55"
+    ]
+  },
+  "reading_notes": {
+    "excluded": [
+      "只重建整除表",
+      "把截断 Λ_r 当完整权",
+      "把矩阵乘法与 Fourier 门数当作点值",
+      "sinc 固定分母与同名词条"
+    ],
+    "pending": [
+      "三因子偏差与同 q 半素数的联合上界",
+      "更强的分层加权估计",
+      "已筛到题录的后一批片段待查定理条件"
+    ]
+  }
+}

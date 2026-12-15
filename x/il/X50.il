@@ -1,0 +1,6 @@
+> X50 : constant marks simultaneously saturate the spectral contact bound over any finite prime set in the limit, rough factors on a single row give o(E) | fact:X50-window.release X50-window.contact X50-window.single X50-window.rank | src:x/kg/research-X50.md
+> X50 : a common sine frequency gives an exponential tail at every fixed b below pi*r/4 above 1 on actual prime reflections for r=2,3 | fact:X50-window.weight X50-window.limits X50-window.tail | src:experiments/X50/RESULTS.md
+> X50 : total 2r and the high positive charge reduce a positive lower bound to limsup min(H2-3.48,H3-5.96)<=0 or internal 3.33,5.57 thresholds | fact:X50-window.price X50-window.reduce X50-window.model | src:experiments/X50/budget.json
+~ X50 : all six transfer integers and all rotations pass both tests, a separate N=156165034 forces positive k=8 charge | fact:X50-window.check | src:experiments/X50/checks.json
+> X50 : MF excess in H2 changes sign exactly at (1-1/sqrt(2))/2 by smallest prime, a linear correction over all factors only recovers the previous weight | fact:X50-window.split | src:experiments/X50/split.json
++9 X50 : first test joint arithmetic bounds 2.10 above the sign change and 1.38 below it, preserve the least factor condition, retain SCsame | fact:X50-window.split X50-window.reduce | src:experiments/X50/assessment.json
