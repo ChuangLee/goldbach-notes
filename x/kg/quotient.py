@@ -149,3 +149,73 @@ class Design:
 def run(data, answers=None):
     design=Design(data)
     return design.plan() if answers is None else design.decide(answers)
+
+
+def observe(data, ids, values=None):
+    """Remove the need for free calibration. Verify a proposed set of reads.
+
+    On failure return two programs (zero and an explicitly constructed one)
+    agreeing on all paid rows. On success return an expression in just these
+    answers for each independent equality required by recoverability.
+    """
+    if (not isinstance(data,dict) or set(data)!={'columns','rows'} or
+            not isinstance(data['rows'],list) or not data['rows'] or
+            not all(isinstance(t,list) and len(t)==4 for t in data['rows'])):
+        raise ValueError('expected columns and rows without calibration')
+    # These anchors are used for symbolic elimination only. Their *values*
+    # are never requested or assumed to be known.
+    universe=Design(dict(data,base=[row[0] for row in data['rows']]))
+    if (not isinstance(ids,list) or not all(isinstance(i,str) for i in ids)
+            or len(set(ids))!=len(ids) or not set(ids)<=universe.cost.keys()):
+        raise ValueError('unknown or repeated question')
+    if values is not None and (not isinstance(values,dict) or set(values)!=set(ids)):
+        raise ValueError('expected exactly the requested observations')
+    support=Span()
+    old=Span()
+    for i in ids:
+        a={('a',k):v for k,v in universe.old[i].items()}
+        old.insert(i,a)
+        a.update({('w',j):v for j,v in universe.new[i].items()})
+        support.insert(i,a)
+    full=Span()
+    targets=[]
+    for i,row in universe.residual.items():
+        if full.insert(i,row):
+            targets.append(i)
+    report=dict(rank=len(targets),visible=len(support.pivots)-len(old.pivots),
+                query=ids,cost=sum(universe.cost[i] for i in ids))
+    tests=[]
+    for i in targets:
+        t={('w',j):v for j,v in universe.residual[i].items()}
+        rest,_=support.reduce(t)
+        if rest:
+            # Take a free coordinate and solve the annihilating equations.
+            pivot=min(rest)
+            z={pivot:1/rest[pivot]}
+            for j,(row,_) in reversed(list(support.pivots.items())):
+                z[j]=-sum((v*z.get(k,0) for k,v in row.items() if k!=j),Fraction(0))
+            h={k:str(v) for (a,k),v in z.items() if v and a=='a'}
+            w={universe.columns[k]:str(v) for (a,k),v in z.items() if v and a=='w'}
+            return dict(report,complete=False,rival=dict(kernel=h,weights=w,
+                        against=bags(i,universe.mix[i]),residual_row=i))
+        # Use paid rows only. A zero difference is an equality of two
+        # integer bags. They need not be samples of equal cardinality.
+        tests.append(i)
+    if report['visible']!=len(tests):
+        raise ValueError('rank certificate inconsistent')
+    if not ids:
+        return dict(report,complete=True,tests=[],recoverable=True)
+    by_id={row[0]:row for row in data['rows']}
+    local=Design(dict(columns=data['columns'],base=ids,rows=[by_id[i] for i in ids]))
+    checks=local.plan()['certificates']
+    if len(checks)!=report['rank']:
+        raise ValueError('insufficient paid certificates')
+    # Re-evaluate the two integer bags after clearing denominators.
+    out=dict(report,complete=True,tests=[e['bags'] for e in checks])
+    if values is not None:
+        decision=local.decide(values)
+        decision.pop('kernel',None)  # extends on paid rows only
+        out.update(decision)
+    elif not checks:
+        out['recoverable']=True
+    return out
