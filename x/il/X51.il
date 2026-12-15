@@ -33,3 +33,5 @@
 ~ X51 => 2304 次负有理读数的分辨预言与精确消元全同，附 1536 次正对照与 432 行 0/1 展开 | was:5176ca | outcome:hit | src:experiments/X51/tiles.json
 ~ X51 => 七至十五各奇数均两侧同锐，五枚标号提高长块锁一步仍可混淆 | was:e878a7 | outcome:hit | src:experiments/X51/tiles.json
 ?8 X51 => 十种权在四标签真池仅 −1 通关，扩到五标签后 −1 失败，再给一个权的总量可修 | settle:冻结同址整数候选族，核验 0/1 击穿，按全混合与合取预算复算 | src:experiments/X51/eleventh-plan.json
+~ X51 => 四标签 182 行仅 −1 通关。再扩六行迫使十分法全败；原先看好的单个额外权总量也全败，只有 W2 总量救回所有混合 | was:429303 | outcome:mixed | src:experiments/X51/ten-audit.json
+?8 X51 => 允许按行类别发明布尔读数后，188 行中最短周期三恢复全部，任意单一有理幂均不行 | settle:由列空间独立合成，再对已知全体行和外来分拆转移，保留首个失败 | src:experiments/X51/twelfth-plan.json
