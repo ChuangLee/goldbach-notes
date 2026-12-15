@@ -35,3 +35,5 @@
 ?8 X51 => 十种权在四标签真池仅 −1 通关，扩到五标签后 −1 失败，再给一个权的总量可修 | settle:冻结同址整数候选族，核验 0/1 击穿，按全混合与合取预算复算 | src:experiments/X51/eleventh-plan.json
 ~ X51 => 四标签 182 行仅 −1 通关。再扩六行迫使十分法全败；原先看好的单个额外权总量也全败，只有 W2 总量救回所有混合 | was:429303 | outcome:mixed | src:experiments/X51/ten-audit.json
 ?8 X51 => 允许按行类别发明布尔读数后，188 行中最短周期三恢复全部，任意单一有理幂均不行 | settle:由列空间独立合成，再对已知全体行和外来分拆转移，保留首个失败 | src:experiments/X51/twelfth-plan.json
+~ X51 => 反推 f(2)=f(4) 且 4f(1)−5f(3)+f(5)≠0。最短周期三，换池后失败，380 行上多出 f(3)=f(5)，一切有效单问都借用了直接目标 | was:25312b | outcome:hit | src:experiments/X51/invent.json
+?9 X51 => 所有遗漏的因子数直方图恰由共同格多项式及其平移张成 | settle:冻结双权全投影，对 2304 组计算投影子空间并比较有理张成 | src:experiments/X51/thirteenth-plan.json
