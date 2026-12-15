@@ -68,3 +68,7 @@
 ["term:uniques51","bounded",["term:exitmoments51","term:pairedgoal51"],"one copy per center p",null,"increase the total exit budget",["il:6f742b"]]
 ["term:gates51","json",[],"two aggregate filters on true two-point roots",{"file":"experiments/X51/gate-input.json","sha256":"41888163ff7eda3491a77059e2612d960cf6b52b379232ed0819702777e4299c"},null,["il:dc5c9a"]]
 ["term:density51","tailspace",["term:gates51"],"asymptotic comparison at all even inputs",null,"rare classes can be absent in the finite pool",["il:dc5c9a"]]
+["term:intervene51","intervene",["term:branches"],"all simultaneously enabled global supports",{"filters":"signed"},"positive branch filters retain every superset",["il:fc3204"]]
+["term:polynomial51","json",[],"two pre-pooling outputs on arbitrary lengths",{"file":"experiments/X51/product-input.json","sha256":"61083e92655ce4664fe94f3bb70d25509caea99d3af471b76a914a8c22a085e8"},null,["il:a8d1eb"]]
+["term:crossover51","continuation",["term:polynomial51"],"any number of extensions, joint degree two",null,"perturb both measurements by the same exponential",["il:a8d1eb"]]
+["term:filters51","filters",["term:branches"],"permanent Boolean filters on branch membership, width eight",8,"allow larger simultaneous withdrawals",["il:fc3204"]]

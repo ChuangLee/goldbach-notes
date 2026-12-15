@@ -24,7 +24,8 @@ ARITY = {'branches':1,'layer':1,'encode':1,'revise':1,'balance':0,'recover':2,'c
          'quotient':1,'support':2,'cheapest':1,'guard':2,
          'withdraw':1,'survival':2,'joint':1,
          'closure':1,'retest':2,'resolution':1,'freedom':1,'mixtures':2,
-         'tilings':1,'sensor':1,'histogram':1,'continuation':1,'bounded':2,'tailspace':1}
+         'tilings':1,'sensor':1,'histogram':1,'continuation':1,'bounded':2,'tailspace':1,
+         'intervene':1,'routes':2,'filters':1}
 
 
 def code(v):
@@ -209,8 +210,17 @@ def run_op(t, xs, db):
         return p
     if op in ('reach','repair','respond','withdraw','survival','joint','closure','retest',
               'resolution','mixtures','tilings','sensor','histogram','continuation','bounded',
-              'tailspace') and p is not None:
+              'tailspace','routes') and p is not None:
         raise ValueError('unexpected parameter '+op)
+    if op=='filters':
+        import filters
+        return filters.solve(xs[0],p)
+    if op=='routes' and isinstance(xs[0],dict) and 'panels' in xs[0]:
+        import filters
+        return filters.decode(*xs)
+    if op in ('intervene','routes'):
+        import intervene
+        return intervene.plan(xs[0],p) if op=='intervene' else intervene.decode(*xs)
     if op=='tailspace':
         import tailspace
         return tailspace.solve(*xs)
@@ -497,6 +507,10 @@ def revision(db,key):
             modules.update(['repair','panel'])
         if t[1] in ('withdraw','survival','joint'):
             modules.update(['withdraw','panel'])
+        if t[1] in ('intervene','routes','filters'):
+            modules.update(['intervene','ability','withdraw','panel'])
+        if t[1] in ('routes','filters'):
+            modules.add('filters')
         if t[1] in ('closure','retest'):
             modules.update(['ability','recombine','repair','panel'])
         if t[1]=='resolution':

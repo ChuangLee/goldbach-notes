@@ -11,7 +11,7 @@ import withdraw
 
 PUBLIC={'reach','gap','examine','repair','respond','quotient','cheapest','guard',
         'support','withdraw','survival','joint','closure','retest','resolution','freedom','mixtures',
-        'tilings','sensor','histogram','continuation','bounded','tailspace'}
+        'tilings','sensor','histogram','continuation','bounded','tailspace','intervene','routes','filters'}
 
 
 def run(data):
@@ -80,6 +80,14 @@ def desk(db):
                         run=['term:withdraw51','term:joint51']),
              intuition=origins(db),language={},tool={},validation={})
     out['intuition']['replay']='experiments/X51/intuition.py --check'
+    if db.execute("select 1 from node where id='term:intervene51'").fetchone():
+        design=terms.evaluate(db,'term:intervene51')['value']
+        before=design['root_rival']
+        out['proof']['simultaneous']=dict(design['summary'],run='term:intervene51',
+            changed=sorted(set(before['active'][0])^set(before['active'][1])) if before else [])
+        import filters
+        compact=filters.solve(terms.evaluate(db,'term:branches')['value'],design['summary']['minimum'])
+        out['proof']['filters']=dict(compact['summary'],run='think blind filters')
     if db.execute("select 1 from node where id='term:gap51'").fetchone():
         gap=terms.evaluate(db,'term:gap51')['value']
         out['language']=dict(old=gap['old'],new=gap['new'],gain=gap['gain'],lost=gap['lost'],
@@ -140,6 +148,10 @@ def desk(db):
         menus=terms.evaluate(db,'term:density51')['value']
         out['language']['density']=dict(primes=menus['primes'],comparison=menus['density'],
             run='term:density51',scope='P2, 0/1, even N in the limit')
+        if db.execute("select 1 from node where id='term:crossover51'").fetchone():
+            result=terms.evaluate(db,'term:crossover51')['value']
+            out['tool']['joint_gate']=dict(run='term:crossover51',
+                formula=result['decision']['formula'],rank=result['rank'])
     out['inventory_only']={k:inv.get(k,0) for k in (
         'knowledge','rule','reverse','term','procedure','instrument','il','world','certificate')}
     out['scope']='按声明的接口和世界检验。库存计数不计入已测能力。'
@@ -149,10 +161,14 @@ def desk(db):
 
 
 def main(args):
-    if len(args)==1 and args[0]!='tree' and not args[0].startswith(('term:','proc:')):
+    if len(args)==1 and args[0] not in ('tree','filters') and not args[0].startswith(('term:','proc:')):
         value=json.load(sys.stdin) if args[0]=='-' else json.loads(Path(args[0]).read_text())
         return run(value)
     with closing(atlas.connect()) as db:
         if args==['tree']:
             return withdraw.solve(terms.evaluate(db,'term:branches')['value'])
+        if args==['filters']:
+            import filters
+            plan=terms.evaluate(db,'term:intervene51')['value']
+            return filters.solve(terms.evaluate(db,'term:branches')['value'],plan['summary']['minimum'])
         return origins(db,args) if args else desk(db)

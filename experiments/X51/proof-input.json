@@ -1,0 +1,497 @@
+{
+  "rev:A19": [],
+  "rev:ABCr": [],
+  "rev:CAP": [
+    [
+      "o:CN3",
+      "o:TW3"
+    ],
+    [
+      "o:I7",
+      "o:TW4"
+    ],
+    [
+      "o:OLw",
+      "o:WZSw"
+    ],
+    [
+      "o:CN2",
+      "o:CN3",
+      "o:I7"
+    ],
+    [
+      "o:CN2r",
+      "o:CN3r",
+      "o:EH7"
+    ],
+    [
+      "o:I3w",
+      "o:I7",
+      "o:TW3"
+    ]
+  ],
+  "rev:CHEN": [],
+  "rev:CLS": [
+    [
+      "o:S14p",
+      "o:SOTH"
+    ]
+  ],
+  "rev:CV16": [
+    [
+      "o:CVmix"
+    ],
+    [
+      "o:CVoff",
+      "o:CVsize"
+    ]
+  ],
+  "rev:DEN": [],
+  "rev:E": [],
+  "rev:E2r": [],
+  "rev:EDL": [],
+  "rev:EV19": [
+    [
+      "o:EVcenter",
+      "o:EVhigh",
+      "o:EVtwo"
+    ],
+    [
+      "o:EVcenter",
+      "o:EVtail",
+      "o:EVvalues"
+    ],
+    [
+      "o:EVcenter",
+      "o:EVeach",
+      "o:EVtail",
+      "o:EVtwo"
+    ],
+    [
+      "o:EVbias",
+      "o:EVcap",
+      "o:EVcenter",
+      "o:EVratio",
+      "o:EVtail"
+    ]
+  ],
+  "rev:EXC": [],
+  "rev:EXC1": [],
+  "rev:FFQ": [],
+  "rev:FM21": [],
+  "rev:GEH": [],
+  "rev:GEN": [
+    [
+      "o:G1_11"
+    ],
+    [
+      "o:LAY"
+    ],
+    [
+      "o:G1_03",
+      "o:G1_04"
+    ],
+    [
+      "o:G1_07",
+      "o:G1_08"
+    ]
+  ],
+  "rev:GRV": [],
+  "rev:HC17": [
+    [
+      "o:HCenergy"
+    ],
+    [
+      "o:HCexcess"
+    ]
+  ],
+  "rev:HLp": [
+    [
+      "o:BM44"
+    ],
+    [
+      "o:DM"
+    ],
+    [
+      "o:M34a"
+    ],
+    [
+      "o:MB41"
+    ],
+    [
+      "o:PANd"
+    ],
+    [
+      "o:RATc"
+    ],
+    [
+      "o:SNc"
+    ],
+    [
+      "c:CKp",
+      "o:Bq"
+    ],
+    [
+      "c:CKp",
+      "o:EHs"
+    ],
+    [
+      "o:FIB",
+      "o:FIR"
+    ],
+    [
+      "o:SPEC",
+      "o:TW3"
+    ],
+    [
+      "o:T2c11",
+      "o:T2c12",
+      "o:T2c13",
+      "o:T2c22",
+      "o:T2c23",
+      "o:T2c33"
+    ]
+  ],
+  "rev:HUA": [
+    [
+      "o:HUAd"
+    ],
+    [
+      "o:NA46"
+    ]
+  ],
+  "rev:II17": [
+    [
+      "o:II17"
+    ]
+  ],
+  "rev:KLO": [],
+  "rev:L0": [
+    [
+      "o:L0"
+    ]
+  ],
+  "rev:LED": [
+    [
+      "o:HLmu"
+    ],
+    [
+      "o:TSF"
+    ],
+    [
+      "o:CN3s",
+      "o:T5q"
+    ],
+    [
+      "o:ODDc",
+      "o:T1P"
+    ],
+    [
+      "o:T1s",
+      "o:W635"
+    ],
+    [
+      "c:WZ3",
+      "o:MLB",
+      "o:OL4"
+    ]
+  ],
+  "rev:LIO": [
+    [
+      "o:LAY"
+    ],
+    [
+      "c:WZS",
+      "o:OLa"
+    ],
+    [
+      "c:WZS",
+      "o:OLd"
+    ],
+    [
+      "o:RC3a",
+      "o:RC3b",
+      "o:RC3c",
+      "o:RC3d",
+      "o:RLd"
+    ],
+    [
+      "o:MGCr",
+      "o:RC3a",
+      "o:RC3b",
+      "o:RC3c",
+      "o:RC3d",
+      "o:TWd"
+    ]
+  ],
+  "rev:LL": [],
+  "rev:LNK": [],
+  "rev:M58cut": [],
+  "rev:M58joint": [],
+  "rev:M58loop": [],
+  "rev:M61four": [],
+  "rev:M61lag": [],
+  "rev:M61score": [],
+  "rev:M61tree": [],
+  "rev:M62clean": [],
+  "rev:M62cross": [],
+  "rev:MK20": [
+    [
+      "o:MKan7",
+      "o:MKcenter",
+      "o:MKtri"
+    ],
+    [
+      "o:MKan7",
+      "o:MKlambda",
+      "o:MKmove"
+    ],
+    [
+      "o:MKabs",
+      "o:MKanchor",
+      "o:MKcenter",
+      "o:MKupper"
+    ],
+    [
+      "o:MKan1",
+      "o:MKcenter",
+      "o:MKcost1",
+      "o:MKupper"
+    ],
+    [
+      "o:MKan7",
+      "o:MKcenter",
+      "o:MKcost7",
+      "o:MKupper"
+    ],
+    [
+      "o:MKan7",
+      "o:MKcenter",
+      "o:MKper",
+      "o:MKtail",
+      "o:MKupper"
+    ],
+    [
+      "o:MKanchor",
+      "o:MKcenter",
+      "o:MKlinear",
+      "o:MKtail",
+      "o:MKupper"
+    ],
+    [
+      "o:MKcenter",
+      "o:MKflat",
+      "o:MKmacro",
+      "o:MKonebox",
+      "o:MKtail"
+    ]
+  ],
+  "rev:MN50": [
+    [
+      "o:MNband",
+      "o:MNrate"
+    ],
+    [
+      "o:MNrate",
+      "o:MNthree"
+    ],
+    [
+      "o:MNthree",
+      "o:MRrow",
+      "o:MRsum"
+    ],
+    [
+      "o:MNloose",
+      "o:MNshift",
+      "o:MNthree",
+      "o:MNtransfer"
+    ]
+  ],
+  "rev:NW": [
+    [
+      "o:NW"
+    ]
+  ],
+  "rev:PAN": [
+    [
+      "o:PANd"
+    ],
+    [
+      "c:CKp",
+      "o:Bq"
+    ],
+    [
+      "c:CKp",
+      "o:EHs"
+    ]
+  ],
+  "rev:PW50": [],
+  "rev:RF21": [
+    [
+      "o:RFbase",
+      "o:RFfit"
+    ],
+    [
+      "o:RFbase",
+      "o:RFrough"
+    ],
+    [
+      "o:RFbase",
+      "o:RFtail"
+    ],
+    [
+      "o:RFbase",
+      "o:RFmix",
+      "o:RFplain"
+    ],
+    [
+      "o:RFbase",
+      "o:RFmix",
+      "o:RFweighted"
+    ]
+  ],
+  "rev:RND": [],
+  "rev:RXprice": [],
+  "rev:SC22": [
+    [
+      "o:SCbalanced",
+      "o:SCdist"
+    ],
+    [
+      "o:SCdist",
+      "o:SCraw"
+    ],
+    [
+      "o:RXfreeze",
+      "o:RXmc",
+      "o:SCdist"
+    ],
+    [
+      "o:SCbase",
+      "o:SCore",
+      "o:SCscreen"
+    ],
+    [
+      "o:SCbase",
+      "o:SCratio",
+      "o:SCscreen"
+    ],
+    [
+      "o:SCbase",
+      "o:SCsame",
+      "o:SCscreen"
+    ],
+    [
+      "o:SCbase",
+      "o:SCboth",
+      "o:SCflip",
+      "o:SCscreen"
+    ]
+  ],
+  "rev:SH18": [
+    [
+      "o:SHY",
+      "o:SHmid"
+    ],
+    [
+      "o:SHJ",
+      "o:SHcorner",
+      "o:SHmid"
+    ]
+  ],
+  "rev:T17": [],
+  "rev:T19": [],
+  "rev:TCSr": [],
+  "rev:TER": [],
+  "rev:TRF": [],
+  "rev:TWO": [
+    [
+      "o:K1"
+    ]
+  ],
+  "rev:TY1": [],
+  "rev:UPG": [],
+  "rev:W": [
+    [
+      "o:BM44"
+    ],
+    [
+      "o:DM"
+    ],
+    [
+      "o:Dg"
+    ],
+    [
+      "o:M34a"
+    ],
+    [
+      "o:MB41"
+    ],
+    [
+      "o:OCI"
+    ],
+    [
+      "o:PANd"
+    ],
+    [
+      "o:RATc"
+    ],
+    [
+      "o:SNc"
+    ],
+    [
+      "o:THETA"
+    ],
+    [
+      "o:Wd"
+    ],
+    [
+      "o:Z"
+    ],
+    [
+      "c:CKp",
+      "o:Bq"
+    ],
+    [
+      "c:CKp",
+      "o:EHs"
+    ],
+    [
+      "c:WZS",
+      "o:OLa"
+    ],
+    [
+      "c:WZS",
+      "o:OLd"
+    ],
+    [
+      "o:FIB",
+      "o:FIR"
+    ],
+    [
+      "o:SPEC",
+      "o:TW3"
+    ],
+    [
+      "o:T2c11",
+      "o:T2c12",
+      "o:T2c13",
+      "o:T2c22",
+      "o:T2c23",
+      "o:T2c33"
+    ]
+  ],
+  "rev:XC28": [],
+  "rev:XCchain": [],
+  "rev:XCflow": [],
+  "rev:XNchord": [],
+  "rev:XNjoin": [],
+  "rev:XNprice": [],
+  "rev:ZH": [
+    [
+      "o:ZHa",
+      "o:ZHb"
+    ]
+  ],
+  "rev:ZP": []
+}

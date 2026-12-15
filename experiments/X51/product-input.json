@@ -1,0 +1,1 @@
+{"goal":{"0":1},"mode":"worlds","moves":{"step":{"0":{"1":1},"1":{"2":1},"2":{"3":1},"3":{"4":1},"pow":{"pow":"1/2"},"total":{"total":1}}},"outputs":{"a":{"0":1,"1":1},"b":{"0":1,"4":1},"total":{"total":1}},"products":2,"starts":{"first":{"0":1,"pow":1,"total":1}}}

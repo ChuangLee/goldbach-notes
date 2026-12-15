@@ -48,3 +48,6 @@
 ~ X51 => 同余平衡四段各 105 个偶数，双门真实失手为 7、20、64、68。末段恰好见全 68 种可行失败，同一套代码筛到约 6700 万，逐地址另验 | was:1e8d80 | outcome:hit | src:experiments/X51/magnify.json
 ?7 X51 => 双门缺的一次同址乘法能自动合成，加同一指数干扰后没有独立干扰读数时二阶不足 | settle:全部有理可达状态反例和新公式，在同一模板与未见外例上核对 | src:experiments/X51/eighteenth-plan.json
 ?8 X51 => 允许任意多个支撑同时成立，重建全部共存状态的根撤回代价至少 40，交付最少分支答复可降到 12 以下 | settle:按固定树拆交叠分量，直接枚举独立核对，交最强实对手和动作 | src:experiments/X51/eighteenth-plan.json
+~ X51 => 可达空间自动给出最低二阶同址乘法。共用未读出的指数干扰后，任意有限次多项式都失败，另读该干扰二阶可行。三个字母未见任务恰要三阶 | was:a8d1eb | outcome:hit | src:experiments/X51/product.json
+~ X51 => 当前 79 条路径拆成 49 个分量。根读数最少同时撤回 56 项。开放各分支只能到 16，允许同一支撑的分支差可到 8，保留屏蔽前后的实测记录 | was:fc3204 | outcome:mixed | src:experiments/X51/proof.json
+> X51 => 按单条支撑的分支归属先选后问，原 79 支撑树同时达到撤回宽度 8，7 个筛选、73 个单比特答复。九世界隐藏在 69 个恒真问题后给次数下界 | via:fc3204 | src:experiments/X51/isolate.json

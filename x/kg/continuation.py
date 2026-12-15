@@ -6,9 +6,11 @@ questions: each word is an experiment on a fresh copy of the same mixture.
 Find the least uniform depth that suffices, or rivals for every depth.
 """
 from collections import deque
+from itertools import combinations_with_replacement
+from math import prod
 
 from quotient import Span,add,number
-import mixtures
+import ability,mixtures
 
 
 def mapping(x):
@@ -36,7 +38,20 @@ def coded(x):
     return {k:str(v) for k,v in x.items() if v}
 
 
-def close(starts,moves):
+def powers(keys,low,high):
+    for d in range(low,high+1):
+        yield from combinations_with_replacement(sorted(keys),d)
+
+
+def lift(v,degree):
+    # Re-evaluate only nonzero coordinates. Substitution by a linear action
+    # is linear on monomials up to a fixed degree, even without a constant.
+    if degree==1:
+        return v
+    return {t:prod(v[i] for i in t) for t in powers(v,1,degree)}
+
+
+def close(starts,moves,degree=1):
     # BFS preserves the shortest uniform depth. Each dependent extension
     # gets a relation to original words at most as long, never to free data.
     queue=deque((None,k,v) for k,v in starts.items())
@@ -47,14 +62,15 @@ def close(starts,moves):
     while queue:
         parent,a,x=queue.popleft()
         k='w'+str(len(words))
-        if s.insert(k,x):
+        y=lift(x,degree)
+        if s.insert(k,y):
             words[k]=[a] if parent is None else words[parent]+[a]
             vectors[k]=x
             links.append([parent,a,{k:'1'}])
             for b,M in moves.items():
                 queue.append((k,b,step(x,M)))
         else:
-            rest,mix=s.reduce(x)
+            rest,mix=s.reduce(y)
             if rest:
                 raise ArithmeticError('inconsistent linear dependence')
             links.append([parent,a,coded(mix)])
@@ -78,20 +94,31 @@ def solve(data):
         raise ValueError('provide at least one start and one output')
     goal=vector(data['goal'])
     isworld=data['mode']=='worlds'
-    allowed='cost' if isworld else 'known'
-    if set(data)-common-{allowed}:
+    allowed={'cost','products'} if isworld else {'known'}
+    if set(data)-common-allowed:
         raise ValueError('unexpected input for mode')
-    words,V,links=close(starts,moves)
+    degree=ability.natural(data.get('products',1))
+    if not degree:
+        raise ValueError('positive degree required')
+    words,V,links=close(starts,moves,degree)
     record=dict(mode=data['mode'],words=words,transitions=links,rank=len(V))
     # Zero starts and every subsequent zero give no obligation in world mode.
     address=V or {'zero':{}}
     if isworld:
-        fees=mapping(data.get('cost',{}))
+        fees=dict(mapping(data.get('cost',{})))
         old=condition(outputs,fees)
-        mat={key:coded({j:mixtures.value(v,y) for j,y in outputs.items()})
-             for key,v in address.items()}
+        menu={ability.token(t):t for t in powers(old,2,degree)}
+        if set(menu)&outputs.keys():
+            raise ValueError('product label collides with a supplied name')
+        fees.update({k:len(t) for k,t in menu.items()})
+        if degree>1:
+            record.update(products=degree,factors={k:list(t) for k,t in menu.items()})
+        mat={}
+        for key,v in address.items():
+            y={j:mixtures.value(v,col) for j,col in outputs.items()}
+            y.update({k:prod(y[i] for i in t) for k,t in menu.items()})
+            mat[key]=coded(y)
         t={k:str(mixtures.value(v,goal)) for k,v in address.items()}
-        plan=mixtures.solve(dict(rows=mat,known=old,cost=fees),t)
         first=None
         witness=None
         prefix=Span()
@@ -101,11 +128,17 @@ def solve(data):
             if not diff and sum(a*number(t[i]) for i,a in rep.items())!=number(t[k]):
                 first=len(words[k])-1
                 restricted={j:mat[j] for j,w in words.items() if len(w)-1<=first}
-                proof=mixtures.solve(dict(rows=restricted,known=list(outputs)),
+                proof=mixtures.solve(dict(rows=restricted,known=list(outputs)+list(menu)),
                                      {j:t[j] for j in restricted})
                 witness=proof['cuts'][-1]
                 break
             prefix.insert(k,row)
+        if first is not None and menu:
+            # Avoid optimizing a sub-menu after even the complete menu
+            # has failed. Replay the earliest obstruction on the old API.
+            plan=dict(possible=False,tests=len(fees),cuts=[dict(witness,tried=sorted(fees))])
+        else:
+            plan=mixtures.solve(dict(rows=mat,known=old,cost=fees),t)
         return dict(**record,decision=plan,first_failure=first,first_rivals=witness)
     if data['goal'].keys()!=outputs.keys():
         raise ValueError('goal must name every mixture coordinate')
