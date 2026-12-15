@@ -1,0 +1,623 @@
+{
+  "exponential": 6,
+  "limit": {
+    "projection": 0.15836882193868934,
+    "large_mass": 0.15836882193868934,
+    "proj_square": 0.059820119541252915,
+    "proj_times_large": 0.059820119541252915,
+    "projection_times_other_large": 0.02508068376224829,
+    "projection_times_other_high76": 0.043462239950357646
+  },
+  "odd": [
+    {
+      "role": "wheel",
+      "N": 30030,
+      "interval": [
+        1,
+        9,
+        10
+      ],
+      "odd_rows": 12011,
+      "columns": [
+        "prime",
+        ">3/4",
+        ">189/250",
+        ">757/1000",
+        ">19/25",
+        ">761/1000",
+        ">9/10",
+        ">249/250"
+      ],
+      "max_floor": [
+        2281,
+        2426,
+        2451,
+        2528,
+        2555,
+        10710,
+        28816
+      ],
+      "first": {
+        "projection": 0.3083278124,
+        "large_mass": 0.1858343694,
+        "proj_square": 0.1561036667,
+        "proj_times_large": 0.1038428804,
+        "lambda_mean": -0.0112396969,
+        "counts": [
+          2532,
+          3997,
+          3892,
+          3877,
+          3853,
+          3833,
+          1658,
+          0
+        ]
+      },
+      "second": {
+        "projection": 0.3083278124,
+        "large_mass": 0.1858343694,
+        "proj_square": 0.1561036667,
+        "proj_times_large": 0.1038428804,
+        "lambda_mean": -0.0112396969,
+        "counts": [
+          2532,
+          3997,
+          3892,
+          3877,
+          3853,
+          3833,
+          1658,
+          0
+        ]
+      },
+      "reflected": {
+        "pair_counts": [
+          1396,
+          1728,
+          1662,
+          1652,
+          1630,
+          1622,
+          468,
+          0
+        ],
+        "lambda_products": [
+          1396,
+          1632,
+          1634,
+          1636,
+          1630,
+          1622,
+          468,
+          0
+        ],
+        "lambda_sum": 371,
+        "projection_times_other_large": 0.0797465289,
+        "projection_times_other_high76": 0.1353401044,
+        "true_sums": 12011
+      },
+      "rotate_within_mod210": {
+        "pair_counts": [
+          1220,
+          1698,
+          1624,
+          1610,
+          1592,
+          1580,
+          540,
+          0
+        ],
+        "lambda_products": [
+          1220,
+          1474,
+          1480,
+          1486,
+          1484,
+          1476,
+          540,
+          0
+        ],
+        "lambda_sum": 259,
+        "projection_times_other_large": 0.0728862482,
+        "projection_times_other_high76": 0.1210646376,
+        "true_sums": 0
+      }
+    },
+    {
+      "role": "wheel",
+      "N": 510510,
+      "interval": [
+        1,
+        9,
+        10
+      ],
+      "odd_rows": 204203,
+      "columns": [
+        "prime",
+        ">3/4",
+        ">189/250",
+        ">757/1000",
+        ">19/25",
+        ">761/1000",
+        ">9/10",
+        ">249/250"
+      ],
+      "max_floor": [
+        19098,
+        20665,
+        20939,
+        21781,
+        22069,
+        137152,
+        484364
+      ],
+      "first": {
+        "projection": 0.2788857627,
+        "large_mass": 0.1824377141,
+        "proj_square": 0.137513173,
+        "proj_times_large": 0.0976221115,
+        "lambda_mean": -0.0023359108,
+        "counts": [
+          33199,
+          65923,
+          64244,
+          63974,
+          63094,
+          62813,
+          27008,
+          0
+        ]
+      },
+      "second": {
+        "projection": 0.2788857627,
+        "large_mass": 0.1824377141,
+        "proj_square": 0.137513173,
+        "proj_times_large": 0.0976221115,
+        "lambda_mean": -0.0023359108,
+        "counts": [
+          33199,
+          65923,
+          64244,
+          63974,
+          63094,
+          62813,
+          27008,
+          0
+        ]
+      },
+      "reflected": {
+        "pair_counts": [
+          14692,
+          25230,
+          24230,
+          24084,
+          23624,
+          23450,
+          8330,
+          0
+        ],
+        "lambda_products": [
+          14692,
+          18014,
+          17930,
+          17876,
+          17820,
+          17814,
+          8330,
+          0
+        ],
+        "lambda_sum": 27,
+        "projection_times_other_large": 0.0674558355,
+        "projection_times_other_high76": 0.1077339743,
+        "true_sums": 204203
+      },
+      "rotate_within_mod210": {
+        "pair_counts": [
+          11658,
+          23952,
+          22880,
+          22734,
+          22198,
+          22028,
+          6324,
+          0
+        ],
+        "lambda_products": [
+          11658,
+          12620,
+          12744,
+          12746,
+          12782,
+          12800,
+          6324,
+          0
+        ],
+        "lambda_sum": 247,
+        "projection_times_other_large": 0.0607488791,
+        "projection_times_other_high76": 0.0977647467,
+        "true_sums": 0
+      }
+    },
+    {
+      "role": "power",
+      "N": 524288,
+      "interval": [
+        1,
+        9,
+        10
+      ],
+      "odd_rows": 209716,
+      "columns": [
+        "prime",
+        ">3/4",
+        ">189/250",
+        ">757/1000",
+        ">19/25",
+        ">761/1000",
+        ">9/10",
+        ">249/250"
+      ],
+      "max_floor": [
+        19483,
+        21086,
+        21365,
+        22226,
+        22521,
+        140479,
+        497383
+      ],
+      "first": {
+        "projection": 0.2787933376,
+        "large_mass": 0.1824265512,
+        "proj_square": 0.137417443,
+        "proj_times_large": 0.0975799968,
+        "lambda_mean": -0.0022697362,
+        "counts": [
+          34022,
+          67654,
+          65960,
+          65690,
+          64770,
+          64494,
+          27740,
+          0
+        ]
+      },
+      "second": {
+        "projection": 0.2787933376,
+        "large_mass": 0.1824265512,
+        "proj_square": 0.137417443,
+        "proj_times_large": 0.0975799968,
+        "lambda_mean": -0.0022697362,
+        "counts": [
+          34022,
+          67654,
+          65960,
+          65690,
+          64770,
+          64494,
+          27740,
+          0
+        ]
+      },
+      "reflected": {
+        "pair_counts": [
+          3622,
+          20318,
+          19254,
+          19084,
+          18524,
+          18350,
+          2070,
+          0
+        ],
+        "lambda_products": [
+          3622,
+          -526,
+          -666,
+          -708,
+          -840,
+          -874,
+          2070,
+          0
+        ],
+        "lambda_sum": 108,
+        "projection_times_other_large": 0.0470111166,
+        "projection_times_other_high76": 0.0807395272,
+        "true_sums": 209716
+      },
+      "rotate_within_mod210": {
+        "pair_counts": [
+          3660,
+          20864,
+          19796,
+          19624,
+          19012,
+          18848,
+          2638,
+          0
+        ],
+        "lambda_products": [
+          3660,
+          -912,
+          -988,
+          -976,
+          -1056,
+          -1112,
+          1386,
+          0
+        ],
+        "lambda_sum": -420,
+        "projection_times_other_large": 0.047376534,
+        "projection_times_other_high76": 0.0813470772,
+        "true_sums": 0
+      }
+    },
+    {
+      "role": "holdout-left",
+      "N": 1000034,
+      "interval": [
+        1,
+        4,
+        10
+      ],
+      "odd_rows": 150005,
+      "columns": [
+        "prime",
+        ">3/4",
+        ">189/250",
+        ">757/1000",
+        ">19/25",
+        ">761/1000",
+        ">9/10",
+        ">249/250"
+      ],
+      "max_floor": [
+        31623,
+        34356,
+        34834,
+        36308,
+        36813,
+        251196,
+        946269
+      ],
+      "first": {
+        "projection": 0.2735041835,
+        "large_mass": 0.1344268912,
+        "proj_square": 0.1342314751,
+        "proj_times_large": 0.0718603179,
+        "lambda_mean": -0.0025132496,
+        "counts": [
+          24268,
+          41649,
+          40467,
+          40237,
+          39557,
+          39348,
+          11728,
+          0
+        ]
+      },
+      "second": {
+        "projection": 0.2735110702,
+        "large_mass": 0.2251548178,
+        "proj_square": 0.1341319755,
+        "proj_times_large": 0.1189358919,
+        "lambda_mean": -0.0028065731,
+        "counts": [
+          22178,
+          53793,
+          52545,
+          52361,
+          51753,
+          51549,
+          26043,
+          0
+        ]
+      },
+      "reflected": {
+        "pair_counts": [
+          2812,
+          15047,
+          14269,
+          14130,
+          13727,
+          13615,
+          1339,
+          0
+        ],
+        "lambda_products": [
+          2812,
+          -427,
+          -363,
+          -340,
+          -313,
+          -307,
+          1339,
+          0
+        ],
+        "lambda_sum": 201,
+        "projection_times_other_large": 0.0615449539,
+        "projection_times_other_high76": 0.0953814633,
+        "true_sums": 150005
+      },
+      "rotate_within_mod210": {
+        "pair_counts": [
+          2882,
+          15073,
+          14398,
+          14278,
+          13879,
+          13770,
+          2345,
+          0
+        ],
+        "lambda_products": [
+          2882,
+          -323,
+          -348,
+          -348,
+          -325,
+          -316,
+          393,
+          0
+        ],
+        "lambda_sum": -407,
+        "projection_times_other_large": 0.0613761361,
+        "projection_times_other_high76": 0.0949434054,
+        "true_sums": 0
+      }
+    },
+    {
+      "role": "holdout-central",
+      "N": 1428578,
+      "interval": [
+        3,
+        5,
+        8
+      ],
+      "odd_rows": 178573,
+      "columns": [
+        "prime",
+        ">3/4",
+        ">189/250",
+        ">757/1000",
+        ">19/25",
+        ">761/1000",
+        ">9/10",
+        ">249/250"
+      ],
+      "max_floor": [
+        41321,
+        44989,
+        45631,
+        47613,
+        48292,
+        346268,
+        1349846
+      ],
+      "first": {
+        "projection": 0.2706318191,
+        "large_mass": 0.1868269059,
+        "proj_square": 0.1324501714,
+        "proj_times_large": 0.0986229412,
+        "lambda_mean": -0.002155981,
+        "counts": [
+          26516,
+          58862,
+          57334,
+          57118,
+          56461,
+          56278,
+          26516,
+          0
+        ]
+      },
+      "second": {
+        "projection": 0.2706318191,
+        "large_mass": 0.1868269059,
+        "proj_square": 0.1324501714,
+        "proj_times_large": 0.0986229412,
+        "lambda_mean": -0.002155981,
+        "counts": [
+          26516,
+          58862,
+          57334,
+          57118,
+          56461,
+          56278,
+          26516,
+          0
+        ]
+      },
+      "reflected": {
+        "pair_counts": [
+          2872,
+          19259,
+          18408,
+          18292,
+          17936,
+          17838,
+          2872,
+          0
+        ],
+        "lambda_products": [
+          2872,
+          79,
+          -116,
+          -136,
+          -236,
+          -238,
+          2872,
+          0
+        ],
+        "lambda_sum": 185,
+        "projection_times_other_large": 0.0488258798,
+        "projection_times_other_high76": 0.0845279877,
+        "true_sums": 178573
+      },
+      "rotate_within_mod210": {
+        "pair_counts": [
+          2820,
+          18994,
+          18032,
+          17912,
+          17566,
+          17476,
+          2820,
+          0
+        ],
+        "lambda_products": [
+          2820,
+          314,
+          68,
+          20,
+          -98,
+          -140,
+          2820,
+          0
+        ],
+        "lambda_sum": 197,
+        "projection_times_other_large": 0.0493581532,
+        "projection_times_other_high76": 0.0845496128,
+        "true_sums": 0
+      }
+    }
+  ],
+  "exact_cycle": [
+    {
+      "n": 5,
+      "permutations": 120,
+      "preserved_subset_types": 7,
+      "first_distinguishing_budget": 4,
+      "independent_double_cycle": "1/25",
+      "tilted_double_cycle": "0"
+    },
+    {
+      "n": 10,
+      "permutations": 3628800,
+      "preserved_subset_types": 67,
+      "first_distinguishing_budget": 9,
+      "independent_double_cycle": "1/100",
+      "tilted_double_cycle": "0"
+    },
+    {
+      "n": 17,
+      "permutations": 355687428096000,
+      "preserved_subset_types": 684,
+      "first_distinguishing_budget": 16,
+      "independent_double_cycle": "1/289",
+      "tilted_double_cycle": "0"
+    },
+    {
+      "n": 23,
+      "permutations": 25852016738884976640000,
+      "preserved_subset_types": 3506,
+      "first_distinguishing_budget": 22,
+      "independent_double_cycle": "1/529",
+      "tilted_double_cycle": "0"
+    }
+  ],
+  "scope": "Permutation tilt 1-h*h preserves short mixed moments exactly. Rotation preserves only physical marginals and residues, not each mixed moment."
+}

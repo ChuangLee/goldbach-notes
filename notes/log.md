@@ -2350,3 +2350,9 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [推过] [全局取舍](../x/kg/research-X54.md)。每次只问 $d\mid N-p$ 的全窗计数，未知量是真素数首端的子表。几乎所有 $N\in[1.5X,1.65X]$ 的精确、模数、存在性、零对一最坏成本同为 $\Theta(\mathfrak S(N)X/\log^3 X)$。[环序与标记素因子](../experiments/X54/EXACT.md) 给每个中心一张整系数表，[全割](../experiments/X54/QUERY.md) 给自适应随机下界。分开离线代价与未知子表。[真行全换](../experiments/X54/PARITY.md) 保所有 $d\le X^{1/2+\nu}$ 的计数。精确整数矩与模有理矩在锁小因子及中段后，最少改动的含平方因子行数由 [Newton 位](../experiments/X54/MOMENTS.md) 决定。换全部类后两位逆幂可重建所有奇地址。
 
 [数值] 同 1050 个计数下 2372 换至 0。八例双真行模 8 到 16 须从零加到两条平方行，另有 3366 个真表示前八位全零。1373 条独立路径与同值割。[删条件和反例](../experiments/X54/EXAMPLES.md)。重放 `sh experiments/X54/replay.sh`。X55 转计算理论和自适应，X56 检验稀疏修正的绝对总重及逐行查询。
+
+### [B] X57 · 固定和的双大素因子，bus 343、345
+
+[推过] [三路交叉](../x/kg/research-X57.md)。每个充分大的偶数在任一固定内窗中有正比例的奇分拆 $N=ap+bq$，两素数都大于 $N^{.761}$，两奇余因子小于 $N^{.239}$。二维基线 $3/4+1/2508$。[短除数投影](../experiments/X57/PROJECT.md) 只用乘法大筛到 .756，[延拓](../experiments/X57/TRACE.md) 至 .757，[单标记](../experiments/X57/SINGLE.md) 和 [双标记](../experiments/X57/BEYOND.md) 合到 .761。另有[条件前例](../experiments/X57/PRIOR.md)。
+
+[数值] [616200 盒](../experiments/X57/PD.md) 核准半长全部混合读数可排除双 .996。在 23 元置换保 3506 种短读数可排掉双长循环。真实 $524288$ 内窗的双 .761 行 18350，模 210 错位后 18848。[灵感] 换成固定反射放大后的 $jN$，再做一轮。重放 `sh experiments/X57/replay.sh`，查 `python3 x/kg prior X57-shape` 与 `python3 x/kg think review X57-shape`。
