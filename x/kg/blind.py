@@ -11,7 +11,8 @@ import withdraw
 
 PUBLIC={'reach','gap','examine','repair','respond','quotient','cheapest','guard',
         'support','withdraw','survival','joint','closure','retest','resolution','freedom','mixtures',
-        'tilings','sensor','histogram','continuation','bounded','tailspace','intervene','routes','filters'}
+        'tilings','sensor','histogram','continuation','bounded','tailspace','intervene','routes','filters',
+        'visibility','uncover'}
 
 
 def run(data):
@@ -80,6 +81,10 @@ def desk(db):
                         run=['term:withdraw51','term:joint51']),
              intuition=origins(db),language={},tool={},validation={})
     out['intuition']['replay']='experiments/X51/intuition.py --check'
+    if db.execute("select 1 from node where id='term:census51'").fetchone():
+        report=terms.evaluate(db,'term:census51')['value']
+        out['proof']['visibility']=dict(report['summary'],run='think blind visible',
+             direct_unseen=report['frontier'])
     if db.execute("select 1 from node where id='term:intervene51'").fetchone():
         design=terms.evaluate(db,'term:intervene51')['value']
         before=design['root_rival']
@@ -155,12 +160,16 @@ def desk(db):
     out['inventory_only']={k:inv.get(k,0) for k in (
         'knowledge','rule','reverse','term','procedure','instrument','il','world','certificate')}
     out['scope']='按声明的接口和世界检验。库存计数不计入已测能力。'
-    out['entry']=['think blind tree','think blind term:probe49 term:meet-seven','think blind -',
+    out['entry']=['think blind visible','think blind filters','think blind tree',
+                  'think blind term:probe49 term:meet-seven','think blind -',
                   'think run term:joint51','think run term:pair51']
     return out
 
 
 def main(args):
+    if args and args[0]=='visible':
+        import visibility
+        return visibility.detail(visibility.scan(atlas.dataset()),args[1:])
     if len(args)==1 and args[0] not in ('tree','filters') and not args[0].startswith(('term:','proc:')):
         value=json.load(sys.stdin) if args[0]=='-' else json.loads(Path(args[0]).read_text())
         return run(value)

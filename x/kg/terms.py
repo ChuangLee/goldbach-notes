@@ -25,7 +25,7 @@ ARITY = {'branches':1,'layer':1,'encode':1,'revise':1,'balance':0,'recover':2,'c
          'withdraw':1,'survival':2,'joint':1,
          'closure':1,'retest':2,'resolution':1,'freedom':1,'mixtures':2,
          'tilings':1,'sensor':1,'histogram':1,'continuation':1,'bounded':2,'tailspace':1,
-         'intervene':1,'routes':2,'filters':1}
+         'intervene':1,'routes':2,'filters':1,'visibility':1,'uncover':2,'census':1}
 
 
 def code(v):
@@ -210,8 +210,16 @@ def run_op(t, xs, db):
         return p
     if op in ('reach','repair','respond','withdraw','survival','joint','closure','retest',
               'resolution','mixtures','tilings','sensor','histogram','continuation','bounded',
-              'tailspace','routes') and p is not None:
+              'tailspace','routes','visibility','uncover','census') and p is not None:
         raise ValueError('unexpected parameter '+op)
+    if op in ('visibility','uncover'):
+        import visibility
+        return (visibility.solve if op=='visibility' else visibility.decode)(*xs)
+    if op=='census':
+        import atlas,visibility
+        if db is None or inputs!=['rev:R0']:
+            raise ValueError('expected current rev:R0')
+        return visibility.scan(atlas.dataset())
     if op=='filters':
         import filters
         return filters.solve(xs[0],p)
@@ -529,7 +537,9 @@ def revision(db,key):
             modules.update(['ability','tilings','mixtures','panel'])
         if t[1] in ('cheapest','quotient','support','guard'):
             modules.add('quotient')
-        if t[1] in ('missing','branches'):
+        if t[1] in ('visibility','census','uncover'):
+            modules.update(['visibility','withdraw','panel','observer','logic','pivotal'])
+        if t[1] in ('missing','branches','census'):
             inputs['tree']=digest(atlas.dataset())
         if t[1]=='call':
             modules.update(['procedure','reflection'])

@@ -72,3 +72,5 @@
 ["term:polynomial51","json",[],"two pre-pooling outputs on arbitrary lengths",{"file":"experiments/X51/product-input.json","sha256":"61083e92655ce4664fe94f3bb70d25509caea99d3af471b76a914a8c22a085e8"},null,["il:a8d1eb"]]
 ["term:crossover51","continuation",["term:polynomial51"],"any number of extensions, joint degree two",null,"perturb both measurements by the same exponential",["il:a8d1eb"]]
 ["term:filters51","filters",["term:branches"],"permanent Boolean filters on branch membership, width eight",8,"allow larger simultaneous withdrawals",["il:fc3204"]]
+["term:census51","census",["rev:R0"],"registered root plus proposed conditions in a separate layer",null,"new direct branches can have no active support",["il:413e53"]]
+["term:scope51","take",["term:census51"],"named tasks at direct children, including proposals",["direct"],null,["il:413e53"]]
