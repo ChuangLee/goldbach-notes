@@ -1,0 +1,216 @@
+{
+ "id": "X41-fold",
+ "date": "2026-12-15",
+ "question": "两端都移到本行的平方根后，固定和上还要跨过多少主项？",
+ "targets": [
+  "X41",
+  "X19",
+  "X22",
+  "X39",
+  "rev:EVcenter",
+  "rev:SCcommon",
+  "rev:SCinverse"
+ ],
+ "aliases": [
+  "双端对折",
+  "Bettin–Chandee",
+  "moving square-root cutoff",
+  "even layers",
+  "双端有号和",
+  "semiprime products",
+  "complementary divisors",
+  "截断除数和",
+  "异号损失"
+ ],
+ "queries": [
+  "Bettin Chandee trilinear forms Kloosterman fractions theorem bilinear estimate coefficients 1 + theta A / MN 1502.00769",
+  "Goldbach correlation truncated divisor sums half square root log Möbius DFI Kloosterman fixed N von Mangoldt pair correlation parity 2026",
+  "\"Goldbach\" \"semiprimes\" even number factors parity complementary divisors log Möbius binary prime representation sieve Kloosterman",
+  "\"unconditional sharp-cutoff Goldbach correlations\" Kloosterman site:hexagonmath.org OR site:arxiv.org OR site:synapsesocial.com OR site:aixiv.online",
+  "\"logarithmic Möbius divisor sums\" Goldbach asymptotic parity 2026 cutoff",
+  "\"even\" \"Goldbach\" \"balanced\" log divisor pairs Kloosterman hinge signed weighted squarefree parity 2026"
+ ],
+ "scope": "固定偶数与严格中窗。精确恒等式、平方根端点、连续形状试验和错位重排分开。",
+ "next": "单审双端 CRT 舍入和单端 C。保留六因子以上同层相消，再攻 Z 的负部。",
+ "facts": [
+  {
+   "id": "erase",
+   "statement": "每端以 μ² 投影后在自身平方根对折，B=P/2+C。奇数个素因子的合数消失，G/4=[C,C]+[P,B]−[B,B]。",
+   "scope": "P 带对数权，C 只在平方自由偶数层。无投影时 8 是边界。",
+   "grade": "证过",
+   "locator": "X41 §2",
+   "sources": [
+    "kg:research-X41",
+    "kg:research-even",
+    "fact:X39-pairs.identity",
+    "fact:X39-pairs.common"
+   ],
+   "targets": [
+    "X19",
+    "X39",
+    "rev:SCcommon"
+   ],
+   "relation": "local"
+  },
+  {
+   "id": "corner",
+   "statement": "把移动折点写成区间积分后，双除数端点的舍入可按公因子分层，再用 A=1 的 Bettin–Chandee 定理。给出 [B,B]=SX+o(X) 的推算。",
+   "scope": "δ=1/1000，非零频小矩形总指数为 .9845+ε+o(1)。未在两枚商上附加联合素性。",
+   "grade": "推过",
+   "locator": "X41 §4，BC 定理 1",
+   "sources": [
+    "kg:research-X41",
+    "paper:X41-BC-text",
+    "paper:BC-inverse",
+    "paper:X39-gy",
+    "fact:X39-pairs.threshold"
+   ],
+   "targets": [
+    "X41",
+    "rev:SCinverse"
+   ],
+   "relation": "component"
+  },
+  {
+   "id": "transfer",
+   "statement": "在 X19 C 的对称窗推广和双除数估计下，G=4[C,C]+o(X)。余项已换到 X 尺度。",
+   "scope": "需复核 C 与双端舍入。仍需 [C,C] 的固定正下界或精确有限门槛。",
+   "grade": "推过",
+   "locator": "X41 §§2–4",
+   "sources": [
+    "kg:research-X41",
+    "kg:research-even-bounds",
+    "paper:KT-BV",
+    "fact:X41-fold.erase",
+    "fact:X41-fold.corner"
+   ],
+   "targets": [
+    "rev:EVcenter",
+    "rev:SCcommon",
+    "X19"
+   ],
+   "relation": "local"
+  },
+  {
+   "id": "sort",
+   "statement": "真实与同模轮换的 16 个新例均为正。反向排序 16 个全负。三值符号组内最坏重排在 40 个例上为正。",
+   "scope": "上半区记录可移动，下半区固定。三个二值合并在 4194310 同时失败。",
+   "grade": "数值",
+   "locator": "X41 §5，folds.json、bits.json",
+   "sources": [
+    "kg:research-X41",
+    "fact:X41-fold.erase"
+   ],
+   "targets": [
+    "X39",
+    "X41"
+   ],
+   "relation": "local"
+  },
+  {
+   "id": "failure",
+   "statement": "独立形状模型负质量累计至八因子约 .36423，超过 log(2)/2，仅半素数对减逐行异号损失已不合适。",
+   "scope": "连续单纯形抽样，未在真实整数上判负。小样本中没有平方自由八因子行。",
+   "grade": "数值",
+   "locator": "X41 §6，shapes.json",
+   "sources": [
+    "kg:research-X41",
+    "kg:research-even",
+    "fact:X22-mirror.parity"
+   ],
+   "targets": [
+    "rev:EVtwo",
+    "rev:SCparity"
+   ],
+   "relation": "boundary"
+  },
+  {
+   "id": "block",
+   "statement": "令 Q=−C₄，H=C−D+Q，A=[D,D−2Q]，Z=[H,2C−H]。先合并高层，A+min(0,Z)≤[C,C]。",
+   "scope": "舍弃 [Q,Q]。t=0、.8、1 的模型值约 .14963、.02993、0。逐偶数下界仍待攻。",
+   "grade": "推过",
+   "locator": "X41 §6，blocks.json",
+   "sources": [
+    "kg:research-X41",
+    "fact:X41-fold.failure",
+    "fact:X41-fold.transfer",
+    "kg:research-X28"
+   ],
+   "targets": [
+    "rev:SCparity",
+    "rev:EVtwo",
+    "X41"
+   ],
+   "relation": "local"
+  },
+  {
+   "id": "near",
+   "statement": "固定双锐截断、分数矩、半素数表示与其他模逆和均提供近邻。",
+   "scope": "Lin 摘要 a+b>1，Aquila 反射矩限制 N 和截止，其他题录未给本轮双端带权下界。",
+   "grade": "灵感",
+   "locator": "X41 §4，题录及摘要",
+   "sources": [
+    "paper:X41-lin",
+    "paper:X41-fractional",
+    "paper:X39-e22",
+    "paper:Pascadi-inverse",
+    "paper:DRZ-inverse",
+    "paper:M67-reflected",
+    "paper:X41-index-w41-1",
+    "paper:X41-index-w41-2",
+    "paper:X41-index-w41-3",
+    "paper:X41-index-w41-5",
+    "paper:X41-index-w41-9",
+    "paper:X41-index-w41-10",
+    "paper:X41-index-w41-11",
+    "paper:X41-index-w41-13",
+    "paper:X41-index-w41-17",
+    "paper:X41-index-w41-18",
+    "paper:X41-index-w41-20",
+    "paper:X41-index-w41-21",
+    "paper:X41-index-w412-1",
+    "paper:X41-index-w412-3",
+    "paper:X41-index-w412-4",
+    "paper:X41-index-w412-5"
+   ],
+   "targets": [
+    "rev:EVcenter",
+    "X41"
+   ],
+   "relation": "rejected"
+  }
+ ],
+ "reading_log": {
+  "read": [
+   "paper:X41-BC-text",
+   "paper:X41-lin",
+   "paper:X41-fractional",
+   "paper:X41-index-w41-1",
+   "paper:X41-index-w41-2",
+   "paper:X41-index-w41-3",
+   "paper:X41-index-w41-5",
+   "paper:X41-index-w41-9",
+   "paper:X41-index-w41-10",
+   "paper:X41-index-w41-11",
+   "paper:X41-index-w41-13",
+   "paper:X41-index-w41-17",
+   "paper:X41-index-w41-18",
+   "paper:X41-index-w41-20",
+   "paper:X41-index-w41-21",
+   "paper:X41-index-w412-1",
+   "paper:X41-index-w412-3",
+   "paper:X41-index-w412-4",
+   "paper:X41-index-w412-5"
+  ],
+  "reused": [
+   "paper:BC-inverse",
+   "paper:X39-gy",
+   "paper:KT-BV",
+   "paper:X39-e22",
+   "paper:Pascadi-inverse",
+   "paper:DRZ-inverse",
+   "paper:M67-reflected"
+  ],
+  "pending": []
+ }
+}
