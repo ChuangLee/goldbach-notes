@@ -1,0 +1,11 @@
+{
+  "base": "70d6c1f",
+  "question": "每个局面各有有效的答复，合并以后最强的共同承诺还能剩多少？把合并出来的规律再次作为可计算的输入，跨分支学习它的迭代律。",
+  "carrier": "Labelled finite increasing families. A law can be learned from outcomes, evaluated, put into a named substitution, transformed, reused directly, and tested on a second domain. Keep constant laws distinct from unknown. Reject a negative marginal.",
+  "experiment": "A row passes when its set of hits satisfies G. If the passing rows satisfy F, take all columns whose rows satisfy F. Learn the strongest universally valid increasing law of these columns from the raw matrix enumeration. Measure the result as a whole family, not a score.",
+  "hypothesis": "The answer only needs the largest size of a minimal row witness. Try intersections of that many column witnesses. Try multiplication for the induced iteration depth and rounded division for the least number to empty intersection. Learn alternatives too. Try width multiplication for independent named substitution and search for the smallest failure under sharing.",
+  "train": "All ordered nonconstant pairs on three ports apiece. Fit a typed program on exact outputs. Start from the cheapest example. Find separating inputs and keep indistinguishable programs. Learn the twice applied law from whole output sets on larger inner thresholds, by applying stage one. Recheck a small family with an independent oracle.",
+  "holdout": "All ordered nonconstant pairs on four ports (including dummies) via all 65536 binary matrices per pair, shared evaluation allowed. Use disjoint and glued substitutions. Test second rule on non-threshold laws and previously unused larger depths. Compare to equality, delta of one step, addition, min and max.",
+  "transfer": "M39 paired switches on actual sum counts. X36 acceptable procedures. X38 shifted sums and one hidden support with fixed total. Current proof obligations from the live tree. Keep physical and unconstrained responses separate and check a witness where they differ. Do not count relation names or saved length as a successful transfer.",
+  "change": "If a projection cannot separate two families, retain both, their smallest separating input and the missing assumption. A useful law must predict a fact about the task that its local records alone do not state."
+}
