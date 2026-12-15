@@ -1,0 +1,156 @@
+{
+  "asymptotic_binary_entropies": [
+    0.01117382,
+    0.46899559
+  ],
+  "original": {
+    "L": 4,
+    "channel": [
+      {
+        "TV": "0",
+        "chi2": "0",
+        "indices": [
+          1,
+          5,
+          8
+        ]
+      },
+      {
+        "TV": "1/32",
+        "chi2": "1/256",
+        "indices": [
+          1,
+          5,
+          8,
+          9
+        ]
+      },
+      {
+        "TV": "1/32",
+        "chi2": "1/160",
+        "indices": [
+          1,
+          5,
+          8,
+          9,
+          1
+        ]
+      }
+    ],
+    "checks": 12,
+    "code_size": 256,
+    "distance_histogram": {
+      "0": 14,
+      "1": 146,
+      "2": 96
+    },
+    "dual_distance": 4,
+    "dual_witness": [
+      1,
+      5,
+      8,
+      9
+    ],
+    "forms": [
+      15,
+      5,
+      51,
+      33,
+      193,
+      129,
+      20,
+      44,
+      204,
+      72,
+      80,
+      176
+    ],
+    "perturbed_good_edges": 3,
+    "planted_value_theta_half": "7/8",
+    "r": 2,
+    "removed_orthogonality_all_signs_satisfied": true,
+    "repetitions_per_edge": 2,
+    "seed": 8392,
+    "selected_trial": 10
+  },
+  "transfer": {
+    "L": 5,
+    "channel": [
+      {
+        "TV": "0",
+        "chi2": "0",
+        "indices": [
+          0,
+          4,
+          12
+        ]
+      },
+      {
+        "TV": "1/32",
+        "chi2": "1/256",
+        "indices": [
+          0,
+          4,
+          12,
+          18
+        ]
+      },
+      {
+        "TV": "1/32",
+        "chi2": "1/160",
+        "indices": [
+          0,
+          4,
+          12,
+          18,
+          0
+        ]
+      }
+    ],
+    "checks": 20,
+    "code_size": 1024,
+    "distance_histogram": {
+      "0": 1,
+      "1": 8,
+      "2": 40,
+      "3": 154,
+      "4": 53
+    },
+    "dual_distance": 4,
+    "dual_witness": [
+      0,
+      4,
+      12,
+      18
+    ],
+    "forms": [
+      5,
+      14,
+      19,
+      33,
+      129,
+      194,
+      258,
+      514,
+      56,
+      20,
+      196,
+      136,
+      516,
+      776,
+      80,
+      112,
+      288,
+      304,
+      640,
+      832
+    ],
+    "perturbed_good_edges": 6,
+    "planted_value_theta_half": "7/8",
+    "r": 2,
+    "removed_orthogonality_all_signs_satisfied": true,
+    "repetitions_per_edge": 2,
+    "seed": 45905,
+    "selected_trial": 9
+  }
+}

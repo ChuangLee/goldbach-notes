@@ -1,0 +1,53 @@
+{
+  "lemma_8_12": {
+    "expected_loss": "1/8",
+    "loss_first_event": "1/4",
+    "old_rhs": "0"
+  },
+  "original": {
+    "column_strategies_enumerated": 65536,
+    "distance": 2,
+    "dual_distance": 4,
+    "free_game_subvalue": "1",
+    "full_columns": 4,
+    "full_opt": "11/12",
+    "full_opt_upper": "23/24",
+    "induced_normalization_check": [
+      24,
+      3,
+      "16/23"
+    ],
+    "input_L_r_D": [
+      4,
+      2,
+      12
+    ],
+    "removed_orthogonality_full_opt": "1",
+    "small_nonempty_row_sets": 298,
+    "target_bits": 10,
+    "winning_strategy_id": 0
+  },
+  "transfer": {
+    "column_strategies_enumerated": 1048576,
+    "distance": 4,
+    "dual_distance": 4,
+    "free_game_subvalue": "1",
+    "full_columns": 4,
+    "full_opt": "9/10",
+    "full_opt_upper": "19/20",
+    "induced_normalization_check": [
+      40,
+      3,
+      "80/117"
+    ],
+    "input_L_r_D": [
+      5,
+      2,
+      20
+    ],
+    "removed_orthogonality_full_opt": "1",
+    "small_nonempty_row_sets": 1350,
+    "target_bits": 616860,
+    "winning_strategy_id": 699046
+  }
+}

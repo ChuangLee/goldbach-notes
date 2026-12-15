@@ -1,0 +1,431 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=26mm,top=25mm,bottom=24mm]{geometry}
+\usepackage{amsmath}
+\usepackage{newtxtext,newtxmath}
+\usepackage{microtype,xcolor}
+\definecolor{ink}{HTML}{102D40}
+\definecolor{teal}{HTML}{006660}
+\definecolor{rulecolor}{HTML}{B2CFCC}
+\usepackage[colorlinks=true,urlcolor=teal,linkcolor=teal,bookmarksopen=true,pdfauthor={Goldbach Notes, X73},pdftitle={Testing dense constraint satisfaction with two independent observations}]{hyperref}
+\pagestyle{empty}
+\setlength\parindent{0pt}
+\setlength\parskip{5.6pt plus 1pt minus 1pt}
+\setlength{\abovedisplayskip}{8pt}
+\setlength{\belowdisplayskip}{8pt}
+\setlength{\abovedisplayshortskip}{3pt}
+\setlength{\belowdisplayshortskip}{4pt}
+\renewcommand{\baselinestretch}{1.10}
+\raggedbottom
+\allowdisplaybreaks
+\newcommand{\E}{\mathbb E}
+\newcommand{\R}{\mathbb R}
+\newcommand{\id}{\mathbb I}
+\newcommand{\calF}{\mathcal F}
+\newcommand{\norm}[1]{\lVert#1\rVert}
+\newcommand{\tn}[1]{\norm{#1}_1}
+\newcommand{\hs}[1]{\norm{#1}_2}
+\newcommand{\op}[1]{\norm{#1}_{\mathrm{op}}}
+\DeclareMathOperator{\Tr}{Tr}
+\DeclareMathOperator{\tr}{tr}
+\DeclareMathOperator{\Var}{Var}
+\newcommand{\dd}{\mathrm d}
+\newcommand{\ket}[1]{|#1\rangle}
+\newcommand{\bra}[1]{\langle#1|}
+\newcommand{\ot}{\otimes}
+\newcommand{\explain}[1]{\par\smallskip{\color{teal}\sffamily\bfseries #1}\enspace}
+\newcommand{\topsec}[2]{\clearpage\pdfbookmark[1]{#1. #2}{sec#1}{\color{teal}\sffamily\bfseries\small #1\hspace{1em}\textcolor{rulecolor}{\rule[.4ex]{28mm}{.75pt}}}\par\vspace{1pt}{\LARGE\bfseries\color{ink}#2}\par\medskip}
+\newcommand{\refp}[2]{\hyperlink{#1}{[#2]}}
+\newcommand{\art}[2]{\href{https://arxiv.org/pdf/#1}{#2}}
+\newcommand{\starred}[1]{{\bfseries\color{ink}#1.}\enspace}
+\newcommand{\fin}{\hfill$\square$}
+
+\DeclareMathOperator{\KL}{KL}
+\DeclareMathOperator{\opt}{opt}
+\DeclareMathOperator{\supp}{supp}
+\newcommand{\F}{\mathbb F_2}
+\newcommand{\Prb}{\mathbb P}
+\newcommand{\dos}{\mathcal D}
+\begin{document}
+\color{ink}
+\pdfbookmark[1]{Results}{results}
+{\small\sffamily\bfseries\color{teal} PROPERTY TESTING \quad / \quad RESEARCH NOTE \quad / \quad X73}\par
+\vspace{8pt}
+{\fontsize{28}{31}\selectfont\bfseries Testing dense constraints with\\[2pt] two independent observations\par}
+\vspace{4pt}
+{\large\itshape Sharp alphabet and distance dependence at fixed arity\par}
+\vspace{8pt}
+{\color{rulecolor}\hrule height .85pt}
+\vspace{7pt}
+
+\starred{Abstract}
+A candidate solution on a sample may depend on every vertex sampled. We treat it as a hidden state and observe it twice, independently conditional on that state. At lengths $1,2,4,\ldots$, the total mutual information of these pairs, weighted by inverse length, telescopes. A clipped empirical loss uses this identity to control every loss scale simultaneously. We obtain a one-sided tester for arbitrary dense constraints. A linear code with local checks and large dual distance gives matching lower bounds, even against adaptive tests. The same construction gives counterexamples to single-logarithm sample bounds in specific versions of two earlier papers.
+
+\explain{Main result}
+On $N$ variables with $m\ge2$ labels, give each ordered tuple of $k\ge2$ distinct variables a Boolean predicate. A missing constraint always accepts. An instance is $\epsilon$-far if every assignment violates at least $\epsilon N^k$ predicates. Test whether the instance is satisfiable or $\epsilon$-far, with error at most $1/3$. For each fixed $k$, in the worst case over $N$, the sample complexity in distinct variables is
+\[
+                \boxed{\displaystyle \Theta_k\!\left(\frac{\log^2 m}{\epsilon}\right).}       \tag{1}
+\]
+Here $0<\epsilon\le\epsilon_0$ for an absolute constant $\epsilon_0$. The upper bound tests the induced instance on a uniform subset and always accepts a satisfiable instance. Its dependence on $k$ is polynomial. The lower bound allows arbitrary computation, two-sided error and adaptive variable choices.
+
+\explain{Two further consequences}
+For a two-player free game, the analogous test needs $\Theta(\log A\log B/\epsilon)$ questions on the sampled side, for answer sizes $A,B\ge2$. For graph $m$-colorability the upper bound gives $O(\log^2 m/\epsilon)$ vertices, answering the polylogarithmic-dependence part of \refp{gs}{1}, Problem 2.8. The lower bound for general predicates uses a different predicate on each edge. It leaves a logarithm between the graph upper bound and \refp{ks}{2}.
+
+\explain{Organization}
+Sections 1--3 give the information inequality. Sections 4--6 convert it to induced samples and games. Sections 7--10 prove the lower bounds, including $\Omega(\log^2 m/\epsilon^2)$ for value estimation. Sections 11--13 check normalizations, compare earlier results and give finite examples. The upper bound counts variables, with no claim on the cost of solving the induced instance.
+
+\topsec{1}{One information budget for every length}
+Let $\xi=(\xi_1,\ldots,\xi_s)$ have independent uniform signs. Conditional on $\xi$, generate independent identically distributed observations. All underlying sets are finite. Write $D_h$ for $h$ observations and $D'_h$ for another $h$ observations independent of $D_h$ given $\xi$. Throughout the proof, sums over $h$ range over $1,2,4,\ldots$. Entropy and information use natural logarithms.
+
+\starred{Lemma 1}
+Put $U_h(d)=\E[\xi\mid D_h=d]$. For any vector of tests $R_h$ on the second sample,
+\[
+ \left|\sum_h\frac{\E\langle U_h(D_h),R_h(D'_h)\rangle}{h}\right|
+ \le 2\sqrt{I(\xi;D_1)}
+          \left(\sum_h\frac{\E\norm{R_h(D'_h)}_2^2}{h}\right)^{1/2}.           \tag{2}
+\]
+The same inequality holds for any subset of the indicated lengths.
+
+\explain{Proof}
+For a fixed vector $v$, conditional Jensen and independence of the signs give
+\[
+ \log \E e^{\langle v,U_h\rangle}\le
+ \log\E e^{\langle v,\xi\rangle}\le \norm v_2^2/2.
+\]
+For $Q$ absolutely continuous with respect to the law $P$ of $D_h$, Jensen applied after changing measure yields
+$\KL(Q\Vert P)\ge\langle v,\E_Q U_h\rangle-\norm v_2^2/2$.
+Set $v=\E_Q U_h$, then take $Q$ to be the conditional law given $D'_h$. Averaging gives
+\[
+                  \E\norm{\E[U_h(D_h)\mid D'_h]}_2^2
+                       \le 2 I(D_h;D'_h).                                  \tag{3}
+\]
+The two samples have the same latent state, and their concatenation has the law of $D_{2h}$. Conditional independence and the chain rule give
+\[
+ \sum_h\frac{I(D_h;D'_h)}h
+    =2\sum_h\left(\frac{I(\xi;D_h)}h-
+                  \frac{I(\xi;D_{2h})}{2h}\right)
+    \le 2 I(\xi;D_1).                                                       \tag{4}
+\]
+Cauchy--Schwarz over lengths and observations proves (2), first for finite truncations and then by passage to the limit.\fin
+
+\explain{Why use two samples?}
+Let one observation consist of a uniform index $J\in[s]$ and its sign $\xi_J$. For $p_h=1-(1-1/s)^h$, we have $\E\norm{U_h}^2_2=s p_h$, while the left side of (3) is $s p_h^3$. With weights $1/h$ the first sum grows as $\log s$. The second stays bounded, since $I(\xi;D_1)=\log 2$. The proof below pays for moving the test to the second sample.
+
+\topsec{2}{A clipped estimator of the least loss}
+Let $W_a$ be $m$ fixed functions of a single observation with values in $[0,1]$. Condition on $\xi$ for this section. Write $M=\min_a\E W_a$, and
+\[
+             \widehat L_h=\min_a\sum_{j=1}^h W_a(D_1^{(j)}).
+\]
+The $m$ evaluations at any given observation may be arbitrarily dependent. Define
+\[
+ \phi(x)=\min\{1,(x-1)_+\}=2\min\{1,x/2\}-\min\{1,x\}
+ \quad (x\ge0).
+\]
+For $\theta\ge C_0\log(2m)$, with a sufficiently large absolute $C_0$, set
+$r_h=\phi(hM/\theta)$ and $R_h=\phi(\widehat L_h/\theta)$.
+
+\starred{Lemma 2}
+Uniformly in the conditional distribution,
+\[
+ \sum_h\frac{r_h}{h}=\frac M\theta,\qquad
+ \sum_h\frac{\E|R_h-r_h|}h
+       \le C\sqrt{\frac{\log(2m)}{\theta}}\,\frac M\theta.                  \tag{5}
+\]
+\explain{Proof}
+The representation as a difference of two clipped linear functions telescopes. If $M=0$, one loss vanishes almost surely. Otherwise put $x=hM/\theta$.
+
+\starred{Small means, $x\le1/2$}
+Use an action with mean $M$. The exponential moment bound for a $[0,1]$ variable of mean $M$ is at most $1+M(e^t-1)$. Chernoff's inequality at $t=\log(1/x)$ gives
+$\Prb(R_h>0)\le(xe^{1-x})^\theta$.
+On halving $x$ the bound including $1/h$ shrinks by a factor at most $2(e^{1/4}/2)^\theta$. The largest term is $O(e^{-c\theta}M/\theta)$, since the largest dyadic $x\le1/2$ exceeds $1/4$.
+
+\starred{Intermediate means, $1/2<x<4$}
+There are at most three lengths. The expected upward deviation of $\widehat L_h$ from $hM$ is at most $\sqrt{hM}$ by the variance of a minimizing action. For $0\le u\le hM$, the probability of a downward deviation of at least $u$ is bounded by
+\[
+                    \min\{1,m\exp(-u^2/(2hM))\}.
+\]
+Indeed, for each action with total mean $\mu\ge hM$, the lower-tail exponent $(\mu-hM+u)^2/(2\mu)$ increases with $\mu$. Integrating gives $O(\sqrt{hM\log(2m)})$. Now use the Lipschitz constant one of $\phi$.
+
+\starred{Large means, $x\ge4$}
+Here $r_h=1$ and $\Prb(R_h<1)\le m e^{-hM/8}$ by the lower tail and a union bound. Its weighted sum is exponentially small for the stated choice of $\theta$. Adding the three ranges proves (5).\fin
+\topsec{3}{The signed inequality}
+One observation consists of a column $y$ sampled from a fixed law $\nu$ independent of $\xi$, followed by a label $b\in[B]$ sampled from $f_y(\xi)$. Each $f_y(\xi)$ is a probability vector. The entire family $f$ may depend on every sign. Then $I(\xi;D_1)\le\log B$. For row $i$ and action $a\in[m]$, give a fixed loss $W_{ia}(y,b)\in[0,1]$. Let
+\[
+     M_i(\xi)=\min_a\E[W_{ia}(y,b)\mid\xi],\qquad S=\sum_i\E M_i.
+\]
+
+\starred{Theorem 3}
+For any $0<\alpha\le1$,
+\[
+       \boxed{\displaystyle
+       \left|\E\sum_i\xi_i M_i\right|\le
+            \alpha S + C\alpha^{-3}\log(2m)\log B .}                       \tag{6}
+\]
+The parameter family may be chosen after seeing the signs. No dependence on $s$ enters the second term.
+
+\explain{Proof}
+Apply Lemma 2 to every row. Use $R_h=(R_{ih})_i$, and write $\eta=C\sqrt{\log(2m)/\theta}$. Equation (5) shows that
+\[
+ \left|\frac1\theta\E\sum_i \xi_i M_i-
+    \sum_h\frac1h\E\langle \xi,R_h(D_h)\rangle\right|\le\eta S/\theta.
+\]
+Inside the expectation, $\xi$ can now be replaced by $U_h(D_h)$. Next replace $R_h(D_h)$ by $R_h(D'_h)$. The weighted cost of this step is at most $2\eta S/\theta$ by comparison to the same $r_{ih}$ on both sides and by $|U_{ih}|\le1$. The advantage is that (2) applies to the resulting expression. As $R_{ih}^2\le R_{ih}$, (5) gives
+\[
+ \sum_h\frac{\E\norm{R_h}^2_2}{h}\le(1+\eta) S/\theta .
+\]
+Combining the bounds,
+\[
+ \left|\E\sum_i\xi_i M_i\right|
+ \le 3\eta S+2\sqrt{(1+\eta)\theta\,S\log B}.
+\]
+Choose $\theta=C'\log(2m)/\alpha^2$ so that $3\eta\le\alpha/2$. Absorb $\alpha S/2$ from the square-root term by Young's inequality to get (6).\fin
+
+\explain{The roles of the two alphabets}
+The row pays $\log(2m)$ to identify the least loss near its own scale. The column pays $\log B$ for information per observation across all scales. Neither price counts the number of column addresses.
+
+\topsec{4}{From random signs to sampling questions}
+Consider $s$ pairs of rows. Independently orient each pair by a fair sign, putting one row into the uniform empirical measure $P$ and the other into $P'$. For any choice of column response probabilities $f_y$, let
+\[
+       M_f(x)=\min_{a\in[m]}\E_{y\sim\nu}\sum_b f_y(b) W(x,a,y,b).
+\]
+The loss table is fixed before orientation. For $0<\alpha\le1/4$, put $c_\alpha=(1+\alpha)/(1-\alpha)$.
+
+\starred{Corollary 4}
+The following bound holds for any fixed pairs, with repetitions allowed,
+\[
+ \E\sup_f\left(P'M_f-c_\alpha PM_f\right)_+
+       \le\frac{C\log(2m)\log(2B)}{s\alpha^3}.                             \tag{7}
+\]
+
+\explain{Proof}
+For each orientation choose a maximizing family when the supremum is positive. Otherwise choose a new null label at every column, of loss zero in every row. The chosen state makes the difference equal to the positive part in either case. Apply (6) to the first original rows of the pairs and to the second original rows with opposite signs. The sum bounds $\E s(P'M_f-PM_f)$ by $\alpha\E s(P'M_f+PM_f)$ plus twice the additive error with $B+1$ labels. Rearranging proves (7).\fin
+
+\explain{One side of a free game}
+Rows and columns are independent uniform questions. Write $L(X,Y)$ for the minimum mean loss of two response functions with answer sizes $A,B\ge2$. With columns fixed, each row can minimize separately. Minimizing over column distributions gives the same optimum as deterministic responses, by independent rounding. Draw a uniform $q$-subset $S$ of rows from $X$. We have
+\[
+       \E\big(L(X,Y)-c_\alpha L(S,Y)\big)_+
+          \le\frac{C\log A\log B}{q\alpha^3}.                             \tag{8}
+\]
+Use a sample-optimal column response as a candidate in the full game. Take the supremum of the resulting difference over column responses. Replace the full row mean by the mean on an independent copy $S'$ inside this supremum using Jensen. The intersection contributes a nonpositive term. Pair the differences uniformly. Conditional on the unoriented pairs and intersection, the $r=|S\setminus S'|$ orientations are independent fair signs. Apply (7) with $s=r$, multiplied by $r/q$. For $r=0$ the positive part is zero.
+
+At $\alpha=1/4$, Markov's inequality bounds the probability of a perfect sample when the full loss is at least $\epsilon$. If both sides are independently sampled, apply (8) a second time conditionally on the first sample, exchanging the players. Taking $O(\log A\log B/\epsilon)$ questions per sampled side suffices. Whenever a sample size exceeds the population, take the entire side.
+
+\topsec{5}{One assignment shared by all positions}
+Let $V=[N]$ and $S$ be a uniform $q$-subset, $k\le q\le N$. For every ordered distinct $k$-tuple give a loss table in $[0,1]$ on $[m]^k$. Fill repeated positions with zero. Write $\opt_A$ for the minimum total loss on $A$, divided by $|A|^k$. Independent rounding preserves the mean because nonzero terms use distinct vertices. Thus fractional assignments give the same minimum.
+
+\starred{Theorem 5}
+For any $0<\gamma\le1$,
+\[
+       \boxed{\displaystyle
+       \E\big(\opt_V-(1+\gamma)\opt_S\big)_+
+          \le\frac{C k^5\log(2m)\log(2+2km^{k-1})}{q\gamma^3}.}           \tag{9}
+\]
+
+\explain{Building the tests}
+For position $\ell$, keep its vertex $x$ and label $a$ free. Average the loss over all other positions. Each earlier vertex is drawn uniformly from $S$, each later vertex from $V$, independently. At each such position, labels are weighted by arbitrary nonnegative functions of that vertex with total mass at most one. These functions may differ by position. Let $\mathcal H$ be the convex hull of the union of these test families over all $\ell$. Write $P_A$ for uniform averaging on $A$, and define
+\[
+         \delta=\sup_{h\in\mathcal H}
+               \big(P_V\min_a h-c_\alpha P_S\min_a h\big)_+ .
+\]
+
+\explain{A simultaneous extension}
+For any sample assignment $f$ there exists one full fractional assignment $g$ satisfying
+\[
+      P_V\langle g,h\rangle\le c_\alpha P_S\langle f,h\rangle+\delta
+                 \quad\text{for every }h\in\mathcal H.                   \tag{10}
+\]
+Indeed minimize the supremum of the difference on the two sides before adding $\delta$. The domains are compact convex and the expression is affine in each argument. Minimax interchanges the minimum in $g$ and supremum in $h$. For fixed $h$ the first term becomes $P_V\min_a h$, while $P_S\langle f,h\rangle\ge P_S\min_a h$.
+
+Start with an optimal sample assignment. Replace the positions from last to first, each time replacing the averaging measure and the label function. All the other positions form one allowed test. The same $g$ from (10) works in every replacement. We conclude that
+\[
+              \opt_V\le c_\alpha^k\opt_S+
+                  \delta\sum_{j=0}^{k-1} c_\alpha^j .                    \tag{11}
+\]
+It remains to bound $\E\delta$. The issue is that the tests themselves used the sample, so applying (7) to the original family directly could reveal the random orientations.
+\topsec{6}{Randomize a fraction of the pairs}
+Replace the outer $P_V$ in the definition of $\delta$ by $P_{S'}$ using Jensen, where $S'$ is independent and distributed as $S$. Discard the nonpositive contribution on the intersection and pair the two differences as in Section 4. If $r=0$ there is nothing to bound. For $r>0$, choose just
+\[
+                             s=\lceil r/k\rceil
+\]
+of the $r$ pairs uniformly. The mean of either side of the chosen pairs, averaged over this selection, equals the corresponding side mean on all $r$ pairs. Move the supremum inside the selection expectation. We now need $r/q$ times the expected positive supremum on the chosen pairs.
+
+\explain{Remove the dependence on orientation}
+Enlarge $S$ in each inner test to the union of $S$ and the chosen partners, retaining the denominator $q$. This includes the old tests by assigning zero label mass to new vertices. Condition on the intersection, the oriented unchosen pairs and the unoriented chosen pairs. The enlarged domain is fixed, and the remaining $s$ signs are independent and fair. This step uses the enlargement idea of Bender and Krauthgamer \refp{bk}{3}, Lemma 2.7. On converting back to probability averages the largest factor is
+\[
+              (1+s/q)^{k-1}\le e^2,
+\]
+since $s\le q/k+1$ and $q\ge k$.
+
+\explain{A single column distribution}
+For each free position pre-draw its other $k-1$ vertices with their specified laws, independently across the positions. The combined draw is the public column $y$. Its label selects a free position and the $k-1$ labels of the others, or a null action. There are $B=1+km^{k-1}$ choices. To express $h/e^2$, multiply the convex mixture weights by the other label masses and by each normalization factor divided by $e^2$. Assign the remaining probability to the null action. This represents every enlarged test with one fixed column law. Applying (7) and $r/(qs)\le k/q$ gives
+\[
+            \E\delta\le\frac{Ck\log(2m)\log(2B)}{q\alpha^3}.
+\]
+Taking $\alpha=\gamma/(6k)$ yields $c_\alpha^k\le e^{\gamma/2}\le1+\gamma$. Substitution in (11) proves (9).\fin
+
+\explain{Testing}
+Take $\gamma=1$ and accept a satisfiable sample. If $\opt_V\ge\epsilon$, acceptance has probability at most the right side of (9) divided by $\epsilon$. For graph $m$-colorability use monochromatic-edge loss, once per direction. Distance $\epsilon N^2$ in edge deletions gives $\opt_V\ge2\epsilon$. For unordered constraints normalized by $\binom Nk$, copy each loss to all orders. The ratio $(N)_k/N^k$ is at least $1/2$ for $N\ge2k^2$. For smaller $N$ read the whole instance.
+
+\topsec{7}{A locally solvable system of linear checks}
+We construct binary-payoff free games. Let the row and column answer sizes be $A\ge4$ and $B\ge8$. Set
+\[
+ r=\left\lfloor\frac{\log_2 A+1}{3}\right\rfloor,\quad
+ L=\lfloor\log_2 B\rfloor,\qquad D=4rL .
+\]
+There are $L$ hidden vectors $u^1,\ldots,u^L\in\F^r$. A check chooses three distinct blocks and one nonzero coefficient vector in $\F^r$ per chosen block. Its value is the sum of the three inner products over $\F$. Let $C\subseteq\F^D$ be the linear code of all check-value vectors as the hidden vectors range freely.
+
+\starred{Lemma 6}
+For $D$ sufficiently large there is a fixed choice of checks such that the dual distance $d^\perp$ exceeds $cD$ for an absolute $c>0$. A uniform target $z\in\F^D$ satisfies $d_H(z,C)>D/10$ with probability $1-o(1)$.
+
+\explain{Proof}
+Choose checks independently with uniform triples and independent uniform nonzero coefficient vectors. If $t$ checks sum to zero and touch $v$ blocks, then $3\le v\le3t/2$. Every touched block appears at least twice. Given the block choices, condition on all but one coefficient in each touched block. The probability of cancellation is at most $(2^r-1)^{-v}$. The union bound for this $t,v$ is therefore
+\[
+                    \binom Dt\binom Lv(v/L)^{3t}(2^r-1)^{-v}.
+\]
+Put $x=v/L$, $y=t/D$ and $u=v/t\le3/2$. The $t$-th root is bounded by
+\[
+ \frac{e^{1+u}}{y}x^{3-u}2^{-(r-1)u}
+ \le 8e^{5/2}2^{3/2}\sqrt y\,(ru)^{3/2}2^{-ru}
+ \le 512\sqrt y .
+\]
+Here $x=4ruy\le1$ and $\sup_{z\ge0}z^{3/2}2^{-z}<1$. For $c=2^{-22}$ the sum over $t\le cD$ is bounded by $\sum_{t\le cD}(3t/2)(512\sqrt{t/D})^t=o(1)$, by geometric domination and convergence at each fixed $t$. Fix checks with no such dependency.
+
+Since $\dim C\le D/4$, the probability a uniform target is within $D/10$ of $C$ is at most $2^{D(1/4+h_2(1/10)-1)}$, where $h_2$ is binary entropy in bits. This tends to zero.\fin
+
+\explain{Two uses of dual distance}
+Any set of fewer than $d^\perp$ checks is linearly independent as forms. Their values can be prescribed arbitrarily. Under a uniform codeword their values are independent fair bits, including when a fixed subset is disclosed in stages.
+
+\topsec{8}{Small subgames are perfect}
+Fix the code just constructed and a target $z$ farther than $D/10$ from it. A row is a uniform check $j$, and a column is an independent uniform $y\in\F^r$. Write $\chi_u(y)=(-1)^{u\cdot y}$. The verifier uses the following rule.
+
+\starred{Row answer}
+Supply three vectors for the three touched blocks, satisfying that check with right hand side $z_j$. There are $2^{3r-1}\le A$ legal triples, which we index in a fixed order. Extra labels duplicate a legal answer.
+
+\starred{Column answer}
+Supply $L$ signs $b_\ell$, which takes at most $B$ labels. Extra labels duplicate answers. Accept if at every touched block $\ell$ the supplied row vector $u$ obeys $b_\ell=\chi_u(y)$.
+
+\starred{Proposition 7}
+The maximum classical acceptance probability $\omega$ obeys
+\[
+       \omega(G)\le1-\frac{d_H(z,C)}{4D}<1-\frac1{40},
+       \qquad \omega(G_{S,T})=1
+         \quad(0<|S|<d^\perp,\ \varnothing\ne T\subseteq\F^r).          \tag{12}
+\]
+The assertions also hold with uniform duplicates of the questions. For the small subgame, only the number of distinct check indices matters.
+
+\explain{Proof}
+Fix a deterministic column response $b(y)$. Two different Walsh characters agree on exactly half the columns. Thus for any block $\ell$ at most one $u$ satisfies
+$\Prb_y[b_\ell(y)=\chi_u(y)]>3/4$.
+Use this $u^\ell$ when it exists and otherwise pick any vector. Every row with acceptance greater than $3/4$ must use these very vectors at all three blocks. The resulting global word disagrees with $z$ on at least $d_H(z,C)$ coordinates, proving the first inequality. Randomized answers, including shared randomness, give averages of deterministic values.
+
+On fewer than $d^\perp$ checks, solve the restricted equations simultaneously. Use these vectors in the rows and the corresponding Walsh characters in the columns. This wins on every column, even before restricting to $T$.\fin
+
+\explain{Smaller column sets}
+One can instead fix an empirical list of $M$ columns such that for every pair of different characters the absolute value of their empirical correlation is at most $\eta$. For $M\ge C r/\eta^2$ independent columns such a list exists by Hoeffding and a union bound over all pairs. Replace $3/4$ by $(3+\eta)/4$ in the proof. The gap for the whole game remains at least $(1-\eta)/40$.
+\topsec{9}{Adaptive tests and rare active rows}
+For lower bounds on algorithms, use two priors on the hidden target $z$. One prior is uniform on $C$, the other uniform on all of $\F^D$. With probability $1-o(1)$ the second is far as in (12). Fix the empirical column dictionary independently of the target. Give the algorithm the whole dictionary, the code and the vertex partition. A fresh row reveals its full type, so queries involving that row can all be answered. We allow adaptive choices and arbitrary computation.
+
+\explain{Testing perfect completeness}
+Fix $\eta=1/10$. Each of $M$ row vertices is independently active with probability $\delta$. Inactive rows always accept. Each active row chooses $j\in[D]$ uniformly and reveals $(j,z_j)$. All active rows use the predicate of Section 8. The $M$ column vertices use the fixed dictionary. If $z\in C$ the instance is perfect. If $z$ is far, the ideal row law gives minimum loss at least $\delta(1-\eta)/40$.
+
+Let $p$ be the vector of active-type probabilities and $\widehat p$ its empirical version, both of total mass at most one. Variance and Cauchy--Schwarz give
+\[
+                \E\norm{\widehat p-p}_1\le\sqrt{2D\delta/M}.
+\]
+This distance controls the change of the optimum, since for every column response each row type separately takes its best response. Thus $M\ge C_1 D/\delta$ suffices for loss at least $\delta/80$ with probability at least $0.99$ given a far target. Use an absolute $C_1$ large enough throughout.
+
+\explain{From games to binary constraints}
+Take $N=2M$ and use only the ordered pairs from rows to columns as informative terms. The remaining pairs always accept. The loss is exactly one fourth of the free-game loss. For higher arity let an ordered tuple use just its first two positions. The additional factor $(N-2)_{k-2}/N^{k-2}$ is at least $1/2$ if $N\ge 2k^2$. Here $(x)_j$ denotes a falling factorial. With $\delta=1024\epsilon\le1$ the second prior yields $\epsilon$-far instances with probability at least $0.98$ for large $D$.
+
+\explain{Indistinguishability}
+Given $z$, unrevealed rows are exchangeable and independent. Simulate any algorithm touching at most $q$ rows from a sequence of $q$ fresh types. Until at least $d^\perp$ active rows appear, the two priors induce the same law on the data, by Lemma 6. The probability of reaching this count is at most $q\delta/d^\perp$. For $q\le c'D/\delta$ the total variation distance is less than $0.1$ for small enough $c'$, precluding success $2/3$ on each promised instance. This proves the testing lower bound in (1) and its rectangular counterpart.
+
+\topsec{10}{A noisy channel for value estimation}
+Use all rows. Given $z$, each row chooses a uniform $j$, then a target bit agreeing with $z_j$ with probability $(1+\tau)/2$, independently across rows. Use $\eta=\tau/20000$ in Section 8. Write $V$ for the ideal mean success optimized over both players, and $v_*=3/4+\tau/4$. For any column response, let $R_{j,0},R_{j,1}$ be the best success rates for the two possible targets at $j$.
+
+The two optimal triples must differ in at least one block. Their success sets intersect on at most a $(1+\eta)/2$ fraction of columns, so $R_{j,0}+R_{j,1}\le(3+\eta)/2$. For a codeword the true Walsh answers win on the majority target. Changing one coefficient-supported bit in one block wins on at least a $(1-\eta)/2$ fraction for the minority. For a far target apply Section 8 to the majority part, using
+$(1-\tau)(R_{j,0}+R_{j,1})/2+\tau R_{j,z_j}$ for the mixed payoff. Hence
+\[
+ V_{\rm code}\ge v_*-\eta/4,\qquad
+ V_{\rm far}\le v_*+\eta/4-\tau(1-\eta)/40.
+\]
+Taking $M\ge C_2 D/\tau^2$ bounds each empirical error by $\tau/20000$ with probability at least $0.99$ as before. Even after the factor $1/8$ of Section 9, the interval separation exceeds $2\epsilon$ for $\tau=1024\epsilon\le1$.
+
+\explain{What the observations reveal}
+Condition on $q$ sampled check indices, with counts $N_j$. Under the uniform target prior let $Z_j$ be the posterior mean of $(-1)^{z_j}$. These means are independent and centered given the indices. Pinsker's inequality, subadditivity of entropy and the one-use relative entropy bound by $\chi^2$ give
+$\E[Z_j^2\mid N_j]\le 2 I(z_j;\text{its observations}\mid N_j=n)|_{n=N_j}\le2N_j\tau^2$.
+
+The likelihood ratio for a uniform codeword against a uniform target is the sum over $T\in C^\perp$ of the characters $\prod_{j\in T}(-1)^{z_j}$. For the observed data take its conditional expectation, replacing each sign by $Z_j$. The cross terms vanish. Using $\E\prod_{j\in T}N_j=(q)_{|T|}/D^{|T|}$, the data divergence satisfies, for $2q\tau^2\le D$,
+\[
+ \chi^2\le \sum_{\varnothing\ne T\in C^\perp}(2q\tau^2/D)^{|T|}
+             \le 2^D(2q\tau^2/D)^{cD}.
+\]
+For $q\le c'D/\tau^2$ this tends to zero with a sufficiently small absolute $c'$. A successful estimator would distinguish the two priors with constant advantage by thresholding between the two intervals. This proves $\Omega(\log A\log B/\epsilon^2)$, and $\Omega(\log^2 m/\epsilon^2)$ for general constraints.
+
+\topsec{11}{Checking the single logarithm}
+At a fixed accuracy, (12) gives a direct test of several quantitative statements. We compare only the formulas in the indicated versions. No statistical lower bound or adaptation argument is needed here.
+
+\explain{Barak, Hardt, Holenstein and Steurer \refp{bhhs}{4}}
+In arXiv:0911.5526v2, Theorem 4.1, p.\ 10, and Theorem 8.2, p.\ 20, the written sampling threshold is $\delta>\epsilon^{-C}\log(m)/\Delta$ for an absolute $C$. We use arity two with a common alphabet, padding by duplicates. Take $A=B=m$ tending to infinity. Duplicate the original $D$ rows and the full $2^r$ Walsh columns uniformly up to a common multiple $M$ on each side. Put a predicate of norm one on every crossing pair in both orders with arguments exchanged. Thus $N=2M$, and fixing either of the two slots leaves total predicate norm $\Delta=M$ as in Definition 8.1. The full optimum is $\omega(G)$.
+
+For a uniform subset $U$ of $t<d^\perp$ vertices, all retained predicates are jointly satisfiable. Under the stated convention the denominator is the original total predicate norm $2M^2$ and the scale factor is $\delta^{-2}$ with $\delta=t/N$. Pair inclusion gives
+\[
+             \E\opt(P_U)
+                =\frac{\delta^{-2}}{2M^2}\,2M^2
+                  \frac{t(t-1)}{N(N-1)}
+                =\frac{N(t-1)}{t(N-1)} .                                \tag{13}
+\]
+Subsets meeting just one side contribute zero to (13). For fixed $\epsilon=1/200$ and any fixed $C$, take $t=\lceil3\epsilon^{-C}\log m\rceil$. For large $m$ the threshold holds and $t<d^\perp$, since $d^\perp=\Omega(\log^2 m)$. Equation (13) tends to one, while $\opt(P)<1-1/40$. This also rules out a bound on expected absolute error. With replacement the pair inclusion calculation is replaced by counting ordered pairs of distinct sampled positions. The mean is then $(t-1)/t$.
+
+\explain{Aaronson, Impagliazzo and Moshkovitz \refp{aim}{5}}
+Theorem 45, p.\ 33, in arXiv:1401.6848 samples only the first player's questions, at size $2\epsilon^{-\Lambda}\log(A+B)$. Theorem 52, pp.\ 40--41, samples all players, with one logarithm of the product of answer sizes. At two players and fixed accuracy, (12) contradicts both sample sizes directly. The sample sets can have any nonzero column size. The issue is the exponent of the logarithm for fixed arity. Sampling with a larger polylogarithmic dependence, as in \refp{bcc}{6}, is compatible with (12).
+
+\topsec{12}{Boundaries of the comparison}
+\explain{Normalization by retained constraints}
+For Theorem 44 in \refp{aim}{5}, use an unordered predicate on every crossing pair and a tautology on every within-side pair, so density is one. If essential dependence on both inputs is desired, append one auxiliary bit to each answer. Within sides require equal auxiliary bits, and on crossing pairs ignore them. Set all auxiliary bits equal. The crossing fraction is $M/(2M-1)>1/2$, so the overall gap from perfection exceeds $1/80$. Every subset of at least two and fewer than $d^\perp$ vertices is perfect. At $\epsilon=1/200$ this contradicts the claimed single logarithm with the retained-constraint denominator as well.
+
+\explain{A maximization step}
+In \refp{bhhs}{4}, Lemma 8.12, equation (27), consider the intended comparison of population and sampled neighbors for a block being reassigned. Write $P,Q$ for population and sample payoffs, $z$ for a maximizer under $P$ and $y$ for one under $Q$. Even if the old answer was already $z$, the argument would require
+\[
+                         P(z)-P(y)\le |P(z)-Q(z)|.
+\]
+Suppose $z$ pays $3/4$ on each of two neighbors, and another answer pays one on the first and zero on the second. Sampling the first makes the left side $1/4$ and the right side zero. A uniform single neighbor gives expected loss $1/8$. The valid comparison is
+\[
+                P(z)-P(y)\le P(z)-Q(z)+Q(y)-P(y).
+\]
+The last term depends on the empirical maximizer. This local example illustrates the difficulty. The contradictions in Sections 11--12 use (12) directly and are independent of any reading of the proof of that lemma.
+
+\explain{Small alphabets in the rectangular result}
+If $A\ge4$ and $2\le B<8$, take one vector of length $r=\lfloor\log_2 A\rfloor$ and $4r$ independent nonzero linear checks on it. The same proof of dual distance uses $2^{4r h_2(c)}/(2^r-1)=o(1)$. The column gives one Walsh sign. If $A<4$ and $B$ grows, take $4L$ nonzero checks on $L=\lfloor\log_2 B\rfloor$ bits. The row needs no answer. The column proposes the entire $L$-bit word. Its best ideal success in Section 10 is $1/2+\tau(1/2-d_H(z,C)/D)$. This gives the required separation. If both alphabet sizes are bounded, comparing always accepting rows with a $2\epsilon$ fraction of random rejecting rows gives the testing order. Comparing row success probabilities $1/2$ and $1/2+4\epsilon$ gives the estimation order by the usual Bernoulli relative entropy bound and concentration on sufficiently large populations.
+\topsec{13}{Checks and sources}
+\explain{Finite calculations}
+Two small systems use the two-block variant of the checks with $r=2$. The accompanying scripts enumerate all column functions on four Walsh questions, then optimize every row separately. All nonempty subsets of at most three rows have value one. Here $d$ is the target distance to the code. The parameters are finite illustrations of local solvability. The asymptotic separation in Section 11 uses Lemma 6.
+\[
+ \begin{array}{c|rrrrrr}
+  L&D&d&d^\perp&\text{row subsets}&\text{column strategies}&\omega(G)\\ \hline
+  4&12&2&4&298&65{,}536&11/12\\
+  5&20&4&4&1{,}350&1{,}048{,}576&9/10
+ \end{array}
+\]
+The script \texttt{twins.py} enumerates observation histograms of a separate four-outcome channel. It checks (3), the truncation of (4), the finite telescoping identity in (5) and the replacement of the test by the independent copy. The number of labels is two for the column. The first example has six hidden signs and thirteen distinct selected states.
+
+\explain{Scope}
+The graph bound saves a factor of order $m/\log m$ over the $O(m\log m/\epsilon)$ dependence in \refp{xu}{7}. The gap to \refp{ks}{2} for graph coloring remains. For arbitrary predicates, (9) and the code construction match for testing at fixed arity. The $\gamma^{-3}$ in (9) by itself gives a weaker additive-error exponent than two. The estimation lower bound concerns the number of distinct variables disclosed. No running-time lower bound is used here.
+
+\explain{References and versions}\par
+\begingroup\small
+\hypertarget{gs}{[1]} L. Gishboliner and A. Shapira, \art{2508.16878}{\emph{Polynomial Property Testing}}, arXiv:2508.16878, Problem 2.8, p.\ 10.
+
+\hypertarget{ks}{[2]} N. Kushnir and A. Shapira, \href{https://doi.org/10.4230/LIPIcs.APPROX/RANDOM.2026.35}{\emph{Towards Tight Bounds for Testing $k$-Colorability}}, APPROX/RANDOM 2026, Theorems 1.1--1.2.
+
+\hypertarget{bk}{[3]} I. Bender and R. Krauthgamer, \art{2611.03205}{\emph{Optimal Sample Complexity for Max-Cut}}, arXiv:2611.03205, Lemma 2.7.
+
+\hypertarget{bhhs}{[4]} B. Barak, M. Hardt, T. Holenstein and D. Steurer, \art{0911.5526v2}{\emph{Subsampling Mathematical Relaxations and Average-case Complexity}}, arXiv:0911.5526v2, Theorems 4.1 and 8.2, Definition 8.1 and Lemma 8.12.
+
+\hypertarget{aim}{[5]} S. Aaronson, R. Impagliazzo and D. Moshkovitz, \art{1401.6848}{\emph{AM with Multiple Merlins}}, arXiv:1401.6848, Theorems 44, 45 and 52. The \href{https://www.scottaaronson.com/papers/ammm.pdf}{author-hosted version} uses different numbering.
+
+\hypertarget{bcc}{[6]} M. Bernasconi, M. Castiglioni, A. Celli, G. Farina and G. Malavolta, \art{2608.00203}{\emph{A Subsampling Theorem for Constraint Satisfaction Problems with Large Arity}}, arXiv:2608.00203, Theorems 3.3 and 6.2.
+
+\hypertarget{xu}{[7]} B. Xu, \art{2610.31489v2}{\emph{An Improved Bound for Testing $k$-Colorability}}, arXiv:2610.31489v2, Theorem 1.1.
+\endgroup
+\end{document}

@@ -1,0 +1,139 @@
+{
+  "original": {
+    "Jensen": [
+      9.55113042,
+      10.50872807
+    ],
+    "KL_cap": 5.54517744,
+    "L": 4,
+    "Omega_cap": 64,
+    "fixed_winner_budget": 4.94646318,
+    "free_winner_budget": 5.10880014,
+    "input": [
+      731019,
+      10,
+      4,
+      29,
+      2
+    ],
+    "max_C4_ratio": 1.94208088,
+    "max_holder_lhs_over_rhs": 0.81898986,
+    "min_predictable_drop_minus_energy": 0.0,
+    "nonuniform": false,
+    "optimized_leaves": 236,
+    "rad_over_sqrt_s": 0.26615281,
+    "rank": 40,
+    "samples_n_KL_eps_beta_Omega": [
+      [
+        0,
+        0.0694388,
+        0.00243286,
+        0.52085144,
+        2.18896103
+      ],
+      [
+        4,
+        0.54460386,
+        0.18325135,
+        0.66293103,
+        2.65172414
+      ],
+      [
+        10,
+        0.43352454,
+        0.13878649,
+        0.0,
+        0.0
+      ]
+    ],
+    "signs": 1024,
+    "sum_Omega": 19.73970238,
+    "sum_beta": 4.79666144,
+    "sum_heavy_mass": 0.76655431,
+    "sum_light_mass": 0.98220962,
+    "sum_t_squared": 5.47645965,
+    "tail_residual_max": 0.0,
+    "total_KL": 5.43739999
+  },
+  "removed_condition": {
+    "corrected_rhs": 0.25,
+    "lhs": 0.25,
+    "old_over_lhs_as_m_grows": [
+      [
+        8,
+        0.41218032
+      ],
+      [
+        64,
+        0.06383522
+      ],
+      [
+        4096,
+        0.00113802
+      ],
+      [
+        4194304,
+        1.19e-06
+      ]
+    ],
+    "old_rhs": 0.10304508,
+    "winner_fixed": 1,
+    "winner_free": 8
+  },
+  "transfer": {
+    "Jensen": [
+      20.92358267,
+      21.65414842
+    ],
+    "KL_cap": 10.98612289,
+    "L": 5,
+    "Omega_cap": 150,
+    "fixed_winner_budget": 3.29834166,
+    "free_winner_budget": 3.42581237,
+    "input": [
+      731448,
+      9,
+      5,
+      22,
+      3
+    ],
+    "max_C4_ratio": 1.89854019,
+    "max_holder_lhs_over_rhs": 0.8091108,
+    "min_predictable_drop_minus_energy": 0.0,
+    "nonuniform": true,
+    "optimized_leaves": 143,
+    "rad_over_sqrt_s": 0.23117991,
+    "rank": 45,
+    "samples_n_KL_eps_beta_Omega": [
+      [
+        0,
+        0.28794877,
+        0.15113227,
+        0.36969605,
+        1.95029568
+      ],
+      [
+        5,
+        0.8342317,
+        0.59667936,
+        0.37463144,
+        1.97483774
+      ],
+      [
+        9,
+        0.67618936,
+        0.35603243,
+        0.06213592,
+        0.37594426
+      ]
+    ],
+    "signs": 512,
+    "sum_Omega": 16.45805807,
+    "sum_beta": 3.03051605,
+    "sum_heavy_mass": 2.67663882,
+    "sum_light_mass": 2.39094444,
+    "sum_t_squared": 6.24647346,
+    "tail_residual_max": 0.0,
+    "total_KL": 8.08827446
+  }
+}

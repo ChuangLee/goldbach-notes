@@ -1,0 +1,95 @@
+{
+  "original": {
+    "assignments": 64,
+    "full_min_loss": 0.27777778,
+    "full_profiles": 63,
+    "mean_directed_full_to_sample": 0.27222222,
+    "mean_directed_sample_to_full": 0.23611111,
+    "mean_hausdorff": 0.28888889,
+    "mean_max_coordinate_opt_gap": 0.17083333,
+    "ordered_edges": 30,
+    "planted_accepted": 20,
+    "relative_positive_part_mean": 0.02777778,
+    "sample_min_loss_mean": 0.13888889,
+    "sample_satisfiable_fraction": 0.1,
+    "seed_N_k_m_d_q": [
+      71234,
+      6,
+      2,
+      2,
+      3,
+      3
+    ],
+    "subsets": 20
+  },
+  "paired": {
+    "orientations": 32,
+    "positive_part_and_integral_bound": [
+      0.02013889,
+      0.09027778
+    ],
+    "seed_s_m_y_B_h_alpha": [
+      70088,
+      5,
+      3,
+      3,
+      2,
+      55,
+      0.25
+    ],
+    "strategies": 8,
+    "threshold_positive_part": 0.240625,
+    "threshold_rounding_min_probability": 0.98415913,
+    "uniform_mgf_max_nonzero": 0.99467164
+  },
+  "paired_transfer": {
+    "orientations": 16,
+    "positive_part_and_integral_bound": [
+      0.13958333,
+      0.28645833
+    ],
+    "seed_s_m_y_B_h_alpha": [
+      73235,
+      4,
+      2,
+      3,
+      3,
+      61,
+      0.2
+    ],
+    "strategies": 27,
+    "threshold_positive_part": 0.40625,
+    "threshold_rounding_min_probability": 0.98933207,
+    "uniform_mgf_max_nonzero": 0.99651781
+  },
+  "removed_shared_assignment": {
+    "distance_to_common_profile": 0.66666667,
+    "independent_maxima": [
+      0.83333333,
+      0.83333333
+    ]
+  },
+  "transfer": {
+    "assignments": 128,
+    "full_min_loss": 0.20991254,
+    "full_profiles": 121,
+    "mean_directed_full_to_sample": 0.05342956,
+    "mean_directed_sample_to_full": 0.06508226,
+    "mean_hausdorff": 0.06950359,
+    "mean_max_coordinate_opt_gap": 0.04448537,
+    "ordered_edges": 210,
+    "planted_accepted": 35,
+    "relative_positive_part_mean": 0.00114343,
+    "sample_min_loss_mean": 0.09955357,
+    "sample_satisfiable_fraction": 0.0,
+    "seed_N_k_m_d_q": [
+      73981,
+      7,
+      3,
+      2,
+      2,
+      4
+    ],
+    "subsets": 35
+  }
+}
