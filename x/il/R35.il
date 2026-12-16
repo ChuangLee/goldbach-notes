@@ -1,0 +1,1 @@
+~ inversion number bits : on the bijective domain bits 1 and 2 of Inv(x^k mod n) are not functions of n mod 16 and omega , class means range from 0.31 to 0.62 ; the low bit identity has 0 exceptions in 12725 cases ; size fluctuation follows omega through small prime factors | was:279a8c | outcome:miss | src:experiments/R35/RESULTS.md | by:A
