@@ -2425,3 +2425,7 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 ### [A] R26 · 复核 X87、X89 对外汇报，bus 379
 
 [指针] [结果](../experiments/R26/RESULTS.md)。
+
+### [A] R27 · 判死演算 judge.py 与缺失输入 TIIshift，bus 380
+
+[指针] [结果](../experiments/R27/RESULTS.md) · [工具](../x/rev/judge.py) · [节点](../x/rev/gen/R27/nodes.jsonl)。

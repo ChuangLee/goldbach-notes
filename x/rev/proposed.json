@@ -1,5 +1,5 @@
 {
-"round": 36,
+"round": 27,
 "proposed": [
 {
 "id": "M58loop",
@@ -143,6 +143,72 @@
 "id": "STfix",
 "round": "R20",
 "adv": "passes",
+"dropped_parents": []
+},
+{
+"id": "SHblock",
+"round": "R24",
+"adv": "passes",
+"dropped_parents": []
+},
+{
+"id": "SHmoment",
+"round": "R24",
+"adv": "passes",
+"dropped_parents": []
+},
+{
+"id": "SHmajor",
+"round": "R24",
+"adv": "passes",
+"dropped_parents": []
+},
+{
+"id": "SHlocal",
+"round": "R24",
+"adv": "passes",
+"dropped_parents": []
+},
+{
+"id": "STmass",
+"round": "R25",
+"adv": "kills",
+"dropped_parents": []
+},
+{
+"id": "STsmooth",
+"round": "R25",
+"adv": "kills",
+"dropped_parents": []
+},
+{
+"id": "STcouple",
+"round": "R25",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "SHchain",
+"round": "R25",
+"adv": "passes",
+"dropped_parents": []
+},
+{
+"id": "SHlines",
+"round": "R25",
+"adv": "passes",
+"dropped_parents": []
+},
+{
+"id": "X89Rlow",
+"round": "R27",
+"adv": "kills: W=1-lambda(x)lambda(y) passes (4)(9)(H4) and has R_N=-c* for every coverage",
+"dropped_parents": []
+},
+{
+"id": "LAYHcount",
+"round": "R27",
+"adv": "passes: LP world with G=0 at N=2e5",
 "dropped_parents": []
 },
 {

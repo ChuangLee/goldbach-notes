@@ -1,0 +1,1 @@
+?70 R27 SDP judge : operator-norm constraint with eps = 0.25 on the Type II block [N^0.4 , N^0.5] of N-p plus T1 at 0.5 keeps lp_min >= 0.3 at N = 4e5 | why:exact pinning holds 0.79 and truth has rho 0.23 at N=1e6 | settle:first run of the SDP at N>=2e5 | src:experiments/R27/RESULTS.md | by:A
