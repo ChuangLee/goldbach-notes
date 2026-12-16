@@ -2485,3 +2485,7 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 ### [A] R34 · 七种底层规律形式与位律挖掘，bus 407
 
 [数值] [推过] [结果](../experiments/R34/RESULTS.md)。
+
+### [A] R36 · 五条最底层的规律：算符关系、规范对称、角色对偶、完备性、生成元与基，bus 410
+
+[推过] [灵感] [结果](../experiments/R36/RESULTS.md)。
