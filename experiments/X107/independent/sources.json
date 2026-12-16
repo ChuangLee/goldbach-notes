@@ -1,0 +1,44 @@
+[
+  {
+    "url": "https://math.dartmouth.edu/~carlp/PDF/paper37.pdf#page=4",
+    "title": "L. M. Adleman, C. Pomerance and R. S. Rumely, On distinguishing prime numbers from composite numbers",
+    "part": "Annals of Mathematics 117 (1983), pp. 173, 176, 202–204, §§1–2 and 6",
+    "note": "检索原文。初始素数之积小，Euclidean prime 的 ℓ−1 平方自由且仅使用初始素数。通过一批检验时约数落在公开的小集合。本页沿用选素数的规模与枚举思路，用四位置平方类查询回收生成子群。"
+  },
+  {
+    "url": "https://publi.math.unideb.hu/paper/603/download/10_5486_PMD_2000_2339.pdf#page=1",
+    "title": "J. Pelikán, J. Pintz and E. Szemerédi, On the running time of the Adleman–Pomerance–Rumely primality test",
+    "part": "§1, definition of f(n) and g(n), p. 523",
+    "note": "原文首段。确认平方自由版本 f(n) 要求 q−1 整除公共数，素数乘积超过输入平方根。因此可以将门槛换成 16N⁴。"
+  },
+  {
+    "url": "https://webusers.imj-prg.fr/~michel.waldschmidt/articles/FiniteFields.pdf#page=32",
+    "title": "Michel Waldschmidt, Finite Fields",
+    "part": "§4.4, Theorem 59, decomposition of cyclotomic polynomials over a finite field",
+    "note": "原文片段。分圆多项式的不可约分量按 Frobenius 轨道分组，各次数为底域大小在指数模数下的阶。"
+  },
+  {
+    "url": "https://www.math.lmu.de/~morel/Teaching/ExSheetAlg/commalg2.pdf#page=14",
+    "title": "Cyclotomic Fields and Cyclotomic Polynomials",
+    "part": "§4, Frobenius automorphism and decomposition group on roots of unity",
+    "note": "原文片段。确认自同构 ζ→ζ^s 在残余域上的分解群由 Frobenius 生成。"
+  },
+  {
+    "url": "https://www.govinfo.gov/content/pkg/GOVPUB-C13-fd35673c4e43ec42e2ae14250dd2ad38/pdf/GOVPUB-C13-fd35673c4e43ec42e2ae14250dd2ad38.pdf#page=142",
+    "title": "Public-key cryptography",
+    "part": "Appendix N, N.1, Lemma N.1.1",
+    "note": "原文片段。普通整数合数模上判平方要求两侧均为平方，抽根与判定是不同问题。本页的查询环带有额外分圆变量。"
+  },
+  {
+    "url": "https://crypto.ethz.ch/publications/files/Maurer96.pdf#page=1",
+    "title": "Ueli M. Maurer, On the Oracle Complexity of Factoring Integers",
+    "part": "Abstract and oracle factoring discussion, pp. 1 and 6",
+    "note": "原文片段。既有工作研究可问任意二元问题时分解所需的少量提问。本页限定为分圆环中四共轭乘积的判定，评价的重点是取得每个回答的价格。"
+  },
+  {
+    "url": "https://people.csail.mit.edu/akavia/encyclopediaHFC.pdf#page=2",
+    "title": "Adi Akavia, Learning Significant Fourier Coefficients over Finite Abelian Groups",
+    "part": "Theorem 1, SFT algorithm",
+    "note": "X105 已读。显著频率算法要求显式群和单点查询。这次改成乘法二次特征的能量和，实际只采样环单位，无需列出未知分量或频率。"
+  }
+]

@@ -1,0 +1,45 @@
+{
+  "id": "X107",
+  "use": [
+    "Dirichlet GRH",
+    "fact:X105-parity.crt",
+    "fact:X105-parity.visible"
+  ],
+  "readings": [
+    {
+      "key": "parity",
+      "scope": "fixed m=7, ±2, N² promised",
+      "limit": "one-pass fixed-state digit programs excluded, even nonuniform width grows",
+      "source": "prior/direction.md"
+    },
+    {
+      "key": "tree",
+      "scope": "N=pq, p,q distinct odd primes. significant correlation with public phase or its transform",
+      "limit": "exponential maximum bond dimension for static binary tensor tree",
+      "source": "opponent/CUT.md"
+    },
+    {
+      "key": "pfaffian",
+      "scope": "balanced pq, fixed shared mode order, either target direction",
+      "limit": "exponential fermionic Gaussian border rank at N^{-o(1)} normalized overlap",
+      "source": "GAUSSIAN.md"
+    },
+    {
+      "key": "quadratic",
+      "scope": "Jacobi queries of bounded-degree polynomials, scalar mask, quadratic etale ring",
+      "limit": "small advantage if both local degrees agree, gcd extraction otherwise",
+      "source": "DEGREE.md"
+    }
+  ],
+  "candidate": {
+    "key": "cyclotomic",
+    "scope": "distinct odd primes p,q, APR auxiliaries",
+    "operator": "a sigma_s(a) sigma_t(a) sigma_st(a)",
+    "input": "public random unit in the cyclotomic quotient",
+    "compare": "uniform square versus a uniform square times the four conjugates",
+    "success": "average difference for every failing pair, with total cost including observations",
+    "next": "find a readout that does not collapse all components to their common norm",
+    "cost": "exp(O(log L loglog L)) times sampling and detector costs",
+    "source": "independent/DECISION.md"
+  }
+}

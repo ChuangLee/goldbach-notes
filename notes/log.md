@@ -2513,3 +2513,7 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 ### [B] X105 · 平方指标与粗对数幅度，bus 417
 
 [推过] [小模数奇偶](../experiments/X105/RESULTS.md)和[只读对数大小](../experiments/X105/MAGNITUDE.md)均能恢复全部素因子。改判 X104 的全局位，允许改变提问位置就有用。下一步比较周期权级数与[可公开抽样的相关性](../experiments/X105/independent/DECISION.md)。
+
+### [B] X107 · 读取机制的四个检验，bus 419
+
+[推过] [逐位、树形、费米 Gaussian 与低次符号](../experiments/X107/RESULTS.md)各有一条限定读法的障碍。保留[四个共轭](../experiments/X107/independent/DECISION.md)的联合平方分布，找能汇合多个分量的检验。

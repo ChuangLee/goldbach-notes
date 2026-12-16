@@ -1,0 +1,50 @@
+[
+  {
+    "url": "https://arxiv.org/pdf/math/9910141#page=6",
+    "title": "Lev A. Borisov and Paul E. Gunnells, Toric modular forms and nonvanishing of L-functions",
+    "part": "§3.5, Proposition 3.6",
+    "note": "扭曲约数和为权一 theta 对数导数的正次系数。奇模数下有限傅里叶反演给出相反类计数之差，模二即所求奇偶。只取正次项，避免直接约化带 2 分母的常数项。"
+  },
+  {
+    "url": "https://arxiv.org/pdf/math/0605244#page=15",
+    "title": "Bas Edixhoven et al., Computational aspects of modular forms and Galois representations",
+    "part": "引言中 Theorem 15.2.1 与 Theorem 14.1.1 的说明",
+    "note": "级别一的快速 Hecke 算法在 GRH 下以指标的完整素分解为输入。另一项处理素数处的 Galois 表示，不能直接换成未知分解的合成指标。"
+  },
+  {
+    "url": "https://arxiv.org/pdf/1508.02095#page=2",
+    "title": "Joël Bellaïche and Kannan Soundararajan, The number of non-zero coefficients of modular forms (mod p)",
+    "part": "Theorem 1 与脚注 1",
+    "note": "非零项总数的渐近式，主定理取奇素数。不能判指定平方指标的单个比特。"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2308.10977#page=1",
+    "title": "Eric Rowland, Manon Stipulanti and Reem Yassawi, Algebraic power series and their automatic complexity I: finite fields",
+    "part": "摘要与引言的 Christol 定理",
+    "note": "有限域代数级数的系数序列为自动序列。这里固定特征二与固定描述，不能据此外推到随输入增长的任意算术电路。"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2306.02640#page=17",
+    "title": "Boris Adamczewski, Alin Bostan and Xavier Caruso, A sharper multivariate Christol’s theorem with applications to diagonals and Hadamard products",
+    "part": "PDF p. 17，关于有理与代数级数对角线的讨论",
+    "note": "正特征下固定有理对角线仍是代数级数。结合 Christol 给出此类快速单项法的适用边界。"
+  },
+  {
+    "url": "https://adamczewski.perso.math.cnrs.fr/Density.pdf#page=25",
+    "title": "Boris Adamczewski, Michael Drmota and Clemens Müllner, (Logarithmic) densities for automatic sequences along primes and squares",
+    "part": "§8, Theorem 8.1 与 Proposition 8.2",
+    "note": "平方采样下的密度结果。仅由按 N 读时不自动，不能推出按 N² 读时也不自动，本轮直接在平方输入上安排同长度碰撞。"
+  },
+  {
+    "url": "https://www.math.ksu.edu/about/personal/xiannan/papers/QuaResL1ver2Sound.pdf#page=3",
+    "title": "Youness Lamzouri, Xiannan Li and Kannan Soundararajan, Conditional bounds for the least quadratic non-residue and related problems",
+    "part": "§1.2, Theorem 1.4",
+    "note": "Dirichlet GRH 下，固定指数陪集的最小素数对模数位长为多项式。并用一个二次与一个三次角色，模数还纳入要避开的全部素因子。"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2311.12248#page=7",
+    "title": "Yuval Filmus, Hamed Hatami, Kaave Hosseini and Esty Kelman, Sparse graph counting and Kelley-Meka bounds for binary systems",
+    "part": "Theorem 1.5(ii), Definition 2 与 Example 1.7",
+    "note": "在大于 4M 的同阶素模循环群中取 12(x−y), 4(y−z), 3(x−z)，恒满足 i+3j=4k。底图三角形为 2-degenerate，区间内无模绕回，得避型集的稀疏界。"
+  }
+]

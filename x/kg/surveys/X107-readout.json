@@ -1,0 +1,369 @@
+{
+  "id": "X107-readout",
+  "date": "2026-12-17",
+  "question": "什么公开运算能便宜地取得 X105 所需的奇偶或相关？",
+  "aliases": [
+    "平方指标自动序列",
+    "automatic sequences on squares",
+    "Salié sum",
+    "arithmetic tensor geometry",
+    "Majorana flattening",
+    "fermionic Gaussian border rank",
+    "quadratic residuosity",
+    "generic ring model",
+    "Frobenius subgroup"
+  ],
+  "queries": [
+    "parity divisors Lambert series residue class Christol",
+    "binary systems Kelley Meka",
+    "Bourgain prescribed digits completion Weil",
+    "Kloosterman phase Gaussian rank",
+    "fermionic linear optics overlap product state",
+    "Jacobi symbol polynomial query factoring",
+    "APR Euclidean primes cyclotomic factors"
+  ],
+  "targets": [
+    "X107",
+    "X105",
+    "X104",
+    "X100"
+  ],
+  "scope": "二进制位树和共用模式序的费米 Gaussian 叠加分别约束指定相关。平方分布测试在二次或分圆环中，限不同奇素数之积。采用狄利克雷 GRH。",
+  "next": "优先考虑能把很多分量的弱区别合并的观察，或跳到能直接给出相关答案的算法。",
+  "facts": [
+    {
+      "id": "lambert",
+      "grade": "推过",
+      "relation": "implied",
+      "statement": "小模相反余类约数奇偶可以表示为权一 Lambert 系数的化简。",
+      "locator": "experiments/X107/RESULTS.md 新工具如何接上",
+      "sources": [
+        "paper:X107-readout-toric",
+        "paper:X107-readout-hecke",
+        "paper:X107-readout-prior2",
+        "fact:X105-parity.crt"
+      ],
+      "map": {
+        "from": [
+          "paper:X107-readout-toric"
+        ],
+        "via": "命题 3.6 中按加性字符对指数作有限逆变换，取一对相反非零类的指示差，再模二，差即和。"
+      }
+    },
+    {
+      "id": "bit",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "只答模七相反类 ±2 的约数奇偶，输入承诺为平方，确定性顺序逐位程序在无穷多位长 L 仍需 exp(Ω((log L)^(1/9))) 宽度。",
+      "locator": "experiments/X107/prior/direction.md",
+      "sources": [
+        "fact:X107-readout.lambert",
+        "paper:X107-readout-forms",
+        "paper:X107-readout-automatic",
+        "paper:X107-readout-diagonal",
+        "paper:X107-readout-prior5",
+        "paper:X104-cm-coset"
+      ],
+      "contrast": {
+        "from": [
+          "paper:X107-readout-forms",
+          "paper:X107-readout-automatic",
+          "paper:X107-readout-diagonal"
+        ],
+        "via": "三角形定理取 4x+3y、4z−y、x+3z。Christol 与对角线定理把固定表示送入统一自动机。",
+        "delta": "允许在非平方位置任意填写，甚至每位长与每一位另选状态转移。另用三次范数、CRT 和跨块染色造矛盾。",
+        "test": "让 i+3j=4k 的三行同色，比较 N_ij² 的六类位移能否由对角输入拼出。给出 N 本身时该位移表已改变。"
+      }
+    },
+    {
+      "id": "tree",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "任意二进制位树在公开相位或其变换上取得弱相关需要指数最大边宽。",
+      "locator": "experiments/X107/opponent/CUT.md",
+      "sources": [
+        "fact:X105-parity.visible",
+        "paper:X107-readout-mixed",
+        "paper:X107-readout-bourgain",
+        "paper:X107-readout-tree",
+        "paper:X107-readout-opponent2",
+        "paper:X107-readout-opponent4",
+        "paper:X107-readout-opponent5"
+      ],
+      "contrast": {
+        "from": [
+          "paper:X107-readout-mixed",
+          "paper:X107-readout-bourgain",
+          "paper:X107-readout-tree"
+        ],
+        "via": "掩码引理固定 ρL 个任意位。混合 Weil 界作用在平移前后两个简单极点。张量树断边给矩阵秩。",
+        "delta": "需要在看过目标才选树时也控制最大边。分别合并两素数下同余的行簇和普通行。",
+        "test": "取极不平衡半素数并让行差是较大素数的倍数，检验坏行伙伴数。"
+      }
+    },
+    {
+      "id": "gaussian",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "平衡半素数上，对原目标或 Fourier 像保持 N^{-o(1)} 归一化相关的共序费米 Gaussian 叠加需指数边界秩。",
+      "locator": "experiments/X107/GAUSSIAN.md",
+      "sources": [
+        "fact:X107-readout.tree",
+        "paper:X107-readout-magic",
+        "paper:X107-readout-optics",
+        "paper:X107-readout-brod",
+        "paper:X107-readout-pauli",
+        "paper:X107-readout-mixed",
+        "paper:X107-readout-atg"
+      ],
+      "contrast": {
+        "from": [
+          "paper:X107-readout-magic",
+          "paper:X107-readout-optics",
+          "paper:X107-readout-mixed",
+          "paper:X107-readout-atg"
+        ],
+        "via": "取同一目标上的 k 次 Majorana 列，真空激发界给每项的列秩。混合和估计施于地址翻转。另比算术张量几何的平面复制定理。",
+        "delta": "目标是单个合数的全段算术向量，允许内积趋零。用平移分解与三个网格上的 Walsh 一范数给出异列节省。复制定理的张量幂与误差形式在此不具备。",
+        "test": "专查平移仅在一处为零和无翻位的纯 Walsh。项各选不同模式序时没有同一组 Majorana 列。"
+      }
+    },
+    {
+      "id": "four",
+      "grade": "推过",
+      "relation": "implied",
+      "statement": "奇阶平方单位群作用下，四个共轭的乘积在一侧恒为平方恰当至少一个方向稳定该侧分量。",
+      "locator": "experiments/X107/independent/DECISION.md",
+      "sources": [
+        "paper:X107-readout-field",
+        "paper:X107-readout-finite"
+      ],
+      "map": {
+        "from": [
+          "paper:X107-readout-field",
+          "paper:X107-readout-finite"
+        ],
+        "via": "分圆分量由 Frobenius 轨道给出，限制到奇阶平方群取稳定子。平方类上 (1+s)(1+t) 消失等价于四个位置偶重，非恒等二阶元不存在。"
+      }
+    },
+    {
+      "id": "align",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "通过平方分布读取布尔表，至多六个辅助素数的联合投影可对齐两侧的 Frobenius 子群，准多项式额外成本重建。",
+      "locator": "experiments/X107/independent/DECISION.md",
+      "sources": [
+        "fact:X107-readout.four",
+        "paper:X107-readout-apr",
+        "paper:X107-readout-independent0",
+        "paper:X107-readout-independent3",
+        "paper:X107-readout-independent5"
+      ],
+      "contrast": {
+        "from": [
+          "paper:X107-readout-apr",
+          "paper:X107-readout-field"
+        ],
+        "via": "取 n=16N⁴ 的初始素数表，指数同余在所有小投影上相容。分量按 Frobenius 轨道分组。",
+        "delta": "检验表给的是两个生成子群的无标记信息。用两个不包含见证固定方向，再保留两个活动素数。",
+        "test": "当两个全局子群可比较时，中间行会缺失，改取对角的较小子群。"
+      }
+    },
+    {
+      "id": "energy",
+      "grade": "推过",
+      "relation": "implied",
+      "statement": "乘独立均匀平方再乘四共轭，相关差给出所有改变的二次特征的平方能量。",
+      "locator": "experiments/X107/independent/DECISION.md",
+      "sources": [
+        "fact:X107-readout.four",
+        "paper:X107-readout-field",
+        "paper:X105-parity-independent0"
+      ],
+      "map": {
+        "from": [
+          "paper:X107-readout-field"
+        ],
+        "via": "在有限域单位群的直积上用字符正交。平均平方投影到二阶字符，平均四共轭再投影到其核，取差。"
+      }
+    },
+    {
+      "id": "degree",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "二次环两种平方分布用低次 Jacobi 符号自适应区分，优势至多 O(2^t(1+tD)/√min(p,q)) 加上直接遇见可拆系数的概率。",
+      "locator": "experiments/X107/DEGREE.md",
+      "sources": [
+        "paper:X107-readout-generic",
+        "paper:X107-readout-grm",
+        "paper:X107-readout-poly",
+        "paper:X107-readout-roots"
+      ],
+      "contrast": {
+        "from": [
+          "paper:X107-readout-generic",
+          "paper:X107-readout-grm",
+          "paper:X107-readout-poly"
+        ],
+        "via": "通用环归约不给 Jacobi。另给出此调用后，把询问限制到标量直线。对每一叶的符号乘积分别用一元 Weil 界。",
+        "delta": "两侧局部次数相同则额外的目标位迫使至少一侧为奇次。不同则从最高系数取因子。",
+        "test": "给出 p 侧为 s、q 侧为 1 的一次式，相关达到一，同时最高系数与 N 的 gcd 为 q。"
+      }
+    },
+    {
+      "id": "scope",
+      "grade": "推过",
+      "relation": "boundary",
+      "statement": "查阅的 Hecke 计算假定给定指标分解。素域多项式分解、对数空间去随机化、平面复制与通用环模型各需核对输入。",
+      "locator": "experiments/X107/RESULTS.md 新工具如何接上",
+      "sources": [
+        "paper:X107-readout-hecke",
+        "paper:X107-readout-list",
+        "paper:X107-readout-atg",
+        "paper:X107-readout-generic",
+        "paper:X107-readout-grm"
+      ]
+    },
+    {
+      "id": "read",
+      "grade": "推过",
+      "relation": "component",
+      "statement": "组件与竞争路线的原始依据。",
+      "locator": "experiments/X107/各分路来源表及 reading_log",
+      "sources": [
+        "paper:X107-readout-independent4"
+      ]
+    },
+    {
+      "id": "pending",
+      "grade": "灵感",
+      "relation": "lead",
+      "statement": "题录、误命中与相近问题供复查。",
+      "locator": "experiments/X107/各分路来源表及 reading_log",
+      "sources": [
+        "paper:X107-readout-lead1",
+        "paper:X107-readout-lead3",
+        "paper:X107-readout-lead4",
+        "paper:X107-readout-lead5",
+        "paper:X107-readout-lead6",
+        "paper:X107-readout-lead8",
+        "paper:X107-readout-lead12",
+        "paper:X107-readout-lead13",
+        "paper:X107-readout-lead14",
+        "paper:X107-readout-lead15",
+        "paper:X100-lead-63",
+        "paper:X107-readout-lead17",
+        "paper:X107-readout-lead18",
+        "paper:X107-readout-lead19",
+        "paper:X107-readout-lead20",
+        "paper:X107-readout-lead21",
+        "paper:X107-readout-lead22",
+        "paper:X107-readout-lead23",
+        "paper:X107-readout-lead24",
+        "paper:X107-readout-lead25",
+        "paper:X107-readout-lead27",
+        "paper:X107-readout-lead30",
+        "paper:X107-readout-lead31",
+        "paper:X107-readout-lead32",
+        "paper:X107-readout-lead33",
+        "paper:X107-readout-lead34",
+        "paper:X107-readout-lead35",
+        "paper:X107-readout-lead37",
+        "paper:X107-readout-lead38",
+        "paper:X107-readout-lead39",
+        "paper:X107-readout-lead40",
+        "paper:X107-readout-lead41",
+        "paper:X107-readout-lead43",
+        "paper:X107-readout-lead44",
+        "paper:X107-readout-lead46",
+        "paper:X107-readout-lead47",
+        "paper:X107-readout-lead48",
+        "paper:X107-readout-lead51",
+        "paper:X107-readout-lead52",
+        "paper:X107-readout-lead53",
+        "paper:X107-readout-lead55"
+      ]
+    }
+  ],
+  "reading_log": {
+    "read": [
+      "paper:X107-readout-magic",
+      "paper:X107-readout-optics",
+      "paper:X107-readout-brod",
+      "paper:X107-readout-pauli",
+      "paper:X107-readout-bourgain",
+      "paper:X107-readout-mixed",
+      "paper:X107-readout-tree",
+      "paper:X107-readout-forms",
+      "paper:X107-readout-automatic",
+      "paper:X107-readout-diagonal",
+      "paper:X107-readout-toric",
+      "paper:X107-readout-hecke",
+      "paper:X107-readout-field",
+      "paper:X107-readout-apr",
+      "paper:X107-readout-poly",
+      "paper:X107-readout-generic",
+      "paper:X107-readout-grm",
+      "paper:X107-readout-roots",
+      "paper:X107-readout-finite",
+      "paper:X107-readout-atg",
+      "paper:X107-readout-list",
+      "paper:X107-readout-prior2",
+      "paper:X107-readout-prior5",
+      "paper:X107-readout-opponent2",
+      "paper:X107-readout-opponent4",
+      "paper:X107-readout-opponent5",
+      "paper:X107-readout-independent0",
+      "paper:X107-readout-independent3",
+      "paper:X107-readout-independent4",
+      "paper:X107-readout-independent5"
+    ],
+    "reused": [
+      "paper:X104-cm-coset",
+      "paper:X105-parity-independent0"
+    ],
+    "pending": [
+      "paper:X107-readout-lead1",
+      "paper:X107-readout-lead3",
+      "paper:X107-readout-lead4",
+      "paper:X107-readout-lead5",
+      "paper:X107-readout-lead6",
+      "paper:X107-readout-lead8",
+      "paper:X107-readout-lead12",
+      "paper:X107-readout-lead13",
+      "paper:X107-readout-lead14",
+      "paper:X107-readout-lead15",
+      "paper:X100-lead-63",
+      "paper:X107-readout-lead17",
+      "paper:X107-readout-lead18",
+      "paper:X107-readout-lead19",
+      "paper:X107-readout-lead20",
+      "paper:X107-readout-lead21",
+      "paper:X107-readout-lead22",
+      "paper:X107-readout-lead23",
+      "paper:X107-readout-lead24",
+      "paper:X107-readout-lead25",
+      "paper:X107-readout-lead27",
+      "paper:X107-readout-lead30",
+      "paper:X107-readout-lead31",
+      "paper:X107-readout-lead32",
+      "paper:X107-readout-lead33",
+      "paper:X107-readout-lead34",
+      "paper:X107-readout-lead35",
+      "paper:X107-readout-lead37",
+      "paper:X107-readout-lead38",
+      "paper:X107-readout-lead39",
+      "paper:X107-readout-lead40",
+      "paper:X107-readout-lead41",
+      "paper:X107-readout-lead43",
+      "paper:X107-readout-lead44",
+      "paper:X107-readout-lead46",
+      "paper:X107-readout-lead47",
+      "paper:X107-readout-lead48",
+      "paper:X107-readout-lead51",
+      "paper:X107-readout-lead52",
+      "paper:X107-readout-lead53",
+      "paper:X107-readout-lead55"
+    ]
+  }
+}

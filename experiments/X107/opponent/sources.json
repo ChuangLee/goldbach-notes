@@ -1,0 +1,38 @@
+[
+  {
+    "url": "https://www.math.ksu.edu/~cochrane/research/stepmix.pdf#page=2",
+    "title": "Using Stepanov’s Method for Exponential Sums Involving Rational Functions",
+    "part": "pp. 1–2, nondegeneracy conditions (1.1)–(1.2), rational-function bound (1.4)",
+    "note": "Cochrane、Pinner 转述有理函数混合字符和的 Weil 型界。逆元差的两个简单极点排除加法退化，纯调制由去掉零点的加法和处理。"
+  },
+  {
+    "url": "https://arxiv.org/pdf/1307.0398#page=3",
+    "title": "Prescribing the Binary Digits of the Primes, II",
+    "part": "§2, equations (2.1)–(2.3), Lemma 1, pp. 3–4",
+    "note": "Bourgain 对任意位置固定少量二进制位的掩码给出离散 Fourier 一范数界。若最低位自由，先按最低位分成两项。这里只调掩码引理，实际输入模数可不是二的幂。"
+  },
+  {
+    "url": "https://arxiv.org/pdf/0808.1417#page=3",
+    "title": "The Finite Harmonic Oscillator and Its Associated Sequences",
+    "part": "pp. 1, 3–4, ambiguity function, B. The Weil representation and E. Behavior under Fourier transform",
+    "note": "Gurevich、Hadani、Sochen 给出素域时频相关与 Weil 表示生成元。这里对每个生成元直接换元，再用中国剩余定理。目标的界另由有理函数和推出。"
+  },
+  {
+    "url": "https://arxiv.org/pdf/quant-ph/0511070#page=2",
+    "title": "Classical Simulation of Quantum Many-Body Systems with a Tree Tensor Network",
+    "part": "p. 2, equations (2)–(3) and paragraph before Theorem 1",
+    "note": "树边将叶子分成两组，矩阵秩不超过边的维数。这里只用这条断边分解和树收缩。"
+  },
+  {
+    "url": "https://arxiv.org/pdf/1804.01337#page=16",
+    "title": "Sums of Algebraic Trace Functions Twisted by Arithmetic Functions",
+    "part": "pp. 15–16, concluding discussion following (8.1) and (8.2)",
+    "note": "Korolev、Shparlinski 讨论素模迹函数与二进制位和固定的集合，另提出指定位置固定的问题。此处比较所有树给出的稠密复权及合数模两侧查询。"
+  },
+  {
+    "url": "https://arxiv.org/pdf/1206.0521#page=2",
+    "title": "On Character Sums and Exponential Sums over Generalized Arithmetic Progressions",
+    "part": "§1.1, Theorem 1.1 and the discussion of completion",
+    "note": "Shao 以频谱一范数补全广义等差数列上的字符和。任意位切口允许位块数与位长同阶，故本轮改用 Bourgain 的数位估计。"
+  }
+]
