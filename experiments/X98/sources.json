@@ -1,0 +1,625 @@
+[
+  {
+    "title": "Ford & Maynard, On the theory of prime producing sieves",
+    "url": "https://arxiv.org/pdf/2407.14368",
+    "locator": "第20–21页 (5.1)–(5.3)、引理5.3–5.5。第28–30页定义6.2与定理6.4。第71–72页 (9.5)–(9.8) 与引理9.2。",
+    "borrow": "短标记方程与裂片反演精确对应 (6.2)、(6.3)，分割符号阶乘和即截断 Linnik 函数。自由小形状先给权再回代长片、用修正 Liouville 核处理 Type I 都有直接前例。",
+    "gap": "未从这些段落读到固定最高层和双侧绝对值约束下 3/8、1/3 两点的最小层数，或四层的临界点。"
+  },
+  {
+    "title": "Wren Aquila, The least cap for removing primes below the square-root twisted level",
+    "url": "https://hexagonmath.org/pdf/2611.01251v1",
+    "locator": "摘要、定理1。第14–15页 §§8–9，尤其 (19) 后的条件单纯形计算。第17–18页单正核的限制。第20–21页 §13 分格证书，末页文献 [2]、[13]。",
+    "borrow": "直接前例。给均匀单纯形的带标签砖长乘对称统计量，置换循环合并后按阶乘参考得到多项式权。剩余至少两枚时的条件奇偶抵消、额外统计量、停时和格权限幅均已出现。",
+    "gap": "其主参数是普通平方根范围与扭曲平方根减 h 的共同门槛下去素数所需总高度，含预筛 Goldbach 基准。本轮单端问题约束普通标记余长、最高层数和各层双向幅度，包含四层的精确相变。未逐条复验该文数值附录。"
+  },
+  {
+    "title": "Wren Aquila, Hooley’s twisted cancellation below level 4/15 does not force primes",
+    "url": "https://hexagonmath.org/pdf/2611.00798v1",
+    "locator": "摘要与第1–2页，第4页证书核验范围，§§5–6 与第21页表2说明。§2 引理2.1的展开也见 Valency 检索正文。",
+    "borrow": "直接前例。用 Ford–Maynard 的分裂和半长截断 Linnik 权，有限常数与整数计算支撑普通标记和扭曲标记同时满足的形状构造。",
+    "gap": "该文的附加条件有 Möbius 扭曲，标记长度和约束与本轮不同。未借用其表常数，未重跑证书。"
+  },
+  {
+    "title": "Aquila, Prime-free sequences at every twisted level below one half",
+    "url": "https://hexagonmath.org/pdf/2611.01251v1#page=26",
+    "locator": "前文第26页文献 [2]，第四版手稿标作 supplement 的 model/prime_free_half_v4.tex。",
+    "borrow": "只见题录和前文关于条件循环论证的转引。",
+    "gap": "未读手稿，未据此判定更窄方法的优先权。"
+  },
+  {
+    "title": "Aquila, A conditional Goldbach window below the square root",
+    "url": "https://hexagonmath.org/pdf/2611.01251v1#page=25",
+    "locator": "同文第25页结尾及第26页文献 [13]。",
+    "borrow": "记录其预筛基准与实际整数上的附加有号条件，避免把两类问题并为同一层数结论。",
+    "gap": "仅见同文讨论，未独立读取补充稿。"
+  },
+  {
+    "title": "Hooley's twisted cancellation below level 4/15 does not force primes — Valency Hub",
+    "url": "https://hub.valency.io/works/W_rnrhj3aa",
+    "locator": "检索正文 Prior work and credit、Lemma 2.1 与 Proposition 7.2。直接页面未开放，另查 Hexagon PDF。",
+    "borrow": "第2.1引理以无序分割数写 L_{1/2}，包含相等和的端点补项。",
+    "gap": "半长条件和附加扭曲约束。以论文 PDF 为主要版本。"
+  },
+  {
+    "title": "Jihad Titi & Jürgen Garloff, Matrix Methods for the Simplicial Bernstein Representation and for the Evaluation of Multivariate Polynomials",
+    "url": "https://d-nb.info/1137835850/34",
+    "locator": "封面、摘要、§1。",
+    "borrow": "单纯形 Bernstein 系数的上下包络、子单纯形细分和矩阵方法已有成熟研究。",
+    "gap": "本轮直接用非负基与整数展开，不需额外数值算法定理。"
+  },
+  {
+    "title": "Matrix methods for the simplicial Bernstein representation and for the evaluation of multivariate polynomials",
+    "url": "https://www-home.htwg-konstanz.de/~garloff/AMC17.pdf",
+    "locator": "检索摘要。此站下载未通，改读 d-nb.info 同题预印本。",
+    "borrow": "版本索引。",
+    "gap": "未把该镜像再次计作独立结论。"
+  },
+  {
+    "title": "Larry Allen & Robert C. Kirby, Bounds-constrained polynomial approximation using the Bernstein basis",
+    "url": "https://arxiv.org/pdf/2104.11819",
+    "locator": "摘要、§1，第2–3页。",
+    "borrow": "用高次 Bernstein 系数约束多项式的值域是已有充分条件，也可在线性不等式约束优化中使用。",
+    "gap": "不含标记投影、四层相变或本轮有限形状证书。"
+  },
+  {
+    "title": "Jean B. Lasserre, Volume of slices and sections of the simplex in closed form",
+    "url": "https://arxiv.org/pdf/1412.4617",
+    "locator": "摘要、定理2.2、§2.1 与第7页立方体切片段落。",
+    "borrow": "一次切片的分段幂公式及其 B 样条背景已有前例。",
+    "gap": "本轮用小维体积和单项式的直接容斥计算。"
+  },
+  {
+    "title": "# ON THE THEORY OF PRIME-PRODUCING SIEVES",
+    "url": "https://www.ford126.web.illinois.edu/wwwpapers/prime-producing-sieves.pdf#page=1",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "On the theory of prime producing sieves",
+    "url": "https://arxiv.org/abs/2407.14368",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "On the theory of prime producing sieves",
+    "url": "https://www.alphaxiv.org/abs/2407.14368",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "OWR-2025-51",
+    "url": "https://publications.mfo.de/bitstream/handle/mfo/4400/OWR_2025_51.pdf?sequence=1#page=27",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Kevin Ford's CV",
+    "url": "https://ford126.web.illinois.edu/cv.html",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "OWR-2025-51",
+    "url": "https://ems.press/content/serial-article-files/52435#page=27",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "On the theory of prime producing sieves | Mathematical Institute",
+    "url": "https://www.maths.ox.ac.uk/node/68771",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "On the theory of prime producing sieves",
+    "url": "https://www.researchgate.net/publication/382445358_On_the_theory_of_prime_producing_sieves",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "On the theory of prime producing sieves",
+    "url": "https://pith.science/paper/2407.14368",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Kevin Ford's HOME PAGE",
+    "url": "https://www.ford126.web.illinois.edu/",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "James Maynard: On the theory of prime producing sieves, part 1 (NTWS 223) - YouTube",
+    "url": "https://www.youtube.com/watch?v=58txPe-91Qc",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Research Note FM — The Geometry of Arithmetic Information",
+    "url": "https://totogt.github.io/geometry/euler-illustrated/note_fm_sieves.html",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Arxiver",
+    "url": "https://arxiver.lazybrains.com/author/344327",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "prime-numbers/properties/sieve-sequence/research/recent-prime-producing-sieves-deep-dive.md at master · thiagomata/prime-numbers · GitHub",
+    "url": "https://ithub.global.ssl.fastly.net/thiagomata/prime-numbers/blob/master/properties/sieve-sequence/research/recent-prime-producing-sieves-deep-dive.md",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Kevin Ford: On the theory of prime producing sieves, part 2 (NTWS 224) - YouTube",
+    "url": "https://www.youtube.com/watch?v=q6rG8AoHrxM",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "au:Ford_K in:math - SciRate Search",
+    "url": "https://scirate.com/search?q=au%3AFord_K+in%3Amath",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "On the theory of prime producing sieves",
+    "url": "https://papers.cool/arxiv/2407.14368",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "James Maynard's research works | University of Oxford, Oxford (OX) and other places",
+    "url": "https://www.researchgate.net/scientific-contributions/James-Maynard-2060854893",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "A",
+    "url": "https://arxiv.org/pdf/1507.04465#page=4",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "C. For every permutation \\(\\sigma\\) of the set \\(\\{1,\\ldots,k\\}\\), there exist infinitely many positive integers \\(m\\) such that",
+    "url": "https://arxiv.org/pdf/1701.01915#page=4",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "# LONG GAPS IN SIEVED SETS",
+    "url": "https://arxiv.org/pdf/1802.07604#page=1",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Large prime factors of well-distributed sequences",
+    "url": "https://arxiv.org/abs/2402.11884",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "A NEW SIEVE FOR RESTRICTED MULTISET COUNTING",
+    "url": "https://arxiv.org/pdf/1909.10898#page=9",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "G. Coppola, M. Ram Murty / *Journal of Number Theory* 185 (2018) 16–47 — 35",
+    "url": "https://arxiv.org/pdf/1705.07193#page=20",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Sieve weights and their smoothings",
+    "url": "https://arxiv.org/abs/1606.06781",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Cycles and Patterns in the Sieve of Eratosthenes",
+    "url": "https://arxiv.org/abs/1905.03117",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Toward a theory of prime producing sieves",
+    "url": "https://ford126.web.illinois.edu/prime_sieves.pdf#page=5",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "On the theory of prime producing sieves | alphaXiv",
+    "url": "https://www.alphaxiv.org/hi/abs/2407.14368",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "检索片段 ford126.web.illinois.edu",
+    "url": "https://ford126.web.illinois.edu/papers-ann.html",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Number Theory Web Seminar - Previous Talks",
+    "url": "https://www.ntwebseminar.org/previous-talks",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Direct Algorithm for Bernstein Enclosure Boundary of Polynomials",
+    "url": "https://onlinelibrary.wiley.com/doi/10.1155/2022/9156188",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Bounding Polynomials and Rational Functions in the Tensorial and Simplicial Bernstein Forms",
+    "url": "https://d-nb.info/1151075027/34#page=49",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Convergence under Subdivision and Complexity",
+    "url": "https://www.reliable-computing.org/reliable-computing-17-pp-011-021.pdf#page=5",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "On the Computation of the General Simplicial Bernstein Inclusion–Isotone Property for Stability Analysis of Least-Squares Polynomials",
+    "url": "https://www.mdpi.com/2227-7390/14/3/517",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Matrix methods for the simplicial Bernstein representation and for the evaluation of multivariate polynomials",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0096300317304770",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "# Fast Computation of Polynomial Data Points over Simplicial Face Values",
+    "url": "https://www.zuj.edu.jo/wp-content/uploads/IT_Research/IT_48.pdf#page=1",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "High-order quadrature on multi-component domains implicitly defined by multivariate polynomials",
+    "url": "https://www.sciencedirect.com/science/article/am/pii/S002199912100615X",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Computing the range of values of real functions using B-spline form",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0096300314001593",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Bézier nets, convexity and subdivision on higher-dimensional simplices",
+    "url": "https://www.sciencedirect.com/science/article/pii/0167839693E0057K",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Fast Computation of Polynomial Data Points Over Simplicial Face Values",
+    "url": "https://ideas.repec.org/a/wsi/jikmxx/v19y2020i01ns0219649220400018.html",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "An efficient algorithm for range computation of polynomials using the Bernstein form",
+    "url": "https://www.researchgate.net/publication/220249452_An_efficient_algorithm_for_range_computation_of_polynomials_using_the_Bernstein_form",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Bounds for the Range of a Bivariate Polynomial over a Triangle",
+    "url": "https://www.researchgate.net/publication/220252691_Bounds_for_the_Range_of_a_Bivariate_Polynomial_over_a_Triangle",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Bernstein Coefficients for Polynomial Range Certification | Atlas of Engineering",
+    "url": "https://atlasofengineering.com/mathematical-engineering/bernstein-coefficients-for-polynomial-range-certification/",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Direct Algorithm for Bernstein Enclosure Boundary of Polynomials",
+    "url": "https://www.researchgate.net/publication/361277537_Direct_Algorithm_for_Bernstein_Enclosure_Boundary_of_Polynomials",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "MINVO Basis: Finding Simplexes with Minimum Volume Enclosing Polynomial Curves",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0010448522000975",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Bounds-constrained polynomial approximation using the Bernstein basis",
+    "url": "https://arxiv.org/abs/2104.11819",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Envelopes of Nonlinear Geometry",
+    "url": "https://arxiv.org/abs/2612.14059",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "MINVO Basis: Finding Simplexes with Minimum Volume Enclosing Polynomial Curves",
+    "url": "https://arxiv.org/abs/2010.10726",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "MINVO Basis: Finding Simplexes with Minimum Volume Enclosing Polynomial Curves - YouTube",
+    "url": "https://www.youtube.com/watch?v=x5ORkDCe4O0",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "## Acknowledgments",
+    "url": "https://arxiv.org/pdf/1210.0578#page=28",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "SHALLOW SECTIONS OF THE HYPERCUBE 3",
+    "url": "https://arxiv.org/pdf/2104.08484#page=3",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "G. AALIPOUR, A. M. DUVAL, W. KOOK, K.-J. LEE, A",
+    "url": "https://arxiv.org/pdf/1510.00033#page=4",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "This volume is the product of the volume \\((2\\pi)^{n-3}\\) of the \\((n-3)\\)-dimensional torus and the volume of \\(\\mathcal{P}_n\\). The result follows after dividing (4) by \\((2\\pi)^{n-3}\\) and using the general Dirichlet-type integral formula:",
+    "url": "https://arxiv.org/pdf/1510.02466#page=5",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "The least cap for removing primes below the square-root twisted level — Valency Hub",
+    "url": "https://hub.valency.io/works/W_sxzbyvzu",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Primitive roots for every admissible integer base — Valency Hub™",
+    "url": "https://hub.valency.io/works/W_c5c99wuv_v1",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "[Literature Review] Hooley's hypothesis R* Beyond the Pólya-Vinogradov Barrier: uniform square-root cancellation via dipole energy, SL4-monodromy, and direct moment estimates",
+    "url": "https://www.themoonlight.io/en/review/hooleys-hypothesis-r-beyond-the-plya-vinogradov-barrier-uniform-square-root-cancellation-via-dipole-energy-sl4-monodromy-and-direct-moment-e",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Primitive roots for every admissible integer base | Plectis Atlas",
+    "url": "https://wcook04.github.io/plectis-atlas/papers/Primitive-roots-for-every-admissible-integer-base-October-4-2026.html",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Mathematical Proceedings of the Cambridge Philosophical Society: Volume 170 - | Cambridge Core",
+    "url": "https://www.cambridge.org/core/journals/mathematical-proceedings-of-the-cambridge-philosophical-society/volume/94660C8A5E449CDF8CF7B60FF1D8CE7D",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Search",
+    "url": "https://www.cambridge.org/core/search?filters%5Bkeywords%5D=11P55",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "The least cap for removing primes below the square-root twisted level",
+    "url": "https://hexagonmath.org/2611.01251v1",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Advanced search · Hexagon",
+    "url": "https://hexagonmath.org/search?advanced=1&msc=11P32",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Number Theory · Hexagon",
+    "url": "https://hexagonmath.org/search?cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTEtMjkgMjA6MTY6MjgiLCJpZGVudGlmaWVyIjoiMjYxMS4wMTM3MiJ9&direction=next&page=2&per_page=50&subject=math.NT",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "All works · Hexagon",
+    "url": "https://hexagonmath.org/search?cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTEtMjkgMTk6MzA6NDUiLCJpZGVudGlmaWVyIjoiMjYxMS4wMTM3NiJ9&direction=next&page=2&per_page=100",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Advanced search · Hexagon",
+    "url": "https://hexagonmath.org/search?advanced=1&cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTEtMjhUMDM6Mjg6MTUuMjgwWiIsImlkZW50aWZpZXIiOiIyNjExLjAxMjI2In0&direction=previous&page=2&per_page=10&subject=math.NT",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "The least cap for removing primes below the square-root twisted level",
+    "url": "https://aixiv.online/abs/2611.03351",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Advanced search · Hexagon",
+    "url": "https://hexagonmath.org/search?advanced=1&cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTEtMjhUMDM6Mjk6MzAuNTk0WiIsImlkZW50aWZpZXIiOiIyNjExLjAxMjI3In0&direction=previous&page=1&per_page=10&subject=math.NT",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Number Theory · Hexagon",
+    "url": "https://hexagonmath.org/search?cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTEtMjdUMjE6Mzc6MTAuODU3WiIsImlkZW50aWZpZXIiOiIyNjExLjAxMTk2In0&direction=previous&page=2&per_page=50&subject=math.NT",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Advanced search · Hexagon",
+    "url": "https://hexagonmath.org/search?advanced=1&cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTEtMjhUMjI6MjY6MzUuMTcxWiIsImlkZW50aWZpZXIiOiIyNjExLjAxMjY1In0&direction=next&page=6&per_page=10&subject=math.NT",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "All works · Hexagon",
+    "url": "https://hexagonmath.org/search?cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTEtMjkgMDc6NDU6MjkiLCJpZGVudGlmaWVyIjoiMjYxMS4wMDk2NiJ9&direction=next&page=4&per_page=50",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Works from November 2026, page 6 · Hexagon",
+    "url": "https://hexagonmath.org/list/2611?page=6",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Advanced search · Hexagon",
+    "url": "https://hexagonmath.org/search?advanced=1&cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTEtMjFUMTg6MjA6MTMuODM2WiIsImlkZW50aWZpZXIiOiIyNjExLjAwODI5In0&direction=next&page=9&per_page=10&subject=math.NT",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "All works · Hexagon",
+    "url": "https://hexagonmath.org/search?cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTEtMjNUMTU6Mjk6MzguNjQ4WiIsImlkZW50aWZpZXIiOiIyNjExLjAwODM3In0&direction=next&page=5&per_page=50",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Advanced search · Hexagon",
+    "url": "https://hexagonmath.org/search?advanced=1&cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTEtMjFUMDM6MDQ6MDcuODAzWiIsImlkZW50aWZpZXIiOiIyNjExLjAwNzc0In0&direction=previous&page=2&per_page=10&subject=math.NT",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Hooley's twisted cancellation below level $4/15$ does not force primes",
+    "url": "https://hexagonmath.org/2611.00798v1",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "All works · Hexagon",
+    "url": "https://hexagonmath.org/search?cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTEtMjNUMTU6MjU6NDguNjg5WiIsImlkZW50aWZpZXIiOiIyNjExLjAwODMxIn0&direction=next&page=5&per_page=50",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Möbius and Liouville on prime complements in arithmetic progressions",
+    "url": "https://hexagonmath.org/pdf/2612.00985v1#page=32",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Möbius and Liouville on prime complements in arithmetic progressions",
+    "url": "https://hexagonmath.org/2612.00985v1",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Chromatic Obstructions, Detector Polytopes, and Clique Collapse in the Maynard-Tao Sieve, with Applications to Smooth Prime Differences",
+    "url": "https://hexagonmath.org/2612.00999v2",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "All works · Hexagon",
+    "url": "https://hexagonmath.org/search?cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTItMTIgMjI6NDU6NTgiLCJpZGVudGlmaWVyIjoiMjYxMi4wMTQ3OCJ9&direction=next&page=2&per_page=100",
+    "locator": "题录或片段 · 筛法与扭曲、循环置换及几何证书",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  }
+]

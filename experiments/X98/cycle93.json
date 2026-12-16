@@ -1,0 +1,177 @@
+[
+  {
+    "D": "3/8",
+    "orders": 7,
+    "coeff": [
+      0,
+      0,
+      0,
+      162954,
+      -1114739,
+      3580037,
+      -4892106,
+      2389365
+    ],
+    "peak": "26386261653/262144",
+    "eta": "1/100000000",
+    "error": "367534939/50000000",
+    "peak_eta": "10065547960064180539786376574682504414912510461929943/100000000000000000000000000000000000000000000000",
+    "sign_error_ceil_e9": 73029,
+    "safe_uniform_ceil_e9": 999145995,
+    "bounds": [
+      {
+        "k": 2,
+        "initial": 3,
+        "calls": 3,
+        "depth": 0,
+        "terms": 23,
+        "normalized_volume": "1/2",
+        "uncut_ratio_ceil_e9": 998794093,
+        "cut_ratio_ceil_e9": 998868318
+      },
+      {
+        "k": 3,
+        "initial": 6,
+        "calls": 12,
+        "depth": 2,
+        "terms": 297,
+        "normalized_volume": "1/6",
+        "uncut_ratio_ceil_e9": 993490134,
+        "cut_ratio_ceil_e9": 993564353
+      },
+      {
+        "k": 4,
+        "initial": 11,
+        "calls": 11,
+        "depth": 0,
+        "terms": 1052,
+        "normalized_volume": "1/24",
+        "uncut_ratio_ceil_e9": 969324801,
+        "cut_ratio_ceil_e9": 969398990
+      },
+      {
+        "k": 5,
+        "initial": 18,
+        "calls": 18,
+        "depth": 0,
+        "terms": 4130,
+        "normalized_volume": "1/120",
+        "uncut_ratio_ceil_e9": 871405655,
+        "cut_ratio_ceil_e9": 871479728
+      },
+      {
+        "k": 6,
+        "initial": 27,
+        "calls": 27,
+        "depth": 0,
+        "terms": 12488,
+        "normalized_volume": "1/720",
+        "uncut_ratio_ceil_e9": 532108947,
+        "cut_ratio_ceil_e9": 532182613
+      },
+      {
+        "k": 7,
+        "initial": 38,
+        "calls": 38,
+        "depth": 0,
+        "terms": 30501,
+        "normalized_volume": "1/5040",
+        "uncut_ratio_ceil_e9": 145274307,
+        "cut_ratio_ceil_e9": 145347509
+      }
+    ]
+  },
+  {
+    "D": "1/3",
+    "orders": 8,
+    "coeff": [
+      0,
+      0,
+      0,
+      0,
+      1397971,
+      -5740085,
+      11930747,
+      -12168797,
+      4826981
+    ],
+    "peak": "73099471/729",
+    "eta": "1/100000000",
+    "error": "1385737281/50000000",
+    "peak_eta": "913741790893204876134403614315211117537685194542175310207048827/9112500000000000000000000000000000000000000000000000000000",
+    "sign_error_ceil_e9": 276392,
+    "safe_uniform_ceil_e9": 999552659,
+    "bounds": [
+      {
+        "k": 2,
+        "initial": 2,
+        "calls": 6,
+        "depth": 2,
+        "terms": 35,
+        "normalized_volume": "1/2",
+        "uncut_ratio_ceil_e9": 997502377,
+        "cut_ratio_ceil_e9": 997780511
+      },
+      {
+        "k": 3,
+        "initial": 3,
+        "calls": 11,
+        "depth": 4,
+        "terms": 294,
+        "normalized_volume": "1/6",
+        "uncut_ratio_ceil_e9": 997566093,
+        "cut_ratio_ceil_e9": 997844228
+      },
+      {
+        "k": 4,
+        "initial": 6,
+        "calls": 6,
+        "depth": 0,
+        "terms": 823,
+        "normalized_volume": "1/24",
+        "uncut_ratio_ceil_e9": 980918994,
+        "cut_ratio_ceil_e9": 981197100
+      },
+      {
+        "k": 5,
+        "initial": 11,
+        "calls": 11,
+        "depth": 0,
+        "terms": 4115,
+        "normalized_volume": "1/120",
+        "uncut_ratio_ceil_e9": 939585829,
+        "cut_ratio_ceil_e9": 939863862
+      },
+      {
+        "k": 6,
+        "initial": 18,
+        "calls": 18,
+        "depth": 0,
+        "terms": 15259,
+        "normalized_volume": "1/720",
+        "uncut_ratio_ceil_e9": 770420316,
+        "cut_ratio_ceil_e9": 770698054
+      },
+      {
+        "k": 7,
+        "initial": 27,
+        "calls": 27,
+        "depth": 0,
+        "terms": 44877,
+        "normalized_volume": "1/5040",
+        "uncut_ratio_ceil_e9": 435715148,
+        "cut_ratio_ceil_e9": 435992301
+      },
+      {
+        "k": 8,
+        "initial": 38,
+        "calls": 38,
+        "depth": 0,
+        "terms": 108735,
+        "normalized_volume": "1/40320",
+        "uncut_ratio_ceil_e9": 115688320,
+        "cut_ratio_ceil_e9": 115964913
+      }
+    ]
+  }
+]

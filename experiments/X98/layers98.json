@@ -1,0 +1,32 @@
+{
+  "assume": [
+    "D=1/3",
+    "short marks on one side x complete other",
+    "density in [0,2]",
+    "finite total variation of deviation"
+  ],
+  "scale": 1000000000000,
+  "Z": [
+    980397121857,
+    980398835962
+  ],
+  "forced": 98005820190,
+  "construction": {
+    "3/8": {
+      "K": 5,
+      "nonP": 999658338175
+    },
+    "1/3": {
+      "K": 6,
+      "nonP": 998366645211
+    }
+  },
+  "boundary": [
+    444208003382,
+    444208003383
+  ],
+  "joint": [
+    10,
+    11
+  ]
+}

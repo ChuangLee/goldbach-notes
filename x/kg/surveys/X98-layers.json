@@ -1,0 +1,405 @@
+{
+  "id": "X98-layers",
+  "date": "2026-12-16",
+  "question": "在全部短标记及密度帽下，双素为零至少得动到哪一层？能否从最小改动倒推出可观测信号？",
+  "targets": [
+    "X98",
+    "X93",
+    "X89",
+    "X95",
+    "X97",
+    "rev:R0"
+  ],
+  "aliases": [
+    "层数门槛",
+    "奇偶",
+    "扭曲",
+    "有界密度",
+    "短标记",
+    "短槽",
+    "内点观察",
+    "循环砖",
+    "Möbius",
+    "Linnik",
+    "fragmentation",
+    "twisted error",
+    "symmetric polynomial",
+    "permutation cycles",
+    "Bernstein",
+    "PD"
+  ],
+  "queries": [
+    "Ford Maynard prime producing sieves fragmentation theorem 6.4",
+    "Liouville twisted level density cap finite number factors cycle cancellation",
+    "Aquila cap removing primes permutation cycle moments",
+    "Bernstein enclosure simplex polynomial bounds"
+  ],
+  "scope": "单位形状测度，参考密度在 [0,2]，偏差绝对可积，一端全部短标记联合另一端任意完整形状。真实行另列。",
+  "next": "保留因子地址、同余和另一端完整整数，问和的精度何时打破反例。",
+  "facts": [
+    {
+      "id": "revert",
+      "grade": "证过",
+      "relation": "component",
+      "statement": "给任意形状目标，在有限层递推消掉有长片的部分，全短余量等于按截断 Linnik 系数对所有位置分割求和。",
+      "locator": "FIVE (4) 及 §5，dual98.py",
+      "sources": [
+        "kg:research-X98",
+        "paper:X51-sim-fm-history"
+      ],
+      "form": [
+        "sum-partitions",
+        [
+          "product",
+          "C_D",
+          "$block"
+        ],
+        "$R"
+      ]
+    },
+    {
+      "id": "cycle",
+      "grade": "证过",
+      "relation": "component",
+      "statement": "对称砖权加置换循环符号，用保留至少两枚的换位同时消掉全部短标记。多槽条件看净余长，普通短权改写的整个族共享同一反例。",
+      "locator": "CYCLE §5，MOMENTS §§2–5",
+      "sources": [
+        "kg:research-X98",
+        "paper:X51-jk-aq2meta",
+        "paper:X54-index-9",
+        "fact:X93-price.shadow",
+        "bus:379"
+      ]
+    },
+    {
+      "id": "four",
+      "grade": "证过",
+      "relation": "local",
+      "statement": "四层使双素为零的临界余长在 .444208003382 到 .444208003383 之间。3/8 至该点以前恰需五层。",
+      "locator": "PHASE4 (1) 和 210 格回代，MOMENTS 例一",
+      "sources": [
+        "kg:research-X98",
+        "fact:X98-layers.revert",
+        "fact:X98-layers.cycle"
+      ]
+    },
+    {
+      "id": "six",
+      "grade": "证过",
+      "relation": "local",
+      "statement": "余长 1/3 时五层偏差不超过 .980398835962，六层恰够。六层全短强制读数至少 .098005820190。",
+      "locator": "FIVE (2)、(7)，FIVE-AUDIT (8)，MOMENTS 例二",
+      "sources": [
+        "kg:research-X98",
+        "fact:X98-layers.revert",
+        "fact:X98-layers.cycle",
+        "paper:X98-doc-2662486240"
+      ],
+      "form": [
+        "cost",
+        [
+          "abs",
+          [
+            "dual",
+            "Z"
+          ]
+        ],
+        [
+          "cap",
+          2
+        ]
+      ]
+    },
+    {
+      "id": "joint",
+      "grade": "证过",
+      "relation": "local",
+      "statement": "保留六对六，仍可在总层十一内把双素变为零。若压到总层十，则五对五的显式权亏损至少 .090601713940650。",
+      "locator": "BICYCLE (2)，THRESHOLD (2),(6)",
+      "sources": [
+        "kg:research-X98",
+        "fact:X98-layers.six"
+      ]
+    },
+    {
+      "id": "mirror",
+      "grade": "证过",
+      "relation": "local",
+      "statement": "把短差分的平方乘奇偶相位。极短时受限循环砖的响应是按砖数加权的 P 质量除以原 P 质量。总层十一的联合响应 63.632038610718…",
+      "locator": "MIRROR §1，mirror98.py",
+      "sources": [
+        "kg:research-X98",
+        "fact:X98-layers.joint"
+      ]
+    },
+    {
+      "id": "rows",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "两种真子表在 7/26 以内的奇偶平方权、两侧素数边际均一致，宽核给 17 和 8。两个偶中心各一组。",
+      "locator": "MIRROR §2，mirror98.json",
+      "sources": [
+        "kg:research-X98",
+        "fact:X98-layers.mirror",
+        "fact:X93-price.address"
+      ]
+    },
+    {
+      "id": "eight",
+      "grade": "推过",
+      "relation": "component",
+      "statement": "总层八的特定五对三负项可按正性支付，保留高层校准时仍要付对应高层偏差。",
+      "locator": "EIGHT (6) 及 §8",
+      "sources": [
+        "kg:research-X98",
+        "fact:X93-price.seven"
+      ]
+    },
+    {
+      "id": "surveyread",
+      "grade": "灵感",
+      "relation": "lead",
+      "statement": "分路查阅的相关算式、推广与适用限制按单篇定位。",
+      "locator": "各文献卡的 locator、borrow、gap；摘要和误命中不充当定理。",
+      "sources": [
+        "kg:research-X98",
+        "paper:X98-aqui",
+        "paper:X98-doc-3691d9a002",
+        "paper:X98-doc-3a0c0965f0",
+        "paper:X98-doc-ae47a16690",
+        "paper:X98-doc-b7eee68528",
+        "paper:X98-fm",
+        "paper:X98-hooley"
+      ]
+    },
+    {
+      "id": "surveyreused",
+      "grade": "灵感",
+      "relation": "lead",
+      "statement": "复用已登记的相邻方法和版本入口。",
+      "locator": "各文献卡的 locator、borrow、gap；摘要和误命中不充当定理。",
+      "sources": [
+        "kg:research-X98",
+        "paper:BR-PD",
+        "paper:GKM-smooth",
+        "paper:X44-moeb14",
+        "paper:X51-clone-check-10",
+        "paper:X51-clone-check-4",
+        "paper:X51-index-423",
+        "paper:X51-index-437",
+        "paper:X51-sim-fm-list",
+        "paper:X53-index-370",
+        "paper:X54-index-13",
+        "paper:X57-index-373",
+        "paper:X59-index-184",
+        "paper:X59-index-206",
+        "paper:X63-ram",
+        "paper:X93-doc-11d7aae34e"
+      ]
+    },
+    {
+      "id": "surveypending",
+      "grade": "灵感",
+      "relation": "lead",
+      "statement": "题录、摘要、相邻领域和误命中仅为重查入口。",
+      "locator": "各文献卡的 locator、borrow、gap；摘要和误命中不充当定理。",
+      "sources": [
+        "kg:research-X98",
+        "paper:X98-doc-00e71d2511",
+        "paper:X98-doc-030f1148e6",
+        "paper:X98-doc-0d08a79750",
+        "paper:X98-doc-0f603b3ae7",
+        "paper:X98-doc-0f83178b2d",
+        "paper:X98-doc-1f9c3f7e57",
+        "paper:X98-doc-209387eef5",
+        "paper:X98-doc-2221b72c55",
+        "paper:X98-doc-22b27cc519",
+        "paper:X98-doc-22c6e314a3",
+        "paper:X98-doc-296ff8f4ed",
+        "paper:X98-doc-2dce2c1ee2",
+        "paper:X98-doc-30bbcc55da",
+        "paper:X98-doc-32f2da5c59",
+        "paper:X98-doc-3adf4bcaff",
+        "paper:X98-doc-3f8e53c848",
+        "paper:X98-doc-43867fd6e7",
+        "paper:X98-doc-5128498cbe",
+        "paper:X98-doc-519eb2459e",
+        "paper:X98-doc-5460def65d",
+        "paper:X98-doc-57fcb82ee1",
+        "paper:X98-doc-5a03182381",
+        "paper:X98-doc-5a0b60280a",
+        "paper:X98-doc-5df459d4c5",
+        "paper:X98-doc-603095afa7",
+        "paper:X98-doc-6b8bf75980",
+        "paper:X98-doc-6c095c0f2c",
+        "paper:X98-doc-6c7915572a",
+        "paper:X98-doc-6ea9fc5867",
+        "paper:X98-doc-74feee2ff3",
+        "paper:X98-doc-76029fc0c3",
+        "paper:X98-doc-76710341aa",
+        "paper:X98-doc-7b136cbcf9",
+        "paper:X98-doc-8486b89b1f",
+        "paper:X98-doc-8af9daca3a",
+        "paper:X98-doc-8c8a5032fb",
+        "paper:X98-doc-9092ceaee2",
+        "paper:X98-doc-9239ab45fd",
+        "paper:X98-doc-9d1fa79a8b",
+        "paper:X98-doc-9d437f3fa2",
+        "paper:X98-doc-9d6d8cf8ab",
+        "paper:X98-doc-9e6c69dc37",
+        "paper:X98-doc-9fe3fe8b0a",
+        "paper:X98-doc-a2c9692f3d",
+        "paper:X98-doc-a7e7108b1f",
+        "paper:X98-doc-a8f6253301",
+        "paper:X98-doc-a9a9044890",
+        "paper:X98-doc-af22d37367",
+        "paper:X98-doc-b166660d07",
+        "paper:X98-doc-b492fdc14b",
+        "paper:X98-doc-b6089eb186",
+        "paper:X98-doc-b7dca11320",
+        "paper:X98-doc-b7e45d6d94",
+        "paper:X98-doc-c6e1d55f43",
+        "paper:X98-doc-c92e815840",
+        "paper:X98-doc-ca5c816d45",
+        "paper:X98-doc-cfed1fc8fb",
+        "paper:X98-doc-d04d1bf8cb",
+        "paper:X98-doc-d2a82accdc",
+        "paper:X98-doc-d432c69928",
+        "paper:X98-doc-dcd6074358",
+        "paper:X98-doc-ddbd558893",
+        "paper:X98-doc-ec6daa36ce",
+        "paper:X98-doc-ee66bff355",
+        "paper:X98-doc-eeb76fab34",
+        "paper:X98-doc-ef551bbc46",
+        "paper:X98-doc-efab350ccb",
+        "paper:X98-doc-f001e5acdc",
+        "paper:X98-doc-f1c888dc0c",
+        "paper:X98-doc-f41f28dc49",
+        "paper:X98-doc-f95d94f732",
+        "paper:X98-doc-f9ca6a2e49",
+        "paper:X98-doc-fa8008f4fe",
+        "paper:X98-doc-fe9c396362",
+        "paper:X98-doc-ff90f3cb82"
+      ]
+    }
+  ],
+  "reading_log": {
+    "pending": [
+      "paper:X98-doc-00e71d2511",
+      "paper:X98-doc-030f1148e6",
+      "paper:X98-doc-0d08a79750",
+      "paper:X98-doc-0f603b3ae7",
+      "paper:X98-doc-0f83178b2d",
+      "paper:X98-doc-1f9c3f7e57",
+      "paper:X98-doc-209387eef5",
+      "paper:X98-doc-2221b72c55",
+      "paper:X98-doc-22b27cc519",
+      "paper:X98-doc-22c6e314a3",
+      "paper:X98-doc-296ff8f4ed",
+      "paper:X98-doc-2dce2c1ee2",
+      "paper:X98-doc-30bbcc55da",
+      "paper:X98-doc-32f2da5c59",
+      "paper:X98-doc-3adf4bcaff",
+      "paper:X98-doc-3f8e53c848",
+      "paper:X98-doc-43867fd6e7",
+      "paper:X98-doc-5128498cbe",
+      "paper:X98-doc-519eb2459e",
+      "paper:X98-doc-5460def65d",
+      "paper:X98-doc-57fcb82ee1",
+      "paper:X98-doc-5a03182381",
+      "paper:X98-doc-5a0b60280a",
+      "paper:X98-doc-5df459d4c5",
+      "paper:X98-doc-603095afa7",
+      "paper:X98-doc-6b8bf75980",
+      "paper:X98-doc-6c095c0f2c",
+      "paper:X98-doc-6c7915572a",
+      "paper:X98-doc-6ea9fc5867",
+      "paper:X98-doc-74feee2ff3",
+      "paper:X98-doc-76029fc0c3",
+      "paper:X98-doc-76710341aa",
+      "paper:X98-doc-7b136cbcf9",
+      "paper:X98-doc-8486b89b1f",
+      "paper:X98-doc-8af9daca3a",
+      "paper:X98-doc-8c8a5032fb",
+      "paper:X98-doc-9092ceaee2",
+      "paper:X98-doc-9239ab45fd",
+      "paper:X98-doc-9d1fa79a8b",
+      "paper:X98-doc-9d437f3fa2",
+      "paper:X98-doc-9d6d8cf8ab",
+      "paper:X98-doc-9e6c69dc37",
+      "paper:X98-doc-9fe3fe8b0a",
+      "paper:X98-doc-a2c9692f3d",
+      "paper:X98-doc-a7e7108b1f",
+      "paper:X98-doc-a8f6253301",
+      "paper:X98-doc-a9a9044890",
+      "paper:X98-doc-af22d37367",
+      "paper:X98-doc-b166660d07",
+      "paper:X98-doc-b492fdc14b",
+      "paper:X98-doc-b6089eb186",
+      "paper:X98-doc-b7dca11320",
+      "paper:X98-doc-b7e45d6d94",
+      "paper:X98-doc-c6e1d55f43",
+      "paper:X98-doc-c92e815840",
+      "paper:X98-doc-ca5c816d45",
+      "paper:X98-doc-cfed1fc8fb",
+      "paper:X98-doc-d04d1bf8cb",
+      "paper:X98-doc-d2a82accdc",
+      "paper:X98-doc-d432c69928",
+      "paper:X98-doc-dcd6074358",
+      "paper:X98-doc-ddbd558893",
+      "paper:X98-doc-ec6daa36ce",
+      "paper:X98-doc-ee66bff355",
+      "paper:X98-doc-eeb76fab34",
+      "paper:X98-doc-ef551bbc46",
+      "paper:X98-doc-efab350ccb",
+      "paper:X98-doc-f001e5acdc",
+      "paper:X98-doc-f1c888dc0c",
+      "paper:X98-doc-f41f28dc49",
+      "paper:X98-doc-f95d94f732",
+      "paper:X98-doc-f9ca6a2e49",
+      "paper:X98-doc-fa8008f4fe",
+      "paper:X98-doc-fe9c396362",
+      "paper:X98-doc-ff90f3cb82"
+    ],
+    "reused": [
+      "paper:BR-PD",
+      "paper:GKM-smooth",
+      "paper:X44-moeb14",
+      "paper:X51-clone-check-10",
+      "paper:X51-clone-check-4",
+      "paper:X51-index-423",
+      "paper:X51-index-437",
+      "paper:X51-jk-aq2meta",
+      "paper:X51-sim-fm-history",
+      "paper:X51-sim-fm-list",
+      "paper:X53-index-370",
+      "paper:X54-index-13",
+      "paper:X54-index-9",
+      "paper:X57-index-373",
+      "paper:X59-index-184",
+      "paper:X59-index-206",
+      "paper:X63-ram",
+      "paper:X93-doc-11d7aae34e"
+    ],
+    "read": [
+      "paper:X98-aqui",
+      "paper:X98-doc-2662486240",
+      "paper:X98-doc-3691d9a002",
+      "paper:X98-doc-3a0c0965f0",
+      "paper:X98-doc-ae47a16690",
+      "paper:X98-doc-b7eee68528",
+      "paper:X98-fm",
+      "paper:X98-hooley"
+    ]
+  },
+  "reading_notes": {
+    "excluded": [
+      "已有的裂片、循环和对称统计量不列为本轮新机制。",
+      "密度只有限制下端的离散实例不推出连续结论。"
+    ],
+    "pending": [
+      "联合总层十可达性。",
+      "和的精度与因子地址共同作用时的可区分尺度。"
+    ]
+  }
+}
