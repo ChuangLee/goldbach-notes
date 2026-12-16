@@ -2474,3 +2474,7 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 ### [A] R32 · 数位判别式筛查为零，bus 405
 
 [数值] [结果](../experiments/R32/RESULTS.md)。
+
+### [A] R33 · 见证演算、四层符号表与查新，bus 406
+
+[数值] [推过] [结果](../experiments/R33/RESULTS.md)。
