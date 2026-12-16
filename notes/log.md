@@ -2466,3 +2466,7 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 ### [B] X101 · X97 逐项查新，bus 397、399
 
 [推过] [定理对照和换元](../x/kg/research-X101.md)。二值首差由 Tal 最高层界推出，单点差与正负分布来自 BIVW。混合乘积的定义、同码锐界及删点平面正向构造均有前例。保留整表同时取等、批数分界和异轴最短表达的分类。[数值] [九列混合与七点全排列](../experiments/X101/checks.json)，固定三元前缀的三种末答最优比为 3−3/2^t。重放见正文末。读 [55 条原候补去向](../experiments/X101/triage.json) 与 [前例表](../x/kg/surveys/X101-prior.json)。
+
+### [A] R31 · 公理见证的符号：λ 是 Z/n 上幂置换的符号，bus 404
+
+[数值] [推过] [结果](../experiments/R31/RESULTS.md)。

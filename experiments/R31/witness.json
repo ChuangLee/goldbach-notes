@@ -1,0 +1,97 @@
+{
+ "3": {
+  "class_fn_mod_4k": true,
+  "min_modulus": 4,
+  "multiplicativity_checked": 328,
+  "mismatch": 0,
+  "is_character": false,
+  "is_minus_character(lambda*chi)": true,
+  "minus_classes": [
+   1
+  ],
+  "plus_classes": [
+   3
+  ]
+ },
+ "5": {
+  "class_fn_mod_4k": true,
+  "min_modulus": 1,
+  "multiplicativity_checked": 727,
+  "mismatch": 0,
+  "is_character": true,
+  "is_minus_character(lambda*chi)": false,
+  "minus_classes": [],
+  "plus_classes": [
+   0
+  ]
+ },
+ "7": {
+  "class_fn_mod_4k": true,
+  "min_modulus": 4,
+  "multiplicativity_checked": 954,
+  "mismatch": 0,
+  "is_character": false,
+  "is_minus_character(lambda*chi)": true,
+  "minus_classes": [
+   1
+  ],
+  "plus_classes": [
+   3
+  ]
+ },
+ "9": {
+  "class_fn_mod_4k": true,
+  "min_modulus": 1,
+  "multiplicativity_checked": 328,
+  "mismatch": 0,
+  "is_character": true,
+  "is_minus_character(lambda*chi)": true,
+  "minus_classes": [],
+  "plus_classes": [
+   0
+  ]
+ },
+ "11": {
+  "class_fn_mod_4k": true,
+  "min_modulus": 4,
+  "multiplicativity_checked": 1015,
+  "mismatch": 0,
+  "is_character": false,
+  "is_minus_character(lambda*chi)": true,
+  "minus_classes": [
+   1
+  ],
+  "plus_classes": [
+   3
+  ]
+ },
+ "13": {
+  "class_fn_mod_4k": true,
+  "min_modulus": 1,
+  "multiplicativity_checked": 1087,
+  "mismatch": 0,
+  "is_character": true,
+  "is_minus_character(lambda*chi)": false,
+  "minus_classes": [],
+  "plus_classes": [
+   0
+  ]
+ },
+ "15": {
+  "class_fn_mod_4k": true,
+  "min_modulus": 4,
+  "multiplicativity_checked": 181,
+  "mismatch": 0,
+  "is_character": true,
+  "is_minus_character(lambda*chi)": true,
+  "minus_classes": [
+   1
+  ],
+  "plus_classes": [
+   3
+  ]
+ },
+ "add_comm_is_(-1)^(ab)": true,
+ "mul_comm_is_(-1)^(C(a,2)C(b,2))": true,
+ "distr_is_(-1)^(C(a,2) b c)": true
+}
