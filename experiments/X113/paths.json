@@ -1,0 +1,67 @@
+{
+  "id": "X113",
+  "grade": "推过",
+  "target": "integer factoring, deterministic, L[1/3,O(1)]",
+  "assumptions_for_target": [
+    "X100 integer score and extraction",
+    "Dirichlet GRH",
+    "deterministic relative short-window estimate (open)"
+  ],
+  "fixed": {
+    "M": "product of primes sqrt(B)<p<=B",
+    "s": "power of 2 above B and log2(4T)",
+    "A": "2^(sM)+1",
+    "a": "-2^s"
+  },
+  "tests": [
+    {
+      "file": "independent/DECISION.md",
+      "input": [
+        "alpha",
+        "beta",
+        "T"
+      ],
+      "allowed": "c mod p = alpha/beta or 0 at p|beta",
+      "read": "relative approximation to sum gcd(M,c+t) 1<=t<=T",
+      "price": "target poly(B,1/epsilon), not obtained",
+      "contrast": "freely chosen subset of primes"
+    },
+    {
+      "file": "INTERVAL.md",
+      "U": "product ((a^(c+t)-1)^2 + A), 1<=t<=T",
+      "read": "bitlen(gcd(A^T,U))",
+      "exact": "1 + s sum gcd(M,c+t)"
+    },
+    {
+      "file": "TWO.md",
+      "input": "arbitrary Boolean circuit",
+      "output": "A, U given by binary support",
+      "read": "gcd(A,U) modulo 2^(2s)",
+      "exact": "1+2^s #solutions",
+      "assumption": "none"
+    },
+    {
+      "file": "prior/direction.md",
+      "input": "equal totients by disjoint prime rectangles",
+      "read": "bit length or polynomial degree, pair marginals",
+      "contrast": "same length and singles, different pairs"
+    },
+    {
+      "file": "opponent/CUT.md",
+      "input": "residue-only queries on two SLP outputs",
+      "read": "gcd mod 4",
+      "price": "Theta(S log S) bits, unlimited decoding time"
+    },
+    {
+      "file": "PRODUCT.md",
+      "input": "e(p) given by circuit",
+      "output": "two constant-free SLPs with gcd=product p^e(p) below 2^L",
+      "price": "exp(O(sqrt(L log L))) plus final gcd",
+      "assumptions": [
+        "RH",
+        "X111"
+      ]
+    }
+  ],
+  "next": "count period intersections at a small rational shift of the complete band"
+}

@@ -1,0 +1,44 @@
+[
+  {
+    "title": "Deterministic one-third mean time from short descriptions of the scalar tests",
+    "url": "https://github.com/gldanoob/int-fac/blob/2b406e74ae68e4df1e401a34724b6bb50148b336/research/cogentic-universal-score-sampler.md#L21-L35",
+    "part": "第 21–35 行的标记、根同余及得分系数总变差，另见第 59–67 行",
+    "note": "每场最多两次标记，常数说明长 O(V)，实系数绝对和 exp(O(H))。原稿给平均或几乎处处的速度。本轮以固定带的短窗读数为额外条件，接逐层压缩覆盖所有输入。"
+  },
+  {
+    "title": "Deterministic coefficient selection for Farey marks",
+    "url": "https://github.com/gldanoob/int-fac/blob/2b406e74ae68e4df1e401a34724b6bb50148b336/research/cogentic-projective-selection.md#L55-L76",
+    "part": "第 55–76 行的双标记坐标、分面及单轴求和代价",
+    "note": "原方案在分面后仍需逐个读取一维阵列，明确给出 M_j exp(O(H)) 的成本。本文沿用项目 X100 的整数盒和一维归约，改动的是单轴计数。"
+  },
+  {
+    "title": "A Survey of Gcd-Sum Functions",
+    "url": "https://cs.uwaterloo.ca/journals/JIS/VOL13/Toth/toth10.pdf#page=1",
+    "part": "Tóth，§1 式 (1)–(3) 和 §2 式 (14) 后的循环群与 xy≡0 解释",
+    "note": "Pillai 函数求完整周期，可由欧拉函数的除数和求出。当前只让一个变量跑长度远小于周期的区间，偏移由短分式指定。"
+  },
+  {
+    "title": "Cyclotomic valuation of q-Pochhammer symbols and q-integrality of basic hypergeometric series",
+    "url": "https://adamczewski.perso.math.cnrs.fr/q-integrality.pdf#page=6",
+    "part": "第 5–6 页，式 (1.7) 之后的有限乘积和 Theorem 1.1",
+    "note": "按一个圆分阶给出有限 q-Pochhammer 乘积的赋值公式。这里的读数要把整带乘积的各个除数按圆分次数合并，单阶公式没有直接给出合计成本。"
+  },
+  {
+    "title": "An NP-complete variant of factoring — Peter Shor’s answer",
+    "url": "https://cstheory.stackexchange.com/a/4785",
+    "part": "2011-02-07 的回答，关于固定个数的子集、从短区间抽素数及设置乘积上下界的段落",
+    "note": "把 Subset Sum 送到区间因子存在性已有此先例。独立构造先提出后查到这一重合，新增部分是 gcd 和的误差界、低阶项及任选子积的定价。"
+  },
+  {
+    "title": "Sharper bounds for the error in the prime number theorem assuming the Riemann Hypothesis",
+    "url": "https://arxiv.org/pdf/2312.05628#page=2",
+    "part": "Lee 与 Nosal，第 2 页式 (1)，Theorems 1.1–1.2",
+    "note": "RH 下素数定理平方根乘对数误差使宽度 ηY/(200m²) 的每个标签区间都有足够素数。只在任选子积的对照中使用随机抽样。"
+  },
+  {
+    "title": "The Complexity of the Kth Largest Subset Problem and Related Problems",
+    "url": "https://arxiv.org/pdf/1501.06729#page=5",
+    "part": "Haase 与 Kiefer，第 5 页 Proposition 2 及其前的 #SubsetSum 定义",
+    "note": "原文整理了保解数归约下 #SubsetSum 的 #P 完备性。本文对每种基数各取一窗，得到带随机前处理的计数归约，且区分精度位数和精度倒数。"
+  }
+]

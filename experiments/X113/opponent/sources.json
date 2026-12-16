@@ -1,0 +1,38 @@
+[
+  {
+    "title": "Bourgain and Varjú, Expansion in SLd(Z/qZ), q arbitrary",
+    "url": "https://arxiv.org/pdf/1006.3365",
+    "part": "Introduction, Theorem 1, pp. 1–2",
+    "note": "有限对称生成集的同余像为所有模数上的扩张族。这里取两个上下剪切与逆，满像由初等消元得到。正步混合、逐叶替换和 gcd 轨道由此另推。"
+  },
+  {
+    "title": "Ibarra and Moran, Probabilistic Algorithms for Deciding Equivalence of Straight-Line Programs",
+    "url": "https://csaws.cs.technion.ac.il/~moran/r/PS/ibarraMoranProbSL.pdf#page=5",
+    "part": "Lemmas 2.3–2.6, pp. 221–222",
+    "note": "模值模拟、数值高度与非零差的素因子数界用于等价性。本文同时避开给定门数所有非零差，付电路描述长度数量级的查询位，盒外枚举无时间保证。"
+  },
+  {
+    "title": "Dudek and Lee, Explicit estimates for primes in arithmetic progressions in short intervals under GRH",
+    "url": "https://arxiv.org/pdf/2612.01218#page=2",
+    "part": "Theorem 1.1, Corollary 1.2, (3)–(4)",
+    "note": "限制 2φ(q)√x log x/π ≤ h ≤ x^{3/4}。这里取短窗约 x^{3/4}/2 且 q ≤ x^{1/8}（充分大 n），误差小于主项。共同标签选择还要取共享随机商。"
+  },
+  {
+    "title": "Agrawal, Kayal and Saxena, PRIMES is in P",
+    "url": "https://annals.math.princeton.edu/2004/160-2/p12",
+    "part": "Annals of Mathematics, 160(2), 2004, abstract",
+    "note": "确定性多项式时间判素可编成布尔电路，以验证每个标签的第一枚命中。"
+  },
+  {
+    "title": "Terence Tao, 254A, Notes 7: Linnik’s theorem on primes in arithmetic progressions",
+    "url": "https://terrytao.wordpress.com/2015/02/22/254a-notes-7-linniks-theorem-on-primes-in-arithmetic-progressions/",
+    "part": "Theorem 2(i), Exercise 3",
+    "note": "二次实原特征导子有界的二幂模数满足无异常情形，取足够大的固定指数，可供只写局部余数、不控制对数时的选素步骤。"
+  },
+  {
+    "title": "Allender, Bürgisser, Kjeldgaard-Pedersen and Miltersen, On the Complexity of Numerical Analysis",
+    "url": "https://people.cs.rutgers.edu/~allender/papers/slp.pdf",
+    "part": "§2 Proposition 2.4, §4 Theorem 4.1",
+    "note": "普通直线程序的可变位置 BitSLP 已有 #P 硬度及 CH 上界。此处读取 gcd 的固定模数或位长，且对 gcd 给额外的纯素数支撑承诺。"
+  }
+]

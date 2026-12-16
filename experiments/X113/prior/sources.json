@@ -1,0 +1,86 @@
+[
+  {
+    "title": "David A. Plaisted, New NP-hard and NP-complete polynomial and integer divisibility problems (1984)",
+    "url": "https://www.academia.edu/116774337/New_NP_hard_and_NP_complete_polynomial_and_integer_divisibility_problems",
+    "part": "§§3、5、7，尤其 SPARSE-BINARY-DIVIS，OCR 第 58–60 行，DOI 10.1016/0304-3975(84)90130-0",
+    "note": "原文以单位根的阶编码布尔赋值并得到稀疏多项式非互素判定。二进制部分比较两组 0、1 多项式在 2 处各自乘积间的非整除，未在该节见两个稀疏整数 gcd 的低位、位长或计数归约。"
+  },
+  {
+    "title": "David A. Plaisted, Some NP-Hard Problems Involving Sparse Polynomials",
+    "url": "https://iiif.library.cmu.edu/file/Traub_box00016_fld00009_bdl0001_doc0001/Traub_box00016_fld00009_bdl0001_doc0001.pdf#page=91",
+    "part": "CMU 馆藏扫描，PDF 第 91 页，摘要列举的问题",
+    "note": "多项式公因数次数非零及指数式整除已是早期问题。核到的列表未给整数 gcd 低位的 #SAT 读法。"
+  },
+  {
+    "title": "David A. Plaisted, Some Polynomial and Integer Divisibility Problems are NP-Hard (1978)",
+    "url": "https://epubs.siam.org/doi/10.1137/0207036",
+    "part": "SIAM 出版页摘要",
+    "note": "核到摘要和书目信息，涉及整数及稀疏多项式的整除。未读付费全文，优先权比较按 1984 年可读正文限定。"
+  },
+  {
+    "title": "Joachim von zur Gathen, Marek Karpinski, Igor Shparlinski, Counting Curves and Their Projections",
+    "url": "https://theory.cs.uni-bonn.de/marek/publications/paper_cc.pdf#page=14",
+    "part": "§4 问题 4.1–4.2、事实 4.6、算法 4.8，尤见第 17–18 页，另见定理 4.11",
+    "note": "逐步复述 A. Quick 1986, Some GCD and divisibility problems for sparse polynomials，Toronto TR 191/86。每组 p_ij≡2 mod r_i，使欧拉权模 r_i 为 1，多次调用分圆 gcd 次数再 CRT。后文对特殊变体用概率归约。这里读的是复述，未直接读学位论文。"
+  },
+  {
+    "title": "Yichuan Cao, Ruyong Feng, Xiao-Shan Gao, Qiao-Long Huang, Ruichen Qiu, Sparse Polynomial GCD Cannot Be Computed in Fixed-output Polynomial Time",
+    "url": "https://arxiv.org/pdf/2606.12144v2#page=6",
+    "part": "2026-10-16 v2，§2 引理 7–8、命题 9 式 (5)–(8)，定理 3、4、5、16",
+    "note": "命题 9 已有固定正特征上用大阶辅助素数打包违例的确定性归约，首多项式为几何和。归一化为 I 后，取 X^(hM)−1 与 I+(1−I)g 得同一首一 gcd。定理 5、16 明述指定 X^N−1 形式的 BPP 后果。四圈赋值后一次读整数次数可消权。"
+  },
+  {
+    "title": "Dominik Wojtczak, On strong NP-completeness of rational problems",
+    "url": "https://arxiv.org/pdf/1802.09465#page=5",
+    "part": "引理 1 第 5 页，定理 4、5 第 7–9 页",
+    "note": "不同素数作分母隔离各约束的先例。原文有理数子集和及划分问题，TWO.md 另需用实际选中的列数控制分子以逐个排除误命中。"
+  },
+  {
+    "title": "P. Erdős, On the integers which are the totient of a product of two primes (1936)",
+    "url": "https://users.renyi.hu/~p_erdos/1936-08.pdf",
+    "part": "Quarterly Journal of Mathematics 7，227–229 页，首段及证明中按 A=BC 分配模数",
+    "note": "原文已有 (p−1)(q−1) 同值多解。此处用同区间互不重叠四素数组直接编码独立布尔位，另以平均素数分布及四圈计数保证供应。"
+  },
+  {
+    "title": "Kiran S. Kedlaya, The Bombieri–Vinogradov theorem (statement)",
+    "url": "https://kskedlaya.org/18.785/bombieri.pdf#page=1",
+    "part": "MIT 18.785，2007 年讲义第 1 页，定理 1，按检索索引可读的原文公式",
+    "note": "对至多 x^(1/2)/log^B x 的模数，求和控制最大简化余数类的 ψ 误差。在 B^(1/4) 附近的素数模数上用两端点作差后给出所需边数，无须 GRH。"
+  },
+  {
+    "title": "Eric Allender, Peter Bürgisser, Johan Kjeldgaard-Pedersen, Peter Bro Miltersen, On the Complexity of Numerical Analysis",
+    "url": "https://drops.dagstuhl.de/storage/16dagstuhl-seminar-proceedings/dsp-vol06111/DagSemProc.06111.12/DagSemProc.06111.12.pdf#page=6",
+    "part": "命题 2.4、定理 3.1，PDF 第 6 页",
+    "note": "用永久量系数在高位置打包得 BitSLP 的 #P 困难性，并给 CH 上界。任意可指定高位和整数 gcd 后只取多项式低位是不同读数。"
+  },
+  {
+    "title": "Adi Shamir, Factoring Numbers in O(log n) Arithmetic Steps",
+    "url": "https://publications.csail.mit.edu/lcs/pubs/pdf/MIT-LCS-TM-091.pdf#page=4",
+    "part": "MIT/LCS/TM-91，引言，PDF 第 4 页可检索正文",
+    "note": "单位代价的运算明列整数除法。此处输入程序只允许常数 1 及加减乘，外部再取一次 gcd。"
+  },
+  {
+    "title": "Peter Bürgisser, On defining integers in the counting hierarchy and proving lower bounds in algebraic complexity",
+    "url": "https://eccc.weizmann.ac.il/report/2006/113/download/#page=13",
+    "part": "定理 3.7、推论 3.8、定理 4.1(1)，尤其第 13 页",
+    "note": "阶乘序列在 CH 可定义，类似乘积可取素数指标。若永久量有多项式长无常数程序，则 CH/poly 可定义整数序列有多对数 τ，属于有条件的单程序上界。"
+  },
+  {
+    "title": "Arithmetic Circuit Complexity of Division and Truncation",
+    "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol200-ccc2021/LIPIcs.CCC.2021.25/LIPIcs.CCC.2021.25.pdf#page=13",
+    "part": "PDF 第 8、13、17–18 页，Division elimination and gcd 及 N(d,k) 分解应用",
+    "note": "一般电路 gcd 讨论的是多项式。分解应用里求 gcd(N(d,k),n) 时 n 是普通输入，可以逐门取模。该步骤不能直接读两个压缩整数 gcd 的低位。"
+  },
+  {
+    "title": "Marek Karpinski, Igor Shparlinski, On the Computational Hardness of Testing Square-Freeness of Sparse Polynomials",
+    "url": "https://theory.cs.uni-bonn.de/marek/publications/85201-CS.pdf#page=5",
+    "part": "第 5 页末段及文献 [18]、[19]",
+    "note": "明确建议把类似问题转到 f(2) 形式的稀疏整数，并引 Plaisted 1978、1984。本文主结论针对多项式平方自由性，未在该段给出整数 gcd 低位归约。"
+  },
+  {
+    "title": "Qiao-Long Huang, Xiao-Shan Gao, Sparse Polynomial GCD Algorithms Asymptotically Linear in All Fundamental Parameters",
+    "url": "https://arxiv.org/abs/2609.08074",
+    "part": "2026 年 9 月，arXiv 摘要中的复杂度参数",
+    "note": "稀疏多项式 gcd 的上界仍按总次数 D 和输出项数等计价。这里位置写成二进制，D 可指数大，且只索取一段低位或次数。"
+  }
+]

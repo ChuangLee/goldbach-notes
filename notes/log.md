@@ -2537,3 +2537,7 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 ### [B] X111 · 把同一份整数当作本地素数来读，bus 429
 
 [推过] [按素数写值](../experiments/X111/RESULTS.md)和[黑盒识别](../experiments/X111/BLIND.md)共用[七点](../experiments/X111/prior/direction.md)与[差商](../experiments/X111/COMPILE.md)。全部位同时写入，位长 L 时成本 exp(O(√(L log L)))。下一步改变光滑命中机制。
+
+### [B] X113 · 同一素数带，允许哪些读数，bus 431
+
+[推过] [两稀疏整数](../experiments/X113/TWO.md)的一次公因数低位或[等权位长](../experiments/X113/prior/direction.md)能藏任意计数。分解所需的[固定带区间和](../experiments/X113/independent/DECISION.md)只要粗读。[按项截断](../experiments/X113/INTERVAL.md)把它精确接到一次公因数位长。继续沿短分式偏移。
