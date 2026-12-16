@@ -1,0 +1,189 @@
+{
+  "date": "2026-12-16",
+  "timezone": "Asia/Shanghai",
+  "owner": "B",
+  "status": "paused",
+  "bus": 371,
+  "base": "5b3a937",
+  "target": "二元哥德巴赫猜想",
+  "solved": false,
+  "scope": "研究草稿和现有数值，保留各稿依赖。暂停期间无任务。",
+  "top": {
+    "unknown": "liminf of the finite signed discrepancy over k,l >= 3 and 7 <= k+l <= D",
+    "uncovered_numerator": "13480000568462337547852782167",
+    "denominator": "79228162514264337593543950336",
+    "constant_term_lower": "0.319433888",
+    "is_lower_bound_on_g": false
+  },
+  "directions": [
+    {
+      "id": "X89",
+      "claim": 369,
+      "grade": "推过",
+      "title": "逐中心去掉三对三",
+      "entry": [
+        "experiments/X89/DIRECT.md",
+        "experiments/X89/HYPERBOLA.md"
+      ],
+      "progress": "整数表消元与两种三片标记。8192 网格扩域后独立常数项为 0.319433888。",
+      "open": "控制至少一端四枚的有号余项。先核对双曲线新权是否穿过四片对手。",
+      "replay": "sh experiments/X89/replay.sh"
+    },
+    {
+      "id": "X80",
+      "claim": 362,
+      "grade": "推过",
+      "title": "两端消掉二因子",
+      "entry": [
+        "experiments/X80/INTEGER.md",
+        "experiments/X80/TRACE.md"
+      ],
+      "progress": "每个偶数用三项真实合数配对恢复素数对。另有消除半素数的最小平方代价及反射布朗桥核。",
+      "open": "核查常数项、取极限次序和固定系数的价格。",
+      "replay": "python3 -B experiments/X80/trace_check.py --verify"
+    },
+    {
+      "id": "X75",
+      "claim": 359,
+      "grade": "推过",
+      "title": "半长截断与三片形状",
+      "entry": [
+        "experiments/X75/CROSS.md",
+        "experiments/X75/GATE.md"
+      ],
+      "progress": "从固定幂截断到有号配对和形状极限，含有限层误差和不带标记时的零表示模型。",
+      "open": "与 X89 的光滑整数推导逐项比照，保留标记差异。",
+      "replay": "python3 -B experiments/X75/gate_cert.py --verify"
+    },
+    {
+      "id": "X78",
+      "claim": 361,
+      "grade": "推过",
+      "title": "非负平方与反向构造",
+      "entry": [
+        "experiments/X78/SQUARE.md",
+        "experiments/X78/COVARIANCE.md"
+      ],
+      "progress": "非负权扣除量、提高层数的代价和多套低层反配对。X89 已排除 COVARIANCE 中一条参数族。",
+      "open": "换用同时满足新旧两类标记的反例，保留正性。",
+      "replay": "sh experiments/X78/pair_replay.sh"
+    },
+    {
+      "id": "X92",
+      "claim": 370,
+      "grade": "推过",
+      "title": "消到第 K 层的临界长度",
+      "entry": [
+        "experiments/X92/KTH.md",
+        "experiments/X92/BOXLOW.md"
+      ],
+      "progress": "截点 1−1/K 上的单端递推，比较允许随位置移动的系数与固定系数。",
+      "open": "检查位置依赖怎样传入双端误差。",
+      "replay": "python3 -B experiments/X92/kth_check.py --verify"
+    },
+    {
+      "id": "X86",
+      "claim": 364,
+      "grade": "推过",
+      "title": "从短读数恢复相位",
+      "entry": [
+        "experiments/X86/RECIPROCITY.md",
+        "experiments/X86/X86-AUDIT.md"
+      ],
+      "progress": "在 Dirichlet GRH 等文内条件下，将素数和的恢复转成平方根长度附近输入的非线性组合。",
+      "open": "补联合估计。ROTATE、SHORT、VALUES 的统一数值复演待做。",
+      "replay": null
+    },
+    {
+      "id": "X60",
+      "claim": 346,
+      "grade": "推过",
+      "title": "真素数首端的条件路线",
+      "entry": [
+        "experiments/X60/X60-CHECKLIST.md",
+        "experiments/X60/COEFFICIENT.md"
+      ],
+      "progress": "在文内 H2′、QRH 及预印本输入下保留真实余商。另存 MARKS 与 ONEPRIME。",
+      "open": "定位无标记的一阶系数。与 A 的 R24 分开，X59 放大首步在素数行恒零。",
+      "replay": "sh experiments/X60/replay-x60.sh"
+    },
+    {
+      "id": "X69",
+      "claim": 354,
+      "grade": "推过",
+      "title": "两枚大素因子",
+      "entry": [
+        "experiments/X69/INDEX.md",
+        "experiments/X69/ROUGH.md"
+      ],
+      "progress": "在 JD 辅助输入与 Dirichlet GRH 下研究 N=ap+bq，余因子可很小，另有反例和双路审查。",
+      "open": "检查强制 a=b=1 时的损失。",
+      "replay": "cd experiments/X69 && python3 -B rough_test.py"
+    },
+    {
+      "id": "X67",
+      "claim": 352,
+      "grade": "推过",
+      "title": "删去短因子段后的双端预筛",
+      "entry": [
+        "experiments/X67/SIEVE.md",
+        "experiments/X67/TERMINAL.md"
+      ],
+      "progress": "保存真实整数和模数的条件估计，依赖 X59、X63、X65 及文内假设。",
+      "open": "改用稀少目标自身作误差分母。",
+      "replay": "cd experiments/X67 && python3 -B lifts.py"
+    },
+    {
+      "id": "X61",
+      "claim": 347,
+      "grade": "数值",
+      "title": "真实置换与不可区分性",
+      "entry": [
+        "experiments/X61/INDEX.md",
+        "experiments/X61/HARMONIC.md"
+      ],
+      "progress": "包含六层 720 行的素数及递归证书、频率与秩审查。分清真实整数和抽象形状。",
+      "open": "审查 MESH 条件化和 ODD 的临界常数，测试新标记能否分开旧世界。",
+      "replay": "sh experiments/X61/replay.sh"
+    },
+    {
+      "id": "X56",
+      "claim": 341,
+      "grade": "推过",
+      "title": "除数权逼近的对偶下界",
+      "entry": [
+        "experiments/X56/PROOF.md",
+        "experiments/X56/ROW.md"
+      ],
+      "progress": "保留可能的例外实零点，另存真实行审查及加权 Euler 方案。",
+      "open": "检查对偶极值与逐行的约束能否同时兑现。",
+      "replay": "cd experiments/X56 && python3 -B row_check.py"
+    },
+    {
+      "id": "X55",
+      "claim": 340,
+      "grade": "推过",
+      "title": "自适应询问及同时覆盖",
+      "entry": [
+        "experiments/X55/ADAPTIVE.md",
+        "experiments/X55/COVER.md"
+      ],
+      "progress": "用全阴性分支衡量有限同余信息能锁定多少真实候选。",
+      "open": "明确模型以外还需要读出哪类相互作用。",
+      "replay": "sh experiments/X55/replay-cover.sh"
+    },
+    {
+      "id": "X83",
+      "claim": 363,
+      "grade": "推过",
+      "title": "共同样本与稠密约束",
+      "entry": [
+        "experiments/X83/SHARP.md",
+        "experiments/X83/SPECTRAL.md"
+      ],
+      "progress": "共同样本上最优值的平方对数候选界、谱势与不平衡两侧的构造。独立应用。",
+      "open": "复核 ASYMMETRIC、SPECTRAL 最后一版与 LOWER 的量词。核对经验最优值和一般估计器。",
+      "replay": "cd experiments/X83 && python3 -B sharp_replay.py"
+    }
+  ]
+}

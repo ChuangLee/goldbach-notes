@@ -1,0 +1,105 @@
+{
+  "说明": "增长素数元组、奇异级数与平移素数乘积检索清单，仅题名与片段。复读的条目另见 SOURCES.md。",
+  "链接": [
+    [
+      "AVERAGES OF EULER PRODUCTS, DISTRIBUTION OF SINGULAR SERIES AND THE UBIQUITY OF POISSON DISTRIBUTION",
+      "https://people.math.ethz.ch/~kowalski/singular-series-distribution.pdf#page=1"
+    ],
+    [
+      "COMMUNICATIONS OF THE",
+      "https://par.nsf.gov/servlets/purl/10527569#page=2"
+    ],
+    [
+      "prime k-tuplets & Primzahlen",
+      "https://www.pzktupel.de/"
+    ],
+    [
+      "4780.pdf",
+      "https://www.math.tugraz.at/~elsholtz/WWW/papers/papers07ktuplelogN.pdf#page=1"
+    ],
+    [
+      "Conjecture 1.3: the uniform Hardy–Littlewood prime-tuples conjecture — Erdős Problems",
+      "https://erdosproblems.ai/wiki/library/primes/kuperberg_2023_sums_singular_series_large_sets_tail/conjecture_1_3"
+    ],
+    [
+      "Singular series — Edgepedia",
+      "https://www.edgepedia.org/singular-series"
+    ],
+    [
+      "Proof of the Hardy-Littlewood K-tuple",
+      "https://www.vixra.org/pdf/2501.0157v2.pdf#page=25"
+    ],
+    [
+      "556 — S.-K. Leung, Moments of primes in progressions",
+      "https://www.degruyterbrill.com/document/doi/10.1515/forum-2024-0292/pdf?licenseType=open-access#page=2"
+    ],
+    [
+      "Variants of the Selberg sieve, and bounded intervals containing many primes",
+      "https://link.springer.com/article/10.1186/s40687-014-0012-7"
+    ],
+    [
+      "DIVISORS OF SHIFTED PRIMES",
+      "https://dms.umontreal.ca/~koukoulo/documents/publications/hxyzps.pdf#page=1"
+    ],
+    [
+      "Preprint  Open The Second Hardy–Littlewood Conjecture, π(a) + π(b) ≥ π(a + b): Extended Results and New Perspectives",
+      "https://www.academia.edu/183599353/Preprint_Open_The_Second_Hardy_Littlewood_Conjecture_%CF%80_a_%CF%80_b_%CF%80_a_b_Extended_Results_and_New_Perspectives"
+    ],
+    [
+      "Averages of Euler products, distribution of singular series and the ubiquity of Poisson distribution",
+      "https://arxiv.org/abs/0805.4682"
+    ],
+    [
+      "Primes in arithmetic progression",
+      "https://en.wikipedia.org/wiki/Primes_in_arithmetic_progression"
+    ],
+    [
+      "Multiplicative structure of shifted multiplicative subgroups and its applications to Diophantine tuples",
+      "https://www.cambridge.org/core/journals/canadian-journal-of-mathematics/article/multiplicative-structure-of-shifted-multiplicative-subgroups-and-its-applications-to-diophantine-tuples/6B2287DA5C0E21824226536C45516473"
+    ],
+    [
+      "Goldbach Representations of Shifted Primes: Structure, Computation, Singular-Factor Bias, and Extended Computations to <em>p</em>7</sup>",
+      "https://www.preprints.org/manuscript/202603.0717/v3"
+    ],
+    [
+      "EXTERNAL_REFEREE_REPORT_CONJECTURE_9_THEOREM_B.md · GitHub",
+      "https://gist.github.com/zfifteen/e72cf2d94501287f139e78a20a98933f"
+    ],
+    [
+      "Sum-product patterns in the shifted primes",
+      "https://pith.science/paper/2610.03417"
+    ],
+    [
+      "Multiplicative functions on shifted primes - MaRDI portal",
+      "https://portal.mardi4nfdi.de/wiki/Publication%3A2071714"
+    ],
+    [
+      "Analytic Number Theory for Beginners [2&nbsp;ed.] 1470464446, 9781470464448 - DOKUMEN.PUB",
+      "https://dokumen.pub/analytic-number-theory-for-beginners-2nbsped-1470464446-9781470464448.html"
+    ],
+    [
+      "The Hardy–Littlewood–Chowla conjecture in the presence of a Siegel zero",
+      "https://londmathsoc.onlinelibrary.wiley.com/doi/10.1112/jlms.12663"
+    ],
+    [
+      "Goldston–Pintz–Yıldırım sieve",
+      "https://en.wikipedia.org/wiki/Goldston%E2%80%93Pintz%E2%80%93Y%C4%B1ld%C4%B1r%C4%B1m_sieve"
+    ],
+    [
+      "Prime k-tuple",
+      "https://en.wikipedia.org/wiki/Prime_k-tuple"
+    ],
+    [
+      "Prime number theorem",
+      "https://en.wikipedia.org/wiki/Prime_number_theorem"
+    ],
+    [
+      "Analytic number theory",
+      "https://en.wikipedia.org/wiki/Analytic_number_theory"
+    ],
+    [
+      "Prime gap",
+      "https://en.wikipedia.org/wiki/Prime_gap"
+    ]
+  ]
+}

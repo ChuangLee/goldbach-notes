@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-16",
+  "sources": [
+    {
+      "id": "Katona-circle",
+      "url": "https://en.wikipedia.org/wiki/Erd%C5%91s%E2%80%93Ko%E2%80%93Rado_theorem",
+      "range": "网页 L173–181 及 L318 的 Katona 1972 书目",
+      "read": "圆排双计数的陈述与区间交族上界。本文 n=2k+1 时区间互斥图是奇环，全文给独立证明。",
+      "prior": "此处直接使用 EKR 的特例。额外部分是对半截交替和的自对偶阈值、集中度下界、锐界及六枚负部。出处 https://doi.org/10.1016/0095-8956(72)90054-8 只作书目定位。"
+    },
+    {
+      "id": "majority-energy",
+      "url": "https://www.cs.cmu.edu/afs/cs/Web/People/odonnell/papers/analysis-survey.pdf#page=8",
+      "range": "检索片段 p. 8 Fact 3.7 后一段",
+      "read": "多数门最大总影响与谱能量。",
+      "prior": "本问题在有最小片的配额随机化之后读取最高次 Fourier 系数的方向及幅度，不是总影响的最大化。未据此主张优先权。"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "checks": {
+    "T6_weighted_divisibility": 1428,
+    "T8_orthogonal_moduli": 2240,
+    "T8_zero": 1232
+  },
+  "negative_controls": {
+    "drop_unit_mod_d": {
+      "Q": 1,
+      "actual": "1",
+      "d": 2,
+      "wrong": "2"
+    },
+    "impose_unit_mod_Q": {
+      "Q": 2,
+      "actual": "2",
+      "d": 1,
+      "wrong": "1"
+    },
+    "overlapping_denominator": {
+      "Q": 2,
+      "actual": "0",
+      "d": 2,
+      "wrong": "2"
+    }
+  },
+  "status": "ok"
+}

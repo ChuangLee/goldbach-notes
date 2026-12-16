@@ -1,0 +1,92 @@
+[
+  {
+    "D": 63,
+    "N": 64,
+    "squarefree": 38,
+    "jump_grid": 166,
+    "h0": 0.015748356968139112,
+    "max_identity_error": 2.220446049250313e-15,
+    "min_sf": 0.030255549367975483,
+    "min_all": 0.008240545145849031,
+    "paired_orbits": 15,
+    "positive": 15,
+    "negative": 15,
+    "zero_trace_nonzero_rank": {
+      "n": 30,
+      "trace": -2.220446049250313e-16,
+      "rank": 6
+    }
+  },
+  {
+    "D": 105,
+    "N": 106,
+    "squarefree": 64,
+    "jump_grid": 304,
+    "h0": 0.009478743954543739,
+    "max_identity_error": 3.552713678800501e-15,
+    "min_sf": 0.016288145446982108,
+    "min_all": 0.003991006597164723,
+    "paired_orbits": 17,
+    "positive": 17,
+    "negative": 17,
+    "zero_trace_nonzero_rank": {
+      "n": 30,
+      "trace": -2.220446049250313e-16,
+      "rank": 6
+    }
+  },
+  {
+    "D": 159,
+    "N": 160,
+    "squarefree": 97,
+    "jump_grid": 485,
+    "h0": 0.006269613013595395,
+    "max_identity_error": 3.552713678800501e-15,
+    "min_sf": 0.011317404623601613,
+    "min_all": 0.002685720384397356,
+    "paired_orbits": 38,
+    "positive": 38,
+    "negative": 38,
+    "zero_trace_nonzero_rank": {
+      "n": 30,
+      "trace": -2.220446049250313e-16,
+      "rank": 6
+    }
+  },
+  {
+    "D": 271,
+    "N": 272,
+    "squarefree": 166,
+    "jump_grid": 890,
+    "h0": 0.003683245416296368,
+    "max_identity_error": 7.105427357601002e-15,
+    "min_sf": 0.006555800345776028,
+    "min_all": 0.0011754117427077034,
+    "paired_orbits": 66,
+    "positive": 66,
+    "negative": 66,
+    "zero_trace_nonzero_rank": {
+      "n": 30,
+      "trace": -6.661338147750939e-16,
+      "rank": 6
+    }
+  },
+  {
+    "D": 405,
+    "N": 406,
+    "squarefree": 245,
+    "jump_grid": 1391,
+    "h0": 0.0024660924951934683,
+    "max_identity_error": 7.105427357601002e-15,
+    "min_sf": 0.0046265963859903805,
+    "min_all": 0.0007572109251659489,
+    "paired_orbits": 66,
+    "positive": 66,
+    "negative": 66,
+    "zero_trace_nonzero_rank": {
+      "n": 30,
+      "trace": -6.661338147750939e-16,
+      "rank": 6
+    }
+  }
+]

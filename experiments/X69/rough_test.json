@@ -1,0 +1,397 @@
+{
+  "margins": {
+    "raw": 0.0007370684211481116,
+    "joined": 0.00019741860719590227,
+    "tilt": 0.0008620844921297527,
+    "Poisson": 0.10878903656504657,
+    "clip": 0.00010399999999999998,
+    "trace": 0.000424,
+    "Bernstein": 0.00017399999999999978,
+    "CUT": 0.00019399999999999978,
+    "denominator": 0.0005919999999999745,
+    "sparse_low_freq": 0.00096,
+    "terminal_window": 0.00596
+  },
+  "cases": [
+    {
+      "N": 262144,
+      "kind": "base",
+      "eighths": 5,
+      "small_sieve": 5,
+      "prime_threshold": 2435,
+      "cofactor_cap": 107,
+      "inner": [
+        65537,
+        196607
+      ],
+      "eligible": 13108,
+      "left": 7705,
+      "right": 7705,
+      "both": 4466,
+      "cofactor_parity": [
+        1274,
+        1142,
+        1142,
+        908
+      ],
+      "nontrivial_example": [
+        65663,
+        5051,
+        3221,
+        13,
+        61
+      ],
+      "max_left_multiplicity": 5,
+      "singleton": {
+        "M": 2380,
+        "distinct_q": 2180,
+        "max_q_multiplicity": 3,
+        "B_cut": 69821,
+        "A_B_signed_sum": 2380,
+        "product_of_real_marginal_means": 0.0,
+        "signed_fraction_after_reopening_all_a": 0.5329153605015674
+      }
+    },
+    {
+      "N": 262144,
+      "kind": "base",
+      "eighths": 6,
+      "small_sieve": 7,
+      "prime_threshold": 11585,
+      "cofactor_cap": 22,
+      "inner": [
+        65537,
+        196607
+      ],
+      "eligible": 9364,
+      "left": 3813,
+      "right": 3813,
+      "both": 1488,
+      "cofactor_parity": [
+        1234,
+        127,
+        127,
+        0
+      ],
+      "nontrivial_example": null,
+      "max_left_multiplicity": 1,
+      "singleton": {
+        "M": 1361,
+        "distinct_q": 1361,
+        "max_q_multiplicity": 1,
+        "B_cut": 124781,
+        "A_B_signed_sum": 1361,
+        "product_of_real_marginal_means": 5.39863231049046e-07,
+        "signed_fraction_after_reopening_all_a": 0.9146505376344086
+      }
+    },
+    {
+      "N": 720720,
+      "kind": "base",
+      "eighths": 5,
+      "small_sieve": 5,
+      "prime_threshold": 4582,
+      "cofactor_cap": 157,
+      "inner": [
+        180181,
+        540539
+      ],
+      "eligible": 69120,
+      "left": 43914,
+      "right": 43914,
+      "both": 27912,
+      "cofactor_parity": [
+        11414,
+        6563,
+        6563,
+        3372
+      ],
+      "nontrivial_example": [
+        180217,
+        10601,
+        13183,
+        17,
+        41
+      ],
+      "max_left_multiplicity": 16,
+      "singleton": {
+        "M": 17977,
+        "distinct_q": 13750,
+        "max_q_multiplicity": 12,
+        "B_cut": 255679,
+        "A_B_signed_sum": 17977,
+        "product_of_real_marginal_means": 3.0943224137717475e-09,
+        "signed_fraction_after_reopening_all_a": 0.6440599025508742
+      }
+    },
+    {
+      "N": 720720,
+      "kind": "base",
+      "eighths": 6,
+      "small_sieve": 7,
+      "prime_threshold": 24735,
+      "cofactor_cap": 29,
+      "inner": [
+        180181,
+        540539
+      ],
+      "eligible": 69120,
+      "left": 29298,
+      "right": 29298,
+      "both": 12328,
+      "cofactor_parity": [
+        11414,
+        457,
+        457,
+        0
+      ],
+      "nontrivial_example": null,
+      "max_left_multiplicity": 2,
+      "singleton": {
+        "M": 11871,
+        "distinct_q": 11805,
+        "max_q_multiplicity": 2,
+        "B_cut": 353047,
+        "A_B_signed_sum": 11871,
+        "product_of_real_marginal_means": 7.0961925300921686e-09,
+        "signed_fraction_after_reopening_all_a": 0.9629299156391953
+      }
+    },
+    {
+      "N": 1048576,
+      "kind": "base",
+      "eighths": 5,
+      "small_sieve": 5,
+      "prime_threshold": 5792,
+      "cofactor_cap": 181,
+      "inner": [
+        262145,
+        786431
+      ],
+      "eligible": 52428,
+      "left": 30251,
+      "right": 30251,
+      "both": 17360,
+      "cofactor_parity": [
+        4610,
+        4391,
+        4391,
+        3968
+      ],
+      "nontrivial_example": [
+        262259,
+        15427,
+        112331,
+        17,
+        7
+      ],
+      "max_left_multiplicity": 8,
+      "singleton": {
+        "M": 8510,
+        "distinct_q": 7456,
+        "max_q_multiplicity": 6,
+        "B_cut": 92801,
+        "A_B_signed_sum": 8510,
+        "product_of_real_marginal_means": 0.0,
+        "signed_fraction_after_reopening_all_a": 0.4902073732718894
+      }
+    },
+    {
+      "N": 1048576,
+      "kind": "base",
+      "eighths": 6,
+      "small_sieve": 7,
+      "prime_threshold": 32768,
+      "cofactor_cap": 32,
+      "inner": [
+        262145,
+        786431
+      ],
+      "eligible": 37448,
+      "left": 15143,
+      "right": 15143,
+      "both": 6042,
+      "cofactor_parity": [
+        4052,
+        944,
+        944,
+        102
+      ],
+      "nontrivial_example": [
+        360569,
+        32779,
+        40471,
+        11,
+        17
+      ],
+      "max_left_multiplicity": 3,
+      "singleton": {
+        "M": 4996,
+        "distinct_q": 4947,
+        "max_q_multiplicity": 2,
+        "B_cut": 461603,
+        "A_B_signed_sum": 4996,
+        "product_of_real_marginal_means": 0.0,
+        "signed_fraction_after_reopening_all_a": 0.8268785170473353
+      }
+    },
+    {
+      "N": 1114102,
+      "kind": "holdout",
+      "eighths": 5,
+      "small_sieve": 5,
+      "prime_threshold": 6016,
+      "cofactor_cap": 185,
+      "inner": [
+        278526,
+        835576
+      ],
+      "eligible": 49984,
+      "left": 29998,
+      "right": 29998,
+      "both": 17906,
+      "cofactor_parity": [
+        5266,
+        4527,
+        4527,
+        3586
+      ],
+      "nontrivial_example": [
+        278951,
+        9619,
+        13691,
+        29,
+        61
+      ],
+      "max_left_multiplicity": 8,
+      "singleton": {
+        "M": 9394,
+        "distinct_q": 8214,
+        "max_q_multiplicity": 5,
+        "B_cut": 290621,
+        "A_B_signed_sum": 9394,
+        "product_of_real_marginal_means": 0.0,
+        "signed_fraction_after_reopening_all_a": 0.524628616106333
+      }
+    },
+    {
+      "N": 1114102,
+      "kind": "holdout",
+      "eighths": 6,
+      "small_sieve": 7,
+      "prime_threshold": 34292,
+      "cofactor_cap": 32,
+      "inner": [
+        278526,
+        835576
+      ],
+      "eligible": 35700,
+      "left": 14862,
+      "right": 14862,
+      "both": 6072,
+      "cofactor_parity": [
+        4800,
+        629,
+        629,
+        14
+      ],
+      "nontrivial_example": [
+        448331,
+        34487,
+        39163,
+        13,
+        17
+      ],
+      "max_left_multiplicity": 2,
+      "singleton": {
+        "M": 5429,
+        "distinct_q": 5405,
+        "max_q_multiplicity": 2,
+        "B_cut": 521813,
+        "A_B_signed_sum": 5429,
+        "product_of_real_marginal_means": 3.392816071606876e-08,
+        "signed_fraction_after_reopening_all_a": 0.8941040843214756
+      }
+    },
+    {
+      "N": 1500058,
+      "kind": "holdout",
+      "eighths": 5,
+      "small_sieve": 5,
+      "prime_threshold": 7245,
+      "cofactor_cap": 207,
+      "inner": [
+        375015,
+        1125043
+      ],
+      "eligible": 63636,
+      "left": 38218,
+      "right": 38218,
+      "both": 22842,
+      "cofactor_parity": [
+        6728,
+        5724,
+        5724,
+        4666
+      ],
+      "nontrivial_example": [
+        375131,
+        12101,
+        8093,
+        31,
+        139
+      ],
+      "max_left_multiplicity": 8,
+      "singleton": {
+        "M": 12386,
+        "distinct_q": 10773,
+        "max_q_multiplicity": 6,
+        "B_cut": 423581,
+        "A_B_signed_sum": 12386,
+        "product_of_real_marginal_means": 0.0,
+        "signed_fraction_after_reopening_all_a": 0.5422467384642325
+      }
+    },
+    {
+      "N": 1500058,
+      "kind": "holdout",
+      "eighths": 6,
+      "small_sieve": 7,
+      "prime_threshold": 42862,
+      "cofactor_cap": 34,
+      "inner": [
+        375015,
+        1125043
+      ],
+      "eligible": 63636,
+      "left": 25892,
+      "right": 25892,
+      "both": 10426,
+      "cofactor_parity": [
+        6640,
+        1778,
+        1778,
+        230
+      ],
+      "nontrivial_example": [
+        481547,
+        43777,
+        78347,
+        11,
+        13
+      ],
+      "max_left_multiplicity": 3,
+      "singleton": {
+        "M": 8418,
+        "distinct_q": 8274,
+        "max_q_multiplicity": 3,
+        "B_cut": 649619,
+        "A_B_signed_sum": 8418,
+        "product_of_real_marginal_means": 0.0,
+        "signed_fraction_after_reopening_all_a": 0.8074045655093036
+      }
+    }
+  ],
+  "total_pair_checks": 126842,
+  "total_singleton_checks": 82722
+}

@@ -1,0 +1,121 @@
+[
+  {
+    "id": "BV",
+    "url": "https://mathworld.wolfram.com/Bombieri-VinogradovTheorem.html",
+    "read": "web L28–38，式 (5)–(6)",
+    "used": "CROSS §2",
+    "difference": "逐模最大值和最大端点按经典式 (6)；同页对 Li 的说明只述固定剩余数，不作反射中心输入。"
+  },
+  {
+    "id": "Large sieve",
+    "url": "https://terrytao.wordpress.com/2015/01/10/254a-notes-3-the-large-sieve-and-the-bombieri-vinogradov-theorem/",
+    "read": "web L218–221 Prop. 10，L300，L331–341，L387–400",
+    "used": "TILT §4 及 CROSS §2",
+    "difference": "本原导子大筛和经典 BV。禁带卷积的收尾及同侧平方在本稿。"
+  },
+  {
+    "id": "Weil",
+    "url": "https://www.renyi.hu/~gharcos/weil.pdf#page=1",
+    "read": "p.1 Theorem 1，web L0–25",
+    "used": "STRIP §3",
+    "difference": "核对素模完全和，平方自由合模由 CRT，截断由本稿区间 Fourier。"
+  },
+  {
+    "id": "BT",
+    "url": "https://arxiv.org/pdf/2404.01003#page=1",
+    "read": "p.1 web L16–45",
+    "used": "STRIP §4",
+    "difference": "使用经典 Brun–Titchmarsh 上界。"
+  },
+  {
+    "id": "Aquila",
+    "url": "https://hexagonmath.org/pdf/2612.00985v1#page=4",
+    "read": "pp.4–14，重点 web L320–419、L945–1013、L1109–1249",
+    "used": "STRIP §§1–2",
+    "difference": "仅条件支线。改用小粗度和所选带禁根，坏物理原始点单独计数。TILT 与 FIXED 未用。"
+  },
+  {
+    "id": "Koukoulopoulos",
+    "url": "https://arxiv.org/pdf/0905.0163#page=1",
+    "read": "p.1 摘要 web L1–12",
+    "used": "TILT §8",
+    "difference": "读问题设置，原文考察移位素数的区间除数存在计数，未据摘要断言全文范围。"
+  },
+  {
+    "id": "Granville–Koukoulopoulos–Maynard",
+    "url": "https://arxiv.org/pdf/1606.06781#page=1",
+    "read": "pp.1–4 web L24–37、L96–186",
+    "used": "TILT §8",
+    "difference": "平滑截断筛权的矩问题；未据此替代双端绝对配对。"
+  },
+  {
+    "id": "Kikuchi",
+    "url": "https://www.math.ias.edu/~pmanohar/CMU-CS-24-142.pdf#page=17",
+    "read": "pp.17–19 web L318–388、L444–491",
+    "used": "EVEN §3 探索",
+    "difference": "高阶 XOR 抬升思路；未将随机边定理用于算术确定图。"
+  },
+  {
+    "id": "Kikuchi random",
+    "url": "https://arxiv.org/pdf/2606.08597#page=1",
+    "read": "p.1 标题摘要",
+    "used": "EVEN §3 探索",
+    "difference": "随机超图参照，未作证明输入。"
+  },
+  {
+    "id": "LWW-related",
+    "url": "https://arxiv.org/pdf/2612.15815#page=1",
+    "read": "pp.1–2 web L4–22、L48–102",
+    "used": "EVEN §3 探索",
+    "difference": "固定系数相关结论，未将其套到随 N 变化的直线。"
+  },
+  {
+    "id": "X18 middle",
+    "url": "x/kg/research-middle.md",
+    "read": "M0–M7，行 1–191",
+    "used": "FIXED §§3、6；WIDE §2",
+    "difference": "已有单侧素数上中央平滑余项、最小与最大因子翻面、正筛分组。新稿把两个有号切片放在同一个绝对积中。"
+  },
+  {
+    "id": "X18 short",
+    "url": "x/kg/research-short.md",
+    "read": "行 1–55",
+    "used": "CROSS §1",
+    "difference": "对数原点与单侧符号截短为先例。"
+  },
+  {
+    "id": "X20 R19",
+    "url": "x/kg/research-mark-r19.md",
+    "read": "行 1–33",
+    "used": "CROSS §4",
+    "difference": "按素因子名称投影，与各长除数对数权区分。"
+  },
+  {
+    "id": "X54",
+    "url": "experiments/X54/MOMENTS.md",
+    "read": "§1 开头 47 行",
+    "used": "CROSS §4",
+    "difference": "短除数层上多项式与逆幂读数。"
+  },
+  {
+    "id": "X56",
+    "url": "experiments/X56/PROOF.md",
+    "read": "§1 行 1–27",
+    "used": "CROSS §4",
+    "difference": "原一侧绝对逼近障碍。"
+  },
+  {
+    "id": "X57",
+    "url": "experiments/X57/PROJECT.md",
+    "read": "§1–3 行 1–72",
+    "used": "TILT §4",
+    "difference": "短除数与另侧任意形状的乘法大筛分离；这里作用于同侧平方。"
+  },
+  {
+    "id": "X71",
+    "url": "experiments/X71/QUANTUM.md",
+    "read": "§§1–7，尤其 (Q2)–(Q6)",
+    "used": "EVEN §3 探索",
+    "difference": "时间条件化与局部测量启发。未把量子耦合结论移植为整数定理。"
+  }
+]

@@ -1,0 +1,160 @@
+{
+  "constant": {
+    "terms": 40000,
+    "integer_lower": 14210667871830759706097,
+    "integer_upper": 14210667871831072210944,
+    "denominator": 10000000000000000000000,
+    "lower": 1.421066787183076,
+    "upper": 1.4210667871831073
+  },
+  "finite": [
+    {
+      "n": 3,
+      "partitions": 3,
+      "tests": 4,
+      "ranks": [
+        1,
+        2,
+        3
+      ],
+      "low_rows": 2,
+      "rank_two": 0,
+      "hash": "4749648c496a13134ffdfa63ab230a6d808c87d67af9f63a0ae10e016e804fc3"
+    },
+    {
+      "n": 4,
+      "partitions": 5,
+      "tests": 7,
+      "ranks": [
+        1,
+        2,
+        4,
+        5
+      ],
+      "low_rows": 3,
+      "rank_two": 1,
+      "hash": "6a3d0e1a0f9128bc5fcab3f3f9c7844d8abab5645a2786b64c7f4a324a5c59ac"
+    },
+    {
+      "n": 5,
+      "partitions": 7,
+      "tests": 12,
+      "ranks": [
+        1,
+        2,
+        4,
+        6,
+        7
+      ],
+      "low_rows": 3,
+      "rank_two": 2,
+      "hash": "78dbd7391ee64421f2c9e7ee095676de4453884684c982f4dc64f344cb7470ea"
+    },
+    {
+      "n": 6,
+      "partitions": 11,
+      "tests": 19,
+      "ranks": [
+        1,
+        2,
+        4,
+        7,
+        10,
+        11
+      ],
+      "low_rows": 4,
+      "rank_two": 5,
+      "hash": "5f570708d868304dca60ab30c371eca8d4b50f6898cbb554a248336d7f4a6af8"
+    },
+    {
+      "n": 8,
+      "partitions": 22,
+      "tests": 45,
+      "ranks": [
+        1,
+        2,
+        4,
+        7,
+        12,
+        17,
+        21,
+        22
+      ],
+      "low_rows": 5,
+      "rank_two": 14,
+      "hash": "bed6e81fe0f867a7ef71e7ee2ce7a21fe707dfaf26fd07084aab417c452bc5bd"
+    },
+    {
+      "n": 10,
+      "partitions": 42,
+      "tests": 97,
+      "ranks": [
+        1,
+        2,
+        4,
+        7,
+        12,
+        19,
+        28,
+        36,
+        41,
+        42
+      ],
+      "low_rows": 6,
+      "rank_two": 30,
+      "hash": "4df33e08a5b738600463dd95ece8f5216128cd47e6d0289e425564990fef6e1a"
+    },
+    {
+      "n": 12,
+      "partitions": 77,
+      "tests": 195,
+      "ranks": [
+        1,
+        2,
+        4,
+        7,
+        12,
+        19,
+        30,
+        43,
+        58,
+        70,
+        76,
+        77
+      ],
+      "low_rows": 7,
+      "rank_two": 55,
+      "hash": "d260c6d2955ff1bc604403252152e46994abbf4ac8bc2173bcc7c693fa94d304"
+    }
+  ],
+  "midpoint": {
+    "17/33": [
+      7.963264932,
+      7.966841369
+    ],
+    "11/20": [
+      4.894947634,
+      4.894549374
+    ],
+    "3/5": [
+      2.965352616,
+      2.965518019
+    ],
+    "2/3": [
+      1.637998429,
+      1.637992803
+    ],
+    "3/4": [
+      0.789577859,
+      0.789583196
+    ],
+    "9/10": [
+      0.159861122,
+      0.159867728
+    ]
+  },
+  "midpoint_N": [
+    66,
+    132
+  ]
+}

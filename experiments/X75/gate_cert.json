@@ -1,0 +1,21 @@
+{
+  "grid": 10000,
+  "cut": 4840,
+  "t0": 320,
+  "scale": 10000000000000000000,
+  "terms": 105,
+  "nu_balanced": [
+    0.583194184,
+    0.583821029
+  ],
+  "h3_balanced": [
+    0.856426842,
+    0.857347371
+  ],
+  "h3_unbalanced_max": 0.675,
+  "h2_upper": 0.986257799,
+  "h2_upper_cell": 2548,
+  "h2_lower": 0.0,
+  "grid_digest": "22b2027572d2c029c0470c5cab48c05f2e3eec88ee19cdfc10e62df5beed998e",
+  "blocked_three_mass": 0.4264520211
+}

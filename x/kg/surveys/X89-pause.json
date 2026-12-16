@@ -1,0 +1,149 @@
+{
+  "id": "X89-pause",
+  "date": "2026-12-16",
+  "question": "逐偶数时，能否把恰三枚对三枚的未知项从素数对下界移出？",
+  "targets": [
+    "X89",
+    "rev:R0"
+  ],
+  "aliases": [
+    "Goldbach",
+    "Kloosterman fractions",
+    "reciprocal additive energy",
+    "modular hyperbola",
+    "双曲线",
+    "平衡三片",
+    "四层反例",
+    "倒数能量",
+    "逐中心",
+    "暂停交接"
+  ],
+  "queries": [
+    "Irving reciprocal energies shifted divisor correlations",
+    "Pascadi trilinear Kloosterman fractions 2026",
+    "d3 shifted convolution uniform h"
+  ],
+  "scope": "X55 到 X92 的未结分路合并收件，主项按 X89 记账。",
+  "next": "已暂停。恢复时比较双曲线与原标记在相同三片盒上的高层差值。",
+  "facts": [
+    {
+      "id": "remainder",
+      "statement": "逐偶中心 g 减固定高层偏差 R 有独立正项。R 的有号下界待证。",
+      "grade": "推过",
+      "relation": "local",
+      "locator": "DIRECT (1), HYPERBOLA (H2)",
+      "sources": [
+        "kg:research-X89",
+        "paper:X89-bc",
+        "paper:X89-irv",
+        "paper:X89-ford"
+      ]
+    },
+    {
+      "id": "capacity",
+      "statement": "扩域后有限整数证书给遗漏质量小于 .170141528。",
+      "grade": "证过",
+      "relation": "local",
+      "locator": "box_bound.jsonl，网格 8192",
+      "sources": [
+        "kg:research-X89"
+      ]
+    },
+    {
+      "id": "scopes",
+      "statement": "按轮次分开判断前提。保留全部归档入口，题录、同名误中及第二手来源不作为推论。",
+      "grade": "灵感",
+      "relation": "lead",
+      "locator": "附带题录与 reading_log",
+      "sources": [
+        "kg:research-X89",
+        "paper:X89-irv",
+        "paper:X89-bc",
+        "paper:X89-ford",
+        "paper:X89-pas",
+        "paper:X89-walsh",
+        "paper:X89-index-1",
+        "paper:X89-index-4",
+        "paper:X89-index-5",
+        "paper:X89-index-7",
+        "paper:X89-index-11",
+        "paper:X89-index-14",
+        "paper:X89-index-23",
+        "paper:X89-index-24",
+        "paper:X89-index-25",
+        "paper:X89-index-28",
+        "paper:X89-index-29",
+        "paper:X89-index-30",
+        "paper:X89-index-32",
+        "paper:X89-index-33",
+        "paper:X54-index-161",
+        "paper:X54-p",
+        "paper:X54-s",
+        "paper:X54-index-264",
+        "paper:X51-prf-tt",
+        "paper:X57-odd27",
+        "paper:X51-clone-check-10",
+        "paper:Hughes-shift12",
+        "paper:Lichtman-chowla",
+        "paper:DRZ-inverse",
+        "paper:X50-gpy",
+        "paper:X39-e22",
+        "paper:X51-sim-fm-history",
+        "paper:X57-licht",
+        "paper:GWX-ratios"
+      ]
+    }
+  ],
+  "reading_log": {
+    "read": [
+      "paper:X89-irv",
+      "paper:X89-bc",
+      "paper:X89-ford",
+      "paper:X89-pas",
+      "paper:X89-walsh"
+    ],
+    "reused": [
+      "paper:X54-index-161",
+      "paper:X54-p",
+      "paper:X54-s",
+      "paper:X54-index-264",
+      "paper:X51-prf-tt",
+      "paper:X57-odd27",
+      "paper:X51-clone-check-10",
+      "paper:Hughes-shift12",
+      "paper:Lichtman-chowla",
+      "paper:DRZ-inverse",
+      "paper:X50-gpy",
+      "paper:X39-e22",
+      "paper:X51-sim-fm-history",
+      "paper:X57-licht",
+      "paper:GWX-ratios"
+    ],
+    "pending": [
+      "paper:X89-index-1",
+      "paper:X89-index-4",
+      "paper:X89-index-5",
+      "paper:X89-index-7",
+      "paper:X89-index-11",
+      "paper:X89-index-14",
+      "paper:X89-index-23",
+      "paper:X89-index-24",
+      "paper:X89-index-25",
+      "paper:X89-index-28",
+      "paper:X89-index-29",
+      "paper:X89-index-30",
+      "paper:X89-index-32",
+      "paper:X89-index-33"
+    ]
+  },
+  "reading_notes": {
+    "excluded": [
+      "固定 h 的 d3 前例不直接给随 N 变化的分盒幂节省。",
+      "Pascadi 定理 1.2 中的小频率不直接覆盖大参数中心。"
+    ],
+    "pending": [
+      "HYPERBOLA 在四层系统内的实现。",
+      "X83 最后两份谱估计的独立复核。"
+    ]
+  }
+}

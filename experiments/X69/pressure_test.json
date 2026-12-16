@@ -1,0 +1,71 @@
+{
+  "adaptive_residues": {
+    "actual_distinct_cov": "-362601/55190041",
+    "incorrect_independent_cov": "0",
+    "low_records": 16,
+    "period": 445740,
+    "repeated_root_cov": "6925248/55190041",
+    "survival": {
+      "1": "6336/7429",
+      "2": "315/437",
+      "3": "4480/7429"
+    }
+  },
+  "closed_walks": {
+    "counts": {
+      "no_singleton": 288,
+      "singleton": 192
+    },
+    "edges": [
+      [
+        0,
+        1
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        1
+      ]
+    ],
+    "trace_centered_times_3": "2736"
+  },
+  "integer_collision": {
+    "Q": 328209676,
+    "T": 13,
+    "b0": 229,
+    "b1": 331,
+    "b2": 433,
+    "c": 17,
+    "common_factor": 2127,
+    "common_root": "75160015804/17",
+    "m1": 920991,
+    "m2": 487083,
+    "prime_witness": 709,
+    "u": 314695235
+  },
+  "power_budget": {
+    "candidate_full_B_exponent": -0.058647126263037475,
+    "degree_removal_L_power": -4e-05,
+    "far_band_nonempty_requires_loglogN_over": 1681124283151.8264,
+    "fine_kernel_sampling_L_power": -0.015,
+    "integrable_tail_C4_power": -0.10903548889591241,
+    "main_terminal_budget_relative": -0.0029999997400000002,
+    "record_power": 0.1,
+    "record_tail_power": 0.6,
+    "second_representation_power": -0.02,
+    "tilted_total_B_exponent": -1.8739570299520256e-05,
+    "total_cutoff_L_budget_relative": -3.998e-08,
+    "trace_CRT_modulus_N_exponent": 0.00039999999999999996,
+    "trace_after_root_L_power": -6.000000000000001e-05,
+    "trace_order": 2000,
+    "trace_oversize_N_exponent": 0.0007999999999999999
+  },
+  "status": "ok"
+}

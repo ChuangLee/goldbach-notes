@@ -1,0 +1,231 @@
+{
+  "C": 1.4210667872,
+  "exact": [
+    {
+      "D": 30,
+      "exact_coefficients_checked": 30,
+      "exact_crt": "28867395998212633/111202862295259735",
+      "integer_decimal": 0.2601986894,
+      "integer_fraction_sizes": [
+        145,
+        147
+      ],
+      "p_cut": 15,
+      "squarefree_extra": 0.0030100732
+    },
+    {
+      "D": 60,
+      "exact_coefficients_checked": 60,
+      "exact_crt": "117251825851691484074751239579734398818377290423149617/293463316514265374698341501420706498229441569184123465",
+      "integer_decimal": 0.399136402,
+      "integer_fraction_sizes": [
+        316,
+        317
+      ],
+      "p_cut": 60,
+      "squarefree_extra": 0.0136516488
+    },
+    {
+      "D": 84,
+      "exact_coefficients_checked": 84,
+      "exact_crt": "3076785890884676759638968476047069546/14311767077653879686390307782465548095",
+      "integer_decimal": 0.2143409158,
+      "integer_fraction_sizes": [
+        589,
+        591
+      ],
+      "p_cut": 28,
+      "squarefree_extra": 0.0022864245
+    }
+  ],
+  "grid": [
+    {
+      "D": 1024,
+      "b0_estimate": 0.02971445,
+      "dense_size": 12,
+      "rows": [
+        {
+          "asymptotic_drop": 0.0,
+          "constraints": 173,
+          "cost": 2.40279209,
+          "divisor": 1,
+          "drop": 0.0,
+          "inferred_C": 0.43700547
+        },
+        {
+          "asymptotic_drop": 0.69314718,
+          "constraints": 98,
+          "cost": 1.66704769,
+          "divisor": 2,
+          "drop": 0.7357444,
+          "inferred_C": 0.39440825
+        },
+        {
+          "asymptotic_drop": 0.89587973,
+          "constraints": 69,
+          "cost": 1.43937492,
+          "divisor": 3,
+          "drop": 0.96341717,
+          "inferred_C": 0.36946803
+        },
+        {
+          "asymptotic_drop": 1.10020998,
+          "constraints": 47,
+          "cost": 1.24941162,
+          "divisor": 5,
+          "drop": 1.15338047,
+          "inferred_C": 0.38383498
+        },
+        {
+          "asymptotic_drop": 1.31833238,
+          "constraints": 27,
+          "cost": 1.05860723,
+          "divisor": 10,
+          "drop": 1.34418486,
+          "inferred_C": 0.41115298
+        }
+      ]
+    },
+    {
+      "D": 16384,
+      "b0_estimate": 0.02995146,
+      "dense_size": 32,
+      "rows": [
+        {
+          "asymptotic_drop": 0.0,
+          "constraints": 1901,
+          "cost": 2.92663604,
+          "divisor": 1,
+          "drop": 0.0,
+          "inferred_C": 0.62414017
+        },
+        {
+          "asymptotic_drop": 0.69314718,
+          "constraints": 1029,
+          "cost": 2.14432271,
+          "divisor": 2,
+          "drop": 0.78231333,
+          "inferred_C": 0.53497402
+        },
+        {
+          "asymptotic_drop": 0.89587973,
+          "constraints": 722,
+          "cost": 1.90359451,
+          "divisor": 3,
+          "drop": 1.02304153,
+          "inferred_C": 0.49697838
+        },
+        {
+          "asymptotic_drop": 1.10020998,
+          "constraints": 463,
+          "cost": 1.66160995,
+          "divisor": 5,
+          "drop": 1.26502609,
+          "inferred_C": 0.45932406
+        },
+        {
+          "asymptotic_drop": 1.31833238,
+          "constraints": 260,
+          "cost": 1.42353956,
+          "divisor": 10,
+          "drop": 1.50309648,
+          "inferred_C": 0.43937607
+        }
+      ]
+    },
+    {
+      "D": 131072,
+      "b0_estimate": 0.02993014,
+      "dense_size": 73,
+      "rows": [
+        {
+          "asymptotic_drop": 0.0,
+          "constraints": 12252,
+          "cost": 3.2174439,
+          "divisor": 1,
+          "drop": 0.0,
+          "inferred_C": 0.72081334
+        },
+        {
+          "asymptotic_drop": 0.69314718,
+          "constraints": 6543,
+          "cost": 2.43351595,
+          "divisor": 2,
+          "drop": 0.78392795,
+          "inferred_C": 0.63003256
+        },
+        {
+          "asymptotic_drop": 0.89587973,
+          "constraints": 4552,
+          "cost": 2.18765776,
+          "divisor": 3,
+          "drop": 1.02978614,
+          "inferred_C": 0.58690693
+        },
+        {
+          "asymptotic_drop": 1.10020998,
+          "constraints": 2882,
+          "cost": 1.93507995,
+          "divisor": 5,
+          "drop": 1.28236395,
+          "inferred_C": 0.53865937
+        },
+        {
+          "asymptotic_drop": 1.31833238,
+          "constraints": 1560,
+          "cost": 1.66966247,
+          "divisor": 10,
+          "drop": 1.54778143,
+          "inferred_C": 0.49136428
+        }
+      ]
+    },
+    {
+      "D": 1048576,
+      "b0_estimate": 0.029938,
+      "dense_size": 173,
+      "rows": [
+        {
+          "asymptotic_drop": 0.0,
+          "constraints": 82026,
+          "cost": 3.4562845,
+          "divisor": 1,
+          "drop": 0.0,
+          "inferred_C": 0.79712715
+        },
+        {
+          "asymptotic_drop": 0.69314718,
+          "constraints": 43391,
+          "cost": 2.67503792,
+          "divisor": 2,
+          "drop": 0.78124658,
+          "inferred_C": 0.70902775
+        },
+        {
+          "asymptotic_drop": 0.89587973,
+          "constraints": 29940,
+          "cost": 2.42649406,
+          "divisor": 3,
+          "drop": 1.02979044,
+          "inferred_C": 0.66321644
+        },
+        {
+          "asymptotic_drop": 1.10020998,
+          "constraints": 18782,
+          "cost": 2.16949097,
+          "divisor": 5,
+          "drop": 1.28679353,
+          "inferred_C": 0.6105436
+        },
+        {
+          "asymptotic_drop": 1.31833238,
+          "constraints": 10013,
+          "cost": 1.89321672,
+          "divisor": 10,
+          "drop": 1.56306778,
+          "inferred_C": 0.55239174
+        }
+      ]
+    }
+  ]
+}

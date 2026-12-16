@@ -1,0 +1,103 @@
+{
+  "status": "数值",
+  "refs": [
+    "Selberg",
+    "Tul-AP",
+    "Mertens"
+  ],
+  "tests": [
+    {
+      "P": 27011,
+      "phi": 8,
+      "arithmetic_aux": 11,
+      "seed": [
+        18972,
+        23307
+      ],
+      "attempts": 1,
+      "minimal_choice_square_loss": 56.875,
+      "new_square_loss": 0.875,
+      "threshold": 16,
+      "max_p": 1289,
+      "distinct_targets": 8,
+      "n": 15,
+      "Q": 30,
+      "queries": 4,
+      "all_inputs": 16384,
+      "hit_histogram": [
+        2833,
+        6419,
+        5270,
+        1659,
+        203
+      ],
+      "one_hit": 5691,
+      "any_hit": 13551,
+      "raw_restricted": 21900,
+      "uniform_reference": 21915.0,
+      "ratio": 0.999315537303217
+    },
+    {
+      "P": 9261013,
+      "phi": 48,
+      "arithmetic_aux": 13,
+      "seed": [
+        770233,
+        4328721
+      ],
+      "attempts": 1,
+      "minimal_choice_square_loss": 3191.3125,
+      "new_square_loss": 77.3125,
+      "threshold": 106,
+      "max_p": 14731,
+      "distinct_targets": 46,
+      "n": 18,
+      "Q": 210,
+      "queries": 4,
+      "all_inputs": 131072,
+      "hit_histogram": [
+        23544,
+        52285,
+        40834,
+        12945,
+        1464
+      ],
+      "one_hit": 44663,
+      "any_hit": 107528,
+      "raw_restricted": 168708,
+      "uniform_reference": 168455.0,
+      "ratio": 1.0015018847763497
+    },
+    {
+      "P": 12326391017,
+      "phi": 480,
+      "arithmetic_aux": 17,
+      "seed": [
+        1928789537,
+        1543039759
+      ],
+      "attempts": 1,
+      "minimal_choice_square_loss": 360633.78125,
+      "new_square_loss": 1053.78125,
+      "threshold": 1156,
+      "max_p": 498409,
+      "distinct_targets": 438,
+      "n": 21,
+      "Q": 2310,
+      "queries": 4,
+      "all_inputs": 1048576,
+      "hit_histogram": [
+        217144,
+        424482,
+        302683,
+        93709,
+        10558
+      ],
+      "one_hit": 338359,
+      "any_hit": 831432,
+      "raw_restricted": 1035196,
+      "uniform_reference": 1034735.625,
+      "ratio": 1.0004449204114336
+    }
+  ]
+}

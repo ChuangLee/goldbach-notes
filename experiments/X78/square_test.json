@@ -1,0 +1,800 @@
+{
+  "smooth": {
+    "d": "19/100",
+    "D": "49/200",
+    "w": "1/100",
+    "gap_rational": "4136106506600249/24103053950976000",
+    "max_error_h": 2.7412280701754384e-06,
+    "max_error_l": 2.1258503401360544e-06,
+    "c_approx": 5.215623010703688,
+    "c_exact": [
+      5.215565300639053,
+      5.215623010703688
+    ],
+    "c_l_approx": 4.053044409602718,
+    "mixed_inner": 4.06320075925245,
+    "symmetry_residual": 2.220446049250313e-16,
+    "shift_approx": 16.771477368374427,
+    "shift_exact": [
+      16.770990803952028,
+      16.771477368374427
+    ],
+    "mixed_shift_approx": 15.420094667512954,
+    "mixed_shift_exact": [
+      15.418619786414894,
+      15.421136968863303
+    ]
+  },
+  "near": {
+    "d": "124999/500000",
+    "D": "4249967/16500000",
+    "w": "1/1000000",
+    "gap_rational": "4136106506600249/24103053950976000",
+    "max_error_h": 2.0833500001333344e-10,
+    "max_error_l": 2.0220745243433656e-10,
+    "c_approx": 4.00002925459717,
+    "c_exact": [
+      4.000029251263784,
+      4.00002925459717
+    ],
+    "c_l_approx": 3.8823805002158527,
+    "mixed_inner": 3.8823817542874948,
+    "symmetry_residual": 1.1102230246251565e-16,
+    "shift_approx": 8.00017552843885,
+    "shift_exact": [
+      8.000175508438335,
+      8.00017552843885
+    ],
+    "mixed_shift_approx": 7.986334299034521,
+    "mixed_shift_exact": [
+      7.986334198525396,
+      7.986334379588597
+    ]
+  },
+  "derivative": [
+    {
+      "j": 0,
+      "k": "1",
+      "log10_T_div_k": 2.0445527894223043,
+      "T_next_over_T": 53333.33333333333,
+      "log_of_normalized": 4.331565464296395
+    },
+    {
+      "j": 1,
+      "k": "2",
+      "log10_T_div_k": 3.3857757586792836,
+      "T_next_over_T": 383999.99999999994,
+      "log_of_normalized": 7.1826469308023455
+    },
+    {
+      "j": 2,
+      "k": "4",
+      "log10_T_div_k": 4.373263983687853,
+      "T_next_over_T": 1024000.0,
+      "log_of_normalized": 9.12331449455666
+    },
+    {
+      "j": 4,
+      "k": "16",
+      "log10_T_div_k": 5.406584110233737,
+      "T_next_over_T": 2053475.935828877,
+      "log_of_normalized": 10.976168179275756
+    },
+    {
+      "j": 8,
+      "k": "256",
+      "log10_T_div_k": 5.733842442322619,
+      "T_next_over_T": 1258242.8834732745,
+      "log_of_normalized": 11.890513401064325
+    },
+    {
+      "j": 16,
+      "k": "65536",
+      "log10_T_div_k": 4.6360267198968845,
+      "T_next_over_T": 57149.570849727,
+      "log_of_normalized": 12.14088669157674
+    },
+    {
+      "j": 24,
+      "k": "16777216",
+      "log10_T_div_k": 2.9564886609295735,
+      "T_next_over_T": 1007.3184066428161,
+      "log_of_normalized": 12.196935383972152
+    },
+    {
+      "j": 32,
+      "k": "4294967296",
+      "log10_T_div_k": 1.0590027063444558,
+      "T_next_over_T": 11.724270876127663,
+      "log_of_normalized": 12.22226169403112
+    },
+    {
+      "j": 40,
+      "k": "1099511627776",
+      "log10_T_div_k": -0.9553055377417343,
+      "T_next_over_T": 0.10787640348993426,
+      "log_of_normalized": 12.236748797809684
+    },
+    {
+      "j": 48,
+      "k": "281474976710656",
+      "log10_T_div_k": -3.0427444903849503,
+      "T_next_over_T": 0.0008530065542799957,
+      "log_of_normalized": 12.246134200222313
+    },
+    {
+      "j": 56,
+      "k": "72057594037927936",
+      "log10_T_div_k": -5.180341260289968,
+      "T_next_over_T": 6.067166768985998e-06,
+      "log_of_normalized": 12.252710468177328
+    },
+    {
+      "j": 64,
+      "k": "18446744073709551616",
+      "log10_T_div_k": -7.354500815214687,
+      "T_next_over_T": 3.990753040528094e-08,
+      "log_of_normalized": 12.257574961198573
+    }
+  ],
+  "projected": [
+    {
+      "extended": false,
+      "n": 20,
+      "m": 10,
+      "seed": 671,
+      "sharp": "8",
+      "min_perturbation": "1027/32000"
+    },
+    {
+      "extended": true,
+      "n": 34,
+      "m": 33,
+      "seed": 672,
+      "sharp": "2308/289",
+      "min_perturbation": "2285/574992"
+    }
+  ],
+  "sieve": [
+    {
+      "N": 120,
+      "R": 70,
+      "period": 30030,
+      "accepted": 3960,
+      "average_square": "180/1147"
+    },
+    {
+      "N": 128,
+      "R": 70,
+      "period": 30030,
+      "accepted": 1485,
+      "average_square": "1485/22666"
+    },
+    {
+      "N": 182,
+      "R": 70,
+      "period": 30030,
+      "accepted": 1944,
+      "average_square": "54/707"
+    },
+    {
+      "N": 210,
+      "R": 70,
+      "period": 30030,
+      "accepted": 4752,
+      "average_square": "9/50"
+    }
+  ],
+  "real": [
+    {
+      "N": 8192,
+      "lo": 2048,
+      "hi": 6144,
+      "prime_pairs": 70,
+      "shifted_prime_pairs": 92,
+      "gN": 1.0509692098609185,
+      "shortcut": {
+        "x": 2049,
+        "k": 2,
+        "W": 0.5358107126057846,
+        "square_inside": 0.9281711351037895
+      },
+      "tests": [
+        {
+          "mixed": false,
+          "total": 13.598318037210907,
+          "PW": 4.315104708553529,
+          "WP": 4.315104708553531,
+          "actual_subtraction": 4.968108620103849,
+          "asymptotic_target": 16.771477368374427,
+          "shifted_Q": 6.069320908893566,
+          "cutoffs": [
+            {
+              "K": 2,
+              "Q": 2.8133221452667354,
+              "discarded": 3.2057556846980266,
+              "algebra_residual": -3.2057556846980324,
+              "with_asymptotic_constant": -13.958155223107692
+            },
+            {
+              "K": 3,
+              "Q": 5.830115468402796,
+              "discarded": 0.18896236156196566,
+              "algebra_residual": -0.18896236156197177,
+              "with_asymptotic_constant": -10.941361899971632
+            },
+            {
+              "K": 4,
+              "Q": 6.0187491211233475,
+              "discarded": 0.000328708841414163,
+              "algebra_residual": -0.00032870884142011114,
+              "with_asymptotic_constant": -10.75272824725108
+            },
+            {
+              "K": 5,
+              "Q": 6.019077829964761,
+              "discarded": 0.0,
+              "algebra_residual": -6.439293542825908e-15,
+              "with_asymptotic_constant": -10.752399538409666
+            },
+            {
+              "K": 6,
+              "Q": 6.019077829964761,
+              "discarded": 0.0,
+              "algebra_residual": -6.439293542825908e-15,
+              "with_asymptotic_constant": -10.752399538409666
+            },
+            {
+              "K": 7,
+              "Q": 6.019077829964761,
+              "discarded": 0.0,
+              "algebra_residual": -6.439293542825908e-15,
+              "with_asymptotic_constant": -10.752399538409666
+            }
+          ]
+        },
+        {
+          "mixed": true,
+          "total": 13.45613163096881,
+          "PW": 4.315104708553529,
+          "WP": 4.315104708553531,
+          "actual_subtraction": 4.825922213861752,
+          "asymptotic_target": 15.420094667512954,
+          "shifted_Q": 5.951825103490331,
+          "cutoffs": [
+            {
+              "K": 2,
+              "Q": 2.782627834827364,
+              "discarded": 3.0942635888953167,
+              "algebra_residual": -3.0942635888953065,
+              "with_asymptotic_constant": -12.63746683268559
+            },
+            {
+              "K": 3,
+              "Q": 5.702208846452011,
+              "discarded": 0.1746825772706687,
+              "algebra_residual": -0.17468257727065883,
+              "with_asymptotic_constant": -9.717885821060943
+            },
+            {
+              "K": 4,
+              "Q": 5.876743863845053,
+              "discarded": 0.00014755987762666813,
+              "algebra_residual": -0.000147559877617498,
+              "with_asymptotic_constant": -9.543350803667902
+            },
+            {
+              "K": 5,
+              "Q": 5.87689142372268,
+              "discarded": 0.0,
+              "algebra_residual": 9.547918011776346e-15,
+              "with_asymptotic_constant": -9.543203243790273
+            },
+            {
+              "K": 6,
+              "Q": 5.87689142372268,
+              "discarded": 0.0,
+              "algebra_residual": 9.547918011776346e-15,
+              "with_asymptotic_constant": -9.543203243790273
+            },
+            {
+              "K": 7,
+              "Q": 5.87689142372268,
+              "discarded": 0.0,
+              "algebra_residual": 9.547918011776346e-15,
+              "with_asymptotic_constant": -9.543203243790273
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "N": 65536,
+      "lo": 16384,
+      "hi": 49152,
+      "prime_pairs": 408,
+      "shifted_prime_pairs": 876,
+      "gN": 1.1598989836753106,
+      "shortcut": {
+        "x": 16385,
+        "k": 3,
+        "W": 0.7167045017143931,
+        "square_inside": 0.9764635368622783
+      },
+      "tests": [
+        {
+          "mixed": false,
+          "total": 15.018089602871237,
+          "PW": 4.328637597401386,
+          "WP": 4.328637597401381,
+          "actual_subtraction": 6.360814408068469,
+          "asymptotic_target": 16.771477368374427,
+          "shifted_Q": 10.273439252976592,
+          "cutoffs": [
+            {
+              "K": 2,
+              "Q": 3.397768460578134,
+              "discarded": 4.122944931165702,
+              "algebra_residual": -4.122944931165646,
+              "with_asymptotic_constant": -13.373708907796292
+            },
+            {
+              "K": 3,
+              "Q": 7.072038742784264,
+              "discarded": 0.4486746489595727,
+              "algebra_residual": -0.4486746489595155,
+              "with_asymptotic_constant": -9.699438625590162
+            },
+            {
+              "K": 4,
+              "Q": 7.513522518397336,
+              "discarded": 0.007190873346500999,
+              "algebra_residual": -0.007190873346444082,
+              "with_asymptotic_constant": -9.257954849977091
+            },
+            {
+              "K": 5,
+              "Q": 7.52046501297655,
+              "discarded": 0.0002483787672866412,
+              "algebra_residual": -0.0002483787672296067,
+              "with_asymptotic_constant": -9.251012355397876
+            },
+            {
+              "K": 6,
+              "Q": 7.520713391743837,
+              "discarded": 0.0,
+              "algebra_residual": 5.728750807065808e-14,
+              "with_asymptotic_constant": -9.25076397663059
+            },
+            {
+              "K": 7,
+              "Q": 7.520713391743837,
+              "discarded": 0.0,
+              "algebra_residual": 5.728750807065808e-14,
+              "with_asymptotic_constant": -9.25076397663059
+            }
+          ]
+        },
+        {
+          "mixed": true,
+          "total": 14.81369541190973,
+          "PW": 4.328637597401385,
+          "WP": 4.328637597401381,
+          "actual_subtraction": 6.156420217106964,
+          "asymptotic_target": 15.420094667512954,
+          "shifted_Q": 10.047651413180795,
+          "cutoffs": [
+            {
+              "K": 2,
+              "Q": 3.3627437850922437,
+              "discarded": 3.9535754156900875,
+              "algebra_residual": -3.953575415690031,
+              "with_asymptotic_constant": -12.05735088242071
+            },
+            {
+              "K": 3,
+              "Q": 6.900296331177681,
+              "discarded": 0.41602286960464907,
+              "algebra_residual": -0.416022869604594,
+              "with_asymptotic_constant": -8.519798336335274
+            },
+            {
+              "K": 4,
+              "Q": 7.307604035985011,
+              "discarded": 0.008715164797319642,
+              "algebra_residual": -0.008715164797263864,
+              "with_asymptotic_constant": -8.112490631527944
+            },
+            {
+              "K": 5,
+              "Q": 7.315945669129937,
+              "discarded": 0.0003735316523925587,
+              "algebra_residual": -0.00037353165233744434,
+              "with_asymptotic_constant": -8.104148998383017
+            },
+            {
+              "K": 6,
+              "Q": 7.3163192007823294,
+              "discarded": 0.0,
+              "algebra_residual": 5.46229728115577e-14,
+              "with_asymptotic_constant": -8.103775466730625
+            },
+            {
+              "K": 7,
+              "Q": 7.3163192007823294,
+              "discarded": 0.0,
+              "algebra_residual": 5.46229728115577e-14,
+              "with_asymptotic_constant": -8.103775466730625
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "N": 200002,
+      "lo": 50001,
+      "hi": 150001,
+      "prime_pairs": 1096,
+      "shifted_prime_pairs": 2392,
+      "gN": 1.1129431775892171,
+      "shortcut": {
+        "x": 50001,
+        "k": 3,
+        "W": 0.1834742494154012,
+        "square_inside": 0.7516648613230225
+      },
+      "tests": [
+        {
+          "mixed": false,
+          "total": 13.869056402405151,
+          "PW": 3.927846668133883,
+          "WP": 3.927846668133887,
+          "actual_subtraction": 6.013363066137381,
+          "asymptotic_target": 16.771477368374427,
+          "shifted_Q": 10.211325540804793,
+          "cutoffs": [
+            {
+              "K": 2,
+              "Q": 3.0845996335113095,
+              "discarded": 4.041706610215352,
+              "algebra_residual": -4.0417066102152885,
+              "with_asymptotic_constant": -13.686877734863117
+            },
+            {
+              "K": 3,
+              "Q": 6.567044565647249,
+              "discarded": 0.5592616780794121,
+              "algebra_residual": -0.5592616780793489,
+              "with_asymptotic_constant": -10.204432802727178
+            },
+            {
+              "K": 4,
+              "Q": 7.118242087090623,
+              "discarded": 0.008064156636037628,
+              "algebra_residual": -0.008064156635974928,
+              "with_asymptotic_constant": -9.653235281283804
+            },
+            {
+              "K": 5,
+              "Q": 7.126306243726661,
+              "discarded": 0.0,
+              "algebra_residual": 6.261657858885883e-14,
+              "with_asymptotic_constant": -9.645171124647767
+            },
+            {
+              "K": 6,
+              "Q": 7.126306243726661,
+              "discarded": 0.0,
+              "algebra_residual": 6.261657858885883e-14,
+              "with_asymptotic_constant": -9.645171124647767
+            },
+            {
+              "K": 7,
+              "Q": 7.126306243726661,
+              "discarded": 0.0,
+              "algebra_residual": 6.261657858885883e-14,
+              "with_asymptotic_constant": -9.645171124647767
+            }
+          ]
+        },
+        {
+          "mixed": true,
+          "total": 13.592446387396478,
+          "PW": 3.9278466681338835,
+          "WP": 3.927846668133887,
+          "actual_subtraction": 5.736753051128709,
+          "asymptotic_target": 15.420094667512954,
+          "shifted_Q": 9.907034825983313,
+          "cutoffs": [
+            {
+              "K": 2,
+              "Q": 3.052321905794715,
+              "discarded": 3.797374322923255,
+              "algebra_residual": -3.797374322923211,
+              "with_asymptotic_constant": -12.36777276171824
+            },
+            {
+              "K": 3,
+              "Q": 6.377212552390032,
+              "discarded": 0.47248367632793753,
+              "algebra_residual": -0.4724836763278941,
+              "with_asymptotic_constant": -9.042882115122922
+            },
+            {
+              "K": 4,
+              "Q": 6.845171999512446,
+              "discarded": 0.00452422920552375,
+              "algebra_residual": -0.004524229205479902,
+              "with_asymptotic_constant": -8.574922668000507
+            },
+            {
+              "K": 5,
+              "Q": 6.849696228717969,
+              "discarded": 0.0,
+              "algebra_residual": 4.3076653355456074e-14,
+              "with_asymptotic_constant": -8.570398438794985
+            },
+            {
+              "K": 6,
+              "Q": 6.849696228717969,
+              "discarded": 0.0,
+              "algebra_residual": 4.3076653355456074e-14,
+              "with_asymptotic_constant": -8.570398438794985
+            },
+            {
+              "K": 7,
+              "Q": 6.849696228717969,
+              "discarded": 0.0,
+              "algebra_residual": 4.3076653355456074e-14,
+              "with_asymptotic_constant": -8.570398438794985
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "N": 294912,
+      "lo": 73728,
+      "hi": 221184,
+      "prime_pairs": 2754,
+      "shifted_prime_pairs": 1373,
+      "gN": 1.1218845770514072,
+      "shortcut": {
+        "x": 73730,
+        "k": 4,
+        "W": 0.0008192205984663402,
+        "square_inside": 0.4356445317780026
+      },
+      "tests": [
+        {
+          "mixed": false,
+          "total": 12.674793386558141,
+          "PW": 3.852224302983718,
+          "WP": 3.852224302983705,
+          "actual_subtraction": 4.970344780590717,
+          "asymptotic_target": 16.771477368374427,
+          "shifted_Q": 4.051010424313296,
+          "cutoffs": [
+            {
+              "K": 2,
+              "Q": 2.9203886723427632,
+              "discarded": 3.1718406852997774,
+              "algebra_residual": -3.1718406852993613,
+              "with_asymptotic_constant": -13.851088696031663
+            },
+            {
+              "K": 3,
+              "Q": 5.76705279728859,
+              "discarded": 0.32517656035394993,
+              "algebra_residual": -0.32517656035353415,
+              "with_asymptotic_constant": -11.004424571085837
+            },
+            {
+              "K": 4,
+              "Q": 6.087669397170187,
+              "discarded": 0.00455996047235259,
+              "algebra_residual": -0.0045599604719370745,
+              "with_asymptotic_constant": -10.683807971204239
+            },
+            {
+              "K": 5,
+              "Q": 6.092196167293451,
+              "discarded": 3.3190349089230856e-05,
+              "algebra_residual": -3.319034867388382e-05,
+              "with_asymptotic_constant": -10.679281201080975
+            },
+            {
+              "K": 6,
+              "Q": 6.092229357642539,
+              "discarded": 0.0,
+              "algebra_residual": 4.147793219999585e-13,
+              "with_asymptotic_constant": -10.679248010731888
+            },
+            {
+              "K": 7,
+              "Q": 6.092229357642539,
+              "discarded": 0.0,
+              "algebra_residual": 4.147793219999585e-13,
+              "with_asymptotic_constant": -10.679248010731888
+            }
+          ]
+        },
+        {
+          "mixed": true,
+          "total": 12.535006679322137,
+          "PW": 3.852224302983718,
+          "WP": 3.852224302983705,
+          "actual_subtraction": 4.830558073354715,
+          "asymptotic_target": 15.420094667512954,
+          "shifted_Q": 3.922288282292719,
+          "cutoffs": [
+            {
+              "K": 2,
+              "Q": 2.8981057361175893,
+              "discarded": 3.054336914288652,
+              "algebra_residual": -3.054336914288533,
+              "with_asymptotic_constant": -12.521988931395365
+            },
+            {
+              "K": 3,
+              "Q": 5.6559354760348075,
+              "discarded": 0.2965071743714341,
+              "algebra_residual": -0.2965071743713148,
+              "with_asymptotic_constant": -9.764159191478146
+            },
+            {
+              "K": 4,
+              "Q": 5.947596752786533,
+              "discarded": 0.004845897619707576,
+              "algebra_residual": -0.004845897619588868,
+              "with_asymptotic_constant": -9.472497914726421
+            },
+            {
+              "K": 5,
+              "Q": 5.952392552571134,
+              "discarded": 5.009783510661445e-05,
+              "algebra_residual": -5.009783498799436e-05,
+              "with_asymptotic_constant": -9.467702114941819
+            },
+            {
+              "K": 6,
+              "Q": 5.952442650406241,
+              "discarded": 0.0,
+              "algebra_residual": 1.1901590823981678e-13,
+              "with_asymptotic_constant": -9.467652017106712
+            },
+            {
+              "K": 7,
+              "Q": 5.952442650406241,
+              "discarded": 0.0,
+              "algebra_residual": 1.1901590823981678e-13,
+              "with_asymptotic_constant": -9.467652017106712
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "N": 600006,
+      "lo": 150002,
+      "hi": 450004,
+      "prime_pairs": 5610,
+      "shifted_prime_pairs": 2558,
+      "gN": 1.1280579023727428,
+      "shortcut": {
+        "x": 150002,
+        "k": 3,
+        "W": 0.07827543066175978,
+        "square_inside": 0.481279501982962
+      },
+      "tests": [
+        {
+          "mixed": false,
+          "total": 11.94525295472712,
+          "PW": 3.596909784186161,
+          "WP": 3.5969097841861752,
+          "actual_subtraction": 4.751433386354785,
+          "asymptotic_target": 16.771477368374427,
+          "shifted_Q": 3.853960844339036,
+          "cutoffs": [
+            {
+              "K": 2,
+              "Q": 2.7394039516078057,
+              "discarded": 3.140087337119798,
+              "algebra_residual": -3.140087337119722,
+              "with_asymptotic_constant": -14.032073416766622
+            },
+            {
+              "K": 3,
+              "Q": 5.492321547176973,
+              "discarded": 0.38716974155063105,
+              "algebra_residual": -0.3871697415505553,
+              "with_asymptotic_constant": -11.279155821197454
+            },
+            {
+              "K": 4,
+              "Q": 5.873521633800099,
+              "discarded": 0.005969654927504155,
+              "algebra_residual": -0.005969654927429069,
+              "with_asymptotic_constant": -10.897955734574328
+            },
+            {
+              "K": 5,
+              "Q": 5.879482503458897,
+              "discarded": 8.785268706169198e-06,
+              "algebra_residual": -8.785268630795429e-06,
+              "with_asymptotic_constant": -10.89199486491553
+            },
+            {
+              "K": 6,
+              "Q": 5.8794912887276025,
+              "discarded": 0.0,
+              "algebra_residual": 7.460698725481052e-14,
+              "with_asymptotic_constant": -10.891986079646824
+            },
+            {
+              "K": 7,
+              "Q": 5.8794912887276025,
+              "discarded": 0.0,
+              "algebra_residual": 7.460698725481052e-14,
+              "with_asymptotic_constant": -10.891986079646824
+            }
+          ]
+        },
+        {
+          "mixed": true,
+          "total": 11.731463876051548,
+          "PW": 3.596909784186161,
+          "WP": 3.5969097841861752,
+          "actual_subtraction": 4.537644307679213,
+          "asymptotic_target": 15.420094667512954,
+          "shifted_Q": 3.7166711735345843,
+          "cutoffs": [
+            {
+              "K": 2,
+              "Q": 2.7128779966766285,
+              "discarded": 2.9528242133752696,
+              "algebra_residual": -2.9528242133753273,
+              "with_asymptotic_constant": -12.707216670836326
+            },
+            {
+              "K": 3,
+              "Q": 5.338461700675252,
+              "discarded": 0.3272405093766466,
+              "algebra_residual": -0.3272405093767041,
+              "with_asymptotic_constant": -10.081632966837702
+            },
+            {
+              "K": 4,
+              "Q": 5.661171050930818,
+              "discarded": 0.004531159121079882,
+              "algebra_residual": -0.004531159121137662,
+              "with_asymptotic_constant": -9.758923616582136
+            },
+            {
+              "K": 5,
+              "Q": 5.665600031392062,
+              "discarded": 0.00010217865983693192,
+              "algebra_residual": -0.00010217865989403663,
+              "with_asymptotic_constant": -9.754494636120892
+            },
+            {
+              "K": 6,
+              "Q": 5.665702210051898,
+              "discarded": 0.0,
+              "algebra_residual": -5.773159728050814e-14,
+              "with_asymptotic_constant": -9.754392457461055
+            },
+            {
+              "K": 7,
+              "Q": 5.665702210051898,
+              "discarded": 0.0,
+              "algebra_residual": -5.773159728050814e-14,
+              "with_asymptotic_constant": -9.754392457461055
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

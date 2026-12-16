@@ -1,0 +1,254 @@
+{
+  "status": "数值",
+  "scope": "仅核有限局部恒等式，未假定这些特征存在实例外零点",
+  "summary": {
+    "N": 212,
+    "local_projection": 17904,
+    "nonunit_d": 7576,
+    "full_group": 11200
+  },
+  "cases": [
+    {
+      "q": 3,
+      "tests": {
+        "N": 1,
+        "local_projection": 6,
+        "nonunit_d": 2,
+        "full_group": 50
+      },
+      "without_projection": null,
+      "one_projection_only": null
+    },
+    {
+      "q": 4,
+      "tests": {
+        "N": 2,
+        "local_projection": 16,
+        "nonunit_d": 8,
+        "full_group": 100
+      },
+      "without_projection": {
+        "N": 2,
+        "a": 1,
+        "exponent": 1,
+        "correlation": 2
+      },
+      "one_projection_only": {
+        "N": 2,
+        "a": 1,
+        "correlation": "2"
+      }
+    },
+    {
+      "q": 5,
+      "tests": {
+        "N": 5,
+        "local_projection": 50,
+        "nonunit_d": 10,
+        "full_group": 350
+      },
+      "without_projection": {
+        "N": 2,
+        "a": 1,
+        "exponent": 0,
+        "correlation": 1
+      },
+      "one_projection_only": {
+        "N": 2,
+        "a": 1,
+        "correlation": "-4/3"
+      }
+    },
+    {
+      "q": 7,
+      "tests": {
+        "N": 7,
+        "local_projection": 98,
+        "nonunit_d": 14,
+        "full_group": 560
+      },
+      "without_projection": {
+        "N": 2,
+        "a": 1,
+        "exponent": 0,
+        "correlation": -1
+      },
+      "one_projection_only": {
+        "N": 2,
+        "a": 1,
+        "correlation": "4/5"
+      }
+    },
+    {
+      "q": 8,
+      "tests": {
+        "N": 4,
+        "local_projection": 64,
+        "nonunit_d": 32,
+        "full_group": 200
+      },
+      "without_projection": null,
+      "one_projection_only": null
+    },
+    {
+      "q": 12,
+      "tests": {
+        "N": 6,
+        "local_projection": 144,
+        "nonunit_d": 96,
+        "full_group": 180
+      },
+      "without_projection": {
+        "N": 2,
+        "a": 1,
+        "exponent": 1,
+        "correlation": 2
+      },
+      "one_projection_only": {
+        "N": 2,
+        "a": 1,
+        "correlation": "2"
+      }
+    },
+    {
+      "q": 15,
+      "tests": {
+        "N": 15,
+        "local_projection": 450,
+        "nonunit_d": 210,
+        "full_group": 600
+      },
+      "without_projection": {
+        "N": 2,
+        "a": 1,
+        "exponent": 0,
+        "correlation": 1
+      },
+      "one_projection_only": {
+        "N": 2,
+        "a": 1,
+        "correlation": "-4/3"
+      }
+    },
+    {
+      "q": 20,
+      "tests": {
+        "N": 10,
+        "local_projection": 400,
+        "nonunit_d": 240,
+        "full_group": 400
+      },
+      "without_projection": {
+        "N": 2,
+        "a": 1,
+        "exponent": 1,
+        "correlation": -2
+      },
+      "one_projection_only": {
+        "N": 2,
+        "a": 1,
+        "correlation": "-2"
+      }
+    },
+    {
+      "q": 24,
+      "tests": {
+        "N": 12,
+        "local_projection": 576,
+        "nonunit_d": 384,
+        "full_group": 360
+      },
+      "without_projection": {
+        "N": 4,
+        "a": 1,
+        "exponent": 1,
+        "correlation": -4
+      },
+      "one_projection_only": {
+        "N": 4,
+        "a": 1,
+        "correlation": "-4"
+      }
+    },
+    {
+      "q": 35,
+      "tests": {
+        "N": 35,
+        "local_projection": 2450,
+        "nonunit_d": 770,
+        "full_group": 2450
+      },
+      "without_projection": {
+        "N": 2,
+        "a": 1,
+        "exponent": 0,
+        "correlation": -1
+      },
+      "one_projection_only": {
+        "N": 2,
+        "a": 1,
+        "correlation": "-16/15"
+      }
+    },
+    {
+      "q": 40,
+      "tests": {
+        "N": 20,
+        "local_projection": 1600,
+        "nonunit_d": 960,
+        "full_group": 800
+      },
+      "without_projection": {
+        "N": 4,
+        "a": 1,
+        "exponent": 1,
+        "correlation": 4
+      },
+      "one_projection_only": {
+        "N": 4,
+        "a": 1,
+        "correlation": "4"
+      }
+    },
+    {
+      "q": 60,
+      "tests": {
+        "N": 30,
+        "local_projection": 3600,
+        "nonunit_d": 2640,
+        "full_group": 600
+      },
+      "without_projection": {
+        "N": 2,
+        "a": 1,
+        "exponent": 1,
+        "correlation": -2
+      },
+      "one_projection_only": {
+        "N": 2,
+        "a": 1,
+        "correlation": "-2"
+      }
+    },
+    {
+      "q": 65,
+      "tests": {
+        "N": 65,
+        "local_projection": 8450,
+        "nonunit_d": 2210,
+        "full_group": 4550
+      },
+      "without_projection": {
+        "N": 2,
+        "a": 1,
+        "exponent": 0,
+        "correlation": 1
+      },
+      "one_projection_only": {
+        "N": 2,
+        "a": 1,
+        "correlation": "32/33"
+      }
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "one_report": [
+    {
+      "n": 1,
+      "M": 2,
+      "real_distance_sq": "4/5",
+      "mean_squared_torus": "1/60",
+      "true_gap": 0
+    },
+    {
+      "n": 4,
+      "M": 8,
+      "real_distance_sq": "256/65",
+      "mean_squared_torus": "1/195",
+      "true_gap": 0
+    },
+    {
+      "n": 17,
+      "M": 34,
+      "real_distance_sq": "19652/1157",
+      "mean_squared_torus": "17/13884",
+      "true_gap": 0
+    },
+    {
+      "n": 1000,
+      "M": 2000,
+      "real_distance_sq": "4000000000/4000001",
+      "mean_squared_torus": "250/12000003",
+      "true_gap": 0
+    }
+  ],
+  "binary_chain": [
+    {
+      "n": 1,
+      "m": 1,
+      "groups": 5,
+      "reports": 4,
+      "actual_gap": 0,
+      "squared_real": "1/2",
+      "mean_squared_torus": "1/96"
+    },
+    {
+      "n": 2,
+      "m": 1,
+      "groups": 5,
+      "reports": 4,
+      "actual_gap": 2,
+      "squared_real": "1",
+      "mean_squared_torus": "1/48"
+    },
+    {
+      "n": 3,
+      "m": 1,
+      "groups": 5,
+      "reports": 4,
+      "actual_gap": 2,
+      "squared_real": "3/2",
+      "mean_squared_torus": "1/32"
+    },
+    {
+      "n": 15,
+      "m": 4,
+      "groups": 14,
+      "reports": 13,
+      "actual_gap": 0,
+      "squared_real": "15/2",
+      "mean_squared_torus": "5/2048"
+    },
+    {
+      "n": 16,
+      "m": 4,
+      "groups": 14,
+      "reports": 13,
+      "actual_gap": 16,
+      "squared_real": "8",
+      "mean_squared_torus": "1/384"
+    },
+    {
+      "n": 2047,
+      "m": 11,
+      "groups": 35,
+      "reports": 34,
+      "actual_gap": 0,
+      "squared_real": "2047/2",
+      "mean_squared_torus": "2047/100663296"
+    },
+    {
+      "n": 2048,
+      "m": 11,
+      "groups": 35,
+      "reports": 34,
+      "actual_gap": 2048,
+      "squared_real": "1024",
+      "mean_squared_torus": "1/49152"
+    }
+  ],
+  "impossible_single_pair": [
+    {
+      "n": 1,
+      "report_support": 4,
+      "true_gap": 0,
+      "certified_distinct_scores": 1,
+      "coarse_bound": "0"
+    },
+    {
+      "n": 2,
+      "report_support": 7,
+      "true_gap": 1,
+      "certified_distinct_scores": 1,
+      "coarse_bound": "0"
+    },
+    {
+      "n": 10,
+      "report_support": 31,
+      "true_gap": 5,
+      "certified_distinct_scores": 1,
+      "coarse_bound": "0"
+    },
+    {
+      "n": 23,
+      "report_support": 70,
+      "true_gap": 11,
+      "certified_distinct_scores": 1,
+      "coarse_bound": "0"
+    },
+    {
+      "n": 1000,
+      "report_support": 3001,
+      "true_gap": 500,
+      "certified_distinct_scores": 114,
+      "coarse_bound": "117004/1041"
+    }
+  ],
+  "common_report_many_scores": [
+    {
+      "n": 3,
+      "max_scores": 8,
+      "log_bound_approx": -1.28869956,
+      "measured_inverse": "235/1617"
+    },
+    {
+      "n": 6,
+      "max_scores": 64,
+      "log_bound_approx": -1.250528179,
+      "measured_inverse": "71173087/4315832976"
+    },
+    {
+      "n": 9,
+      "max_scores": 512,
+      "log_bound_approx": -0.972807212,
+      "measured_inverse": "4940941685462749629409/2478153419179659036816000"
+    },
+    {
+      "n": 100,
+      "max_scores": 1267650600228229401496703205376,
+      "log_bound_approx": 16.60371473
+    }
+  ],
+  "real_table": {
+    "X": 1048576,
+    "N": 1615460,
+    "U": 1038,
+    "n": [
+      757891,
+      810871,
+      810853,
+      809191,
+      805351,
+      810841
+    ],
+    "N_minus_n": [
+      857569,
+      804589,
+      804607,
+      806269,
+      810109,
+      804619
+    ],
+    "visible": [
+      1,
+      19,
+      113,
+      353
+    ],
+    "prime": [
+      0,
+      1,
+      1,
+      0,
+      0,
+      0
+    ],
+    "distinct_reports": 47,
+    "nonconstant": [
+      [
+        [
+          3,
+          1,
+          1,
+          1
+        ],
+        {
+          "0": 1,
+          "2": 1
+        }
+      ]
+    ],
+    "phase_half_zero": true
+  },
+  "passive_barcode": [
+    {
+      "passive": 0,
+      "raw": "5089074863569/70368744177664",
+      "corrected": "5089074863569/70368744177664"
+    },
+    {
+      "passive": 1,
+      "raw": "5089074863569/140737488355328",
+      "corrected": "5089074863569/70368744177664"
+    },
+    {
+      "passive": 11,
+      "raw": "5089074863569/144115188075855872",
+      "corrected": "5089074863569/70368744177664"
+    },
+    {
+      "passive": 12,
+      "raw": "5089074863569/288230376151711744",
+      "corrected": "5089074863569/70368744177664"
+    }
+  ]
+}

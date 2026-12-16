@@ -1,0 +1,234 @@
+{
+  "work": "X55",
+  "date": "2026-12-16",
+  "role": "独立计算引擎检验与自适应漏点",
+  "cursor": "GitHub TeX/Markdown 行从 1 起。网页行沿浏览器 PDF 抽取结果，PDF 页从 1 起。提及 pdftotext 的段落为 -layout 每页重计。",
+  "sources": [
+    {
+      "id": "OAI-D1",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/build/quantitative-reduction.tex#L26-L49",
+      "sha_blob": "80389ac39d987133b71b2ddc2593e6fcdd99871a",
+      "read": "附录 D.1，PDF 第 53 页 15–49 行，TeX 1–98 行，另核 PDF 第 54 页 5–20 行。",
+      "prior": "布尔二分多重图，边数≤Cs，度≤ceil(s^.9)，模 2^P 的截断多项式代数，P 与截断长均≤Cs。局部时间允许 2^O(s^.9)，局部空间多项式。总时 2^O(s/√log s) 乘多项式，空间多项式。",
+      "difference": "本轮用截断长 1，先在小素数下重编局部权。引擎定理本身未提供素性门。"
+    },
+    {
+      "id": "OAI-pack",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/build/quantitative-contraction.tex#L73-L171",
+      "sha_blob": "51ba54efc29f51bbc0426f848003030da484f354",
+      "read": "附录 D.4，PDF 第 58 页 25–50 行，TeX 73–171、445–541、557–616 相关式",
+      "prior": "D.6 要求活动子图的边数至少为 2 D_arr² Δ。随机标号后用条件期望分组。",
+      "difference": "大节点不仅需局部表可算，原打包也依赖度界。"
+    },
+    {
+      "id": "Anthropic-A",
+      "url": "https://github.com/anthropics/formal-math/blob/main/eth/paper.pdf#page=27",
+      "sha_blob": "77f4a8f043f65cecf0ee8e4024bf026aff1066e8",
+      "read": "PDF pdftotext -layout 每页重计。第 14 页 30–58、15 页 23–42、27 页 20–74、28 页 1–36。定义 2、引理 1、8、定理 A(a,b)。",
+      "prior": "引理 8 有 g=3K⁸ 与额外均匀分边两种条件，均需付 2gP/K 的指数。定理 A(b) 给团收缩。",
+      "difference": "Ni 采用第一款。第二款还有 ζg ≥K√ln K 的直接费用，见 ENGINE.md §1。"
+    },
+    {
+      "id": "Anthropic-entry",
+      "url": "https://github.com/anthropics/formal-math/blob/main/eth/README.md#L1-L22",
+      "sha_blob": "0b3dcf4a858ff802b3275fc5999ffb134c74de60",
+      "read": "README 1–57 行",
+      "prior": "一般 3-CNF 计数按变量数给 n loglog n/√log n 指数，声明有 Lean 工件。",
+      "difference": "一般 CNF 口径、网络边数口径分开。"
+    },
+    {
+      "id": "Anthropic-Lean",
+      "url": "https://github.com/anthropics/formal-math/blob/main/eth/proof/PaperIndex.lean#L649-L683",
+      "sha_blob": "feb17e702ea525781ea3bb4755c3a9d5223e79b5",
+      "read": "PaperIndex.lean 640–686 行，检索定义 4 及定理 A 索引",
+      "prior": "形式化以有限状态长度、预言机表项查询等方式表述网络。",
+      "difference": "本轮只读定义映射，不复跑其 Lean。"
+    },
+    {
+      "id": "Ni",
+      "url": "https://hexagonmath.org/pdf/2612.00123v1#page=6",
+      "read": "PDF 第 5–9 页网页行 252–554，第 10–13 页 629–899，第 19–21 页 1748–1853，第 34–36 页 2774–2859、2907、2933–2954。",
+      "prior": "§2.3 计数包要 U 线性且 P≤c(n/g+O(n^.75))。§3 给 −μ(m)Λ(m)/log m、Ramanujan 和与唯一 Bézout。§10.3–10.4 可容固定数目的有理点解析权和固定大小描述。",
+      "difference": "本轮保留实 Ramanujan 和，改用多项式、差分和按位插值。允许数量增长的异宽素性门。"
+    },
+    {
+      "id": "Tul-parity",
+      "url": "https://hexagonmath.org/pdf/2611.00116v1#page=6",
+      "read": "PDF 第 1–3 页网页行 68–154、186 起，第 6–9 页 432–517、586–608，定理 1.2、6.2。",
+      "prior": "平方链按几何宽度处理素数计数奇偶。等长叶的二叉乘积树有 n log k 的计价下界。",
+      "difference": "本轮用线性边乘法器和筛限控制叶数。显式任意表的度条件另检。"
+    },
+    {
+      "id": "Tul-tree",
+      "url": "https://github.com/xennygrimmato/math/blob/main/research/iterated-product.md#L9-L29",
+      "sha_blob": "e4dbebb133cf34ed0fff862c261300d1b3ea953f",
+      "read": "research/iterated-product.md 第 1–78 行中的摘要和树模型段",
+      "prior": "逐层并积、一次 DFT 等已有代价分析。任意网络的下界在问题之外。",
+      "difference": "等长叶只评价树实现。"
+    },
+    {
+      "id": "Tul-const",
+      "url": "https://github.com/xennygrimmato/math/blob/main/constellation-note/main.tex#L368-L377",
+      "sha_blob": "c444f0e7ff0255982ee74cfe043d0eb37f852aaf",
+      "read": "TeX 第 59–77、132–177、233–261、332–380、393–423 行。PDF 第 5 页 28–54、6 页 4–32、7 页 9–20 行。",
+      "prior": "双素数实例报告 Lean 已跑，固定平移族、Goldbach 单 N 有序计数及小端二分写于纸面。命题 4.2 用真假指标控制累积误差。",
+      "difference": "作者明示只取固定 k，已有共享位界 O(k²β)。本轮按各门实际位宽给统一计价。"
+    },
+    {
+      "id": "Tul-notes",
+      "url": "https://github.com/xennygrimmato/math/blob/main/research/primes-constellations/notes.md#L437-L475",
+      "sha_blob": "d0b573431decf9ac01c7a8543d3035720ca2b653",
+      "read": "研究笔记 §1、3、5、6，读取 23–71、149、210、277–318、337–475、518–538、600–614 相关行",
+      "prior": "固定多项式、固定 Ω 层、μ 与 λ 相关、固定素数间隙、固定最小端覆盖均已记录。§6.2 预见均匀计价的线性 k 目标。",
+      "difference": "本轮证明统一总位长计价，并让移动筛限、间隙及前缀随位长增长。"
+    },
+    {
+      "id": "Tul-Ni",
+      "url": "https://github.com/xennygrimmato/math/blob/main/research/primes-rh/NI-2611.md#L13-L29",
+      "sha_blob": "06bdac6b9ab316a32c41b44c3e47f6a9d49032bf",
+      "read": "第 1–39 行",
+      "prior": "Ni 的解析权绕开旧整数除数网络论证。",
+      "difference": "区分旧模型的障碍和已经过时的绝对判断。"
+    },
+    {
+      "id": "Tul-AP",
+      "url": "https://hexagonmath.org/pdf/2612.01872v1#page=3",
+      "read": "PDF 第 1–4 页网页行 1–14、43–99、122–230，第 6–7 页 434–472。定理 1.1、引理 2.2、命题 3.2。",
+      "prior": "将模数和剩余类当作输入常数，单链计 π(x;q,a)，二分与 Linnik 控制最小素数耗时。",
+      "difference": "模数可变与同时读取多少个素性谓词是不同参数。"
+    },
+    {
+      "id": "Ye",
+      "url": "https://arxiv.org/pdf/2612.17764#page=10",
+      "read": "v1 摘要及 PDF 第 2–4 页网页行 110–219，第 10 页 798–860，第 12–14 页 961–1096、1173–1259，第 15–16 页 1260–1454，第 18–19 页 1863–1998，第 22–23 页 2433–2541，第 27–29 页 2957–3063、3079–3111。",
+      "prior": "Oracle 2 限局部多项式时间及度 s^.9。引理 4 线性边乘法。引理 6–7 解析权分解及 CRT 分组。定理 3 与推论 4–6 覆盖固定仿射族、统一进展计数、Goldbach 小端前缀与二分。",
+      "difference": "本轮借其乘法器和小模分组思路，换成 Newton 差分后直接得到实有理多项式的局部表。"
+    },
+    {
+      "id": "Tul-index",
+      "url": "https://github.com/xennygrimmato/math#readme",
+      "read": "README 网页行 201–242、244–253。",
+      "prior": "列明双素数 Lean 报告范围，广义模式和 Goldbach 为纸面，并列乘积树障碍。",
+      "difference": "本轮不复跑作者 Lean，也不把固定 k 结论记作新贡献。"
+    },
+    {
+      "id": "weighted",
+      "url": "https://hub.valency.io/works/W_k8mwz4m8_v1",
+      "read": "网页行 121–122、793–809、1076–1095 等检索命中段。",
+      "prior": "带权有限域或有限变量的稀疏约束，处理解的权分布。",
+      "difference": "这些命中段中因子作用域受限，未提供变长整数的素性门。"
+    },
+    {
+      "id": "degree-example",
+      "url": "https://opencryptology.org/2026/3187/text",
+      "read": "网页行 596–607、759–773 的引擎接口。",
+      "prior": "将可用度界抽为参数，使用时仍取 OpenAI 的 O(s^.9)。",
+      "difference": "参数化的假设并未扩大可直接使用的度数。"
+    },
+    {
+      "id": "Selberg",
+      "url": "https://terrytao.wordpress.com/2015/01/21/254a-notes-4-some-sieve-theory/comment-page-1/",
+      "read": "网页行 528–529、601、620–639 和 673–681。定理 30、评注 31 及练习 33。",
+      "prior": "给平方自由模上的变根数 Selberg 筛及 τ₃ 加权余项。练习 33 的阈值允许依赖模数。",
+      "difference": "双仿射式按其斜率及行列式去掉坏素数后使用定理 30，给定常数不随叶变。"
+    },
+    {
+      "id": "Mertens",
+      "url": "https://wiki.math.ntnu.no/_media/ma3150/2019v/chebyshev_mertens.pdf?rev=1548106616#page=2",
+      "read": "讲义第 2 页网页行 64–185，特别是 155–184。",
+      "prior": "Σ(log p)/p=ln x+O(1) 及 Σ1/p=ln ln x+M+O(1/ln x)，另引第三乘积公式。",
+      "difference": "在 ENTROPY.md 的峰值积分上用第二式给 O(1/t)，在 ADAPTIVE.md 中控制初筛和 D/φ(D)。"
+    },
+    {
+      "id": "GRH-AP",
+      "url": "https://arxiv.org/pdf/2301.13457#page=2",
+      "read": "第 1–2 页网页行 40–47、52–158，推论 1.1–1.2。",
+      "prior": "推论 1.1 的统一式设置 x≥x₀≥q。推论 1.2 有 q≤10000 限制。",
+      "difference": "只用 GRH 下标准未取显式常数的统一渐近。见 GRH-uniform。"
+    },
+    {
+      "id": "GRH-uniform",
+      "url": "https://kokunoyumeto.github.io/open-math-courses-public/courses/NT-DIRL/NT-DIRL-08.html",
+      "read": "课程网页行 224、230。",
+      "prior": "Dirichlet 特征显式公式在 GRH 下经正交给 O(√x log²(qx)) 的统一误差。",
+      "difference": "对固定端给统一叶概率；双端随动部分用上界筛。"
+    },
+    {
+      "id": "CRT-exact",
+      "url": "https://mathdiscoveries.org/results/goldbach-residue-coverings",
+      "read": "结果页 15、21、45–48、57、67–72 行。",
+      "prior": "固定小端素数前缀与 y≤53 的最优剩余类覆盖，含精确可行与不可行证书。",
+      "difference": "此处 D 随负答路径变，行是任意带整系数的 Goldbach 候选，计一整档的失败地址。"
+    },
+    {
+      "id": "CRT-lift",
+      "url": "https://mathdiscoveries.org/walkthroughs/goldbach-residue-coverings",
+      "read": "网页行 59–82、121。",
+      "prior": "若给定的剩余类覆盖全部小端，CRT 指定真偶数类。",
+      "difference": "新用所有非空根选择的合计比例 r!/(4x)^r 控制失败下界。"
+    },
+    {
+      "id": "primorial-symmetry",
+      "url": "https://zenodo.org/records/21194754",
+      "read": "摘要行 14–16。",
+      "prior": "当目标 N 自身含小素数完整连乘时，N−p 和 p 的小模筛选相同。",
+      "difference": "本轮目标任意，由叶的偶剩余类决定可逆 a 与 r−a。"
+    },
+    {
+      "id": "tree-Bernstein",
+      "url": "https://swc-math.github.io/aws/2006/06BernsteinNotes.pdf",
+      "read": "Integer factorization，网页行 1209–1214、1295–1299、1345–1351、1369–1382，Remainder trees 段。",
+      "prior": "乘积树逆向传余数可同时验多个除法。",
+      "difference": "本轮计网络总位宽并区分任意见证与唯一控制程序。"
+    },
+    {
+      "id": "small-prefix-index",
+      "url": "https://aixiv.online/abs/2612.04578",
+      "read": "索引摘要 18–38 行，第 38 行指向原件。",
+      "prior": "对应 Hexagon 2612.01859，索引号和论文号不同。",
+      "difference": "只用于回溯原文。"
+    },
+    {
+      "id": "small-prefix",
+      "url": "https://hexagonmath.org/pdf/2612.01859v1#page=2",
+      "read": "第 1–4 页网页行 27–121、145–161、190–200，第 5–8 页行 317–348、557–604 部分；定理 1、引理 5。",
+      "prior": "对连续小素端 p≤c log X loglog X，无条件正比例偶数在此段的命中数为任意固定 r。固定模类上也有相应结论。",
+      "difference": "比固定前缀的漏项下界更强。本轮处理每个增长模类中分别选的任意仿射对，候选可以不在小端前缀。"
+    },
+    {
+      "id": "BT-book",
+      "url": "https://www.math.utoledo.edu/~codenth/Spring_13/3200/NT-books/Lectures_on_Sieve_Methods-Richert.pdf#page=118",
+      "read": "网页行 6712、6726、6768、6883–6885 的检索定位。",
+      "prior": "Brun–Titchmarsh 的初始入口。",
+      "difference": "正式主项改用 GRH，保留此项为早先按数量级估计的检索历史。"
+    },
+    {
+      "id": "Ye-power",
+      "url": "https://arxiv.org/pdf/2612.17764#page=13",
+      "read": "PDF 第 13–14 页网页行 1062–1138、1160–1180，特别是 1092–1134。",
+      "prior": "引理 5(a) 给固定幂 1≤j≤M，y^j=z<2^M 可以用 O(M) 条布尔边、单位重数及 O(√(M log M)) 最大度处理，(b) 对模幂有额外 log j。",
+      "difference": "本轮按固定外形枚举各不同素因子的幂，精确幂按输出位宽支付。"
+    },
+    {
+      "id": "factor-entropy",
+      "url": "https://grandchallenge.ai/MATH-PROGRAMME/PRIME_INFORMATION_GEOMETRY/",
+      "read": "网页 113–128、163–165、260–304、311–316 行，第 7 节。",
+      "prior": "用 v_p(m) ln p/ln m 和 Shannon 熵，页面讨论其均值、Poisson–Dirichlet 分布及固定平滑系数的总相关。",
+      "difference": "概念性前例。此处用真实整数位宽及固定 n，研究增长门限的尾，不沿用该页的内部工作札记。"
+    },
+    {
+      "id": "Granville",
+      "url": "https://dms.umontreal.ca/~andrew/PDF/primedivisors.pdf#page=2",
+      "read": "PDF 第 1–4 页网页行 5–13、47–77、85–124、148–153，定理 1 及分布类比。",
+      "prior": "log log p 值的 Poisson 型统计及与随机置换的比较。",
+      "difference": "相关分布词条，未以极限分布替换本轮增长门限。"
+    },
+    {
+      "id": "Tao-small-arc",
+      "url": "https://terrytao.wordpress.com/2015/03/30/254a-notes-8-the-hardy-littlewood-circle-method-and-vinogradovs-theorem/",
+      "read": "网页 324–336 行命题 18，659–669 行练习 34 相关部分。",
+      "prior": "Λ 的大指数和给小分母逼近。",
+      "difference": "本轮将其用于素数与带大因子前缀的非负权之卷积。前缀步长均避开全部小模。"
+    }
+  ]
+}

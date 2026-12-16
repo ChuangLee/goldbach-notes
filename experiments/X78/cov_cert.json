@@ -1,0 +1,20 @@
+{
+  "grid": 132,
+  "cut": 64,
+  "t": 51,
+  "triples": 630,
+  "quads": 6034,
+  "n_scale": "968/9709764110225",
+  "h_scale": "34848/349555003483655",
+  "checks_upper": {
+    "tri_n_over_A": 0.996934621,
+    "tri_h": 0.996937313,
+    "tri_shift": 0.996936127,
+    "quad_h_over_alpha": 0.996924652,
+    "unbal_h_over_alpha": 0.996924652,
+    "semi_n_over_A": 0.996934621,
+    "semi_h": 0.996937313,
+    "semi_h_support": 0.996936127
+  },
+  "data_sha256": "eab03fb47734565368e3fc4b30a23325b76e18ba3df9f6489e27451238b57b60"
+}

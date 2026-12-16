@@ -1,0 +1,1644 @@
+{
+  "work": "X55",
+  "scope": "检索范围与附带命中，只取真实公开 URL。实际原文及明细另见 readings.json。",
+  "items": [
+    {
+      "url": "https://hexagonmath.org/src/2612.00123v1/files",
+      "scope": "Ni、Tulsyan、定额按位计数与 #SAT，查版本和论文入口",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://hexagonmath.org/pdf/2611.00090v1",
+      "scope": "Ni、Tulsyan、定额按位计数与 #SAT，查版本和论文入口",
+      "read": "检索标题和可见摘录，定位 page=12",
+      "difference": "检索摘要或二手介绍，不作为新的引擎条件或均匀估计的依据。"
+    },
+    {
+      "url": "https://hexagonmath.org/search?advanced=1&cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTEtMDRUMTc6NDI6MzQuOTA0WiIsImlkZW50aWZpZXIiOiIyNjExLjAwMDY4In0&direction=previous&msc=68Q25&page=1&per_page=50",
+      "scope": "Ni、Tulsyan、定额按位计数与 #SAT，查版本和论文入口",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "目录导航页，仅沿所列原件查对。"
+    },
+    {
+      "url": "https://hexagonmath.org/search?cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTItMDMgMTA6MzA6MzIiLCJpZGVudGlmaWVyIjoiMjYxMi4wMDI5OSJ9&direction=next&page=2&per_page=50&subject=cs.CC",
+      "scope": "Ni、Tulsyan、定额按位计数与 #SAT，查版本和论文入口",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "目录导航页，仅沿所列原件查对。"
+    },
+    {
+      "url": "https://hexagonmath.org/pdf/2611.00116v1",
+      "scope": "Ni、Tulsyan、定额按位计数与 #SAT，查版本和论文入口",
+      "read": "全文定位另记",
+      "difference": "原件和差异见 readings.json",
+      "refs": [
+        "Tul-parity"
+      ]
+    },
+    {
+      "url": "https://hexagonmath.org/pdf/2611.00115v2",
+      "scope": "Ni、Tulsyan、定额按位计数与 #SAT，查版本和论文入口",
+      "read": "检索标题和可见摘录，定位 page=2",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://hexagonmath.org/pdf/2612.00123v1",
+      "scope": "Ni、Tulsyan、定额按位计数与 #SAT，查版本和论文入口",
+      "read": "全文定位另记",
+      "difference": "原件和差异见 readings.json",
+      "refs": [
+        "Ni"
+      ]
+    },
+    {
+      "url": "https://hexagonmath.org/pdf/2611.00149v1",
+      "scope": "Ni、Tulsyan、定额按位计数与 #SAT，查版本和论文入口",
+      "read": "检索标题和可见摘录，定位 page=16",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://hexagonmath.org/search?cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTItMTQgMDY6MTc6NTEiLCJpZGVudGlmaWVyIjoiMjYxMi4wMTk0NSJ9&direction=next&page=2&per_page=50",
+      "scope": "Ni、Tulsyan、定额按位计数与 #SAT，查版本和论文入口",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "目录导航页，仅沿所列原件查对。"
+    },
+    {
+      "url": "https://hexagonmath.org/2612.01872v1",
+      "scope": "Ni、Tulsyan、定额按位计数与 #SAT，查版本和论文入口",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://hexagonmath.org/2612.00123v1",
+      "scope": "Ni、Tulsyan、定额按位计数与 #SAT，查版本和论文入口",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/?trk=public_post_comment-text",
+      "scope": "Ni、Tulsyan、定额按位计数与 #SAT，查版本和论文入口",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://hexagonmath.org/search?cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTEtMTJUMTY6NDQ6MzkuODY2WiIsImlkZW50aWZpZXIiOiIyNjExLjAwMzg4In0&direction=next&page=3&per_page=50&subject=cs.CC",
+      "scope": "Ni、Tulsyan、定额按位计数与 #SAT，查版本和论文入口",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "目录导航页，仅沿所列原件查对。"
+    },
+    {
+      "url": "https://hexagonmath.org/2611.00116v1",
+      "scope": "Ni、Tulsyan、定额按位计数与 #SAT，查版本和论文入口",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://hexagonmath.org/2610.00711v1",
+      "scope": "Ni、Tulsyan、定额按位计数与 #SAT，查版本和论文入口",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索摘要或二手介绍，不作为新的引擎条件或均匀估计的依据。"
+    },
+    {
+      "url": "https://hexagonmath.org/search?advanced=1&msc=11N05&per_page=100",
+      "scope": "Ni、Tulsyan、定额按位计数与 #SAT，查版本和论文入口",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "目录导航页，仅沿所列原件查对。"
+    },
+    {
+      "url": "https://hexagonmath.org/search?advanced=1&msc=11L05",
+      "scope": "Ni、Tulsyan、定额按位计数与 #SAT，查版本和论文入口",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "目录导航页，仅沿所列原件查对。"
+    },
+    {
+      "url": "https://hexagonmath.org/pdf/2612.01872v1",
+      "scope": "Ni、Tulsyan、定额按位计数与 #SAT，查版本和论文入口",
+      "read": "全文定位另记",
+      "difference": "原件和差异见 readings.json",
+      "refs": [
+        "Tul-AP"
+      ]
+    },
+    {
+      "url": "https://github.com/openai/math/tree/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026",
+      "scope": "原始 GitHub、双素数和 Goldbach 计数",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索摘要或二手介绍，不作为新的引擎条件或均匀估计的依据。"
+    },
+    {
+      "url": "https://github.com/xennygrimmato/math",
+      "scope": "原始 GitHub、双素数和 Goldbach 计数",
+      "read": "全文定位另记",
+      "difference": "原件和差异见 readings.json",
+      "refs": [
+        "Tul-index"
+      ]
+    },
+    {
+      "url": "https://github.com/openai/math/blob/main/overview.tex?utm_source=chatgpt.com",
+      "scope": "原始 GitHub、双素数和 Goldbach 计数",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索摘要或二手介绍，不作为新的引擎条件或均匀估计的依据。"
+    },
+    {
+      "url": "https://github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/build/main_full_version.tex",
+      "scope": "原始 GitHub、双素数和 Goldbach 计数",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://www.anthropic.com/research/formalizing-fermats-last-theorem",
+      "scope": "原始 GitHub、双素数和 Goldbach 计数",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://github.com/isaac-6/goldbach-gpu/blob/main/CHANGELOG.md",
+      "scope": "原始 GitHub、双素数和 Goldbach 计数",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索结果涉及素数加法、间隙或覆盖，已用的定理另记原件。"
+    },
+    {
+      "url": "https://github.com/eni6ma/ROSARIO-OPENAI/blob/main/README.md",
+      "scope": "原始 GitHub、双素数和 Goldbach 计数",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://github.com/rohanarun/subexponential-ecdl-hillclimb",
+      "scope": "原始 GitHub、双素数和 Goldbach 计数",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://www.anthropic.com/research/provable-inference?shem=aimgspe%2C",
+      "scope": "原始 GitHub、双素数和 Goldbach 计数",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://github.com/solveathome/twin-primes",
+      "scope": "原始 GitHub、双素数和 Goldbach 计数",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://github.com/michelyamagishi/Goldbach/blob/main/README.md",
+      "scope": "原始 GitHub、双素数和 Goldbach 计数",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索结果涉及素数加法、间隙或覆盖，已用的定理另记原件。"
+    },
+    {
+      "url": "https://github.com/ssenge/eth-corollaries",
+      "scope": "原始 GitHub、双素数和 Goldbach 计数",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索摘要或二手介绍，不作为新的引擎条件或均匀估计的依据。"
+    },
+    {
+      "url": "https://gist.github.com/cyanseek/ec18474ef9a73f333290660c94ad849a",
+      "scope": "原始 GitHub、双素数和 Goldbach 计数",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索结果涉及素数加法、间隙或覆盖，已用的定理另记原件。"
+    },
+    {
+      "url": "https://www-cdn.anthropic.com/6be99a52cb68eb70eb9572b4cafad13df32ed995.pdf?_bhlid=eccbdf550862ab3a437a7e138e55dde5349d3054",
+      "scope": "原始 GitHub、双素数和 Goldbach 计数",
+      "read": "检索标题和可见摘录，定位 page=50",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://www-cdn.anthropic.com/08eca2757081e850ed2ad490e5253e940240ca4f.pdf",
+      "scope": "原始 GitHub、双素数和 Goldbach 计数",
+      "read": "检索标题和可见摘录，定位 page=102",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://www.anthropic.com/research/working-papers/2026-03/coding-agents-in-the-social-sciences.pdf",
+      "scope": "原始 GitHub、双素数和 Goldbach 计数",
+      "read": "检索标题和可见摘录，定位 page=13",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://www-cdn.anthropic.com/6e7c6446c0d8405dba73b91dabd36aac069dea2e/AI-for-Scientific-Discovery.pdf",
+      "scope": "原始 GitHub、双素数和 Goldbach 计数",
+      "read": "检索标题和可见摘录，定位 page=33",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0022000002000259",
+      "scope": "多次整数乘积、MPC、光滑数与带权张量实现",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索摘录给出并行复杂性或电路深度，未明示本文的端口总数和最大度。"
+    },
+    {
+      "url": "https://fenix.tecnico.ulisboa.pt/downloadFile/1407993358931421/An%20Introduction%20to%20Mathematical%20Cryptography%20%5BHoffstein-Pipher-Silverman%5D%20%282014%29.pdf",
+      "scope": "多次整数乘积、MPC、光滑数与带权张量实现",
+      "read": "检索标题和可见摘录，定位 page=169",
+      "difference": "摘录中的光滑数应用未给出移动筛限反射端的精确网络计价。"
+    },
+    {
+      "url": "https://eprint.iacr.org/2021/146.pdf",
+      "scope": "多次整数乘积、MPC、光滑数与带权张量实现",
+      "read": "检索标题和可见摘录，定位 page=23",
+      "difference": "检索摘录给出并行复杂性或电路深度，未明示本文的端口总数和最大度。"
+    },
+    {
+      "url": "https://www.khoury.northeastern.edu/home/viola/papers/moti.pdf",
+      "scope": "多次整数乘积、MPC、光滑数与带权张量实现",
+      "read": "检索标题和可见摘录，定位 page=130",
+      "difference": "检索摘录给出并行复杂性或电路深度，未明示本文的端口总数和最大度。"
+    },
+    {
+      "url": "https://eccc.weizmann.ac.il/report/2006/113/download/",
+      "scope": "多次整数乘积、MPC、光滑数与带权张量实现",
+      "read": "检索标题和可见摘录，定位 page=6",
+      "difference": "检索摘录给出并行复杂性或电路深度，未明示本文的端口总数和最大度。"
+    },
+    {
+      "url": "https://math.fel.cvut.cz/en/people/gollova/emkr/e-mcr11a.pdf",
+      "scope": "多次整数乘积、MPC、光滑数与带权张量实现",
+      "read": "检索标题和可见摘录，定位 page=2",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://users.math.cas.cz/~jerabek/papers/dsc.pdf",
+      "scope": "多次整数乘积、MPC、光滑数与带权张量实现",
+      "read": "检索标题和可见摘录，定位 page=24",
+      "difference": "检索摘录给出并行复杂性或电路深度，未明示本文的端口总数和最大度。"
+    },
+    {
+      "url": "https://link.springer.com/article/10.1007/s40993-026-00799-y",
+      "scope": "多次整数乘积、MPC、光滑数与带权张量实现",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "摘录中的光滑数应用未给出移动筛限反射端的精确网络计价。"
+    },
+    {
+      "url": "https://we-solve.github.io/contributions/the-exponential-time-hypothesis-for-3-sat/attempt-2/r1/",
+      "scope": "多次整数乘积、MPC、光滑数与带权张量实现",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索摘要或二手介绍，不作为新的引擎条件或均匀估计的依据。"
+    },
+    {
+      "url": "https://hub.valency.io/works/W_k8mwz4m8_v1",
+      "scope": "多次整数乘积、MPC、光滑数与带权张量实现",
+      "read": "全文定位另记",
+      "difference": "原件和差异见 readings.json",
+      "refs": [
+        "weighted"
+      ]
+    },
+    {
+      "url": "https://wcook04.github.io/plectis-atlas/papers/Integer-multiplication-below-n-log-n-September-23-2026.html",
+      "scope": "多次整数乘积、MPC、光滑数与带权张量实现",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/build/main.tex",
+      "scope": "多次整数乘积、MPC、光滑数与带权张量实现",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://hub.valency.io/works/W_k8mwz4m8",
+      "scope": "多次整数乘积、MPC、光滑数与带权张量实现",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://drops.dagstuhl.de/entities/volume/LIPIcs-volume-400",
+      "scope": "多次整数乘积、MPC、光滑数与带权张量实现",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://ieeexplore.ieee.org/document/41816/",
+      "scope": "多次整数乘积、MPC、光滑数与带权张量实现",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索摘录给出并行复杂性或电路深度，未明示本文的端口总数和最大度。"
+    },
+    {
+      "url": "https://arxivday.com/articles?date=2026-04-30",
+      "scope": "多次整数乘积、MPC、光滑数与带权张量实现",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索摘要或二手介绍，不作为新的引擎条件或均匀估计的依据。"
+    },
+    {
+      "url": "https://www.academia.edu/109773291/On_the_parallel_complexity_of_linear_groups",
+      "scope": "多次整数乘积、MPC、光滑数与带权张量实现",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://www.researchgate.net/publication/220138053_On_realizing_iterated_multiplication_by_small_depth_threshold_circuits",
+      "scope": "多次整数乘积、MPC、光滑数与带权张量实现",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索摘录给出并行复杂性或电路深度，未明示本文的端口总数和最大度。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/TC0",
+      "scope": "多次整数乘积、MPC、光滑数与带权张量实现",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索摘录给出并行复杂性或电路深度，未明示本文的端口总数和最大度。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Exponentiation",
+      "scope": "多次整数乘积、MPC、光滑数与带权张量实现",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索摘录给出并行复杂性或电路深度，未明示本文的端口总数和最大度。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Hyperoperation",
+      "scope": "多次整数乘积、MPC、光滑数与带权张量实现",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索摘录给出并行复杂性或电路深度，未明示本文的端口总数和最大度。"
+    },
+    {
+      "url": "https://hexagonmath.org/pdf/2612.01281v1",
+      "scope": "可变筛限与精确计数，和多重数、最大因子、Liouville 对照",
+      "read": "检索标题和可见摘录，定位 page=1",
+      "difference": "检索摘要或二手介绍，不作为新的引擎条件或均匀估计的依据。"
+    },
+    {
+      "url": "https://hexagonmath.org/search?advanced=1&msc=11Y16&per_page=100",
+      "scope": "可变筛限与精确计数，和多重数、最大因子、Liouville 对照",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "目录导航页，仅沿所列原件查对。"
+    },
+    {
+      "url": "https://hexagonmath.org/search?advanced=1&msc=11Y16",
+      "scope": "可变筛限与精确计数，和多重数、最大因子、Liouville 对照",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "目录导航页，仅沿所列原件查对。"
+    },
+    {
+      "url": "https://arxiv-troller.com/?q=paper%3A+2611.14123",
+      "scope": "可变筛限与精确计数，和多重数、最大因子、Liouville 对照",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索摘要或二手介绍，不作为新的引擎条件或均匀估计的依据。"
+    },
+    {
+      "url": "https://hexagonmath.org/pdf/2612.02103v1",
+      "scope": "可变筛限与精确计数，和多重数、最大因子、Liouville 对照",
+      "read": "检索标题和可见摘录，定位 page=30",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://hexagonmath.org/pdf/2612.01496v1",
+      "scope": "可变筛限与精确计数，和多重数、最大因子、Liouville 对照",
+      "read": "检索标题和可见摘录，定位 page=1",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://mathematics.distributed.systems/results/",
+      "scope": "可变筛限与精确计数，和多重数、最大因子、Liouville 对照",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://hexagonmath.org/search?cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTEtMjNUMjA6MDU6MTEuMDYwWiIsImlkZW50aWZpZXIiOiIyNjExLjAwODc0In0&direction=next&page=5&per_page=100",
+      "scope": "可变筛限与精确计数，和多重数、最大因子、Liouville 对照",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "目录导航页，仅沿所列原件查对。"
+    },
+    {
+      "url": "https://hexagonmath.org/search?cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTEtMzAgMDE6MTU6NDIiLCJpZGVudGlmaWVyIjoiMjYxMS4wMTQwMyJ9&direction=previous&page=2&per_page=50",
+      "scope": "可变筛限与精确计数，和多重数、最大因子、Liouville 对照",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "摘录中的光滑数应用未给出移动筛限反射端的精确网络计价。"
+    },
+    {
+      "url": "https://arxiv-troller.com/?q=paper%3A+2604.26891",
+      "scope": "可变筛限与精确计数，和多重数、最大因子、Liouville 对照",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://hexagonmath.org/search?per_page=100&subject=cs.CC",
+      "scope": "可变筛限与精确计数，和多重数、最大因子、Liouville 对照",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "目录导航页，仅沿所列原件查对。"
+    },
+    {
+      "url": "https://hexagonmath.org/search?tag=Mirzakhani+functions",
+      "scope": "可变筛限与精确计数，和多重数、最大因子、Liouville 对照",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "目录导航页，仅沿所列原件查对。"
+    },
+    {
+      "url": "https://hexagonmath.org/2612.02103v1",
+      "scope": "可变筛限与精确计数，和多重数、最大因子、Liouville 对照",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://hexagonmath.org/search?advanced=1&msc=11Y16&per_page=50",
+      "scope": "可变筛限与精确计数，和多重数、最大因子、Liouville 对照",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "目录导航页，仅沿所列原件查对。"
+    },
+    {
+      "url": "https://kingy.ai/blog/p-vs-np-race-tracker/",
+      "scope": "增长多仿射式、固定间隙、线性边张量的先例",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://hexagonmath.org/pdf/2612.01636v1",
+      "scope": "增长多仿射式、固定间隙、线性边张量的先例",
+      "read": "检索标题和可见摘录，定位 page=1",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://arxiv-troller.com/?q=paper%3A+2611.06798",
+      "scope": "增长多仿射式、固定间隙、线性边张量的先例",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索摘要或二手介绍，不作为新的引擎条件或均匀估计的依据。"
+    },
+    {
+      "url": "https://www.proofatlas.ai/open-problems/",
+      "scope": "增长多仿射式、固定间隙、线性边张量的先例",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://hexagonmath.org/search?cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTItMTQgMDc6NDU6NTUiLCJpZGVudGlmaWVyIjoiMjYxMi4wMTk2NyJ9&direction=next&page=2&per_page=100",
+      "scope": "增长多仿射式、固定间隙、线性边张量的先例",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "目录导航页，仅沿所列原件查对。"
+    },
+    {
+      "url": "https://math.mit.edu/research/highschool/primes/papers.php",
+      "scope": "增长多仿射式、固定间隙、线性边张量的先例",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索结果涉及素数加法、间隙或覆盖，已用的定理另记原件。"
+    },
+    {
+      "url": "https://ai.vixra.org/numth/",
+      "scope": "增长多仿射式、固定间隙、线性边张量的先例",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索结果涉及素数加法、间隙或覆盖，已用的定理另记原件。"
+    },
+    {
+      "url": "https://arxiv.cnoctave.top/pdf/2612.17764",
+      "scope": "增长多仿射式、固定间隙、线性边张量的先例",
+      "read": "检索标题和可见摘录，定位 page=2",
+      "difference": "检索摘要或二手介绍，不作为新的引擎条件或均匀估计的依据。"
+    },
+    {
+      "url": "https://erdosproblems.ai/wiki/theory/number_theory/L64_factorial_digit_entropy",
+      "scope": "增长多仿射式、固定间隙、线性边张量的先例",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://www.fdi.ucm.es/profesor/m_alonso/Documentos/factorizacion/arjlensfac.pdf",
+      "scope": "增长多仿射式、固定间隙、线性边张量的先例",
+      "read": "检索标题和可见摘录，定位 page=3",
+      "difference": "摘录中的光滑数应用未给出移动筛限反射端的精确网络计价。"
+    },
+    {
+      "url": "https://id.scribd.com/document/437419531/Number-theory-and-geometry",
+      "scope": "增长多仿射式、固定间隙、线性边张量的先例",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://www.proofatlas.ai/open-problems/famous/",
+      "scope": "增长多仿射式、固定间隙、线性边张量的先例",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://opencryptology.org/2026/3187/text",
+      "scope": "增长多仿射式、固定间隙、线性边张量的先例",
+      "read": "全文定位另记",
+      "difference": "原件和差异见 readings.json",
+      "refs": [
+        "degree-example"
+      ]
+    },
+    {
+      "url": "https://hexagonmath.org/search?advanced=1&cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTEtMTJUMTY6NDQ6MzkuODY2WiIsImlkZW50aWZpZXIiOiIyNjExLjAwMzg4In0&direction=next&msc=68Q25&page=2&per_page=50",
+      "scope": "增长多仿射式、固定间隙、线性边张量的先例",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "目录导航页，仅沿所列原件查对。"
+    },
+    {
+      "url": "https://qcheng2023.github.io/paper/factorial.pdf",
+      "scope": "增长多仿射式、固定间隙、线性边张量的先例",
+      "read": "检索标题和可见摘录，定位 page=3",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://www.scribd.com/document/1037769363/obp-0526",
+      "scope": "增长多仿射式、固定间隙、线性边张量的先例",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://www.mat.uniroma2.it/~eal/akl_factoring.pdf",
+      "scope": "增长多仿射式、固定间隙、线性边张量的先例",
+      "read": "检索标题和可见摘录，定位 page=3",
+      "difference": "摘录中的光滑数应用未给出移动筛限反射端的精确网络计价。"
+    },
+    {
+      "url": "https://eccc.weizmann.ac.il/report/2025/141/revision/1/download/",
+      "scope": "增长多仿射式、固定间隙、线性边张量的先例",
+      "read": "检索标题和可见摘录，定位 page=7",
+      "difference": "检索摘要或二手介绍，不作为新的引擎条件或均匀估计的依据。"
+    },
+    {
+      "url": "https://github.com/psaraj12/goldbach-engine",
+      "scope": "短合数证书、批量 gcd 与余数树",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索结果涉及素数加法、间隙或覆盖，已用的定理另记原件。"
+    },
+    {
+      "url": "https://eprint.iacr.org/2023/801.pdf",
+      "scope": "短合数证书、批量 gcd 与余数树",
+      "read": "检索标题和可见摘录，定位 page=4",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://fredrikj.net/fdoc/html/algorithms/polynomials/subproduct-tree.html",
+      "scope": "短合数证书、批量 gcd 与余数树",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://link.springer.com/article/10.1007/s40993-022-00402-0",
+      "scope": "短合数证书、批量 gcd 与余数树",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://mathworld.wolfram.com/PrimeGaps.html",
+      "scope": "短合数证书、批量 gcd 与余数树",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索结果涉及素数加法、间隙或覆盖，已用的定理另记原件。"
+    },
+    {
+      "url": "https://www.movan.tech/goldbach/?lang=en&lemma=L-goldbach-cert-72",
+      "scope": "短合数证书、批量 gcd 与余数树",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索结果涉及素数加法、间隙或覆盖，已用的定理另记原件。"
+    },
+    {
+      "url": "https://swc-math.github.io/aws/2006/06BernsteinNotes.pdf",
+      "scope": "短合数证书、批量 gcd 与余数树",
+      "read": "全文定位另记",
+      "difference": "原件和差异见 readings.json",
+      "refs": [
+        "tree-Bernstein"
+      ]
+    },
+    {
+      "url": "https://www.crypto-uni.lu/jscoron/publications/iso97962joc.pdf",
+      "scope": "短合数证书、批量 gcd 与余数树",
+      "read": "检索标题和可见摘录，定位 page=9",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://github.com/elder-plinius/V3R1T4S/blob/main/known-unknowns/recreational-math/prime-gap-list-merit-improvement.md",
+      "scope": "短合数证书、批量 gcd 与余数树",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索摘要或二手介绍，不作为新的引擎条件或均匀估计的依据。"
+    },
+    {
+      "url": "https://algorithm.tamnd.com/batch-gcd/",
+      "scope": "短合数证书、批量 gcd 与余数树",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://nzdr.ru/data/media/biblio/kolxoz/M/MT/Crandall%20R.%2C%20Pomerance%20C.%20Prime%20numbers.%20A%20computational%20perspective%20%282ed.%2C%20Springer%2C%202005%29%28604s%29.pdf",
+      "scope": "短合数证书、批量 gcd 与余数树",
+      "read": "检索标题和可见摘录，定位 page=143",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://members.loria.fr/PZimmermann/papers/ecm.pdf",
+      "scope": "短合数证书、批量 gcd 与余数树",
+      "read": "检索标题和可见摘录，定位 page=9",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://www.researchgate.net/publication/405207567_Goldbach_Representations/download",
+      "scope": "短合数证书、批量 gcd 与余数树",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索结果涉及素数加法、间隙或覆盖，已用的定理另记原件。"
+    },
+    {
+      "url": "https://hexagonmath.org/pdf/2612.00047v1",
+      "scope": "短合数证书、批量 gcd 与余数树",
+      "read": "检索标题和可见摘录，定位 page=1",
+      "difference": "检索结果涉及素数加法、间隙或覆盖，已用的定理另记原件。"
+    },
+    {
+      "url": "https://neelmishra.github.io/blog/cp/algebra/multipoint-evaluation.html",
+      "scope": "短合数证书、批量 gcd 与余数树",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://www.pzktupel.de/RecordGaps/gapmainpage.php",
+      "scope": "短合数证书、批量 gcd 与余数树",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索结果涉及素数加法、间隙或覆盖，已用的定理另记原件。"
+    },
+    {
+      "url": "https://www.cslib.io/cslib-frontier/CslibFrontier/Algorithms/Lean/SubproductTree.html",
+      "scope": "短合数证书、批量 gcd 与余数树",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://algorithm.tamnd.com/scaled-remainder-tree/",
+      "scope": "短合数证书、批量 gcd 与余数树",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Polynomial_evaluation",
+      "scope": "短合数证书、批量 gcd 与余数树",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Prime_number",
+      "scope": "短合数证书、批量 gcd 与余数树",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Euclidean_algorithm",
+      "scope": "短合数证书、批量 gcd 与余数树",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://www.math.utoledo.edu/~codenth/Spring_13/3200/NT-books/Lectures_on_Sieve_Methods-Richert.pdf",
+      "scope": "进展上筛、双素数上界、Mertens",
+      "read": "全文定位另记",
+      "difference": "原件和差异见 readings.json",
+      "refs": [
+        "BT-book"
+      ]
+    },
+    {
+      "url": "https://jtnb.centre-mersenne.org/item/?id=JTNB_2006__18_1_147_0",
+      "scope": "进展上筛、双素数上界、Mertens",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索摘要或二手介绍，不作为新的引擎条件或均匀估计的依据。"
+    },
+    {
+      "url": "https://citeseerx.ist.psu.edu/document?doi=4bfc73a0e13a6746738f5020a036b28016ba5381&repid=rep1&type=pdf",
+      "scope": "进展上筛、双素数上界、Mertens",
+      "read": "检索标题和可见摘录，定位 page=2",
+      "difference": "检索摘要或二手介绍，不作为新的引擎条件或均匀估计的依据。"
+    },
+    {
+      "url": "https://pure.mpg.de/rest/items/item_3624963_5/component/file_3694186/content",
+      "scope": "进展上筛、双素数上界、Mertens",
+      "read": "检索标题和可见摘录，定位 page=12",
+      "difference": "检索摘要或二手介绍，不作为新的引擎条件或均匀估计的依据。"
+    },
+    {
+      "url": "https://arxiv.org/abs/math/0405581",
+      "scope": "进展上筛、双素数上界、Mertens",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索摘要或二手介绍，不作为新的引擎条件或均匀估计的依据。"
+    },
+    {
+      "url": "https://inspirehep.net/files/2fa87babfb020a0b9d46cd8bee3dfdab",
+      "scope": "进展上筛、双素数上界、Mertens",
+      "read": "检索标题和可见摘录，定位 page=10",
+      "difference": "检索摘要或二手介绍，不作为新的引擎条件或均匀估计的依据。"
+    },
+    {
+      "url": "https://impan.pl/shop/en/publication/transaction/download/product/116619",
+      "scope": "进展上筛、双素数上界、Mertens",
+      "read": "检索标题和可见摘录，定位 page=1",
+      "difference": "检索结果涉及素数加法、间隙或覆盖，已用的定理另记原件。"
+    },
+    {
+      "url": "https://dms.umontreal.ca/~andrew/PDF/Pretentious010611.pdf",
+      "scope": "进展上筛、双素数上界、Mertens",
+      "read": "检索标题和可见摘录，定位 page=47",
+      "difference": "检索摘要或二手介绍，不作为新的引擎条件或均匀估计的依据。"
+    },
+    {
+      "url": "https://www.researchgate.net/publication/341202115_Primes_in_arithmetic_progressions_and_semidefinite_programming",
+      "scope": "进展上筛、双素数上界、Mertens",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索摘要或二手介绍，不作为新的引擎条件或均匀估计的依据。"
+    },
+    {
+      "url": "https://mathworld.wolfram.com/MertensTheorem.html",
+      "scope": "进展上筛、双素数上界、Mertens",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索摘要或二手介绍，不作为新的引擎条件或均匀估计的依据。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Brun%E2%80%93Titchmarsh_theorem",
+      "scope": "进展上筛、双素数上界、Mertens",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索摘要或二手介绍，不作为新的引擎条件或均匀估计的依据。"
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/abs/pii/S0022314X26000090",
+      "scope": "进展上筛、双素数上界、Mertens",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索摘要或二手介绍，不作为新的引擎条件或均匀估计的依据。"
+    },
+    {
+      "url": "https://www.scribd.com/document/807332382/Colloquium-Publications-53-Henryk-Iwaniec-Emmanuel-Kowalski-Analytic-Number-Theory-American-Mathematical-Society-2004",
+      "scope": "进展上筛、双素数上界、Mertens",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://terrytao.wordpress.com/2015/01/21/254a-notes-4-some-sieve-theory/comment-page-1/",
+      "scope": "进展上筛、双素数上界、Mertens",
+      "read": "全文定位另记",
+      "difference": "原件和差异见 readings.json",
+      "refs": [
+        "Selberg"
+      ]
+    },
+    {
+      "url": "https://www.scribd.com/document/97397295/Lectures-on-Sieve-Methods",
+      "scope": "进展上筛、双素数上界、Mertens",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索摘要或二手介绍，不作为新的引擎条件或均匀估计的依据。"
+    },
+    {
+      "url": "https://www.dimostriamogoldbach.it/en/method-decomposing-sieve-functions/",
+      "scope": "进展上筛、双素数上界、Mertens",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索结果涉及素数加法、间隙或覆盖，已用的定理另记原件。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2608.01498",
+      "scope": "进展上筛、双素数上界、Mertens",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索摘要或二手介绍，不作为新的引擎条件或均匀估计的依据。"
+    },
+    {
+      "url": "https://terrytao.wordpress.com/2013/06/03/the-prime-tuples-conjecture-sieve-theory-and-the-work-of-goldston-pintz-yildirim-motohashi-pintz-and-zhang/comment-page-1/",
+      "scope": "进展上筛、双素数上界、Mertens",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索摘要或二手介绍，不作为新的引擎条件或均匀估计的依据。"
+    },
+    {
+      "url": "https://www.researchgate.net/publication/2381274_Sieve_Methods",
+      "scope": "进展上筛、双素数上界、Mertens",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索摘要或二手介绍，不作为新的引擎条件或均匀估计的依据。"
+    },
+    {
+      "url": "https://androma.org/theorems/7193",
+      "scope": "进展上筛、双素数上界、Mertens",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索摘要或二手介绍，不作为新的引擎条件或均匀估计的依据。"
+    },
+    {
+      "url": "https://www.researchgate.net/publication/309288561_Products_of_primes_in_arithmetic_progressions_a_footnote_in_parity_breaking",
+      "scope": "进展上筛、双素数上界、Mertens",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索摘要或二手介绍，不作为新的引擎条件或均匀估计的依据。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1201.1777",
+      "scope": "进展上筛、双素数上界、Mertens",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索摘要或二手介绍，不作为新的引擎条件或均匀估计的依据。"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=ps9et5H-uFc",
+      "scope": "进展上筛、双素数上界、Mertens",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索摘要或二手介绍，不作为新的引擎条件或均匀估计的依据。"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=V2bzhmwdby4",
+      "scope": "进展上筛、双素数上界、Mertens",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索摘要或二手介绍，不作为新的引擎条件或均匀估计的依据。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0802.3361",
+      "scope": "进展上筛、双素数上界、Mertens",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索摘要或二手介绍，不作为新的引擎条件或均匀估计的依据。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Goldbach%27s_conjecture",
+      "scope": "进展上筛、双素数上界、Mertens",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索结果涉及素数加法、间隙或覆盖，已用的定理另记原件。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mertens%27_theorems",
+      "scope": "进展上筛、双素数上界、Mertens",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索摘要或二手介绍，不作为新的引擎条件或均匀估计的依据。"
+    },
+    {
+      "url": "https://pt.wikipedia.org/wiki/Teorema_de_Brun%E2%80%93Titchmarsh",
+      "scope": "进展上筛、双素数上界、Mertens",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索摘要或二手介绍，不作为新的引擎条件或均匀估计的依据。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Mertens_function",
+      "scope": "进展上筛、双素数上界、Mertens",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索摘要或二手介绍，不作为新的引擎条件或均匀估计的依据。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Goldbach%27s_comet",
+      "scope": "进展上筛、双素数上界、Mertens",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索结果涉及素数加法、间隙或覆盖，已用的定理另记原件。"
+    },
+    {
+      "url": "https://kokunoyumeto.github.io/open-math-courses-public/courses/NT-DIRL/NT-DIRL-08.html",
+      "scope": "自适应余数策略、最小小端、GRH 进展均匀性",
+      "read": "全文定位另记",
+      "difference": "原件和差异见 readings.json",
+      "refs": [
+        "GRH-uniform"
+      ]
+    },
+    {
+      "url": "https://interactiveprimer.com/concepts/mathematics/number-theory/analytic-number-theory/l-functions/the-generalised-riemann-hypothesis",
+      "scope": "自适应余数策略、最小小端、GRH 进展均匀性",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://borowiecki.dev/pdf/2612.01218",
+      "scope": "自适应余数策略、最小小端、GRH 进展均匀性",
+      "read": "检索标题和可见摘录，定位 page=2",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://math.colgate.edu/~integers/a12Proc23/a12Proc23.pdf",
+      "scope": "自适应余数策略、最小小端、GRH 进展均匀性",
+      "read": "检索标题和可见摘录，定位 page=8",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://www.ams.org/mcom/2022-91-335/S0025-5718-2022-03691-7/S0025-5718-2022-03691-7.pdf",
+      "scope": "自适应余数策略、最小小端、GRH 进展均匀性",
+      "read": "检索标题和可见摘录，定位 page=2",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://zenodo.org/records/19008286/files/Sieve_Structures_of_Primorial_Goldbach_Complements.pdf",
+      "scope": "自适应余数策略、最小小端、GRH 进展均匀性",
+      "read": "检索标题和可见摘录，定位 page=2",
+      "difference": "检索结果涉及素数加法、间隙或覆盖，已用的定理另记原件。"
+    },
+    {
+      "url": "https://github.com/Kuberwastaken/goldbach/blob/main/notes/05-computation-heuristics.md",
+      "scope": "自适应余数策略、最小小端、GRH 进展均匀性",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索结果涉及素数加法、间隙或覆盖，已用的定理另记原件。"
+    },
+    {
+      "url": "https://mathworld.wolfram.com/GoldbachPartition.html",
+      "scope": "自适应余数策略、最小小端、GRH 进展均匀性",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索结果涉及素数加法、间隙或覆盖，已用的定理另记原件。"
+    },
+    {
+      "url": "https://aixiv.online/abs/2611.02352",
+      "scope": "自适应余数策略、最小小端、GRH 进展均匀性",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索摘要或二手介绍，不作为新的引擎条件或均匀估计的依据。"
+    },
+    {
+      "url": "https://www.nzdr.ru/data/media/biblio/kolxoz/M/MC/Begehr%20H.%2C%20et%20al.%20%28eds.%29%20Further%20progress%20in%20analysis..%20Proceedings%20of%20the%206th%20int.%20ISAAC%20Congress%2C%20Turkey%2C2007%20%28WS%2C%202009%29%28ISBN%209812837329%29%28877s%29_MC_.pdf",
+      "scope": "自适应余数策略、最小小端、GRH 进展均匀性",
+      "read": "检索标题和可见摘录，定位 page=113",
+      "difference": "检索摘要或二手介绍，不作为新的引擎条件或均匀估计的依据。"
+    },
+    {
+      "url": "https://www.math.csi.cuny.edu/~obryant/Mathematician/Talks/Valparaiso2019.pdf",
+      "scope": "自适应余数策略、最小小端、GRH 进展均匀性",
+      "read": "检索标题和可见摘录，定位 page=14",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.01218",
+      "scope": "自适应余数策略、最小小端、GRH 进展均匀性",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2507.15334",
+      "scope": "自适应余数策略、最小小端、GRH 进展均匀性",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索摘要或二手介绍，不作为新的引擎条件或均匀估计的依据。"
+    },
+    {
+      "url": "https://kskedlaya.org/ant/chapter-5.html",
+      "scope": "自适应余数策略、最小小端、GRH 进展均匀性",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索摘要或二手介绍，不作为新的引擎条件或均匀估计的依据。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2301.13457",
+      "scope": "自适应余数策略、最小小端、GRH 进展均匀性",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索摘要或二手介绍，不作为新的引擎条件或均匀估计的依据。"
+    },
+    {
+      "url": "https://www.researchgate.net/publication/400360203_Prime_Curvature_Geometry_and_the_Structure_of_Additive_Prime_Deviations",
+      "scope": "自适应余数策略、最小小端、GRH 进展均匀性",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索结果涉及素数加法、间隙或覆盖，已用的定理另记原件。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1802.00085",
+      "scope": "自适应余数策略、最小小端、GRH 进展均匀性",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://zenodo.org/records/21194754",
+      "scope": "自适应余数策略、最小小端、GRH 进展均匀性",
+      "read": "全文定位另记",
+      "difference": "原件和差异见 readings.json",
+      "refs": [
+        "primorial-symmetry"
+      ]
+    },
+    {
+      "url": "https://www.cambridge.org/core/journals/mathematika/article/primes-and-prime-ideals-in-short-intervals/BFCFB1977DDA0C3A7EAE38BCF5A9E4C8",
+      "scope": "自适应余数策略、最小小端、GRH 进展均匀性",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://mathdiscoveries.org/walkthroughs/goldbach-residue-coverings",
+      "scope": "自适应余数策略、最小小端、GRH 进展均匀性",
+      "read": "全文定位另记",
+      "difference": "原件和差异见 readings.json",
+      "refs": [
+        "CRT-lift"
+      ]
+    },
+    {
+      "url": "https://papers.ssrn.com/sol3/Delivery.cfm/4839110.pdf?abstractid=4839110&mirid=1&type=2",
+      "scope": "自适应余数策略、最小小端、GRH 进展均匀性",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索结果涉及素数加法、间隙或覆盖，已用的定理另记原件。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Prime_number_theorem",
+      "scope": "自适应余数策略、最小小端、GRH 进展均匀性",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索摘要或二手介绍，不作为新的引擎条件或均匀估计的依据。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Generalized_Riemann_hypothesis",
+      "scope": "自适应余数策略、最小小端、GRH 进展均匀性",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Barban%E2%80%93Davenport%E2%80%93Halberstam_theorem",
+      "scope": "自适应余数策略、最小小端、GRH 进展均匀性",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Dirichlet%27s_theorem_on_arithmetic_progressions",
+      "scope": "自适应余数策略、最小小端、GRH 进展均匀性",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索摘要或二手介绍，不作为新的引擎条件或均匀估计的依据。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Goldbach%27s_weak_conjecture",
+      "scope": "自适应余数策略、最小小端、GRH 进展均匀性",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索结果涉及素数加法、间隙或覆盖，已用的定理另记原件。"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=jrEPKzHji7Y",
+      "scope": "自适应余数策略、最小小端、GRH 进展均匀性",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索结果涉及素数加法、间隙或覆盖，已用的定理另记原件。"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=dIDuizxlC7A",
+      "scope": "自适应余数策略、最小小端、GRH 进展均匀性",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://mathdiscoveries.org/results/goldbach-residue-coverings",
+      "scope": "CRT 升降、剩余覆盖与最小小端分布",
+      "read": "全文定位另记",
+      "difference": "原件和差异见 readings.json",
+      "refs": [
+        "CRT-exact"
+      ]
+    },
+    {
+      "url": "https://wiki.math.ntnu.no/_media/ma3150/2019v/chebyshev_mertens.pdf?rev=1548106616",
+      "scope": "CRT 升降、剩余覆盖与最小小端分布",
+      "read": "全文定位另记",
+      "difference": "原件和差异见 readings.json",
+      "refs": [
+        "Mertens"
+      ]
+    },
+    {
+      "url": "https://www.ece.uvic.ca/~fayez/research/gf3m/shoup_b08.pdf",
+      "scope": "CRT 升降、剩余覆盖与最小小端分布",
+      "read": "检索标题和可见摘录，定位 page=131",
+      "difference": "检索摘要或二手介绍，不作为新的引擎条件或均匀估计的依据。"
+    },
+    {
+      "url": "https://terrytao.wordpress.com/2014/11/23/254a-notes-1-elementary-multiplicative-number-theory/comment-page-1/",
+      "scope": "CRT 升降、剩余覆盖与最小小端分布",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索摘要或二手介绍，不作为新的引擎条件或均匀估计的依据。"
+    },
+    {
+      "url": "https://jtnb.centre-mersenne.org/item/10.5802/jtnb.687.pdf",
+      "scope": "CRT 升降、剩余覆盖与最小小端分布",
+      "read": "检索标题和可见摘录，定位 page=3",
+      "difference": "检索摘要或二手介绍，不作为新的引擎条件或均匀估计的依据。"
+    },
+    {
+      "url": "https://ora.ox.ac.uk/objects/uuid%3A61089b6c-7a44-4064-a27b-5bcaeca598a4/files/d000000766",
+      "scope": "CRT 升降、剩余覆盖与最小小端分布",
+      "read": "检索标题和可见摘录，定位 page=276",
+      "difference": "检索摘要或二手介绍，不作为新的引擎条件或均匀估计的依据。"
+    },
+    {
+      "url": "https://www.rxiv.org/pdf/2508.0165v2.pdf",
+      "scope": "CRT 升降、剩余覆盖与最小小端分布",
+      "read": "检索标题和可见摘录，定位 page=171",
+      "difference": "检索摘要或二手介绍，不作为新的引擎条件或均匀估计的依据。"
+    },
+    {
+      "url": "https://londmathsoc.onlinelibrary.wiley.com/doi/full/10.1112/jlms.12996",
+      "scope": "CRT 升降、剩余覆盖与最小小端分布",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索摘要或二手介绍，不作为新的引擎条件或均匀估计的依据。"
+    },
+    {
+      "url": "https://www.ams.org/bookstore/pspdf/gsm-160-prev.pdf",
+      "scope": "CRT 升降、剩余覆盖与最小小端分布",
+      "read": "检索标题和可见摘录，定位 page=15",
+      "difference": "检索摘要或二手介绍，不作为新的引擎条件或均匀估计的依据。"
+    },
+    {
+      "url": "https://kokunoyumeto.github.io/open-math-courses-public/courses/NT-ZETA/NT-ZETA-02.html",
+      "scope": "CRT 升降、剩余覆盖与最小小端分布",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索摘要或二手介绍，不作为新的引擎条件或均匀估计的依据。"
+    },
+    {
+      "url": "https://aixiv.online/problems/least-prime-in-goldbach-representations",
+      "scope": "CRT 升降、剩余覆盖与最小小端分布",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索结果涉及素数加法、间隙或覆盖，已用的定理另记原件。"
+    },
+    {
+      "url": "https://alphabetamath.cc/item/thm-third-mertens-theorem-for-primes",
+      "scope": "CRT 升降、剩余覆盖与最小小端分布",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索摘要或二手介绍，不作为新的引擎条件或均匀估计的依据。"
+    },
+    {
+      "url": "https://www.academia.edu/49629453/Mertens_proof_of_Mertens_theorem",
+      "scope": "CRT 升降、剩余覆盖与最小小端分布",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索摘要或二手介绍，不作为新的引擎条件或均匀估计的依据。"
+    },
+    {
+      "url": "https://www.researchgate.net/publication/266913085_A_bias_in_Mertens%27_product_formula",
+      "scope": "CRT 升降、剩余覆盖与最小小端分布",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索摘要或二手介绍，不作为新的引擎条件或均匀估计的依据。"
+    },
+    {
+      "url": "https://www.cambridge.org/core/journals/bulletin-of-the-australian-mathematical-society/article/explicit-mertens-theorems-for-number-fields/969F21CD6A8BA66944D9CF1A99A8AC80",
+      "scope": "CRT 升降、剩余覆盖与最小小端分布",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索摘要或二手介绍，不作为新的引擎条件或均匀估计的依据。"
+    },
+    {
+      "url": "https://www.preprints.org/manuscript/202610.2486",
+      "scope": "CRT 升降、剩余覆盖与最小小端分布",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索结果涉及素数加法、间隙或覆盖，已用的定理另记原件。"
+    },
+    {
+      "url": "https://synapsesocial.com/papers/6af010f8c0da893a53642e95",
+      "scope": "CRT 升降、剩余覆盖与最小小端分布",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索结果涉及素数加法、间隙或覆盖，已用的定理另记原件。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1410.3777",
+      "scope": "CRT 升降、剩余覆盖与最小小端分布",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索摘要或二手介绍，不作为新的引擎条件或均匀估计的依据。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2309.08522",
+      "scope": "CRT 升降、剩余覆盖与最小小端分布",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索结果涉及素数加法、间隙或覆盖，已用的定理另记原件。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0707.4101",
+      "scope": "CRT 升降、剩余覆盖与最小小端分布",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索结果涉及素数加法、间隙或覆盖，已用的定理另记原件。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Partial_Euler_Product",
+      "scope": "CRT 升降、剩余覆盖与最小小端分布",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索摘要或二手介绍，不作为新的引擎条件或均匀估计的依据。"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/Satz_von_Mertens_%28Zahlentheorie%29",
+      "scope": "CRT 升降、剩余覆盖与最小小端分布",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索摘要或二手介绍，不作为新的引擎条件或均匀估计的依据。"
+    },
+    {
+      "url": "https://zh.wikipedia.org/wiki/%E6%A2%85%E6%BB%95%E6%96%AF%E5%AE%9A%E7%90%86",
+      "scope": "CRT 升降、剩余覆盖与最小小端分布",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "目录附带的误命中，未作数学输入。"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=J5cr9XrHYhg",
+      "scope": "CRT 升降、剩余覆盖与最小小端分布",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索结果涉及素数加法、间隙或覆盖，已用的定理另记原件。"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=CSe1sEHBNog",
+      "scope": "CRT 升降、剩余覆盖与最小小端分布",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "检索结果涉及素数加法、间隙或覆盖，已用的定理另记原件。"
+    },
+    {
+      "url": "https://hexagonmath.org/pdf/2610.00711v1",
+      "scope": "多素因子与精确计数",
+      "read": "检索标题和可见摘录，定位 page=1",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://github.com/danaj/Math-Prime-Util/blob/master/lib/Math/Prime/Util/PP.pm",
+      "scope": "多素因子与精确计数",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://hexagonmath.org/search?advanced=1&cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTItMDEgMTg6MTU6NTEiLCJpZGVudGlmaWVyIjoiMjYxMi4wMDEyMSJ9&direction=previous&page=3&per_page=10&subject=math.NT",
+      "scope": "多素因子与精确计数",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://hexagonmath.org/search?advanced=1&msc=11A25&per_page=100",
+      "scope": "多素因子与精确计数",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://github.com/kenatiod/Nr_Solver",
+      "scope": "多素因子与精确计数",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2412.14594",
+      "scope": "多素因子与精确计数",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://hexagonmath.org/search?advanced=1&msc=11A41&per_page=10",
+      "scope": "多素因子与精确计数",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://hexagonmath.org/search?advanced=1&cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTEtMTJUMDQ6NTE6NTQuNjk4WiIsImlkZW50aWZpZXIiOiIyNjExLjAwMzMyIn0&direction=next&msc=11A25&page=2&per_page=10",
+      "scope": "多素因子与精确计数",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://github.com/trizen/perl-scripts/blob/master/Math/partial_sums_of_n_over_k-almost_prime_divisors.pl",
+      "scope": "多素因子与精确计数",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://github.com/ini/numthy/blob/main/numthy.py",
+      "scope": "多素因子与精确计数",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://github.com/AxiomMath/PrimeGapsLib/blob/main/PrimeGapsTheory/Endgame/ManyPrimes.lean",
+      "scope": "多素因子与精确计数",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://github.com/openai/math/blob/main/lean/OAI/NumberTheory/PrimeGaps/Main.lean",
+      "scope": "多素因子与精确计数",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0809.1691",
+      "scope": "多素因子与精确计数",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://arxiv.org/abs/0906.1029",
+      "scope": "多素因子与精确计数",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1704.07979",
+      "scope": "多素因子与精确计数",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://dms.umontreal.ca/~andrew/PDF/primedivisors.pdf",
+      "scope": "整数分解的 Shannon 熵",
+      "read": "检索标题和可见摘录，定位 page=1",
+      "difference": "原文实读与差异见 Granville。"
+    },
+    {
+      "url": "https://dms.umontreal.ca/~koukoulo/documents/slides/Divisors-NTWS.pdf",
+      "scope": "整数分解的 Shannon 熵",
+      "read": "检索标题和可见摘录，定位 page=3",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://link.springer.com/article/10.1007/s11009-025-10171-9",
+      "scope": "整数分解的 Shannon 熵",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/0012365X9290549U",
+      "scope": "整数分解的 Shannon 熵",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://www.mdpi.com/2073-8994/17/12/2148",
+      "scope": "整数分解的 Shannon 熵",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://www.frontiersin.org/journals/applied-mathematics-and-statistics/articles/10.3389/fams.2026.1972113/full",
+      "scope": "整数分解的 Shannon 熵",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://www.mdpi.com/1099-4300/23/8/1085",
+      "scope": "整数分解的 Shannon 熵",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://ramanujan.sirinudi.org/Volumes/published/ram35.html",
+      "scope": "整数分解的 Shannon 熵",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0022314X21003784",
+      "scope": "整数分解的 Shannon 熵",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://www.mdpi.com/1099-4300/28/6/695",
+      "scope": "整数分解的 Shannon 熵",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://numberdb.org/Shannon_entropies_of_discrete_probability_distributions",
+      "scope": "整数分解的 Shannon 熵",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://grandchallenge.ai/MATH-PROGRAMME/PRIME_INFORMATION_GEOMETRY/",
+      "scope": "整数分解的 Shannon 熵",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "原文实读与差异见 factor-entropy。"
+    },
+    {
+      "url": "https://www.researchgate.net/publication/406489465_On_the_Hardy-Ramanujan_Theorem",
+      "scope": "整数分解的 Shannon 熵",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Hardy%E2%80%93Ramanujan_theorem",
+      "scope": "整数分解的 Shannon 熵",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11432912/",
+      "scope": "整数分解的 Shannon 熵",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2508.06005",
+      "scope": "整数分解的 Shannon 熵",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Normal_order_of_an_arithmetic_function",
+      "scope": "整数分解的 Shannon 熵",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1405.3587",
+      "scope": "整数分解的 Shannon 熵",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2609.11735",
+      "scope": "整数分解的 Shannon 熵",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Erd%C5%91s%E2%80%93Kac_theorem",
+      "scope": "整数分解的 Shannon 熵",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Entropy_%28information_theory%29",
+      "scope": "整数分解的 Shannon 熵",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Dirichlet_distribution",
+      "scope": "整数分解的 Shannon 熵",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/List_of_logarithmic_identities",
+      "scope": "整数分解的 Shannon 熵",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://www.nzdr.ru/data/media/biblio/kolxoz/M/MV/Feng%20S.%20The%20Poisson-Dirichlet%20distribution%20and%20related%20topics%20%28Springer%2C%202010%29%28ISBN%203642111939%29%28O%29%28233s%29_MV_.pdf",
+      "scope": "Poisson–Dirichlet 熵的上尾与整数",
+      "read": "检索标题和可见摘录，定位 page=197",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12732191/",
+      "scope": "Poisson–Dirichlet 熵的上尾与整数",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://www.dpmms.cam.ac.uk/~ik355/PAPERS/primes.pdf",
+      "scope": "Poisson–Dirichlet 熵的上尾与整数",
+      "read": "检索标题和可见摘录，定位 page=6",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1001.2897",
+      "scope": "Poisson–Dirichlet 熵的上尾与整数",
+      "read": "检索标题和可见摘录，定位 page=1",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12732191/pdf/",
+      "scope": "Poisson–Dirichlet 熵的上尾与整数",
+      "read": "检索标题和可见摘录，定位 page=6",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://www.researchgate.net/publication/4353223_Counting_the_primes_using_entropy",
+      "scope": "Poisson–Dirichlet 熵的上尾与整数",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7516769/",
+      "scope": "Poisson–Dirichlet 熵的上尾与整数",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://www.researchgate.net/publication/2216124_Large_deviations_associated_with_Poisson--Dirichlet_distribution_and_Ewens_sampling_formula",
+      "scope": "Poisson–Dirichlet 熵的上尾与整数",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://www.researchgate.net/publication/1876512_Random_Partitioning_Problems_Involving_Poisson_Point_Processes_On_The_Interval",
+      "scope": "Poisson–Dirichlet 熵的上尾与整数",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://www.di.fc.ul.pt/~jpn/r/inf_theory/empirical-entropy.html",
+      "scope": "Poisson–Dirichlet 熵的上尾与整数",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://statproofbook.github.io/P/poiss-ent.html",
+      "scope": "Poisson–Dirichlet 熵的上尾与整数",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://www.mdpi.com/1099-4300/26/1/86",
+      "scope": "Poisson–Dirichlet 熵的上尾与整数",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2107.04832",
+      "scope": "Poisson–Dirichlet 熵的上尾与整数",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Entropy_in_thermodynamics_and_information_theory",
+      "scope": "Poisson–Dirichlet 熵的上尾与整数",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2106.12149",
+      "scope": "Poisson–Dirichlet 熵的上尾与整数",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Binary_entropy_function",
+      "scope": "Poisson–Dirichlet 熵的上尾与整数",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Information_theory",
+      "scope": "Poisson–Dirichlet 熵的上尾与整数",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://arxiv.org/abs/math/0211020",
+      "scope": "Poisson–Dirichlet 熵的上尾与整数",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Quantities_of_information",
+      "scope": "Poisson–Dirichlet 熵的上尾与整数",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://www.imstat.org/publications/aop/aop_54_1/aop_54_1.pdf",
+      "scope": "随机置换、GEM、上尾及大偏差",
+      "read": "检索标题和可见摘录，定位 page=8",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://ford126.web.illinois.edu/lectnotes_2025.pdf",
+      "scope": "随机置换、GEM、上尾及大偏差",
+      "read": "检索标题和可见摘录，定位 page=38",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol381-aofa2026/html/LIPIcs.AofA.2026.15/LIPIcs.AofA.2026.15.html",
+      "scope": "随机置换、GEM、上尾及大偏差",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13298215/",
+      "scope": "随机置换、GEM、上尾及大偏差",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://www.cambridge.org/core/journals/journal-of-applied-probability/article/sharp-large-deviations-and-concentration-inequalities-for-the-number-of-descents-in-a-random-permutation/A2AE11B0B9D1BAD3285F3CC212F37D3F",
+      "scope": "随机置换、GEM、上尾及大偏差",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://www.researchgate.net/publication/235891960_Euler%27s_constant_Euler%27s_work_and_modern_developments",
+      "scope": "随机置换、GEM、上尾及大偏差",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://academic.oup.com/qjmath/article/76/1/251/7951830",
+      "scope": "随机置换、GEM、上尾及大偏差",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://studyres.com/doc/15029138/anatomy-of-integers-and-permutations",
+      "scope": "随机置换、GEM、上尾及大偏差",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Random_permutation_statistics",
+      "scope": "随机置换、GEM、上尾及大偏差",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://www.researchgate.net/publication/235358490_Bayesian_Entropy_Estimation_for_Countable_Discrete_Distributions",
+      "scope": "随机置换、GEM、上尾及大偏差",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://www.cambridge.org/core/journals/combinatorics-probability-and-computing/article/random-feedback-shift-registers-and-the-limit-distribution-for-largest-cycle-lengths/71EF5787EDBBD2A83DF6331DC98620FC",
+      "scope": "随机置换、GEM、上尾及大偏差",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Poisson-Dirichlet_distribution",
+      "scope": "随机置换、GEM、上尾及大偏差",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://multimediafluids.uam.elogim.com/core/journals/canadian-mathematical-bulletin/article/large-prime-factors-of-welldistributed-sequences/270043D7BAB4CDA2A601A061FB482AA0",
+      "scope": "随机置换、GEM、上尾及大偏差",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://www.mdpi.com/1099-4300/20/2/131",
+      "scope": "随机置换、GEM、上尾及大偏差",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Poisson_distribution",
+      "scope": "随机置换、GEM、上尾及大偏差",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1205.4135",
+      "scope": "随机置换、GEM、上尾及大偏差",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Large_deviations_theory",
+      "scope": "随机置换、GEM、上尾及大偏差",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    }
+  ]
+}

@@ -1,0 +1,366 @@
+{
+  "status": "数值",
+  "refs": [
+    "Tao-small-arc",
+    "Selberg",
+    "Mertens"
+  ],
+  "tests": [
+    {
+      "n": 13,
+      "X": 8191,
+      "D": 736,
+      "K": 2,
+      "cases": [
+        {
+          "N": 12286,
+          "results": [
+            {
+              "rotate": 0,
+              "prime_rows": 463,
+              "gold": 69,
+              "high_entropy": 171,
+              "distinct_columns": 269,
+              "occurrences": 1365,
+              "repeats_removed_norm": 151375,
+              "energy": 670307,
+              "omitted_to_true": 2.4782608695652173
+            },
+            {
+              "rotate": 1,
+              "prime_rows": 463,
+              "gold": 83,
+              "high_entropy": 156,
+              "distinct_columns": 234,
+              "occurrences": 1269,
+              "repeats_removed_norm": 133937,
+              "energy": 645831,
+              "omitted_to_true": 1.8795180722891567
+            }
+          ]
+        },
+        {
+          "N": 12860,
+          "results": [
+            {
+              "rotate": 0,
+              "prime_rows": 397,
+              "gold": 62,
+              "high_entropy": 107,
+              "distinct_columns": 194,
+              "occurrences": 794,
+              "repeats_removed_norm": 88848,
+              "energy": 308266,
+              "omitted_to_true": 1.7258064516129032
+            },
+            {
+              "rotate": 1,
+              "prime_rows": 397,
+              "gold": 80,
+              "high_entropy": 113,
+              "distinct_columns": 194,
+              "occurrences": 843,
+              "repeats_removed_norm": 95717,
+              "energy": 345597,
+              "omitted_to_true": 1.4125
+            }
+          ]
+        },
+        {
+          "N": 13516,
+          "results": [
+            {
+              "rotate": 0,
+              "prime_rows": 323,
+              "gold": 52,
+              "high_entropy": 125,
+              "distinct_columns": 229,
+              "occurrences": 1039,
+              "repeats_removed_norm": 115699,
+              "energy": 429237,
+              "omitted_to_true": 2.4038461538461537
+            },
+            {
+              "rotate": 1,
+              "prime_rows": 323,
+              "gold": 42,
+              "high_entropy": 124,
+              "distinct_columns": 246,
+              "occurrences": 1074,
+              "repeats_removed_norm": 121544,
+              "energy": 442892,
+              "omitted_to_true": 2.9523809523809526
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 16,
+      "X": 65535,
+      "D": 4780,
+      "K": 3,
+      "cases": [
+        {
+          "N": 98302,
+          "results": [
+            {
+              "rotate": 0,
+              "prime_rows": 3030,
+              "gold": 402,
+              "high_entropy": 325,
+              "distinct_columns": 999,
+              "occurrences": 5337,
+              "repeats_removed_norm": 3144177,
+              "energy": 13886991,
+              "omitted_to_true": 0.8084577114427861
+            },
+            {
+              "rotate": 1,
+              "prime_rows": 3030,
+              "gold": 375,
+              "high_entropy": 345,
+              "distinct_columns": 1043,
+              "occurrences": 5670,
+              "repeats_removed_norm": 3352066,
+              "energy": 15248000,
+              "omitted_to_true": 0.92
+            }
+          ]
+        },
+        {
+          "N": 102890,
+          "results": [
+            {
+              "rotate": 0,
+              "prime_rows": 2588,
+              "gold": 398,
+              "high_entropy": 169,
+              "distinct_columns": 550,
+              "occurrences": 2540,
+              "repeats_removed_norm": 1495868,
+              "energy": 5241776,
+              "omitted_to_true": 0.42462311557788945
+            },
+            {
+              "rotate": 1,
+              "prime_rows": 2588,
+              "gold": 432,
+              "high_entropy": 168,
+              "distinct_columns": 573,
+              "occurrences": 2436,
+              "repeats_removed_norm": 1440218,
+              "energy": 4591766,
+              "omitted_to_true": 0.3888888888888889
+            }
+          ]
+        },
+        {
+          "N": 108132,
+          "results": [
+            {
+              "rotate": 0,
+              "prime_rows": 2088,
+              "gold": 494,
+              "high_entropy": 97,
+              "distinct_columns": 327,
+              "occurrences": 1198,
+              "repeats_removed_norm": 688186,
+              "energy": 1756524,
+              "omitted_to_true": 0.19635627530364372
+            },
+            {
+              "rotate": 1,
+              "prime_rows": 2088,
+              "gold": 524,
+              "high_entropy": 56,
+              "distinct_columns": 220,
+              "occurrences": 681,
+              "repeats_removed_norm": 379253,
+              "energy": 794161,
+              "omitted_to_true": 0.10687022900763359
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 19,
+      "X": 524287,
+      "D": 31743,
+      "K": 4,
+      "cases": [
+        {
+          "N": 786430,
+          "results": [
+            {
+              "rotate": 0,
+              "prime_rows": 20389,
+              "gold": 2826,
+              "high_entropy": 322,
+              "distinct_columns": 1456,
+              "occurrences": 8118,
+              "repeats_removed_norm": 24999624,
+              "energy": 85510438,
+              "omitted_to_true": 0.11394196744515216
+            },
+            {
+              "rotate": 1,
+              "prime_rows": 20389,
+              "gold": 2766,
+              "high_entropy": 315,
+              "distinct_columns": 1442,
+              "occurrences": 7765,
+              "repeats_removed_norm": 23811049,
+              "energy": 78529425,
+              "omitted_to_true": 0.113882863340564
+            }
+          ]
+        },
+        {
+          "N": 823130,
+          "results": [
+            {
+              "rotate": 0,
+              "prime_rows": 17479,
+              "gold": 3150,
+              "high_entropy": 147,
+              "distinct_columns": 716,
+              "occurrences": 3102,
+              "repeats_removed_norm": 9605380,
+              "energy": 25410830,
+              "omitted_to_true": 0.04666666666666667
+            },
+            {
+              "rotate": 1,
+              "prime_rows": 17479,
+              "gold": 2904,
+              "high_entropy": 236,
+              "distinct_columns": 1021,
+              "occurrences": 5126,
+              "repeats_removed_norm": 15731296,
+              "energy": 47475286,
+              "omitted_to_true": 0.081267217630854
+            }
+          ]
+        },
+        {
+          "N": 865074,
+          "results": [
+            {
+              "rotate": 0,
+              "prime_rows": 14147,
+              "gold": 3494,
+              "high_entropy": 96,
+              "distinct_columns": 477,
+              "occurrences": 1636,
+              "repeats_removed_norm": 5827354,
+              "energy": 10993706,
+              "omitted_to_true": 0.027475672581568404
+            },
+            {
+              "rotate": 1,
+              "prime_rows": 14147,
+              "gold": 3462,
+              "high_entropy": 112,
+              "distinct_columns": 540,
+              "occurrences": 1862,
+              "repeats_removed_norm": 6954360,
+              "energy": 13632204,
+              "omitted_to_true": 0.032351242056614674
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "n": 21,
+      "X": 2097151,
+      "D": 113232,
+      "K": 5,
+      "cases": [
+        {
+          "N": 3145726,
+          "results": [
+            {
+              "rotate": 0,
+              "prime_rows": 73586,
+              "gold": 6766,
+              "high_entropy": 452,
+              "distinct_columns": 3895,
+              "occurrences": 22064,
+              "repeats_removed_norm": 192350934,
+              "energy": 677893598,
+              "omitted_to_true": 0.06680461129175289
+            },
+            {
+              "rotate": 1,
+              "prime_rows": 73586,
+              "gold": 6779,
+              "high_entropy": 426,
+              "distinct_columns": 3794,
+              "occurrences": 20634,
+              "repeats_removed_norm": 181147096,
+              "energy": 605130996,
+              "omitted_to_true": 0.06284112700988347
+            }
+          ]
+        },
+        {
+          "N": 3292528,
+          "results": [
+            {
+              "rotate": 0,
+              "prime_rows": 63001,
+              "gold": 5802,
+              "high_entropy": 421,
+              "distinct_columns": 3798,
+              "occurrences": 20294,
+              "repeats_removed_norm": 178998392,
+              "energy": 580295804,
+              "omitted_to_true": 0.0725611857980007
+            },
+            {
+              "rotate": 1,
+              "prime_rows": 63001,
+              "gold": 6266,
+              "high_entropy": 300,
+              "distinct_columns": 3012,
+              "occurrences": 14587,
+              "repeats_removed_norm": 125457153,
+              "energy": 377164157,
+              "omitted_to_true": 0.047877433769549956
+            }
+          ]
+        },
+        {
+          "N": 3460300,
+          "results": [
+            {
+              "rotate": 0,
+              "prime_rows": 51130,
+              "gold": 6360,
+              "high_entropy": 113,
+              "distinct_columns": 1471,
+              "occurrences": 4862,
+              "repeats_removed_norm": 43425540,
+              "energy": 89633730,
+              "omitted_to_true": 0.017767295597484276
+            },
+            {
+              "rotate": 1,
+              "prime_rows": 51130,
+              "gold": 6290,
+              "high_entropy": 123,
+              "distinct_columns": 1543,
+              "occurrences": 5352,
+              "repeats_removed_norm": 48944202,
+              "energy": 101237216,
+              "omitted_to_true": 0.019554848966613674
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

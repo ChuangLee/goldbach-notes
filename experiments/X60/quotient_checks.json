@@ -1,0 +1,129 @@
+{
+  "version": 1,
+  "crt": {
+    "checked": 6400,
+    "first_wrong_gcd": {
+      "N": 2,
+      "d": 4,
+      "e": 4,
+      "a": 1,
+      "b": 1,
+      "correct": "0",
+      "wrong": "1/8"
+    },
+    "max_short_error": "3/4"
+  },
+  "crt_unseen": {
+    "checked": 5904,
+    "first_wrong_gcd": {
+      "N": 42,
+      "d": 3,
+      "e": 3,
+      "a": 1,
+      "b": 1,
+      "correct": "0",
+      "wrong": "1/6"
+    },
+    "max_short_error": "23/30"
+  },
+  "masked": [
+    {
+      "args": [
+        6,
+        7,
+        7,
+        2,
+        3,
+        5,
+        11
+      ],
+      "period": 42,
+      "allowed": 7,
+      "covariance": "-1/294"
+    },
+    {
+      "args": [
+        30,
+        11,
+        11,
+        6,
+        10,
+        7,
+        7
+      ],
+      "period": 330,
+      "allowed": 11,
+      "covariance": "1/363"
+    },
+    {
+      "args": [
+        30,
+        11,
+        13,
+        6,
+        5,
+        7,
+        7
+      ],
+      "period": 4290,
+      "allowed": 143,
+      "covariance": "0"
+    },
+    {
+      "args": [
+        22,
+        13,
+        13,
+        3,
+        5,
+        3,
+        7
+      ],
+      "period": 195,
+      "allowed": 0,
+      "covariance": "0"
+    }
+  ],
+  "local_bias": {
+    "N": 10,
+    "local_presieve": "-1/2",
+    "gcd_only": "0"
+  },
+  "roots": {
+    "checked": 160,
+    "max_floating_error": 2.850154967505156e-14,
+    "D4": [
+      "4470469097142883/4472246338560000",
+      "1596037493/1596672000"
+    ],
+    "fixed_radius_miss": {
+      "polynomial": [
+        0,
+        1,
+        0,
+        1000
+      ],
+      "filter": "-79"
+    }
+  },
+  "actual": [
+    {
+      "N": 10024,
+      "actual_k0": 56,
+      "lower": 56.0,
+      "drop_primes": 0.0
+    },
+    {
+      "N": 201042,
+      "actual_k0": 1087,
+      "lower": 1087.0,
+      "drop_primes": 0.0
+    },
+    {
+      "N": 880018,
+      "actual_k0": 1738,
+      "lower": 1737.9756134735558,
+      "drop_primes": -0.024386526444139613
+    }
+  ]
+}

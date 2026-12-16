@@ -1,0 +1,660 @@
+{
+  "work": "X56",
+  "scope": "附带检索记录。实际原文及所读段落见 sources.json。",
+  "items": [
+    {
+      "url": "https://content.ems.press/assets/public/full-texts/serials/jems/27/4/13625437/online/10.4171-jems-1404.pdf",
+      "scope": "例外实特征、Liouville 与素数反射",
+      "read": "检索标题和可见摘录，定位 page=10",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2405.12190",
+      "scope": "例外实特征、Liouville 与素数反射",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://api.repository.cam.ac.uk/server/api/core/bitstreams/47ebcc2e-f5c5-40ea-a916-8b9c9dbe619a/content",
+      "scope": "例外实特征、Liouville 与素数反射",
+      "read": "检索标题和可见摘录，定位 page=1",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://www.academia.edu/126164877/Quantitative_bounds_for_Gowers_uniformity_of_the_M_obius_and_von_Mangoldt_functions",
+      "scope": "例外实特征、Liouville 与素数反射",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://zenodo.org/records/23560521",
+      "scope": "例外实特征、Liouville 与素数反射",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://terrytao.wordpress.com/wp-content/uploads/2011/03/higher-book.pdf",
+      "scope": "例外实特征、Liouville 与素数反射",
+      "read": "检索标题和可见摘录，定位 page=158",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://www.researchgate.net/publication/412119373_L_1_mean_of_exponential_sums_with_multiplicative_coefficients_I",
+      "scope": "例外实特征、Liouville 与素数反射",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://mathoverflow.net/questions/307479/goldbachs-conjecture-for-the-liouville-function",
+      "scope": "例外实特征、Liouville 与素数反射",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://www.utupub.fi/server/api/core/bitstreams/8b6b144a-c064-4a7b-8b57-ed10ecf691d9/content",
+      "scope": "例外实特征、Liouville 与素数反射",
+      "read": "检索标题和可见摘录，定位 page=9",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://ems.press/content/serial-article-files/33095",
+      "scope": "例外实特征、Liouville 与素数反射",
+      "read": "检索标题和可见摘录，定位 page=38",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://academic.oup.com/imrn/article/2024/16/11865/7704606",
+      "scope": "例外实特征、Liouville 与素数反射",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://hexagonmath.org/pdf/2612.00503v1",
+      "scope": "例外实特征、Liouville 与素数反射",
+      "read": "检索标题和可见摘录，定位 page=19",
+      "difference": "原文实读与差异见 BHZ。"
+    },
+    {
+      "url": "https://academic.oup.com/qjmath/article/73/4/1375/6576399",
+      "scope": "例外实特征、Liouville 与素数反射",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://terrytao.wordpress.com/2022/04/10/higher-uniformity-of-arithmetic-functions-in-short-intervals-i-all-intervals/",
+      "scope": "例外实特征、Liouville 与素数反射",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://londmathsoc.onlinelibrary.wiley.com/doi/full/10.1112/plms.12546",
+      "scope": "例外实特征、Liouville 与素数反射",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://subfish-zhou.github.io/goldbach-lean/blueprint/chap-liliu.html",
+      "scope": "例外实特征、Liouville 与素数反射",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://github.com/Kuberwastaken/goldbach/blob/main/notes/02-sieve-chen.md",
+      "scope": "例外实特征、Liouville 与素数反射",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://arxiv.org/abs/math/0606087",
+      "scope": "例外实特征、Liouville 与素数反射",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://github.com/TamakoHe/GoldbachResearch/blob/main/notes/research-status.md",
+      "scope": "例外实特征、Liouville 与素数反射",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2204.03754",
+      "scope": "例外实特征、Liouville 与素数反射",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://www.movan.tech/goldbach/?lang=en&lemma=L-goldbach-phase-add",
+      "scope": "例外实特征、Liouville 与素数反射",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2212.09635",
+      "scope": "例外实特征、Liouville 与素数反射",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Siegel_zero",
+      "scope": "例外实特征、Liouville 与素数反射",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Liouville_function",
+      "scope": "例外实特征、Liouville 与素数反射",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Goldbach%27s_conjecture",
+      "scope": "例外实特征、Liouville 与素数反射",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://fr.wikipedia.org/wiki/Fonction_de_Liouville",
+      "scope": "例外实特征、Liouville 与素数反射",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=GTSZsTLG5OY",
+      "scope": "例外实特征、Liouville 与素数反射",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=I2X7hj4Rztk",
+      "scope": "例外实特征、Liouville 与素数反射",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Explicit_formulae_for_L-functions",
+      "scope": "例外实特征、Liouville 与素数反射",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Dirichlet_L-function",
+      "scope": "例外实特征、Liouville 与素数反射",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://www.reddit.com/r/mathematics/comments/1wtgqby/proof_of_liouville_function_variant_of_goldbachs/",
+      "scope": "例外实特征、Liouville 与素数反射",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://discovery.ucl.ac.uk/id/eprint/10101953/1/Porritt%20theis.pdf",
+      "scope": "Baker–Harman、Vaughan 与 Möbius 指数和",
+      "read": "检索标题和可见摘录，定位 page=79",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2204.04613",
+      "scope": "Baker–Harman、Vaughan 与 Möbius 指数和",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://bingronghuang.github.io/expsum2016he.pdf",
+      "scope": "Baker–Harman、Vaughan 与 Möbius 指数和",
+      "read": "检索标题和可见摘录，定位 page=1",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1711.08729",
+      "scope": "Baker–Harman、Vaughan 与 Möbius 指数和",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://londmathsoc.onlinelibrary.wiley.com/doi/abs/10.1112/jlms/s2-43.2.193",
+      "scope": "Baker–Harman、Vaughan 与 Möbius 指数和",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://portal.mardi4nfdi.de/wiki/Exponential_Sums_Formed_with_the_M%C3%B6bius_Function",
+      "scope": "Baker–Harman、Vaughan 与 Möbius 指数和",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://www1.cmc.edu/pages/faculty/lenny/AMS_Vaaler-talks/Saturday/6-le.pdf",
+      "scope": "Baker–Harman、Vaughan 与 Möbius 指数和",
+      "read": "检索标题和可见摘录，定位 page=11",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://archive.ymsc.tsinghua.edu.cn/pacm_download/636/12242-Mobius_disjointness_for_a_class_of_exponential_functions.pdf",
+      "scope": "Baker–Harman、Vaughan 与 Möbius 指数和",
+      "read": "检索标题和可见摘录，定位 page=4",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://arxiv.cnoctave.top/pdf/2611.10790",
+      "scope": "Baker–Harman、Vaughan 与 Möbius 指数和",
+      "read": "检索标题和可见摘录，定位 page=2",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://thesis.library.caltech.edu/14306/1/shubin_andrei_2021.pdf",
+      "scope": "Baker–Harman、Vaughan 与 Möbius 指数和",
+      "read": "检索标题和可见摘录，定位 page=25",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://pith.science/paper/2609.03961",
+      "scope": "Baker–Harman、Vaughan 与 Möbius 指数和",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://www.globalmeetx.com/journals/jeim/archive/2026-volume-1-issue-1-november/from-almost-all-to-all-but-finitely-many-barriers-and-a-spectral-reduction-for-restricted-goldbach-sums",
+      "scope": "Baker–Harman、Vaughan 与 Möbius 指数和",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://mrly.net/research/notes/mobius/",
+      "scope": "Baker–Harman、Vaughan 与 Möbius 指数和",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://www.researchgate.net/publication/324868200_A_note_on_exponential-Mobius_sums_over_F_q_t",
+      "scope": "Baker–Harman、Vaughan 与 Möbius 指数和",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://www.sciencestack.ai/paper/2505.07803",
+      "scope": "Baker–Harman、Vaughan 与 Möbius 指数和",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://www.researchgate.net/publication/360795161_Moment_estimates_for_the_exponential_sum_with_higher_divisor_functions",
+      "scope": "Baker–Harman、Vaughan 与 Möbius 指数和",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://ourbigbook.com/codex/mobius-divisor-sum-identity/-/incoming",
+      "scope": "Baker–Harman、Vaughan 与 Möbius 指数和",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1406.7326",
+      "scope": "Baker–Harman、Vaughan 与 Möbius 指数和",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Vaughan%27s_identity",
+      "scope": "Baker–Harman、Vaughan 与 Möbius 指数和",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Baker%27s_theorem",
+      "scope": "Baker–Harman、Vaughan 与 Möbius 指数和",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/M%C3%B6bius_function",
+      "scope": "Baker–Harman、Vaughan 与 Möbius 指数和",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://de.wikipedia.org/wiki/M%C3%B6biusfunktion",
+      "scope": "Baker–Harman、Vaughan 与 Möbius 指数和",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://terrytao.wordpress.com/2014/12/09/254a-notes-2-complex-analytic-multiplicative-number-theory/",
+      "scope": "Landau–Page 与圆法小弧",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "原文实读与差异见 SW。"
+    },
+    {
+      "url": "https://terrytao.wordpress.com/2015/02/22/254a-notes-7-linniks-theorem-on-primes-in-arithmetic-progressions/",
+      "scope": "Landau–Page 与圆法小弧",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://terrytao.wordpress.com/page/18/?aff=33068",
+      "scope": "Landau–Page 与圆法小弧",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://terrytao.wordpress.com/wp-content/uploads/2009/01/whatsnew.pdf",
+      "scope": "Landau–Page 与圆法小弧",
+      "read": "检索标题和可见摘录，定位 page=651",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://terrytao.wordpress.com/2015/02/",
+      "scope": "Landau–Page 与圆法小弧",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1708.02610",
+      "scope": "Landau–Page 与圆法小弧",
+      "read": "检索标题和可见摘录，定位 page=24",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://terrytao.wordpress.com/page/36/?pagewanted=all",
+      "scope": "Landau–Page 与圆法小弧",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://terrytao.wordpress.com/page/56/?pagewanted=all",
+      "scope": "Landau–Page 与圆法小弧",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://terrytao.wordpress.com/2026/10/19/a-sketch-of-the-proof-of-non-existence-of-siegel-zeroes/comment-page-1/",
+      "scope": "Landau–Page 与圆法小弧",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "原文实读与差异见 Tao-update。"
+    },
+    {
+      "url": "https://terrytao.wordpress.com/category/mathematics/mathnt/page/12/",
+      "scope": "Landau–Page 与圆法小弧",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://terrytao.wordpress.com/2008/11/18/marker-lectures-ii-linear-equations-in-primes/",
+      "scope": "Landau–Page 与圆法小弧",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://terrytao.wordpress.com/2015/03/30/254a-notes-8-the-hardy-littlewood-circle-method-and-vinogradovs-theorem/",
+      "scope": "Landau–Page 与圆法小弧",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "原文实读与差异见 Goldbach。"
+    },
+    {
+      "url": "https://terrytao.wordpress.com/2012/02/01/every-odd-integer-larger-than-1-is-the-sum-of-at-most-five-primes/comment-page-2/",
+      "scope": "Landau–Page 与圆法小弧",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://terrytao.wordpress.com/wp-content/uploads/2026/02/erdos-1153-1.pdf",
+      "scope": "Landau–Page 与圆法小弧",
+      "read": "检索标题和可见摘录，定位 page=15",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://terrytao.wordpress.com/wp-content/uploads/2011/02/polymath.pdf",
+      "scope": "Landau–Page 与圆法小弧",
+      "read": "检索标题和可见摘录，定位 page=9",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://github.com/openai/math/tree/main/preprints/The-Quasi-Riemann-Hypothesis-September-30-2026",
+      "scope": "QRH 及近期反射进展",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://github.com/openai/math/tree/main/preprints/The-Quasi-Riemann-Hypothesis-October-5-2026",
+      "scope": "QRH 及近期反射进展",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://mathcommunity.github.io/oai-math-revised/papers/The-Quasi-Riemann-Hypothesis-October-5-2026/paper2.pdf",
+      "scope": "QRH 及近期反射进展",
+      "read": "检索标题和可见摘录，定位 page=1",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://thsis.org/ledger/openai-math-003",
+      "scope": "QRH 及近期反射进展",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://mathworld.wolfram.com/Quasi-RiemannHypothesis.html",
+      "scope": "QRH 及近期反射进展",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://proofweave.org/publications/openai-math/003",
+      "scope": "QRH 及近期反射进展",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://github.com/akashlevy/qrh",
+      "scope": "QRH 及近期反射进展",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://hexagonmath.org/pdf/2612.00985v1",
+      "scope": "QRH 及近期反射进展",
+      "read": "检索标题和可见摘录，定位 page=2",
+      "difference": "原文实读与差异见 Aquila。"
+    },
+    {
+      "url": "https://aixiv.online/problems/quasi-riemann-hypothesis",
+      "scope": "QRH 及近期反射进展",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://github.com/tomoto0/quasi-riemann-hypothesis-7-8-verification",
+      "scope": "QRH 及近期反射进展",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://math20.org/f/003/",
+      "scope": "QRH 及近期反射进展",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.15291",
+      "scope": "QRH 及近期反射进展",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://www.alphaxiv.org/id/abs/2610.12234",
+      "scope": "QRH 及近期反射进展",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://mathcommunity.github.io/oai-math-revised/papers/The-Quasi-Riemann-Hypothesis-October-5-2026/",
+      "scope": "QRH 及近期反射进展",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://wcook04.github.io/plectis-atlas/papers/The-Quasi-Riemann-Hypothesis-October-5-2026.html",
+      "scope": "QRH 及近期反射进展",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://alexsergy.github.io/MathOpenAi/sources/papers/003-01/paper.pdf",
+      "scope": "QRH 及近期反射进展",
+      "read": "检索标题和可见摘录，定位 page=1",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://hexagonmath.org/pdf/2611.00959v1",
+      "scope": "QRH 及近期反射进展",
+      "read": "检索标题和可见摘录，定位 page=6",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2610.12234",
+      "scope": "QRH 及近期反射进展",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://arxiv.cnoctave.top/pdf/2610.15291",
+      "scope": "QRH 及近期反射进展",
+      "read": "检索标题和可见摘录，定位 page=3",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=mR0Wpo_rdEM",
+      "scope": "QRH 及近期反射进展",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://www.youtube.com/watch?v=9SHhN9Wh3Ho",
+      "scope": "QRH 及近期反射进展",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Riemann_hypothesis",
+      "scope": "QRH 及近期反射进展",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Riemann_zeta_function",
+      "scope": "QRH 及近期反射进展",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Hilbert%27s_problems",
+      "scope": "QRH 及近期反射进展",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/OpenAI_bulk_release_of_mathematical_papers",
+      "scope": "QRH 及近期反射进展",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://en.wikipedia.org/wiki/Generalized_Riemann_hypothesis",
+      "scope": "QRH 及近期反射进展",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://www.lemonde.fr/en/science/article/2026/11/21/the-likely-solution-to-the-riemann-hypothesis-by-ai-marks-a-turning-point-for-mathematics_6786232_10.html",
+      "scope": "QRH 及近期反射进展",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://www.preprints.org/manuscript/202610.0809",
+      "scope": "逐个目标的素数补数与任意系数",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://www.preprints.org/manuscript/202610.2486",
+      "scope": "逐个目标的素数补数与任意系数",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://www.scilit.com/scholars/019f26957a1d717fa4c28c0a747fde3d",
+      "scope": "逐个目标的素数补数与任意系数",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://hexagonmath.org/search?advanced=1&msc=11P32",
+      "scope": "逐个目标的素数补数与任意系数",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://hexagonmath.org/search?cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTItMTQgMTU6MDE6MTgiLCJpZGVudGlmaWVyIjoiMjYxMi4wMTkxNSJ9&direction=next&page=2&per_page=100",
+      "scope": "逐个目标的素数补数与任意系数",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://hexagonmath.org/search?advanced=1&msc=11N05&per_page=100",
+      "scope": "逐个目标的素数补数与任意系数",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://hexagonmath.org/search?cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTEtMDZUMTc6MDY6NDQuMzgzWiIsImlkZW50aWZpZXIiOiIyNjExLjAwMTQ1In0&direction=previous&page=5&per_page=100",
+      "scope": "逐个目标的素数补数与任意系数",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://github.com/openai/math/blob/main/overview.tex",
+      "scope": "逐个目标的素数补数与任意系数",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://hexagonmath.org/search?cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTEtMjlUMDQ6NTE6MDguNDUxWiIsImlkZW50aWZpZXIiOiIyNjExLjAxMDcyIn0&direction=next&page=3&per_page=50&subject=math.AG",
+      "scope": "逐个目标的素数补数与任意系数",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://sites.pitt.edu/~hajlasz/OpenAI_Math_Catalogue.html",
+      "scope": "逐个目标的素数补数与任意系数",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2412.17199",
+      "scope": "逐个目标的素数补数与任意系数",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.07562",
+      "scope": "逐个目标的素数补数与任意系数",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1501.04585",
+      "scope": "逐个目标的素数补数与任意系数",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1309.5895",
+      "scope": "逐个目标的素数补数与任意系数",
+      "read": "检索标题和可见摘录，未取全文行号",
+      "difference": "附带检索，仅作索引。未用于任何定理的额外前提。"
+    }
+  ]
+}

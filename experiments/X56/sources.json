@@ -1,0 +1,79 @@
+{
+  "role": "X56 独立对手",
+  "date": "2026-12-16",
+  "scope": "网页和 PDF 页、行均按查阅时的显示，GitHub 本地 PDF 特别注明。",
+  "sources": [
+    {
+      "id": "LP",
+      "url": "https://terrytao.wordpress.com/2014/12/09/254a-notes-2-complex-analytic-multiplicative-number-theory/",
+      "read": "网页 849–853、889–900、945–967 行，命题 51、练习 54、55",
+      "prior": "经典零点区和 Landau–Page，保留唯一实特征，进展主项带它的负项。",
+      "difference": "小模素数估计的来源。λ 对非例外特征的估计由本轮给出移线细节。"
+    },
+    {
+      "id": "SW",
+      "url": "https://terrytao.wordpress.com/2014/12/09/254a-notes-2-complex-analytic-multiplicative-number-theory/",
+      "read": "网页 505、1094–1115 行，练习 64、66 和 Perron 提示",
+      "prior": "Siegel–Walfisz 的经典对数模范围。",
+      "difference": "只在真素对内段主项中使用，无力独自覆盖正文所取的 exp(L^.09) 模。"
+    },
+    {
+      "id": "minor",
+      "url": "https://terrytao.wordpress.com/2015/03/30/254a-notes-8-the-hardy-littlewood-circle-method-and-vinogradovs-theorem/",
+      "read": "网页 324–336 行，命题 18",
+      "prior": "区间内 Λ 大的加法相位强制近小分母，给 δ 的固定幂。",
+      "difference": "用于小 D，较大 D 对 d 作平方求和，不要求 λ 中的同样估计。"
+    },
+    {
+      "id": "Goldbach",
+      "url": "https://terrytao.wordpress.com/2015/03/30/254a-notes-8-the-hardy-littlewood-circle-method-and-vinogradovs-theorem/",
+      "read": "网页 659–669 行，练习 34",
+      "prior": "全区间二元几乎处处的 Euler 乘积。",
+      "difference": "§7 单独保留 [X/2,X] 两端及 N 靠右的长度 2X−N。"
+    },
+    {
+      "id": "QRH",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-Quasi-Riemann-Hypothesis-September-30-2026/paper.pdf#page=4",
+      "read": "GitHub PDF pdftotext -layout 每页重计，第 1 页摘要、第 4 页 13、25–27、42–47 行，定理 1.1",
+      "prior": "2026 年 9 月 30 日 OpenAI 稿声明所有 Dirichlet L 在开半平面 Re s>7/8 无零点。",
+      "difference": "§8 的额外输入。§1–7 保留经典例外零点。",
+      "sha_blob": "8132b77eeb270a70b25df8d6609f008e83e65d91"
+    },
+    {
+      "id": "BH",
+      "url": "https://arxiv.org/pdf/2204.04613#page=1",
+      "read": "PDF 第 1 页网页行 0–53，第 2 页 63–99，第 3 页 167–177，第 4 页 261–263",
+      "prior": "Wei Zhang 的版本 2 引 Baker 和 Harman 的零点半平面所推出的 Möbius 指数和界。",
+      "difference": "a=7/8 时为 15/16+ε。此处读到的是引述及补强论文，未取 1991 原刊内文。"
+    },
+    {
+      "id": "BHZ",
+      "url": "https://hexagonmath.org/pdf/2612.00503v1#page=11",
+      "read": "PDF 第 11 页 759–830 行定理 2.9、2.10，第 12–13 页 879–1015 行 Hankel 引理部分，第 19 页 1619–1627 行",
+      "prior": "Möbius 加法相位界经平方因子卷积转为 Liouville，再用于矩形和。",
+      "difference": "§8 复用这个转移。除数 d 的均方和及可随 N 变化的系数是这里的目标。"
+    },
+    {
+      "id": "Aquila",
+      "url": "https://hexagonmath.org/pdf/2612.00985v1#page=1",
+      "read": "PDF 第 1 页 0–55、第 2 页 56–130 行，第 32 页 2692–2699 行参考索引",
+      "prior": "Theorem A 对每个偶 N，k≤N^θ 平方自由且与 N 互素，允许额外小同余、端点和任意子集。要 QRH 与文中列出的行列式输入。第 2 页把 Dirichlet GRH 的消息称作宣布。",
+      "difference": "逐 N 比本轮均方强。其 k 范围、权重及所需输入均不同。所引 11 月 20 日 Alpöge 短札未在此读到，未作无条件输入。"
+    },
+    {
+      "id": "Tao-update",
+      "url": "https://terrytao.wordpress.com/2026/10/19/a-sketch-of-the-proof-of-non-existence-of-siegel-zeroes/comment-page-1/",
+      "read": "网页 15–39 行，点开 19、20、22、23、24、25 号链接，分别核标题入口。",
+      "prior": "列出 11/12、7/8 两稿和单独排除 Siegel 零点的版本。",
+      "difference": "用于发现原文。§8 实际读取 7/8 原稿，其他版本不作定理输入。"
+    },
+    {
+      "id": "OA-status",
+      "url": "https://github.com/openai/math/blob/main/README.md#L46-L51",
+      "read": "读取 README 46、51 行及版本说明",
+      "prior": "整理与修订的公布方式。",
+      "difference": "状态信息，未用作数学输入。",
+      "sha_blob": "c51d631c8275bf650448e60e0a321ef1625be97f"
+    }
+  ]
+}

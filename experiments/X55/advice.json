@@ -1,0 +1,105 @@
+{
+  "status": "数值",
+  "refs": [
+    "CRT-exact",
+    "Mertens"
+  ],
+  "common_primorial": 2310,
+  "word_count": 4,
+  "queries_per_word": 1,
+  "small_sieve": {
+    "marginal_survival": [
+      780,
+      620,
+      568,
+      552
+    ],
+    "exact_marginal_expectation": [
+      "780",
+      "620",
+      "568",
+      "552"
+    ],
+    "joint_histogram": {
+      "4": 109,
+      "2": 417,
+      "3": 329,
+      "1": 263,
+      "0": 37
+    },
+    "mean_left": "24/11",
+    "wrong_using_only_joint_D": 4,
+    "kept_small_leaves": 717
+  },
+  "experiments": [
+    {
+      "n": 19,
+      "count": 262144,
+      "word_hits": [
+        62781,
+        49922,
+        45696,
+        44451
+      ],
+      "best_fixed": 62781,
+      "arbitrary_two_bits": 152009,
+      "rotate_in_leaf": 74141,
+      "selected_histogram": {
+        "2": 26556,
+        "0": 172916,
+        "1": 38089,
+        "3": 24583
+      },
+      "guaranteed_misses": 13860,
+      "sample": 524324,
+      "terminal_paths": 1133,
+      "label_hash_by_even_residue": "bfb82a9dcad5ac96958301ac6fb95dc7a35b94c3042b91ed4edd422be0ef3e63"
+    },
+    {
+      "n": 21,
+      "count": 1048576,
+      "word_hits": [
+        228095,
+        181311,
+        165990,
+        161328
+      ],
+      "best_fixed": 228095,
+      "arbitrary_two_bits": 567452,
+      "rotate_in_leaf": 266550,
+      "selected_histogram": {
+        "0": 709219,
+        "2": 102101,
+        "3": 94760,
+        "1": 142496
+      },
+      "guaranteed_misses": 55444,
+      "sample": 2097152,
+      "terminal_paths": 1133,
+      "label_hash_by_even_residue": "78bc2b4724c575c81c55cf60672ac8bffbc9c810984eb6015fb7eeac2d0f26c9"
+    },
+    {
+      "n": 23,
+      "count": 4194304,
+      "word_hits": [
+        834887,
+        663667,
+        607953,
+        590750
+      ],
+      "best_fixed": 834887,
+      "arbitrary_two_bits": 2124128,
+      "rotate_in_leaf": 964258,
+      "selected_histogram": {
+        "3": 363631,
+        "0": 2905063,
+        "2": 392231,
+        "1": 533379
+      },
+      "guaranteed_misses": 221787,
+      "sample": 8388656,
+      "terminal_paths": 1133,
+      "label_hash_by_even_residue": "20513c3363c2da355afd1e81760723b5ee29c86f80917e986f416b0c51354e5d"
+    }
+  ]
+}

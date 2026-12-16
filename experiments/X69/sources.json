@@ -1,0 +1,99 @@
+[
+  {
+    "title": "The joint Dickman law for consecutive integers",
+    "author": "OpenAI",
+    "date": "2026-09-24",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-joint-Dickman-law-for-consecutive-integers-September-24-2026/paper.pdf",
+    "blob": "a213750a1589b891e36184313e16df52f14df5dd",
+    "pdf_sha256": "e66b4e8a1fe197d3bb2c195548cd3bdd3fba8595db1356e571205a6baab43cb3",
+    "line_basis": "pdftotext -layout jd.pdf jd.txt，按换页符分页，从 1 计",
+    "read": [
+      "p1 1–38,p2 1–16 原目标",
+      "p15 1–57,p16 1–36,49–65,p17 1–76,p18 1–67,p19 1–40,p20 7–59,p21 1–53 局部律、上筛及权",
+      "p22 49–50,p23 18–21,p24 5–27 (3.8),(3.9)",
+      "pp26–30 (4.1),(4.5),Lemmas 4.1,4.2 及首矩损失",
+      "pp31–36 各页至末 二阶矩、加权、换元",
+      "p37 1–63,p38 1–47,p39 1–54,p40 1–49,p41 1–57,p42 1–49 (5.2),(5.5),(5.10) 与 (6.1)",
+      "pp51–54 各页至末 (7.1)–(7.5),p55 2,22,26,37–49",
+      "p56 4–53,p57 1–60,p58 19–48,pp59–62 各页至末 (8.1)–(8.11)",
+      "pp65–73 各页至末 (8.17)–(8.20),(9.1),Lemmas 9.2–9.4,10.1",
+      "p74 55,p75 43–46,p76 42 周期逼近使用位置",
+      "另读 p22 1–页末,p23 1–页末,p24 40–56,p25 1–页末，特别是 (3.7),(3.8),(3.11) 的 p|j 处上筛和正则截断",
+      "另读 pp63–64 各页至末 (8.12)–(8.16)，重读 pp39–42,69–72 有关部分",
+      "本轮另核 p21 1–50, pp22–25 的 (3.6)–(3.11)，p27 1–56,p28 1–50,p29 1–52,p30 9–53,p31 1–53,p32 1–55，p37 1–61,p39 1–51，p56 1–51,p57 1–60,p58 1–50,p60 7–57,p61 1–68,p62 1–50。"
+    ],
+    "scope": "JD 原件定位及历史阅读见上。GIANT 采用 JD §§3–5、8 至实逆变换 (8.15) 的有限尺度工具，沿 LONG 和 CUT 做有向交叉项、割误差估计。在实核上用 COMPACT 的 L¹ 逼近，并用 ROOT 远带正筛权与有限阶迹，以处理一族质量趋于零的标签。TERMINAL.md 在正能量已给的前提下独立于 JD。"
+  },
+  {
+    "title": "254A Notes 2, Complex-analytic multiplicative number theory",
+    "author": "Terence Tao",
+    "url": "https://terrytao.wordpress.com/2014/12/09/254a-notes-2-complex-analytic-multiplicative-number-theory/",
+    "read": [
+      "HTML L1086–1115, Exercise 64 (57)",
+      "HTML L768–816, Exercises 45–48，特别是 Ex 45 (vi)，Ex 46 (ii),(iii)"
+    ],
+    "scope": "Dirichlet GRH 的非主特征对 Λ 统一平方根界使用 Exercise 45(vi) 取 δ=1/2,T=x；Exercise 46 印证。Exercise 48 是单个剩余类的等式，单独用它不足以得出逐特征一致界。COMPACT 在全辅助段的 Poisson 耦合只用 q=1 的平方根余项，GIANT 的通道余类另用 q>1。"
+  },
+  {
+    "title": "254A Notes 4, Some sieve theory",
+    "author": "Terence Tao",
+    "url": "https://terrytao.wordpress.com/2015/01/21/254a-notes-4-some-sieve-theory/",
+    "read": [
+      "HTML L530–619, (29)–(35), Exercise 28 and Lemma 29"
+    ],
+    "scope": "SIFT 所用 Selberg 平方上界和优化系数可查此处。ROOT (H1) 采用光滑截断的 Möbius 系数，并以独立命中位重新核算固定阶矩，不引用最优性。"
+  },
+  {
+    "title": "Restriction theory of the Selberg sieve, with applications",
+    "author": "Ben Green, Terence Tao",
+    "url": "https://arxiv.org/pdf/math/0405581",
+    "read": [
+      "p7–8 L270–326, pp10–13 L446–809 including (4.4)–(4.8), p9 L350–351"
+    ],
+    "scope": "若重建其 Selberg 筛限制估计，可能直接控制稀疏能量低命中区。当前改用实际主特征 Ramanujan 平方和，未应用文中的限制定理，未核大系数多项式的适用性。"
+  },
+  {
+    "title": "Theorem (1 + 1.75) on the Goldbach conjecture",
+    "author": "Ruiyi Zhang",
+    "url": "https://ryzfsu.github.io/html/goldbach-1plus1.75-theorem/",
+    "read": [
+      "HTML L0–32 目录，L97–117 的题目、摘要及定理标题，查词另读 L288,860,2108,2616,3774 相关段"
+    ],
+    "scope": "作者主张 p+rq 且 r 为 1 或素数，r≤q^(3/4)。给真素数首端和固定因子数，无此处两端接近一的收缩大素界。只对照陈述，未核全文证明。"
+  },
+  {
+    "title": "A Goldbach theorem for the Liouville function",
+    "url": "https://ggeta.com/papers/liouville-goldbach-gpt6-astra.pdf#page=1",
+    "read": [
+      "p1 L0–39 背景"
+    ],
+    "scope": "Liouville 双负与符号和的区别，无双端大素阈值条件。未核全文。"
+  },
+  {
+    "title": "Reflected Liouville correlations and joint smoothness laws",
+    "author": "Brice Pouly",
+    "url": "https://hexagonmath.org/pdf/2611.01210v1",
+    "read": [
+      "pp1–3 L0–119, pp56–57 L4950–4986 含 (1.3),(1.5) 和参考文献"
+    ],
+    "scope": "(2.11) 前提下两端 ε≤1/4 的光滑阈值和符号分布，作者称核心估计证明为候选。与固定网格全形状结论有交叠。"
+  },
+  {
+    "title": "Two smooth summands for every large integer",
+    "author": "Will Howe, Grant Huffman, Jensen Kohlmeyer, Liam Kruer",
+    "url": "https://hexagonmath.org/pdf/2611.00787v1",
+    "read": [
+      "pp1–2 L0–69，Theorem 1.1 与 Lemmas 2.1–2.2"
+    ],
+    "scope": "双光滑存在性，引用 7/8 零点自由半平面。未在该段见到两端全素因子网格的结论。"
+  },
+  {
+    "title": "A formal proof of the Corrádi–Kátai conjecture under the generalized Riemann hypothesis",
+    "author": "Yongkang Li, Yuchang Liu, Zhengwang Luo, Xidan Song",
+    "url": "https://hexagonmath.org/pdf/2612.01196v2",
+    "read": [
+      "pp1–2 L0–89, §1.2–1.3"
+    ],
+    "scope": "纯 λλ,μμ 的所有和与近整对数节省，文中明确讨论 Dirichlet GRH 输入。这一部分强于 X59 的无形状特例。"
+  }
+]

@@ -1,0 +1,3113 @@
+{
+  "status": "数值",
+  "refs": [
+    "CRT-exact",
+    "Mertens",
+    "Selberg"
+  ],
+  "missing_slot": {
+    "rows": [
+      "j-1",
+      "j-2"
+    ],
+    "primes": [
+      3
+    ],
+    "allowed": 0
+  },
+  "tests": [
+    {
+      "n": 18,
+      "leaves": 54,
+      "tree_nodes": 856,
+      "paths": 322,
+      "misses": 130,
+      "reached": 41,
+      "losses": 0,
+      "stats": [
+        {
+          "D": 60,
+          "r": 8,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 17017,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/17017",
+          "lower": "6/34391",
+          "misses": 1,
+          "lost": 0,
+          "example": 280628
+        },
+        {
+          "D": 60,
+          "r": 16,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 13,
+          "paths": 5,
+          "full_modulus": 17017,
+          "accepted_quotients": 21,
+          "ensemble_density": "3/2431",
+          "lower": "6/34391",
+          "misses": 6,
+          "lost": 0,
+          "example": 274096
+        },
+        {
+          "D": 60,
+          "r": 26,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 8,
+          "paths": 3,
+          "full_modulus": 17017,
+          "accepted_quotients": 19,
+          "ensemble_density": "19/17017",
+          "lower": "6/34391",
+          "misses": 5,
+          "lost": 0,
+          "example": 289166
+        },
+        {
+          "D": 60,
+          "r": 28,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 17017,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/17017",
+          "lower": "6/34391",
+          "misses": 2,
+          "lost": 0,
+          "example": 293668
+        },
+        {
+          "D": 60,
+          "r": 38,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 17017,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/17017",
+          "lower": "6/34391",
+          "misses": 0,
+          "lost": 0,
+          "example": null
+        },
+        {
+          "D": 60,
+          "r": 46,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 13,
+          "paths": 5,
+          "full_modulus": 17017,
+          "accepted_quotients": 21,
+          "ensemble_density": "3/2431",
+          "lower": "6/34391",
+          "misses": 4,
+          "lost": 0,
+          "example": 304126
+        },
+        {
+          "D": 60,
+          "r": 56,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 8,
+          "paths": 3,
+          "full_modulus": 17017,
+          "accepted_quotients": 19,
+          "ensemble_density": "19/17017",
+          "lower": "6/34391",
+          "misses": 4,
+          "lost": 0,
+          "example": 319196
+        },
+        {
+          "D": 60,
+          "r": 58,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 17017,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/17017",
+          "lower": "6/34391",
+          "misses": 0,
+          "lost": 0,
+          "example": null
+        },
+        {
+          "D": 84,
+          "r": 12,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 12155,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/12155",
+          "lower": "6/24565",
+          "misses": 2,
+          "lost": 0,
+          "example": 374736
+        },
+        {
+          "D": 84,
+          "r": 24,
+          "u": 2,
+          "ell": [
+            11,
+            13
+          ],
+          "tree_nodes": 5,
+          "paths": 2,
+          "full_modulus": 715,
+          "accepted_quotients": 2,
+          "ensemble_density": "2/715",
+          "lower": "2/845",
+          "misses": 8,
+          "lost": 0,
+          "example": 288228
+        },
+        {
+          "D": 84,
+          "r": 36,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 8,
+          "paths": 3,
+          "full_modulus": 12155,
+          "accepted_quotients": 19,
+          "ensemble_density": "19/12155",
+          "lower": "6/24565",
+          "misses": 5,
+          "lost": 0,
+          "example": 296808
+        },
+        {
+          "D": 84,
+          "r": 54,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 12155,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/12155",
+          "lower": "6/24565",
+          "misses": 2,
+          "lost": 0,
+          "example": 363186
+        },
+        {
+          "D": 84,
+          "r": 66,
+          "u": 2,
+          "ell": [
+            11,
+            13
+          ],
+          "tree_nodes": 5,
+          "paths": 2,
+          "full_modulus": 715,
+          "accepted_quotients": 2,
+          "ensemble_density": "2/715",
+          "lower": "2/845",
+          "misses": 9,
+          "lost": 0,
+          "example": 269538
+        },
+        {
+          "D": 84,
+          "r": 78,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 8,
+          "paths": 3,
+          "full_modulus": 12155,
+          "accepted_quotients": 19,
+          "ensemble_density": "19/12155",
+          "lower": "6/24565",
+          "misses": 5,
+          "lost": 0,
+          "example": 266778
+        },
+        {
+          "D": 120,
+          "r": 2,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 13,
+          "paths": 5,
+          "full_modulus": 17017,
+          "accepted_quotients": 21,
+          "ensemble_density": "3/2431",
+          "lower": "6/34391",
+          "misses": 4,
+          "lost": 0,
+          "example": 279242
+        },
+        {
+          "D": 120,
+          "r": 4,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 17017,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/17017",
+          "lower": "6/34391",
+          "misses": 1,
+          "lost": 0,
+          "example": 388924
+        },
+        {
+          "D": 120,
+          "r": 10,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 13,
+          "paths": 5,
+          "full_modulus": 17017,
+          "accepted_quotients": 21,
+          "ensemble_density": "3/2431",
+          "lower": "6/34391",
+          "misses": 2,
+          "lost": 0,
+          "example": 348970
+        },
+        {
+          "D": 120,
+          "r": 14,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 8,
+          "paths": 3,
+          "full_modulus": 17017,
+          "accepted_quotients": 19,
+          "ensemble_density": "19/17017",
+          "lower": "6/34391",
+          "misses": 2,
+          "lost": 0,
+          "example": 355934
+        },
+        {
+          "D": 120,
+          "r": 20,
+          "u": 2,
+          "ell": [
+            11,
+            13
+          ],
+          "tree_nodes": 5,
+          "paths": 2,
+          "full_modulus": 1001,
+          "accepted_quotients": 2,
+          "ensemble_density": "2/1001",
+          "lower": "2/1183",
+          "misses": 4,
+          "lost": 0,
+          "example": 340100
+        },
+        {
+          "D": 120,
+          "r": 22,
+          "u": 2,
+          "ell": [
+            11,
+            13
+          ],
+          "tree_nodes": 5,
+          "paths": 2,
+          "full_modulus": 1001,
+          "accepted_quotients": 2,
+          "ensemble_density": "2/1001",
+          "lower": "2/1183",
+          "misses": 5,
+          "lost": 0,
+          "example": 269302
+        },
+        {
+          "D": 120,
+          "r": 32,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 13,
+          "paths": 5,
+          "full_modulus": 17017,
+          "accepted_quotients": 21,
+          "ensemble_density": "3/2431",
+          "lower": "6/34391",
+          "misses": 2,
+          "lost": 0,
+          "example": 309272
+        },
+        {
+          "D": 120,
+          "r": 34,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 17017,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/17017",
+          "lower": "6/34391",
+          "misses": 1,
+          "lost": 0,
+          "example": 458434
+        },
+        {
+          "D": 120,
+          "r": 40,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 13,
+          "paths": 5,
+          "full_modulus": 17017,
+          "accepted_quotients": 21,
+          "ensemble_density": "3/2431",
+          "lower": "6/34391",
+          "misses": 2,
+          "lost": 0,
+          "example": 379000
+        },
+        {
+          "D": 120,
+          "r": 44,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 8,
+          "paths": 3,
+          "full_modulus": 17017,
+          "accepted_quotients": 19,
+          "ensemble_density": "19/17017",
+          "lower": "6/34391",
+          "misses": 4,
+          "lost": 0,
+          "example": 265844
+        },
+        {
+          "D": 120,
+          "r": 50,
+          "u": 2,
+          "ell": [
+            11,
+            13
+          ],
+          "tree_nodes": 5,
+          "paths": 2,
+          "full_modulus": 1001,
+          "accepted_quotients": 2,
+          "ensemble_density": "2/1001",
+          "lower": "2/1183",
+          "misses": 4,
+          "lost": 0,
+          "example": 370130
+        },
+        {
+          "D": 120,
+          "r": 52,
+          "u": 2,
+          "ell": [
+            11,
+            13
+          ],
+          "tree_nodes": 5,
+          "paths": 2,
+          "full_modulus": 1001,
+          "accepted_quotients": 2,
+          "ensemble_density": "2/1001",
+          "lower": "2/1183",
+          "misses": 5,
+          "lost": 0,
+          "example": 272452
+        },
+        {
+          "D": 120,
+          "r": 62,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 13,
+          "paths": 5,
+          "full_modulus": 17017,
+          "accepted_quotients": 21,
+          "ensemble_density": "3/2431",
+          "lower": "6/34391",
+          "misses": 3,
+          "lost": 0,
+          "example": 339302
+        },
+        {
+          "D": 120,
+          "r": 64,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 17017,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/17017",
+          "lower": "6/34391",
+          "misses": 1,
+          "lost": 0,
+          "example": 405304
+        },
+        {
+          "D": 120,
+          "r": 70,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 13,
+          "paths": 5,
+          "full_modulus": 17017,
+          "accepted_quotients": 21,
+          "ensemble_density": "3/2431",
+          "lower": "6/34391",
+          "misses": 2,
+          "lost": 0,
+          "example": 288910
+        },
+        {
+          "D": 120,
+          "r": 74,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 8,
+          "paths": 3,
+          "full_modulus": 17017,
+          "accepted_quotients": 19,
+          "ensemble_density": "19/17017",
+          "lower": "6/34391",
+          "misses": 3,
+          "lost": 0,
+          "example": 295874
+        },
+        {
+          "D": 120,
+          "r": 80,
+          "u": 2,
+          "ell": [
+            11,
+            13
+          ],
+          "tree_nodes": 5,
+          "paths": 2,
+          "full_modulus": 1001,
+          "accepted_quotients": 2,
+          "ensemble_density": "2/1001",
+          "lower": "2/1183",
+          "misses": 6,
+          "lost": 0,
+          "example": 280040
+        },
+        {
+          "D": 120,
+          "r": 82,
+          "u": 2,
+          "ell": [
+            11,
+            13
+          ],
+          "tree_nodes": 5,
+          "paths": 2,
+          "full_modulus": 1001,
+          "accepted_quotients": 2,
+          "ensemble_density": "2/1001",
+          "lower": "2/1183",
+          "misses": 4,
+          "lost": 0,
+          "example": 302482
+        },
+        {
+          "D": 120,
+          "r": 92,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 13,
+          "paths": 5,
+          "full_modulus": 17017,
+          "accepted_quotients": 21,
+          "ensemble_density": "3/2431",
+          "lower": "6/34391",
+          "misses": 2,
+          "lost": 0,
+          "example": 369332
+        },
+        {
+          "D": 120,
+          "r": 94,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 17017,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/17017",
+          "lower": "6/34391",
+          "misses": 1,
+          "lost": 0,
+          "example": 294214
+        },
+        {
+          "D": 120,
+          "r": 100,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 13,
+          "paths": 5,
+          "full_modulus": 17017,
+          "accepted_quotients": 21,
+          "ensemble_density": "3/2431",
+          "lower": "6/34391",
+          "misses": 2,
+          "lost": 0,
+          "example": 318940
+        },
+        {
+          "D": 120,
+          "r": 104,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 8,
+          "paths": 3,
+          "full_modulus": 17017,
+          "accepted_quotients": 19,
+          "ensemble_density": "19/17017",
+          "lower": "6/34391",
+          "misses": 2,
+          "lost": 0,
+          "example": 325904
+        },
+        {
+          "D": 120,
+          "r": 110,
+          "u": 2,
+          "ell": [
+            11,
+            13
+          ],
+          "tree_nodes": 5,
+          "paths": 2,
+          "full_modulus": 1001,
+          "accepted_quotients": 2,
+          "ensemble_density": "2/1001",
+          "lower": "2/1183",
+          "misses": 4,
+          "lost": 0,
+          "example": 310070
+        },
+        {
+          "D": 120,
+          "r": 112,
+          "u": 2,
+          "ell": [
+            11,
+            13
+          ],
+          "tree_nodes": 5,
+          "paths": 2,
+          "full_modulus": 1001,
+          "accepted_quotients": 2,
+          "ensemble_density": "2/1001",
+          "lower": "2/1183",
+          "misses": 4,
+          "lost": 0,
+          "example": 332512
+        },
+        {
+          "D": 168,
+          "r": 0,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 12155,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/12155",
+          "lower": "6/24565",
+          "misses": 0,
+          "lost": 0,
+          "example": null
+        },
+        {
+          "D": 168,
+          "r": 6,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 12155,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/12155",
+          "lower": "6/24565",
+          "misses": 0,
+          "lost": 0,
+          "example": null
+        },
+        {
+          "D": 168,
+          "r": 18,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 12155,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/12155",
+          "lower": "6/24565",
+          "misses": 0,
+          "lost": 0,
+          "example": null
+        },
+        {
+          "D": 168,
+          "r": 30,
+          "u": 4,
+          "ell": [
+            11,
+            13,
+            17,
+            19
+          ],
+          "tree_nodes": 65,
+          "paths": 24,
+          "full_modulus": 230945,
+          "accepted_quotients": 24,
+          "ensemble_density": "24/230945",
+          "lower": "24/651605",
+          "misses": 0,
+          "lost": 0,
+          "example": null
+        },
+        {
+          "D": 168,
+          "r": 42,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 12155,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/12155",
+          "lower": "6/24565",
+          "misses": 3,
+          "lost": 0,
+          "example": 354018
+        },
+        {
+          "D": 168,
+          "r": 48,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 12155,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/12155",
+          "lower": "6/24565",
+          "misses": 1,
+          "lost": 0,
+          "example": 294552
+        },
+        {
+          "D": 168,
+          "r": 60,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 12155,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/12155",
+          "lower": "6/24565",
+          "misses": 1,
+          "lost": 0,
+          "example": 457356
+        },
+        {
+          "D": 168,
+          "r": 72,
+          "u": 4,
+          "ell": [
+            11,
+            13,
+            17,
+            19
+          ],
+          "tree_nodes": 65,
+          "paths": 24,
+          "full_modulus": 230945,
+          "accepted_quotients": 24,
+          "ensemble_density": "24/230945",
+          "lower": "24/651605",
+          "misses": 0,
+          "lost": 0,
+          "example": null
+        },
+        {
+          "D": 168,
+          "r": 84,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 12155,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/12155",
+          "lower": "6/24565",
+          "misses": 0,
+          "lost": 0,
+          "example": null
+        },
+        {
+          "D": 168,
+          "r": 90,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 12155,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/12155",
+          "lower": "6/24565",
+          "misses": 0,
+          "lost": 0,
+          "example": null
+        },
+        {
+          "D": 168,
+          "r": 102,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 12155,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/12155",
+          "lower": "6/24565",
+          "misses": 0,
+          "lost": 0,
+          "example": null
+        },
+        {
+          "D": 168,
+          "r": 114,
+          "u": 4,
+          "ell": [
+            11,
+            13,
+            17,
+            19
+          ],
+          "tree_nodes": 65,
+          "paths": 24,
+          "full_modulus": 230945,
+          "accepted_quotients": 24,
+          "ensemble_density": "24/230945",
+          "lower": "24/651605",
+          "misses": 0,
+          "lost": 0,
+          "example": null
+        },
+        {
+          "D": 168,
+          "r": 126,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 12155,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/12155",
+          "lower": "6/24565",
+          "misses": 0,
+          "lost": 0,
+          "example": null
+        },
+        {
+          "D": 168,
+          "r": 132,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 12155,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/12155",
+          "lower": "6/24565",
+          "misses": 1,
+          "lost": 0,
+          "example": 466332
+        },
+        {
+          "D": 168,
+          "r": 144,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 12155,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/12155",
+          "lower": "6/24565",
+          "misses": 1,
+          "lost": 0,
+          "example": 351096
+        },
+        {
+          "D": 168,
+          "r": 156,
+          "u": 4,
+          "ell": [
+            11,
+            13,
+            17,
+            19
+          ],
+          "tree_nodes": 65,
+          "paths": 24,
+          "full_modulus": 230945,
+          "accepted_quotients": 24,
+          "ensemble_density": "24/230945",
+          "lower": "24/651605",
+          "misses": 0,
+          "lost": 0,
+          "example": null
+        }
+      ]
+    },
+    {
+      "n": 20,
+      "leaves": 54,
+      "tree_nodes": 856,
+      "paths": 322,
+      "misses": 551,
+      "reached": 52,
+      "losses": 0,
+      "stats": [
+        {
+          "D": 60,
+          "r": 8,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 17017,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/17017",
+          "lower": "6/34391",
+          "misses": 7,
+          "lost": 0,
+          "example": 1050488
+        },
+        {
+          "D": 60,
+          "r": 16,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 13,
+          "paths": 5,
+          "full_modulus": 17017,
+          "accepted_quotients": 21,
+          "ensemble_density": "3/2431",
+          "lower": "6/34391",
+          "misses": 23,
+          "lost": 0,
+          "example": 1054876
+        },
+        {
+          "D": 60,
+          "r": 26,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 8,
+          "paths": 3,
+          "full_modulus": 17017,
+          "accepted_quotients": 19,
+          "ensemble_density": "19/17017",
+          "lower": "6/34391",
+          "misses": 20,
+          "lost": 0,
+          "example": 1069946
+        },
+        {
+          "D": 60,
+          "r": 28,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 17017,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/17017",
+          "lower": "6/34391",
+          "misses": 6,
+          "lost": 0,
+          "example": 1276468
+        },
+        {
+          "D": 60,
+          "r": 38,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 17017,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/17017",
+          "lower": "6/34391",
+          "misses": 8,
+          "lost": 0,
+          "example": 1049858
+        },
+        {
+          "D": 60,
+          "r": 46,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 13,
+          "paths": 5,
+          "full_modulus": 17017,
+          "accepted_quotients": 21,
+          "ensemble_density": "3/2431",
+          "lower": "6/34391",
+          "misses": 21,
+          "lost": 0,
+          "example": 1084906
+        },
+        {
+          "D": 60,
+          "r": 56,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 8,
+          "paths": 3,
+          "full_modulus": 17017,
+          "accepted_quotients": 19,
+          "ensemble_density": "19/17017",
+          "lower": "6/34391",
+          "misses": 19,
+          "lost": 0,
+          "example": 1099976
+        },
+        {
+          "D": 60,
+          "r": 58,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 17017,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/17017",
+          "lower": "6/34391",
+          "misses": 6,
+          "lost": 0,
+          "example": 1089358
+        },
+        {
+          "D": 84,
+          "r": 12,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 12155,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/12155",
+          "lower": "6/24565",
+          "misses": 6,
+          "lost": 0,
+          "example": 1395756
+        },
+        {
+          "D": 84,
+          "r": 24,
+          "u": 2,
+          "ell": [
+            11,
+            13
+          ],
+          "tree_nodes": 5,
+          "paths": 2,
+          "full_modulus": 715,
+          "accepted_quotients": 2,
+          "ensemble_density": "2/715",
+          "lower": "2/845",
+          "misses": 35,
+          "lost": 0,
+          "example": 1069008
+        },
+        {
+          "D": 84,
+          "r": 36,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 8,
+          "paths": 3,
+          "full_modulus": 12155,
+          "accepted_quotients": 19,
+          "ensemble_density": "19/12155",
+          "lower": "6/24565",
+          "misses": 19,
+          "lost": 0,
+          "example": 1077588
+        },
+        {
+          "D": 84,
+          "r": 54,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 12155,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/12155",
+          "lower": "6/24565",
+          "misses": 6,
+          "lost": 0,
+          "example": 1187646
+        },
+        {
+          "D": 84,
+          "r": 66,
+          "u": 2,
+          "ell": [
+            11,
+            13
+          ],
+          "tree_nodes": 5,
+          "paths": 2,
+          "full_modulus": 715,
+          "accepted_quotients": 2,
+          "ensemble_density": "2/715",
+          "lower": "2/845",
+          "misses": 35,
+          "lost": 0,
+          "example": 1050318
+        },
+        {
+          "D": 84,
+          "r": 78,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 8,
+          "paths": 3,
+          "full_modulus": 12155,
+          "accepted_quotients": 19,
+          "ensemble_density": "19/12155",
+          "lower": "6/24565",
+          "misses": 19,
+          "lost": 0,
+          "example": 1107618
+        },
+        {
+          "D": 120,
+          "r": 2,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 13,
+          "paths": 5,
+          "full_modulus": 17017,
+          "accepted_quotients": 21,
+          "ensemble_density": "3/2431",
+          "lower": "6/34391",
+          "misses": 11,
+          "lost": 0,
+          "example": 1120082
+        },
+        {
+          "D": 120,
+          "r": 4,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 17017,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/17017",
+          "lower": "6/34391",
+          "misses": 4,
+          "lost": 0,
+          "example": 1426324
+        },
+        {
+          "D": 120,
+          "r": 10,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 13,
+          "paths": 5,
+          "full_modulus": 17017,
+          "accepted_quotients": 21,
+          "ensemble_density": "3/2431",
+          "lower": "6/34391",
+          "misses": 11,
+          "lost": 0,
+          "example": 1058770
+        },
+        {
+          "D": 120,
+          "r": 14,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 8,
+          "paths": 3,
+          "full_modulus": 17017,
+          "accepted_quotients": 19,
+          "ensemble_density": "19/17017",
+          "lower": "6/34391",
+          "misses": 11,
+          "lost": 0,
+          "example": 1076654
+        },
+        {
+          "D": 120,
+          "r": 20,
+          "u": 2,
+          "ell": [
+            11,
+            13
+          ],
+          "tree_nodes": 5,
+          "paths": 2,
+          "full_modulus": 1001,
+          "accepted_quotients": 2,
+          "ensemble_density": "2/1001",
+          "lower": "2/1183",
+          "misses": 18,
+          "lost": 0,
+          "example": 1060820
+        },
+        {
+          "D": 120,
+          "r": 22,
+          "u": 2,
+          "ell": [
+            11,
+            13
+          ],
+          "tree_nodes": 5,
+          "paths": 2,
+          "full_modulus": 1001,
+          "accepted_quotients": 2,
+          "ensemble_density": "2/1001",
+          "lower": "2/1183",
+          "misses": 18,
+          "lost": 0,
+          "example": 1083262
+        },
+        {
+          "D": 120,
+          "r": 32,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 13,
+          "paths": 5,
+          "full_modulus": 17017,
+          "accepted_quotients": 21,
+          "ensemble_density": "3/2431",
+          "lower": "6/34391",
+          "misses": 10,
+          "lost": 0,
+          "example": 1150112
+        },
+        {
+          "D": 120,
+          "r": 34,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 17017,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/17017",
+          "lower": "6/34391",
+          "misses": 3,
+          "lost": 0,
+          "example": 1315234
+        },
+        {
+          "D": 120,
+          "r": 40,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 13,
+          "paths": 5,
+          "full_modulus": 17017,
+          "accepted_quotients": 21,
+          "ensemble_density": "3/2431",
+          "lower": "6/34391",
+          "misses": 10,
+          "lost": 0,
+          "example": 1099720
+        },
+        {
+          "D": 120,
+          "r": 44,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 8,
+          "paths": 3,
+          "full_modulus": 17017,
+          "accepted_quotients": 19,
+          "ensemble_density": "19/17017",
+          "lower": "6/34391",
+          "misses": 10,
+          "lost": 0,
+          "example": 1106684
+        },
+        {
+          "D": 120,
+          "r": 50,
+          "u": 2,
+          "ell": [
+            11,
+            13
+          ],
+          "tree_nodes": 5,
+          "paths": 2,
+          "full_modulus": 1001,
+          "accepted_quotients": 2,
+          "ensemble_density": "2/1001",
+          "lower": "2/1183",
+          "misses": 18,
+          "lost": 0,
+          "example": 1090850
+        },
+        {
+          "D": 120,
+          "r": 52,
+          "u": 2,
+          "ell": [
+            11,
+            13
+          ],
+          "tree_nodes": 5,
+          "paths": 2,
+          "full_modulus": 1001,
+          "accepted_quotients": 2,
+          "ensemble_density": "2/1001",
+          "lower": "2/1183",
+          "misses": 17,
+          "lost": 0,
+          "example": 1113292
+        },
+        {
+          "D": 120,
+          "r": 62,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 13,
+          "paths": 5,
+          "full_modulus": 17017,
+          "accepted_quotients": 21,
+          "ensemble_density": "3/2431",
+          "lower": "6/34391",
+          "misses": 11,
+          "lost": 0,
+          "example": 1060022
+        },
+        {
+          "D": 120,
+          "r": 64,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 17017,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/17017",
+          "lower": "6/34391",
+          "misses": 2,
+          "lost": 0,
+          "example": 1409944
+        },
+        {
+          "D": 120,
+          "r": 70,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 13,
+          "paths": 5,
+          "full_modulus": 17017,
+          "accepted_quotients": 21,
+          "ensemble_density": "3/2431",
+          "lower": "6/34391",
+          "misses": 12,
+          "lost": 0,
+          "example": 1129750
+        },
+        {
+          "D": 120,
+          "r": 74,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 8,
+          "paths": 3,
+          "full_modulus": 17017,
+          "accepted_quotients": 19,
+          "ensemble_density": "19/17017",
+          "lower": "6/34391",
+          "misses": 8,
+          "lost": 0,
+          "example": 1136714
+        },
+        {
+          "D": 120,
+          "r": 80,
+          "u": 2,
+          "ell": [
+            11,
+            13
+          ],
+          "tree_nodes": 5,
+          "paths": 2,
+          "full_modulus": 1001,
+          "accepted_quotients": 2,
+          "ensemble_density": "2/1001",
+          "lower": "2/1183",
+          "misses": 18,
+          "lost": 0,
+          "example": 1120880
+        },
+        {
+          "D": 120,
+          "r": 82,
+          "u": 2,
+          "ell": [
+            11,
+            13
+          ],
+          "tree_nodes": 5,
+          "paths": 2,
+          "full_modulus": 1001,
+          "accepted_quotients": 2,
+          "ensemble_density": "2/1001",
+          "lower": "2/1183",
+          "misses": 17,
+          "lost": 0,
+          "example": 1050082
+        },
+        {
+          "D": 120,
+          "r": 92,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 13,
+          "paths": 5,
+          "full_modulus": 17017,
+          "accepted_quotients": 21,
+          "ensemble_density": "3/2431",
+          "lower": "6/34391",
+          "misses": 11,
+          "lost": 0,
+          "example": 1090052
+        },
+        {
+          "D": 120,
+          "r": 94,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 17017,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/17017",
+          "lower": "6/34391",
+          "misses": 4,
+          "lost": 0,
+          "example": 1058614
+        },
+        {
+          "D": 120,
+          "r": 100,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 13,
+          "paths": 5,
+          "full_modulus": 17017,
+          "accepted_quotients": 21,
+          "ensemble_density": "3/2431",
+          "lower": "6/34391",
+          "misses": 11,
+          "lost": 0,
+          "example": 1159780
+        },
+        {
+          "D": 120,
+          "r": 104,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 8,
+          "paths": 3,
+          "full_modulus": 17017,
+          "accepted_quotients": 19,
+          "ensemble_density": "19/17017",
+          "lower": "6/34391",
+          "misses": 9,
+          "lost": 0,
+          "example": 1166744
+        },
+        {
+          "D": 120,
+          "r": 110,
+          "u": 2,
+          "ell": [
+            11,
+            13
+          ],
+          "tree_nodes": 5,
+          "paths": 2,
+          "full_modulus": 1001,
+          "accepted_quotients": 2,
+          "ensemble_density": "2/1001",
+          "lower": "2/1183",
+          "misses": 16,
+          "lost": 0,
+          "example": 1150910
+        },
+        {
+          "D": 120,
+          "r": 112,
+          "u": 2,
+          "ell": [
+            11,
+            13
+          ],
+          "tree_nodes": 5,
+          "paths": 2,
+          "full_modulus": 1001,
+          "accepted_quotients": 2,
+          "ensemble_density": "2/1001",
+          "lower": "2/1183",
+          "misses": 18,
+          "lost": 0,
+          "example": 1053232
+        },
+        {
+          "D": 168,
+          "r": 0,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 12155,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/12155",
+          "lower": "6/24565",
+          "misses": 2,
+          "lost": 0,
+          "example": 1051848
+        },
+        {
+          "D": 168,
+          "r": 6,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 12155,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/12155",
+          "lower": "6/24565",
+          "misses": 4,
+          "lost": 0,
+          "example": 1140222
+        },
+        {
+          "D": 168,
+          "r": 18,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 12155,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/12155",
+          "lower": "6/24565",
+          "misses": 3,
+          "lost": 0,
+          "example": 1110666
+        },
+        {
+          "D": 168,
+          "r": 30,
+          "u": 4,
+          "ell": [
+            11,
+            13,
+            17,
+            19
+          ],
+          "tree_nodes": 65,
+          "paths": 24,
+          "full_modulus": 230945,
+          "accepted_quotients": 24,
+          "ensemble_density": "24/230945",
+          "lower": "24/651605",
+          "misses": 3,
+          "lost": 0,
+          "example": 1342350
+        },
+        {
+          "D": 168,
+          "r": 42,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 12155,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/12155",
+          "lower": "6/24565",
+          "misses": 0,
+          "lost": 0,
+          "example": null
+        },
+        {
+          "D": 168,
+          "r": 48,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 12155,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/12155",
+          "lower": "6/24565",
+          "misses": 2,
+          "lost": 0,
+          "example": 1487352
+        },
+        {
+          "D": 168,
+          "r": 60,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 12155,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/12155",
+          "lower": "6/24565",
+          "misses": 3,
+          "lost": 0,
+          "example": 1099116
+        },
+        {
+          "D": 168,
+          "r": 72,
+          "u": 4,
+          "ell": [
+            11,
+            13,
+            17,
+            19
+          ],
+          "tree_nodes": 65,
+          "paths": 24,
+          "full_modulus": 230945,
+          "accepted_quotients": 24,
+          "ensemble_density": "24/230945",
+          "lower": "24/651605",
+          "misses": 0,
+          "lost": 0,
+          "example": null
+        },
+        {
+          "D": 168,
+          "r": 84,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 12155,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/12155",
+          "lower": "6/24565",
+          "misses": 5,
+          "lost": 0,
+          "example": 1721748
+        },
+        {
+          "D": 168,
+          "r": 90,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 12155,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/12155",
+          "lower": "6/24565",
+          "misses": 3,
+          "lost": 0,
+          "example": 1069242
+        },
+        {
+          "D": 168,
+          "r": 102,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 12155,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/12155",
+          "lower": "6/24565",
+          "misses": 3,
+          "lost": 0,
+          "example": 1202646
+        },
+        {
+          "D": 168,
+          "r": 114,
+          "u": 4,
+          "ell": [
+            11,
+            13,
+            17,
+            19
+          ],
+          "tree_nodes": 65,
+          "paths": 24,
+          "full_modulus": 230945,
+          "accepted_quotients": 24,
+          "ensemble_density": "24/230945",
+          "lower": "24/651605",
+          "misses": 1,
+          "lost": 0,
+          "example": 1845930
+        },
+        {
+          "D": 168,
+          "r": 126,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 12155,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/12155",
+          "lower": "6/24565",
+          "misses": 6,
+          "lost": 0,
+          "example": 1211238
+        },
+        {
+          "D": 168,
+          "r": 132,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 12155,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/12155",
+          "lower": "6/24565",
+          "misses": 4,
+          "lost": 0,
+          "example": 1151772
+        },
+        {
+          "D": 168,
+          "r": 144,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 12155,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/12155",
+          "lower": "6/24565",
+          "misses": 3,
+          "lost": 0,
+          "example": 1107936
+        },
+        {
+          "D": 168,
+          "r": 156,
+          "u": 4,
+          "ell": [
+            11,
+            13,
+            17,
+            19
+          ],
+          "tree_nodes": 65,
+          "paths": 24,
+          "full_modulus": 230945,
+          "accepted_quotients": 24,
+          "ensemble_density": "24/230945",
+          "lower": "24/651605",
+          "misses": 1,
+          "lost": 0,
+          "example": 1752900
+        }
+      ]
+    },
+    {
+      "n": 23,
+      "leaves": 54,
+      "tree_nodes": 856,
+      "paths": 322,
+      "misses": 4352,
+      "reached": 54,
+      "losses": 0,
+      "stats": [
+        {
+          "D": 60,
+          "r": 8,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 17017,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/17017",
+          "lower": "6/34391",
+          "misses": 49,
+          "lost": 0,
+          "example": 8448788
+        },
+        {
+          "D": 60,
+          "r": 16,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 13,
+          "paths": 5,
+          "full_modulus": 17017,
+          "accepted_quotients": 21,
+          "ensemble_density": "3/2431",
+          "lower": "6/34391",
+          "misses": 172,
+          "lost": 0,
+          "example": 8398576
+        },
+        {
+          "D": 60,
+          "r": 26,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 8,
+          "paths": 3,
+          "full_modulus": 17017,
+          "accepted_quotients": 19,
+          "ensemble_density": "19/17017",
+          "lower": "6/34391",
+          "misses": 156,
+          "lost": 0,
+          "example": 8397266
+        },
+        {
+          "D": 60,
+          "r": 28,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 17017,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/17017",
+          "lower": "6/34391",
+          "misses": 50,
+          "lost": 0,
+          "example": 8423608
+        },
+        {
+          "D": 60,
+          "r": 38,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 17017,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/17017",
+          "lower": "6/34391",
+          "misses": 48,
+          "lost": 0,
+          "example": 8708138
+        },
+        {
+          "D": 60,
+          "r": 46,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 13,
+          "paths": 5,
+          "full_modulus": 17017,
+          "accepted_quotients": 21,
+          "ensemble_density": "3/2431",
+          "lower": "6/34391",
+          "misses": 172,
+          "lost": 0,
+          "example": 8412226
+        },
+        {
+          "D": 60,
+          "r": 56,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 8,
+          "paths": 3,
+          "full_modulus": 17017,
+          "accepted_quotients": 19,
+          "ensemble_density": "19/17017",
+          "lower": "6/34391",
+          "misses": 156,
+          "lost": 0,
+          "example": 8427296
+        },
+        {
+          "D": 60,
+          "r": 58,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 17017,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/17017",
+          "lower": "6/34391",
+          "misses": 48,
+          "lost": 0,
+          "example": 8934118
+        },
+        {
+          "D": 84,
+          "r": 12,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 12155,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/12155",
+          "lower": "6/24565",
+          "misses": 50,
+          "lost": 0,
+          "example": 8542896
+        },
+        {
+          "D": 84,
+          "r": 24,
+          "u": 2,
+          "ell": [
+            11,
+            13
+          ],
+          "tree_nodes": 5,
+          "paths": 2,
+          "full_modulus": 715,
+          "accepted_quotients": 2,
+          "ensemble_density": "2/715",
+          "lower": "2/845",
+          "misses": 280,
+          "lost": 0,
+          "example": 8396328
+        },
+        {
+          "D": 84,
+          "r": 36,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 8,
+          "paths": 3,
+          "full_modulus": 12155,
+          "accepted_quotients": 19,
+          "ensemble_density": "19/12155",
+          "lower": "6/24565",
+          "misses": 157,
+          "lost": 0,
+          "example": 8404908
+        },
+        {
+          "D": 84,
+          "r": 54,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 12155,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/12155",
+          "lower": "6/24565",
+          "misses": 50,
+          "lost": 0,
+          "example": 8417946
+        },
+        {
+          "D": 84,
+          "r": 66,
+          "u": 2,
+          "ell": [
+            11,
+            13
+          ],
+          "tree_nodes": 5,
+          "paths": 2,
+          "full_modulus": 715,
+          "accepted_quotients": 2,
+          "ensemble_density": "2/715",
+          "lower": "2/845",
+          "misses": 279,
+          "lost": 0,
+          "example": 8426358
+        },
+        {
+          "D": 84,
+          "r": 78,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 8,
+          "paths": 3,
+          "full_modulus": 12155,
+          "accepted_quotients": 19,
+          "ensemble_density": "19/12155",
+          "lower": "6/24565",
+          "misses": 155,
+          "lost": 0,
+          "example": 8434938
+        },
+        {
+          "D": 120,
+          "r": 2,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 13,
+          "paths": 5,
+          "full_modulus": 17017,
+          "accepted_quotients": 21,
+          "ensemble_density": "3/2431",
+          "lower": "6/34391",
+          "misses": 87,
+          "lost": 0,
+          "example": 8447402
+        },
+        {
+          "D": 120,
+          "r": 4,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 17017,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/17017",
+          "lower": "6/34391",
+          "misses": 25,
+          "lost": 0,
+          "example": 8557084
+        },
+        {
+          "D": 120,
+          "r": 10,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 13,
+          "paths": 5,
+          "full_modulus": 17017,
+          "accepted_quotients": 21,
+          "ensemble_density": "3/2431",
+          "lower": "6/34391",
+          "misses": 86,
+          "lost": 0,
+          "example": 8397010
+        },
+        {
+          "D": 120,
+          "r": 14,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 8,
+          "paths": 3,
+          "full_modulus": 17017,
+          "accepted_quotients": 19,
+          "ensemble_density": "19/17017",
+          "lower": "6/34391",
+          "misses": 78,
+          "lost": 0,
+          "example": 8403974
+        },
+        {
+          "D": 120,
+          "r": 20,
+          "u": 2,
+          "ell": [
+            11,
+            13
+          ],
+          "tree_nodes": 5,
+          "paths": 2,
+          "full_modulus": 1001,
+          "accepted_quotients": 2,
+          "ensemble_density": "2/1001",
+          "lower": "2/1183",
+          "misses": 139,
+          "lost": 0,
+          "example": 8391500
+        },
+        {
+          "D": 120,
+          "r": 22,
+          "u": 2,
+          "ell": [
+            11,
+            13
+          ],
+          "tree_nodes": 5,
+          "paths": 2,
+          "full_modulus": 1001,
+          "accepted_quotients": 2,
+          "ensemble_density": "2/1001",
+          "lower": "2/1183",
+          "misses": 140,
+          "lost": 0,
+          "example": 8410582
+        },
+        {
+          "D": 120,
+          "r": 32,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 13,
+          "paths": 5,
+          "full_modulus": 17017,
+          "accepted_quotients": 21,
+          "ensemble_density": "3/2431",
+          "lower": "6/34391",
+          "misses": 86,
+          "lost": 0,
+          "example": 8477432
+        },
+        {
+          "D": 120,
+          "r": 34,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 17017,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/17017",
+          "lower": "6/34391",
+          "misses": 24,
+          "lost": 0,
+          "example": 8626594
+        },
+        {
+          "D": 120,
+          "r": 40,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 13,
+          "paths": 5,
+          "full_modulus": 17017,
+          "accepted_quotients": 21,
+          "ensemble_density": "3/2431",
+          "lower": "6/34391",
+          "misses": 86,
+          "lost": 0,
+          "example": 8427040
+        },
+        {
+          "D": 120,
+          "r": 44,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 8,
+          "paths": 3,
+          "full_modulus": 17017,
+          "accepted_quotients": 19,
+          "ensemble_density": "19/17017",
+          "lower": "6/34391",
+          "misses": 78,
+          "lost": 0,
+          "example": 8434004
+        },
+        {
+          "D": 120,
+          "r": 50,
+          "u": 2,
+          "ell": [
+            11,
+            13
+          ],
+          "tree_nodes": 5,
+          "paths": 2,
+          "full_modulus": 1001,
+          "accepted_quotients": 2,
+          "ensemble_density": "2/1001",
+          "lower": "2/1183",
+          "misses": 140,
+          "lost": 0,
+          "example": 8418170
+        },
+        {
+          "D": 120,
+          "r": 52,
+          "u": 2,
+          "ell": [
+            11,
+            13
+          ],
+          "tree_nodes": 5,
+          "paths": 2,
+          "full_modulus": 1001,
+          "accepted_quotients": 2,
+          "ensemble_density": "2/1001",
+          "lower": "2/1183",
+          "misses": 140,
+          "lost": 0,
+          "example": 8440612
+        },
+        {
+          "D": 120,
+          "r": 62,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 13,
+          "paths": 5,
+          "full_modulus": 17017,
+          "accepted_quotients": 21,
+          "ensemble_density": "3/2431",
+          "lower": "6/34391",
+          "misses": 86,
+          "lost": 0,
+          "example": 8507462
+        },
+        {
+          "D": 120,
+          "r": 64,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 17017,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/17017",
+          "lower": "6/34391",
+          "misses": 25,
+          "lost": 0,
+          "example": 8573464
+        },
+        {
+          "D": 120,
+          "r": 70,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 13,
+          "paths": 5,
+          "full_modulus": 17017,
+          "accepted_quotients": 21,
+          "ensemble_density": "3/2431",
+          "lower": "6/34391",
+          "misses": 86,
+          "lost": 0,
+          "example": 8457070
+        },
+        {
+          "D": 120,
+          "r": 74,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 8,
+          "paths": 3,
+          "full_modulus": 17017,
+          "accepted_quotients": 19,
+          "ensemble_density": "19/17017",
+          "lower": "6/34391",
+          "misses": 79,
+          "lost": 0,
+          "example": 8464034
+        },
+        {
+          "D": 120,
+          "r": 80,
+          "u": 2,
+          "ell": [
+            11,
+            13
+          ],
+          "tree_nodes": 5,
+          "paths": 2,
+          "full_modulus": 1001,
+          "accepted_quotients": 2,
+          "ensemble_density": "2/1001",
+          "lower": "2/1183",
+          "misses": 140,
+          "lost": 0,
+          "example": 8448200
+        },
+        {
+          "D": 120,
+          "r": 82,
+          "u": 2,
+          "ell": [
+            11,
+            13
+          ],
+          "tree_nodes": 5,
+          "paths": 2,
+          "full_modulus": 1001,
+          "accepted_quotients": 2,
+          "ensemble_density": "2/1001",
+          "lower": "2/1183",
+          "misses": 139,
+          "lost": 0,
+          "example": 8470642
+        },
+        {
+          "D": 120,
+          "r": 92,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 13,
+          "paths": 5,
+          "full_modulus": 17017,
+          "accepted_quotients": 21,
+          "ensemble_density": "3/2431",
+          "lower": "6/34391",
+          "misses": 86,
+          "lost": 0,
+          "example": 8417372
+        },
+        {
+          "D": 120,
+          "r": 94,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 17017,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/17017",
+          "lower": "6/34391",
+          "misses": 25,
+          "lost": 0,
+          "example": 8462374
+        },
+        {
+          "D": 120,
+          "r": 100,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 13,
+          "paths": 5,
+          "full_modulus": 17017,
+          "accepted_quotients": 21,
+          "ensemble_density": "3/2431",
+          "lower": "6/34391",
+          "misses": 86,
+          "lost": 0,
+          "example": 8487100
+        },
+        {
+          "D": 120,
+          "r": 104,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 8,
+          "paths": 3,
+          "full_modulus": 17017,
+          "accepted_quotients": 19,
+          "ensemble_density": "19/17017",
+          "lower": "6/34391",
+          "misses": 77,
+          "lost": 0,
+          "example": 8494064
+        },
+        {
+          "D": 120,
+          "r": 110,
+          "u": 2,
+          "ell": [
+            11,
+            13
+          ],
+          "tree_nodes": 5,
+          "paths": 2,
+          "full_modulus": 1001,
+          "accepted_quotients": 2,
+          "ensemble_density": "2/1001",
+          "lower": "2/1183",
+          "misses": 140,
+          "lost": 0,
+          "example": 8478230
+        },
+        {
+          "D": 120,
+          "r": 112,
+          "u": 2,
+          "ell": [
+            11,
+            13
+          ],
+          "tree_nodes": 5,
+          "paths": 2,
+          "full_modulus": 1001,
+          "accepted_quotients": 2,
+          "ensemble_density": "2/1001",
+          "lower": "2/1183",
+          "misses": 139,
+          "lost": 0,
+          "example": 8407432
+        },
+        {
+          "D": 168,
+          "r": 0,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 12155,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/12155",
+          "lower": "6/24565",
+          "misses": 24,
+          "lost": 0,
+          "example": 8868888
+        },
+        {
+          "D": 168,
+          "r": 6,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 12155,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/12155",
+          "lower": "6/24565",
+          "misses": 24,
+          "lost": 0,
+          "example": 8809422
+        },
+        {
+          "D": 168,
+          "r": 18,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 12155,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/12155",
+          "lower": "6/24565",
+          "misses": 24,
+          "lost": 0,
+          "example": 8765586
+        },
+        {
+          "D": 168,
+          "r": 30,
+          "u": 4,
+          "ell": [
+            11,
+            13,
+            17,
+            19
+          ],
+          "tree_nodes": 65,
+          "paths": 24,
+          "full_modulus": 230945,
+          "accepted_quotients": 24,
+          "ensemble_density": "24/230945",
+          "lower": "24/651605",
+          "misses": 4,
+          "lost": 0,
+          "example": 8833470
+        },
+        {
+          "D": 168,
+          "r": 42,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 12155,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/12155",
+          "lower": "6/24565",
+          "misses": 26,
+          "lost": 0,
+          "example": 8522178
+        },
+        {
+          "D": 168,
+          "r": 48,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 12155,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/12155",
+          "lower": "6/24565",
+          "misses": 25,
+          "lost": 0,
+          "example": 8462712
+        },
+        {
+          "D": 168,
+          "r": 60,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 12155,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/12155",
+          "lower": "6/24565",
+          "misses": 24,
+          "lost": 0,
+          "example": 8625516
+        },
+        {
+          "D": 168,
+          "r": 72,
+          "u": 4,
+          "ell": [
+            11,
+            13,
+            17,
+            19
+          ],
+          "tree_nodes": 65,
+          "paths": 24,
+          "full_modulus": 230945,
+          "accepted_quotients": 24,
+          "ensemble_density": "24/230945",
+          "lower": "24/651605",
+          "misses": 6,
+          "lost": 0,
+          "example": 9685440
+        },
+        {
+          "D": 168,
+          "r": 84,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 12155,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/12155",
+          "lower": "6/24565",
+          "misses": 24,
+          "lost": 0,
+          "example": 9889908
+        },
+        {
+          "D": 168,
+          "r": 90,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 12155,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/12155",
+          "lower": "6/24565",
+          "misses": 24,
+          "lost": 0,
+          "example": 9145002
+        },
+        {
+          "D": 168,
+          "r": 102,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 12155,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/12155",
+          "lower": "6/24565",
+          "misses": 24,
+          "lost": 0,
+          "example": 8756766
+        },
+        {
+          "D": 168,
+          "r": 114,
+          "u": 4,
+          "ell": [
+            11,
+            13,
+            17,
+            19
+          ],
+          "tree_nodes": 65,
+          "paths": 24,
+          "full_modulus": 230945,
+          "accepted_quotients": 24,
+          "ensemble_density": "24/230945",
+          "lower": "24/651605",
+          "misses": 5,
+          "lost": 0,
+          "example": 9447930
+        },
+        {
+          "D": 168,
+          "r": 126,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 12155,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/12155",
+          "lower": "6/24565",
+          "misses": 24,
+          "lost": 0,
+          "example": 9379398
+        },
+        {
+          "D": 168,
+          "r": 132,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 12155,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/12155",
+          "lower": "6/24565",
+          "misses": 24,
+          "lost": 0,
+          "example": 8634492
+        },
+        {
+          "D": 168,
+          "r": 144,
+          "u": 3,
+          "ell": [
+            11,
+            13,
+            17
+          ],
+          "tree_nodes": 16,
+          "paths": 6,
+          "full_modulus": 12155,
+          "accepted_quotients": 6,
+          "ensemble_density": "6/12155",
+          "lower": "6/24565",
+          "misses": 25,
+          "lost": 0,
+          "example": 8519256
+        },
+        {
+          "D": 168,
+          "r": 156,
+          "u": 4,
+          "ell": [
+            11,
+            13,
+            17,
+            19
+          ],
+          "tree_nodes": 65,
+          "paths": 24,
+          "full_modulus": 230945,
+          "accepted_quotients": 24,
+          "ensemble_density": "24/230945",
+          "lower": "24/651605",
+          "misses": 6,
+          "lost": 0,
+          "example": 9023100
+        }
+      ]
+    }
+  ]
+}

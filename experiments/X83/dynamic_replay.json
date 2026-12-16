@@ -1,0 +1,132 @@
+{
+  "after_revelation": [
+    {
+      "KL_upper": 1.38629436,
+      "activated": 2.77258872,
+      "horizon": 256,
+      "m": 4,
+      "predicted": 0.69314718,
+      "ratio": 4
+    },
+    {
+      "KL_upper": 2.07944154,
+      "activated": 8.31776617,
+      "horizon": 16777216,
+      "m": 8,
+      "predicted": 1.03972077,
+      "ratio": 8
+    },
+    {
+      "KL_upper": 2.77258872,
+      "activated": 22.18070978,
+      "horizon": 18446744073709551616,
+      "m": 16,
+      "predicted": 1.38629436,
+      "ratio": 16
+    },
+    {
+      "KL_upper": 3.4657359,
+      "activated": 55.45177444,
+      "horizon": 1461501637330902918203684832716283019655932542976,
+      "m": 32,
+      "predicted": 1.73286795,
+      "ratio": 32
+    }
+  ],
+  "joint_channel": [
+    {
+      "A": 0.26,
+      "charges": {
+        "KLp": 0.0341835,
+        "KLq": 0.69252546,
+        "low": 0.0,
+        "low_cap": 0.0341835,
+        "post": 0.18600357,
+        "pre": 0.18600357,
+        "weighted_cap": 0.22018707,
+        "weighted_information": 0.13118973
+      },
+      "gain": 1.0,
+      "n_max": 3
+    },
+    {
+      "A": 0.07,
+      "charges": {
+        "KLp": 0.00245169,
+        "KLq": 0.69278363,
+        "low": 0.0,
+        "low_cap": 0.00245169,
+        "post": 0.05483238,
+        "pre": 0.05483238,
+        "weighted_cap": 0.05728407,
+        "weighted_information": 0.03232633
+      },
+      "gain": 1.0,
+      "n_max": 5
+    },
+    {
+      "A": 0.31,
+      "charges": {
+        "KLp": 0.0488467,
+        "KLq": 0.69290369,
+        "low": 0.01835557,
+        "low_cap": 0.05068292,
+        "post": 0.01835557,
+        "pre": 0.01835557,
+        "weighted_cap": 0.06720227,
+        "weighted_information": 0.04080628
+      },
+      "gain": 0.15,
+      "n_max": 5
+    },
+    {
+      "A": 0.24,
+      "charges": {
+        "KLp": 0.02907994,
+        "KLq": 0.69284154,
+        "low": 0.00603457,
+        "low_cap": 0.02941362,
+        "post": 0.00603457,
+        "pre": 0.00603457,
+        "weighted_cap": 0.03511451,
+        "weighted_information": 0.02140555
+      },
+      "gain": 0.08,
+      "n_max": 6
+    }
+  ],
+  "martingale": [
+    {
+      "KL": 2.57211045,
+      "drift_checks": 127,
+      "lagged": 0.91494418,
+      "pure": true,
+      "seed": 801,
+      "shape": [
+        3,
+        6,
+        4,
+        5,
+        128
+      ],
+      "synchronous": 0.89258389,
+      "worst_drift": -0.04735325
+    },
+    {
+      "KL": 1.49513958,
+      "drift_checks": 255,
+      "lagged": 0.8375883,
+      "pure": false,
+      "seed": 821,
+      "shape": [
+        5,
+        9,
+        3,
+        8,
+        256
+      ],
+      "synchronous": 0.80420398,
+      "worst_drift": -0.02321112
+    }
+  ]
+}

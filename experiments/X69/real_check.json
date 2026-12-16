@@ -1,0 +1,970 @@
+{
+  "cases": [
+    {
+      "N": 262144,
+      "all_inclusion_checks": 136096,
+      "alpha": 0.75,
+      "far_sieve_integer_cutoffs": [
+        22,
+        39,
+        107,
+        16
+      ],
+      "input_role": "base",
+      "missing_if_cutoff_too_small": {
+        "a": 23,
+        "n": 266501,
+        "p": 11587
+      },
+      "rows_by_sign": [
+        {
+          "both": 9842,
+          "cofactor_parity": {
+            "ee": 2456,
+            "eo": 2592,
+            "oe": 2592,
+            "oo": 2202
+          },
+          "exact_gcd_projection": 8700.8988,
+          "first_prime": 11162,
+          "first_witness": {
+            "a": 3,
+            "b": 7,
+            "n": 65577,
+            "p": 21859,
+            "q": 28081,
+            "y": 196567
+          },
+          "group_count": 129,
+          "independent_same_marginals": 9866.9076,
+          "interval": [
+            65537,
+            196607
+          ],
+          "left": 35962,
+          "max_cofactors": [
+            15,
+            15
+          ],
+          "prime_and_giant": 3198,
+          "real_prime_pairs": 1234,
+          "right": 35962,
+          "rotated_inside_gcd_pair": 10079,
+          "rotated_prime_pairs": 1267,
+          "rough_pairs": 80843,
+          "rows": 131071,
+          "sign": -1
+        },
+        {
+          "both": 13182,
+          "cofactor_parity": {
+            "ee": 3412,
+            "eo": 3450,
+            "oe": 3176,
+            "oo": 3144
+          },
+          "exact_gcd_projection": 8700.8638,
+          "first_prime": 11162,
+          "first_witness": {
+            "a": 1,
+            "b": 3,
+            "n": 65543,
+            "p": 65543,
+            "q": 109229,
+            "y": 327687
+          },
+          "group_count": 130,
+          "independent_same_marginals": 13058.3838,
+          "interval": [
+            65537,
+            196607
+          ],
+          "left": 35962,
+          "max_cofactors": [
+            16,
+            39
+          ],
+          "prime_and_giant": 4236,
+          "real_prime_pairs": 1191,
+          "right": 47594,
+          "rotated_inside_gcd_pair": 13602,
+          "rotated_prime_pairs": 1320,
+          "rough_pairs": 80714,
+          "rows": 131071,
+          "sign": 1
+        }
+      ],
+      "threshold_integer": 11585
+    },
+    {
+      "N": 262144,
+      "all_inclusion_checks": 67636,
+      "alpha": 0.875,
+      "far_sieve_integer_cutoffs": [
+        4,
+        8,
+        107,
+        24
+      ],
+      "input_role": "base",
+      "missing_if_cutoff_too_small": {
+        "a": 5,
+        "n": 275545,
+        "p": 55109
+      },
+      "rows_by_sign": [
+        {
+          "both": 1900,
+          "cofactor_parity": {
+            "ee": 1234,
+            "eo": 230,
+            "oe": 230,
+            "oo": 206
+          },
+          "exact_gcd_projection": 1596.9445,
+          "first_prime": 11162,
+          "first_witness": {
+            "a": 1,
+            "b": 3,
+            "n": 65581,
+            "p": 65581,
+            "q": 65521,
+            "y": 196563
+          },
+          "group_count": 129,
+          "independent_same_marginals": 1939.2486,
+          "interval": [
+            65537,
+            196607
+          ],
+          "left": 15943,
+          "max_cofactors": [
+            3,
+            3
+          ],
+          "prime_and_giant": 1464,
+          "real_prime_pairs": 1234,
+          "right": 15943,
+          "rotated_inside_gcd_pair": 1922,
+          "rotated_prime_pairs": 1267,
+          "rough_pairs": 32741,
+          "rows": 131071,
+          "sign": -1
+        },
+        {
+          "both": 3494,
+          "cofactor_parity": {
+            "ee": 1191,
+            "eo": 1314,
+            "oe": 502,
+            "oo": 487
+          },
+          "exact_gcd_projection": 1596.9059,
+          "first_prime": 11162,
+          "first_witness": {
+            "a": 1,
+            "b": 3,
+            "n": 65543,
+            "p": 65543,
+            "q": 109229,
+            "y": 327687
+          },
+          "group_count": 130,
+          "independent_same_marginals": 3342.324,
+          "interval": [
+            65537,
+            196607
+          ],
+          "left": 15943,
+          "max_cofactors": [
+            3,
+            7
+          ],
+          "prime_and_giant": 2505,
+          "real_prime_pairs": 1191,
+          "right": 27478,
+          "rotated_inside_gcd_pair": 3698,
+          "rotated_prime_pairs": 1320,
+          "rough_pairs": 32795,
+          "rows": 131071,
+          "sign": 1
+        }
+      ],
+      "threshold_integer": 55108
+    },
+    {
+      "N": 720720,
+      "all_inclusion_checks": 373050,
+      "alpha": 0.75,
+      "far_sieve_integer_cutoffs": [
+        29,
+        50,
+        157,
+        22
+      ],
+      "input_role": "base",
+      "missing_if_cutoff_too_small": {
+        "a": 31,
+        "n": 767219,
+        "p": 24749
+      },
+      "rows_by_sign": [
+        {
+          "both": 38278,
+          "cofactor_parity": {
+            "ee": 19162,
+            "eo": 457,
+            "oe": 457,
+            "oo": 18202
+          },
+          "exact_gcd_projection": 33198.3439,
+          "first_prime": 28258,
+          "first_witness": {
+            "a": 1,
+            "b": 1,
+            "n": 180181,
+            "p": 180181,
+            "q": 540539,
+            "y": 540539
+          },
+          "group_count": 1164,
+          "independent_same_marginals": 27315.0369,
+          "interval": [
+            180181,
+            540539
+          ],
+          "left": 99213,
+          "max_cofactors": [
+            19,
+            19
+          ],
+          "prime_and_giant": 11871,
+          "real_prime_pairs": 11414,
+          "right": 99213,
+          "rotated_inside_gcd_pair": 38729,
+          "rotated_prime_pairs": 11427,
+          "rough_pairs": 223267,
+          "rows": 360359,
+          "sign": -1
+        },
+        {
+          "both": 43449,
+          "cofactor_parity": {
+            "ee": 18502,
+            "eo": 4739,
+            "oe": 2002,
+            "oo": 18206
+          },
+          "exact_gcd_projection": 33198.3439,
+          "first_prime": 28258,
+          "first_witness": {
+            "a": 5,
+            "b": 5,
+            "n": 180185,
+            "p": 36037,
+            "q": 180181,
+            "y": 900905
+          },
+          "group_count": 1167,
+          "independent_same_marginals": 35467.4519,
+          "interval": [
+            180181,
+            540539
+          ],
+          "left": 99213,
+          "max_cofactors": [
+            21,
+            50
+          ],
+          "prime_and_giant": 14367,
+          "real_prime_pairs": 10385,
+          "right": 128824,
+          "rotated_inside_gcd_pair": 44060,
+          "rotated_prime_pairs": 10480,
+          "rough_pairs": 222873,
+          "rows": 360359,
+          "sign": 1
+        }
+      ],
+      "threshold_integer": 24735
+    },
+    {
+      "N": 720720,
+      "all_inclusion_checks": 184078,
+      "alpha": 0.875,
+      "far_sieve_integer_cutoffs": [
+        5,
+        9,
+        157,
+        31
+      ],
+      "input_role": "base",
+      "missing_if_cutoff_too_small": null,
+      "rows_by_sign": [
+        {
+          "both": 14712,
+          "cofactor_parity": {
+            "ee": 11414,
+            "eo": 0,
+            "oe": 0,
+            "oo": 3298
+          },
+          "exact_gcd_projection": 11025.4812,
+          "first_prime": 28258,
+          "first_witness": {
+            "a": 1,
+            "b": 1,
+            "n": 180181,
+            "p": 180181,
+            "q": 540539,
+            "y": 540539
+          },
+          "group_count": 1164,
+          "independent_same_marginals": 5248.1169,
+          "interval": [
+            180181,
+            540539
+          ],
+          "left": 43488,
+          "max_cofactors": [
+            2,
+            2
+          ],
+          "prime_and_giant": 11414,
+          "real_prime_pairs": 11414,
+          "right": 43488,
+          "rotated_inside_gcd_pair": 14732,
+          "rotated_prime_pairs": 11427,
+          "rough_pairs": 114579,
+          "rows": 360359,
+          "sign": -1
+        },
+        {
+          "both": 16295,
+          "cofactor_parity": {
+            "ee": 10443,
+            "eo": 0,
+            "oe": 0,
+            "oo": 5852
+          },
+          "exact_gcd_projection": 11025.4812,
+          "first_prime": 28258,
+          "first_witness": {
+            "a": 1,
+            "b": 1,
+            "n": 180211,
+            "p": 180211,
+            "q": 900931,
+            "y": 900931
+          },
+          "group_count": 1167,
+          "independent_same_marginals": 8866.5757,
+          "interval": [
+            180181,
+            540539
+          ],
+          "left": 43488,
+          "max_cofactors": [
+            4,
+            4
+          ],
+          "prime_and_giant": 10385,
+          "real_prime_pairs": 10385,
+          "right": 73472,
+          "rotated_inside_gcd_pair": 16584,
+          "rotated_prime_pairs": 10480,
+          "rough_pairs": 114277,
+          "rows": 360359,
+          "sign": 1
+        }
+      ],
+      "threshold_integer": 133519
+    },
+    {
+      "N": 1048576,
+      "all_inclusion_checks": 542742,
+      "alpha": 0.75,
+      "far_sieve_integer_cutoffs": [
+        32,
+        56,
+        181,
+        26
+      ],
+      "input_role": "base",
+      "missing_if_cutoff_too_small": {
+        "a": 37,
+        "n": 1212527,
+        "p": 32771
+      },
+      "rows_by_sign": [
+        {
+          "both": 39658,
+          "cofactor_parity": {
+            "ee": 9954,
+            "eo": 10188,
+            "oe": 10188,
+            "oo": 9328
+          },
+          "exact_gcd_projection": 35562.1037,
+          "first_prime": 39946,
+          "first_witness": {
+            "a": 6,
+            "b": 10,
+            "n": 262146,
+            "p": 43691,
+            "q": 78643,
+            "y": 786430
+          },
+          "group_count": 147,
+          "independent_same_marginals": 39936.8655,
+          "interval": [
+            262145,
+            786431
+          ],
+          "left": 144701,
+          "max_cofactors": [
+            23,
+            23
+          ],
+          "prime_and_giant": 11527,
+          "real_prime_pairs": 4052,
+          "right": 144701,
+          "rotated_inside_gcd_pair": 41359,
+          "rotated_prime_pairs": 4493,
+          "rough_pairs": 318593,
+          "rows": 524287,
+          "sign": -1
+        },
+        {
+          "both": 51726,
+          "cofactor_parity": {
+            "ee": 13043,
+            "eo": 13408,
+            "oe": 12790,
+            "oo": 12485
+          },
+          "exact_gcd_projection": 35562.1197,
+          "first_prime": 39946,
+          "first_witness": {
+            "a": 1,
+            "b": 1,
+            "n": 262147,
+            "p": 262147,
+            "q": 1310723,
+            "y": 1310723
+          },
+          "group_count": 148,
+          "independent_same_marginals": 51498.0528,
+          "interval": [
+            262145,
+            786431
+          ],
+          "left": 144701,
+          "max_cofactors": [
+            23,
+            55
+          ],
+          "prime_and_giant": 14601,
+          "real_prime_pairs": 3648,
+          "right": 186590,
+          "rotated_inside_gcd_pair": 53996,
+          "rotated_prime_pairs": 3951,
+          "rough_pairs": 317965,
+          "rows": 524287,
+          "sign": 1
+        }
+      ],
+      "threshold_integer": 32768
+    },
+    {
+      "N": 1048576,
+      "all_inclusion_checks": 266878,
+      "alpha": 0.875,
+      "far_sieve_integer_cutoffs": [
+        5,
+        9,
+        181,
+        38
+      ],
+      "input_role": "base",
+      "missing_if_cutoff_too_small": {
+        "a": 7,
+        "n": 1297583,
+        "p": 185369
+      },
+      "rows_by_sign": [
+        {
+          "both": 7882,
+          "cofactor_parity": {
+            "ee": 4052,
+            "eo": 1268,
+            "oe": 1268,
+            "oo": 1294
+          },
+          "exact_gcd_projection": 6540.0386,
+          "first_prime": 39946,
+          "first_witness": {
+            "a": 1,
+            "b": 3,
+            "n": 262369,
+            "p": 262369,
+            "q": 262069,
+            "y": 786207
+          },
+          "group_count": 147,
+          "independent_same_marginals": 7728.2704,
+          "interval": [
+            262145,
+            786431
+          ],
+          "left": 63654,
+          "max_cofactors": [
+            3,
+            3
+          ],
+          "prime_and_giant": 5320,
+          "real_prime_pairs": 4052,
+          "right": 63654,
+          "rotated_inside_gcd_pair": 8631,
+          "rotated_prime_pairs": 4493,
+          "rough_pairs": 107065,
+          "rows": 524287,
+          "sign": -1
+        },
+        {
+          "both": 13075,
+          "cofactor_parity": {
+            "ee": 4052,
+            "eo": 4524,
+            "oe": 2321,
+            "oo": 2178
+          },
+          "exact_gcd_projection": 6540.0552,
+          "first_prime": 39946,
+          "first_witness": {
+            "a": 1,
+            "b": 1,
+            "n": 262147,
+            "p": 262147,
+            "q": 1310723,
+            "y": 1310723
+          },
+          "group_count": 148,
+          "independent_same_marginals": 12862.9676,
+          "interval": [
+            262145,
+            786431
+          ],
+          "left": 63654,
+          "max_cofactors": [
+            4,
+            9
+          ],
+          "prime_and_giant": 8464,
+          "real_prime_pairs": 3648,
+          "right": 105946,
+          "rotated_inside_gcd_pair": 14215,
+          "rotated_prime_pairs": 3951,
+          "rough_pairs": 107347,
+          "rows": 524287,
+          "sign": 1
+        }
+      ],
+      "threshold_integer": 185363
+    },
+    {
+      "N": 1114102,
+      "all_inclusion_checks": 576300,
+      "alpha": 0.75,
+      "far_sieve_integer_cutoffs": [
+        32,
+        56,
+        185,
+        25
+      ],
+      "input_role": "holdout",
+      "missing_if_cutoff_too_small": {
+        "a": 37,
+        "n": 1268989,
+        "p": 34297
+      },
+      "rows_by_sign": [
+        {
+          "both": 42578,
+          "cofactor_parity": {
+            "ee": 12288,
+            "eo": 10373,
+            "oe": 10373,
+            "oo": 9544
+          },
+          "exact_gcd_projection": 37868.8848,
+          "first_prime": 42252,
+          "first_witness": {
+            "a": 2,
+            "b": 16,
+            "n": 278534,
+            "p": 139267,
+            "q": 52223,
+            "y": 835568
+          },
+          "group_count": 367,
+          "independent_same_marginals": 42394.1403,
+          "interval": [
+            278526,
+            835576
+          ],
+          "left": 153674,
+          "max_cofactors": [
+            24,
+            24
+          ],
+          "prime_and_giant": 13236,
+          "real_prime_pairs": 4800,
+          "right": 153674,
+          "rotated_inside_gcd_pair": 43581,
+          "rotated_prime_pairs": 4865,
+          "rough_pairs": 345973,
+          "rows": 557051,
+          "sign": -1
+        },
+        {
+          "both": 55433,
+          "cofactor_parity": {
+            "ee": 14817,
+            "eo": 14424,
+            "oe": 13136,
+            "oo": 13056
+          },
+          "exact_gcd_projection": 37868.9041,
+          "first_prime": 42252,
+          "first_witness": {
+            "a": 7,
+            "b": 3,
+            "n": 278537,
+            "p": 39791,
+            "q": 464213,
+            "y": 1392639
+          },
+          "group_count": 369,
+          "independent_same_marginals": 54632.3124,
+          "interval": [
+            278526,
+            835576
+          ],
+          "left": 153674,
+          "max_cofactors": [
+            24,
+            56
+          ],
+          "prime_and_giant": 16502,
+          "real_prime_pairs": 4400,
+          "right": 198036,
+          "rotated_inside_gcd_pair": 56117,
+          "rotated_prime_pairs": 4449,
+          "rough_pairs": 345471,
+          "rows": 557051,
+          "sign": 1
+        }
+      ],
+      "threshold_integer": 34292
+    },
+    {
+      "N": 1114102,
+      "all_inclusion_checks": 283278,
+      "alpha": 0.875,
+      "far_sieve_integer_cutoffs": [
+        5,
+        9,
+        185,
+        36
+      ],
+      "input_role": "holdout",
+      "missing_if_cutoff_too_small": {
+        "a": 7,
+        "n": 1368283,
+        "p": 195469
+      },
+      "rows_by_sign": [
+        {
+          "both": 7838,
+          "cofactor_parity": {
+            "ee": 4800,
+            "eo": 1519,
+            "oe": 1519,
+            "oo": 0
+          },
+          "exact_gcd_projection": 7026.1778,
+          "first_prime": 42252,
+          "first_witness": {
+            "a": 1,
+            "b": 1,
+            "n": 278543,
+            "p": 278543,
+            "q": 835559,
+            "y": 835559
+          },
+          "group_count": 367,
+          "independent_same_marginals": 8215.8686,
+          "interval": [
+            278526,
+            835576
+          ],
+          "left": 67651,
+          "max_cofactors": [
+            3,
+            3
+          ],
+          "prime_and_giant": 6319,
+          "real_prime_pairs": 4800,
+          "right": 67651,
+          "rotated_inside_gcd_pair": 8021,
+          "rotated_prime_pairs": 4865,
+          "rough_pairs": 143263,
+          "rows": 557051,
+          "sign": -1
+        },
+        {
+          "both": 13800,
+          "cofactor_parity": {
+            "ee": 4891,
+            "eo": 5431,
+            "oe": 2327,
+            "oo": 1151
+          },
+          "exact_gcd_projection": 7026.1558,
+          "first_prime": 42252,
+          "first_witness": {
+            "a": 1,
+            "b": 3,
+            "n": 278609,
+            "p": 278609,
+            "q": 464237,
+            "y": 1392711
+          },
+          "group_count": 369,
+          "independent_same_marginals": 13639.1118,
+          "interval": [
+            278526,
+            835576
+          ],
+          "left": 67651,
+          "max_cofactors": [
+            4,
+            9
+          ],
+          "prime_and_giant": 10103,
+          "real_prime_pairs": 4400,
+          "right": 112307,
+          "rotated_inside_gcd_pair": 14060,
+          "rotated_prime_pairs": 4449,
+          "rough_pairs": 143342,
+          "rows": 557051,
+          "sign": 1
+        }
+      ],
+      "threshold_integer": 195460
+    },
+    {
+      "N": 1500058,
+      "all_inclusion_checks": 775044,
+      "alpha": 0.75,
+      "far_sieve_integer_cutoffs": [
+        34,
+        61,
+        207,
+        27
+      ],
+      "input_role": "holdout",
+      "missing_if_cutoff_too_small": {
+        "a": 37,
+        "n": 1585931,
+        "p": 42863
+      },
+      "rows_by_sign": [
+        {
+          "both": 57686,
+          "cofactor_parity": {
+            "ee": 16666,
+            "eo": 14194,
+            "oe": 14194,
+            "oo": 12632
+          },
+          "exact_gcd_projection": 51272.6736,
+          "first_prime": 55619,
+          "first_witness": {
+            "a": 8,
+            "b": 6,
+            "n": 375016,
+            "p": 46877,
+            "q": 187507,
+            "y": 1125042
+          },
+          "group_count": 369,
+          "independent_same_marginals": 57096.1252,
+          "interval": [
+            375015,
+            1125043
+          ],
+          "left": 206939,
+          "max_cofactors": [
+            26,
+            26
+          ],
+          "prime_and_giant": 17886,
+          "real_prime_pairs": 6640,
+          "right": 206939,
+          "rotated_inside_gcd_pair": 59206,
+          "rotated_prime_pairs": 6966,
+          "rough_pairs": 476371,
+          "rows": 750029,
+          "sign": -1
+        },
+        {
+          "both": 74309,
+          "cofactor_parity": {
+            "ee": 19685,
+            "eo": 19689,
+            "oe": 17646,
+            "oo": 17289
+          },
+          "exact_gcd_projection": 51272.8677,
+          "first_prime": 55619,
+          "first_witness": {
+            "a": 8,
+            "b": 2,
+            "n": 375016,
+            "p": 46877,
+            "q": 937537,
+            "y": 1875074
+          },
+          "group_count": 369,
+          "independent_same_marginals": 73246.3999,
+          "interval": [
+            375015,
+            1125043
+          ],
+          "left": 206939,
+          "max_cofactors": [
+            26,
+            61
+          ],
+          "prime_and_giant": 22189,
+          "real_prime_pairs": 6133,
+          "right": 265474,
+          "rotated_inside_gcd_pair": 76504,
+          "rotated_prime_pairs": 6765,
+          "rough_pairs": 475715,
+          "rows": 750029,
+          "sign": 1
+        }
+      ],
+      "threshold_integer": 42862
+    },
+    {
+      "N": 1500058,
+      "all_inclusion_checks": 380766,
+      "alpha": 0.875,
+      "far_sieve_integer_cutoffs": [
+        5,
+        10,
+        207,
+        41
+      ],
+      "input_role": "holdout",
+      "missing_if_cutoff_too_small": null,
+      "rows_by_sign": [
+        {
+          "both": 11204,
+          "cofactor_parity": {
+            "ee": 6640,
+            "eo": 2282,
+            "oe": 2282,
+            "oo": 0
+          },
+          "exact_gcd_projection": 10068.9184,
+          "first_prime": 55619,
+          "first_witness": {
+            "a": 1,
+            "b": 1,
+            "n": 375029,
+            "p": 375029,
+            "q": 1125029,
+            "y": 1125029
+          },
+          "group_count": 369,
+          "independent_same_marginals": 11127.9486,
+          "interval": [
+            375015,
+            1125043
+          ],
+          "left": 91358,
+          "max_cofactors": [
+            3,
+            3
+          ],
+          "prime_and_giant": 8922,
+          "real_prime_pairs": 6640,
+          "right": 91358,
+          "rotated_inside_gcd_pair": 11864,
+          "rotated_prime_pairs": 6966,
+          "rough_pairs": 149753,
+          "rows": 750029,
+          "sign": -1
+        },
+        {
+          "both": 18512,
+          "cofactor_parity": {
+            "ee": 7107,
+            "eo": 6519,
+            "oe": 3505,
+            "oo": 1381
+          },
+          "exact_gcd_projection": 10069.0488,
+          "first_prime": 55619,
+          "first_witness": {
+            "a": 1,
+            "b": 1,
+            "n": 375019,
+            "p": 375019,
+            "q": 1875077,
+            "y": 1875077
+          },
+          "group_count": 369,
+          "independent_same_marginals": 18296.8382,
+          "interval": [
+            375015,
+            1125043
+          ],
+          "left": 91358,
+          "max_cofactors": [
+            4,
+            10
+          ],
+          "prime_and_giant": 13103,
+          "real_prime_pairs": 6133,
+          "right": 150213,
+          "rotated_inside_gcd_pair": 20211,
+          "rotated_prime_pairs": 6765,
+          "rough_pairs": 150226,
+          "rows": 750029,
+          "sign": 1
+        }
+      ],
+      "threshold_integer": 253568
+    }
+  ],
+  "centers_base": [
+    262144,
+    720720,
+    1048576
+  ],
+  "centers_holdout": [
+    1114102,
+    1500058
+  ],
+  "far_sieve_test": "((7/4)*N^(1-alpha),N^(3/8)] excluding divisors of N",
+  "negative": "lower cutoff N^(1-alpha) without the 7/4 margin",
+  "projection_modulus": "120 N",
+  "status": "ok",
+  "strict_inner_window": "N/4 < n < 3N/4"
+}

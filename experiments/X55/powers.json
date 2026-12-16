@@ -1,0 +1,40 @@
+{
+  "status": "数值",
+  "refs": [
+    "OAI-D1",
+    "Ye",
+    "Ni"
+  ],
+  "audit": {
+    "T": 2,
+    "width": 4,
+    "rational_points": 119,
+    "degree": [
+      12,
+      4
+    ],
+    "center_shape": [
+      3,
+      49,
+      17
+    ],
+    "one_power_short": {
+      "m": 12,
+      "a": 1,
+      "j": 3,
+      "degree_wrong": 11,
+      "difference": "1177474524030855983084086182178914080938731/18714176363007495772826973351599391417303040000000000"
+    },
+    "common_denominator_bits": 383,
+    "largest_center_bits": 449,
+    "signed_result_bits": 389,
+    "predictable_upper_bits": 600,
+    "primes_used": 86,
+    "largest_prime": 443,
+    "primes_dividing_denominator": 16,
+    "max_contraction_bits": 43,
+    "total_reconstruction_bits": 605,
+    "exact_result": "-25756340504326393216059317400147096431683002067789968062999/239541457446495945892185258900472210141478912000000000000",
+    "after_crt": "-25756340504326393216059317400147096431683002067789968062999/239541457446495945892185258900472210141478912000000000000"
+  }
+}

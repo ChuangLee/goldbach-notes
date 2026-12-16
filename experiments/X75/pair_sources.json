@@ -1,0 +1,35 @@
+[
+  {
+    "key": "Paired-Ford-sieve",
+    "title": "Kevin Ford, Sieve Methods Lecture Notes",
+    "url": "https://ford126.web.illinois.edu/sieve2023.pdf#page=18",
+    "read": "第 17–19 页定理 2.3、(Ω)、(Ω0)、定理 2.4 和相邻推导。另核对第 19–21 页定理 2.5、双素数筛例。",
+    "use": "PAIRED 中最大素因子上的筛只用定理 2.4。"
+  },
+  {
+    "key": "Gate-Bettin-Chandee",
+    "title": "Sandro Bettin and Vorrapan Chandee, Trilinear forms with Kloosterman fractions",
+    "url": "https://arxiv.org/pdf/1502.00769#page=2",
+    "read": "题名、摘要、引言、(1.1)、定理 1 中 (1.2) 及第 3 页注 1 和相邻动机。",
+    "use": "GATE §2。先分最大公约数，再分离光滑系数，两端同时达到固定 θ<17/33，非对称区使用 14s+5t<17 与 7s+t<8。"
+  },
+  {
+    "key": "AllLength-Ford-Maynard",
+    "title": "Kevin Ford and James Maynard, On the theory of prime-producing sieves",
+    "url": "https://arxiv.org/pdf/2407.14368#page=71",
+    "read": "定理 2.1、定理 2.2 条件，§9.1 的 (9.6)–(9.11)、引理 9.2、9.3、9.5 及其证明，§9.2 至第 76 页证明结束。",
+    "use": "ALLLENGTH §§2–3。直接卷积证明短标记消失。原文 1−2^(k−3) 照顾单侧奇层，改为 1−2^(k−2) 同时控制每个非素层的绝对值。"
+  },
+  {
+    "key": "local-PD",
+    "title": "X57 PD",
+    "read": "§§2–6 三片、四片替换、阶乘密度、面积界、有限置换。",
+    "use": "GATE §7 取总质量 1，COVARIANCE §§3–4 仅使用逐子集恒等式并重新定价。"
+  },
+  {
+    "key": "local-Gate",
+    "title": "X57 LARGE 和前期单端、双端形状",
+    "read": "LARGE §5，SINGLE §§1–2，CROSS §§2–3，X50 和本组 ENDPOINT、HARMONIC、PAINT。",
+    "use": "PAIRED 的校准与 GATE 两端消元，ALLLENGTH §4 的光滑 λ 消失。"
+  }
+]

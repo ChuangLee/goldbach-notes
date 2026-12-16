@@ -1,0 +1,138 @@
+[
+  {
+    "N": 210,
+    "strip": [
+      31,
+      83
+    ],
+    "far": [],
+    "rows": 105,
+    "single": 78,
+    "m": 55,
+    "rank_H": 63,
+    "rank_rest": 8,
+    "rank_bound": 12,
+    "probe_rank": 40,
+    "signed_bounds": [
+      15,
+      27
+    ],
+    "cut_upper": "7",
+    "collision": [
+      127,
+      131
+    ],
+    "wrong_matches": 0,
+    "sha256": "c159b0f9c184156fc9560eb7069dca8e2a73c6e576eba54f785d2233c71c1fea"
+  },
+  {
+    "N": 840,
+    "strip": [
+      31,
+      83
+    ],
+    "far": [],
+    "rows": 421,
+    "single": 316,
+    "m": 239,
+    "rank_H": 271,
+    "rank_rest": 32,
+    "rank_bound": 54,
+    "probe_rank": 174,
+    "signed_bounds": [
+      65,
+      119
+    ],
+    "cut_upper": "30",
+    "collision": [
+      591,
+      621
+    ],
+    "wrong_matches": 0,
+    "sha256": "c1b147b27ea80e9dcc146168be7967cd58a420a3a85639d85d9c65001fdcdba3"
+  },
+  {
+    "N": 2310,
+    "strip": [
+      31,
+      83
+    ],
+    "far": [],
+    "rows": 1155,
+    "single": 877,
+    "m": 667,
+    "rank_H": 749,
+    "rank_rest": 82,
+    "rank_bound": 148,
+    "probe_rank": 482,
+    "signed_bounds": [
+      185,
+      333
+    ],
+    "cut_upper": "167/2",
+    "collision": [
+      667,
+      719
+    ],
+    "wrong_matches": 0,
+    "sha256": "f885550a17c8b34032313c771cdbb7f29ecb7288277fc700e0570af445cc5c0e"
+  },
+  {
+    "N": 4096,
+    "strip": [
+      17,
+      61
+    ],
+    "far": [
+      67,
+      149
+    ],
+    "rows": 1401,
+    "single": 947,
+    "m": 637,
+    "rank_H": 795,
+    "rank_rest": 158,
+    "rank_bound": 480,
+    "probe_rank": 799,
+    "signed_bounds": [
+      0,
+      318
+    ],
+    "cut_upper": "25440/319",
+    "collision": [
+      1229,
+      1287
+    ],
+    "wrong_matches": 0,
+    "sha256": "ab56e5df54711a206ea968c59ceb2cfeef61480bdb29847847972352cf902662"
+  },
+  {
+    "N": 30030,
+    "strip": [
+      31,
+      83
+    ],
+    "far": [
+      89,
+      181
+    ],
+    "rows": 11155,
+    "single": 8792,
+    "m": 6923,
+    "rank_H": 7667,
+    "rank_rest": 744,
+    "rank_bound": 1936,
+    "probe_rank": 5398,
+    "signed_bounds": [
+      1525,
+      3461
+    ],
+    "cut_upper": "1731/2",
+    "collision": [
+      16252,
+      16916
+    ],
+    "wrong_matches": 0,
+    "sha256": "40361c0cfb946efba186f6a5ebd4b4ab56e06a36178ba00ce7981597f31aac40"
+  }
+]

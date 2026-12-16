@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "K_mock": 2,
+  "actual_ordinal_cases": [
+    {
+      "N": 130042,
+      "atoms": 135,
+      "measurement_equal": true,
+      "weighted_mass": "120",
+      "unchecked_overlap_mass": "31/2",
+      "first_overlap": [
+        26263,
+        [
+          0,
+          0
+        ],
+        3,
+        887
+      ]
+    },
+    {
+      "N": 317266,
+      "atoms": 354,
+      "measurement_equal": true,
+      "weighted_mass": "299",
+      "unchecked_overlap_mass": "31",
+      "first_overlap": [
+        66041,
+        [
+          0,
+          0
+        ],
+        5,
+        773
+      ]
+    },
+    {
+      "N": 640018,
+      "atoms": 729,
+      "measurement_equal": true,
+      "weighted_mass": "574",
+      "unchecked_overlap_mass": "395/6",
+      "first_overlap": [
+        128377,
+        [
+          0,
+          0
+        ],
+        3,
+        4373
+      ]
+    }
+  ],
+  "same_observed_different_target": {
+    "first": [
+      [
+        3,
+        13
+      ],
+      [
+        5,
+        17
+      ]
+    ],
+    "second": [
+      [
+        3,
+        17
+      ],
+      [
+        5,
+        13
+      ]
+    ],
+    "each_one_coordinate_deletion_agrees": true,
+    "full_total_variation": 1
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-16",
+  "read": [
+    {
+      "url": "https://arxiv.org/pdf/math/0606088#page=66",
+      "range": "PDF pp.65–67 L4836–4849、L4854–4892、L4943–4968",
+      "claim": "Green–Tao 附录 D 的截断约数权、平方化和导数平方积分筛因子。定理 D.3 的幂截点按参数取得充分小。",
+      "difference": "本篇不调用 D.3 处理 N 变动的例外素数。直接作 CRT、BV 和局部 Euler 积，固定支撑严格小于 1/4。另有逐层整数尾与联合平方的最优扣除量。"
+    },
+    {
+      "url": "https://www.tuwien.at/mg/arainer/wp-content/uploads/2025/03/survey-uet.pdf#page=12",
+      "range": "PDF pp.11–12 L940–1004，Lemma 3.3",
+      "claim": "均匀区间的无穷卷积与导数上界。",
+      "difference": "本篇选可求和的 1/(i log² i) 量级并留一个接近 1/4 的主区间，同时控制筛因子和各层尾。"
+    },
+    {
+      "url": "https://mathworld.wolfram.com/Bombieri-VinogradovTheorem.html",
+      "range": "网页 L28–38 (5)–(6)，另见本地 cross_sources.json 首项",
+      "claim": "普通 BV 的最大端点与最大既约类误差。",
+      "difference": "平方展开按最小公倍数合并后用固定除数矩插值。"
+    },
+    {
+      "url": "https://arxiv.org/pdf/1502.00769#page=2",
+      "range": "PDF p.2 L78–113，Theorem 1 (1.2)",
+      "claim": "Bettin–Chandee 三线性 Kloosterman 分数估计，两个幂指数为 7/20 和 3/8。",
+      "difference": "只用于 §7，由 GATE §2 的合并模数计算换成 17/33 以内的两列校准。本篇先截高除数系数，以处理平方权。"
+    }
+  ],
+  "local": [
+    {
+      "path": "../gb58-outer/PAIRED.md",
+      "range": "§§1–7，(3)–(5)、(12)–(15)",
+      "claim": "原稿 §4 的边际证明。§6 以最大素因子上的初等平方上界和 Rankin 估计另证，直接给统一整数误差。"
+    },
+    {
+      "path": "../gb58-outer/GATE.md",
+      "range": "§2 (6) 与长模数的换元",
+      "claim": "仅在可选扩展 §7 使用任意两列有界系数的校准。"
+    },
+    {
+      "path": "CROSS.md",
+      "range": "§§2–3",
+      "claim": "小筛截断、BV 及粗素因子的合并。"
+    }
+  ]
+}
