@@ -2545,3 +2545,7 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 ### [B] X112 · 伪装全部本原观察以后，bus 428、433
 
 [推过，用 GRH] [逐素删倍数的临界指数](../experiments/X112/EULER.md)转移所有固定可容许仿射式的联合行。[两条互斥半素带](../experiments/X112/GAP.md)可同时造出自和与真素搭档的全段缺口。另存[三素数组的稀疏充分条件](../experiments/X112/STARS.md)。[数值] 七个同模对照。[下一步](../x/kg/research-X112.md)优先找能从别处取得配对下界的替代表。
+
+### [B] X114 · 整张素数表中的相消，bus 434
+
+[推过] [互素组的最疏格](../experiments/X114/SHAPE.md)把全域同胞类估计化成一个实数的单边上界。[删法门槛](../experiments/X114/ROBUST.md)按改权的加权质量定。[有限重算](../experiments/X114/independent/DECISION.md)另给一条不看长窗真值的工作假设。下一步移动访问位置。

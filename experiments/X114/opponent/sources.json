@@ -1,0 +1,26 @@
+[
+  {
+    "url": "https://arxiv.org/pdf/0803.4516#page=4",
+    "title": "Robert Špalek, A Dual Polynomial for OR",
+    "part": "Theorems 6–7，尤其第 4 页对偶归一化",
+    "note": "块对偶零点质量归一为一后，绝对和至多 27，低阶字符矩为零。这里张量积处理小误差，非零串的贡献另用实际公因子衰减。"
+  },
+  {
+    "url": "https://arxiv.org/pdf/0906.4291#page=17",
+    "title": "Alexander A. Sherstov, The Pattern Matrix Method",
+    "part": "Theorem 4.3, singular values of a pattern matrix",
+    "note": "取输入长度 2k、输出长度 k。标准谱公式用于证书，真实读数可在具有相同 z 的格子上不同。共同单位与平移的平均放在谱估计之后。"
+  },
+  {
+    "url": "https://cr.yp.to/papers/psi-abs.pdf#page=1",
+    "title": "Daniel J. Bernstein, Bounding Smooth Integers (Extended Abstract)",
+    "part": "§§1–2，索引原页",
+    "note": "以离散幂级数逼近光滑数计数的思路。本文用平方自由子集和有理权，另由乘积唯一性按整数个数付端点价格。"
+  },
+  {
+    "url": "https://arxiv.org/pdf/1102.4911#page=21",
+    "title": "J. C. Lagarias and K. Soundararajan, Counting smooth solutions to the equation A+B=C",
+    "part": "Lemma 5.3, equation (5.4)",
+    "note": "核读过的备用路线。按非主特征在足够长的余类上求均值需 GRH。正文用模 q 公共单位乘子在整层上精确平均，删去此依赖。"
+  }
+]

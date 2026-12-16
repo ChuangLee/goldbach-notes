@@ -1,0 +1,62 @@
+[
+  {
+    "title": "gldanoob, Uniform squarefree smooth windows in the deterministic Cogentic construction",
+    "url": "https://raw.githubusercontent.com/gldanoob/int-fac/2b406e74ae68e4df1e401a34724b6bb50148b336/research/cogentic-dirichlet-smooth-windows.md",
+    "part": "An individual character estimate，式 (1) 及其证明，原文约第 4–20 行。另核 Gaussian windows 式 (2) 及 Scope",
+    "note": "GRH 下逐字符和扭曲素数和可达实部略高于 1/2。对权 log(p)/p 的常宽对数小段，取证明中 σ=1 的高频估计供末端粗窗卷积。原文高斯窗逐字符总误差仍有平方根阈值。"
+  },
+  {
+    "title": "Albert Atserias, Martin Grohe, Dániel Marx, Size Bounds and Query Plans for Relational Joins",
+    "url": "https://arxiv.org/pdf/1711.03860#page=6",
+    "part": "Lemma 2，Lemma 3 (Shearer’s Lemma)，第 6–7 页",
+    "note": "分数边覆盖控制嵌入数。这里用带非负权的计数测度版本，共享素数至少出现两处，每次以 Hölder 消一列，得各局部 ℓ² 范数之积。"
+  },
+  {
+    "title": "Daniel J. Bernstein, Arbitrarily Tight Bounds on the Distribution of Smooth Integers",
+    "url": "https://cr.yp.to/papers/psi.pdf#page=1",
+    "part": "检索索引中的原文第 1 页引言、对数格例与第 8 页幂级数计算说明",
+    "note": "对数取格、幂级数近似光滑数分布已有先例。直接 PDF 打开失败，核到索引原文片段。此处有限平方自由带的粗窗用唯一分解界定端点，并避免枚举大模数群。"
+  },
+  {
+    "title": "Alin Bostan, Sergey Yurkevich, Fast Computation of the N-th Term of a q-Holonomic Sequence and Applications",
+    "url": "https://arxiv.org/pdf/2012.08656#page=13",
+    "part": "第 12–13 页，q-Pochhammer 定义与定理 1",
+    "note": "q 阶乘及 q-Pochhammer 在域内需 O(M(√N)) 次运算的算法，未分别给压缩整数的所有分圆阶重数相加。"
+  },
+  {
+    "title": "Oleksiy Klurman, Igor E. Shparlinski, Joni Teräväinen, On the Generation of Multiplicative Groups by Small Primes",
+    "url": "https://arxiv.org/pdf/2609.25393#page=1",
+    "part": "§1 第 2 页，定理 1.1 及此前的 GRH 对照",
+    "note": "无条件以略多于 log Q 个小素数的 0、1 子集积覆盖几乎所有 q≤Q 的可逆类。正文还说明 GRH 下取至某一多对数界的小素数能对每个充分大 q 覆盖所有简化类。逐类短窗的实际计数和指定完整带均需额外条件。"
+  },
+  {
+    "title": "William D. Banks, Products of Two Elements of Granville’s Random Model in Residue Classes",
+    "url": "https://arxiv.org/pdf/2609.37434#page=1",
+    "part": "摘要与 §1.1",
+    "note": "Granville 随机模型下所有充分大模数的逐类两素数乘积。文中还指出随机模型的选择会改变结论。这里符号试验固定实际素数和区间，只旋转乘法权。"
+  },
+  {
+    "title": "Kaisa Matomäki, Joni Teräväinen, Products of Primes in Arithmetic Progressions",
+    "url": "https://arxiv.org/pdf/2301.07679#page=1",
+    "part": "摘要与 §1",
+    "note": "立方自由 q 的每个简化类有三个不超过 q 的素数积表示，二素数积另有类覆盖比例。适用素数尺度、个数与短窗计数均有差异。"
+  },
+  {
+    "title": "Hugh L. Montgomery, K. Soundararajan, Primes in Short Intervals",
+    "url": "https://arxiv.org/pdf/math/0409258#page=4",
+    "part": "第 4–5 页，定理 2–3 及式 (19) 到 (20)",
+    "note": "中心矩分解中要分别计算互异平移与重合平移。条件定理 3 使用定量素数元组假设。这里按素因子交叠分解，m 随输入增长。"
+  },
+  {
+    "title": "Log-concavity and Approximate Counting for Totally Unimodular Polytopes",
+    "url": "https://arxiv.org/pdf/2609.39917#page=3",
+    "part": "定理 1.1 与推论 1.2",
+    "note": "对象要求全幺模矩阵，有关上界与下界之间可以相差指数因子。把离散对数和对数位置排成非凸选择表没有给出该条件。"
+  },
+  {
+    "title": "Jean Bourgain, Ciprian Demeter, Larry Guth, Proof of the Main Conjecture in Vinogradov’s Mean Value Theorem for Degrees Higher Than Three",
+    "url": "https://arxiv.org/pdf/1512.01565#page=1",
+    "part": "定理 1.1，第 1 页",
+    "note": "全多项式相位平均的两项界。用于判断只取均值再由连续性回到零频时的损耗，未把它套到增长次数的常数或导子幂子族上。"
+  }
+]

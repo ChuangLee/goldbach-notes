@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Algorithms to Uniformly Generate Random Factored Smooth Integers",
+    "url": "https://arxiv.org/pdf/2006.07445#page=3",
+    "part": "Bach 与 Sorenson，§§2.1–2.4，Buchstab 恒等式、按素因子枚举及概率归一",
+    "note": "原稿在初段按最大素因子递归。此处处理给定的一维等差窗，按最小素因子严格递增，取前缀积除以窗长作权，使出边权和小于一。"
+  },
+  {
+    "title": "A Randomized Quasi-Monte Carlo Simulation Method for Markov Chains",
+    "url": "https://www.iro.umontreal.ca/~lecuyer/myftp/papers/arrayrqmc.pdf#page=9",
+    "part": "Array-RQMC algorithm，Proposition 1 及证明开头",
+    "note": "把多份 Markov 链按状态排序后推进，独立随机化每步以得无偏。这里每次在倒素数的二等分列段内配相邻行，复用同一对域元，跨步偏差另行提出。"
+  },
+  {
+    "title": "Simple Constructions of Almost k-wise Independent Random Variables",
+    "url": "https://johanhastad.se/almostindep.pdf",
+    "part": "Alon、Goldreich、Håstad、Peralta，§4 The Quadratic Character Construction，Theorem 1 及其后的线性测试",
+    "note": "原稿将平移二次特征与 Weil 界用于小偏差。这里增加按二分编号的斜率，先剔除使因子碰撞的斜率。小偏差只控制 Walsh 绝对系数和有限的那部分历史响应。"
+  },
+  {
+    "title": "Finite-Sample Analysis of Bellman Residual Minimization",
+    "url": "https://proceedings.mlr.press/v13/maillard10a/maillard10a.pdf",
+    "part": "§1 Motivation 与 §2 的 Bellman 算子和不动点",
+    "note": "从真实 Bellman 残差控制值函数误差有前例。本轮只用无穷范数压缩，完整展开一个或两个素因子，把实际残差写成两个有限程序的差。没有借用其统计泛化保证。"
+  },
+  {
+    "title": "Deterministic one-third mean time from short descriptions of the scalar tests",
+    "url": "https://github.com/gldanoob/int-fac/blob/2b406e74ae68e4df1e401a34724b6bb50148b336/research/cogentic-universal-score-sampler.md#L21-L35",
+    "part": "整数标记、仿射同余、总绝对系数界，第 21–35 行",
+    "note": "引用标记条件和绝对系数和的尺度。沿项目 X100 的一维分面调用，不将原稿的平均时间界外推到所有输入。"
+  }
+]
