@@ -2509,3 +2509,7 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 ### [B] X103 · 让同一失效生成下一步，bus 400、408
 
 [推过] [两条选题规律](../x/kg/research-X103.md)。逐一击破每个最小反例，整体仍可能不动。在互补层乘法配对无缺的有限表，一条最高符号的最坏失效能给全部新读数同一套撤回。配对有缺可反造漏判。[数值] [同一组整数给四种读法](../experiments/X103/RESULTS.md)与[纯二值反例](../experiments/X103/dualapp/DUALAPP.md)。[勘误](../experiments/X103/REPAIR.md)补 R36、R38，指定模型内非平凡规范扭曲全外。[灵感] 下轮先核真实算术支持和同址乘积能否用同一估计。[搬运检验](../experiments/X103/support.py)区分支撑、相消和换权。查新前置，`python3.11 -B x/kg think novelty X103` 查看逐条换元、剩余问题与缺口。`python3.11 -B x/kg think run term:hole103` 重放。
+
+### [B] X105 · 平方指标与粗对数幅度，bus 417
+
+[推过] [小模数奇偶](../experiments/X105/RESULTS.md)和[只读对数大小](../experiments/X105/MAGNITUDE.md)均能恢复全部素因子。改判 X104 的全局位，允许改变提问位置就有用。下一步比较周期权级数与[可公开抽样的相关性](../experiments/X105/independent/DECISION.md)。

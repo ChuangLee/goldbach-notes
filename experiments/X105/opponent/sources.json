@@ -1,0 +1,32 @@
+[
+  {
+    "url": "https://w3.impa.br/~hossein/myarticles/ModularFormsEllipticCurves.pdf#page=243",
+    "title": "A Differential Introduction to Modular Forms and Elliptic Curves",
+    "part": "§13.12, Theorem 13.5 and the polynomial recursion on the following page",
+    "note": "Movasati 以不变向量场的 p 次幂给出 Hasse–Witt 不变量。X104 取的向量场只差素域中的常数倍。用其非零性得到普通侧的带权周期。"
+  },
+  {
+    "url": "https://arxiv.org/pdf/1407.2042#page=4",
+    "title": "Time Integration of Tensor Trains",
+    "part": "§2.1, equations (2.1)–(2.5)",
+    "note": "Lubich、Oseledets、Vandereycken 给出按切口把矩阵乘积表示展成左右两因子的公式。这里只用代数分解，移到有限域，未使用近似算法。普通侧的频率计数为本轮推演。"
+  },
+  {
+    "url": "https://www.cse.iitk.ac.in/users/nitin/papers/integerFact.pdf#page=2",
+    "title": "Integer factoring using small algebraic dependencies",
+    "part": "§1, pp. 2–3, the two Frobenius morphisms and Proposition 1.1",
+    "note": "Agrawal、Saxena、Srivastava 在分圆扩张里利用两个不同剩余特征的 Frobenius。其特殊输入算法需要已知的小代数依赖。这里比较的是直接取 N 次幂留下的另一素因子指数。"
+  },
+  {
+    "url": "https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.CCC.2021.25",
+    "title": "Arithmetic Circuit Complexity of Division and Truncation",
+    "part": "Abstract, main results on division and truncated power series",
+    "note": "Dutta 等的电路大小界计入分母次数，另有高次数情形与分解相关的条件难度结果。这里只要求两条指定电路在剩余域约消后的常数项。"
+  },
+  {
+    "url": "https://srfp311t1.com/arithmetic_information",
+    "title": "Arithmetic Information: Geometry, Compression, Fingerprints, and Modular Moments",
+    "part": "§4.2, Theorem 4.2.1, Corollary 4.2.2 and the limitations at the end of Chapter 4",
+    "note": "网页稿在乘积中读取各剩余域最低非零系数并归一化，注明共同阶及系数取得成本的限制。这里的短电路让两分支同阶，每个剩余特征的阶可以不同。"
+  }
+]

@@ -1,0 +1,54 @@
+{
+  "work": "X105",
+  "input": "binary N, L=bit length",
+  "common": "Polynomially many small residue groups with polynomially many entries per group. Verification by product and primality.",
+  "paths": [
+    {
+      "id": "parity",
+      "grade": "推过",
+      "use": [
+        "Dirichlet GRH",
+        "fact:X104-cm.skip"
+      ],
+      "query": "parity of #{d | N^(2k): d == ±a mod m}, k in {1,2,3}",
+      "transform": "even quadratic tags, weighted mean and covariance in characteristic two, simultaneous eigenvectors, cross ratio",
+      "local": "unordered p^(4e), p^(-4e) mod ell",
+      "global": "roots N^4*p^(4e) and N^4/p^(4e) via coefficient CRT",
+      "cost": "computing parity on actual N remains open",
+      "next": "periodic Lambert series with square indices"
+    },
+    {
+      "id": "magnitude",
+      "grade": "推过",
+      "query": "log(abs(sum_{d|N} chi(d)*d^(-1/(10L)))) for each multiplicative character mod ell",
+      "allow": "arbitrary offset per ell and mean absolute error <= 0.04 per table",
+      "transform": "normalize inverse group Fourier transform and keep nonidentity positive peaks >0.35",
+      "global": "roots N*p and N/p via coefficient CRT",
+      "cost": "requires relative estimates on small magnitudes"
+    },
+    {
+      "id": "hidden-sign",
+      "grade": "推过",
+      "query": "bounded function of a square with significant nonconstant Fourier coefficient",
+      "cost": "need inexpensive point evaluation and correlation simultaneously",
+      "next": "keep the Jacobi factor public and compare Salié correlations"
+    },
+    {
+      "id": "window",
+      "grade": "推过",
+      "query": "parity of nonunit prefix count at adjustable endpoint",
+      "cost": "fast prefix sum unknown"
+    },
+    {
+      "id": "direction",
+      "grade": "推过",
+      "query": "F(T)^2/F(T²) regularized fiberwise at T=0 for F=(1+T)^N-1",
+      "cost": "short circuit available, continuation across unknown characteristic unresolved"
+    }
+  ],
+  "rejected": [
+    "arbitrary-step binary tensor width for the curve iteration",
+    "one fixed global bit without a query parameter",
+    "combining only local tags without joint observations"
+  ]
+}

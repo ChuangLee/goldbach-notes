@@ -1,0 +1,465 @@
+{
+  "id": "X105-parity",
+  "date": "2026-12-16",
+  "question": "怎样把未知素因子的局部行为换成一批粗读数，仍能一次恢复全部因子？",
+  "aliases": [
+    "约数奇偶",
+    "奇偶约数和",
+    "divisors in residue classes",
+    "Lambert series",
+    "倒谱",
+    "特征二协方差",
+    "独立分量",
+    "盲源分离",
+    "加权约数和",
+    "平方输入傅里叶峰"
+  ],
+  "queries": [
+    "computing multiplicative function sigma factoring",
+    "parity of divisor function in residue classes",
+    "independent component analysis over Galois fields",
+    "recovery from subset sums abelian group",
+    "Fourier eigenform coefficient composite index",
+    "log Fourier magnitude cepstrum",
+    "effective Chebotarev Kummer pairing"
+  ],
+  "targets": [
+    "X105",
+    "X104",
+    "X102"
+  ],
+  "scope": "任意给定二进制整数。模数小于位长的固定次幂。使用狄利克雷 GRH 的小二次特征。结论是归约，计入预处理和读取。",
+  "next": "优先试周期权 Lambert 级数的平方指标或公开可检验的双向变换相关性。",
+  "facts": [
+    {
+      "id": "tag",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "给平方数的约数按相反余类分桶取奇偶，联合两位小偶二次特征和一个奇阶特征，即可在特征二扩域中计算加权矩。",
+      "locator": "experiments/X105/RESULTS.md 标记与分列",
+      "sources": [
+        "paper:X104-cm-coset",
+        "paper:X105-parity-ica",
+        "paper:X105-parity-len",
+        "paper:X105-parity-apnew"
+      ],
+      "contrast": {
+        "from": [
+          "paper:X104-cm-coset",
+          "paper:X105-parity-len"
+        ],
+        "via": "对非空子集的平方自由积 D，取模 4N 的 s≡1 (mod 4) 且 (D/s)=−1 的陪集，指数至多 4。Lenstra 取同一模数会要求 m³>N^(2k)。",
+        "delta": "前者直接给独立标记。后者列出大模数下所有约数。目标只取小模数两相反类的奇偶。",
+        "test": "去掉标记，全部约数只剩 1。比较大模数与位长多项式模数的交集。"
+      }
+    },
+    {
+      "id": "split",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "不同未知素因子有独立的二次特征标记列。协方差的 Frobenius 平方固定标记列，只改变权重，联合特征向量可把各列分开。",
+      "locator": "experiments/X105/RESULTS.md 把列分开",
+      "sources": [
+        "fact:X105-parity.tag",
+        "paper:X105-parity-cg",
+        "paper:X105-parity-gk"
+      ],
+      "contrast": {
+        "from": [
+          "paper:X105-parity-ica",
+          "paper:X105-parity-gk"
+        ],
+        "via": "设混合矩阵为 V，源为各素因子指数末位。Yeredor Theorem 1 用完整概率分布。Glaudo–Kravitz §3.1 按无 2 挠群的完整子集重数取傅里叶。",
+        "delta": "本轮只取得相反类奇偶，以奇阶字符合成特征二的权和。实际标记含二阶挠元。用协方差及其平方同时分列。",
+        "test": "关掉奇阶字符时，每个源在素域内取均值，t+t²=0。另查小阶 x 与不同列发生碰撞的素数。"
+      }
+    },
+    {
+      "id": "crt",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "按素因子指数的奇偶形成均值。三个偶幂指标和零指标的交比给出一对相反幂次的模像。给根统一放大，按系数重建分解。",
+      "locator": "experiments/X105/RESULTS.md 把方向还原成整数",
+      "sources": [
+        "fact:X105-parity.split"
+      ],
+      "contrast": {
+        "from": [
+          "paper:X105-parity-len",
+          "paper:X105-parity-bms"
+        ],
+        "via": "Bach、Miller、Shallit 从精确 σ(N) 恢复，Lenstra 从大模数和单类列举。若直接给全部约数则两者都可用。",
+        "delta": "按 2、4、6 次幂输入只读小模数奇偶。跨模数换序由同一个整多项式吸收，额外假设仅取 Dirichlet GRH。",
+        "test": "令 p 在 N 中重现，首幂标记不再是二点分布。用 p^e 的交比检验。若小阶导致分母为零就换模数。"
+      }
+    },
+    {
+      "id": "log",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "扭曲约数和作微弱衰减。每模允许任意公共偏移及对数幅度平均绝对误差 0.04。逆变换的主峰与高阶谐波分开，足以恢复完整分解。",
+      "locator": "experiments/X105/MAGNITUDE.md",
+      "sources": [
+        "paper:X105-parity-bms",
+        "paper:X105-parity-cep",
+        "paper:X105-parity-bc",
+        "fact:X105-parity.crt"
+      ],
+      "contrast": {
+        "from": [
+          "paper:X105-parity-bms",
+          "paper:X105-parity-bc",
+          "paper:X105-parity-cep"
+        ],
+        "via": "把 χ(d)d^(-s) 当作局部权，乘积的对数按倒谱分离。原约数和给 σ(N)，Bach–Charles Theorem 2.2 固定非 CM 偶权本征形式、精确系数与密度一半素数。",
+        "delta": "取可变小素数模数、全特征、s=1/(10L)，只需对数幅度的平均绝对误差界，输入可有任意重数。",
+        "test": "把 Y 换成未知常量，非单位峰归零。只控制原始复数绝对误差不能保证极小幅度的对数误差。"
+      }
+    },
+    {
+      "id": "odd",
+      "grade": "灵感",
+      "relation": "analogy",
+      "statement": "去衰减后遇到权一形式的奇特征和真零。惰性素数的对数另见非相干 Eisenstein 级数导数。",
+      "locator": "experiments/X105/MAGNITUDE.md",
+      "sources": [
+        "fact:X105-parity.log",
+        "paper:X105-parity-odd",
+        "paper:X105-parity-kry"
+      ]
+    },
+    {
+      "id": "rank",
+      "grade": "推过",
+      "relation": "boundary",
+      "statement": "即使固定曲线、代入点和输入，适用于任意步数的二进矩阵乘积表示在一族实例上仍需素因子量级宽度。相同快速幂的两个变元可以同阶约消。",
+      "locator": "experiments/X105/opponent/DIRECTION.md",
+      "sources": [
+        "fact:X104-cm.iterate",
+        "paper:X105-parity-opponent0",
+        "paper:X105-parity-opponent1",
+        "paper:X104-cm-small",
+        "paper:X105-parity-opponent3"
+      ],
+      "contrast": {
+        "from": [
+          "paper:X105-parity-opponent0",
+          "paper:X105-parity-opponent1"
+        ],
+        "via": "Theorem 13.5 中不变向量场差一个素域常数。把二进位在 R 处分开，张量列车的左右展开给宽度上界。",
+        "delta": "有限域里用普通约化的非零频率和 Vandermonde 给这一个切口的实际秩下界。",
+        "test": "m 偶时二次幂步距合并频率。固定孤立终点也没有全步矩阵。"
+      }
+    },
+    {
+      "id": "window",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "能改变前缀位置的全局奇偶位可二分定位非单位，半素数上还可用小分母窗口的三值读数。",
+      "locator": "experiments/X105/prior/direction.md",
+      "sources": [
+        "paper:X104-cm-direct5",
+        "paper:X105-parity-prior1",
+        "paper:X105-parity-prior2",
+        "paper:X104-cm-trunc",
+        "paper:X105-parity-prior4",
+        "paper:X105-parity-prior5"
+      ],
+      "contrast": {
+        "from": [
+          "paper:X104-cm-trunc",
+          "paper:X105-parity-prior4",
+          "paper:X105-parity-drinfeld"
+        ],
+        "via": "阶乘或二项式能阈值定位。Zhang Theorem 4.5 只求某个倍数。Drinfeld 超奇异系数越过临界点后消失。",
+        "delta": "窗口末位由非单位计数提供，取不同位置。阶乘倍数可能同时击中窗口外，Drinfeld 用已知底特征。",
+        "test": "把阶乘乘上窗口外的一个素因子，保存整除条件却破坏首次命中。"
+      }
+    },
+    {
+      "id": "visible",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "平方输入函数的非零傅里叶峰自动带同高镜像。二次 Gauss 和把单个峰的大小写成公开可抽样的变换相关性。",
+      "locator": "experiments/X105/independent/DECISION.md",
+      "sources": [
+        "paper:X105-parity-independent0",
+        "paper:X105-parity-independent1",
+        "paper:X105-parity-independent2"
+      ],
+      "contrast": {
+        "from": [
+          "paper:X105-parity-independent0",
+          "paper:X105-parity-independent1"
+        ],
+        "via": "把 G 取为模 N 加法群，函数取 g(x²/4)。按群平均归一，截幅控制峰值与二范数比，再套显著频率算法。完整二次 Gauss 变换与 Salié 和相连。",
+        "delta": "非零显著峰有同高镜像。缺少具有相关性又能快速双向查询的代替函数。",
+        "test": "取完整目标 C 则相关性满分，另一方向仍需要 Salié 值。极稀支持的均方有界函数相关太弱。"
+      }
+    },
+    {
+      "id": "route",
+      "grade": "灵感",
+      "relation": "boundary",
+      "statement": "早期候选依赖 Kummer 采样和粗数筛。有限域加权矩只需普通二次标记，避开该输入。",
+      "locator": "experiments/X105/RESULTS.md 标记",
+      "sources": [
+        "paper:X105-parity-kummer",
+        "paper:X105-parity-cheb",
+        "paper:X105-parity-sieve",
+        "fact:X105-parity.tag"
+      ]
+    },
+    {
+      "id": "read",
+      "grade": "推过",
+      "relation": "component",
+      "statement": "组件与竞争路线的原始依据。",
+      "locator": "experiments/X105/各分路来源表及 reading_log",
+      "sources": [
+        "paper:X105-parity-opponent4",
+        "paper:X105-parity-independent3",
+        "paper:X105-parity-independent4",
+        "paper:X105-parity-independent5",
+        "paper:X105-parity-independent6",
+        "paper:X105-parity-independent7",
+        "paper:X105-parity-independent8"
+      ]
+    },
+    {
+      "id": "reused",
+      "grade": "推过",
+      "relation": "component",
+      "statement": "沿用前轮来源及界限。",
+      "locator": "experiments/X105/各分路来源表及 reading_log",
+      "sources": [
+        "paper:MV-Selberg",
+        "paper:BDFP-Farey"
+      ]
+    },
+    {
+      "id": "pending",
+      "grade": "灵感",
+      "relation": "lead",
+      "statement": "题录、误命中与相近问题供复查。",
+      "locator": "experiments/X105/各分路来源表及 reading_log",
+      "sources": [
+        "paper:X105-parity-lead0",
+        "paper:X105-parity-lead1",
+        "paper:X104-cm-lead360",
+        "paper:X105-parity-lead3",
+        "paper:X105-parity-lead4",
+        "paper:X105-parity-lead5",
+        "paper:X105-parity-lead6",
+        "paper:X105-parity-lead8",
+        "paper:X105-parity-lead9",
+        "paper:X105-parity-lead10",
+        "paper:X105-parity-lead11",
+        "paper:X105-parity-lead12",
+        "paper:X105-parity-lead13",
+        "paper:X105-parity-lead14",
+        "paper:X105-parity-lead15",
+        "paper:X105-parity-lead16",
+        "paper:X105-parity-lead17",
+        "paper:X105-parity-lead18",
+        "paper:X105-parity-lead19",
+        "paper:X105-parity-lead20",
+        "paper:X105-parity-lead21",
+        "paper:X105-parity-lead24",
+        "paper:X105-parity-lead25",
+        "paper:X105-parity-lead26",
+        "paper:X105-parity-lead27",
+        "paper:X105-parity-lead28",
+        "paper:X105-parity-lead29",
+        "paper:X51-index-284",
+        "paper:X105-parity-lead31",
+        "paper:X105-parity-lead32",
+        "paper:X105-parity-lead34",
+        "paper:X105-parity-lead35",
+        "paper:X105-parity-lead36",
+        "paper:X105-parity-lead37",
+        "paper:X102-e7f5bfca0b3d",
+        "paper:X105-parity-lead39",
+        "paper:X105-parity-lead40",
+        "paper:X42-index-arc-3",
+        "paper:X105-parity-lead42",
+        "paper:X105-parity-lead43",
+        "paper:X105-parity-lead44",
+        "paper:X105-parity-lead46",
+        "paper:X105-parity-lead47",
+        "paper:X105-parity-lead48",
+        "paper:X105-parity-lead49",
+        "paper:X105-parity-lead50",
+        "paper:X105-parity-lead51",
+        "paper:X105-parity-lead52",
+        "paper:X105-parity-lead53",
+        "paper:X105-parity-lead54",
+        "paper:X105-parity-lead55",
+        "paper:X105-parity-lead57",
+        "paper:X105-parity-lead58",
+        "paper:X105-parity-lead59",
+        "paper:X105-parity-lead60",
+        "paper:X105-parity-lead61",
+        "paper:X105-parity-lead62",
+        "paper:X105-parity-lead63",
+        "paper:X105-parity-lead65",
+        "paper:X105-parity-lead66",
+        "paper:X105-parity-lead67",
+        "paper:X105-parity-lead68",
+        "paper:X105-parity-lead69",
+        "paper:X105-parity-lead70",
+        "paper:X105-parity-lead71",
+        "paper:X105-parity-lead72",
+        "paper:X105-parity-lead73",
+        "paper:X105-parity-lead74",
+        "paper:X104-cm-lead416",
+        "paper:X105-parity-lead76",
+        "paper:X105-parity-lead77",
+        "paper:X105-parity-lead79",
+        "paper:X105-parity-lead80",
+        "paper:X105-parity-lead83",
+        "paper:X105-parity-lead85",
+        "paper:X105-parity-lead86",
+        "paper:X105-parity-lead87",
+        "paper:X105-parity-lead89",
+        "paper:X105-parity-lead90",
+        "paper:X105-parity-lead92",
+        "paper:X105-parity-lead93",
+        "paper:X105-parity-lead94",
+        "paper:X105-parity-lead95",
+        "paper:X105-parity-lead96",
+        "paper:X105-parity-lead97"
+      ]
+    }
+  ],
+  "reading_log": {
+    "read": [
+      "paper:X105-parity-kry",
+      "paper:X105-parity-bc",
+      "paper:X105-parity-gk",
+      "paper:X105-parity-cg",
+      "paper:X105-parity-sieve",
+      "paper:X105-parity-bms",
+      "paper:X105-parity-cep",
+      "paper:X105-parity-odd",
+      "paper:X105-parity-cheb",
+      "paper:X105-parity-kummer",
+      "paper:X105-parity-apnew",
+      "paper:X105-parity-len",
+      "paper:X105-parity-ica",
+      "paper:X105-parity-prior1",
+      "paper:X105-parity-prior2",
+      "paper:X105-parity-prior4",
+      "paper:X105-parity-prior5",
+      "paper:X105-parity-opponent0",
+      "paper:X105-parity-opponent1",
+      "paper:X105-parity-opponent3",
+      "paper:X105-parity-opponent4",
+      "paper:X105-parity-independent0",
+      "paper:X105-parity-independent1",
+      "paper:X105-parity-independent2",
+      "paper:X105-parity-independent3",
+      "paper:X105-parity-independent4",
+      "paper:X105-parity-independent5",
+      "paper:X105-parity-independent6",
+      "paper:X105-parity-independent7",
+      "paper:X105-parity-independent8",
+      "paper:X105-parity-drinfeld"
+    ],
+    "reused": [
+      "paper:X104-cm-direct5",
+      "paper:X104-cm-trunc",
+      "paper:X104-cm-small",
+      "paper:MV-Selberg",
+      "paper:BDFP-Farey",
+      "paper:X104-cm-coset"
+    ],
+    "pending": [
+      "paper:X105-parity-lead0",
+      "paper:X105-parity-lead1",
+      "paper:X104-cm-lead360",
+      "paper:X105-parity-lead3",
+      "paper:X105-parity-lead4",
+      "paper:X105-parity-lead5",
+      "paper:X105-parity-lead6",
+      "paper:X105-parity-lead8",
+      "paper:X105-parity-lead9",
+      "paper:X105-parity-lead10",
+      "paper:X105-parity-lead11",
+      "paper:X105-parity-lead12",
+      "paper:X105-parity-lead13",
+      "paper:X105-parity-lead14",
+      "paper:X105-parity-lead15",
+      "paper:X105-parity-lead16",
+      "paper:X105-parity-lead17",
+      "paper:X105-parity-lead18",
+      "paper:X105-parity-lead19",
+      "paper:X105-parity-lead20",
+      "paper:X105-parity-lead21",
+      "paper:X105-parity-lead24",
+      "paper:X105-parity-lead25",
+      "paper:X105-parity-lead26",
+      "paper:X105-parity-lead27",
+      "paper:X105-parity-lead28",
+      "paper:X105-parity-lead29",
+      "paper:X51-index-284",
+      "paper:X105-parity-lead31",
+      "paper:X105-parity-lead32",
+      "paper:X105-parity-lead34",
+      "paper:X105-parity-lead35",
+      "paper:X105-parity-lead36",
+      "paper:X105-parity-lead37",
+      "paper:X102-e7f5bfca0b3d",
+      "paper:X105-parity-lead39",
+      "paper:X105-parity-lead40",
+      "paper:X42-index-arc-3",
+      "paper:X105-parity-lead42",
+      "paper:X105-parity-lead43",
+      "paper:X105-parity-lead44",
+      "paper:X105-parity-lead46",
+      "paper:X105-parity-lead47",
+      "paper:X105-parity-lead48",
+      "paper:X105-parity-lead49",
+      "paper:X105-parity-lead50",
+      "paper:X105-parity-lead51",
+      "paper:X105-parity-lead52",
+      "paper:X105-parity-lead53",
+      "paper:X105-parity-lead54",
+      "paper:X105-parity-lead55",
+      "paper:X105-parity-lead57",
+      "paper:X105-parity-lead58",
+      "paper:X105-parity-lead59",
+      "paper:X105-parity-lead60",
+      "paper:X105-parity-lead61",
+      "paper:X105-parity-lead62",
+      "paper:X105-parity-lead63",
+      "paper:X105-parity-lead65",
+      "paper:X105-parity-lead66",
+      "paper:X105-parity-lead67",
+      "paper:X105-parity-lead68",
+      "paper:X105-parity-lead69",
+      "paper:X105-parity-lead70",
+      "paper:X105-parity-lead71",
+      "paper:X105-parity-lead72",
+      "paper:X105-parity-lead73",
+      "paper:X105-parity-lead74",
+      "paper:X104-cm-lead416",
+      "paper:X105-parity-lead76",
+      "paper:X105-parity-lead77",
+      "paper:X105-parity-lead79",
+      "paper:X105-parity-lead80",
+      "paper:X105-parity-lead83",
+      "paper:X105-parity-lead85",
+      "paper:X105-parity-lead86",
+      "paper:X105-parity-lead87",
+      "paper:X105-parity-lead89",
+      "paper:X105-parity-lead90",
+      "paper:X105-parity-lead92",
+      "paper:X105-parity-lead93",
+      "paper:X105-parity-lead94",
+      "paper:X105-parity-lead95",
+      "paper:X105-parity-lead96",
+      "paper:X105-parity-lead97"
+    ]
+  }
+}

@@ -1,0 +1,56 @@
+[
+  {
+    "url": "https://people.csail.mit.edu/akavia/encyclopediaHFC.pdf#page=2",
+    "title": "Adi Akavia, Learning Significant Fourier Coefficients over Finite Abelian Groups",
+    "part": "§§1–2, Theorem 1 (SFT algorithm), pp. 1–2",
+    "note": "已读。按群平均归一化，随机算法只需函数查询，耗时依赖 log 群阶、能量比、误差和显著阈值。本文先截幅再套用，避免未计峰值比。"
+  },
+  {
+    "url": "https://www.math.ucla.edu/~wdduke/preprints/weylsums.pdf#page=34",
+    "title": "Duke, Friedlander and Iwaniec, Weyl sums for quadratic roots",
+    "part": "§§6–7, Weyl sums and Salié sums",
+    "note": "检索原文片段。模平方根、逆元相位与 Salié 和在前例中已相连。本页把完整和放宽成与公开相位相关的一类函数。"
+  },
+  {
+    "url": "https://real-d.mtak.hu/1120/7/dc_1553_18_doktori_mu.pdf#page=98",
+    "title": "Chapter 6, Roots of quadratic congruences",
+    "part": "Definition 6.1.1 and Theorem 6.1.2",
+    "note": "原文片段。Salié 和的素模数求值，展示相位和模平方根的联系。本页合数模的单频关系直接用二次 Gauss 和。"
+  },
+  {
+    "url": "https://webhomes.maths.ed.ac.uk/~v1ranick/papers/stromberg.pdf#page=7",
+    "title": "Fredrik Strömberg, Weil representations associated with finite quadratic modules",
+    "part": "Quadratic Gauss sums over finite quadratic modules, pp. 7 and 15",
+    "note": "原文片段。先试的二次相位幂迹方向。单个二次相位能算，低次幂迹会漏掉未知素因子的整除事件。"
+  },
+  {
+    "url": "https://www.researchgate.net/publication/265572697_CONTINUED_FRACTIONS_AND_JACOBI_SYMBOLS",
+    "title": "Kurt Girstmair, Continued fractions and Jacobi symbols",
+    "part": "Abstract, rational continued fractions and Jacobi symbols of convergents",
+    "note": "读摘要。收敛分数及模 4 数据上的 Jacobi 递推是可用特征。按同一分母完成傅里叶查询仍是新提出的困难。"
+  },
+  {
+    "url": "https://cs.uwaterloo.ca/journals/JIS/VOL18/Girstmair/gir21.pdf#page=1",
+    "title": "Kurt Girstmair, Periodic Continued Fractions and Kronecker Symbols",
+    "part": "§1, equations (1)–(2)",
+    "note": "原文片段。连分数矩阵递推与倒序分母关系。候选压缩未使用纯周期假设。"
+  },
+  {
+    "url": "https://doi.org/10.1137/0217013",
+    "title": "Alexi, Chor, Goldreich and Schnorr, RSA and Rabin Functions: Certain Parts are as Hard as the Whole",
+    "part": "Abstract",
+    "note": "读摘要。弱预测和整体恢复之间已有经典归约。此处采用平方输入上的任意显著频率与成对峰，单独给出可测相关。"
+  },
+  {
+    "url": "https://www.impan.pl/shop/en/publication/transaction/download/product/83370#page=2",
+    "title": "E. Tsukerman, Equality of Dedekind sums mod 8Z",
+    "part": "§2, Theorems 2.1–2.3",
+    "note": "原文片段。倒置数及符号给全局 Jacobi 值的对照，未选作恢复未知素因子的主路。"
+  },
+  {
+    "url": "https://arxiv.org/abs/2503.09741",
+    "title": "The image of the generalized Dedekind sum",
+    "part": "Abstract",
+    "note": "读摘要。双特征的 Dedekind 和及其像，未见适用于这里的固定合数模单点快速变换结论。"
+  }
+]

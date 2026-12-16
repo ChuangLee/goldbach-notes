@@ -1,0 +1,44 @@
+[
+  {
+    "url": "https://cs.uwaterloo.ca/~eschost/publications/supersingular_drinfeld_factoring.pdf#page=10",
+    "title": "Javad Doliskani, Anand Kumar Narayanan and Éric Schost, Drinfeld Modules with Complex Multiplication, Hasse Invariants and Factoring Polynomials over Finite Fields",
+    "part": "Lemma 3.1 与式 (6)，另见 Algorithm 1 和 Propositions 2.1–2.2",
+    "note": "超奇异因子在临界项起全为零，用连续两项的共同消失识别。快速跨段使用给定有限域的 Frobenius 和模复合，递推长度由多项式次数控制。"
+  },
+  {
+    "url": "https://www.aimspress.com/aimspress-data/math/2024/5/PDF/math-09-05-609.pdf#page=1",
+    "title": "Shichun Yang, Qunying Liao, Shan Du and Huili Wang, The explicit formula and parity for some generalized Euler functions",
+    "part": "Introduction, (1.1) 与固定 e=8,12 的奇偶分类",
+    "note": "φ_e(n) 就是 n/e 以下的单位数。式 (1.1) 以除数和表达，文中的奇偶分类依赖素因子分解信息。此处改问变动短分母窗口的模 3 计数。"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2508.19103#page=3",
+    "title": "Norbert Csizmazia and László Tóth, Generalizations of Euler’s φ-function with respect to systems of polynomials of several variables",
+    "part": "§2, (2.2) 及其后的解释，Theorem 2.2",
+    "note": "多项式取值与模数互素的计数由各素数处根数决定。对 x²−Δ 使用这个公式，可把 CM 分裂信息直接放入整数计数。"
+  },
+  {
+    "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol200-ccc2021/LIPIcs.CCC.2021.25/LIPIcs.CCC.2021.25.pdf#page=17",
+    "title": "Pranjal Dutta, Gorav Jindal, Anurag Pandey and Amit Sinhababu, Arithmetic Circuit Complexity of Division and Truncation",
+    "part": "§6.1 和 Algorithm 1，概览见 p. 25:8",
+    "note": "用多项式系数 (kd)!/(d!)^k 倍增并二分。取 k=2，能判中央二项式是否为单位就足够定位最小素因子。"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2610.36588#page=17",
+    "title": "Liang Zhang, Square-root logarithmic bounds for the arithmetic complexity of factorial multiples",
+    "part": "摘要与 §4.2，尤其 Proposition 4.4、Step 2、pp. 18–19 的同时覆盖",
+    "note": "采用 ζ 的固定无零带假设，借亏格二 Jacobian 得到某个阶乘倍数的短算术程序。保证命中范围内素数，没有保证范围外素数不被附带命中，不能直接读阈值。"
+  },
+  {
+    "url": "https://eccc.weizmann.ac.il/report/2026/211/",
+    "title": "Yann Tal, Computing Modular Factorials Below the Square-Root Barrier",
+    "part": "TR26-211 摘要，输入条件与 Jacobi sums 方法",
+    "note": "已知素数 p 时，以圆分值的因数和 Jacobi 和恢复阶乘比。未知局部特征下只给 N，不具备同样输入。"
+  },
+  {
+    "url": "https://arxiv.org/pdf/0708.1192#page=2",
+    "title": "Eric Bach and Denis Charles, The hardness of computing an eigenform",
+    "part": "§2, Theorem 2.2 的输入与 Remark 2.6",
+    "note": "用合成指标及其平方处的本征形式系数恢复多数半素数，指出固定 CM 形式的同时消失问题。改用按输入选择的 CM 形式仍须求出隐藏局部信息。"
+  }
+]
