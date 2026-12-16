@@ -1,0 +1,127 @@
+[
+ {
+  "kind": "plan",
+  "raw": true
+ },
+ {
+  "kind": "plan",
+  "free_columns": false
+ },
+ {
+  "kind": "plan",
+  "free_columns": true,
+  "can_pool": true,
+  "columns": 2,
+  "r": 1,
+  "R": 3,
+  "phase_policy": "adversarial"
+ },
+ {
+  "kind": "plan",
+  "free_columns": true,
+  "can_pool": true,
+  "columns": 2,
+  "r": "1/4",
+  "R": 25,
+  "phase_policy": "adversarial"
+ },
+ {
+  "kind": "plan",
+  "free_columns": true,
+  "can_pool": true,
+  "columns": 2,
+  "r": 1,
+  "R": 5,
+  "phase_policy": "chosen"
+ },
+ {
+  "kind": "circles",
+  "degree": 1,
+  "samples": [
+   [
+    1,
+    "7/10"
+   ],
+   [
+    3,
+    "3/5"
+   ],
+   [
+    6,
+    "1/5"
+   ]
+  ]
+ },
+ {
+  "kind": "circles",
+  "degree": 2,
+  "samples": [
+   [
+    1,
+    0
+   ],
+   [
+    5,
+    0
+   ]
+  ]
+ },
+ {
+  "kind": "grid",
+  "support": [
+   [
+    0,
+    0
+   ],
+   [
+    1,
+    0
+   ],
+   [
+    0,
+    1
+   ],
+   [
+    1,
+    1
+   ]
+  ],
+  "q": 3,
+  "caps": [
+   1,
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "kind": "grid",
+  "support": [
+   [
+    0
+   ],
+   [
+    1
+   ],
+   [
+    2
+   ]
+  ],
+  "q": 3,
+  "caps": [
+   1,
+   1,
+   1
+  ]
+ },
+ {
+  "kind": "affine",
+  "r": 1,
+  "R": 5,
+  "caps": [
+   0,
+   7,
+   7
+  ]
+ }
+]

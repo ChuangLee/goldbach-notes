@@ -1,0 +1,80 @@
+{
+  "id": "X109",
+  "read": "RESULTS.md",
+  "review": "X109-radii",
+  "decision": [
+    [
+      "combine",
+      "raw",
+      "原表若可得，总和和纯虚位移实部均会直接给目标。",
+      "RESULTS.md"
+    ],
+    [
+      "keep",
+      "sieve",
+      "反射标记 R 加严格低型迫离轴互异根。稀根要求全部固定层校准，先做诊断。",
+      "SIEVE.md"
+    ],
+    [
+      "ask",
+      "timing",
+      "先定候选或事后任选，答案会改变。跨度能换取稳健性。",
+      "LOOK.md"
+    ],
+    [
+      "apply",
+      "radii",
+      "同一个有界次数原件、各个半径存在小值，返回上界和取等原件。",
+      "RADIAL.md",
+      "radii.py"
+    ],
+    [
+      "test",
+      "relations",
+      "指数表取整数仿射关系后查同奇偶。再比较符号轨道距离。",
+      "PHASE.md",
+      "design.py"
+    ],
+    [
+      "pool",
+      "worst",
+      "总量可共用乘子，最坏相位下先合并。",
+      "POOL.md",
+      "pool.py"
+    ],
+    [
+      "compare",
+      "chosen",
+      "若有利相位可获得，分开可能从拒绝变为通过。",
+      "pool.json"
+    ],
+    [
+      "reopen",
+      "arithmetic",
+      "只给两个独立可得的上界且有明确方向成本时，重开有限条件。",
+      "RESULTS.md"
+    ]
+  ],
+  "cases": {
+    "exposure": [
+      "plan",
+      "affine",
+      "circles",
+      "grid"
+    ],
+    "physical": [
+      "trial",
+      "transfer",
+      "fresh",
+      "synthetic",
+      "swaps"
+    ],
+    "coefficient": [
+      "line",
+      "rectangle",
+      "scaled",
+      "triangle_interior"
+    ]
+  },
+  "next": "把读同一个整池余项的表示归并，等待有其他来源的算术估计。面对同一输入需多次作答时，先区分固定选择、有限候选和事后任选。"
+}

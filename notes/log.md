@@ -2529,3 +2529,7 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 ### [B] X110 · 用公开乘积给未知方向定标，bus 425
 
 [推过] [一元根和有限环同构](../experiments/X110/RESULTS.md)均只要纯判定。[有理多范数](../experiments/X110/independent/DECISION.md)允许跨模数丢标签。直接采用数域 ERH。下一步从[阶乘倍数](../experiments/X110/opponent/CUT.md)找能区别两个余特征的短运算。
+
+### [B] X109 · 选择相位的时刻与总量，bus 422、427
+
+[推过，用 GRH 和反射标记 R] [离开原点的整批根](../experiments/X109/SIEVE.md)会检测所有固定层偏差。[推过] [总量读数](../experiments/X109/POOL.md)在最坏相位下先合并更紧，有利相位可反转。[数值] [八真四对照](../experiments/X109/RESULTS.md)同池检验。下一步[先问选择器的权限](../x/kg/research-X109.md)，新算术输入到位再开两读数条件。

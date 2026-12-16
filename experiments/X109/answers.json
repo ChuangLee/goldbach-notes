@@ -1,0 +1,147 @@
+[
+  {
+    "action": "evaluate",
+    "reason": "same_coefficients"
+  },
+  {
+    "action": "check_relations",
+    "reason": "shared_phases"
+  },
+  {
+    "action": "pool",
+    "reason": "invisible_box",
+    "ray": [
+      "2",
+      "1",
+      "1"
+    ]
+  },
+  {
+    "action": "pool",
+    "reason": "worst_case",
+    "rows": 2
+  },
+  {
+    "action": "compare",
+    "reason": "favourable_can_reverse",
+    "test": {
+      "split": {
+        "caps": [
+          "0",
+          "7",
+          "7"
+        ],
+        "status": "sharp",
+        "coeff": [
+          "7",
+          "7/2",
+          "7/2"
+        ]
+      },
+      "merge": {
+        "caps": [
+          "3",
+          "19"
+        ],
+        "status": "sharp",
+        "coeff": [
+          "17/2",
+          "11/2"
+        ]
+      }
+    }
+  },
+  {
+    "coeff": [
+      "22/25",
+      "9/50"
+    ],
+    "radii": [
+      "1",
+      "6"
+    ],
+    "status": "sharp",
+    "target_bound": "22/25"
+  },
+  {
+    "ray": [
+      "5",
+      "6",
+      "1"
+    ],
+    "status": "unbounded"
+  },
+  {
+    "radii": [
+      [
+        "1",
+        "1"
+      ],
+      [
+        "9",
+        "1"
+      ],
+      [
+        "1",
+        "9"
+      ],
+      [
+        "9",
+        "9"
+      ]
+    ],
+    "relation": {
+      "rank": 1,
+      "simultaneous": true,
+      "primitive": [
+        1,
+        -1,
+        -1,
+        1
+      ]
+    },
+    "upper": [
+      "173/70",
+      "9/14",
+      "9/14",
+      "13/70"
+    ],
+    "status": "attained"
+  },
+  {
+    "radii": [
+      [
+        "1"
+      ],
+      [
+        "9"
+      ],
+      [
+        "81"
+      ]
+    ],
+    "relation": {
+      "rank": 1,
+      "simultaneous": false,
+      "primitive": [
+        1,
+        -2,
+        1
+      ]
+    },
+    "upper": [
+      "1645/1271",
+      "9/31",
+      "5/1271"
+    ],
+    "status": "strict"
+  },
+  {
+    "status": "sharp",
+    "coeff": [
+      "7",
+      "7/2",
+      "7/2"
+    ]
+  }
+]
