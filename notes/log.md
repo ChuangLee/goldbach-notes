@@ -2489,3 +2489,7 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 ### [A] R36 · 五条最底层的规律：算符关系、规范对称、角色对偶、完备性、生成元与基，bus 410
 
 [推过] [灵感] [结果](../experiments/R36/RESULTS.md)。
+
+### [A] R37–R38 · 对称清单、导子三难、两份整数证明的共同骨架，bus 413
+
+[推过] [灵感] [R37](../experiments/R37/RESULTS.md)，[R38](../experiments/R38/RESULTS.md)。
