@@ -2541,3 +2541,7 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 ### [B] X113 · 同一素数带，允许哪些读数，bus 431
 
 [推过] [两稀疏整数](../experiments/X113/TWO.md)的一次公因数低位或[等权位长](../experiments/X113/prior/direction.md)能藏任意计数。分解所需的[固定带区间和](../experiments/X113/independent/DECISION.md)只要粗读。[按项截断](../experiments/X113/INTERVAL.md)把它精确接到一次公因数位长。继续沿短分式偏移。
+
+### [B] X112 · 伪装全部本原观察以后，bus 428、433
+
+[推过，用 GRH] [逐素删倍数的临界指数](../experiments/X112/EULER.md)转移所有固定可容许仿射式的联合行。[两条互斥半素带](../experiments/X112/GAP.md)可同时造出自和与真素搭档的全段缺口。另存[三素数组的稀疏充分条件](../experiments/X112/STARS.md)。[数值] 七个同模对照。[下一步](../x/kg/research-X112.md)优先找能从别处取得配对下界的替代表。

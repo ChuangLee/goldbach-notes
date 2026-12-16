@@ -1,0 +1,159 @@
+{
+  "id": "X112",
+  "read": "RESULTS.md",
+  "review": "X112-grid",
+  "decision": [
+    [
+      "primitive",
+      "PNT with savings",
+      "同一无限表，在选出的偶数上自和与真素搭档都可全漏。",
+      "GAP.md"
+    ],
+    [
+      "every frequency",
+      "square root",
+      "可预给四倍稀疏列，自和全漏。近半长材料只保证两表有主项分歧。",
+      "REVERSE.md"
+    ],
+    [
+      "analytic",
+      "polynomial growth",
+      "每次给定延拓宽度，临界线左侧的对数差解析也可伪装。",
+      "ROUND.md"
+    ],
+    [
+      "local",
+      "aggregate",
+      "按主特征逐个删倍数的总损失，恢复全部固定可容许仿射族的联合表。",
+      "EULER.md"
+    ],
+    [
+      "detect",
+      "score",
+      "在固定中心只保留一枚有界分数，兼看一个对手能否改变所有后续读数。",
+      "ONE.md",
+      "measure.py"
+    ],
+    [
+      "transfer",
+      "Hahn",
+      "给二项矩时用尾和系数，保留前七矩同值而零质量不同的对照。",
+      "HAHN.md",
+      "observe.py"
+    ],
+    [
+      "trial",
+      "sparse",
+      "可在同余组中选一批三素数。只需上界，可事后分组。",
+      "STARS.md"
+    ],
+    [
+      "scope",
+      "constant",
+      "分布水平固定时，近半长材料不能抹掉固定正比例主项。",
+      "STRONG.md"
+    ]
+  ],
+  "retire": [
+    [
+      "乘法低秩",
+      "绝大部分真实合数已允许重建",
+      "TRIPLES.md"
+    ],
+    [
+      "高阶方阵",
+      "薄集植入",
+      "GRID.md"
+    ],
+    [
+      "长闭游",
+      "回到最坏盒",
+      "SPECTRUM.md"
+    ],
+    [
+      "裸对偶",
+      "回到双粗计数",
+      "ONE.md"
+    ],
+    [
+      "完整 UH",
+      "直接含目标",
+      "UH.md"
+    ]
+  ],
+  "threshold": [
+    {
+      "decision": "transfer",
+      "mode": "square_root",
+      "power": "1/2",
+      "scope": "all fixed admissible affine patterns, bounded tables",
+      "sigma": "3/4",
+      "source": "EULER.md",
+      "threshold": "1/2"
+    },
+    {
+      "charge_at_most": "51/101",
+      "decision": "separated",
+      "mode": "square_root",
+      "power": "51/100",
+      "scope": "two B+B counts differ at main scale on selected centres",
+      "sigma": "3/4",
+      "small_factor_exponent": "101/204",
+      "source": "REVERSE.md",
+      "threshold": "1/2"
+    },
+    {
+      "charge_at_most": "51/101",
+      "decision": "separated",
+      "mode": "continued",
+      "power": "51/100",
+      "scope": "B+B empty, B+P centrally empty, polynomial growth price",
+      "sigma": "3/4",
+      "small_factor_exponent": "101/204",
+      "source": "ROUND.md",
+      "threshold": "1/2"
+    },
+    {
+      "charge_at_most": "51/101",
+      "decision": "separated",
+      "mode": "strip",
+      "power": "51/100",
+      "scope": "B+B and B+P empty on selected centres, variable strip",
+      "sigma": "3/4",
+      "small_factor_exponent": "101/204",
+      "source": "GAP.md",
+      "threshold": "1/2"
+    }
+  ],
+  "menu": [
+    {
+      "block": 2,
+      "guarantee": "0",
+      "population": 2,
+      "row_multiple": 2,
+      "source": "MENU.md"
+    },
+    {
+      "block": 2,
+      "guarantee": "0",
+      "population": 2,
+      "row_multiple": 2,
+      "source": "MENU.md"
+    },
+    {
+      "block": 4,
+      "guarantee": "1/6",
+      "population": 2,
+      "row_multiple": 4,
+      "source": "MENU.md"
+    },
+    {
+      "block": 4,
+      "guarantee": "1/6",
+      "population": 2,
+      "row_multiple": 4,
+      "source": "MENU.md"
+    }
+  ],
+  "next": "独立给出有帽替代表的配对下界，或从已有来源定价同截距三素数组。只有验过前缀、因子截止与导子增长才比较两份反例。"
+}

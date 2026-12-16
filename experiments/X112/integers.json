@@ -1,0 +1,916 @@
+{
+  "initial": [
+    {
+      "n": 60060,
+      "modulus": 30,
+      "residue_counts": [
+        [
+          1,
+          237
+        ],
+        [
+          7,
+          244
+        ],
+        [
+          11,
+          244
+        ],
+        [
+          13,
+          246
+        ],
+        [
+          17,
+          239
+        ],
+        [
+          19,
+          239
+        ],
+        [
+          23,
+          247
+        ],
+        [
+          29,
+          249
+        ]
+      ],
+      "tests": [
+        {
+          "free": 1872,
+          "unrestricted": 3169,
+          "lower": 1945,
+          "min_pairs": 73,
+          "price_histogram": [
+            [
+              1,
+              1297
+            ]
+          ],
+          "y": 30,
+          "prime_divisors": 10,
+          "dual_pairs": 1297
+        },
+        {
+          "free": 1647,
+          "unrestricted": 2371,
+          "lower": 1945,
+          "min_pairs": 298,
+          "price_histogram": [
+            [
+              1,
+              724
+            ]
+          ],
+          "y": 91,
+          "prime_divisors": 24,
+          "dual_pairs": 724
+        },
+        {
+          "free": 1503,
+          "unrestricted": 2028,
+          "lower": 1945,
+          "min_pairs": 442,
+          "price_histogram": [
+            [
+              1,
+              525
+            ]
+          ],
+          "y": 153,
+          "prime_divisors": 36,
+          "dual_pairs": 525
+        },
+        {
+          "free": 1461,
+          "unrestricted": 1955,
+          "lower": 1945,
+          "min_pairs": 484,
+          "price_histogram": [
+            [
+              1,
+              494
+            ]
+          ],
+          "y": 183,
+          "prime_divisors": 42,
+          "dual_pairs": 494
+        }
+      ],
+      "audit": {
+        "true_pairs": 488,
+        "fake_pairs": 0,
+        "fake_with_true": 0,
+        "swaps": 976,
+        "examples": [
+          [
+            20021,
+            30041,
+            11
+          ],
+          [
+            20023,
+            30043,
+            13
+          ],
+          [
+            20029,
+            30079,
+            7
+          ]
+        ],
+        "fake_scores": [
+          107,
+          -603,
+          -871,
+          -969
+        ],
+        "first_divisor": 7
+      }
+    },
+    {
+      "n": 65536,
+      "modulus": 30,
+      "residue_counts": [
+        [
+          1,
+          257
+        ],
+        [
+          7,
+          264
+        ],
+        [
+          11,
+          261
+        ],
+        [
+          13,
+          269
+        ],
+        [
+          17,
+          255
+        ],
+        [
+          19,
+          256
+        ],
+        [
+          23,
+          269
+        ],
+        [
+          29,
+          270
+        ]
+      ],
+      "tests": [
+        {
+          "free": 908,
+          "unrestricted": 1255,
+          "lower": 794,
+          "min_pairs": 0,
+          "price_histogram": [
+            [
+              1,
+              347
+            ]
+          ],
+          "y": 32,
+          "prime_divisors": 11,
+          "dual_pairs": 347
+        },
+        {
+          "free": 761,
+          "unrestricted": 974,
+          "lower": 794,
+          "min_pairs": 33,
+          "price_histogram": [
+            [
+              1,
+              213
+            ]
+          ],
+          "y": 96,
+          "prime_divisors": 24,
+          "dual_pairs": 213
+        },
+        {
+          "free": 676,
+          "unrestricted": 827,
+          "lower": 794,
+          "min_pairs": 118,
+          "price_histogram": [
+            [
+              1,
+              151
+            ]
+          ],
+          "y": 160,
+          "prime_divisors": 37,
+          "dual_pairs": 151
+        },
+        {
+          "free": 657,
+          "unrestricted": 796,
+          "lower": 794,
+          "min_pairs": 137,
+          "price_histogram": [
+            [
+              1,
+              139
+            ]
+          ],
+          "y": 192,
+          "prime_divisors": 43,
+          "dual_pairs": 139
+        }
+      ],
+      "audit": {
+        "true_pairs": 139,
+        "fake_pairs": 0,
+        "fake_with_true": 0,
+        "swaps": 278,
+        "examples": [
+          [
+            21929,
+            32759,
+            17
+          ],
+          [
+            22037,
+            32807,
+            53
+          ],
+          [
+            22079,
+            32699,
+            19
+          ]
+        ],
+        "fake_scores": [
+          342,
+          114,
+          12,
+          -6
+        ],
+        "first_divisor": 7
+      }
+    },
+    {
+      "n": 77770,
+      "modulus": 30,
+      "residue_counts": [
+        [
+          1,
+          303
+        ],
+        [
+          7,
+          316
+        ],
+        [
+          11,
+          309
+        ],
+        [
+          13,
+          309
+        ],
+        [
+          17,
+          301
+        ],
+        [
+          19,
+          293
+        ],
+        [
+          23,
+          306
+        ],
+        [
+          29,
+          316
+        ]
+      ],
+      "tests": [
+        {
+          "free": 1266,
+          "unrestricted": 1986,
+          "lower": 1232,
+          "min_pairs": 0,
+          "price_histogram": [
+            [
+              1,
+              720
+            ]
+          ],
+          "y": 34,
+          "prime_divisors": 11,
+          "dual_pairs": 720
+        },
+        {
+          "free": 1082,
+          "unrestricted": 1484,
+          "lower": 1232,
+          "min_pairs": 150,
+          "price_histogram": [
+            [
+              1,
+              402
+            ]
+          ],
+          "y": 104,
+          "prime_divisors": 27,
+          "dual_pairs": 402
+        },
+        {
+          "free": 985,
+          "unrestricted": 1280,
+          "lower": 1232,
+          "min_pairs": 247,
+          "price_histogram": [
+            [
+              1,
+              295
+            ]
+          ],
+          "y": 174,
+          "prime_divisors": 40,
+          "dual_pairs": 295
+        },
+        {
+          "free": 959,
+          "unrestricted": 1236,
+          "lower": 1232,
+          "min_pairs": 273,
+          "price_histogram": [
+            [
+              1,
+              277
+            ]
+          ],
+          "y": 209,
+          "prime_divisors": 46,
+          "dual_pairs": 277
+        }
+      ],
+      "audit": {
+        "true_pairs": 275,
+        "fake_pairs": 0,
+        "fake_with_true": 0,
+        "swaps": 550,
+        "examples": [
+          [
+            25931,
+            38831,
+            13
+          ],
+          [
+            25943,
+            38843,
+            7
+          ],
+          [
+            26003,
+            38813,
+            37
+          ]
+        ],
+        "fake_scores": [
+          194,
+          -216,
+          -358,
+          -424
+        ],
+        "first_divisor": 7
+      }
+    }
+  ],
+  "holdout": [
+    {
+      "n": 89022,
+      "modulus": 30,
+      "residue_counts": [
+        [
+          1,
+          343
+        ],
+        [
+          7,
+          352
+        ],
+        [
+          11,
+          347
+        ],
+        [
+          13,
+          348
+        ],
+        [
+          17,
+          341
+        ],
+        [
+          19,
+          345
+        ],
+        [
+          23,
+          349
+        ],
+        [
+          29,
+          352
+        ]
+      ],
+      "tests": [
+        {
+          "free": 2429,
+          "unrestricted": 3324,
+          "lower": 2084,
+          "min_pairs": 0,
+          "price_histogram": [
+            [
+              1,
+              895
+            ]
+          ],
+          "y": 37,
+          "prime_divisors": 12,
+          "dual_pairs": 895
+        },
+        {
+          "free": 2010,
+          "unrestricted": 2501,
+          "lower": 2084,
+          "min_pairs": 74,
+          "price_histogram": [
+            [
+              1,
+              491
+            ]
+          ],
+          "y": 111,
+          "prime_divisors": 29,
+          "dual_pairs": 491
+        },
+        {
+          "free": 1805,
+          "unrestricted": 2175,
+          "lower": 2084,
+          "min_pairs": 279,
+          "price_histogram": [
+            [
+              1,
+              370
+            ]
+          ],
+          "y": 186,
+          "prime_divisors": 42,
+          "dual_pairs": 370
+        },
+        {
+          "free": 1751,
+          "unrestricted": 2100,
+          "lower": 2084,
+          "min_pairs": 333,
+          "price_histogram": [
+            [
+              1,
+              349
+            ]
+          ],
+          "y": 223,
+          "prime_divisors": 48,
+          "dual_pairs": 349
+        }
+      ],
+      "audit": {
+        "true_pairs": 341,
+        "fake_pairs": 0,
+        "fake_with_true": 0,
+        "swaps": 682,
+        "examples": [
+          [
+            29741,
+            44471,
+            7
+          ],
+          [
+            29759,
+            44429,
+            7
+          ],
+          [
+            29789,
+            44609,
+            31
+          ]
+        ],
+        "fake_scores": [
+          982,
+          470,
+          274,
+          220
+        ],
+        "first_divisor": 7
+      }
+    },
+    {
+      "n": 100004,
+      "modulus": 30,
+      "residue_counts": [
+        [
+          1,
+          383
+        ],
+        [
+          7,
+          393
+        ],
+        [
+          11,
+          380
+        ],
+        [
+          13,
+          378
+        ],
+        [
+          17,
+          387
+        ],
+        [
+          19,
+          381
+        ],
+        [
+          23,
+          391
+        ],
+        [
+          29,
+          383
+        ]
+      ],
+      "tests": [
+        {
+          "free": 1347,
+          "unrestricted": 1863,
+          "lower": 1154,
+          "min_pairs": 0,
+          "price_histogram": [
+            [
+              1,
+              516
+            ]
+          ],
+          "y": 39,
+          "prime_divisors": 12,
+          "dual_pairs": 516
+        },
+        {
+          "free": 1105,
+          "unrestricted": 1389,
+          "lower": 1154,
+          "min_pairs": 49,
+          "price_histogram": [
+            [
+              1,
+              284
+            ]
+          ],
+          "y": 118,
+          "prime_divisors": 30,
+          "dual_pairs": 284
+        },
+        {
+          "free": 985,
+          "unrestricted": 1197,
+          "lower": 1154,
+          "min_pairs": 169,
+          "price_histogram": [
+            [
+              1,
+              212
+            ]
+          ],
+          "y": 197,
+          "prime_divisors": 45,
+          "dual_pairs": 212
+        },
+        {
+          "free": 963,
+          "unrestricted": 1163,
+          "lower": 1154,
+          "min_pairs": 191,
+          "price_histogram": [
+            [
+              1,
+              200
+            ]
+          ],
+          "y": 237,
+          "prime_divisors": 51,
+          "dual_pairs": 200
+        }
+      ],
+      "audit": {
+        "true_pairs": 198,
+        "fake_pairs": 0,
+        "fake_with_true": 0,
+        "swaps": 396,
+        "examples": [
+          [
+            33403,
+            49963,
+            17
+          ],
+          [
+            33547,
+            50017,
+            11
+          ],
+          [
+            33601,
+            50071,
+            7
+          ]
+        ],
+        "fake_scores": [
+          470,
+          194,
+          86,
+          52
+        ],
+        "first_divisor": 7
+      }
+    },
+    {
+      "n": 123456,
+      "modulus": 30,
+      "residue_counts": [
+        [
+          1,
+          465
+        ],
+        [
+          7,
+          469
+        ],
+        [
+          11,
+          468
+        ],
+        [
+          13,
+          460
+        ],
+        [
+          17,
+          479
+        ],
+        [
+          19,
+          468
+        ],
+        [
+          23,
+          462
+        ],
+        [
+          29,
+          471
+        ]
+      ],
+      "tests": [
+        {
+          "free": 3283,
+          "unrestricted": 4403,
+          "lower": 2809,
+          "min_pairs": 0,
+          "price_histogram": [
+            [
+              1,
+              1120
+            ]
+          ],
+          "y": 43,
+          "prime_divisors": 14,
+          "dual_pairs": 1120
+        },
+        {
+          "free": 2709,
+          "unrestricted": 3381,
+          "lower": 2809,
+          "min_pairs": 100,
+          "price_histogram": [
+            [
+              1,
+              672
+            ]
+          ],
+          "y": 131,
+          "prime_divisors": 32,
+          "dual_pairs": 672
+        },
+        {
+          "free": 2433,
+          "unrestricted": 2939,
+          "lower": 2809,
+          "min_pairs": 376,
+          "price_histogram": [
+            [
+              1,
+              506
+            ]
+          ],
+          "y": 219,
+          "prime_divisors": 47,
+          "dual_pairs": 506
+        },
+        {
+          "free": 2353,
+          "unrestricted": 2821,
+          "lower": 2809,
+          "min_pairs": 456,
+          "price_histogram": [
+            [
+              1,
+              468
+            ]
+          ],
+          "y": 263,
+          "prime_divisors": 56,
+          "dual_pairs": 468
+        }
+      ],
+      "audit": {
+        "true_pairs": 465,
+        "fake_pairs": 0,
+        "fake_with_true": 0,
+        "swaps": 930,
+        "examples": [
+          [
+            41177,
+            61697,
+            103
+          ],
+          [
+            41189,
+            61709,
+            23
+          ],
+          [
+            41233,
+            61693,
+            17
+          ]
+        ],
+        "fake_scores": [
+          1087,
+          459,
+          211,
+          99
+        ],
+        "first_divisor": 7
+      }
+    },
+    {
+      "n": 200026,
+      "modulus": 30,
+      "residue_counts": [
+        [
+          1,
+          727
+        ],
+        [
+          7,
+          720
+        ],
+        [
+          11,
+          737
+        ],
+        [
+          13,
+          716
+        ],
+        [
+          17,
+          723
+        ],
+        [
+          19,
+          734
+        ],
+        [
+          23,
+          736
+        ],
+        [
+          29,
+          708
+        ]
+      ],
+      "tests": [
+        {
+          "free": 2590,
+          "unrestricted": 3419,
+          "lower": 2167,
+          "min_pairs": 0,
+          "price_histogram": [
+            [
+              1,
+              829
+            ]
+          ],
+          "y": 55,
+          "prime_divisors": 16,
+          "dual_pairs": 829
+        },
+        {
+          "free": 2119,
+          "unrestricted": 2593,
+          "lower": 2167,
+          "min_pairs": 48,
+          "price_histogram": [
+            [
+              1,
+              474
+            ]
+          ],
+          "y": 167,
+          "prime_divisors": 39,
+          "dual_pairs": 474
+        },
+        {
+          "free": 1901,
+          "unrestricted": 2245,
+          "lower": 2167,
+          "min_pairs": 266,
+          "price_histogram": [
+            [
+              1,
+              344
+            ]
+          ],
+          "y": 279,
+          "prime_divisors": 59,
+          "dual_pairs": 344
+        },
+        {
+          "free": 1857,
+          "unrestricted": 2176,
+          "lower": 2167,
+          "min_pairs": 310,
+          "price_histogram": [
+            [
+              1,
+              319
+            ]
+          ],
+          "y": 335,
+          "prime_divisors": 67,
+          "dual_pairs": 319
+        }
+      ],
+      "audit": {
+        "true_pairs": 317,
+        "fake_pairs": 0,
+        "fake_with_true": 0,
+        "swaps": 634,
+        "examples": [
+          [
+            66749,
+            99959,
+            19
+          ],
+          [
+            66923,
+            100073,
+            19
+          ],
+          [
+            67073,
+            100133,
+            11
+          ]
+        ],
+        "fake_scores": [
+          967,
+          493,
+          325,
+          285
+        ],
+        "first_divisor": 7
+      }
+    }
+  ]
+}
