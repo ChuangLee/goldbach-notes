@@ -1,0 +1,225 @@
+{
+"rows": 4856,
+"columns": 108,
+"laws": {
+"h_imag.b0": {
+"any": [
+"omega.b0",
+"omega.b1",
+"phi/4.b0",
+"sigma.b1",
+"sigma.b2",
+"(n.b1&omega.b0)",
+"(n.b1&omega.b1)"
+],
+"cross": [
+"omega.b0",
+"omega.b1",
+"phi/4.b0",
+"sigma.b1",
+"sigma.b2",
+"(n.b1&omega.b0)",
+"(n.b1&omega.b1)"
+]
+},
+"h_real.b0": {
+"any": [
+"phi/4.b0",
+"sigma.b1",
+"sigma.b3",
+"tau(n).b3"
+],
+"cross": [
+"phi/4.b0",
+"sigma.b1",
+"sigma.b3",
+"tau(n).b3"
+]
+},
+"phi/4.b0": {
+"any": [
+"h_real.b0",
+"sigma.b1",
+"sigma.b3",
+"tau(n).b3"
+],
+"cross": [
+"h_real.b0",
+"sigma.b1",
+"sigma.b3",
+"tau(n).b3"
+]
+},
+"sigma.b1": {
+"any": [
+"tau(n).b1"
+],
+"cross": [
+"tau(n).b1"
+]
+},
+"sigma.b2": {
+"any": [
+"tau(n).b2"
+],
+"cross": [
+"tau(n).b2"
+]
+},
+"sigma.b3": {
+"any": [
+"h_real.b0",
+"phi/4.b0",
+"sigma.b1",
+"tau(n).b3"
+],
+"cross": [
+"h_real.b0",
+"phi/4.b0",
+"tau(n).b1",
+"tau(n).b3"
+]
+},
+"tau(n).b0": {
+"any": [],
+"cross": []
+},
+"tau(n).b1": {
+"any": [
+"sigma.b1"
+],
+"cross": [
+"sigma.b1"
+]
+},
+"tau(n).b2": {
+"any": [
+"sigma.b2"
+],
+"cross": [
+"sigma.b2"
+]
+},
+"tau(n).b3": {
+"any": [
+"h_real.b0",
+"phi/4.b0",
+"sigma.b1",
+"sigma.b3"
+],
+"cross": [
+"h_real.b0",
+"phi/4.b0",
+"sigma.b1",
+"sigma.b3"
+]
+},
+"sigma3.b1": {
+"any": [
+"sigma.b1"
+],
+"cross": [
+"sigma.b1"
+]
+},
+"sigma3.b2": {
+"any": [
+"sigma.b2"
+],
+"cross": [
+"sigma.b2"
+]
+},
+"sigma3.b3": {
+"any": [
+"h_real.b0",
+"phi/4.b0",
+"sigma.b1",
+"sigma.b3"
+],
+"cross": [
+"h_real.b0",
+"phi/4.b0",
+"sigma.b1",
+"sigma.b3"
+]
+},
+"C(2n,n).b1": {
+"any": [],
+"cross": []
+},
+"d(n(n+1)).b1": {
+"any": [],
+"cross": []
+},
+"Inv(x^2).b0": {
+"any": [],
+"cross": []
+}
+},
+"no_law": [
+"n.b1",
+"n.b2",
+"n.b3",
+"omega.b0",
+"omega.b1",
+"h_imag.b1",
+"h_imag.b2",
+"v2(h_imag).b0",
+"v2(h_imag).b1",
+"h_real.b1",
+"h_real.b2",
+"v2(h_real).b0",
+"v2(h_real).b1",
+"phi/4.b1",
+"v2(phi).b0",
+"v2(phi).b1",
+"v2(phi).b2",
+"p(n).b0",
+"p(n).b1",
+"p(n).b2",
+"a_n(11a).b0",
+"a_n(11a).b1",
+"a_n(11a).b2",
+"a_n(37a).b0",
+"a_n(37a).b1",
+"a_n(37a).b2",
+"ord_n(2).b0",
+"ord_n(2).b1",
+"ord_n(2).b2",
+"v2(ord_n(2)).b0",
+"v2(ord_n(2)).b1",
+"v2(carmichael).b0",
+"v2(carmichael).b1",
+"v2(carmichael).b2",
+"F_n mod n.b0",
+"F_n mod n.b1",
+"C(2n,n).b2",
+"C(2n,n).b3",
+"d(n(n+1)).b2",
+"d(n(n+1)).b3",
+"Inv(x^3).b0",
+"Inv(x^3).b1",
+"Inv(x^3).b2",
+"Inv(x^5).b0",
+"Inv(x^5).b1",
+"Inv(x^5).b2",
+"Inv(x^7).b0",
+"Inv(x^7).b1",
+"Inv(x^7).b2",
+"Inv(x^n).b0",
+"Inv(x^n).b1",
+"Inv(x^n).b2",
+"Inv(2^x).b0",
+"Inv(2^x).b1",
+"Inv(2^x).b2",
+"Inv(3^x).b0",
+"Inv(3^x).b1",
+"Inv(3^x).b2",
+"Inv(x!).b0",
+"Inv(x!).b1",
+"Inv(x!).b2",
+"Inv(x^2).b1",
+"Inv(x^2).b2"
+]
+}
