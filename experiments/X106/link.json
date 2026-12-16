@@ -1,0 +1,58 @@
+{
+  "couplings": {
+    "independent": {
+      "rows": 256,
+      "first_relation": null,
+      "correlation": 0
+    },
+    "same_first_three": {
+      "rows": 32,
+      "first_relation": 2,
+      "correlation": 0
+    },
+    "same_four": {
+      "rows": 16,
+      "first_relation": 2,
+      "correlation": 1
+    },
+    "same_product": {
+      "rows": 128,
+      "first_relation": 8,
+      "correlation": 1
+    },
+    "opposite_product": {
+      "rows": 128,
+      "first_relation": 8,
+      "correlation": -1
+    }
+  },
+  "scale": "multiply by (log N/N)^2",
+  "panels": {
+    "design": {
+      "N": 4398046511104,
+      "cells": 985,
+      "signed": -31,
+      "reference": 352,
+      "cross": {
+        "independent": 0,
+        "same_first_three": 0,
+        "same_four": -10912,
+        "same_product": -10912,
+        "opposite_product": 10912
+      }
+    },
+    "holdout": {
+      "N": 17592186044416,
+      "cells": 1190,
+      "signed": -56,
+      "reference": 466,
+      "cross": {
+        "independent": 0,
+        "same_first_three": 0,
+        "same_four": -26096,
+        "same_product": -26096,
+        "opposite_product": 26096
+      }
+    }
+  }
+}

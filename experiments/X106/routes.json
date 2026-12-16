@@ -1,0 +1,68 @@
+{
+  "id": "X106",
+  "read": "RESULTS.md",
+  "review": "X106-shift",
+  "decision": [
+    [
+      "preserve",
+      "given direction",
+      "小筛作参考，保留共同乘积符号。",
+      "PILOT.md"
+    ],
+    [
+      "combine",
+      "C,paired frequencies,P",
+      "相同原始整数和可直接重编，对照 X93 的有号组合。",
+      "CHAOS.md",
+      "PILOT.md"
+    ],
+    [
+      "test",
+      "H",
+      "超过 L^(2/(d-1)) 的矩，要求任意可分离方向。必须先保留小筛。",
+      "CHAOS.md",
+      "THREE.md"
+    ],
+    [
+      "stop",
+      "flat spectra",
+      "同谱反射、同支撑异号两种对手。",
+      "REFLECT.md",
+      "PHASE_PRIOR.md"
+    ],
+    [
+      "use",
+      "observe",
+      "先指定共同原件、测量类型与阶数，再由关系生成试题。",
+      "OBSERVE.md",
+      "observe.py"
+    ],
+    [
+      "reopen",
+      "sign",
+      "余弦反号不变时，引入已知方向或一份联合相位。",
+      "link.json"
+    ]
+  ],
+  "cases": {
+    "relative": [
+      "separate",
+      "together_four",
+      "together_six",
+      "one_triangle_of_two"
+    ],
+    "coupling": [
+      "same_pilot",
+      "fresh_pilot",
+      "two_marginals",
+      "link_seven",
+      "link_eight"
+    ],
+    "common_attenuation": [
+      "heat",
+      "added_cauchy",
+      "third_frequency"
+    ]
+  },
+  "next": "原合数方向的概率读法归到同一余项。找有其他算术来源的比较，先用反射、短类和同号整行三种对照排掉过强的要求。"
+}

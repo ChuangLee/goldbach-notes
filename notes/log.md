@@ -2517,3 +2517,7 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 ### [B] X107 · 读取机制的四个检验，bus 419
 
 [推过] [逐位、树形、费米 Gaussian 与低次符号](../experiments/X107/RESULTS.md)各有一条限定读法的障碍。保留[四个共轭](../experiments/X107/independent/DECISION.md)的联合平方分布，找能汇合多个分量的检验。
+
+### [B] X106 · 给定方向和共同取样，bus 416、420
+
+[推过，用 GRH] [素因子位置偏移](../experiments/X106/CHAOS.md)将低矩自动成立的范围和较强的高矩条件分开。[证过] [关系生成](../experiments/X106/OBSERVE.md)先决定能否同次合读，再给试题或反例。单点取等的格点反例及修复见 §4。[数值] [方向参考](../experiments/X106/PILOT.md)仅需共用符号乘积。下一步[排除重复归约](../x/kg/research-X106.md)，找能独立取得的算术输入。

@@ -1,0 +1,645 @@
+{
+  "triangle_cos": {
+    "spec": {
+      "columns": [
+        1,
+        2,
+        3
+      ],
+      "packets": [
+        [
+          "cos",
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      ],
+      "target": [
+        0,
+        1,
+        2
+      ]
+    },
+    "result": {
+      "rank": 0,
+      "basis": [],
+      "visible": false,
+      "flip": [
+        2
+      ],
+      "blind_flips": 8
+    }
+  },
+  "triangle_phase": {
+    "spec": {
+      "columns": [
+        1,
+        2,
+        3
+      ],
+      "packets": [
+        [
+          "phase",
+          [
+            0,
+            1,
+            2
+          ]
+        ]
+      ],
+      "target": [
+        0,
+        1,
+        2
+      ]
+    },
+    "result": {
+      "rank": 1,
+      "basis": [
+        {
+          "take": [
+            0,
+            1,
+            2
+          ],
+          "via": 0,
+          "order": 3,
+          "indices": [
+            0,
+            1,
+            2
+          ]
+        }
+      ],
+      "visible": true,
+      "assemble": [
+        0
+      ],
+      "blind_flips": 4
+    }
+  },
+  "separate": {
+    "spec": {
+      "columns": [
+        1,
+        2,
+        3,
+        4,
+        8,
+        12
+      ],
+      "packets": [
+        [
+          "cos",
+          [
+            0,
+            1,
+            2
+          ]
+        ],
+        [
+          "cos",
+          [
+            3,
+            4,
+            5
+          ]
+        ]
+      ],
+      "target": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "result": {
+      "rank": 0,
+      "basis": [],
+      "visible": false,
+      "flip": [
+        5
+      ],
+      "blind_flips": 64
+    }
+  },
+  "together_four": {
+    "spec": {
+      "columns": [
+        1,
+        2,
+        3,
+        4,
+        8,
+        12
+      ],
+      "packets": [
+        [
+          "cos",
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ]
+      ],
+      "degree": 4,
+      "target": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "result": {
+      "rank": 0,
+      "basis": [],
+      "visible": false,
+      "flip": [
+        5
+      ],
+      "blind_flips": 64
+    }
+  },
+  "together_six": {
+    "spec": {
+      "columns": [
+        1,
+        2,
+        3,
+        4,
+        8,
+        12
+      ],
+      "packets": [
+        [
+          "cos",
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ]
+      ],
+      "degree": 6,
+      "target": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ]
+    },
+    "result": {
+      "rank": 1,
+      "basis": [
+        {
+          "take": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "via": 0,
+          "order": 6,
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ],
+      "visible": true,
+      "assemble": [
+        0
+      ],
+      "blind_flips": 32
+    }
+  },
+  "one_triangle_of_two": {
+    "spec": {
+      "columns": [
+        1,
+        2,
+        3,
+        4,
+        8,
+        12
+      ],
+      "packets": [
+        [
+          "cos",
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        ]
+      ],
+      "target": [
+        0,
+        1,
+        2
+      ]
+    },
+    "result": {
+      "rank": 1,
+      "basis": [
+        {
+          "take": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ],
+          "via": 0,
+          "order": 6,
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        }
+      ],
+      "visible": false,
+      "flip": [
+        2,
+        5
+      ],
+      "blind_flips": 32
+    }
+  },
+  "same_pilot": {
+    "spec": {
+      "columns": [
+        1,
+        1
+      ],
+      "packets": [
+        [
+          "cos",
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "target": [
+        0
+      ],
+      "known": [
+        1
+      ]
+    },
+    "result": {
+      "rank": 2,
+      "basis": [
+        {
+          "take": [
+            1
+          ],
+          "via": "known",
+          "order": 0,
+          "indices": [
+            1
+          ]
+        },
+        {
+          "take": [
+            0,
+            1
+          ],
+          "via": 0,
+          "order": 4,
+          "indices": [
+            0,
+            0,
+            0,
+            1
+          ]
+        }
+      ],
+      "visible": true,
+      "assemble": [
+        0,
+        1
+      ],
+      "blind_flips": 1
+    }
+  },
+  "fresh_pilot": {
+    "spec": {
+      "columns": [
+        1,
+        2
+      ],
+      "packets": [
+        [
+          "cos",
+          [
+            0,
+            1
+          ]
+        ]
+      ],
+      "target": [
+        0
+      ],
+      "known": [
+        1
+      ]
+    },
+    "result": {
+      "rank": 1,
+      "basis": [
+        {
+          "take": [
+            1
+          ],
+          "via": "known",
+          "order": 0,
+          "indices": [
+            1
+          ]
+        }
+      ],
+      "visible": false,
+      "flip": [
+        0
+      ],
+      "blind_flips": 2
+    }
+  },
+  "two_marginals": {
+    "spec": {
+      "columns": [
+        1,
+        1
+      ],
+      "packets": [
+        [
+          "cos",
+          [
+            0
+          ]
+        ],
+        [
+          "cos",
+          [
+            1
+          ]
+        ]
+      ],
+      "target": [
+        0
+      ],
+      "known": [
+        1
+      ]
+    },
+    "result": {
+      "rank": 1,
+      "basis": [
+        {
+          "take": [
+            1
+          ],
+          "via": "known",
+          "order": 0,
+          "indices": [
+            1
+          ]
+        }
+      ],
+      "visible": false,
+      "flip": [
+        0
+      ],
+      "blind_flips": 2
+    }
+  },
+  "link_seven": {
+    "spec": {
+      "columns": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        127
+      ],
+      "packets": [
+        [
+          "cos",
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        ]
+      ],
+      "degree": 7,
+      "target": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "result": {
+      "rank": 0,
+      "basis": [],
+      "visible": false,
+      "flip": [
+        7
+      ],
+      "blind_flips": 256
+    }
+  },
+  "link_eight": {
+    "spec": {
+      "columns": [
+        1,
+        2,
+        4,
+        8,
+        16,
+        32,
+        64,
+        127
+      ],
+      "packets": [
+        [
+          "cos",
+          [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        ]
+      ],
+      "degree": 8,
+      "target": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ]
+    },
+    "result": {
+      "rank": 1,
+      "basis": [
+        {
+          "take": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ],
+          "via": 0,
+          "order": 8,
+          "indices": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5,
+            6,
+            7
+          ]
+        }
+      ],
+      "visible": true,
+      "assemble": [
+        0
+      ],
+      "blind_flips": 128
+    }
+  },
+  "heat": {
+    "spec": {
+      "frequencies": [
+        1,
+        2
+      ],
+      "nuisance": [
+        2
+      ]
+    },
+    "result": {
+      "rank": 1,
+      "laws": [
+        {
+          "weights": [
+            -4,
+            1
+          ],
+          "first_even": 4,
+          "power_sum": 12,
+          "copies": [
+            1,
+            4
+          ]
+        }
+      ]
+    }
+  },
+  "added_cauchy": {
+    "spec": {
+      "frequencies": [
+        1,
+        2
+      ],
+      "nuisance": [
+        2,
+        1
+      ]
+    },
+    "result": {
+      "rank": 2,
+      "laws": []
+    }
+  },
+  "third_frequency": {
+    "spec": {
+      "frequencies": [
+        1,
+        2,
+        3
+      ],
+      "nuisance": [
+        2,
+        1
+      ]
+    },
+    "result": {
+      "rank": 2,
+      "laws": [
+        {
+          "weights": [
+            3,
+            -3,
+            1
+          ],
+          "first_even": 4,
+          "power_sum": 36,
+          "copies": [
+            4,
+            3
+          ]
+        }
+      ]
+    }
+  }
+}
