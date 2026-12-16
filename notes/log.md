@@ -2533,3 +2533,7 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 ### [B] X109 · 选择相位的时刻与总量，bus 422、427
 
 [推过，用 GRH 和反射标记 R] [离开原点的整批根](../experiments/X109/SIEVE.md)会检测所有固定层偏差。[推过] [总量读数](../experiments/X109/POOL.md)在最坏相位下先合并更紧，有利相位可反转。[数值] [八真四对照](../experiments/X109/RESULTS.md)同池检验。下一步[先问选择器的权限](../x/kg/research-X109.md)，新算术输入到位再开两读数条件。
+
+### [B] X111 · 把同一份整数当作本地素数来读，bus 429
+
+[推过] [按素数写值](../experiments/X111/RESULTS.md)和[黑盒识别](../experiments/X111/BLIND.md)共用[七点](../experiments/X111/prior/direction.md)与[差商](../experiments/X111/COMPILE.md)。全部位同时写入，位长 L 时成本 exp(O(√(L log L)))。下一步改变光滑命中机制。

@@ -1,0 +1,91 @@
+{
+  "id": "X111",
+  "grade": "推过",
+  "logcost": "O(sqrt(L log(2L)))",
+  "assumptions": [
+    "RH",
+    "LPP-II Thm 1.2",
+    "Younis Thm 1.3",
+    "constant dimension projective formulas on a family"
+  ],
+  "routes": [
+    {
+      "input": "nothing except L",
+      "model": "constant-free Z-SLP (+,-,*)",
+      "goal": "f(p) mod p^t for ALL p<2^L, t=poly(L)",
+      "uniformity": "nonuniform",
+      "ops": [
+        "genus 2 over p^2",
+        "7 points",
+        "smooth Jacobian",
+        "etale divided differences",
+        "candidate prime",
+        "OR of vanishing tests",
+        "two batches",
+        "sift linear combination",
+        "small prime guard",
+        "unit removal"
+      ],
+      "files": [
+        "COMPILE.md",
+        "prior/direction.md"
+      ]
+    },
+    {
+      "input": "N<2^L",
+      "model": "one residue of SLP mod N^(2L+1)",
+      "goal": "all primes and powers",
+      "ops": [
+        "p mod p^(2L+1)",
+        "radical",
+        "power sums",
+        "Newton",
+        "integer roots"
+      ],
+      "uniformity": "one random program per trial succeeds for each fixed N, verified output",
+      "files": [
+        "RESULTS.md"
+      ]
+    },
+    {
+      "input": "L and unital black box ring",
+      "model": "1,+,-,*,=",
+      "goal": "unknown finite characteristic and its complete decomposition",
+      "ops": [
+        "greedy mask or CRT bits",
+        "nonadaptive polynomial many tests",
+        "verify"
+      ],
+      "files": [
+        "BLIND.md"
+      ]
+    },
+    {
+      "input": "D, L",
+      "goal": "Legendre separation",
+      "model": "ring class polynomial discriminant",
+      "cost": "uncompressed",
+      "files": [
+        "CM.md"
+      ]
+    },
+    {
+      "input": "N, projected power queries",
+      "model": "one bit",
+      "goal": "decision to search",
+      "files": [
+        "independent/DECISION.md"
+      ]
+    },
+    {
+      "input": "average semiprime only cm bits",
+      "model": "SLP plus valuation cut",
+      "goal": "balanced separation",
+      "files": [
+        "opponent/CUT.md"
+      ]
+    }
+  ],
+  "next": "Replace smooth order by a locally checkable relation whose cost is below L[1/2].",
+  "comparison": "Unrestricted randomized factoring L[1/3], no improvement for ordinary input on this route."
+}

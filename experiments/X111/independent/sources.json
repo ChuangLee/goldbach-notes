@@ -1,0 +1,56 @@
+[
+  {
+    "url": "https://arxiv.org/pdf/1707.04919#page=11",
+    "title": "Markus Hittmeir, A reduction of integer factorization to modular tetration",
+    "part": "Theorem 6.3, Corollary 6.4 and §7, pp. 11–15",
+    "note": "原文对普通同底模叠幂给出平方自由部分的确定性归约，讨论一般分解时依赖稳定层数差。这里另取固定递推，使用其二幂阶分量，未将其换成同底叠幂。"
+  },
+  {
+    "url": "https://math.mit.edu/~drew/PrimesInP.pdf#page=5",
+    "title": "Andrew V. Sutherland, 18.095 Lecture Series in Mathematics, Lecture 8",
+    "part": "§§8.2–8.3, Algorithm 8.8 and deterministic primality testing under GRH",
+    "note": "原文讨论局部二幂阶及 GRH 下短生成集。用于模 2pq 选择小奇底数，使不同素因子响应不同。"
+  },
+  {
+    "url": "https://people.csail.mit.edu/akavia/encyclopediaHFC.pdf#page=2",
+    "title": "Adi Akavia, Learning Significant Fourier Coefficients over Finite Abelian Groups",
+    "part": "Theorem 1 and remarks 1–4, p. 2",
+    "note": "有限阿贝尔群的显著频率算法使用点查询，适用于直接给定的循环群，复杂度依赖振幅与均方根比值。差分后的函数在全群取正负一，无需频谱稀疏。"
+  },
+  {
+    "url": "https://ieee-focs.org/FOCS-2011-Papers/Quadratic%20Goldreich-Levin%20Theorems.pdf#page=6",
+    "title": "Madhur Tulsiani and Julia Wolf, Quadratic Goldreich-Levin Theorems",
+    "part": "§4.1, Picking large Fourier coefficients in derivatives, in particular Lemma 4.5",
+    "note": "原文片段。对二元向量空间上的二次相位取平移差分再找大频率。这里是未知素因子模数上的单一系数，在循环群直接除以单位即可。"
+  },
+  {
+    "url": "https://mit6875.github.io/FA23HANDOUTS/rsa-hardcore-bit.pdf#page=14",
+    "title": "Werner Alexi, Benny Chor, Oded Goldreich and Claus P. Schnorr, RSA and Rabin Functions: Certain Parts Are as Hard as the Whole",
+    "part": "Theorem 3 and its corollary, §6, p. 207",
+    "note": "特殊模数上的改造平方映射已有从单比特预测到分解的强结果。本稿换成最高二幂阶上的局部变号，允许一般奇合数与重素因子。"
+  },
+  {
+    "url": "https://www.govinfo.gov/content/pkg/GOVPUB-C13-fd35673c4e43ec42e2ae14250dd2ad38/pdf/GOVPUB-C13-fd35673c4e43ec42e2ae14250dd2ad38.pdf#page=147",
+    "title": "Public-key cryptography",
+    "part": "Appendix N, Lemma N.4.5",
+    "note": "Blum 整数的平方剩余群中平方是置换，存在唯一同群平方根。给出奇阶投影在特殊输入上的已知基线。"
+  },
+  {
+    "url": "https://people.csail.mit.edu/akavia/akaviaCrypto2009.pdf#page=1",
+    "title": "Adi Akavia, Solving Hidden Number Problem with One Bit Oracle and Advice",
+    "part": "Abstract and introduction",
+    "note": "单比特隐藏数学习的直接对照，查询给生成元的幂次并使用建议。此处可任选平方乘子，先由差分进入整个加法群后再读频率。"
+  },
+  {
+    "url": "https://opencryptology.org/2020/812/versions/20200928T111603Z.pdf#page=1",
+    "title": "Generically Speeding-Up Repeated Squaring is Equivalent to Factoring: Sharp Thresholds for All Generic-Ring Delay Functions",
+    "part": "Abstract, generic-ring model and assumptions",
+    "note": "考察一般环模型中的顺序加速门槛。本稿的首种读数用标准代表的半圈比较，递推长度也不等于位操作成本。"
+  },
+  {
+    "url": "https://arxiv.org/abs/2610.28338",
+    "title": "Unconditional Subexponential Arithmetic Circuits for Positive Factorial Multiples",
+    "part": "Abstract, prime coverage and positive integer circuit construction",
+    "note": "前例对全部素数做覆盖，再通过重复平方补赋值。这里要保留不同素数处不同的二幂分量，使同一个读数直接分离两处。"
+  }
+]

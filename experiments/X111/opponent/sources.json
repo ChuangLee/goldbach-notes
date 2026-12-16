@@ -1,0 +1,32 @@
+[
+  {
+    "url": "https://eprint.iacr.org/2010/047.pdf",
+    "title": "Daniel R. L. Brown, Lower Bounds for Straight Line Factoring",
+    "part": "2010-05-31 版，pp. 1, 7, 9–10，§§1.1、5.1，式 (5) 及附录 A",
+    "note": "核读索引中的原页。输入无关单整数、末次 gcd、固定分布及 Λ(n,μ) 是 K=1 的直接前例。本文从可自适应读部分输入位的程序反推一个整数，并允许阈值赋值。"
+  },
+  {
+    "url": "https://arxiv.org/pdf/1307.0398",
+    "title": "Jean Bourgain, Prescribing the binary digits of primes, II",
+    "part": "§2，(2.2)，Lemmas 1、3、4，§5 (5.2)–(5.3)",
+    "note": "全长掩码用离散傅里叶一范数，低半段掩码用奇约分分母上的余弦积和。这里只借这两项界，另对乘积 pq 中每个 p 的例外和 q 的上界筛作处理。"
+  },
+  {
+    "url": "https://terrytao.wordpress.com/2015/01/29/254a-supplement-5-the-linear-sieve-and-chens-theorem-optional/",
+    "title": "Terence Tao, 254A, Supplement 5: The linear sieve and Chen’s theorem (optional)",
+    "part": "Theorem 2，式 (12)",
+    "note": "上界余项只需平方自由 d 的绝对残差总和。权 W(u/P)f(pu) 非负，对奇素数用密度 1/ℓ，筛界取 D 的固定小次幂。"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2610.28338",
+    "title": "Liang Zhang, Unconditional Subexponential Arithmetic Circuits for Positive Factorial Multiples",
+    "part": "§3、§5 Proposition 5.1 及其证明",
+    "note": "X110 已核读。取有理分支并保留全部非零测试可得素数覆盖证书。此次改为按素数多数赋值分支，并要求同时保有命中和漏过。"
+  },
+  {
+    "url": "https://dspace.mit.edu/entities/publication/5fdbc9a1-3c67-4d3c-b0d0-e40660c5f6d4",
+    "title": "Adi Shamir, Factoring Numbers in O(log n) Arithmetic Steps",
+    "part": "馆藏摘要，另对照 Brown 附录 A",
+    "note": "计数容许巨大整数和整除取整。本文只允许模环单位逆和除幂测试，不含普通代表取整。"
+  }
+]

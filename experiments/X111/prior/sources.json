@@ -1,0 +1,74 @@
+[
+  {
+    "url": "https://math.dartmouth.edu/~carlp/PDF/paper129.pdf#page=2",
+    "title": "H. W. Lenstra Jr., J. Pila and C. Pomerance, A hyperelliptic smoothness test, II",
+    "part": "pp. 105–106, Theorems 1.1–1.2",
+    "note": "1.2 覆盖任意奇素幂 Q，六次模型在 Q²±Q^{3/2}/9 除至多 28√Q 个阶外各有至少 Q^{11/2}/(48000(log Q)²(log log Q)²) 份。1.1 的五次式只支持素域。"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2610.28338#page=4",
+    "title": "Liang Zhang, Unconditional Subexponential Arithmetic Circuits for Positive Factorial Multiples",
+    "part": "Theorem 1.2，Theorem 2.1 引 LPP I (1993) Theorem 1.3，§§3–6",
+    "note": "无条件短窗长至少 x^{3/5}，光滑阈值 exp(O((log x)^{2/3}(log log x)^{1/3}))。有理分支和五次标记给非一致阶乘倍数上界，未由倍数直接反查特征。"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2610.36588#page=3",
+    "title": "Liang Zhang, Square-root logarithmic bounds for the arithmetic complexity of factorial multiples",
+    "part": "Theorems A–B，§4 Propositions 4.3–4.4",
+    "note": "固定无零半平面下同起点、h≥x^{3/4} 的光滑数渐近，主项线性于 h，误差相对 O(1/u)，可相减取固定常数倍的短窗。阶乘倍数存在与逐素数解码是两个输出。"
+  },
+  {
+    "url": "https://manypoints.org/upload/1369548137.pdf#page=1",
+    "title": "Karl Rökaeus, Computer Search for Curves with Many Points among Unramified Covers of Genus 2 Curves over F5, F7, F9 and F11",
+    "part": "p. 1, The method, Attaching an unramified cover to a subgroup of the class group",
+    "note": "指数 d 子群对应次数 d 的非分歧覆盖。基点差落入该子群的点完全分裂，覆盖属 d(g−1)+1。这里只借覆盖的存在性计数。"
+  },
+  {
+    "url": "https://arxiv.org/pdf/math/0105182#page=17",
+    "title": "Kamal Khuri-Makdisi, Linear algebra algorithms for divisors on an algebraic curve",
+    "part": "§§3–4，Theorem/Algorithm 4.1，Proposition/Algorithm 4.3",
+    "note": "用函数空间与线性代数处理除子类相等和负和。固定属、显式六次模型、给定有理点时底域只需有限次线性计算，分式可去除逆元接口。"
+  },
+  {
+    "url": "https://arxiv.org/pdf/1102.2349#page=5",
+    "title": "Christophe Arene, David Kohel and Christophe Ritzenthaler, Complete addition laws on abelian varieties",
+    "part": "Definition 2.1，Proposition 2.2，Lemma 2.4 及 Theorem 2.6 前一段",
+    "note": "适当对称嵌入具有有限完备双二次加法律族。使用全族在有理函数域上固定后缩基底开集，并在射影二次坐标上预排 t。"
+  },
+  {
+    "url": "https://eccc.weizmann.ac.il/report/2025/107/download/#page=18",
+    "title": "Justin Oh and Ronen Shaltiel, Extractors for Samplable Distributions from the Two-Source Extractor Recipe",
+    "part": "Theorem 3.7, PRGs from hardness assumptions [IW97]",
+    "note": "若 E 对指数规模电路困难，有 O(log s) 位种子、误差 1/s、规模 s 的统一多项式时间发生器。这里同时命中所有固定单素数、双素数或一阶提升条件，需要另列该计算复杂性假设。"
+  },
+  {
+    "url": "https://eprint.iacr.org/2010/047.pdf#page=1",
+    "title": "Daniel R. L. Brown, Lower Bounds for Straight Line Factoring",
+    "part": "§1.1, p. 1",
+    "note": "单段与输入无关的直线程序及末次 gcd。公共多输出表分离全部素数、读未知特征和一重消失是不同的要求。"
+  },
+  {
+    "url": "https://crypto.ethz.ch/publications/files/MauRau07.pdf#page=6",
+    "title": "Ueli Maurer and Dominik Raub, Black-Box Extension Fields and the Inexistence of Field-Homomorphic One-Way Permutations",
+    "part": "§2.2, The Black-box Model",
+    "note": "模型直接给出特征 p，侧重从扩域提取降到基域提取。本文只给位长上界。"
+  },
+  {
+    "url": "https://arxiv.org/pdf/1502.06374#page=8",
+    "title": "Alexandre Borovik and Şükrü Yalçınkaya, Adjoint Representations of Black Box Groups PSL₂(F_q)",
+    "part": "Abstract，§3 Theorem 3.1",
+    "note": "摘要处理未知域上的群时给全局指数。3.1 黑盒域的构造性识别使用已知特征 p。"
+  },
+  {
+    "url": "https://www.jmilne.org/math/CourseNotes/AVc.pdf#page=98",
+    "title": "J. S. Milne, Abelian Varieties, course notes",
+    "part": "Jacobian varieties, Proposition 2.3, p. 98",
+    "note": "曲线到雅可比的 Abel 映射是闭浸入。用来保证固定曲线上移动标记点的微分不消失。"
+  },
+  {
+    "url": "https://stacks.math.columbia.edu/tag/0BFH",
+    "title": "The Stacks Project, Abelian varieties",
+    "part": "Lemma 39.9.9 (0BFH)",
+    "note": "底域可逆的整数倍乘为 étale，切映射单射。故 M 的素因子均小于 p 时保留一阶消失。"
+  }
+]

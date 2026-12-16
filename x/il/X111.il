@@ -1,0 +1,9 @@
+> X111 : 七点在平方扩域中构造亏格二群并计关系，居中光滑阶开四次根读出未知素特征 | fact:X111-prime.prime | src:experiments/X111/prior/direction.md
+> X111 : 在有限挠点列上用多元差商的满列子式给关系为真的一侧，坐标差给另一侧 | fact:X111-prime.test | src:experiments/X111/COMPILE.md
+> X111 : 从一份加减乘程序按素数写出任意小电路给的局部值，精度达位长多项式 | fact:X111-prime.write | src:experiments/X111/COMPILE.md
+> X111 : 写每个素数自己的值，一次模高幂后用牛顿恒等式给所有素因子 | fact:X111-prime.readback | src:experiments/X111/RESULTS.md
+> X111 : 只在环里给一和判零，仍能恢复正特征及其分解，预列多项式个测试 | fact:X111-prime.blind | src:experiments/X111/BLIND.md
+> X111 : 可以逐个素数指定阶乘倍数的赋值，商同阶乘互素 | fact:X111-prime.exact | src:experiments/X111/RESULTS.md
+> X111 : 复乘类数超过整个平方域后，整层碰撞精确读出惰性 | fact:X111-prime.cm | src:experiments/X111/CM.md
+> X111 : 保留奇阶部分的位置经递推固定，读一位足以分解 | fact:X111-prime.power | src:experiments/X111/independent/DECISION.md
+> X111 : 读取少量原始乘积位自适应分解仍须一次赋值阈值分隔 | fact:X111-prime.cut | src:experiments/X111/opponent/CUT.md
