@@ -25,7 +25,7 @@
   "Lichtman function field Goldbach twin primes F_q[t] proof 2026 integer analogue obstruction"
  ],
  "scope": "四次 extended 检索，2026-12-15。Lichtman 2612.01398 读了 pdftotext 全文的 p.1–2 与 §4–5 标题行；2612.04463、2606.14804、2608.02381 由子代理读 HTML。图谱侧读了 x/rev summary/final/laws/adversary、R19–R24 的 il、holes.json、findings.jsonl、think blind。",
- "next": "在整数上找求导坐标的替身：一族把 n 分类的映射，使每一类内 μ 是低导子特征的迹，且类的个数不超过 N^{1/2-η}。先在 MF 世界里读它。",
+ "next": "STcouple：跨行耦合的辅助整数，先在 MF 世界里读。并行核 R24 的 H1。",
  "facts": [
   {
    "id": "one-atom",
@@ -158,7 +158,7 @@
   {
    "id": "counter-world-material",
    "relation": "lead",
-   "statement": "[灵感] 反证方向给放大器原料：假设 N 是反例，则每个 N−p 都是合数，都有不超过 √N 的素因子，素数首端的单点问题消失。要造的是一个辅助整数，它被这些强制出现的小因子整除的总重数超过它的大小。",
+   "statement": "[灵感] 反证方向给放大器原料：假设 N 是反例，则每个 N−p 都是合数，都有不超过 √N 的素因子，素数首端的单点问题消失。要造的是一个辅助整数，它被这些强制出现的小因子整除的总重数超过它的大小。 〔R25 续：重数一的版本落回一阶矩恒等式，[数值][推过]，见 experiments/R25/RESULTS.md §1；只剩跨行耦合的版本 STcouple。〕",
    "scope": "R24 结论 1 的反面；R19 未执行的 Stepanov 张量动作。",
    "locator": "experiments/R24/RESULTS.md §0；x/il/R19.il L8",
    "sources": [
@@ -172,10 +172,36 @@
   },
   {
    "id": "crossing-positivity",
-   "relation": "lead",
-   "statement": "[灵感] 价格 LP 已经是自举的正性一半。缺的交叉方程是反射 n↔N−n：对同一张对权表同时加两侧的筛读数与 Gram 正定。这正是 holes.json 里『双侧世界 0 个、没有提升』那一格。",
+   "relation": "rejected",
+   "statement": "[灵感] 价格 LP 已经是自举的正性一半。缺的交叉方程是反射 n↔N−n：对同一张对权表同时加两侧的筛读数与 Gram 正定。这正是 holes.json 里『双侧世界 0 个、没有提升』那一格。 〔R25 续：二次层关闭。真集合世界自动满足二次正性，x/rev/gen/R4/two.py。〕",
    "scope": "x/kg/holes.json worlds.note。",
    "locator": "x/kg/holes.json；知乎回答『共形自举』段",
+   "sources": [
+    "paper:Zhihu-stepanov-common"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "antidiagonal",
+   "relation": "boundary",
+   "statement": "[证过] 支在一条反对角线 n+m=N 上的矩阵算子范数等于最大项，xx^T 的特征值是 π(N)。单个中心在谱上占 1/π(N)。逐点对平均的困难就是这个比值。",
+   "scope": "部分置换型矩阵的奇异值。",
+   "locator": "notes/58-difficulty-map.md §3 P2",
+   "sources": [
+    "paper:Zhihu-stepanov-common"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "stmass",
+   "relation": "boundary",
+   "statement": "[数值][推过] A_N=∏(N−p) 的小素数对数质量由 I 型数据定到每行 .01 nat；素数行占大段 18%–58%。反例世界只需把 √N 光滑行的个数改动相对 (log N)^-2。",
+   "scope": "N=2^20、2^22、2042040、4084080、4194302。",
+   "locator": "experiments/R25/RESULTS.md §1",
    "sources": [
     "paper:Zhihu-stepanov-common"
    ],
