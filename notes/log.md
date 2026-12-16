@@ -2433,3 +2433,7 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 ### [A] R28 · RH 证明无 λ 的代数来源，Mellin 配对证伪，bus 381
 
 [指针] [结果](../experiments/R28/RESULTS.md)。
+
+### [A] R29 · 低导子符号搜索：模仿 λ 的特征，粗糙数上归零，bus 383
+
+[指针] [结果](../experiments/R29/RESULTS.md)。
