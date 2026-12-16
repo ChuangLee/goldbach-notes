@@ -1,0 +1,229 @@
+{
+  "id": "X95-rank",
+  "date": "2026-12-16",
+  "question": "同一套短除数权作用于所有行，消去合数还至少要容纳多少平方类方向？两套边际相等时哪一步能区分真实子表？",
+  "targets": [
+    "X95",
+    "X41",
+    "X54",
+    "X87",
+    "rev:R0"
+  ],
+  "aliases": [
+    "算术张量几何",
+    "反例放大",
+    "同一整数",
+    "平方类",
+    "二次特征",
+    "全窗短除数权",
+    "局部损失",
+    "混合奇偶",
+    "simultaneous adelic comparison",
+    "quadratic character columns",
+    "square classes",
+    "truncated Möbius weights",
+    "minimum rank over GF(2)"
+  ],
+  "queries": [
+    "Arithmetic tensor geometry simultaneous adelic comparison height losses tensor powers one law",
+    "Goldbach parity problem deterministic methods to find primes parity of prime-counting function",
+    "square classes quadratic characters number field sieve independent columns kernel",
+    "GRH prime sums quadratic characters uniform conductor",
+    "Goldbach paired Jacobsthal prime support inverse large sieve"
+  ],
+  "scope": "同一二倍窗。A_N 是 N−x 为真素数的行，子表不重，中心可见。把最小合数秩、压缩后的可见性和逐偶数非消失分开。",
+  "next": "把全子表逐行消元放宽到只消整张真实表的合数和。用公共的 3q 互换对齐新读数，找同一交换同时满足不了的条件。",
+  "facts": [
+    {
+      "id": "simultaneous",
+      "grade": "灵感",
+      "relation": "analogy",
+      "statement": "两种误差同时出现与每个素处一份分布供所有张量和尺度共用，启发固定同一套权对付全部真实子表。已相等的边际做外积仍相等。",
+      "locator": "research-X95 开头与树，R30 §§1–3",
+      "sources": [
+        "kg:research-X95",
+        "fact:R25-difficulty.counter-world-material",
+        "paper:Zhihu-ATG-why",
+        "paper:X45-atg",
+        "paper:X50-sim",
+        "paper:ATG-two-errors"
+      ]
+    },
+    {
+      "id": "balanced",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "N=1648552 的两张 20980 行真子表，整除计数直到 1050 及预定 183 列二次特征的各自汇总奇偶全部相同，双素为 2372 和 0。用 185 组中的 96 组公共 3q 互换修平后者。",
+      "locator": "checks.json 第一个中心，tests.balance、E2、F2",
+      "sources": [
+        "kg:research-X95",
+        "fact:X54-table.example",
+        "fact:X87-joint.cube"
+      ]
+    },
+    {
+      "id": "control",
+      "grade": "数值",
+      "relation": "boundary",
+      "statement": "同址相乘后投影为 9e94 对 0000。只在模 210 同类内错配标签，零对表读成 8acc。允许看映射再选表，八个真素数行能合成零。",
+      "locator": "checks.json tests.F2.rotated、E2.adaptive_zero、simple_split",
+      "sources": [
+        "fact:X95-rank.balanced",
+        "kg:research-X95",
+        "fact:X44-audit.signs"
+      ]
+    },
+    {
+      "id": "filter",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "在模二平方类上，用平方自由短因子个数的奇偶先消掉有大素因子的合数，再商掉小奇素数，等于保留所有素数行的独有坐标。",
+      "locator": "RESULTS §1 式 (1)",
+      "sources": [
+        "kg:research-X95",
+        "fact:X41-words.quotient",
+        "fact:X54-table.model",
+        "paper:X54-p"
+      ]
+    },
+    {
+      "id": "minimum",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "对全部 f(1)=1 的二元线性短权取合数平方类最小秩。令 K 为不超过根号 X 的奇素数个数。全奇数窗为 K−O(1)，在 [1.50X,1.65X] 中几乎所有偶数的真素数地址上为 (1+o(1))K。",
+      "locator": "RESULTS §§2–3，X54 HEIGHT §5",
+      "sources": [
+        "fact:X95-rank.filter",
+        "kg:research-X95",
+        "kg:research-X54",
+        "paper:X54-a6"
+      ]
+    },
+    {
+      "id": "certificate",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "每组短因子集合异或仅剩 1，任意横截独立。三套真地址的最小秩区间为 [106,167]、[55,96]、[260,307]。单平方的模 3 阻塞可用额外一次素因子解除。",
+      "locator": "certificates.json、check.py certify、RESULTS §5",
+      "sources": [
+        "fact:X95-rank.minimum",
+        "kg:research-X95"
+      ]
+    },
+    {
+      "id": "random",
+      "grade": "推过",
+      "relation": "component",
+      "statement": "用 GRH。先固定含素数的子表，再从 X^6 到 2X^6 独立选 K+k=o(X) 个均匀素模，压缩后漏表概率至多 (1+o(1))2^(−k)。",
+      "locator": "RESULTS §4，数域筛先例和素数和的导子依赖",
+      "sources": [
+        "fact:X95-rank.filter",
+        "paper:X95-blp",
+        "paper:X95-lv",
+        "paper:X95-gz"
+      ]
+    },
+    {
+      "id": "limit",
+      "grade": "推过",
+      "relation": "boundary",
+      "statement": "无标记奇偶世界删光素数时所有余行均被投到零。每个中心的非消失仍需算术输入。成对剩余类避让及逆大筛的假设与最小秩不同。",
+      "locator": "research-X95 末节，R27、R29、R30",
+      "sources": [
+        "kg:research-X95",
+        "fact:R25-difficulty.one-atom",
+        "paper:X95-salazar",
+        "paper:X95-weeks",
+        "paper:X95-gh"
+      ]
+    },
+    {
+      "id": "leads",
+      "grade": "灵感",
+      "relation": "lead",
+      "statement": "检索过版本、应用、计数奇偶与成对筛。仅题录与片段的条目留作不同前提的入口。",
+      "locator": "reading_log.pending",
+      "sources": [
+        "paper:X95-lead-1",
+        "paper:X95-lead-2",
+        "paper:X95-lead-3",
+        "paper:X95-lead-4",
+        "paper:X95-lead-5",
+        "paper:X95-lead-6",
+        "paper:X95-lead-7",
+        "paper:X95-lead-8",
+        "paper:X95-lead-9",
+        "paper:X95-lead-10",
+        "paper:X95-lead-11",
+        "paper:X95-lead-12",
+        "paper:X95-lead-13",
+        "paper:X95-lead-14",
+        "paper:X95-lead-15",
+        "paper:X95-lead-16",
+        "paper:X95-lead-17",
+        "paper:X95-lead-18",
+        "paper:X95-lead-19",
+        "paper:X95-lead-20",
+        "paper:X95-lead-21",
+        "paper:X95-lead-22",
+        "paper:X95-lead-23",
+        "paper:X95-lead-24"
+      ]
+    }
+  ],
+  "reading_log": {
+    "read": [
+      "paper:X95-blp",
+      "paper:X95-lv",
+      "paper:X95-gz",
+      "paper:X95-salazar",
+      "paper:X95-weeks",
+      "paper:X95-gh"
+    ],
+    "reused": [
+      "paper:Zhihu-ATG-why",
+      "paper:X45-atg",
+      "paper:X50-sim",
+      "paper:X54-p",
+      "paper:X54-a6",
+      "paper:ATG-two-errors"
+    ],
+    "pending": [
+      "paper:X95-lead-1",
+      "paper:X95-lead-2",
+      "paper:X95-lead-3",
+      "paper:X95-lead-4",
+      "paper:X95-lead-5",
+      "paper:X95-lead-6",
+      "paper:X95-lead-7",
+      "paper:X95-lead-8",
+      "paper:X95-lead-9",
+      "paper:X95-lead-10",
+      "paper:X95-lead-11",
+      "paper:X95-lead-12",
+      "paper:X95-lead-13",
+      "paper:X95-lead-14",
+      "paper:X95-lead-15",
+      "paper:X95-lead-16",
+      "paper:X95-lead-17",
+      "paper:X95-lead-18",
+      "paper:X95-lead-19",
+      "paper:X95-lead-20",
+      "paper:X95-lead-21",
+      "paper:X95-lead-22",
+      "paper:X95-lead-23",
+      "paper:X95-lead-24"
+    ]
+  },
+  "reading_notes": {
+    "excluded": [
+      "重复相等的边际不能造成新的区别。",
+      "大素模的随机列不等于小导子特征。",
+      "逐行开放全部短标签可直接试除。"
+    ],
+    "pending": [
+      "全体短权最小平方类秩的其他前例。",
+      "只消整体合数和时的解析估计和固定中心的非消失。"
+    ]
+  }
+}

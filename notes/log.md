@@ -2441,3 +2441,8 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 ### [A] R30 · 算术张量几何的账本对符号盲，bus 386
 
 [指针] [结果](../experiments/R30/RESULTS.md)。
+
+### [B] X95 · 先让两套边际都相同，bus 385、387
+
+[数值] [知乎回答与全树](../x/kg/research-X95.md)接 [A] R30。每表 20980 行，1050 个整除计数和 183 个特征奇偶逐一相同，双素 2372 对 0。公共 3q 交换修平边际，同址乘后仍可分，组内错位会误报。[机器输入](../experiments/X95/checks.json)。
+[推过] [全部短权的最小合数平方类秩](../experiments/X95/RESULTS.md)在全奇窗为 K−O(1)，几乎所有中心为 (1+o(1))K，K 为根号以内奇素数数目。下一步只消真表的合数总和，试让同一组交换不能同时修复两项。
