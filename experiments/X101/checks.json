@@ -1,0 +1,333 @@
+{
+  "mixed": {
+    "target": 16777216,
+    "mixed": 16777216,
+    "axes": [
+      {
+        "columns": [
+          5,
+          9,
+          13,
+          6,
+          10,
+          14,
+          7,
+          11,
+          15
+        ],
+        "three": [
+          5,
+          10,
+          15
+        ],
+        "odd_row_pair": [
+          0,
+          1
+        ],
+        "self_tensor": 16916514,
+        "projections": [
+          [
+            1,
+            9,
+            0
+          ],
+          [
+            2,
+            45,
+            0
+          ],
+          [
+            3,
+            165,
+            0
+          ],
+          [
+            4,
+            495,
+            0
+          ],
+          [
+            5,
+            1287,
+            0
+          ],
+          [
+            6,
+            3003,
+            0
+          ],
+          [
+            7,
+            6435,
+            0
+          ],
+          [
+            8,
+            12870,
+            0
+          ]
+        ]
+      },
+      {
+        "columns": [
+          1,
+          2,
+          3,
+          4,
+          8,
+          12,
+          5,
+          10,
+          15
+        ],
+        "three": [
+          1,
+          2,
+          3
+        ],
+        "odd_row_pair": [
+          0,
+          3
+        ],
+        "self_tensor": 16812168,
+        "projections": [
+          [
+            1,
+            9,
+            0
+          ],
+          [
+            2,
+            45,
+            0
+          ],
+          [
+            3,
+            165,
+            0
+          ],
+          [
+            4,
+            495,
+            0
+          ],
+          [
+            5,
+            1287,
+            0
+          ],
+          [
+            6,
+            3003,
+            0
+          ],
+          [
+            7,
+            6435,
+            0
+          ],
+          [
+            8,
+            12870,
+            0
+          ]
+        ]
+      }
+    ],
+    "minimum": 9
+  },
+  "permutations": {
+    "total": 5040,
+    "valid": 168,
+    "valid_iff_linear": true
+  },
+  "dual": [
+    {
+      "d": 2,
+      "C": 2,
+      "point_gap": "1",
+      "error": "1/2",
+      "fixed_binary_ratio": "2",
+      "tal_two_levels": 4
+    },
+    {
+      "d": 3,
+      "C": 3,
+      "point_gap": "2/3",
+      "error": "1/3",
+      "fixed_binary_ratio": "8/3",
+      "tal_two_levels": 5
+    },
+    {
+      "d": 4,
+      "C": 6,
+      "point_gap": "1/3",
+      "error": "1/6",
+      "fixed_binary_ratio": "8/3",
+      "tal_two_levels": 6
+    },
+    {
+      "d": 5,
+      "C": 10,
+      "point_gap": "1/5",
+      "error": "1/10",
+      "fixed_binary_ratio": "16/5",
+      "tal_two_levels": 7
+    },
+    {
+      "d": 6,
+      "C": 20,
+      "point_gap": "1/10",
+      "error": "1/20",
+      "fixed_binary_ratio": "16/5",
+      "tal_two_levels": 8
+    },
+    {
+      "d": 7,
+      "C": 35,
+      "point_gap": "2/35",
+      "error": "1/35",
+      "fixed_binary_ratio": "128/35",
+      "tal_two_levels": 9
+    },
+    {
+      "d": 8,
+      "C": 70,
+      "point_gap": "1/35",
+      "error": "1/70",
+      "fixed_binary_ratio": "128/35",
+      "tal_two_levels": 10
+    },
+    {
+      "d": 9,
+      "C": 126,
+      "point_gap": "1/63",
+      "error": "1/126",
+      "fixed_binary_ratio": "256/63",
+      "tal_two_levels": 11
+    },
+    {
+      "d": 10,
+      "C": 252,
+      "point_gap": "1/126",
+      "error": "1/252",
+      "fixed_binary_ratio": "256/63",
+      "tal_two_levels": 12
+    },
+    {
+      "d": 11,
+      "C": 462,
+      "point_gap": "1/231",
+      "error": "1/462",
+      "fixed_binary_ratio": "1024/231",
+      "tal_two_levels": 13
+    },
+    {
+      "d": 12,
+      "C": 924,
+      "point_gap": "1/462",
+      "error": "1/924",
+      "fixed_binary_ratio": "1024/231",
+      "tal_two_levels": 14
+    },
+    {
+      "d": 13,
+      "C": 1716,
+      "point_gap": "1/858",
+      "error": "1/1716",
+      "fixed_binary_ratio": "2048/429",
+      "tal_two_levels": 15
+    },
+    {
+      "d": 14,
+      "C": 3432,
+      "point_gap": "1/1716",
+      "error": "1/3432",
+      "fixed_binary_ratio": "2048/429",
+      "tal_two_levels": 16
+    },
+    {
+      "d": 15,
+      "C": 6435,
+      "point_gap": "2/6435",
+      "error": "1/6435",
+      "fixed_binary_ratio": "32768/6435",
+      "tal_two_levels": 17
+    },
+    {
+      "d": 16,
+      "C": 12870,
+      "point_gap": "1/6435",
+      "error": "1/12870",
+      "fixed_binary_ratio": "32768/6435",
+      "tal_two_levels": 18
+    }
+  ],
+  "terminals": [
+    {
+      "t": 1,
+      "coverage": [
+        0,
+        2,
+        3,
+        3
+      ],
+      "rows": 12,
+      "F": "2/3",
+      "A": "1",
+      "gain": "3/2"
+    },
+    {
+      "t": 2,
+      "coverage": [
+        0,
+        4,
+        7,
+        9
+      ],
+      "rows": 36,
+      "F": "4/9",
+      "A": "1",
+      "gain": "9/4"
+    },
+    {
+      "t": 3,
+      "coverage": [
+        0,
+        8,
+        15,
+        21
+      ],
+      "rows": 84,
+      "F": "8/21",
+      "A": "1",
+      "gain": "21/8"
+    },
+    {
+      "t": 4,
+      "coverage": [
+        0,
+        16,
+        31,
+        45
+      ],
+      "rows": 180,
+      "F": "16/45",
+      "A": "1",
+      "gain": "45/16"
+    },
+    {
+      "t": 5,
+      "coverage": [
+        0,
+        32,
+        63,
+        93
+      ],
+      "rows": 372,
+      "F": "32/93",
+      "A": "1",
+      "gain": "93/32"
+    }
+  ]
+}

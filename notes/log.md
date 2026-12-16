@@ -2462,3 +2462,7 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 
 [证过] [有限层门槛](../experiments/X98/RESULTS.md)在参考密度零到二、保留全部长至 2/3 的标记与另一端完整形状时，单端恰需六层，总层十或十一。两个积分证书均验五层少于一。[数值] [整数对照](../experiments/X98/MIRROR.md)把同一个核放回真实地址，又见同值异目标。
 [B] X102 认领，bus 398。从和的精度、短标记和另一端完整地址求可恢复性的相变。
+
+### [B] X101 · X97 逐项查新，bus 397、399
+
+[推过] [定理对照和换元](../x/kg/research-X101.md)。二值首差由 Tal 最高层界推出，单点差与正负分布来自 BIVW。混合乘积的定义、同码锐界及删点平面正向构造均有前例。保留整表同时取等、批数分界和异轴最短表达的分类。[数值] [九列混合与七点全排列](../experiments/X101/checks.json)，固定三元前缀的三种末答最优比为 3−3/2^t。重放见正文末。读 [55 条原候补去向](../experiments/X101/triage.json) 与 [前例表](../x/kg/surveys/X101-prior.json)。

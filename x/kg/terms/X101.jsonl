@@ -1,0 +1,4 @@
+["term:audit101","json",[],"同码与异码、单点对偶和三末答的复算",{"file":"experiments/X101/checks.json","sha256":"9df68bec93c6825fe9351869d83d097a9b18e0fcb016876e8fb899d662f46611"},null,["X101","X97"]]
+["term:prior101","json",[],"X97 五十五条候补的实际查阅层级与去向",{"file":"experiments/X101/triage.json","sha256":"cf7805627c931904f683ff5a2954197b090bbd3a07ecd929a422c9958cca10c9"},null,["X101","X97"]]
+["term:mixed101","take",["term:audit101"],"九列混合乘积和单块二正交条件",["mixed"],"两轴位置相同，核对各自最低表示和混合目标",["X101","X97"]]
+["term:three101","take",["term:audit101"],"固定 t 问三元前缀，三种选择的最大覆盖及可达性",["terminals"],"同一表可查多个末答，不能换成每问重置",["X101","X97"]]

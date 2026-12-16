@@ -1,0 +1,346 @@
+{
+  "source": "survey:X97-tools",
+  "date": "2026-12-16",
+  "scope": "逐卡标出实际读到哪一层。原文只表示读过相关条文，分路来源仍标 secondary。同稿按题名或版本归并，不作独立证据。",
+  "counts": {
+    "原文": 18,
+    "同稿": 8,
+    "定义": 1,
+    "待取全文": 4,
+    "摘要": 18,
+    "条目": 5,
+    "目录": 1
+  },
+  "cards": [
+    {
+      "old": "paper:X97-lead-1",
+      "checked": "paper:X101-zhang",
+      "level": "原文",
+      "note": "旧卡链接未通，另读同题预印本，定理 4 直接给出取等构造。"
+    },
+    {
+      "old": "paper:X97-lead-2",
+      "checked": "paper:X101-a39",
+      "level": "同稿",
+      "note": "X97-mp 的作者页面。组件复合改变了待判别对象。"
+    },
+    {
+      "old": "paper:X97-lead-3",
+      "checked": "paper:X101-a13",
+      "level": "原文",
+      "note": "借事件估计区分优势，另有条件等价假设。"
+    },
+    {
+      "old": "paper:X97-lead-4",
+      "checked": "paper:X101-a14",
+      "level": "原文",
+      "note": "局部哈希与种子访问的定义。"
+    },
+    {
+      "old": "paper:X97-lead-5",
+      "checked": "paper:X101-a2",
+      "level": "原文",
+      "note": "单元点误差与对均匀的比较，未指定全部较低阶偏差为零。"
+    },
+    {
+      "old": "paper:X97-lead-6",
+      "checked": "paper:X101-a40",
+      "level": "定义",
+      "note": "给定错误率求查询数。"
+    },
+    {
+      "old": "paper:X97-lead-7",
+      "checked": "paper:X101-bai",
+      "level": "原文",
+      "note": "作者站论文定理 10.1 明列任意两随机函数的两种范数。"
+    },
+    {
+      "old": "paper:X97-lead-8",
+      "checked": "paper:X101-a15",
+      "level": "原文",
+      "note": "近最大决策树的伪随机性。"
+    },
+    {
+      "old": "paper:X97-lead-9",
+      "checked": "paper:X101-r14",
+      "level": "同稿",
+      "note": "正文标注 arXiv:1511.02513，与 14 同稿。"
+    },
+    {
+      "old": "paper:X97-lead-10",
+      "checked": "paper:X101-a12",
+      "level": "待取全文",
+      "note": "仅有摘要及固定点反例片段，查条件等价的修订。"
+    },
+    {
+      "old": "paper:X97-lead-11",
+      "checked": "paper:X101-r11",
+      "level": "摘要",
+      "note": "实函数稀疏性测试，代价与原问题的读表比值有别。"
+    },
+    {
+      "old": "paper:X97-lead-12",
+      "checked": "paper:X101-a18",
+      "level": "摘要",
+      "note": "计算型函数复合问题。"
+    },
+    {
+      "old": "paper:X97-lead-13",
+      "checked": "paper:X101-r13",
+      "level": "摘要",
+      "note": "自适应数据分析的泛化误差。"
+    },
+    {
+      "old": "paper:X97-lead-14",
+      "checked": "paper:X101-r14",
+      "level": "摘要",
+      "note": "与 9 同稿。数据稳定性和样本量。"
+    },
+    {
+      "old": "paper:X97-lead-15",
+      "checked": "paper:X101-r15",
+      "level": "摘要",
+      "note": "固定性质的问数分离，未固定两表的首次非零阶。"
+    },
+    {
+      "old": "paper:X97-lead-16",
+      "checked": "paper:X101-r16",
+      "level": "摘要",
+      "note": "多样本统计查询。"
+    },
+    {
+      "old": "paper:X97-lead-17",
+      "checked": "paper:X101-a33",
+      "level": "原文",
+      "note": "与 34 为同一报告的不同版本。"
+    },
+    {
+      "old": "paper:X97-lead-18",
+      "checked": "paper:X101-a16",
+      "level": "原文",
+      "note": "迭代测试，需要高阶去相关条件。"
+    },
+    {
+      "old": "paper:X97-lead-19",
+      "checked": "paper:X101-a17",
+      "level": "原文",
+      "note": "随机系统的组合改变输入对象。"
+    },
+    {
+      "old": "paper:X97-lead-20",
+      "checked": "paper:X101-a20",
+      "level": "摘要",
+      "note": "量子与经典查询的比较。"
+    },
+    {
+      "old": "paper:X97-lead-21",
+      "checked": "paper:X101-r21",
+      "level": "条目",
+      "note": "低阶干扰下外推设计的最小最大问题。"
+    },
+    {
+      "old": "paper:X97-lead-22",
+      "checked": "paper:X101-r22",
+      "level": "条目",
+      "note": "对均匀分布的零优势，未到正优势的极值。"
+    },
+    {
+      "old": "paper:X97-lead-23",
+      "checked": "paper:X101-a19",
+      "level": "摘要",
+      "note": "多份独立样本之间的适应。"
+    },
+    {
+      "old": "paper:X97-lead-24",
+      "checked": "paper:X101-r37",
+      "level": "同稿",
+      "note": "以 37 的 arXiv 摘要核题，逼近度的对偶下界。"
+    },
+    {
+      "old": "paper:X97-lead-25",
+      "checked": "paper:X101-r25",
+      "level": "条目",
+      "note": "同题预印本摘要索引，比较两条回归曲线。"
+    },
+    {
+      "old": "paper:X97-lead-26",
+      "checked": "paper:X101-r26",
+      "level": "摘要",
+      "note": "有限个广义矩的最小外推，借绝对权表示。"
+    },
+    {
+      "old": "paper:X97-lead-27",
+      "checked": "paper:X101-r27",
+      "level": "摘要",
+      "note": "对偶多项式导出通信复杂度下界。"
+    },
+    {
+      "old": "paper:X97-lead-28",
+      "checked": "paper:X101-bm",
+      "level": "同稿",
+      "note": "同 29、45 和 X97-and。"
+    },
+    {
+      "old": "paper:X97-lead-29",
+      "checked": "paper:X101-a36",
+      "level": "同稿",
+      "note": "同 28、45 和 X97-and。"
+    },
+    {
+      "old": "paper:X97-lead-30",
+      "checked": "paper:X101-sym",
+      "level": "原文",
+      "note": "同 41。新题名下定理 1.1 研究对称表。"
+    },
+    {
+      "old": "paper:X97-lead-31",
+      "checked": "paper:X101-a32",
+      "level": "原文",
+      "note": "低阶近似同律时固定函数的重建。"
+    },
+    {
+      "old": "paper:X97-lead-32",
+      "checked": "paper:X101-r32",
+      "level": "摘要",
+      "note": "量子查询 k-distinctness。"
+    },
+    {
+      "old": "paper:X97-lead-33",
+      "checked": "paper:X101-r33",
+      "level": "条目",
+      "note": "讲义引入逼近度对偶，定理直接回查 BIVW。"
+    },
+    {
+      "old": "paper:X97-lead-34",
+      "checked": "paper:X101-a34",
+      "level": "原文",
+      "note": "与 17 为同一报告不同版本。"
+    },
+    {
+      "old": "paper:X97-lead-35",
+      "checked": "paper:X101-r35",
+      "level": "原文",
+      "note": "测试一份分布的独立性或近独立性。"
+    },
+    {
+      "old": "paper:X97-lead-36",
+      "checked": "paper:X101-a38",
+      "level": "原文",
+      "note": "奇偶查询树允许的一问更强。"
+    },
+    {
+      "old": "paper:X97-lead-37",
+      "checked": "paper:X101-r37",
+      "level": "摘要",
+      "note": "同 24，直接对照的基础结果见 BIVW。"
+    },
+    {
+      "old": "paper:X97-lead-38",
+      "checked": "paper:X101-r38",
+      "level": "摘要",
+      "note": "多项式法到量子对手界。"
+    },
+    {
+      "old": "paper:X97-lead-39",
+      "checked": "paper:X101-r39",
+      "level": "摘要",
+      "note": "量子查询 k-distinctness。"
+    },
+    {
+      "old": "paper:X97-lead-40",
+      "checked": "paper:X101-r16",
+      "level": "同稿",
+      "note": "同题网站未打开，以 16 的 arXiv 摘要为准。"
+    },
+    {
+      "old": "paper:X97-lead-41",
+      "checked": "paper:X101-sym",
+      "level": "同稿",
+      "note": "同 30。"
+    },
+    {
+      "old": "paper:X97-lead-42",
+      "checked": "paper:X101-a1",
+      "level": "原文",
+      "note": "Vaudenay 定义 3 和定理 4 由独立分路查，另见 7。"
+    },
+    {
+      "old": "paper:X97-lead-43",
+      "checked": "paper:X101-a21",
+      "level": "待取全文",
+      "note": "只核实题名和去相关主题。"
+    },
+    {
+      "old": "paper:X97-lead-44",
+      "checked": "paper:X101-r44",
+      "level": "原文",
+      "note": "Junod 算法 3.4、3.5，给出查询定义。"
+    },
+    {
+      "old": "paper:X97-lead-45",
+      "checked": "paper:X101-bm",
+      "level": "同稿",
+      "note": "同 28、29 和 X97-and。"
+    },
+    {
+      "old": "paper:X97-lead-46",
+      "checked": "paper:X101-r46",
+      "level": "摘要",
+      "note": "指定构造上的 Hellinger 距离估计。"
+    },
+    {
+      "old": "paper:X97-lead-47",
+      "checked": "paper:X101-r47",
+      "level": "摘要",
+      "note": "分布独立重复条件与固定表重复使用不同。"
+    },
+    {
+      "old": "paper:X97-lead-48",
+      "checked": "paper:X101-r48",
+      "level": "摘要",
+      "note": "顺序检验、线性和差分判决。"
+    },
+    {
+      "old": "paper:X97-lead-49",
+      "checked": "paper:X101-r49",
+      "level": "原文",
+      "note": "Bonami 引理，只用来比较低次多项式的范数。"
+    },
+    {
+      "old": "paper:X97-lead-50",
+      "checked": "paper:X101-r50",
+      "level": "目录",
+      "note": "布尔分析课程，改查 49、51。"
+    },
+    {
+      "old": "paper:X97-lead-51",
+      "checked": "paper:X101-r51",
+      "level": "原文",
+      "note": "超收缩定理，只用作标准部件。"
+    },
+    {
+      "old": "paper:X97-lead-52",
+      "checked": "paper:X97-lead-52",
+      "level": "待取全文",
+      "note": "网页未通，超收缩改查 51。"
+    },
+    {
+      "old": "paper:X97-lead-53",
+      "checked": "paper:X101-r53",
+      "level": "条目",
+      "note": "对偶多项式分块组合文档。"
+    },
+    {
+      "old": "paper:X97-lead-54",
+      "checked": "paper:X97-lead-54",
+      "level": "待取全文",
+      "note": "网页未通，偏置布尔超收缩，X97 只用均匀情形。"
+    },
+    {
+      "old": "paper:X97-lead-55",
+      "checked": "paper:X101-r55",
+      "level": "摘要",
+      "note": "量子查询和组合对偶，不是一般两张表的决策树。"
+    }
+  ]
+}
