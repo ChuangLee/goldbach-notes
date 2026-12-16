@@ -2410,3 +2410,6 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [推过] [交接及 13 路索引](../x/kg/research-X89.md) · [机器状态](../experiments/X89/checkpoint.json)。X80 以三个真实合数配对恢复逐中心素数对。X89 利用双曲线同余和三片非负性，固定有限批高层有号偏差为 R，任意 $c<.319433888$ 可选权使 $\liminf(g-R)>c$。缺 R 的下界，哥德巴赫仍开。X55、56、60、61、67、69、75、78、80、83、86、89、92 现稿一起冻结，含对手与独立应用。按用户要求暂停。
 
 [证过] 两组网格上界重放见 `sh experiments/X89/replay.sh`，清单用 `python3 -B experiments/X89/verify.py`。恢复入口先读 X89 的 DIRECT 和 HYPERBOLA，比较同一盒的两种权在四层对手上的差。
+### [A] R25 · 困难地图，bus 373
+
+[指针] [分类与事实](../x/kg/surveys/R25-difficulty.json)。

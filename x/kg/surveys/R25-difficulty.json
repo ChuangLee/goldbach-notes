@@ -1,0 +1,144 @@
+{
+ "id": "R25-difficulty",
+ "date": "2026-12-15",
+ "question": "通往二元哥德巴赫的困难按什么分类，各类的本质是什么，哪一类是别的类的像？",
+ "targets": [
+  "rev:R0",
+  "rev:MKzero",
+  "rev:MKcarry",
+  "rev:FFQ",
+  "rev:A19"
+ ],
+ "aliases": [
+  "困难地图",
+  "障碍分类",
+  "difficulty map",
+  "奇偶原子",
+  "不可区分的世界",
+  "长除数",
+  "求导坐标"
+ ],
+ "queries": [
+  "Goldbach conjecture binary new result arXiv December 2026",
+  "parity problem sieve theory breaking parity barrier new preprint December 2026 Möbius shifted primes",
+  "Chowla conjecture OR twin primes OR Goldbach AI-assisted proof announcement this week December 2026",
+  "Lichtman function field Goldbach twin primes F_q[t] proof 2026 integer analogue obstruction"
+ ],
+ "scope": "四次 extended 检索，2026-12-15。Lichtman 2612.01398 读了 pdftotext 全文的 p.1–2 与 §4–5 标题行；2612.04463、2606.14804、2608.02381 由子代理读 HTML。图谱侧读了 x/rev summary/final/laws/adversary、R19–R24 的 il、holes.json、findings.jsonl、think blind。",
+ "next": "在整数上找求导坐标的替身：一族把 n 分类的映射，使每一类内 μ 是低导子特征的迹，且类的个数不超过 N^{1/2-η}。先在 MF 世界里读它。",
+ "facts": [
+  {
+   "id": "one-atom",
+   "relation": "boundary",
+   "statement": "[推过] 79 条割集、31 个载体的每条路线都落到同一句话：不带标记、奇偶固定的一类 N−p，相对密度离开 0 或 2。筛法给 4（现为 3.40），I 型给 2，需要任意小于 2 的常数。",
+   "scope": "R21、R22 的逐叶读数；世界 MF、ST、W2。",
+   "locator": "x/il/R21.il L2；x/il/R22.il L1",
+   "sources": [
+    "il:cfb10a",
+    "il:7ec388"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "three-walls",
+   "relation": "boundary",
+   "statement": "[推过] 三个量纲同时不够：除数长度 1/2（I 型水平），相消指数 s=1/2（现有奇偶前沿 z=exp(O(√log N))，单侧需 s≥1，双侧需 s≥2），标记范围 θ<1/2（矩阶数预算）。三个 1/2 是同一条预算线的三个截面。",
+   "scope": "R19 守恒律、R21 的预算读数。",
+   "locator": "x/il/R19.il L5–L6；x/il/R21.il L5",
+   "sources": [
+    "il:962d8c",
+    "il:cfb10a",
+    "paper:Wang-ceiling"
+   ],
+   "targets": [
+    "rev:MKzero",
+    "rev:LDpp"
+   ]
+  },
+  {
+   "id": "ff-split",
+   "relation": "analogy",
+   "statement": "[证过，引] 函数域上的证明恰在 101n/200 处把除数切成两段。短段用等差数列里的素数，属 I 型。长段把 μ 写成二次特征并对导数类求平均。越过一半的信息全部来自求导。",
+   "scope": "Lichtman 2612.01398 式 (1)–(3)、§4–§5。",
+   "locator": "p.1 J=⌊101n/200⌋；§4 标题 Long divisors and quadratic characters；§5 Averaging over derivatives",
+   "sources": [
+    "paper:Lichtman-Fq-short"
+   ],
+   "targets": [
+    "rev:FFQ"
+   ]
+  },
+  {
+   "id": "missing-coordinate",
+   "relation": "lead",
+   "statement": "[灵感] 整数上缺的是一个坐标：把 n 分成不超过 N^{1/2−η} 个类，类内 λ(n) 成为低复杂度特征的迹。奇偶世界 MF 正是『不存在这种坐标』的陈述的对偶。",
+   "scope": "由 ff-split 与 one-atom 并读。",
+   "locator": "本文件",
+   "sources": [
+    "paper:Lichtman-Fq-short",
+    "il:cfb10a"
+   ],
+   "targets": [
+    "rev:MKcarry"
+   ]
+  },
+  {
+   "id": "alpha-axis",
+   "relation": "boundary",
+   "statement": "[引] (1+α) 轴到 α=1.699998，显式阈值为七层指数塔，每个偶数 1+1.9996。这条轴靠切换上界与带符号权推进，终点 α=1 处的行是奇偶原子本身。",
+   "scope": "Guo–Li–Luo–Shen–Yan 2612.04463 Thm 3.12、Thm 4.1。",
+   "locator": "§3.4；§4",
+   "sources": [
+    "paper:GLLSY-1.70"
+   ],
+   "targets": [
+    "rev:A19",
+    "rev:WZ3"
+   ]
+  },
+  {
+   "id": "prime-end",
+   "relation": "boundary",
+   "statement": "[证过] 放大类工具要求首端有辅助带内的因子，素数行是质量 o(1) 的单点。逐点目标恰好落在所有按群大小加权的联合律看不到的地方。",
+   "scope": "R24 结论 1；R23 keep X57–X65 的 limit。",
+   "locator": "experiments/R24/RESULTS.md §0；x/rev/gen/R23/review.json",
+   "sources": [
+    "il:fda4cb",
+    "il:ff0404"
+   ],
+   "targets": [
+    "X59",
+    "rev:MKzero"
+   ]
+  },
+  {
+   "id": "non-robust",
+   "relation": "boundary",
+   "statement": "[引] 密度 1−ε 的素数子集，和集可以漏掉正比例偶数；相对密度 1/2 是变号点。任何对删去少量素数稳定的论证都证不出每个 N。",
+   "scope": "findings TRF-example、DEN-half、half-is-sign。",
+   "locator": "x/kg/findings.jsonl",
+   "sources": [
+    "paper:X37-gaps"
+   ],
+   "targets": [
+    "rev:TRF",
+    "rev:DEN"
+   ]
+  },
+  {
+   "id": "instrument-blind",
+   "relation": "lead",
+   "statement": "[数值] 第 36 轮的 40 条新割集定价全为 blind，192 个开节点里 149 个没有谓词。定价工具读不到第 9 轮以后的节点，树的增长没有被度量。",
+   "scope": "x/rev/cuts.jsonl 末 40 行；x/kg/holes.json tree。",
+   "locator": "x/rev/cuts.jsonl；x/kg/holes.json",
+   "sources": [
+    "il:ff0404"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  }
+ ]
+}
