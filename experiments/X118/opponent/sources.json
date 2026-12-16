@@ -1,0 +1,44 @@
+[
+  {
+    "title": "Todd Cochrane, Zhiyong Zheng, A Survey on Pure and Mixed Exponential Sums Modulo Prime Powers",
+    "url": "https://www.math.ksu.edu/~cochrane/research/ill00p.pdf",
+    "part": "§2, (2.3)–(2.8), especially the even m−t branch of (2.8)",
+    "note": "单素数幂上的简单临界点给出显式局部相位。本文在平方模上直接分拆变量，再让辅助素数改变原 CRT 临界值。"
+  },
+  {
+    "title": "Jin-Yi Cai, Xi Chen, Richard Lipton, Pinyan Lu, On Tractable Exponential Sums",
+    "url": "https://arxiv.org/pdf/1005.2632",
+    "part": "Abstract, Theorem 1.1, opening of §2",
+    "note": "未知分解时的一般二次多元整模和有多项式算法。文章的三次难度以多元输入和固定模数为背景，与本题固定一元多项式、变平方模的粗振幅读取不同。"
+  },
+  {
+    "title": "G. A. Hiary, Fast methods to compute the Riemann zeta function",
+    "url": "https://annals.math.princeton.edu/wp-content/uploads/annals-v174-n2-p04-p.pdf",
+    "part": "pp. 899–900, (2.12), Theorem 2.2 and following discussion",
+    "note": "快速不完全三次和要求 μ≤1、0≤c≤K^{μ−3}，预处理与 K^{4μ} 成正比另计对数因子。本文直接覆盖的块长界只使用 c 的范围。"
+  },
+  {
+    "title": "Hanshen Xiao, Yufeng Huang, Yu Ye, Guoqiang Xiao, Robustness in Chinese Remainder Theorem",
+    "url": "https://arxiv.org/pdf/1708.04089",
+    "part": "pp. 9–10, Lemmas 5–6, (71) and surrounding GCRT discussion",
+    "note": "无标号多整数剩余经对称多项式复原、再求整数根有直接前例。此处先将频谱峰经统一偏移 c 取整，确保所有小素数上给出相同一组整数的精确剩余。"
+  },
+  {
+    "title": "Neil Lyall, Ákos Magyar, Simultaneous Polynomial Recurrence",
+    "url": "https://arxiv.org/pdf/1009.0766",
+    "part": "Appendix B, Lemma B.7, (46)–(47)",
+    "note": "有界次数短多项式相位若相关大，各系数共用小分母，误差随次数提升。用于逆向读取公开相位的一次系数。"
+  },
+  {
+    "title": "Henry Cohn, Nadia Heninger, Ideal Forms of Coppersmith’s Theorem and Guruswami-Sudan List Decoding",
+    "url": "https://arxiv.org/pdf/1008.1284",
+    "part": "§1.1, Theorem 1.1",
+    "note": "β=1、次数 2 时模 N² 的半径 N 以内小根用于反向相位系数解码。一般 β 的未知大因子版本用在三次式单比特归约上，列表各构造一个消失多项式，按系数 CRT 后恢复在多项式比例素数上匹配的整数。"
+  },
+  {
+    "title": "Jesse Thorner, Asif Zaman, Refinements to the prime number theorem for arithmetic progressions",
+    "url": "https://arxiv.org/pdf/2108.10878",
+    "part": "§1, p. 4, paragraph immediately before Organization",
+    "note": "给出 Linnik 最小素数界，取模 p² 的 1 类构造恒定短地址的一位读数对照。"
+  }
+]

@@ -1,0 +1,46 @@
+{
+  "id": "X118",
+  "status": "推过",
+  "input": "N with gcd(N,6)=1",
+  "phase": {
+    "polynomial": [
+      0,
+      0,
+      -3,
+      2
+    ],
+    "modulus": "N^2",
+    "normalization": "1/N",
+    "parameter": "a in units mod N^2"
+  },
+  "assumptions": [],
+  "fixed": {
+    "file": "independent/DECISION.md",
+    "observable": "abs(S(a))",
+    "negative_max": 0.95,
+    "positive_min": 1.05,
+    "outcome": "deterministic full factoring, same N"
+  },
+  "weak": {
+    "file": "COMPARE.md",
+    "query": "abs(S(a)) vs abs(S(b))",
+    "list": "LIST.md",
+    "error_fraction": "<=1/2-eta on prescribed list, eta>0 fixed",
+    "outcome": "deterministic split, recurse with fresh subproblems"
+  },
+  "short": {
+    "file": "SHORT.md",
+    "modulus": "(N*ell)^2",
+    "size": "a,b,ell <= poly_eta(log N)",
+    "selection": "ell prime; ||a*inverse(N^2,ell^2)/ell^2||, ||b*inverse(N^2,ell^2)/ell^2|| <= r",
+    "r": "small positive constant depending only on eta",
+    "error": "total over all selected pairs and ell"
+  },
+  "related": [
+    "prior/direction.md",
+    "opponent/CUT.md"
+  ],
+  "cost": "polynomial overhead only; cost to answer remains open",
+  "baseline": "randomized Las Vegas exponent scale (log N)^(1/3)*(log log N)^(2/3)",
+  "next": "batch prediction at short parameters"
+}

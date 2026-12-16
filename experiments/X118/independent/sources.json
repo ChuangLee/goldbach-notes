@@ -1,0 +1,50 @@
+[
+  {
+    "title": "Exponential Sums Modulo Prime Powers",
+    "url": "https://math.ksu.edu/~cochrane/research/expprpowa.pdf#page=2",
+    "part": "Todd Cochrane，§1 临界点的定义及 Theorem 1.1 的简单临界点情形",
+    "note": "驻相筛掉非临界同余类，本文三次多项式在平方模数上直接正交即可。原定理处理单个素幂的和，未涉及凭一个比较位恢复分解。"
+  },
+  {
+    "title": "On Tractable Exponential Sums",
+    "url": "https://arxiv.org/pdf/1005.2632#page=1",
+    "part": "Cai、Chen、Lipton 与 Lu，摘要、§1 的问题设定与二次对比",
+    "note": "未知分解时的二次和可计算。文中的高次数困难性涉及变化的多元多项式族，这里是固定一元三次、变化的单位标量和常数间隙。"
+  },
+  {
+    "title": "Factorization of numbers with Gauss sums: I. Mathematical background",
+    "url": "https://arxiv.org/pdf/1210.6474#page=1",
+    "part": "Wölk 等，摘要与 §1 的求因子目标",
+    "note": "比较端使用 Gauss 和的值识别候选除数。这里所有地址都与 N 互素，读取的对象是平方模数上的固定三次和。"
+  },
+  {
+    "title": "Deterministic Sparse Fourier Approximation via Fooling Arithmetic Progressions",
+    "url": "https://www.learningtheory.org/colt2010/papers/005akavia.pdf#page=2",
+    "part": "Adi Akavia，Theorem 1 的 Fourier 绝对和输入及 Theorem 2 的等差列近似",
+    "note": "适用于可读函数本身的 Fourier 绝对和受控或另有规定噪声的情况。固定一位路线只使用不可见实函数的范数和逐组相关，仍允许间隙中任意应答。"
+  },
+  {
+    "title": "A Deterministic Sub-linear Time Sparse Fourier Algorithm via Non-adaptive Compressed Sensing Methods",
+    "url": "https://arxiv.org/pdf/0708.1211#page=2",
+    "part": "M. A. Iwen，第 2 页的频率余数重建方法和 Theorem 1",
+    "note": "小模数给出频率余数，再用 CRT 重建。本轮每个小模数只报短列表，可以由不同频率在不同列表上贡献相关。"
+  },
+  {
+    "title": "Deterministic Sparse Fourier Transform with an ℓ∞ Guarantee",
+    "url": "https://arxiv.org/pdf/1903.00995#page=1",
+    "part": "Li 与 Nakos，摘要中 Fourier 输入和误差目标、低相干矩阵及确定性采样构造",
+    "note": "直接估计被采样对象的 DFT。这里需要找到的是另一个隐藏实函数的频率。"
+  },
+  {
+    "title": "“Soft-decision” Decoding of Chinese Remainder Codes",
+    "url": "https://people.csail.mit.edu/madhu/papers/2000/gss-conf.pdf#page=5",
+    "part": "Guruswami、Sahai 与 Sudan，§3.3 Theorem 3 及此前从短多项式读出整数根的步骤",
+    "note": "允许每个模数下多个候选余数有不同权重。本轮只需各候选同权的情形，按 M^j 缩放后直接用格构造多项式。"
+  },
+  {
+    "title": "Factoring polynomials with rational coefficients",
+    "url": "https://pub.math.leidenuniv.nl/~lenstrahw/PUBLICATIONS/1982f/art.pdf#page=4",
+    "part": "Lenstra、Lenstra 与 Lovász，§1 约化基的长度界及论文开篇的多项式时间分解结论",
+    "note": "列表译码内先用格找满足余数条件的小多项式，再取全部整数根。"
+  }
+]

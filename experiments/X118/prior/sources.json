@@ -1,0 +1,50 @@
+[
+  {
+    "title": "Steven D. Galbraith, Joel Laity, Barak Shani, Finding Significant Fourier Coefficients: Clarifications, Simplifications, Applications and Limitations",
+    "url": "https://arxiv.org/pdf/1607.01842#page=11",
+    "part": "v4，§3 定理 7，第 11 页，参看 §3.3–3.4 的访问模型",
+    "note": "已知生成元及阶且能主动取值时，随机多项式列出所有超过阈值的频率，复杂度使用无穷范数。本文对任意错误表直接套此结果，并附频率矩形的估计办法。"
+  },
+  {
+    "title": "Adi Akavia, Finding Significant Fourier Transform Coefficients Deterministically and Locally",
+    "url": "https://people.csail.mit.edu/akavia/FQSFT.pdf#page=17",
+    "part": "摘要，§4 定理 15、20、21，PDF 第 17、20–21 页",
+    "note": "确定性版本的资源涉及频谱一范数，噪声保证另有前提。本笔记只对逼近多项式证小谱一范数，任意错位的回答表用随机查询算法。"
+  },
+  {
+    "title": "Todd Cochrane, Zhiyong Zheng, A survey on pure and mixed exponential sums modulo prime powers",
+    "url": "https://www.math.k-state.edu/~cochrane/research/ill00p.pdf#page=3",
+    "part": "§2，第 2–3 页，式 (2.7)、(2.8) 及其后 Kloosterman 和与偶指数的解释",
+    "note": "偶素数幂指数的驻相展开可用最高一半数字求和。本文直接在 N² 上执行，覆盖三次、四次和有理函数相位。"
+  },
+  {
+    "title": "Emek Demirci Akarsu, Jens Marklof, The value distribution of incomplete Gauss sums",
+    "url": "https://people.maths.bris.ac.uk/~majm/bib/gauss.pdf#page=5",
+    "part": "§2，式 (2.3)，PDF 第 5 页",
+    "note": "奇模完整二次 Gauss 和是 Jacobi 符号乘标准平方根相位。不要求模数平方自由。用它推任意奇合数的 Salié 公式。"
+  },
+  {
+    "title": "Benoît Louvel, The first moment of Salié sums",
+    "url": "https://arxiv.org/pdf/1107.5282#page=1",
+    "part": "引言式 (1.1) 及其后任意模数的说明，第 1–2 页",
+    "note": "Jacobi 扭曲的定义及经典平方根求和形式。论文讨论固定参数下模数变化的平均，本文固定模数改变平方参数。"
+  },
+  {
+    "title": "Fredrik Johansson, Efficient implementation of the Hardy–Ramanujan–Rademacher formula",
+    "url": "https://arxiv.org/pdf/1205.5991#page=3",
+    "part": "§2.1 式 (2.1)，§2.2 算法 2，§2.3 求值成本，PDF 第 3–6 页",
+    "note": "Selberg 余弦和是分拆系数比较归约的起点。算法 2 先求指定 k 的素因子，批量预筛到约 √n 可摊销。本文只询问分母为 N 的一项。"
+  },
+  {
+    "title": "Peter Bruin, On quantum computation of Kloosterman sums",
+    "url": "https://arxiv.org/pdf/1807.03600#page=2",
+    "part": "v2，定理 1.1、1.2 及 §6，第 2、10 页",
+    "note": "量子算法的有限域整批系数态与单项近似有不同资源界。单项标准化误差 ε、失败概率 δ 时含 √q/(δε) 因子。此处是合数剩余环上的主动单比特判定。"
+  },
+  {
+    "title": "S. Wölk, W. Merkel, W. P. Schleich, I. Sh. Averbukh, B. Girard, Factorization of numbers with Gauss sums: I. Mathematical background",
+    "url": "https://arxiv.org/pdf/1210.6474#page=27",
+    "part": "摘要，§1.4–1.5，§4.2.1 及第 27 页总结",
+    "note": "讨论试探因子和干涉型 Gauss 和，作者明确指出资源仍指数增长。与合数固定参数下的单比特弱优势归约不同。"
+  }
+]

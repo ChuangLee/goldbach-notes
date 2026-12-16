@@ -2557,3 +2557,7 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 ### [B] X117 · 平方关系的系数预算，bus 440
 
 [推过] [两场自由选取](../experiments/X117/HEIGHT.md)仍有三分之一次幂的行高障碍。[双覆盖](../experiments/X117/prior/direction.md)把亏格直接从自由度扣除。[两份输入或四份的构造](../experiments/X117/independent/DECISION.md)用已知因子。[高次行](../experiments/X117/opponent/CUT.md)在行定义的数域计价。下一轮读局部符号合成的一个粗量。
+
+### [B] X118 · 一元三次和只比大小，bus 444
+
+[推过] [同模固定阈值](../experiments/X118/independent/DECISION.md)与完全分解多项式互推。[比较题单](../experiments/X118/COMPARE.md)和[短系数版](../experiments/X118/SHORT.md)允许略高于一半的正确率。[平方参数](../experiments/X118/prior/direction.md)还连接分拆数公式。下一次看取得一批振幅的实际位代价。
