@@ -1,0 +1,359 @@
+{
+  "parameters": [
+    {
+      "x": "51/100",
+      "d": "1/4",
+      "t": "2/5",
+      "k": "11/100",
+      "j": "17/100",
+      "old": "-1/200",
+      "sigma": "9/800",
+      "margin2": "1/160",
+      "closes": true
+    },
+    {
+      "x": "51/100",
+      "d": "13/50",
+      "t": "2/5",
+      "k": "11/100",
+      "j": "4/25",
+      "old": "0",
+      "sigma": "3/400",
+      "margin2": "3/400",
+      "closes": true
+    },
+    {
+      "x": "64/125",
+      "d": "1/4",
+      "t": "2/5",
+      "k": "14/125",
+      "j": "87/500",
+      "old": "-11/1000",
+      "sigma": "49/4000",
+      "margin2": "1/800",
+      "closes": true
+    },
+    {
+      "x": "41/80",
+      "d": "1/4",
+      "t": "2/5",
+      "k": "9/80",
+      "j": "7/40",
+      "old": "-1/80",
+      "sigma": "1/80",
+      "margin2": "0",
+      "closes": false
+    },
+    {
+      "x": "513/1000",
+      "d": "1/4",
+      "t": "2/5",
+      "k": "113/1000",
+      "j": "22/125",
+      "old": "-7/500",
+      "sigma": "51/4000",
+      "margin2": "-1/800",
+      "closes": false
+    }
+  ],
+  "integers": {
+    "cases": 770,
+    "angles": 302160,
+    "local_good": 292512,
+    "shared_q": 440,
+    "shared_r": 460,
+    "all_three": 69,
+    "bad_rank_tests": 770,
+    "nontrivial_rank": 365,
+    "rank_sharp": 55,
+    "normalized_matrices": 478,
+    "zero_D": 77992,
+    "good_D": 8312,
+    "partial_bad_D": 3560
+  },
+  "extended": [
+    {
+      "x": "51/100",
+      "d": "1/4",
+      "t": "2/5",
+      "j": "17/100",
+      "sigma": "11/400",
+      "margin2": "9/400",
+      "closes": true
+    },
+    {
+      "x": "51/100",
+      "d": "13/50",
+      "t": "2/5",
+      "j": "4/25",
+      "sigma": "9/400",
+      "margin2": "9/400",
+      "closes": true
+    },
+    {
+      "x": "103/200",
+      "d": "1/4",
+      "t": "2/5",
+      "j": "9/50",
+      "sigma": "23/800",
+      "margin2": "7/800",
+      "closes": true
+    },
+    {
+      "x": "259/500",
+      "d": "259/1000",
+      "t": "2/5",
+      "j": "177/1000",
+      "sigma": "59/2000",
+      "margin2": "1/200",
+      "closes": true
+    },
+    {
+      "x": "519/1000",
+      "d": "519/2000",
+      "t": "2/5",
+      "j": "357/2000",
+      "sigma": "119/4000",
+      "margin2": "1/400",
+      "closes": true
+    },
+    {
+      "x": "13/25",
+      "d": "13/50",
+      "t": "2/5",
+      "j": "9/50",
+      "sigma": "3/100",
+      "margin2": "0",
+      "closes": false
+    },
+    {
+      "x": "521/1000",
+      "d": "521/2000",
+      "t": "2/5",
+      "j": "363/2000",
+      "sigma": "121/4000",
+      "margin2": "-1/400",
+      "closes": false
+    }
+  ],
+  "eighth": [
+    {
+      "x": "523/1000",
+      "d": "277/1000",
+      "t": "2/5",
+      "j": "169/1000",
+      "sigma": "491/16000",
+      "margin2": "3/16000",
+      "closes": true
+    },
+    {
+      "x": "34/65",
+      "d": "18/65",
+      "t": "2/5",
+      "j": "11/65",
+      "sigma": "2/65",
+      "margin2": "0",
+      "closes": false
+    },
+    {
+      "x": "5231/10000",
+      "d": "277/1000",
+      "t": "2/5",
+      "j": "423/2500",
+      "sigma": "2459/80000",
+      "margin2": "-1/16000",
+      "closes": false
+    }
+  ],
+  "octagons": {
+    "2": {
+      "tuples": 256,
+      "paired": 144,
+      "matched": 16,
+      "odd": 96
+    },
+    "3": {
+      "tuples": 6561,
+      "paired": 2025,
+      "matched": 144,
+      "odd": 4392
+    },
+    "4": {
+      "tuples": 65536,
+      "paired": 12544,
+      "matched": 576,
+      "odd": 52416
+    }
+  },
+  "mixed": [
+    {
+      "x": "261/500",
+      "d": "273/1000",
+      "t": "2/5",
+      "j": "171/1000",
+      "sigma": "61/2000",
+      "margin2": "1/1000",
+      "closes": true
+    },
+    {
+      "x": "653/1250",
+      "d": "1367/5000",
+      "t": "2/5",
+      "j": "857/5000",
+      "sigma": "153/5000",
+      "margin2": "1/10000",
+      "closes": true
+    },
+    {
+      "x": "128/245",
+      "d": "67/245",
+      "t": "2/5",
+      "j": "6/35",
+      "sigma": "3/98",
+      "margin2": "0",
+      "closes": false
+    },
+    {
+      "x": "523/1000",
+      "d": "137/500",
+      "t": "2/5",
+      "j": "43/250",
+      "sigma": "49/1600",
+      "margin2": "-11/8000",
+      "closes": false
+    }
+  ],
+  "images": {
+    "cases": 180,
+    "triples": 1054453,
+    "with_cubic": 144,
+    "nonconstant_main": 92,
+    "one_nonprincipal": 77,
+    "both_nonprincipal": 135,
+    "max_cubic": 9
+  },
+  "projective": {
+    "3": {
+      "tuples": 9,
+      "outputs": 81,
+      "maxroots": 3,
+      "maxabs": 2
+    },
+    "5": {
+      "tuples": 25,
+      "outputs": 625,
+      "maxroots": 3,
+      "maxabs": 7
+    },
+    "7": {
+      "tuples": 49,
+      "outputs": 2401,
+      "maxroots": 3,
+      "maxabs": 17
+    },
+    "11": {
+      "tuples": 121,
+      "outputs": 14641,
+      "maxroots": 3,
+      "maxabs": 25
+    },
+    "13": {
+      "tuples": 169,
+      "outputs": 28561,
+      "maxroots": 3,
+      "maxabs": 29
+    }
+  },
+  "cubic": {
+    "3": {
+      "domain": 4,
+      "image": 4,
+      "max_fiber": 1
+    },
+    "5": {
+      "domain": 16,
+      "image": 16,
+      "max_fiber": 1
+    },
+    "7": {
+      "domain": 36,
+      "image": 12,
+      "max_fiber": 3
+    },
+    "9": {
+      "domain": 36,
+      "image": 12,
+      "max_fiber": 3
+    },
+    "11": {
+      "domain": 100,
+      "image": 100,
+      "max_fiber": 1
+    },
+    "13": {
+      "domain": 144,
+      "image": 48,
+      "max_fiber": 3
+    },
+    "21": {
+      "domain": 144,
+      "image": 48,
+      "max_fiber": 3
+    },
+    "25": {
+      "domain": 400,
+      "image": 400,
+      "max_fiber": 1
+    },
+    "27": {
+      "domain": 324,
+      "image": 108,
+      "max_fiber": 3
+    },
+    "35": {
+      "domain": 576,
+      "image": 192,
+      "max_fiber": 3
+    },
+    "45": {
+      "domain": 576,
+      "image": 192,
+      "max_fiber": 3
+    },
+    "49": {
+      "domain": 1764,
+      "image": 588,
+      "max_fiber": 3
+    },
+    "63": {
+      "domain": 1296,
+      "image": 144,
+      "max_fiber": 9
+    },
+    "81": {
+      "domain": 2916,
+      "image": 972,
+      "max_fiber": 3
+    },
+    "91": {
+      "domain": 5184,
+      "image": 576,
+      "max_fiber": 9
+    },
+    "105": {
+      "domain": 2304,
+      "image": 768,
+      "max_fiber": 3
+    },
+    "121": {
+      "domain": 12100,
+      "image": 12100,
+      "max_fiber": 1
+    },
+    "125": {
+      "domain": 10000,
+      "image": 10000,
+      "max_fiber": 1
+    }
+  }
+}

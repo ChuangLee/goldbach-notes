@@ -1,0 +1,22 @@
+[
+  {
+    "split": 1,
+    "gain_floor_e12": 79705321,
+    "constant_floor_e12": 899201235720
+  },
+  {
+    "split": 4,
+    "gain_floor_e12": 79763952,
+    "constant_floor_e12": 899201470244
+  },
+  {
+    "split": 16,
+    "gain_floor_e12": 79769841,
+    "constant_floor_e12": 899201493800
+  },
+  {
+    "split": 64,
+    "gain_floor_e12": 79770220,
+    "constant_floor_e12": 899201495316
+  }
+]

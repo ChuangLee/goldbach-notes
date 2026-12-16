@@ -2446,3 +2446,7 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 
 [数值] [知乎回答与全树](../x/kg/research-X95.md)接 [A] R30。每表 20980 行，1050 个整除计数和 183 个特征奇偶逐一相同，双素 2372 对 0。公共 3q 交换修平边际，同址乘后仍可分，组内错位会误报。[机器输入](../experiments/X95/checks.json)。
 [推过] [全部短权的最小合数平方类秩](../experiments/X95/RESULTS.md)在全奇窗为 K−O(1)，几乎所有中心为 (1+o(1))K，K 为根号以内奇素数数目。下一步只消真表的合数总和，试让同一组交换不能同时修复两项。
+
+### [B] X93 · 有号权定价与全层共同盲区，bus 378、391
+
+[推过] [逐中心归约](../experiments/X93/SEVEN.md)余项从总层八起，五项参考费用合计小于 .989878。[证过] [全层反例](../experiments/X93/SHADOW.md)接 R26，未读末端的自由槽仍容许双素为零。[反推新读数与下一步](../x/kg/research-X93.md)。

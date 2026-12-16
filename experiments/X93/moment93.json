@@ -1,0 +1,134 @@
+{
+  "rows": [
+    {
+      "A": [
+        17783,
+        883807,
+        110663009
+      ],
+      "B": [
+        161303,
+        168211,
+        64102889
+      ],
+      "X": 1739261726901761929,
+      "Y": 1739299772665877437,
+      "N": 3478561499567639366,
+      "grid_lower_1e5": [
+        23299,
+        55899,
+        28550,
+        57200
+      ],
+      "K_F_PAIRnecessary_new_reverse_fourth": [
+        false,
+        false,
+        false,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "A": [
+        13829,
+        1090333,
+        115409813
+      ],
+      "B": [
+        122761,
+        230501,
+        61466309
+      ],
+      "X": 1740173980102154341,
+      "Y": 1739283457049403649,
+      "N": 3479457437151557990,
+      "grid_lower_1e5": [
+        22700,
+        55800,
+        27899,
+        57300
+      ],
+      "K_F_PAIRnecessary_new_reverse_fourth": [
+        false,
+        false,
+        false,
+        true,
+        false,
+        false
+      ]
+    },
+    {
+      "A": [
+        23857,
+        716399,
+        101747011
+      ],
+      "B": [
+        151451,
+        186841,
+        61466309
+      ],
+      "X": 1738971488059861373,
+      "Y": 1739327899034799919,
+      "N": 3478299387094661292,
+      "grid_lower_1e5": [
+        23999,
+        56099,
+        28400,
+        57300
+      ],
+      "K_F_PAIRnecessary_new_reverse_fourth": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        false
+      ]
+    },
+    {
+      "A": [
+        4409,
+        2442173,
+        161497463
+      ],
+      "B": [
+        833347,
+        847453,
+        2462783
+      ],
+      "X": 1738930515004599491,
+      "Y": 1739272558351336553,
+      "N": 3478203073355936044,
+      "grid_lower_1e5": [
+        19979,
+        54999,
+        32460,
+        64959
+      ],
+      "K_F_PAIRnecessary_new_reverse_fourth": [
+        false,
+        false,
+        false,
+        false,
+        false,
+        true
+      ]
+    }
+  ],
+  "regions": {
+    "checked": 54678,
+    "eligible": 3194,
+    "old_second_fails": 593,
+    "old_second_fails_reverse": 180
+  },
+  "algebra": {
+    "hecke_inversion": 7056,
+    "square_coefficients": 50
+  },
+  "exact": {
+    "phase_checks": 27264,
+    "equal_primes": 7296
+  }
+}

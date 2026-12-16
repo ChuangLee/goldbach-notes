@@ -1,0 +1,38 @@
+[
+  {
+    "grid": 1000,
+    "u_cut": "7/50",
+    "masses_upper_e9": [
+      58440400,
+      34776955
+    ],
+    "margin_lower_e9": -840397
+  },
+  {
+    "grid": 2000,
+    "u_cut": "7/50",
+    "masses_upper_e9": [
+      57794244,
+      34294487
+    ],
+    "margin_lower_e9": 115935
+  },
+  {
+    "grid": 4000,
+    "u_cut": "7/50",
+    "masses_upper_e9": [
+      57473323,
+      34053969
+    ],
+    "margin_lower_e9": 591366
+  },
+  {
+    "grid": 8000,
+    "u_cut": "7/50",
+    "masses_upper_e9": [
+      57313617,
+      33934415
+    ],
+    "margin_lower_e9": 827891
+  }
+]

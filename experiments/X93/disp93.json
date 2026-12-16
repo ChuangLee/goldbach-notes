@@ -1,0 +1,68 @@
+[
+  {
+    "grid": 31,
+    "kind": "cap2",
+    "variables": 3252,
+    "dual_used": [
+      590,
+      1711
+    ],
+    "rounding_cost_ceiling_e12": 2094,
+    "g_lower_floor_e9": 10584208
+  },
+  {
+    "grid": 31,
+    "kind": "half",
+    "variables": 3252,
+    "dual_used": [
+      652,
+      2092
+    ],
+    "rounding_cost_ceiling_e12": 1972,
+    "g_lower_floor_e9": 22227686
+  },
+  {
+    "grid": 37,
+    "kind": "cap2",
+    "variables": 7293,
+    "dual_used": [
+      260,
+      2276
+    ],
+    "rounding_cost_ceiling_e12": 0,
+    "g_lower_floor_e9": 6782333
+  },
+  {
+    "grid": 37,
+    "kind": "half",
+    "variables": 7293,
+    "dual_used": [
+      570,
+      3435
+    ],
+    "rounding_cost_ceiling_e12": 2020,
+    "g_lower_floor_e9": 22776354
+  },
+  {
+    "grid": 43,
+    "kind": "cap2",
+    "variables": 14806,
+    "dual_used": [
+      2806,
+      8559
+    ],
+    "rounding_cost_ceiling_e12": 8586,
+    "g_lower_floor_e9": 2486998
+  },
+  {
+    "grid": 43,
+    "kind": "half",
+    "variables": 14806,
+    "dual_used": [
+      2961,
+      9949
+    ],
+    "rounding_cost_ceiling_e12": 6771,
+    "g_lower_floor_e9": 21939753
+  }
+]

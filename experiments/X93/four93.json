@@ -1,0 +1,77 @@
+[
+  {
+    "grid": 25,
+    "denominator": 240897342226176,
+    "nonzero": 265,
+    "variables": 1208,
+    "groups": [
+      881,
+      221,
+      116,
+      106,
+      266,
+      70
+    ],
+    "positive_checks": 6500,
+    "largest_non_target_absolute_density_e9": 996275003,
+    "g": 0,
+    "ranks": [
+      319,
+      319,
+      398,
+      410,
+      410,
+      470
+    ]
+  },
+  {
+    "grid": 31,
+    "denominator": 6806216617009920,
+    "nonzero": 628,
+    "variables": 3252,
+    "groups": [
+      2902,
+      584,
+      293,
+      316,
+      580,
+      140
+    ],
+    "positive_checks": 16464,
+    "largest_non_target_absolute_density_e9": 987332669,
+    "g": 0,
+    "ranks": [
+      925,
+      925,
+      1128,
+      1160,
+      1160,
+      1274
+    ]
+  },
+  {
+    "grid": 37,
+    "denominator": 1713962226539808,
+    "nonzero": 1306,
+    "variables": 7293,
+    "groups": [
+      7724,
+      1441,
+      614,
+      844,
+      1491,
+      225
+    ],
+    "positive_checks": 36043,
+    "largest_non_target_absolute_density_e9": 980184966,
+    "g": 0,
+    "ranks": [
+      2107,
+      2107,
+      2540,
+      2617,
+      2617,
+      2797
+    ]
+  }
+]

@@ -1,0 +1,288 @@
+{
+  "grids": [
+    {
+      "n": 31,
+      "triples": 16,
+      "pairs": 256,
+      "modes": {
+        "noU": {
+          "masks": 21,
+          "any": 156,
+          "one_side_both": 10,
+          "both_sides_joint": 0
+        },
+        "U8/15": {
+          "masks": 46,
+          "any": 172,
+          "one_side_both": 10,
+          "both_sides_joint": 0
+        },
+        "Ucreative": {
+          "masks": 46,
+          "any": 172,
+          "one_side_both": 10,
+          "both_sides_joint": 0
+        },
+        "Uall": {
+          "masks": 21,
+          "any": 256,
+          "one_side_both": 52,
+          "both_sides_joint": 0
+        }
+      }
+    },
+    {
+      "n": 45,
+      "triples": 37,
+      "pairs": 1369,
+      "modes": {
+        "noU": {
+          "masks": 25,
+          "any": 824,
+          "one_side_both": 57,
+          "both_sides_joint": 0
+        },
+        "U8/15": {
+          "masks": 79,
+          "any": 884,
+          "one_side_both": 57,
+          "both_sides_joint": 0
+        },
+        "Ucreative": {
+          "masks": 78,
+          "any": 1004,
+          "one_side_both": 57,
+          "both_sides_joint": 0
+        },
+        "Uall": {
+          "masks": 25,
+          "any": 1369,
+          "one_side_both": 296,
+          "both_sides_joint": 0
+        }
+      }
+    },
+    {
+      "n": 71,
+      "triples": 96,
+      "pairs": 9216,
+      "modes": {
+        "noU": {
+          "masks": 30,
+          "any": 5536,
+          "one_side_both": 425,
+          "both_sides_joint": 0
+        },
+        "U8/15": {
+          "masks": 131,
+          "any": 6108,
+          "one_side_both": 427,
+          "both_sides_joint": 0
+        },
+        "Ucreative": {
+          "masks": 123,
+          "any": 6636,
+          "one_side_both": 435,
+          "both_sides_joint": 0
+        },
+        "Uall": {
+          "masks": 30,
+          "any": 9216,
+          "one_side_both": 1996,
+          "both_sides_joint": 0
+        }
+      }
+    }
+  ],
+  "minimax": {
+    "Wtimes4": [
+      [
+        3,
+        3,
+        -2
+      ],
+      [
+        3,
+        3,
+        -2
+      ],
+      [
+        -2,
+        -2,
+        0
+      ]
+    ],
+    "Ztimes4": [
+      [
+        4,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1,
+        0
+      ],
+      [
+        0,
+        -1,
+        -1,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ]
+    ]
+  },
+  "residue": [
+    {
+      "n": 31,
+      "h": 1,
+      "cells": 15,
+      "residues": 1,
+      "Lx6": [
+        0,
+        0,
+        -6,
+        -12
+      ]
+    },
+    {
+      "n": 31,
+      "h": 2,
+      "cells": 12,
+      "residues": 2,
+      "Lx6": [
+        0,
+        0,
+        -6,
+        -12
+      ]
+    },
+    {
+      "n": 31,
+      "h": 3,
+      "cells": 7,
+      "residues": 3,
+      "Lx6": [
+        0,
+        0,
+        -6,
+        -12
+      ]
+    },
+    {
+      "n": 31,
+      "h": 4,
+      "cells": 1,
+      "residues": 1,
+      "Lx6": [
+        0,
+        0,
+        -6,
+        -12
+      ]
+    },
+    {
+      "n": 71,
+      "h": 1,
+      "cells": 95,
+      "residues": 1,
+      "Lx6": [
+        0,
+        0,
+        -6,
+        -12
+      ]
+    },
+    {
+      "n": 71,
+      "h": 2,
+      "cells": 92,
+      "residues": 2,
+      "Lx6": [
+        0,
+        0,
+        -6,
+        -12
+      ]
+    },
+    {
+      "n": 71,
+      "h": 3,
+      "cells": 87,
+      "residues": 3,
+      "Lx6": [
+        0,
+        0,
+        -6,
+        -12
+      ]
+    },
+    {
+      "n": 71,
+      "h": 4,
+      "cells": 80,
+      "residues": 5,
+      "Lx6": [
+        0,
+        0,
+        -6,
+        -12
+      ]
+    },
+    {
+      "n": 113,
+      "h": 1,
+      "cells": 251,
+      "residues": 1,
+      "Lx6": [
+        0,
+        0,
+        -6,
+        -12
+      ]
+    },
+    {
+      "n": 113,
+      "h": 2,
+      "cells": 248,
+      "residues": 2,
+      "Lx6": [
+        0,
+        0,
+        -6,
+        -12
+      ]
+    },
+    {
+      "n": 113,
+      "h": 3,
+      "cells": 243,
+      "residues": 3,
+      "Lx6": [
+        0,
+        0,
+        -6,
+        -12
+      ]
+    },
+    {
+      "n": 113,
+      "h": 4,
+      "cells": 236,
+      "residues": 5,
+      "Lx6": [
+        0,
+        0,
+        -6,
+        -12
+      ]
+    }
+  ]
+}

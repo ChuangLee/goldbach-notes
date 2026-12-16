@@ -1,0 +1,3 @@
+{"part":0,"tol":24,"nodes":3871,"depth":37,"cells":1464,"simplices":21171,"all_simplices":26540,"samples":107628277,"numerator_2p68":"103390752234914869052","upper_e12":350301494338}
+{"part":1,"tol":24,"nodes":373,"depth":26,"cells":4,"simplices":75,"all_simplices":15528,"samples":12601,"numerator_2p68":"11948407331366449","upper_e12":40482779}
+{"part":2,"tol":24,"nodes":511,"depth":30,"cells":56,"simplices":4187,"all_simplices":21136,"samples":8359409,"numerator_2p68":"2865634416737787719","upper_e12":9709147064}

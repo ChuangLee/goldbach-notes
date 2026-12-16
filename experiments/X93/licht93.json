@@ -1,0 +1,46 @@
+[
+  {
+    "grid": 31,
+    "kind": "two",
+    "variables": 3252,
+    "dual_used": [
+      307,
+      1727
+    ],
+    "rounding_cost_ceiling_e12": 1500,
+    "g_lower_floor_e9": 34705630
+  },
+  {
+    "grid": 37,
+    "kind": "two",
+    "variables": 7293,
+    "dual_used": [
+      512,
+      3505
+    ],
+    "rounding_cost_ceiling_e12": 1872,
+    "g_lower_floor_e9": 22690852
+  },
+  {
+    "grid": 43,
+    "kind": "two",
+    "variables": 14806,
+    "dual_used": [
+      1382,
+      8194
+    ],
+    "rounding_cost_ceiling_e12": 5191,
+    "g_lower_floor_e9": 22704977
+  },
+  {
+    "grid": 49,
+    "kind": "two",
+    "variables": 27244,
+    "dual_used": [
+      2492,
+      15778
+    ],
+    "rounding_cost_ceiling_e12": 10800,
+    "g_lower_floor_e9": 33777948
+  }
+]
