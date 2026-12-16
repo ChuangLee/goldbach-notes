@@ -2400,3 +2400,7 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 ### [A] R23 · X46–X73 两日回看，bus 365
 
 [指针] [回看](../x/rev/gen/R23/review.json) · [判断](../x/il/R23.il)。
+
+### [A] R24 · 素数首端与位移 N，bus 366、367
+
+[指针] [结果](../experiments/R24/RESULTS.md) · [判断](../x/il/R24.il) · [节点](../x/rev/gen/R24/nodes.jsonl) · [前例](../x/kg/surveys/R24-shift.json)。

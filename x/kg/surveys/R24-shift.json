@@ -1,0 +1,95 @@
+{
+ "id": "R24-shift",
+ "date": "2026-12-15",
+ "question": "素数首端的固定和：X59 的放大能否接素数，LWW 的位移换成 N 要改哪些步骤？",
+ "targets": [
+  "rev:MKzero",
+  "rev:HLCN",
+  "X59"
+ ],
+ "aliases": [
+  "大位移",
+  "shift N",
+  "moving centre",
+  "素数首端",
+  "Remark 3",
+  "拟 RH",
+  "分量 c mod N",
+  "relative position"
+ ],
+ "queries": [
+  "Möbius function shifted primes large shift \"N - p\" Hardy–Littlewood–Chowla Lü Wang Wu quasi-RH Dirichlet L-functions December 2026",
+  "Matomäki–Radziwiłł large values Dirichlet polynomials character aspect fixed large modulus multiplicative functions arithmetic progressions GRH conductor aspect"
+ ],
+ "scope": "通读 LWW v2 的 §4.1–4.5 开头、Prop 4.3、(4.126)、Prop 5.3 陈述、引理 A.1；§4.6–4.8 与 §5.2 证明正文未逐行核。未联网。 两次 extended 检索，2026-12-15：没有写出大位移版本的文献；模方向的 MR 型结果命中 Klurman–Mangerel–Teräväinen（只读摘要）与 Chen–Gupta–Li 2507.08296（只见标题）。",
+ "next": "核 H1（(4.126)–(4.135) 带 v 窗与禁线），再查模方向的大值估计。",
+ "facts": [
+  {
+   "id": "prime-end-stop",
+   "relation": "boundary",
+   "statement": "[证过] X59 的权 D_B(n) 需要 a|n 且 a 的素因子全在辅助带内，n 为素数时恒为零。",
+   "scope": "experiments/X59/AMPLIFY.md 式 (A2)、(A1) 后的乘法性。",
+   "locator": "experiments/X59/AMPLIFY.md §1",
+   "sources": [
+    "paper:LWW-proof"
+   ],
+   "targets": [
+    "X59"
+   ]
+  },
+  {
+   "id": "block",
+   "relation": "same",
+   "statement": "[证过] 位移 N 时 t=N(b−a)，算子按 c=v/u mod N 分块；相对坐标 Q=g·diag(1,N)·z 下是位移 1 的关系。",
+   "scope": "取代 LWW 的线性变换 T 与斜率类 I_j。",
+   "locator": "LWW (4.12) p.17, (4.36) p.23, (4.57) p.28, (4.67)–(4.81) p.31–34",
+   "sources": [
+    "paper:LWW-proof"
+   ],
+   "targets": [
+    "rev:MKzero"
+   ],
+   "map": "LWW: T=[[1,0],[1/2,-1/2]], E=diag(1,-2), 类 C=两坐标同奇 → R24: 无 T, E_N=diag(1,N), 类 C_N={(uv,N)=1}, 分块 c=v/u mod N；t'=t/N。"
+  },
+  {
+   "id": "tilt",
+   "relation": "boundary",
+   "statement": "[证过] 盒的第二坐标 v_j=vτ(z_j)+Nk_j/u，倾斜项与盒高同阶；原文位移 2 时为 2k_j/u≪1。",
+   "scope": "矩估计 (4.136) 在此约束下未核。",
+   "locator": "LWW p.39 坐标式, (4.126) p.50",
+   "sources": [
+    "paper:LWW-proof"
+   ],
+   "targets": [
+    "rev:MKzero"
+   ]
+  },
+  {
+   "id": "quasi-rh-place",
+   "relation": "local",
+   "statement": "[推过] 拟 RH 用在大弧：模 N 的非主特征上 μR_Z 的和要省 exp(−cL/log Z)，经典零点自由区只给常数。",
+   "scope": "LWW Remark 3 未写细节，这是本轮的定位。",
+   "locator": "LWW Remark 3 p.3, Prop 5.3 p.63",
+   "sources": [
+    "paper:LWW-shift",
+    "paper:LWW-proof"
+   ],
+   "targets": [
+    "rev:HLCN"
+   ]
+  },
+  {
+   "id": "local-term",
+   "relation": "local",
+   "statement": "[数值] Σ_p μ(N−p) 带依赖 N 的局部主项，等于与 N 互素的 n<N 上加权 μ 均值，N=2042040 时 −.018π(N)。",
+   "scope": "N≤4·10^6 的 8 个 N。",
+   "locator": "experiments/R24/local.json",
+   "sources": [
+    "paper:LWW-proof"
+   ],
+   "targets": [
+    "rev:HLCN"
+   ]
+  }
+ ]
+}
