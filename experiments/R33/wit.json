@@ -1,0 +1,46 @@
+{
+ "E_closed_form_ok": true,
+ "E_fixed_a": {
+  "3": {
+   "period_in_n": 12,
+   "agree_jacobi_a_n": 1.0
+  },
+  "5": {
+   "period_in_n": 10,
+   "agree_jacobi_a_n": 0.753
+  },
+  "7": {
+   "period_in_n": 28,
+   "agree_jacobi_a_n": 0.5
+  },
+  "11": {
+   "period_in_n": 44,
+   "agree_jacobi_a_n": 0.797
+  },
+  "13": {
+   "period_in_n": 26,
+   "agree_jacobi_a_n": 0.587
+  }
+ },
+ "zolotarev_ok": true,
+ "dexp_sign_mean_by_p_mod_8": {
+  "1": [
+   -0.039,
+   129
+  ],
+  "3": [
+   -0.1,
+   140
+  ],
+  "5": [
+   0.229,
+   140
+  ],
+  "7": [
+   0.022,
+   139
+  ]
+ },
+ "dexp_vs_half_factorial_p3mod4": 0.0,
+ "dexp_times_class_vs_half_factorial": 0.498
+}
