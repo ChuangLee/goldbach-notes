@@ -139,6 +139,49 @@
    "targets": [
     "rev:R0"
    ]
+  },
+  {
+   "id": "sqrt-log-balance",
+   "relation": "analogy",
+   "statement": "[灵感] 奇偶前沿 z=exp(O(√log N)) 是『收益线性、成本二次』在对数尺度上的平衡点：标记预算 R·log(步长素数)≤L 与 R≥log(维数) 相乘给出 √L。到 s=1 需要成本低于二次，或一个大小预算为 L² 的辅助对象。",
+   "scope": "把帖子的简化模型套到 R21 的预算读数上。",
+   "locator": "x/il/R21.il L5；知乎回答『简化模型』段",
+   "sources": [
+    "paper:Zhihu-stepanov-common",
+    "paper:Wang-ceiling"
+   ],
+   "targets": [
+    "rev:MKzero",
+    "rev:LDpp"
+   ]
+  },
+  {
+   "id": "counter-world-material",
+   "relation": "lead",
+   "statement": "[灵感] 反证方向给放大器原料：假设 N 是反例，则每个 N−p 都是合数，都有不超过 √N 的素因子，素数首端的单点问题消失。要造的是一个辅助整数，它被这些强制出现的小因子整除的总重数超过它的大小。",
+   "scope": "R24 结论 1 的反面；R19 未执行的 Stepanov 张量动作。",
+   "locator": "experiments/R24/RESULTS.md §0；x/il/R19.il L8",
+   "sources": [
+    "paper:Zhihu-stepanov-common",
+    "il:fda4cb"
+   ],
+   "targets": [
+    "X59",
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "crossing-positivity",
+   "relation": "lead",
+   "statement": "[灵感] 价格 LP 已经是自举的正性一半。缺的交叉方程是反射 n↔N−n：对同一张对权表同时加两侧的筛读数与 Gram 正定。这正是 holes.json 里『双侧世界 0 个、没有提升』那一格。",
+   "scope": "x/kg/holes.json worlds.note。",
+   "locator": "x/kg/holes.json；知乎回答『共形自举』段",
+   "sources": [
+    "paper:Zhihu-stepanov-common"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
   }
  ]
 }
