@@ -2470,3 +2470,7 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 ### [A] R31 · 公理见证的符号：λ 是 Z/n 上幂置换的符号，bus 404
 
 [数值] [推过] [结果](../experiments/R31/RESULTS.md)。
+
+### [A] R32 · 数位判别式筛查为零，bus 405
+
+[数值] [结果](../experiments/R32/RESULTS.md)。
