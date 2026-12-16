@@ -2429,3 +2429,7 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 ### [A] R27 · 判死演算 judge.py 与缺失输入 TIIshift，bus 380
 
 [指针] [结果](../experiments/R27/RESULTS.md) · [工具](../x/rev/judge.py) · [节点](../x/rev/gen/R27/nodes.jsonl)。
+
+### [A] R28 · RH 证明无 λ 的代数来源，Mellin 配对证伪，bus 381
+
+[指针] [结果](../experiments/R28/RESULTS.md)。
