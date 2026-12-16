@@ -1,0 +1,56 @@
+{
+  "design": [
+    {
+      "k": 5,
+      "largest_overlap": 2,
+      "outputs": 125,
+      "q": 5,
+      "quadratic_variable_count": 4,
+      "t": 2
+    },
+    {
+      "k": 9,
+      "largest_overlap": 4,
+      "outputs": 401,
+      "q": 11,
+      "quadratic_variable_count": 8,
+      "t": 4
+    }
+  ],
+  "masks": [
+    5808,
+    9680
+  ],
+  "tests": [
+    {
+      "B": 7,
+      "K": 1,
+      "cases": 14640,
+      "common": 96,
+      "first_failure": {
+        "actual": 0,
+        "without_mask": 1,
+        "x": -49,
+        "y": -35
+      },
+      "limit": 60,
+      "no_deleted_primes": 96,
+      "positive": 196
+    },
+    {
+      "B": 13,
+      "K": 11,
+      "cases": 40400,
+      "common": 96,
+      "first_failure": {
+        "actual": 0,
+        "without_mask": 1,
+        "x": -91,
+        "y": -49
+      },
+      "limit": 100,
+      "no_deleted_primes": 48,
+      "positive": 196
+    }
+  ]
+}

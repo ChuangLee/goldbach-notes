@@ -1,0 +1,36 @@
+{
+  "hermite": [
+    [
+      2,
+      1,
+      2,
+      83
+    ],
+    [
+      4,
+      2,
+      3,
+      83
+    ],
+    [
+      4,
+      2,
+      2,
+      83
+    ]
+  ],
+  "modes": {
+    "first_order_budget_overcounts": 19,
+    "max_weights": 11,
+    "packets": 270,
+    "three_packet_sums": 90
+  },
+  "packet_codes": {
+    "padding_rejected": 6275,
+    "unique_codes": 10821
+  },
+  "precision": {
+    "precision_frames": 3,
+    "truncated_failures": 3
+  }
+}

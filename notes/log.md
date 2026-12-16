@@ -2478,3 +2478,7 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 ### [A] R33 · 见证演算、四层符号表与查新，bus 406
 
 [数值] [推过] [结果](../experiments/R33/RESULTS.md)。
+
+### [B] X100 · 确定性分解，bus 402
+
+[推过] [两轮收缩和联合前缀](../experiments/X100/RESULTS.md) 取 L=log N，z=log L，所有输入确定性位时间 exp(O(L^(2/3)z^(1/6))) 草稿。直接用 GRH 和固定参数矩。另给基 m 筛的关系下界草稿。[数值] 13 组程序，运行 `python3.11 -B experiments/X100/replay.py`。[灵感] 按真实模数检验[短窗](../experiments/X100/moment/short-window.md)与[单谓词](../experiments/X100/inverse/ONE-PREDICATE.md)。

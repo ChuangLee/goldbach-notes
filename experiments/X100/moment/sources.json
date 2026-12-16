@@ -1,0 +1,233 @@
+[
+  {
+    "id": "G",
+    "title": "Cogentic，确定性分解原稿",
+    "url": "https://github.com/google-research/google-research/blob/4a7bc8ab0bc770e71a259b7966c500496b99010a/cogentic_research_papers/deterministic_factoring_l34/paper.pdf#page=29",
+    "part": "pp.29–58，PDF blob 973002e0eb92acf3964fc020ca52ba6f1ac384ac",
+    "note": "读取 §7 提取、§8 整数扰动、§§9–10 光滑事件与实根秩。固定参数替换和 Dirichlet GRH 来自后续研究稿。"
+  },
+  {
+    "id": "D",
+    "title": "整数标记固定参数",
+    "url": "https://github.com/gldanoob/int-fac/blob/2b406e74ae68e4df1e401a34724b6bb50148b336/research/cogentic-deterministic-two-thirds.md#L7-L75",
+    "part": "L7–75",
+    "note": "固定表给 2/3 阶，枚举扰动和最终指标饱和各耗费 V 量级的对数时间。"
+  },
+  {
+    "id": "W",
+    "title": "Dirichlet 光滑窗",
+    "url": "https://github.com/gldanoob/int-fac/blob/2b406e74ae68e4df1e401a34724b6bb50148b336/research/cogentic-dirichlet-smooth-windows.md#L5-L57",
+    "part": "L5–57",
+    "note": "对非主字符用弯折轮廓估计，重新核算宽裕常数见 projection.md。"
+  },
+  {
+    "id": "Q",
+    "title": "非负得分",
+    "url": "https://github.com/gldanoob/int-fac/blob/2b406e74ae68e4df1e401a34724b6bb50148b336/research/cogentic-conditional-score.md#L5-L40",
+    "part": "L5–40",
+    "note": "预剥离的质量、坏根和 Gram 项控制好事件，平方后每场至多两个标记。"
+  },
+  {
+    "id": "U",
+    "title": "通用分数取样",
+    "url": "https://github.com/gldanoob/int-fac/blob/2b406e74ae68e4df1e401a34724b6bb50148b336/research/cogentic-universal-score-sampler.md#L11-L68",
+    "part": "L11–68",
+    "note": "L23–27 给基本测试组合。后段对平均代价和预处理提出方案，与逐输入的确定性前缀计数有别。"
+  },
+  {
+    "id": "F",
+    "title": "有限随机位",
+    "url": "https://github.com/gldanoob/int-fac/blob/2b406e74ae68e4df1e401a34724b6bb50148b336/research/cogentic-finite-coins.md#L5-L40",
+    "part": "L5–40",
+    "note": "四个坐标可用均匀盒。L29–40 的尺度障碍显示，若枚举一个完整坐标，固定模板中其对数长度 s 已满足 s³ ≫ L² log L。"
+  },
+  {
+    "id": "E",
+    "title": "稠密阶倍数",
+    "url": "https://github.com/gldanoob/int-fac/blob/2b406e74ae68e4df1e401a34724b6bb50148b336/research/cogentic-dense-exponents.md#L37-L43",
+    "part": "L37–43",
+    "note": "同一底数的阶倍数可以直接通过平方链分裂。"
+  },
+  {
+    "id": "H",
+    "title": "齐次标记",
+    "url": "https://github.com/gldanoob/int-fac/blob/2b406e74ae68e4df1e401a34724b6bb50148b336/research/cogentic-homogeneous-marks.md#L19-L66",
+    "part": "L19–66",
+    "note": "以互素的二元参数替代整数标记，改变密度与系数的常数。"
+  },
+  {
+    "id": "K",
+    "title": "射影核",
+    "url": "https://github.com/gldanoob/int-fac/blob/2b406e74ae68e4df1e401a34724b6bb50148b336/research/cogentic-projective-kernel.md#L5-L26",
+    "part": "L5–26",
+    "note": "一、二标记高斯求和。"
+  },
+  {
+    "id": "P",
+    "title": "射影选择",
+    "url": "https://github.com/gldanoob/int-fac/blob/2b406e74ae68e4df1e401a34724b6bb50148b336/research/cogentic-projective-selection.md#L38-L86",
+    "part": "L38–86",
+    "note": "L76–86 写出 v³>8/3 的渐近参数，给 L_N[2/3,(8/3)^{1/3}] 的上确界型常数。L78 中仍有 sqrt(m) 级预处理。C 不依赖这里的秩论证。"
+  },
+  {
+    "id": "V",
+    "title": "固定版验证说明",
+    "url": "https://github.com/gldanoob/int-fac/blob/2b406e74ae68e4df1e401a34724b6bb50148b336/research/cogentic-worst-case-verification.md",
+    "part": "研究稿说明",
+    "note": "只读项目自己的验证范围说明。没有在本分路运行 Lean 或独立形式化复核。"
+  },
+  {
+    "id": "B1",
+    "title": "Brox，窄带流式原子",
+    "url": "https://github.com/JoseBrox/Factoring_after_Google/blob/c474b1f517fb27b55313952d2c9ea1d7e5e123ae/docs/narrow_band_streaming_atoms.md#L281-L358",
+    "part": "§§4–5，式 (9)–(10)",
+    "note": "独立 Bernoulli 模型以 XOR 保留低阶分布，展示低次方法的局限。moment.md 把读数落实到同一等差窗的整数赋值和整数权。"
+  },
+  {
+    "id": "B2",
+    "title": "Brox，短比值筛障碍",
+    "url": "https://github.com/JoseBrox/Factoring_after_Google/blob/c474b1f517fb27b55313952d2c9ea1d7e5e123ae/docs/short_ratio_scale_barrier.md#L7-L83",
+    "part": "L7–83",
+    "note": "M=N exp(h)，b=log B，u=L/b。Rankin 界对数主项 h+log K−u log u，限定 h+log K=O(b) 时在 α<1/2 区阻断这一路。"
+  },
+  {
+    "id": "B3",
+    "title": "Brox，线性建议串",
+    "url": "https://github.com/JoseBrox/Factoring_after_Google/blob/c474b1f517fb27b55313952d2c9ea1d7e5e123ae/docs/linear_advice_half_scale.md#L44-L82",
+    "part": "L44–82",
+    "note": "半阶方案依赖随输入长度变化的 O(n) 位非一致建议。"
+  },
+  {
+    "id": "B4",
+    "title": "Brox，共同锚点",
+    "url": "https://github.com/JoseBrox/Factoring_after_Google/blob/c474b1f517fb27b55313952d2c9ea1d7e5e123ae/docs/common_anchor_derandomization.md#L17-L99",
+    "part": "L17–99",
+    "note": "高密度锚点留下 B^−36 量级坏比例，仍需构造选择。"
+  },
+  {
+    "id": "B5",
+    "title": "Brox，随机位复用",
+    "url": "https://github.com/JoseBrox/Factoring_after_Google/blob/c474b1f517fb27b55313952d2c9ea1d7e5e123ae/docs/prime_word_derandomization_audit.md#L21-L36",
+    "part": "L21–36",
+    "note": "区分顺次只读一次和反复读取随机位。"
+  },
+  {
+    "id": "I",
+    "title": "1337isnot1337，整数分解",
+    "url": "https://github.com/1337isnot1337/integer-factoring/blob/1b331929bb774ae8dcb8f50cdd10a3243b7c649f/README.md#L9-L44",
+    "part": "L9–44",
+    "note": "这里的根号改善是 2^{O(b/√log b)}，b 为输入位长。与 L_N[1/2] 区分。"
+  },
+  {
+    "id": "S",
+    "title": "Shunia，分解与张量收缩",
+    "url": "https://hexagonmath.org/pdf/2610.00711v1",
+    "part": "定理 1、2",
+    "note": "调用 OpenAI 附录 D.1 的定量收缩。该先例直接处理全位长的分解问题。"
+  },
+  {
+    "id": "A",
+    "title": "OpenAI，定量收缩证明",
+    "url": "https://github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/build/quantitative-contraction.tex#L114-L555",
+    "part": "L114–555，blob 51ba54efc29f51bbc0426f848003030da484f354",
+    "note": "装包、逐层 Hermite、跨组模式、子图和隐式表。用于对照 A 的改动。"
+  },
+  {
+    "id": "R",
+    "title": "Cogentic，随机分解稿说明",
+    "url": "https://github.com/google-research/google-research/blob/master/cogentic_research_papers/integer_factorization/README.md",
+    "part": "README",
+    "note": "期望 L_N[1/3,105] 的随机结果，算法模型不同。"
+  },
+  {
+    "id": "T",
+    "title": "Tao，线性筛定理",
+    "url": "https://terrytao.wordpress.com/2015/01/29/254a-supplement-5-the-linear-sieve-and-chens-theorem-optional/",
+    "part": "Theorem 2，(11)、(13)",
+    "note": "只用一维下界筛 s=5/2 的陈述。评论中建议证明参看 Opera de Cribro，未读该书。"
+  },
+  {
+    "id": "M",
+    "title": "Sutherland，Dirichlet GRH",
+    "url": "https://math.mit.edu/~drew/grh/",
+    "part": "陈述 3、4",
+    "note": "核对原始和非原始字符的条件含义。"
+  },
+  {
+    "id": "T1",
+    "title": "On the volumes and affine types of trades",
+    "url": "https://arxiv.org/abs/1810.02296",
+    "part": "引言",
+    "note": "[t]-trade 的标准术语和布尔空间背景。"
+  },
+  {
+    "id": "T2",
+    "title": "On K-wise Independent Distributions and Boolean Functions",
+    "url": "https://arxiv.org/abs/1201.3261",
+    "part": "摘要",
+    "note": "有限阶分布与布尔函数的一般联系。这里使用实地址上的联合赋值。"
+  },
+  {
+    "id": "IW",
+    "title": "Impagliazzo–Wigderson",
+    "url": "https://www.math.ias.edu/~avi/PUBLICATIONS/MYPAPERS/IW97/proc.pdf",
+    "part": "摘要、Theorem 10",
+    "note": "指数硬度去随机化的原始背景。"
+  },
+  {
+    "id": "SU",
+    "title": "Shaltiel–Umans",
+    "url": "https://users.cms.caltech.edu/~umans/papers/SU01-final.pdf#page=25",
+    "part": "§5.4，Definition 5.9、Corollary 5.10",
+    "note": "可直接枚举候选并集的最优单侧命中集，适用次指数硬度。"
+  },
+  {
+    "id": "SR",
+    "title": "Soundararajan",
+    "url": "https://arxiv.org/abs/0707.0299",
+    "part": "摘要",
+    "note": "模数由光滑界的固定次幂控制。"
+  },
+  {
+    "id": "HR",
+    "title": "Harper",
+    "url": "https://arxiv.org/abs/1103.2106",
+    "part": "摘要",
+    "note": "同上范围的后续改进。"
+  },
+  {
+    "id": "PA",
+    "title": "Pascadi",
+    "url": "https://www.cambridge.org/core/journals/compositio-mathematica/article/smooth-numbers-in-arithmetic-progressions-to-large-moduli/D8E4EE07BDAA6D41CCD8C5455D81CD7A",
+    "part": "摘要、定理适用范围",
+    "note": "模数平均，未见短等差窗逐类振荡估计。"
+  },
+  {
+    "id": "SI",
+    "title": "Existence of Smooth Numbers in Short Intervals",
+    "url": "https://academic.oup.com/qjmath/article/77/2/397/8677316",
+    "part": "摘要",
+    "note": "几乎所有短窗的存在性与这里的振荡条件不同。"
+  },
+  {
+    "id": "NOF",
+    "title": "GIP 柱交叉相关界",
+    "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol386-mfcs2026/html/LIPIcs.MFCS.2026.78/LIPIcs.MFCS.2026.78.html",
+    "part": "检索命中 Lemma 17",
+    "note": "同一类差异界，gip.md 对单位相位另作推导。"
+  },
+  {
+    "id": "RA",
+    "title": "Alman，符号秩刚性",
+    "url": "https://joshalman.com/phdthesis.pdf#page=175",
+    "part": "§10.5 检索片段",
+    "note": "二方刚性与阈值电路旁证。未给出 gip.md 的五方假设。"
+  },
+  {
+    "id": "AG",
+    "title": "OpenAI，Arithmetic tensor geometry",
+    "url": "https://github.com/openai/math/blob/main/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex#L2866-L2956",
+    "part": "摘要、L2866–2956，blob 0a77d073455e0aad605714aed0fc009598b633a6",
+    "note": "压缩引理讨论复制网络，带有额外 modular flat 假设。未当成本轮任意网络的无条件加速器。"
+  }
+]

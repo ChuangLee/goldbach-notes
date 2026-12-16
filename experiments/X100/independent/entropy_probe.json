@@ -1,0 +1,171 @@
+{
+  "three_bit_subsets": 255,
+  "no_padding": 27,
+  "examples": [
+    {
+      "r": 2,
+      "a": 2,
+      "family": "independent",
+      "distinct_labels": 4,
+      "real": 256,
+      "filled": 256,
+      "ratio": 1.0,
+      "kl": 0.0,
+      "h2_sum": 0.0
+    },
+    {
+      "r": 2,
+      "a": 2,
+      "family": "reused",
+      "distinct_labels": 2,
+      "real": 64,
+      "filled": 96,
+      "ratio": 1.5,
+      "kl": 0.40546511,
+      "h2_sum": 1.0
+    },
+    {
+      "r": 2,
+      "a": 2,
+      "family": "parity",
+      "distinct_labels": 2,
+      "real": 64,
+      "filled": 96,
+      "ratio": 1.5,
+      "kl": 0.40546511,
+      "h2_sum": 1.0
+    },
+    {
+      "r": 2,
+      "a": 4,
+      "family": "independent",
+      "distinct_labels": 16,
+      "real": 65536,
+      "filled": 65536,
+      "ratio": 1.0,
+      "kl": 0.0,
+      "h2_sum": 0.0
+    },
+    {
+      "r": 2,
+      "a": 4,
+      "family": "reused",
+      "distinct_labels": 2,
+      "real": 1024,
+      "filled": 4608,
+      "ratio": 4.5,
+      "kl": 1.5040774,
+      "h2_sum": 3.0
+    },
+    {
+      "r": 2,
+      "a": 4,
+      "family": "parity",
+      "distinct_labels": 8,
+      "real": 16384,
+      "filled": 30720,
+      "ratio": 1.875,
+      "kl": 0.62860866,
+      "h2_sum": 1.0
+    },
+    {
+      "r": 3,
+      "a": 3,
+      "family": "independent",
+      "distinct_labels": 27,
+      "real": 46656,
+      "filled": 46656,
+      "ratio": 1.0,
+      "kl": 0.0,
+      "h2_sum": 0.0
+    },
+    {
+      "r": 3,
+      "a": 3,
+      "family": "reused",
+      "distinct_labels": 3,
+      "real": 576,
+      "filled": 1728,
+      "ratio": 3.0,
+      "kl": 1.09861229,
+      "h2_sum": 2.66666667
+    },
+    {
+      "r": 3,
+      "a": 3,
+      "family": "parity",
+      "distinct_labels": 9,
+      "real": 5184,
+      "filled": 12096,
+      "ratio": 2.3333333333333335,
+      "kl": 0.84729786,
+      "h2_sum": 1.33333333
+    },
+    {
+      "r": 2,
+      "a": 6,
+      "family": "independent",
+      "distinct_labels": 64,
+      "real": 16777216,
+      "filled": 16777216,
+      "ratio": 1.0,
+      "kl": 0.0,
+      "h2_sum": 0.0
+    },
+    {
+      "r": 2,
+      "a": 6,
+      "family": "reused",
+      "distinct_labels": 2,
+      "real": 16384,
+      "filled": 270336,
+      "ratio": 16.5,
+      "kl": 2.80336038,
+      "h2_sum": 5.0
+    },
+    {
+      "r": 2,
+      "a": 6,
+      "family": "parity",
+      "distinct_labels": 32,
+      "real": 4194304,
+      "filled": 8257536,
+      "ratio": 1.96875,
+      "kl": 0.67739882,
+      "h2_sum": 1.0
+    },
+    {
+      "r": 4,
+      "a": 3,
+      "family": "independent",
+      "distinct_labels": 64,
+      "real": 262144,
+      "filled": 262144,
+      "ratio": 1.0,
+      "kl": 0.0,
+      "h2_sum": 0.0
+    },
+    {
+      "r": 4,
+      "a": 3,
+      "family": "reused",
+      "distinct_labels": 4,
+      "real": 1024,
+      "filled": 3328,
+      "ratio": 3.25,
+      "kl": 1.178655,
+      "h2_sum": 3.0
+    },
+    {
+      "r": 4,
+      "a": 3,
+      "family": "parity",
+      "distinct_labels": 16,
+      "real": 16384,
+      "filled": 44032,
+      "ratio": 2.6875,
+      "kl": 0.98861139,
+      "h2_sum": 1.5
+    }
+  ]
+}

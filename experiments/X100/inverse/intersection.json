@@ -1,0 +1,54 @@
+{
+  "fractional_cut": {
+    "cut": "3/2",
+    "marks": [
+      0,
+      4,
+      8
+    ],
+    "p": 2,
+    "roots": [
+      2,
+      6
+    ]
+  },
+  "one_slope": {
+    "fractional": 247,
+    "integer": 3112,
+    "zero": 931
+  },
+  "overload": {
+    "marks": [
+      0,
+      12,
+      1,
+      3
+    ],
+    "p": 2,
+    "roots": [
+      2,
+      6,
+      10,
+      14
+    ]
+  },
+  "sharp_D1": {
+    "absolute_values": [
+      7,
+      7
+    ],
+    "mark_locations": [
+      0,
+      7
+    ],
+    "vector": [
+      1,
+      -1
+    ]
+  },
+  "tree": {
+    "integer": 1052,
+    "none": 132,
+    "overloaded": 1056
+  }
+}

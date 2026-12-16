@@ -1,0 +1,126 @@
+{
+  "compact_marks": {
+    "cycle": [
+      6,
+      15,
+      35,
+      14
+    ],
+    "null_vector": [
+      1,
+      -1,
+      1,
+      -1
+    ]
+  },
+  "premises": {
+    "gcd6": [
+      12,
+      30,
+      48,
+      66,
+      84,
+      102,
+      120,
+      138,
+      156
+    ],
+    "infinity": [
+      1,
+      -1
+    ],
+    "k_zero_norm_zero": [
+      32,
+      0
+    ],
+    "nonprimitive": [
+      [
+        63,
+        -5
+      ],
+      [
+        252,
+        -320
+      ]
+    ],
+    "opposite_abs": [
+      [
+        63,
+        -5
+      ],
+      [
+        -63,
+        5
+      ]
+    ]
+  },
+  "primitive": {
+    "boxes": [
+      {
+        "height": 2,
+        "max_index": 60,
+        "power": 2,
+        "tuples": 63
+      },
+      {
+        "height": 2,
+        "max_index": 60,
+        "power": 3,
+        "tuples": 63
+      },
+      {
+        "height": 3,
+        "max_index": 13,
+        "power": 4,
+        "tuples": 120
+      }
+    ],
+    "holdouts": [
+      {
+        "assignments": 16807,
+        "images": 16807,
+        "index": 182,
+        "max_fiber": 1,
+        "rows": [
+          [
+            1,
+            2
+          ],
+          [
+            -2,
+            3
+          ],
+          [
+            4,
+            7
+          ]
+        ],
+        "step": [
+          4,
+          63,
+          1274
+        ]
+      },
+      {
+        "assignments": 6561,
+        "images": 849,
+        "index": 3,
+        "max_fiber": 21,
+        "rows": [
+          [
+            1,
+            1
+          ],
+          [
+            -1,
+            2
+          ]
+        ],
+        "step": [
+          1,
+          12
+        ]
+      }
+    ]
+  }
+}

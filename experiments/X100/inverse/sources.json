@@ -1,0 +1,157 @@
+{
+  "work": "X100/inverse",
+  "checked": "2026-12-16",
+  "aliases": [
+    "base-m NFS",
+    "BLP conjecture 11.2",
+    "discrete squares",
+    "large-prime recombination",
+    "square dependence",
+    "random squares",
+    "nuisance polynomials",
+    "coefficient floor",
+    "smooth values of translates",
+    "primitive lattice points",
+    "concentration of friables in short intervals",
+    "partial Euler product",
+    "shifted smooth numbers"
+  ],
+  "read": [
+    {
+      "url": "https://pub.math.leidenuniv.nl/~lenstrahw/PUBLICATIONS/1993e/art.pdf#page=32",
+      "backup": "https://www.cs.umd.edu/~gasarch/TOPICS/factoring/1993_Book_TheDevelopmentOfTheNumberField.pdf#page=87",
+      "title": "Buhler, Lenstra, Pomerance. Factoring integers with the number field sieve",
+      "sections": "§3 Prop.3.2, §§4–5, §8 e(a,b), §11 Algorithm 11.1 Steps 1–7 and Conjecture 11.2, (11.3), (11.4)–(11.6)",
+      "scope": "基 m 系数、原始半平面行、有理和代数两侧奇偶列、完整筛框初始化成本。猜想后段只主张一般 n 的成功成本下界，算法第 1、2 步另有直接出口。我们的推论对平衡双素数的筛路径取下界。"
+    },
+    {
+      "url": "https://arxiv.org/abs/1102.4911",
+      "title": "Lagarias, Soundararajan. Counting Smooth Solutions to the Equation A+B=C",
+      "sections": "Prop.5.1, (5.2) and proof",
+      "scope": "使用 q=1 的截断 Riemann ζ 欧拉积界。原命题合述 GRH 与一般特征，q=1 证明只用普通 RH。主稿 §8 的逼近与频集切分另证。"
+    },
+    {
+      "url": "https://crypto.sjtu.edu.cn/factoring.pdf",
+      "title": "Provable Integer Factorization via Multilevel Descent: Approaching Heuristic Bounds",
+      "sections": "Appendix B.1, Lemma B.7, Prop.B.9, Appendix G.3, Lemma G.3",
+      "scope": "有理侧按随机根和分母平均、任意 gcd 等差列上光滑项的除数截断、二维平移计数、按根均方。主要相关前例。这里 m 唯一自由，系数盒和斜率计数、重素数尾及平方依赖需另推。"
+    },
+    {
+      "url": "https://igent.ai/research/floors-not-bounds/factoring_report_part6_nfs_selection.pdf",
+      "title": "Floors for deterministic integer factoring. Part 6, coefficient floors of NFS polynomial selection",
+      "sections": "pp.2–3 overview of Prop.38.1 and Prop.39.1",
+      "scope": "结式给联合高度下界，另有计数启发式。未见对所有行集双平方依赖的推断。"
+    },
+    {
+      "url": "https://github.com/gldanoob/int-fac/blob/2b406e74ae68e4df1e401a34724b6bb50148b336/formal/cogentic/Cogentic/FixedSchedule.lean#L10-L27",
+      "sections": "fixed parameter scales",
+      "scope": "检验实际 d, A, B, U 的量级，仅用于 B 的对应。"
+    },
+    {
+      "url": "https://github.com/gldanoob/int-fac/blob/2b406e74ae68e4df1e401a34724b6bb50148b336/formal/cogentic/Cogentic/Construction.lean#L91-L192",
+      "sections": "preliminary, perturb, correctLower",
+      "scope": "确认减 S 倍 m 进制数字及二参数扰动模板。"
+    },
+    {
+      "url": "https://github.com/gldanoob/int-fac/blob/2b406e74ae68e4df1e401a34724b6bb50148b336/formal/cogentic/Cogentic/Marking.lean#L137-L140",
+      "sections": "lines 137–140 and 214–225",
+      "scope": "检查去重与非零光滑标记。"
+    },
+    {
+      "url": "https://github.com/gldanoob/int-fac/blob/2b406e74ae68e4df1e401a34724b6bb50148b336/formal/cogentic/Cogentic/TryPair.lean#L34-L45",
+      "sections": "successful path",
+      "scope": "检查至少 2d-1 个不同标记的必要性。"
+    },
+    {
+      "url": "https://github.com/gldanoob/int-fac/blob/2b406e74ae68e4df1e401a34724b6bb50148b336/research/cogentic-deterministic-two-thirds.md#the-grid-its-sieve-and-its-real-roots",
+      "sections": "parameters, correction multipliers and grid",
+      "scope": "确定性变体参数和倍数预算。该笔记与形式接口作为本文算法前例，未据 Cogentic 本体的 PDF 推出额外断言。"
+    },
+    {
+      "url": "https://lowrank.github.io/latent-seminar/2026-Fall/on-deterministic-integer-factoring-and-quadratic-nonresidues",
+      "sections": "§§7–10",
+      "scope": "确定性变体的二手背景。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.05935",
+      "sections": "abstract",
+      "scope": "加法能量界，未见可直接代入 §8 的单根重素数均方。"
+    },
+    {
+      "url": "https://www.maths.ox.ac.uk/node/86498",
+      "sections": "lecture abstract",
+      "scope": "密度猜想的部分范围。不提供 §8 在半平面 σ 接近 1/2 的输入。"
+    },
+    {
+      "url": "https://github.com/openai/math/blob/main/preprints/The-Exponential-Time-Hypothesis-is-False-October-25-2026/build/quantitative-contraction.tex",
+      "sections": "Appendix D lines 87–555",
+      "scope": "装包条件、Cauchy 变形、Hermite 恢复、模式计数及子图。FRONT.md §1 检查 A5 整组重收缩的代价。"
+    },
+    {
+      "url": "https://www.sciencedirect.com/science/article/pii/S0022000005800431",
+      "sections": "1994. Hardness vs randomness, abstract and bibliographic record",
+      "scope": "采用 Nisan–Wigderson 的逐位混合和低交叠设计。本文直接证明所需变形。"
+    },
+    {
+      "url": "https://www.cs.toronto.edu/~toni/Courses/CommComplexity2022/Slides/slides-nof.pdf#page=17",
+      "sections": "Slides on cube measure, discrepancy of GIP, Theorem p.18",
+      "scope": "多方通信与柱函数方法。迹乘积版的具体估计见 ONE-PREDICATE.md。"
+    },
+    {
+      "url": "https://github.com/gldanoob/int-fac/blob/2b406e74ae68e4df1e401a34724b6bb50148b336/research/cogentic-universal-score-sampler.md#L29-L35",
+      "sections": "L0–56, especially L29–35",
+      "scope": "布尔标记、根同余及系数总变差上界。命题 E 取自适应算术查询替代一般电路。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2612.00720",
+      "sections": "abstract",
+      "scope": "深度二电路的最坏情形下界，与单个带内光滑数查询的平均相关性仍有距离。"
+    },
+    {
+      "url": "https://williamhoza.com/research/papers/HHTT/",
+      "sections": "abstract",
+      "scope": "门限电路 PRG 的规模范围。当前标记试除检查表超过近线性范围，不能直接套用。"
+    },
+    {
+      "url": "https://erdosproblems.ai/wiki/research/smooth_integer_intervals/literature",
+      "sections": "overview and previous results",
+      "scope": "每个短区间的存在性，与相同巨大模数的短等差窗振荡不同。"
+    }
+  ],
+  "search_leads": [
+    {
+      "url": "https://github.com/google-research/google-research/blob/master/cogentic_research_papers/integer_factorization/README.md",
+      "scope": "Cogentic 原论文与 README，所检索页面中无本文下界。"
+    },
+    {
+      "url": "https://annals.math.princeton.edu/2026/203-2/p06",
+      "scope": "Guth–Maynard 的大值估计，是否能插入 §8 另待核。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2502.10530",
+      "scope": "短区间光滑，尺度差异。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2409.05761",
+      "scope": "RH 下短区间光滑计数。"
+    },
+    {
+      "url": "https://arxiv.org/abs/2611.01522",
+      "scope": "光滑数的同时等差条件与均值。"
+    },
+    {
+      "url": "https://github.com/openai/math/tree/main/preprints/The-joint-Dickman-law-for-consecutive-integers-September-24-2026",
+      "scope": "固定参数连续整数的 Dickman 分布。"
+    },
+    {
+      "url": "https://hexagonmath.org/pdf/2612.00954v1",
+      "scope": "几乎所有整数分解上界方向。"
+    }
+  ],
+  "open": [
+    "更高熵或非 m 进制的两边关系能否用同样的平方集计数识别。",
+    "核对随机平方乘积阈值、任意坡度和二元齐次多项式值的更强结论。",
+    "单谓词多方相关性 Hₖ 的显式候选。",
+    "一般估值投影与 p 进树能量的已有同构结论。"
+  ]
+}

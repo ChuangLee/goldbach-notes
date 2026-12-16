@@ -1,0 +1,10 @@
+{
+  "leaves": {
+    "infeasible": 22513,
+    "strict": 7242
+  },
+  "max_depth": 33,
+  "slack": "1/1000",
+  "status": "proved by rational bisection",
+  "visits": 59508
+}
