@@ -1,0 +1,441 @@
+{
+  "id": "X108-coins",
+  "date": "2026-12-17",
+  "question": "保留实际标记、改换地址与只估均值各自如何改变确定性分解的主幂？",
+  "aliases": [
+    "持久随机带",
+    "prBP*L",
+    "read-p",
+    "streaming",
+    "inner product",
+    "二进线性切片",
+    "位投影",
+    "通讯复杂度",
+    "additive decompositions",
+    "带内光滑",
+    "水平弦"
+  ],
+  "queries": [
+    "instance-wise derandomization factoring",
+    "OpenAI derandomization fresh random bits",
+    "large sieve prime factor of sum multiplicative sets",
+    "smooth numbers communication complexity",
+    "CRT inner product parity CNF",
+    "horizontal chord set measure",
+    "Nisan Wigderson extractors inner product nonempty XOR",
+    "recursive restrictions product tests"
+  ],
+  "targets": [
+    "X108",
+    "X107",
+    "X100"
+  ],
+  "scope": "真实 C1 盒与正权标记，采用 Dirichlet GRH。下界区分按坐标、顺序位和预排位，正向保留额外条件。",
+  "next": "优先换掉关系来源。若能独立估计互斥线性投影或把 CRT 排除表放到真实位，重开递归。",
+  "facts": [
+    {
+      "id": "mask",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "按真实素因子对给出有界权，在所有目标整数上为一，同时在所有区间、实频上有固定幂节省。",
+      "locator": "experiments/X108/opponent/CUT.md 保留每个成功点",
+      "sources": [
+        "paper:X100-LS",
+        "paper:X108-coins-tao",
+        "paper:X108-coins-ford",
+        "paper:X100-deterministic-two-thirds"
+      ],
+      "contrast": {
+        "from": [
+          "paper:X100-LS",
+          "paper:X108-coins-tao",
+          "paper:X108-coins-ford"
+        ],
+        "via": "素因子对数坐标中取固定和切片，GRH 扭素数式分别代入这对变量。把整对切为两组后用定理 14(ii)。",
+        "delta": "主项逐切片抵消，阶数随输入增长。目标是全体带内平方自由乘积而非素数密度，要求全部实频。",
+        "test": "单素数时无法积累固定幂。检查重复素因子以及不互素的剩余类。"
+      }
+    },
+    {
+      "id": "pair",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "在原盒中将两坐标分开，正确率比错误率多 exp(−O(H)) 地选一列也须 Ω(V) 通信。还能删掉指定列而保其余任意两列有界观察。",
+      "locator": "experiments/X108/opponent/CUT.md 回到共用的两个坐标",
+      "sources": [
+        "fact:X108-coins.mask",
+        "paper:X100-universal-score-sampler",
+        "paper:X100-deterministic-two-thirds"
+      ],
+      "contrast": {
+        "from": [
+          "paper:X100-universal-score-sampler",
+          "paper:X100-deterministic-two-thirds"
+        ],
+        "via": "将标记写成 C+D(u+av)，利用均匀盒的重复表示，采用原得分的双列范围。",
+        "delta": "以目标列的带符号权配各个输出概率。任意选择的矩形或秩分解须同时负担此相关。",
+        "test": "允许弃权并使每列仅极少报出。若只生成新坐标，分交给两方的输入前提消失。"
+      }
+    },
+    {
+      "id": "bias",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "显式短种子可逼近全部加性频率却清空指定标记。",
+      "locator": "experiments/X108/opponent/CUT.md 短种子对照",
+      "sources": [
+        "paper:X100-universal-score-sampler",
+        "paper:X100-one-intercept"
+      ],
+      "contrast": {
+        "from": [
+          "paper:X100-universal-score-sampler",
+          "paper:X100-one-intercept"
+        ],
+        "via": "循环群小偏差给斜率，保留均匀截距。改取随机大素数且强制真实标记值被整除。",
+        "delta": "均匀截距也替换后可以控制全频且指定标记永远失败。",
+        "test": "原构造保留一条完整均匀坐标时不能直接用这个对手。"
+      }
+    },
+    {
+      "id": "half",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "第一坐标按高低位平分，低通信时即使让程序自选一枚标记，报对概率仍为 o(1)。",
+      "locator": "experiments/X108/prior/direction.md",
+      "sources": [
+        "paper:X102-aeac93e7f68a",
+        "paper:X108-coins-eh",
+        "paper:X100-conditional-score",
+        "paper:X108-coins-cheng"
+      ],
+      "contrast": {
+        "from": [
+          "paper:X102-aeac93e7f68a",
+          "paper:X108-coins-eh",
+          "paper:X108-coins-cheng"
+        ],
+        "via": "在矩形两边用加法大筛，分别对素数和二素数积估计。有限重访随机带由跨界配置模拟。",
+        "delta": "估计的是分割后选出的矩形中的相对密度，可同时排除程序临时选定的标记。加性分解前例问整套集合的等式。",
+        "test": "分割换成两串位的任意排列，连续两半的长度估计不适用。"
+      }
+    },
+    {
+      "id": "window",
+      "grade": "推过",
+      "relation": "implied",
+      "statement": "两串位预排后等分，有至少 n/4−O(1) 种大区间长度可使双方位数相差常数。",
+      "locator": "experiments/X108/ORDER.md 给分割找尺度",
+      "sources": [
+        "paper:X108-coins-chord"
+      ],
+      "map": {
+        "from": [
+          "paper:X108-coins-chord"
+        ],
+        "via": "取第一方在位号前缀中的位数减位号长度，首尾为零，水平弦定理取 d=1。端点取整只损常数。"
+      }
+    },
+    {
+      "id": "order",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "任意预排下等分两串位，保留原样本及足够分散的一枚合格标记，高成功率要求 Ω(√(VH)) 通信。",
+      "locator": "experiments/X108/ORDER.md",
+      "sources": [
+        "fact:X108-coins.half",
+        "fact:X108-coins.window",
+        "paper:X108-coins-cog",
+        "paper:X100-deterministic-two-thirds",
+        "paper:X102-aeac93e7f68a"
+      ],
+      "contrast": {
+        "from": [
+          "paper:X102-aeac93e7f68a",
+          "paper:X108-coins-chord",
+          "paper:X108-coins-cog",
+          "paper:X100-deterministic-two-thirds"
+        ],
+        "via": "以水平弦选素数规模，按原 π0 和密度上界估计单列质量，再将区间投影的碰撞概率放进大筛。",
+        "delta": "同斜率加两个稀疏位集，增益取决于低端自有与高端对方位数。任意排列下区分密集与交错位块。",
+        "test": "当分法取决于最终扰动或选择集中在极少列时，例外集的质量控制会失效。"
+      }
+    },
+    {
+      "id": "reject",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "域迹对任意整数表与单个完整带内判据的强指数消去失败，甚至能放回真实单坐标标记。",
+      "locator": "experiments/X108/CRT.md",
+      "sources": [
+        "paper:X100-LS",
+        "paper:X100-dirichlet-smooth-windows",
+        "paper:X100-conditional-score",
+        "paper:X108-coins-blocks",
+        "paper:X108-coins-ip"
+      ],
+      "contrast": {
+        "from": [
+          "paper:X100-LS",
+          "paper:X100-dirichlet-smooth-windows",
+          "paper:X108-coins-blocks"
+        ],
+        "via": "先像奇偶 CNF 一样分小组，再给每个禁用模式分配一个小素数。用扭素数公式或真实标记的扭光滑数公式平均公共平移。",
+        "delta": "很多局部排除压在同一个真标记中。一个固定平移的相关至少 2^{-O(n/log n)}。",
+        "test": "重开要求二进位线性且支撑互斥。任意整数权相加的进位超出此条件。"
+      }
+    },
+    {
+      "id": "row",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "若二方内积对互斥二进线性投影上的真实判据有 2^{-Ω(n/log^A n)} 消去，则按行递归给任意整数的确定性分解时间 exp(L^{1/3+o(1)})。",
+      "locator": "experiments/X108/independent/DECISION.md",
+      "sources": [
+        "paper:X108-coins-deor",
+        "paper:X108-coins-trevisan",
+        "paper:X108-coins-lee",
+        "paper:X108-coins-mob",
+        "fact:X108-coins.reject",
+        "paper:X100-universal-score-sampler"
+      ],
+      "contrast": {
+        "from": [
+          "paper:X108-coins-deor",
+          "paper:X108-coins-trevisan",
+          "paper:X108-coins-lee",
+          "paper:X100-universal-score-sampler"
+        ],
+        "via": "以有限域乘积实现每个非空异或满秩。逐边换整字，再借限制封闭的递归逐行压缩。",
+        "delta": "每个原始输出位沿树只通到活动行的一格，受限后仍线性且支撑互斥。额外条件只问这些算术投影，允许对数损失。",
+        "test": "若一位可混合两个活动端或由任意表给出，需重审相关上界。对比 CRT 反例。"
+      }
+    },
+    {
+      "id": "average",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "若持久随机带承诺判定可由确定性多项式时间模拟，前缀均值足够给 e^{O(H)} 确定性分解。",
+      "locator": "experiments/X108/prior/direction.md",
+      "sources": [
+        "paper:X108-coins-pr",
+        "paper:X108-coins-log",
+        "paper:X108-coins-visit",
+        "paper:X108-coins-cheng",
+        "paper:X100-universal-score-sampler"
+      ],
+      "contrast": {
+        "from": [
+          "paper:X108-coins-pr",
+          "paper:X108-coins-log",
+          "paper:X108-coins-visit",
+          "paper:X100-universal-score-sampler"
+        ],
+        "via": "将原盒判据的地址保留在双向随机带，按素数重复计算余数。补长到 exp(O(H)) 进入承诺判定。",
+        "delta": "只作带空档的均值比较。凸组合每步保近似列，累计误差仍可被原得分容纳。持久随机带的模拟仍是额外假设。",
+        "test": "若改为单向新鲜位，旧位离开后不能用于下一素数。"
+      }
+    },
+    {
+      "id": "threshold",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "真实标记可由多数门套阈值门计算，另加小输入替换下的相关性假设也足以达到 e^{O(H)}。",
+      "locator": "experiments/X108/prior/direction.md",
+      "sources": [
+        "paper:X108-coins-nw",
+        "paper:X108-coins-ip",
+        "paper:X108-coins-extract"
+      ],
+      "contrast": {
+        "from": [
+          "paper:X108-coins-nw",
+          "paper:X108-coins-ip"
+        ],
+        "via": "用 NW 讲义定理 6 将输入替换成局部函数后只要计相关。",
+        "delta": "同余的整倍数等式与对数缺口给实际测试的两层表示。额外相关性有别于最坏情形的指数电路下界。",
+        "test": "通用的多数门与投影内积容易有非零相关，此处需要另一个显式硬函数。"
+      }
+    },
+    {
+      "id": "units",
+      "grade": "推过",
+      "relation": "implied",
+      "statement": "固定插值节点，模根自动成立且范数全为平方的构造，通常只剩预设全乘积这一条平方关系。",
+      "locator": "experiments/X108/independent/DECISION.md 预埋平方",
+      "sources": [
+        "paper:X108-coins-hit"
+      ],
+      "map": {
+        "from": [
+          "paper:X108-coins-hit"
+        ],
+        "via": "在 Q(X,√P) 中用单零点排除每个真子积变成平方。对有限批扩域及仿射参数 C=常数+Nu 作 Hilbert 特化。"
+      }
+    },
+    {
+      "id": "read",
+      "grade": "推过",
+      "relation": "component",
+      "statement": "组件与竞争路线的原始依据。",
+      "locator": "experiments/X108/各分路来源表及 reading_log",
+      "sources": [
+        "paper:X108-coins-rs",
+        "paper:X108-coins-dlog"
+      ]
+    },
+    {
+      "id": "reused",
+      "grade": "推过",
+      "relation": "component",
+      "statement": "沿用前轮来源及界限。",
+      "locator": "experiments/X108/各分路来源表及 reading_log",
+      "sources": [
+        "paper:X107-readout-bourgain",
+        "paper:X100-m-PA"
+      ]
+    },
+    {
+      "id": "pending",
+      "grade": "灵感",
+      "relation": "lead",
+      "statement": "题录、误命中与相近问题供复查。",
+      "locator": "experiments/X108/各分路来源表及 reading_log",
+      "sources": [
+        "paper:X53-index-220",
+        "paper:X108-coins-lead1",
+        "paper:X100-lift-lead128",
+        "paper:X108-coins-lead3",
+        "paper:X108-coins-lead4",
+        "paper:X108-coins-lead5",
+        "paper:X108-coins-lead7",
+        "paper:X108-coins-lead8",
+        "paper:X108-coins-lead9",
+        "paper:X108-coins-lead10",
+        "paper:X108-coins-lead11",
+        "paper:X108-coins-lead12",
+        "paper:X108-coins-lead13",
+        "paper:X108-coins-lead14",
+        "paper:X108-coins-lead16",
+        "paper:X108-coins-lead17",
+        "paper:X108-coins-lead18",
+        "paper:X57-index-211",
+        "paper:X108-coins-lead20",
+        "paper:X108-coins-lead21",
+        "paper:X108-coins-lead22",
+        "paper:X108-coins-lead23",
+        "paper:X108-coins-lead24",
+        "paper:X108-coins-lead25",
+        "paper:X108-coins-lead27",
+        "paper:X108-coins-lead28",
+        "paper:X108-coins-lead29",
+        "paper:X108-coins-lead30",
+        "paper:X108-coins-lead32",
+        "paper:X108-coins-lead33",
+        "paper:X108-coins-lead34",
+        "paper:X108-coins-lead35",
+        "paper:X108-coins-lead36",
+        "paper:X108-coins-lead38",
+        "paper:X100-lead-47",
+        "paper:X108-coins-lead41",
+        "paper:X108-coins-lead42",
+        "paper:X108-coins-lead43",
+        "paper:X108-coins-lead44",
+        "paper:X108-coins-lead45",
+        "paper:X108-coins-lead46",
+        "paper:X108-coins-lead47",
+        "paper:X108-coins-lead48",
+        "paper:X108-coins-lead49",
+        "paper:X108-coins-lead51",
+        "paper:X108-coins-lead52",
+        "paper:X108-coins-lead53",
+        "paper:X108-coins-lead54"
+      ]
+    }
+  ],
+  "reading_log": {
+    "read": [
+      "paper:X108-coins-chord",
+      "paper:X108-coins-tao",
+      "paper:X108-coins-ford",
+      "paper:X108-coins-eh",
+      "paper:X108-coins-trevisan",
+      "paper:X108-coins-deor",
+      "paper:X108-coins-lee",
+      "paper:X108-coins-hit",
+      "paper:X108-coins-mob",
+      "paper:X108-coins-nw",
+      "paper:X108-coins-cheng",
+      "paper:X108-coins-pr",
+      "paper:X108-coins-blocks",
+      "paper:X108-coins-ip",
+      "paper:X108-coins-extract",
+      "paper:X108-coins-rs",
+      "paper:X108-coins-dlog",
+      "paper:X108-coins-log",
+      "paper:X108-coins-visit",
+      "paper:X108-coins-cog"
+    ],
+    "reused": [
+      "paper:X102-aeac93e7f68a",
+      "paper:X100-LS",
+      "paper:X100-universal-score-sampler",
+      "paper:X100-deterministic-two-thirds",
+      "paper:X100-conditional-score",
+      "paper:X100-dirichlet-smooth-windows",
+      "paper:X107-readout-bourgain",
+      "paper:X100-m-PA",
+      "paper:X100-one-intercept"
+    ],
+    "pending": [
+      "paper:X53-index-220",
+      "paper:X108-coins-lead1",
+      "paper:X100-lift-lead128",
+      "paper:X108-coins-lead3",
+      "paper:X108-coins-lead4",
+      "paper:X108-coins-lead5",
+      "paper:X108-coins-lead7",
+      "paper:X108-coins-lead8",
+      "paper:X108-coins-lead9",
+      "paper:X108-coins-lead10",
+      "paper:X108-coins-lead11",
+      "paper:X108-coins-lead12",
+      "paper:X108-coins-lead13",
+      "paper:X108-coins-lead14",
+      "paper:X108-coins-lead16",
+      "paper:X108-coins-lead17",
+      "paper:X108-coins-lead18",
+      "paper:X57-index-211",
+      "paper:X108-coins-lead20",
+      "paper:X108-coins-lead21",
+      "paper:X108-coins-lead22",
+      "paper:X108-coins-lead23",
+      "paper:X108-coins-lead24",
+      "paper:X108-coins-lead25",
+      "paper:X108-coins-lead27",
+      "paper:X108-coins-lead28",
+      "paper:X108-coins-lead29",
+      "paper:X108-coins-lead30",
+      "paper:X108-coins-lead32",
+      "paper:X108-coins-lead33",
+      "paper:X108-coins-lead34",
+      "paper:X108-coins-lead35",
+      "paper:X108-coins-lead36",
+      "paper:X108-coins-lead38",
+      "paper:X100-lead-47",
+      "paper:X108-coins-lead41",
+      "paper:X108-coins-lead42",
+      "paper:X108-coins-lead43",
+      "paper:X108-coins-lead44",
+      "paper:X108-coins-lead45",
+      "paper:X108-coins-lead46",
+      "paper:X108-coins-lead47",
+      "paper:X108-coins-lead48",
+      "paper:X108-coins-lead49",
+      "paper:X108-coins-lead51",
+      "paper:X108-coins-lead52",
+      "paper:X108-coins-lead53",
+      "paper:X108-coins-lead54"
+    ]
+  }
+}

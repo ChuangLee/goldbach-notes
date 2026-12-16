@@ -1,0 +1,32 @@
+[
+  {
+    "url": "https://github.com/gldanoob/int-fac/blob/2b406e74ae68e4df1e401a34724b6bb50148b336/research/cogentic-deterministic-two-thirds.md",
+    "title": "Deterministic factoring at the two-thirds scale from the Cogentic extractor",
+    "part": "fixed parameters and progression scales, lines 7–18 and 36",
+    "note": "读取 log U、log m、标记包络尺度和低次数项。通信输入取原大盒里的两个坐标，未限制在完整分解算法中如何选盒地址。"
+  },
+  {
+    "url": "https://github.com/gldanoob/int-fac/blob/2b406e74ae68e4df1e401a34724b6bb50148b336/research/cogentic-universal-score-sampler.md",
+    "title": "Deterministic one-third mean time from short descriptions of the scalar tests",
+    "part": "uniform coordinate box and marked squarefree smoothness tests, lines 11–22",
+    "note": "采用实际标记 C+D(u+av)，含禁用素数。符号权只须在每个合格点为一，允许在禁用点也为一。"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2407.14368#page=28",
+    "title": "On the Theory of Prime Producing Sieves",
+    "part": "§6, Theorems 6.3–6.4 and §9.1",
+    "note": "Ford 与 Maynard 按素因子对数向量设计非负扰动，保持所给 I 型、II 型估计而改变素数权。这里的目标是整条平方自由带内乘积，配对数随位长增长，检验所有实频与双坐标矩形。"
+  },
+  {
+    "url": "https://arxiv.org/pdf/1102.4911#page=21",
+    "title": "Counting Smooth Solutions to the Equation A + B = C",
+    "part": "§5, Lemmas 5.2–5.3, especially (5.4) and (5.5)",
+    "note": "Lagarias 与 Soundararajan 的本原 Dirichlet 特征乘以 n^{-it} 的 Λ 和，主特征保留连续项。本文删去素幂和模数坏素数，再分部求和至每一对，正负区连续项的抵消是本次构造。"
+  },
+  {
+    "url": "https://terrytao.wordpress.com/2015/03/30/254a-notes-8-the-hardy-littlewood-circle-method-and-vinogradovs-theorem/",
+    "title": "254A, Notes 8: The Hardy–Littlewood Circle Method and Vinogradov’s Theorem",
+    "part": "Theorem 14(ii), Type II estimate, including a restriction mn in an interval",
+    "note": "双线性和大便有小分母有理逼近。此处用整对素数切开和阶乘归一化给出该定理要求的二范数控制。"
+  }
+]

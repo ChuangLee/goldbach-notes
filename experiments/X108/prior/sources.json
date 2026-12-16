@@ -1,0 +1,50 @@
+[
+  {
+    "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Exact-Derandomization-of-Logarithmic-Space-L-equals-RL-equals-BPL-September-23-2026/build/sections/introduction.tex#L10-L60",
+    "title": "OpenAI, Exact Derandomization of Logarithmic Space: L = RL = BPL",
+    "part": "Introduction, lines 10–16, 40–60, 151–177",
+    "note": "采用新鲜独立随机位。估计单台固定机器的接受概率到 2^{-q} 误差需 poly(n)·2^{O(q)} 时间。并未给出可以反复读取旧随机位的统一命中集。"
+  },
+  {
+    "url": "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Exact-Derandomization-of-Logarithmic-Space-L-equals-RL-equals-BPL-September-23-2026/build/sections/compiler.tex#L96-L109",
+    "title": "OpenAI, Exact Derandomization of Logarithmic Space, The effective compiler",
+    "part": "lines 8–22, 96–109",
+    "note": "单向随机带可在当前位置停留，前进后丢弃缓存。与双向重访、按地址取回是不同资源。"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2609.23603#page=56",
+    "title": "Kuan Cheng and Ruiyang Wu, SC Derandomization for Regular ROBPs and Models Beyond BPL",
+    "part": "Theorem 7 和 §10.4 Corollary 6，PDF 第 56–57 页",
+    "note": "双向随机带逐格移动。每格最多访问 p 次，停在同一格只算一次。近似概率时间含 2^{O(p(S+log(n+T)))}，底层访问代价对本题关键。"
+  },
+  {
+    "url": "https://eccc.weizmann.ac.il/report/2023/211/download/#page=14",
+    "title": "Rafael Pass and Oren Renard, Characterizing the Power of (Persistent) Randomness in Log-space",
+    "part": "Definitions 3.2–3.3, 3.8–3.10 及 Theorem 1.1",
+    "note": "BP*L 指可反复读取随机带的承诺判定模型。SearchBP*L 还要求对候选解进行双侧验证。此处只把判定模型的确定性模拟作为额外条件，原文的搜索等价刻画不直接给这个模拟。"
+  },
+  {
+    "url": "https://github.com/gldanoob/int-fac/blob/2b406e74ae68e4df1e401a34724b6bb50148b336/research/cogentic-universal-score-sampler.md#L23-L35",
+    "title": "gldanoob, Deterministic one-third mean time from short descriptions of the scalar tests",
+    "part": "lines 23–35，式 (1)",
+    "note": "测试仅要常数个标记和同余，分数总变差及权重总量为 exp(O(H))。从均值误差过渡到命中采用这项界。原文从输入提取随机性，允许例外。"
+  },
+  {
+    "url": "https://github.com/gldanoob/int-fac/blob/2b406e74ae68e4df1e401a34724b6bb50148b336/research/cogentic-conditional-score.md#L7-L37",
+    "title": "gldanoob, A deterministic conditional score for Cogentic’s two polynomial fields",
+    "part": "lines 7–21, 25–38 及 42–53",
+    "note": "非负得分含 64(C−1)²，C 是同一标记在两场同时成功的加权和。可从均值推出真盒成功概率与固定标记的下界。显式系数预处理里分解 |a−m| 是另一项成本，本文正向接口绕过它。"
+  },
+  {
+    "url": "https://www.renyi.hu/~gharcos/large_sieve.pdf#page=1",
+    "title": "The additive and multiplicative large sieve inequality",
+    "part": "Theorems 1–2，特别是 Bombieri–Davenport 的式 (2)",
+    "note": "把二进位切分后两边的概率质量代入加法大筛，对约分后的分母统一计价。矩形中的大素数整除与两个大素数同时整除是本轮应用。"
+  },
+  {
+    "url": "https://www.cs.columbia.edu/~rocco/Teaching/S24/Scribe/2024-04-09-scribe-notes.pdf#page=5",
+    "title": "Columbia University, Nisan–Wigderson PRG, 9 April 2024 lecture notes",
+    "part": "§3, Theorem 6、Definition 7 和 pp. 6–7 的混合论证",
+    "note": "对 C 先代入只依赖少数坐标的函数，若存在一条足够难的函数，即得低交设计上的生成器。本文将 C 限在两层阈值计数，显式相关下界为所需的新条件。"
+  }
+]

@@ -1,0 +1,44 @@
+[
+  {
+    "url": "https://github.com/gldanoob/int-fac/blob/2b406e74ae68e4df1e401a34724b6bb50148b336/research/cogentic-universal-score-sampler.md#L11-L35",
+    "title": "gldanoob, Deterministic one-third mean time from short descriptions of the scalar tests",
+    "part": "A common trial space and The elementary test family, formula (1), lines 11–35",
+    "note": "固定版本原文。四坐标的均匀盒保留低均值，每场至多两标记，布尔展开系数绝对值和至多 exp(O(H))。本文用它定每步误差，原稿的平均时间结论不覆盖本页的全输入目标。"
+  },
+  {
+    "url": "https://cs.nyu.edu/~dodis/ps/2-ext.pdf#page=10",
+    "title": "Yevgeniy Dodis, Ariel Elbaz, Roberto Oliveira and Ran Raz, Improved Randomness Extraction from Two Independent Sources",
+    "part": "Our Strong Blender, p. 4, and Lemma 5, p. 10",
+    "note": "有限域乘法矩阵每个非空子集和均满秩。多位非空异或保留内积结构已有先例。本页把这一步放进带算术测试的按字替换。"
+  },
+  {
+    "url": "https://theory.stanford.edu/~trevisan/pubs/extractor-full.pdf#page=14",
+    "title": "Luca Trevisan, Extractors and Pseudorandom Generators",
+    "part": "Lemma 10, Analysis of the NW Generator, p. 14",
+    "note": "原文回溯 Nisan–Wigderson 1994 Lemma 2.4，使用组合设计的交叠上界进行混合。这里每条边一次换整字，递归时固定另一行。"
+  },
+  {
+    "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol137-ccc2019/LIPIcs.CCC.2019.7/LIPIcs.CCC.2019.7.pdf#page=16",
+    "title": "Chin Ho Lee, Fourier Bounds and Pseudorandom Generators for Product Tests",
+    "part": "CCC 2019, §3.1, Theorem 8, p. 7:16",
+    "note": "固定外部随机限制后，剩余乘积测试仍属同一类，所以可递归。本文用另一类闭合性质，逐行固定后每一原始位只经一格的线性投影。"
+  },
+  {
+    "url": "https://arxiv.org/abs/1307.0398",
+    "title": "Jean Bourgain, Prescribing the binary digits of the primes, II",
+    "part": "Abstract, arXiv:1307.0398v1",
+    "note": "原文摘要给出任意位置少量比例位固定时的素数渐近式。这里允许大量位由较少变量线性决定，并要控制二次相位与光滑判据的相关。"
+  },
+  {
+    "url": "https://arxiv.org/abs/1711.05358",
+    "title": "Pierre-Yves Bienvenu and Thái Hoàng Lê, Linear and quadratic uniformity of the Möbius function over F_q[t]",
+    "part": "Abstract, bound for quadratic polynomials in the coefficients",
+    "note": "函数域上对全体次数小于 n 的多项式求平均，Möbius 函数与系数二次相位的相关有 O(q^{-n^c}) 界。本文需要整数二进位线性切片上的双标记，范围和强度均有差距。"
+  },
+  {
+    "url": "https://pi.math.cornell.edu/~zywina/papers/Quantitative-HIT.pdf#page=2",
+    "title": "David Zywina, Hilbert’s irreducibility theorem and the larger sieve",
+    "part": "§1.1, Theorems 1.1 and 1.2, pp. 1–2",
+    "note": "对固定多项式，整数特化通常保留泛点伽罗瓦群。用于固定预埋点和模数后，仅变仿射参数的有限批扩张，未在次数或模数上取一致界。"
+  }
+]

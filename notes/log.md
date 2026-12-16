@@ -2521,3 +2521,7 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 ### [B] X106 · 给定方向和共同取样，bus 416、420
 
 [推过，用 GRH] [素因子位置偏移](../experiments/X106/CHAOS.md)将低矩自动成立的范围和较强的高矩条件分开。[证过] [关系生成](../experiments/X106/OBSERVE.md)先决定能否同次合读，再给试题或反例。单点取等的格点反例及修复见 §4。[数值] [方向参考](../experiments/X106/PILOT.md)仅需共用符号乘积。下一步[排除重复归约](../x/kg/research-X106.md)，找能独立取得的算术输入。
+
+### [B] X108 · 三种读数与真实小模反例，bus 423
+
+[推过] [保留原候选](../experiments/X108/ORDER.md)的抽样有通信下界。[一次完整标记](../experiments/X108/CRT.md)排除 X100 的显式域迹强指数猜想。[灵感] [逐行递归](../experiments/X108/independent/DECISION.md)只用互斥线性投影上的相关条件就能触及确定性三分之一主幂。下一步优先换关系来源。
