@@ -1,0 +1,334 @@
+{
+  "id": "X97-tools",
+  "date": "2026-12-16",
+  "question": "两种工具单独的低阶回答相同，允许反馈或把两份失败合成一次后，区分能力何时跃迁？能否用失效关系反向生成能达极限的工具？",
+  "targets": [
+    "X97",
+    "X45",
+    "X51",
+    "X73",
+    "X87",
+    "rev:R0"
+  ],
+  "aliases": [
+    "能力跃迁",
+    "失效关系",
+    "反馈选址",
+    "预选",
+    "不可区分",
+    "低阶同律",
+    "缺点插值",
+    "删点平面",
+    "adaptive advantage",
+    "k-wise indistinguishable",
+    "decision tree complexity",
+    "decorrelation matrix norms",
+    "orthogonal array trades",
+    "approximate degree",
+    "punctured affine flat",
+    "relative dual distance",
+    "Kronecker product",
+    "syndrome decoding",
+    "character polynomial"
+  ],
+  "queries": [
+    "adaptive vs nonadaptive distinguishers output alphabet tight advantage random systems d-1 queries indistinguishable",
+    "k-wise indistinguishability dual polynomial AND approximation",
+    "adaptive secret sharing binary shares",
+    "moments of permutation statistics by cycle type query complexity adaptivity hierarchy",
+    "syndrome fixed target Kronecker spark tensor product relative distance",
+    "product expansion nested codes punctured Reed Muller flat",
+    "Bonami lemma degree k 9^k hypercontractivity"
+  ],
+  "scope": "有限表抽取一次后复用，按整份联合记录的总变差比较。二元方程以坐标重量计费，实数以绝对权计费。反射地址在候选袋内均匀抽一行。",
+  "next": "把可选末答限定到三个。先在三元前缀中算三份零线和分布可同时达到的重叠，再问极端解能否在实际短因子签名上用有界重数实现。",
+  "facts": [
+    {
+      "id": "language",
+      "grade": "灵感",
+      "relation": "local",
+      "statement": "将失效写成指定一列的线性表示。实数用路径代价生成随机表，二元域用目标列和的最优性强迫几何结构。",
+      "locator": "RESULTS §§1–2",
+      "sources": [
+        "kg:research-X97",
+        "fact:X45-invention.design",
+        "fact:X51-joint.input",
+        "fact:X51-decision.family"
+      ]
+    },
+    {
+      "id": "first",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "m 元有限表首次在 d 问可分，最大反馈与预选 TV 比为 (m/2)^(d−1)，多一问则为 m^d/binom(d,floor(d/2))，两者可完美达到。",
+      "locator": "FEEDBACK §§1–4",
+      "sources": [
+        "fact:X97-tools.language",
+        "kg:research-X97",
+        "paper:X97-vaud",
+        "paper:X97-maurer",
+        "paper:X97-mp",
+        "paper:X97-share",
+        "paper:X97-norm",
+        "paper:GKKK-trades"
+      ]
+    },
+    {
+      "id": "degree",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "固定额外问数 s 且 d 充分大，最大比值等于 m^(k−1) 乘二元零点指示的 d−2 次最佳一致逼近误差。由对偶多项式反向生成完整表。",
+      "locator": "FEEDBACK §5，lift.py",
+      "sources": [
+        "fact:X97-tools.first",
+        "paper:X97-and",
+        "paper:X97-bonami",
+        "kg:research-X97"
+      ]
+    },
+    {
+      "id": "rounds",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "多一问达到最大比值的最低批数通常为二。只有 d=3 且 m≥5 需四批、d=5 且 m≥17 需三批。批内固定，批间可变。",
+      "locator": "TWO、THREE，two.json 与 three.json",
+      "sources": [
+        "fact:X97-tools.first",
+        "paper:X97-cg",
+        "kg:research-X97"
+      ]
+    },
+    {
+      "id": "stock",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "前段 t 问预选，三个字母，后面二选一。少于 t+1 问同律，最大比为 2−2^(−t)，由两份失败分布的最小重叠得到。",
+      "locator": "CAPACITY、capacity.json",
+      "sources": [
+        "kg:research-X97",
+        "fact:X97-tools.first"
+      ]
+    },
+    {
+      "id": "square",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "二元域各轴目标列至少三项才可表示。组合后至少 2^(k+1)−1 项。等号当且仅当各轴有经过目标的 k+1 维删点仿射平面。",
+      "locator": "XOR §§1–2、5",
+      "sources": [
+        "kg:research-X97",
+        "paper:X97-code-1",
+        "paper:X97-code-2",
+        "paper:X97-code-3",
+        "paper:X97-code-4",
+        "paper:X97-code-5",
+        "paper:X97-code-6",
+        "paper:X97-code-7",
+        "paper:X97-code-8"
+      ]
+    },
+    {
+      "id": "spectra",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "两套十一行系统的四张重量谱相同，自乘所需修补为七格和九格。F3 三次幂另有十九格证书和十七格排除。",
+      "locator": "XOR §§3–4，xor.json",
+      "sources": [
+        "kg:research-X97",
+        "fact:X97-tools.square"
+      ]
+    },
+    {
+      "id": "cycles",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "n 点均匀重标号置换，首次不同圈数在 d，差 Δ。d 问时预选 TV 为 2^(d−1)Δ/binom(n,d)，反馈 TV 为 dΔ/n。",
+      "locator": "PERM，perm.json，检查 409112 个带标置换",
+      "sources": [
+        "paper:X97-perm",
+        "paper:X97-cg",
+        "kg:research-X97"
+      ]
+    },
+    {
+      "id": "real",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "两个真实中心用相同短标签，删双素签名后单份二元价均为 3，自乘 7 对 9，实数价平方 4 对 25/9，排序相反。",
+      "locator": "RESULTS §3，design.json",
+      "sources": [
+        "fact:X97-tools.square",
+        "fact:X87-joint.cube",
+        "kg:research-X97"
+      ]
+    },
+    {
+      "id": "miss",
+      "grade": "数值",
+      "relation": "boundary",
+      "statement": "原九对九的第四问两方均为 1。双方同撤 137、179 或 181 时为 4/9 与 7/9。同撤负 17 时均为 4/9。",
+      "locator": "plan.json，tables.json，design.json",
+      "sources": [
+        "fact:X87-joint.inverse",
+        "kg:research-X97",
+        "fact:X97-tools.first"
+      ]
+    },
+    {
+      "id": "prior",
+      "grade": "灵感",
+      "relation": "lead",
+      "statement": "追踪不同口径的 k 阶同律、组合及查询次序文献。题录和检索片段只供定位。",
+      "locator": "reading_log.pending",
+      "sources": [
+        "paper:X97-lead-1",
+        "paper:X97-lead-2",
+        "paper:X97-lead-3",
+        "paper:X97-lead-4",
+        "paper:X97-lead-5",
+        "paper:X97-lead-6",
+        "paper:X97-lead-7",
+        "paper:X97-lead-8",
+        "paper:X97-lead-9",
+        "paper:X97-lead-10",
+        "paper:X97-lead-11",
+        "paper:X97-lead-12",
+        "paper:X97-lead-13",
+        "paper:X97-lead-14",
+        "paper:X97-lead-15",
+        "paper:X97-lead-16",
+        "paper:X97-lead-17",
+        "paper:X97-lead-18",
+        "paper:X97-lead-19",
+        "paper:X97-lead-20",
+        "paper:X97-lead-21",
+        "paper:X97-lead-22",
+        "paper:X97-lead-23",
+        "paper:X97-lead-24",
+        "paper:X97-lead-25",
+        "paper:X97-lead-26",
+        "paper:X97-lead-27",
+        "paper:X97-lead-28",
+        "paper:X97-lead-29",
+        "paper:X97-lead-30",
+        "paper:X97-lead-31",
+        "paper:X97-lead-32",
+        "paper:X97-lead-33",
+        "paper:X97-lead-34",
+        "paper:X97-lead-35",
+        "paper:X97-lead-36",
+        "paper:X97-lead-37",
+        "paper:X97-lead-38",
+        "paper:X97-lead-39",
+        "paper:X97-lead-40",
+        "paper:X97-lead-41",
+        "paper:X97-lead-42",
+        "paper:X97-lead-43",
+        "paper:X97-lead-44",
+        "paper:X97-lead-45",
+        "paper:X97-lead-46",
+        "paper:X97-lead-47",
+        "paper:X97-lead-48",
+        "paper:X97-lead-49",
+        "paper:X97-lead-50",
+        "paper:X97-lead-51",
+        "paper:X97-lead-52",
+        "paper:X97-lead-53",
+        "paper:X97-lead-54",
+        "paper:X97-lead-55"
+      ]
+    }
+  ],
+  "reading_log": {
+    "read": [
+      "paper:X97-vaud",
+      "paper:X97-maurer",
+      "paper:X97-mp",
+      "paper:X97-share",
+      "paper:X97-and",
+      "paper:X97-bonami",
+      "paper:X97-perm",
+      "paper:X97-cg",
+      "paper:X97-norm",
+      "paper:X97-code-1",
+      "paper:X97-code-2",
+      "paper:X97-code-3",
+      "paper:X97-code-4",
+      "paper:X97-code-5",
+      "paper:X97-code-6",
+      "paper:X97-code-7",
+      "paper:X97-code-8"
+    ],
+    "reused": [
+      "paper:GKKK-trades"
+    ],
+    "pending": [
+      "paper:X97-lead-1",
+      "paper:X97-lead-2",
+      "paper:X97-lead-3",
+      "paper:X97-lead-4",
+      "paper:X97-lead-5",
+      "paper:X97-lead-6",
+      "paper:X97-lead-7",
+      "paper:X97-lead-8",
+      "paper:X97-lead-9",
+      "paper:X97-lead-10",
+      "paper:X97-lead-11",
+      "paper:X97-lead-12",
+      "paper:X97-lead-13",
+      "paper:X97-lead-14",
+      "paper:X97-lead-15",
+      "paper:X97-lead-16",
+      "paper:X97-lead-17",
+      "paper:X97-lead-18",
+      "paper:X97-lead-19",
+      "paper:X97-lead-20",
+      "paper:X97-lead-21",
+      "paper:X97-lead-22",
+      "paper:X97-lead-23",
+      "paper:X97-lead-24",
+      "paper:X97-lead-25",
+      "paper:X97-lead-26",
+      "paper:X97-lead-27",
+      "paper:X97-lead-28",
+      "paper:X97-lead-29",
+      "paper:X97-lead-30",
+      "paper:X97-lead-31",
+      "paper:X97-lead-32",
+      "paper:X97-lead-33",
+      "paper:X97-lead-34",
+      "paper:X97-lead-35",
+      "paper:X97-lead-36",
+      "paper:X97-lead-37",
+      "paper:X97-lead-38",
+      "paper:X97-lead-39",
+      "paper:X97-lead-40",
+      "paper:X97-lead-41",
+      "paper:X97-lead-42",
+      "paper:X97-lead-43",
+      "paper:X97-lead-44",
+      "paper:X97-lead-45",
+      "paper:X97-lead-46",
+      "paper:X97-lead-47",
+      "paper:X97-lead-48",
+      "paper:X97-lead-49",
+      "paper:X97-lead-50",
+      "paper:X97-lead-51",
+      "paper:X97-lead-52",
+      "paper:X97-lead-53",
+      "paper:X97-lead-54",
+      "paper:X97-lead-55"
+    ]
+  },
+  "reading_notes": {
+    "excluded": [
+      "零偏差等价与首次出现正偏差时的最优比不同。",
+      "短圈数决定局部矩已知。新增比较涉及预选与反馈的总变差。",
+      "经典乘积码最小重量与指定非零目标的列张量表示不是同一最优化。"
+    ],
+    "pending": [
+      "精确比值、有限批数与任意二元字典取等分类的更强或同构前例。",
+      "有限地址库存、规定正重数和同一物理表约束。"
+    ]
+  }
+}

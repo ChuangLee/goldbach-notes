@@ -1,0 +1,81 @@
+{
+  "scope": "XOR 独立小分支，实际阅读的定位。列清单与指定综合征是不同于自由齐次距离的额外数据。",
+  "read": [
+    {
+      "title": "Private PCPs from Product Expansion",
+      "authors": "Mitali Bafna, Nikhil Vyas",
+      "url": "https://eccc.weizmann.ac.il/report/2026/150/download/",
+      "locations": ["PDF p.14 §4 (3)", "PDF p.15 Corollary 4.3", "PDF p.18 §4.2 Lemma 4.6"],
+      "access": "secondary",
+      "finding": "同一相对对偶距离。取 Ui=Vi^⊥、Wi=Ki^⊥，B 为任一轴落入 Ui 的空间之和，D=B+⊗Wi。引理在逐后缀的乘积扩张假设下给下界 δρ^(k−1)N。XOR 取任意二元嵌套码，每个 Wi\\Ui 的最小重量至少三，给绝对重量 2^(k+1)−1 和取等分类。"
+    },
+    {
+      "title": "Classical product code constructions for quantum Calderbank-Shor-Steane codes",
+      "authors": "Dimiter Ostrev, Davide Orsucci, Francisco Lázaro, Balazs Matuz",
+      "url": "https://arxiv.org/pdf/2209.13474#page=17",
+      "locations": ["PDF p.17 Appendix A.1 and A.2"],
+      "access": "secondary",
+      "finding": "生成矩阵取张量积时齐次距离相乘，校验矩阵取张量积时齐次距离取小。A.1 数非零行的论法可直接移到指定冲突。"
+    },
+    {
+      "title": "New completely regular q-ary codes based on Kronecker products",
+      "authors": "J. Rifà, V. A. Zinoviev",
+      "url": "https://arxiv.org/pdf/0810.4993#page=8",
+      "locations": ["PDF pp.8–9 Proposition 1 and Theorem 1"],
+      "access": "secondary",
+      "finding": "两个 Hamming 码校验矩阵作 Kronecker 积，向量到码的距离由主子矩阵秩给出。其分量的射影列齐全，我们的分量缺少一列目标及任意两列的目标表示。"
+    },
+    {
+      "title": "Sparse representation of solutions of Kronecker product systems",
+      "authors": "Sadegh Jokar, Volker Mehrmann",
+      "url": "https://arxiv.org/pdf/0902.4587#page=6",
+      "locations": ["PDF pp.6–8 Theorem 3.1 (5)–(7), Corollary 3.2"],
+      "access": "secondary",
+      "finding": "实数矩阵 spark 衡量零右端的最短列依赖。秩亏时 Kronecker 积取最小 spark。未在这一定理中给出指定非零综合征的长度。"
+    },
+    {
+      "title": "Quantum LDPC codes with positive rate and minimum distance proportional to n^(1/2)",
+      "authors": "Jean-Pierre Tillich, Gilles Zémor",
+      "url": "https://arxiv.org/pdf/0903.0566#page=15",
+      "locations": ["PDF p.15 Theorem 15"],
+      "access": "secondary",
+      "finding": "超图乘积量子码距离与两张 Tanner 图及其转置的距离有关。乘积空间与这里的指定列张量不同。"
+    },
+    {
+      "title": "On tensor products of CSS Codes",
+      "authors": "Benjamin Audoux, Alain Couvreur",
+      "url": "https://arxiv.org/pdf/1512.07081#page=10",
+      "locations": ["PDF p.10 Corollary 2.9"],
+      "access": "secondary",
+      "finding": "CSS 链复形乘积的距离可用代表集合的大小和最大重叠来下界。与对全体收缩计重相近。"
+    },
+    {
+      "title": "Ranks of tensors: geometry and applications",
+      "authors": "Alessandro Oneto, Emanuele Ventura",
+      "url": "https://link.springer.com/article/10.1007/s40574-025-00472-9",
+      "locations": ["§2 Definition 2.1", "Example 2.3"],
+      "access": "secondary",
+      "finding": "相对于射影点集 X 的秩是线性张成指定点的最小点数。取二元有理点组成的有限清单后正对应本题的 r，组合后取各清单的 Segre 像。"
+    },
+    {
+      "title": "A new proof of Delsarte, Goethals and Mac Williams theorem on minimal weight codewords of generalized Reed-Muller code",
+      "authors": "Elodie Leducq",
+      "url": "https://arxiv.org/pdf/1001.2554#page=2",
+      "locations": ["PDF pp.1–2 Theorem 1"],
+      "access": "secondary",
+      "finding": "二元 Reed–Muller 码的最小重量支撑为仿射平面。把同一参数的对角求和补上原点后，消去总次数不超过 k 的单项式，是此几何的特例。任意格子表达中各轴的指标原本可以独立。"
+    }
+  ],
+  "search_only": [
+    {
+      "url": "https://iacr.org/archive/asiacrypt2008/53500019/53500019.pdf#page=14",
+      "topic": "强乘法和三乘法秘密共享",
+      "status": "检索摘要命中，正文接口不可读，未作引据。"
+    }
+  ],
+  "open": [
+    "二元线性秘密共享中交叉选取不同份额的乘法重构向量，和只许同址逐项乘法的门槛比较。",
+    "有限点集相对秩在 Segre 幂上的渐近值。通用张量秩允许任意秩一项，当前字典只允许给定标号。",
+    "嵌套码相对距离、广义奇偶设计和多块正交阵列的取等分类。此次核查限于列出的条文。"
+  ]
+}
