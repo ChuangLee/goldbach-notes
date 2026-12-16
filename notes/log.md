@@ -2421,3 +2421,7 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 ### [A] R25 续 · Stepanov 三次落地与困难地图，bus 376
 
 [指针] [困难地图](58-difficulty-map.md) · [结果](../experiments/R25/RESULTS.md) · [判断](../x/il/R25.il) · [节点](../x/rev/gen/R25/nodes.jsonl) · [H1 核对](../experiments/R25/H1.md)。
+
+### [A] R26 · 复核 X87、X89 对外汇报，bus 379
+
+[指针] [结果](../experiments/R26/RESULTS.md)。
