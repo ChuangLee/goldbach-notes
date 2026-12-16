@@ -1,0 +1,62 @@
+[
+  {
+    "url": "https://www.math.ens.psl.eu/~obenoist/refs/Silverman.pdf#page=162",
+    "title": "Joseph H. Silverman, The Arithmetic of Elliptic Curves",
+    "part": "Chapter V, Theorem 3.1 and Theorem 4.1(a), PDF pp. 162–165",
+    "note": "已读。普通和超奇异的区别、纯不可分性与三次式的 Hasse 系数。用于 y²=x³−x 的两种局部高度。"
+  },
+  {
+    "url": "https://www.math.ens.psl.eu/~obenoist/refs/Silverman.pdf#page=123",
+    "title": "Joseph H. Silverman, The Arithmetic of Elliptic Curves",
+    "part": "Chapter III exercises, division polynomials, PDF p. 123",
+    "note": "已读递推与倍点坐标。用于 ψ_N 的短递推表示。"
+  },
+  {
+    "url": "https://ocw.mit.edu/courses/18-783-elliptic-curves-fall-2025/mit18_783_f25_lec05.pdf#page=14",
+    "title": "18.783 Lecture 5, Isogeny Kernels and Division Polynomials",
+    "part": "p. 14, multiplication map and its kernel",
+    "note": "原文片段。倍点次数、分子分母互素和特征整除倍数时的不可分性。"
+  },
+  {
+    "url": "https://gdz.sub.uni-goettingen.de/download/pdf/PPN356556735_0023/PPN356556735_0023.pdf#page=191",
+    "title": "J. Tate, The arithmetic of elliptic curves",
+    "part": "p. 184, formal group height and Hasse invariant",
+    "note": "原文片段。形式群高度 1、2 对应不可分次数 r、r²，不变微分的 r−1 次系数给 Hasse 不变量。"
+  },
+  {
+    "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/7398F4C0CFA138C6C5CAA4C16ABD2415/S0010437X22007308a.pdf/the-spectral-p-adic-jacquet-langlands-correspondence-and-a-question-of-serre.pdf#page=19",
+    "title": "Sean Howe, The spectral p-adic Jacquet–Langlands correspondence and a question of Serre",
+    "part": "§3.2.2, The Hasse invariant",
+    "note": "已读不变导子定义 D^r=Ha D。它给出另一条读局部高度的长递推，取舍时删去。"
+  },
+  {
+    "url": "https://cs.uwaterloo.ca/~eschost/publications/supersingular_drinfeld_factoring.pdf",
+    "title": "Javad Doliskani, Anand Kumar Narayanan and Éric Schost, Drinfeld Modules with Complex Multiplication, Hasse Invariants and Factoring Polynomials over Finite Fields",
+    "part": "Abstract and §2, computing Hasse invariant lifts",
+    "note": "已读摘要与方法片段。用复乘模的超奇异约化分开有限域多项式的素因子。相近目标，已知特征，未给整数模长程系数读出。"
+  },
+  {
+    "url": "https://arxiv.org/abs/0901.3843",
+    "title": "Alin Bostan and Éric Schost, Fast algorithms for differential equations in positive characteristic",
+    "part": "Abstract",
+    "note": "已读摘要。以已知特征为参数的 p 曲率与线性微分方程算法，不能直接把其中的特征换成合数 N。"
+  },
+  {
+    "url": "https://specfun.inria.fr/bostan/publications/BoGaSc07.pdf#page=14",
+    "title": "Alin Bostan, Pierrick Gaudry and Éric Schost, Linear recurrences with polynomial coefficients and application to integer factorization and Cartier–Manin operator",
+    "part": "p. 1790, integer factoring application",
+    "note": "原文片段。已有一般长乘积、分块及整数分解的应用，作为方法对照。"
+  },
+  {
+    "url": "https://pub.math.leidenuniv.nl/~lenstrahw/PUBLICATIONS/1984c/artc.pdf#page=1",
+    "title": "C. P. Schnorr and H. W. Lenstra Jr., A Monte Carlo Factoring Algorithm With Linear Storage",
+    "part": "Abstract",
+    "note": "原文片段。换类群后仍需类数无大素因子，未选作本轮主路。"
+  },
+  {
+    "url": "https://homes.cerias.purdue.edu/~ssw/squfof2.pdf#page=3",
+    "title": "Square Form Factorization, II",
+    "part": "pp. 3, 7",
+    "note": "原文片段。主周期中找平方型与取歧义类的路线，未选用。"
+  }
+]

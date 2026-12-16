@@ -1,0 +1,185 @@
+{
+  "two_fields": {
+    "start": 1000000,
+    "A": 560,
+    "B": 4096,
+    "hard": true,
+    "tested_prime_parameters": 3073,
+    "samples": [
+      {
+        "N": 2008595214911,
+        "p": 972263,
+        "q": 2065897,
+        "ell": 1002149,
+        "offset": 2149,
+        "p_minus_one_max": 5857,
+        "q_minus_one_max": 4099
+      },
+      {
+        "N": 2088847405727,
+        "p": 1270033,
+        "q": 1644719,
+        "ell": 1021973,
+        "offset": 21973,
+        "p_minus_one_max": 26459,
+        "q_minus_one_max": 17497
+      },
+      {
+        "N": 2123054725427,
+        "p": 832919,
+        "q": 2548933,
+        "ell": 1030307,
+        "offset": 30307,
+        "p_minus_one_max": 416459,
+        "q_minus_one_max": 212411
+      },
+      {
+        "N": 2162952487067,
+        "p": 651863,
+        "q": 3318109,
+        "ell": 1039943,
+        "offset": 39943,
+        "p_minus_one_max": 11239,
+        "q_minus_one_max": 4127
+      },
+      {
+        "N": 2166423119687,
+        "p": 1406771,
+        "q": 1539997,
+        "ell": 1040777,
+        "offset": 40777,
+        "p_minus_one_max": 140677,
+        "q_minus_one_max": 7549
+      },
+      {
+        "N": 2172322076567,
+        "p": 857711,
+        "q": 2532697,
+        "ell": 1042193,
+        "offset": 42193,
+        "p_minus_one_max": 12253,
+        "q_minus_one_max": 105529
+      }
+    ]
+  },
+  "one_field": [
+    {
+      "N": 95981223293,
+      "p": 245683,
+      "q": 390671,
+      "index": 21,
+      "ell": 47990611651,
+      "p_minus_one_max": 13649,
+      "q_minus_one_max": 5581
+    },
+    {
+      "N": 96195857269,
+      "p": 246119,
+      "q": 390851,
+      "index": 31,
+      "ell": 48097928639,
+      "p_minus_one_max": 123059,
+      "q_minus_one_max": 7817
+    },
+    {
+      "N": 96656689469,
+      "p": 246919,
+      "q": 391451,
+      "index": 55,
+      "ell": 48328344739,
+      "p_minus_one_max": 5879,
+      "q_minus_one_max": 7829
+    },
+    {
+      "N": 97072507373,
+      "p": 247579,
+      "q": 392087,
+      "index": 73,
+      "ell": 48536253691,
+      "p_minus_one_max": 41263,
+      "q_minus_one_max": 196043
+    }
+  ],
+  "holdout": [
+    {
+      "index": 1,
+      "N": 7151435051,
+      "p": 65003,
+      "q": 110017,
+      "ell": 10727152581,
+      "ell_prime": false,
+      "p_minus_one_max": 4643,
+      "q_minus_one_max": 191
+    },
+    {
+      "index": 2,
+      "N": 7152705253,
+      "p": 65011,
+      "q": 110023,
+      "ell": 3576352631,
+      "ell_prime": true,
+      "p_minus_one_max": 197,
+      "q_minus_one_max": 1667
+    },
+    {
+      "index": 3,
+      "N": 7155506053,
+      "p": 65027,
+      "q": 110039,
+      "ell": 3577753031,
+      "ell_prime": false,
+      "p_minus_one_max": 61,
+      "q_minus_one_max": 1487
+    },
+    {
+      "index": 4,
+      "N": 7156506479,
+      "p": 65029,
+      "q": 110051,
+      "ell": 10734759723,
+      "ell_prime": false,
+      "p_minus_one_max": 5419,
+      "q_minus_one_max": 71
+    },
+    {
+      "index": 5,
+      "N": 7157466947,
+      "p": 65033,
+      "q": 110059,
+      "ell": 10736200425,
+      "ell_prime": false,
+      "p_minus_one_max": 739,
+      "q_minus_one_max": 83
+    },
+    {
+      "index": 6,
+      "N": 7159928339,
+      "p": 65053,
+      "q": 110063,
+      "ell": 10739892513,
+      "ell_prime": false,
+      "p_minus_one_max": 139,
+      "q_minus_one_max": 487
+    },
+    {
+      "index": 7,
+      "N": 7161419347,
+      "p": 65063,
+      "q": 110069,
+      "ell": 10742129025,
+      "ell_prime": false,
+      "p_minus_one_max": 32531,
+      "q_minus_one_max": 3931
+    },
+    {
+      "index": 8,
+      "N": 7163210893,
+      "p": 65071,
+      "q": 110083,
+      "ell": 3581605451,
+      "ell_prime": false,
+      "p_minus_one_max": 241,
+      "q_minus_one_max": 2621
+    }
+  ]
+}

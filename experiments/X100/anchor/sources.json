@@ -1,0 +1,38 @@
+[
+  {
+    "url": "https://github.com/google-research/google-research/blob/4a7bc8ab0bc770e71a259b7966c500496b99010a/cogentic_research_papers/deterministic_factoring_l34/paper.pdf#page=31",
+    "title": "Cogentic, Unconditional deterministic subexponential factoring and nonresidues",
+    "part": "pp. 31–38, Lemmas 7.3–7.5, especially 7.4(2)",
+    "note": "已读本地原文摘取。原文经简单根行、两域单位格与局部化，从完全分裂目标取阶倍数。这里自建二次齐次模型，允许完全分歧目标和显式单位。原文的次数、根分离与供给命题没有套到本例。"
+  },
+  {
+    "url": "https://raw.githubusercontent.com/gldanoob/int-fac/main/research/cogentic-dense-exponents.md",
+    "title": "Dense primes certify a shorter exponent for the full unit group",
+    "part": "A single successful prime can give the divisor directly, lines 33–41",
+    "note": "已读。取一个已验证阶倍数，去掉二幂再逐次平方。两个素因子的局部阶的二进赋值不同即可分解。相同或相异的 v₂(p−1) 分别导出两种二次特征。"
+  },
+  {
+    "url": "https://arxiv.org/pdf/1309.3595#page=2",
+    "title": "Lamzouri, Li and Soundararajan, Conditional bounds for the least quadratic non-residue and related problems",
+    "part": "Theorem 1.1(2), p. 2",
+    "note": "已读。在 Dirichlet GRH 下，对 q≥3000 且无小于 (log q)² 的素因子的 q，任意真子群之外有一个不超过 (log q)² 的素数。这里只用于选底数，不用于断言关系矩阵有秩。"
+  },
+  {
+    "url": "https://math.stanford.edu/~conrad/154Page/handouts/genpell.pdf",
+    "title": "Math 154. Generalized Pell equation",
+    "part": "§1, Motivation",
+    "note": "已读。区分二次序与极大整数环的单位。例中的显式正范数一生成元由其两嵌入的最小正差确定。"
+  },
+  {
+    "url": "https://cacr.uwaterloo.ca/hac/about/chap3.pdf#page=7",
+    "title": "Menezes, van Oorschot and Vanstone, Handbook of Applied Cryptography, Chapter 3",
+    "part": "§§3.2.2–3.2.3, especially Algorithm 3.14",
+    "note": "已读。对照采用固定初值的 Pollard rho 及 p−1 第一阶段。对每个 p≤B 取不超过 N 的最大 p 幂。"
+  },
+  {
+    "url": "https://www.cs.umd.edu/~gasarch/TOPICS/factoring/1993_Book_TheDevelopmentOfTheNumberField.pdf#page=59",
+    "title": "Buhler, Lenstra Jr. and Pomerance, Factoring integers with the number field sieve",
+    "part": "pp. 52 and 80, text excerpts",
+    "note": "读取检索返回的原文片段。数域筛有理侧、代数侧和从平方同余提取因子的经典对照。本目录改用单位的整数指数。未据此判断首创性。"
+  }
+]

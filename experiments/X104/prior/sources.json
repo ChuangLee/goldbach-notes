@@ -1,0 +1,26 @@
+[
+  {
+    "url": "https://arxiv.org/pdf/1906.10668#page=3",
+    "title": "Thorsten Kleinjung and Benjamin Wesolowski, Discrete logarithms in quasi-polynomial time in finite fields of fixed characteristic",
+    "part": "§§3.2–3.4, pp. 3–5, Proposition 7.2 的收尾见 pp. 35–36",
+    "note": "在扩常数域后把指定除子降成较低次的组合，再取范数回到小一层。三次消元用平移实现 Frobenius 的局部替换，分裂概率来自 PGL₂ 轨道。范数本身不提供消元。"
+  },
+  {
+    "url": "https://www.academia.edu/1012612/Factoring_with_cyclotomic_polynomials",
+    "title": "Eric Bach and Jeffrey Shallit, Factoring with Cyclotomic Polynomials",
+    "part": "Mathematics of Computation 52 (1989), pp. 201–202, 214–215，尤其群环作用与未知素数处 Frobenius 的讨论",
+    "note": "利用圆分多项式值的已知倍数或光滑性消灭特定群分量。与本页共用圆分结构，未给出内部大素理想的定向消元。原刊 DOI 10.1090/S0025-5718-1989-0947467-1。"
+  },
+  {
+    "url": "https://docnum.univ-lorraine.fr/public/DDOC_T_2024_0192_AL_ASWAD.pdf#page=68",
+    "title": "Haetham Al Aswad, The Discrete Logarithm Problem in Finite Fields with Extensions",
+    "part": "Université de Lorraine, 2024, ch. 4, §4.2（PDF 第 57 页）及正文 pp. 57–58，式 (4.7) 前后，另见 ch. 6, 式 (6.3)",
+    "note": "先指定一个大素理想，再靠线性格强制整除，已有 special-q 技术。共轭素理想的虚拟对数一般有 Schirokauer 单位修正项，不能直接看成互为相反数。这里改在显式元素与完整有向除子上操作。"
+  },
+  {
+    "url": "https://dma.im.ufrj.br/gregorio/papers/graeffe.pdf#page=2",
+    "title": "Gregorio Malajovich and Jorge P. Zubelli, On the Geometry of Graeffe Iteration",
+    "part": "p. 2，开头关于 Graeffe 迭代的定义",
+    "note": "把两个相反自变量处的多项式值相乘，令根平方。圆分塔的纵向运算是这一旧算子的实例。固定行列端点、模 N 降秩及换边问题是本轮提出的组合。"
+  }
+]

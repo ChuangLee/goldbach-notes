@@ -49,3 +49,9 @@ python3.11 -B experiments/X100/replay.py
 * [低次补列](independent/unit-lift.md) 和 [根树交叉](inverse/INTERSECTION.md) 解释为什么某些大批量已知单位只给出原定义式。
 * [多方内积](moment/gip.md) 在柱交叉多数门下有高相关反例。下一步只考察真实算术地址能产生的测试，再把短窗的逐窗要求降为有权平均。
 * 阅读分路见 [前例](moment/sources.md) 与 [数域筛](inverse/sources.json)。统一图谱编号为 X100-factor。
+
+## 补篇 · 把搜索维度缩成一次分支差
+
+[逐位法](windows/README.md)先用原来的假设固定约 49% 的低位。若再引用[工作引理 D](windows/LIFT.md)，两条相邻余类上的特定光滑数计数之差有幂节省，任意输入的确定性位时间降至 \(\exp(O(H))\)。[特殊根](windows/independent/PADDING.md)把所需模数限于一串固定参数。[前例](windows/prior/prior.md)和[去平方自由限制](windows/prior/sieve.md)区分了相对误差、加性误差与素数带的范围。[权重反例](windows/OBSTRUCTION.md)解释了为什么仅给平均矩还不够。
+
+另一条[完全分歧锚](anchor/README.md)在真实合数上走通了读单位、求阶和分裂。沿用同一批普通关系，放宽要读的单位方向能救回指定底数失败的例子。保留这个观察，停止调参。更换待搜索对象的后续见 [X104](../X104/RESULTS.md)。

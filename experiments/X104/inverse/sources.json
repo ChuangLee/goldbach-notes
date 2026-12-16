@@ -1,0 +1,32 @@
+[
+  {
+    "url": "https://arxiv.org/pdf/1510.01354#page=2",
+    "title": "Revisiting Kneser’s Theorem for Field Extensions",
+    "part": "p. 2, Theorem 2 and the unnumbered inequality immediately following it",
+    "note": "Bachoc、Serra、Zémor 转述 Hou、Leung、Xiang 的线性 Kneser 不等式。用在数域每侧子空间乘积增长。直积闭包与高度代价为本轮推演。"
+  },
+  {
+    "url": "https://pub.math.leidenuniv.nl/~lenstrahw/PUBLICATIONS/1993e/art.pdf#page=32",
+    "title": "Factoring Integers with the Number Field Sieve",
+    "part": "§§10–11, Algorithm 11.1, Conjecture 11.2 and the heuristic running time argument",
+    "note": "用作范数光滑命中与试探次数的启发基线。共同高度尺度与实际余范数尺度相当是另加的适用条件。"
+  },
+  {
+    "url": "https://igent.ai/research/floors-not-bounds/factoring_report_part6_nfs_selection.pdf",
+    "title": "Floors for deterministic integer factoring, Part 6, coefficient floors of NFS polynomial selection",
+    "part": "pp. 2–3, overview of §§38–39",
+    "note": "对照两多项式共同根的结式界和计数启发。这里只对照对象，未把多项式选择的界外推到任意关系法。"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2207.10850#page=3",
+    "title": "A simple and sharper proof of the hypergraph Moore bound",
+    "part": "pp. 1–3, introduction, historical discussion and Theorem 1.2",
+    "note": "偶覆盖与分解有关的已有背景。定理是最短偶覆盖长度的上界。三元稀疏随机族可避有界长度覆盖来自直接计数，固定边数的偶覆盖中每个顶点至少用两次。未从该定理推断算术实例随机。"
+  },
+  {
+    "url": "https://math-meijo-u.heteml.net/research/pub/os.pdf#page=9",
+    "title": "Arithmetic over the Gaussian Number Field on a Certain Family of Elliptic Curves with Complex Multiplication",
+    "part": "p. 9, 2-descent, displayed formula for x₁x₂x₃",
+    "note": "Ônishi、Sairaiji 的特例给出三点横坐标积为弦截距平方。一般形由代入直线后的常数项读出。跨曲线复用是待试的变异。"
+  }
+]

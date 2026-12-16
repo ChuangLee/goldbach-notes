@@ -1,0 +1,50 @@
+{
+  "id": "X104",
+  "scope": "odd composite N, at least two distinct prime factors after small prime removal",
+  "use": [
+    "Dirichlet GRH",
+    "Deuring reduction",
+    "Cartier operator",
+    "fact:X100-factor.base",
+    "bus:413"
+  ],
+  "target": "recover a residue or a short vector zero modulo one unknown prime and nonzero modulo another",
+  "paths": [
+    {
+      "id": "invariant",
+      "grade": "推过",
+      "input": "f=x^3+A*x+B, CM by a small fundamental discriminant",
+      "operator": "D(x)=2y, D(y)=f'(x)",
+      "read": "evaluate (D^N x)/(2y) at one random x over the class polynomial algebra",
+      "cost": "long iteration open",
+      "next": "compress preservation of local vanishing, allowing other late odd times"
+    },
+    {
+      "id": "cartier",
+      "grade": "推过",
+      "read": "[T^(N-1)](1-uT)/sqrt((1-uT)^6+A*T^4*(1-uT)^2+B*T^6)",
+      "cost": "remote coefficient open",
+      "next": "compare with the quadratic product and one central binomial"
+    },
+    {
+      "id": "paired",
+      "grade": "灵感",
+      "bound": "M^2 >=~ s log N, then log(T)^3 >=~ log N with standard smoothness scale",
+      "scope": "two fixed number fields under coupled heights and residual norm hypothesis",
+      "next": "vary the field while reusing actual vertices"
+    },
+    {
+      "id": "triples",
+      "grade": "推过",
+      "read": "an even cover gives a split iff a simultaneous rational lift of the full system fails to exist (existential over covers)",
+      "cost": "generating the required cycles open",
+      "next": "compare with (ab,bc,ca) using the same information"
+    }
+  ],
+  "control": "product_{i=1}^N(i^2-Delta) mod N",
+  "skip": [
+    "known hidden characteristic",
+    "global Boolean without a residue",
+    "ordinary prefix traversal"
+  ]
+}

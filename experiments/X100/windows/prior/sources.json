@@ -1,0 +1,80 @@
+[
+  {
+    "url": "https://github.com/gldanoob/int-fac/blob/2b406e74ae68e4df1e401a34724b6bb50148b336/research/cogentic-dirichlet-smooth-windows.md#L5-L22",
+    "title": "Gldanoob, Dirichlet smooth windows",
+    "part": "L5–22，式 (1)",
+    "note": "Dirichlet GRH 下带内平方自由有限 Euler 积的逐字符估计，含非本原及少数删素数。只取非主情形和数值常数，另行截断 Perron 到硬端点。"
+  },
+  {
+    "url": "https://jtnb.centre-mersenne.org/item/10.5802/jtnb.757.pdf#page=19",
+    "title": "Lagarias–Soundararajan, xyz conjecture",
+    "part": "§5.2，Proposition 5.1 及其下说明",
+    "note": "经典平滑数部分 Euler 积的固定 ε 估计，说明从带扭曲显式公式到分部求和的做法。固定 ε 界无法直接令 ε 随 q 变。"
+  },
+  {
+    "url": "https://pure.mpg.de/rest/items/item_3521580_2/component/file_3524771/content#page=4",
+    "title": "Klurman–Mangerel–Teräväinen, Multiplicative functions in short arithmetic progressions",
+    "part": "§§1.2–1.3，Theorems 1.2、1.3",
+    "note": "平方根之前的全余类误差和光滑模数的方差。误差相对于主尺度给出，对稀少的带事件不等于根号绝对误差。"
+  },
+  {
+    "url": "https://www.degruyterbrill.com/document/doi/10.1515/forum-2024-0292/pdf#page=2",
+    "title": "Sun-Kai Leung, Moments of primes in progressions to a large modulus",
+    "part": "pp.556–557，Conjecture 1.1、Theorem 1.1",
+    "note": "最近的物理地址矩先例。q 倍数平移的素数 k 元组猜想推导大模固定阶高斯矩。对阶数依赖无本题所需一致性。"
+  },
+  {
+    "url": "https://dms.umontreal.ca/~andrew/PDF/Equidist1.pdf#page=4",
+    "title": "Friedlander–Granville, Limitations to the equi-distribution of primes I",
+    "part": "pp.365–367，Corollary 2、Conjecture 1(b)、Theorem 3",
+    "note": "素数情形已否定统一的对数因子加幂节省，修订猜想允许 x^ε。反例窗口只有对数次幂。"
+  },
+  {
+    "url": "https://dms.umontreal.ca/~andrew/PDF/Uncertain.pdf",
+    "title": "Granville–Soundararajan, An uncertainty principle for arithmetic sequences",
+    "part": "§5，Theorem 5.1 和紧随的特殊形态",
+    "note": "素数在固定低小素因子数模数上的极端窗口，特别比较 y=exp((log ℓ)^τ), τ<1/2。"
+  },
+  {
+    "url": "https://arxiv.org/pdf/1710.04705#page=1",
+    "title": "Munsch–Shparlinski, On smooth square-free numbers in arithmetic progressions",
+    "part": "摘要",
+    "note": "素模，平方自由光滑代表的存在性，素因子上界是素模固定次幂，未限制下端。"
+  },
+  {
+    "url": "https://www.cambridge.org/core/journals/compositio-mathematica/article/smooth-numbers-in-arithmetic-progressions-to-large-moduli/D8E4EE07BDAA6D41CCD8C5455D81CD7A",
+    "title": "Pascadi, Smooth numbers in arithmetic progressions to large moduli",
+    "part": "摘要、式 (1.3)",
+    "note": "66/107 的模数平均与任意指定二幂模数不同。"
+  },
+  {
+    "url": "https://hexagonmath.org/pdf/2611.00530v1#page=1",
+    "title": "Sarvagya Jain, Smooth numbers in arithmetic progressions with uniformity in the residue class",
+    "part": "2026 年 11 月 v1，p.1 摘要的定量陈述",
+    "note": "5/8 的模数平均，允许指定 a₁/a₂ 且对截止一致。普通光滑数，仍在 q 上求和。"
+  },
+  {
+    "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/775AB0CC7F91196125280810A63F0FD1/S2050509421000670a.pdf/squarefree_integers_in_arithmetic_progressions_to_smooth_moduli.pdf#page=1",
+    "title": "Alexander P. Mangerel, Squarefree integers in arithmetic progressions to smooth moduli",
+    "part": "摘要",
+    "note": "一般平方自由数的单模幂节省，要求模数本身平方自由且光滑。对本题模数不可套。"
+  },
+  {
+    "url": "https://cseweb.ucsd.edu/~slovett/teaching/WI17-CSE291/6-hypercontractive.pdf#page=2",
+    "title": "Hypercontractivity lecture notes",
+    "part": "Lemma 2.1，Bonami’s lemma",
+    "note": "对独立素数翻转的多线性多项式直接给出可增长阶矩界。"
+  },
+  {
+    "url": "https://math.mit.edu/~drew/grh/",
+    "title": "Sutherland, GRH",
+    "part": "陈述 3、4",
+    "note": "本支路采用 Dirichlet GRH，包括由真因子导出的字符。"
+  },
+  {
+    "url": "https://orbi.umons.ac.be/bitstream/20.500.12907/48033/1/2310.19357.pdf#page=30",
+    "title": "Cédric Pilatte, Improved bounds for the two-point logarithmic Chowla conjecture",
+    "part": "第 30 页，式 (46) 附近的截断容斥",
+    "note": "截断进程交的组合筛背景。sieve.md 自行给出首次越界和奇模交错计价，未将双向等价归于该文。"
+  }
+]

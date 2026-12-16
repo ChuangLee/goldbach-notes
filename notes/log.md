@@ -2493,3 +2493,11 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 ### [A] R37–R38 · 对称清单、导子三难、两份整数证明的共同骨架，bus 413
 
 [推过] [灵感] [R37](../experiments/R37/RESULTS.md)，[R38](../experiments/R38/RESULTS.md)。
+
+### [B] X100 · 逐位差与单位见证，bus 411
+
+[推过] [先固定约 49% 的低位](../experiments/X100/windows/LIFT.md)。[灵感] 再接提升交错和引理 D，任意输入确定性位时间达 L_N[1/3,O(1)]。[数值] [144 列](../experiments/X100/windows/README.md)和[单位见证](../experiments/X100/anchor/README.md)。复现入口在各页。
+
+### [B] X104 · 两个未知特征下的同一个导子，bus 414
+
+[推过] [复乘和公开步数](../experiments/X104/RESULTS.md)与 R38 汇合。超奇异侧熄灭，普通侧在非零倍数意义下循环。[灵感] 只追能跨过长迭代并读出局部消失的运算，与二次连乘及[三元偶覆盖](../experiments/X104/inverse/CLOSURE.md)对照。机器入口见[路线表](../experiments/X104/paths.json)。

@@ -1,0 +1,62 @@
+[
+  {
+    "N": 2008595214911,
+    "model": "anchor",
+    "prime_t": true,
+    "factors": [
+      972263,
+      2065897
+    ],
+    "rows": 3,
+    "Q_bits": 415,
+    "terms": 1729
+  },
+  {
+    "N": 2008595214911,
+    "model": "include_2_3",
+    "prime_t": true,
+    "factors": [
+      972263,
+      2065897
+    ],
+    "rows": 3,
+    "Q_bits": 252,
+    "terms": 887
+  },
+  {
+    "N": 2008595214911,
+    "model": "rational",
+    "prime_t": true,
+    "factors": [
+      972263,
+      2065897
+    ],
+    "rows": 2,
+    "Q_bits": 137,
+    "terms": 304
+  },
+  {
+    "N": 95981223293,
+    "model": "single",
+    "prime_t": true,
+    "factors": [
+      245683,
+      390671
+    ],
+    "rows": 3,
+    "Q_bits": 296,
+    "terms": 781
+  },
+  {
+    "N": 7151435051,
+    "model": "single",
+    "prime_t": false,
+    "factors": [
+      65003,
+      110017
+    ],
+    "rows": 3,
+    "Q_bits": 256,
+    "terms": 713
+  }
+]

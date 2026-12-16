@@ -1,0 +1,121 @@
+[
+  {
+    "q": 4096,
+    "x": 20511,
+    "B": 524288,
+    "k": 2,
+    "scale": 3.1374178808507014,
+    "whole": true,
+    "in_range": true,
+    "full_rank_zone": true,
+    "points": 2188,
+    "ordered_distinct": 72,
+    "anchored": 3,
+    "moment_sum": 3644,
+    "max_abs": 2,
+    "max_a": 4075,
+    "witness": [
+      8171,
+      16363
+    ]
+  },
+  {
+    "q": 16384,
+    "x": 114688,
+    "B": 4194304,
+    "k": 2,
+    "scale": 3.247246101843782,
+    "whole": true,
+    "in_range": true,
+    "full_rank_zone": true,
+    "points": 10538,
+    "ordered_distinct": 624,
+    "anchored": 26,
+    "moment_sum": 22892,
+    "max_abs": 3,
+    "max_a": 16103,
+    "witness": [
+      16103,
+      48871,
+      114407
+    ]
+  },
+  {
+    "q": 1024,
+    "x": 9215,
+    "B": 61,
+    "k": 2,
+    "scale": 1.1221751555954127,
+    "whole": true,
+    "in_range": false,
+    "full_rank_zone": true,
+    "points": 146,
+    "ordered_distinct": 0,
+    "anchored": 0,
+    "moment_sum": 160,
+    "max_abs": 2,
+    "max_a": 377,
+    "witness": [
+      377,
+      8569
+    ]
+  },
+  {
+    "q": 3072,
+    "x": 21504,
+    "B": 113,
+    "k": 2,
+    "scale": 1.1558360154116774,
+    "whole": true,
+    "in_range": false,
+    "full_rank_zone": true,
+    "points": 540,
+    "ordered_distinct": 0,
+    "anchored": 0,
+    "moment_sum": 964,
+    "max_abs": 3,
+    "max_a": 1027,
+    "witness": [
+      1027,
+      7171,
+      19459
+    ]
+  },
+  {
+    "whole": false,
+    "q": 1099511627776,
+    "B": 4398046511104,
+    "x": 13194139533312,
+    "a": 159384555,
+    "in_range": true,
+    "scale": 3.0332503301199343,
+    "lifts_and_factors": [
+      [
+        1,
+        [
+          1099671012331
+        ]
+      ],
+      [
+        4,
+        [
+          2097169,
+          2097211
+        ]
+      ]
+    ],
+    "lift_difference": 0
+  },
+  {
+    "in_range": false,
+    "q": 8,
+    "B": 41,
+    "ns": [
+      91,
+      203,
+      299,
+      667
+    ],
+    "products_sqrt": 60697
+  }
+]

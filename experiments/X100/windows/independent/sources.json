@@ -1,0 +1,50 @@
+[
+  {
+    "url": "https://github.com/gldanoob/int-fac/blob/2b406e74ae68e4df1e401a34724b6bb50148b336/research/cogentic-deterministic-two-thirds.md",
+    "title": "Deterministic factoring at the two-thirds scale from the Cogentic extractor",
+    "part": "Fixed parameters, The grid, its sieve, and its real roots, All required progression estimates, final guards",
+    "note": "实际尺度，尤其 c_d A^d，格点与目标多项式的界，k_i 和 m−a 互素检查。"
+  },
+  {
+    "url": "https://github.com/gldanoob/int-fac/blob/2b406e74ae68e4df1e401a34724b6bb50148b336/research/cogentic-universal-score-sampler.md#L19-L35",
+    "title": "Deterministic one-third mean time from short descriptions of the scalar tests",
+    "part": "The elementary test family, lines 19–35",
+    "note": "每场至多两个标记，仿射同余，得分总变差 exp(O(H))。"
+  },
+  {
+    "url": "https://github.com/gldanoob/int-fac/blob/2b406e74ae68e4df1e401a34724b6bb50148b336/research/cogentic-dirichlet-smooth-windows.md#L5-L22",
+    "title": "Uniform squarefree smooth windows in the deterministic Cogentic construction",
+    "part": "An individual character estimate, equation (1)",
+    "note": "交叉检查主稿中 GRH 非主特征欧拉积的带内近似。"
+  },
+  {
+    "url": "https://arxiv.org/abs/1102.4911",
+    "title": "Counting Smooth Solutions to the Equation A+B=C",
+    "part": "Lagarias and Soundararajan, Lemma 5.3, equation (5.4)",
+    "note": "独立长段证明使用 GRH 下带 n^{−it} 扭转的非主本原特征 von Mangoldt 和。"
+  },
+  {
+    "url": "https://github.com/gldanoob/int-fac/blob/2b406e74ae68e4df1e401a34724b6bb50148b336/formal/cogentic/Cogentic/FixedSchedule.lean#L10-L27",
+    "title": "Cogentic.Fixed",
+    "part": "z, d, h, v, beta, B, A, U, rootBase",
+    "note": "PADDING 中位长序列 b=d³s 的取整和 m=2^{d²s} 的严格对应。"
+  },
+  {
+    "url": "https://github.com/gldanoob/int-fac/blob/2b406e74ae68e4df1e401a34724b6bb50148b336/formal/cogentic/Cogentic/Construction.lean#L95-L201",
+    "title": "Cogentic.Construction",
+    "part": "correctLower, corrected_at_base, perturb_at_base, leadingCoefficient, construct",
+    "note": "预多项式的参数、低位校正的逐位公式、k_i 的定义与禁用因子集合。"
+  },
+  {
+    "url": "https://dms.umontreal.ca/~andrew/PDF/SievingSiegel.pdf#page=5",
+    "title": "Andrew Granville, Sieving intervals and Siegel zeros",
+    "part": "§1.5, Jacobsthal’s function",
+    "note": "Iwaniec 1978 给出的 J(W)≪(ω(W) log ω(W))²，保证填充窗口含合格整数，处理小 ω 时加绝对常数。"
+  },
+  {
+    "url": "https://jligit.github.io/paper/PrimesAps.pdf#page=10",
+    "title": "J. Li, K. Pratt and G. Shakan, A lower bound for the least prime in an arithmetic progression",
+    "part": "§5 near Lemma 5.1, reference [12]",
+    "note": "核对 Iwaniec 原始题名和 Jacobsthal 间隔的一般多项式代价。"
+  }
+]

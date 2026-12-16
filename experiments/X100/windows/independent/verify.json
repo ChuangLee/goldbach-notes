@@ -1,0 +1,84 @@
+{
+  "padding": {
+    "active": 354,
+    "d": 4,
+    "input_bits": 191,
+    "inspected": 182,
+    "j": 160,
+    "padded_bits": 640,
+    "quotients": 8,
+    "s": 10,
+    "toy_A": 13,
+    "toy_S": 30,
+    "valid": 30
+  },
+  "parity": [
+    {
+      "Q": 3,
+      "a": 5,
+      "b": 1,
+      "good": [
+        4,
+        4,
+        4,
+        4
+      ],
+      "groups": 3,
+      "half_modulus": [
+        0,
+        2,
+        2,
+        0
+      ],
+      "mod": 24,
+      "odd": 3
+    },
+    {
+      "Q": 3,
+      "a": 7,
+      "b": 2,
+      "good": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "groups": 15,
+      "half_modulus": [
+        1,
+        1,
+        1,
+        1
+      ],
+      "mod": 30,
+      "odd": 15
+    },
+    {
+      "Q": 5,
+      "a": 13,
+      "b": 5,
+      "good": [
+        8,
+        8,
+        8,
+        8
+      ],
+      "groups": 5,
+      "half_modulus": [
+        2,
+        0,
+        0,
+        2
+      ],
+      "mod": 80,
+      "odd": 5
+    }
+  ],
+  "powers": {
+    "B": 11,
+    "K": 35,
+    "n": 4000,
+    "terms": 16,
+    "wrong_squarefree_inverse": 5
+  }
+}
