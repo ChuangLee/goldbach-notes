@@ -1,0 +1,82 @@
+{
+  "integer_krawtchouk_cases": 266,
+  "seed": "RESONANCE-v1",
+  "primary": {
+    "X": 2048,
+    "H": 161,
+    "N0": 4040,
+    "cut_after": 377,
+    "N0_sum_abs": 21.010639476856806,
+    "nonzero_A": 200,
+    "nonzero_J": 1932,
+    "natural_B": {
+      "V4": 2.3209800797725372e-07,
+      "XL8_V4": 5429.333696569406,
+      "start_pairs": 208065,
+      "N0_long_sum": 2.8666427222203357,
+      "N0_mean_absolute_window_sum": 0.42884973440947416,
+      "N0_mean_normalized_fourth": 4.4950877299728593e-10,
+      "other_centers_max_absolute_sum": 22.24352617486346,
+      "H9_direct": -9.214192122279399e-09,
+      "H9_newton": -9.214192122282304e-09
+    },
+    "same_phase": {
+      "V4": -2.014120740100971e-09,
+      "XL8_V4": -47.115154923092696,
+      "start_pairs": 208065,
+      "N0_long_sum": -6.32935727901635,
+      "N0_mean_absolute_window_sum": 3.163917637935692,
+      "N0_mean_normalized_fourth": 1.8854868946454036e-07,
+      "other_centers_max_absolute_sum": 8.799732580639624,
+      "H9_direct": 1.6715837767470982e-07,
+      "H9_newton": 1.6715837767470834e-07
+    },
+    "reflected_phase_one_cut": {
+      "V4": -2.6493484274596196e-09,
+      "XL8_V4": -61.974666721695314,
+      "start_pairs": 208065,
+      "N0_long_sum": 1.0052843675714511,
+      "N0_mean_absolute_window_sum": 4.139001871071307,
+      "N0_mean_normalized_fourth": 1.1917078343629284e-06,
+      "other_centers_max_absolute_sum": 11.859119813987412,
+      "H9_direct": 1.8298054722784613e-08,
+      "H9_newton": 1.8298054722780252e-08
+    }
+  },
+  "holdout": {
+    "X": 4096,
+    "H": 256,
+    "N0": 7904,
+    "cut_after": 735,
+    "N0_sum_abs": 43.262051897782236,
+    "nonzero_A": 415,
+    "nonzero_J": 3903,
+    "natural_B": {
+      "V4": 5.7246298827175905e-08,
+      "XL8_V4": 5372.309419017055,
+      "start_pairs": 1123332,
+      "N0_long_sum": -3.1939287910528953,
+      "N0_mean_absolute_window_sum": 2.325254672457637,
+      "N0_mean_normalized_fourth": 5.731327500017301e-08,
+      "other_centers_max_absolute_sum": 28.05841415577583
+    },
+    "same_phase": {
+      "V4": 3.100846291573934e-10,
+      "XL8_V4": 29.100057262109924,
+      "start_pairs": 1123332,
+      "N0_long_sum": 1.7184220407748232,
+      "N0_mean_absolute_window_sum": 0.7101283655602829,
+      "N0_mean_normalized_fourth": 3.620974642900536e-10,
+      "other_centers_max_absolute_sum": 13.75041606468049
+    },
+    "reflected_phase_one_cut": {
+      "V4": 1.7921350015531152e-09,
+      "XL8_V4": 168.18386421906803,
+      "start_pairs": 1123332,
+      "N0_long_sum": 2.326949635573602,
+      "N0_mean_absolute_window_sum": 10.264491456783379,
+      "N0_mean_normalized_fourth": 8.559460532151521e-06,
+      "other_centers_max_absolute_sum": 14.138276777514212
+    }
+  }
+}

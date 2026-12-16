@@ -1,0 +1,33 @@
+{"url":"https://hexagonmath.org/pdf/2612.01196v2","name":"A formal proof of the Corradi–Katai conjecture under the generalized Riemann hypothesis","limit":"摘要和第一页。CK 的逐中心无权相关，密度不足以直接覆盖固定幂粗数。"}
+{"url":"https://arxiv.org/abs/2608.23500","name":"Quantitative Logarithmic Chowla Correlations Uniformly over Growing Shifts","limit":"检索摘要。对数平均及移位，量词不同。"}
+{"url":"https://hexagonmath.org/2611.01210v1","name":"Reflected Liouville correlations and joint smoothness laws","limit":"摘要。反射光滑数与 Liouville，未由其推出筛到固定幂。"}
+{"url":"https://hexagonmath.org/pdf/2611.01210v1","name":"Reflected Liouville correlations and joint smoothness laws","limit":"检索片段。相关条件见项目 X57/PRIOR。"}
+{"url":"https://mathcommunity.github.io/oai-math-revised/papers/Ordinary-two-point-correlations-of-multiplicative-functions-September-24-2026/final.pdf","name":"Ordinary two-point correlations of multiplicative functions","limit":"检索摘要。普通移位二点，未用。"}
+{"url":"https://eprints.lib.hokudai.ac.jp/dspace/bitstream/2115/56055/1/JFSHIU_18_N1-2_060-068.pdf","name":"Title  | ON THE REPRESENTATION OF LARGE EVEN INTEGERS AS SUMS OF TWO ALMOST PRIMES. I","limit":"检索题录。两个近素数，不提供精确奇偶。"}
+{"url":"https://www.preprints.org/manuscript/202510.2442","name":"On Representations of Even Integers as a Sum of Two Semiprimes","limit":"检索题录。半素数猜想，未作证据。"}
+{"url":"https://arxiv.org/html/2610.20242v1","name":"On the Hardy–Littlewood–Chowla Conjecture","limit":"读取 arXiv HTML 摘要、目录和关键词。固定移位的算子与反射输入分开。"}
+{"url":"https://hexagonmath.org/pdf/2612.00985v1","name":"Möbius and Liouville on prime complements in arithmetic progressions","limit":"读取镜像和检索摘录。微带 K 枚标记的反射条件经 X60 指明，本文 §4 以 (F) 为输入。"}
+{"url":"https://sites.math.rutgers.edu/~alexk/files/Kontorovich2014.pdf","name":"LEVELS OF DISTRIBUTION AND THE AFFINE SIEVE 23","limit":"检索题录。仿射筛分布水平，无逐中心奇偶输入。"}
+{"url":"https://ora.ox.ac.uk/objects/uuid%3A84081646-c390-43ef-bf53-b4b0e565578c/files/r1544br08f","name":"Quadratic Forms in 8 Prime Variables","limit":"检索题录。八个素数，四元行列式不在此范围。"}
+{"url":"https://arxiv.org/abs/math/0606088","name":"Linear Equations in Primes","limit":"检索题录。线性系统，四元行列式不在此范围。"}
+{"url":"https://www.movan.tech/goldbach/?lang=en&lemma=L-goldbach-exception-block-cover","name":"Goldbach Research","limit":"检索题录。Goldbach 路线索引。"}
+{"url":"https://hexagonmath.org/pdf/2612.01454v1","name":"A mean-square estimate for the binary Goldbach problem under Dirichlet GRH","limit":"检索题录。未据此采用固定幂标记估计。"}
+{"url":"https://hexagonmath.org/pdf/2611.01394v1","name":"Goldbach’s conjecture holds for all but \\(O(X^{0.129})\\) even numbers up to \\(X\\) — 31","limit":"检索题录。Goldbach 例外集，稀释前例实际沿用项目 06 §3。"}
+{"url":"https://hexagonmath.org/pdf/2611.01203v1","name":"Parity information in a rough cofactor and exact reconstruction thresholds","limit":"读取第 1 页及第 2 页开头。去掉全部小素因子、另给余类后的联合 Liouville 预测与 Dickman 阈值。非本文固定和及指定剩余类删带。"}
+{"url":"https://hexagonmath.org/pdf/2611.00959v1","name":"Conditional results at N - p: higher divisor sums, band-prime cofactors, and a conditional reduction","limit":"检索片段。带标记的条件性反射输入。"}
+{"url":"https://hexagonmath.org/pdf/2611.01204v1","name":"Joint cofactor signs in prime-factor windows on consecutive integers","limit":"读取第一页。相邻数的余因子符号，移位与支持不同。"}
+{"url":"https://arxiv.org/pdf/0807.1725","name":"Green–Tao (arXiv:0807.1725)","limit":"读取第 2 页检索片段，Davenport 任意对数幂的标准界。"}
+{"url":"https://link.springer.com/content/pdf/10.1007/s00009-023-02289-2.pdf","name":"# ESTIMATES FOR \\(L\\)-FUNCTIONS IN THE CRITICAL STRIP UNDER GRH WITH EFFECTIVE APPLICATIONS","limit":"原文第 1–2 页，GRH 下 log L 三圆论证。本文另写统一模数的简证。"}
+{"url":"https://hexagonmath.org/pdf/2612.00503v1","name":"The Liouville Function on a Sum: Communication Complexity, Discrepancy, and Dirichlet L-Functions","limit":"检索题录。零自由区的倒数界，未直接引用。"}
+{"url":"https://arxiv.org/pdf/0807.1736","name":"Green–Tao (arXiv:0807.1736)","limit":"原文检索，Möbius 与幂零序列正交，足以涵盖线性相位。"}
+{"url":"https://arxiv.org/pdf/2611.18825","name":"Landau's problems through ratios of L-functions","limit":"读取 Goldbach 与 parity projection 相关片段，整数域结果用 L 函数比率猜想，非本文逐中心转移输入。"}
+{"url":"https://hexagonmath.org/pdf/2612.01049v1","name":"The Goldbach problem and random matrix theory","limit":"读取第 1 页，GRH 下的形状因子与超过一的次项猜想，未作本文输入。"}
+{"url":"https://users.utu.fi/ksmato/wp-content/uploads/sites/1432/2025/04/Goldbach_k2pl2p1.pdf#page=2","name":"Kaisa Matomäki，带平方和限制的 Goldbach 问题","limit":"第 2 页检索段落。半维筛利用坏素数个数为偶数，适用于该文三模四类，不能直接对任一指定半数类使用。未作证明输入。"}
+{"url":"https://www.impan.pl/shop/publication/transaction/download/product/82095#page=1","name":"Kaisa Matomäki, Prime numbers of the form p = m² + n² + 1 in short intervals","limit":"第 1 页检索段落。短区间半维筛下界，计数对象和所需固定和不相同。未作证明输入。"}
+{"url":"https://arxiv.org/pdf/1405.6592#page=3","name":"Dimitris Koukoulopoulos, Primes in short arithmetic progressions","limit":"原文第 3 页定理 1.3，例外是 (q,n) 联合，条件 Q²≤h/x^{1/15+ε}；WINDOW §5.2 仅取对数幂模，吸收丢弃其余模的 Q 损失。"}
+{"url":"https://dms.umontreal.ca/~koukoulo/documents/publications/shortaps.pdf","name":"D. Koukoulopoulos 同文作者网页","limit":"第 1–3 页，定理 1.1 与 1.2 涉及实区间起点均值，选用定理 1.3 的整数起点版本。"}
+{"url":"https://www.cs.uleth.ca/~akbary/Akbary-Wong.pdf#page=1","name":"A. Akbary and P.-J. Wong, Fourier coefficients of automorphic L-functions over primes in ray classes","limit":"第 1 页式 (1.2) 所述经典固定进程短区间素数定理。长度指数严格大于 7/12，模至多固定对数幂。"}
+{"url":"https://arxiv.org/pdf/2210.06457#page=1","name":"Tanmay Khale, An explicit Vinogradov–Korobov zero-free region for Dirichlet L-functions","limit":"第 1 页定理 1.1 与式 (1.1)，高度至少 10；WINDOW §5.1 在高频移线，低频另用 Siegel–Walfisz。"}
+{"url":"https://arxiv.org/pdf/2407.05651","name":"Runbo Li, Primes in almost all short intervals","limit":"读取首页摘要与引言，单个素数列的近 1/21.5 指数，未用作逐模等差进程输入。"}
+{"url":"https://www.cambridge.org/engage/coe/article-details/6ab6dc334770e67d9232ce45","name":"Primes in almost all short intervals III","limit":"检索摘要和版本信息。未将最近指数用于指定模类的估计。"}
+{"url":"https://ora.ox.ac.uk/objects/uuid%3Aad11b8bf-ad2b-4ebf-a627-647f023c378f/files/s73666708v#page=1","name":"Guth–Maynard, New large value estimates for Dirichlet polynomials, Theorem 1.1","limit":"检索原文第 1 页定理，1 分离频率和有界系数下的 R 估计。可试用高频四阶矩作两枚底素数的逆向计数，接近最大值时额外处理 T^{o(1)}。未用作当前推导的输入。"}

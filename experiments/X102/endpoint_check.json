@@ -1,0 +1,131 @@
+{
+  "height": [
+    {
+      "N": 6,
+      "addresses": 150,
+      "solutions": 906,
+      "wrong_if_flat": 116,
+      "resonant": 12,
+      "wrong_if_flat_example": {
+        "j": 0,
+        "n": 1,
+        "m": 1,
+        "positive_sum": 6
+      }
+    },
+    {
+      "N": 9,
+      "addresses": 576,
+      "solutions": 5013,
+      "wrong_if_flat": 397,
+      "resonant": 54,
+      "wrong_if_flat_example": {
+        "j": 0,
+        "n": 1,
+        "m": 1,
+        "positive_sum": 9
+      }
+    },
+    {
+      "N": 10,
+      "addresses": 810,
+      "solutions": 8200,
+      "wrong_if_flat": 604,
+      "resonant": 40,
+      "wrong_if_flat_example": {
+        "j": 0,
+        "n": 1,
+        "m": 1,
+        "positive_sum": 10
+      }
+    },
+    {
+      "N": 12,
+      "addresses": 1452,
+      "solutions": 17460,
+      "wrong_if_flat": 1115,
+      "resonant": 48,
+      "wrong_if_flat_example": {
+        "j": 0,
+        "n": 1,
+        "m": 1,
+        "positive_sum": 12
+      }
+    },
+    {
+      "N": 15,
+      "addresses": 2940,
+      "solutions": 43500,
+      "wrong_if_flat": 2144,
+      "resonant": 120,
+      "wrong_if_flat_example": {
+        "j": 0,
+        "n": 1,
+        "m": 1,
+        "positive_sum": 15
+      }
+    },
+    {
+      "N": 16,
+      "addresses": 3600,
+      "solutions": 56896,
+      "wrong_if_flat": 2609,
+      "resonant": 128,
+      "wrong_if_flat_example": {
+        "j": 0,
+        "n": 1,
+        "m": 1,
+        "positive_sum": 16
+      }
+    },
+    {
+      "N": 18,
+      "addresses": 5202,
+      "solutions": 93330,
+      "wrong_if_flat": 3942,
+      "resonant": 108,
+      "wrong_if_flat_example": {
+        "j": 0,
+        "n": 1,
+        "m": 1,
+        "positive_sum": 18
+      }
+    },
+    {
+      "N": 23,
+      "addresses": 11132,
+      "solutions": 254380,
+      "wrong_if_flat": 7816,
+      "resonant": 506,
+      "wrong_if_flat_example": {
+        "j": 0,
+        "n": 1,
+        "m": 1,
+        "positive_sum": 23
+      }
+    }
+  ],
+  "rows": [
+    {
+      "N": 210,
+      "nonzero": 42,
+      "C0": 34.0,
+      "absolute": 42.0,
+      "inverse_frequency_L2": 8820.0
+    },
+    {
+      "N": 994,
+      "nonzero": 170,
+      "C0": 12.4210697255,
+      "absolute": 136.0624037871,
+      "inverse_frequency_L2": 128607.84662082
+    },
+    {
+      "N": 2026,
+      "nonzero": 364,
+      "C0": 15.9143280032,
+      "absolute": 267.300034816,
+      "inverse_frequency_L2": 502602.3688261
+    }
+  ]
+}

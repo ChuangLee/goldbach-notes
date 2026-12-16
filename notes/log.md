@@ -2501,3 +2501,7 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 ### [B] X104 · 两个未知特征下的同一个导子，bus 414
 
 [推过] [复乘和公开步数](../experiments/X104/RESULTS.md)与 R38 汇合。超奇异侧熄灭，普通侧在非零倍数意义下循环。[灵感] 只追能跨过长迭代并读出局部消失的运算，与二次连乘及[三元偶覆盖](../experiments/X104/inverse/CLOSURE.md)对照。机器入口见[路线表](../experiments/X104/paths.json)。
+
+### [B] X102 · 辅助空间自己制造的规律，bus 398、409
+
+[推过，用 GRH] [同向因子串总量](../experiments/X102/TRACE.md)与[删整乘后异常数](../experiments/X102/DILATE.md)各给逐偶数的充分条件，未删格版本被推翻。[数值] 真实反射行都保留，另有[同谱异行](../experiments/X102/LIFTS.md)。[证过] 临界尺度至少改 576 格。冻结宽度。先[比较延拓与方向读数](../x/kg/research-X102.md)。

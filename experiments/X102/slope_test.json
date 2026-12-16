@@ -1,0 +1,94 @@
+[
+  {
+    "N": 8192,
+    "h": 0.005,
+    "q": 0.515,
+    "R_ratio": 0.25,
+    "squarefree_only": true,
+    "rough_cutoff": 1,
+    "max_row_error_under": 1e-10,
+    "smooth": {
+      "target": 0.0100097656,
+      "price": -0.0010614518,
+      "calibration": 0.0110712174,
+      "shifted": -0.0001677363,
+      "missing_bit": -0.001221455
+    },
+    "sharp": {
+      "target": 0.6811850856,
+      "price": -0.0370813651,
+      "calibration": 0.7182664507,
+      "shifted": -0.0804985118,
+      "missing_bit": -0.0925624126
+    }
+  },
+  {
+    "N": 131072,
+    "h": 0.005,
+    "q": 0.515,
+    "R_ratio": 0.25,
+    "squarefree_only": true,
+    "rough_cutoff": 1,
+    "max_row_error_under": 1e-10,
+    "smooth": {
+      "target": 0.0063171387,
+      "price": -0.0005443425,
+      "calibration": 0.0068614812,
+      "shifted": -5.55452e-05,
+      "missing_bit": -0.0004957876
+    },
+    "sharp": {
+      "target": 0.7664884042,
+      "price": -0.0304173716,
+      "calibration": 0.7969057758,
+      "shifted": -0.0073650611,
+      "missing_bit": -0.0436974206
+    }
+  },
+  {
+    "N": 200002,
+    "h": 0.005,
+    "q": 0.515,
+    "R_ratio": 0.25,
+    "squarefree_only": true,
+    "rough_cutoff": 1,
+    "max_row_error_under": 1e-10,
+    "smooth": {
+      "target": 0.006599934,
+      "price": -0.0001947572,
+      "calibration": 0.0067946912,
+      "shifted": 6.99032e-05,
+      "missing_bit": -0.0001401547
+    },
+    "sharp": {
+      "target": 0.8633500871,
+      "price": -0.0468522314,
+      "calibration": 0.9102023185,
+      "shifted": 0.0233718323,
+      "missing_bit": -0.0192169519
+    }
+  },
+  {
+    "N": 262144,
+    "h": 0.005,
+    "q": 0.515,
+    "R_ratio": 0.25,
+    "squarefree_only": true,
+    "rough_cutoff": 1,
+    "max_row_error_under": 1e-10,
+    "smooth": {
+      "target": 0.0056915283,
+      "price": -7.92556e-05,
+      "calibration": 0.005770784,
+      "shifted": -0.000267182,
+      "missing_bit": -2.66971e-05
+    },
+    "sharp": {
+      "target": 0.7803175395,
+      "price": -0.0004323604,
+      "calibration": 0.7807498999,
+      "shifted": 0.0166751174,
+      "missing_bit": 0.0002089964
+    }
+  }
+]

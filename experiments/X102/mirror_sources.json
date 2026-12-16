@@ -1,0 +1,1431 @@
+[
+  {
+    "title": "Tian Cao Lin · A Goldbach-Type Problem for Random Multiplicative Functions",
+    "url": "https://arxiv.org/pdf/2611.29521",
+    "access": "正文",
+    "topics": [
+      "Tian Cao Lin",
+      "Pylaiev and Tian reflection theorems, de la Peña et al.",
+      "Tian kernel and hypercontractivity",
+      "Tian kernel and hypercontractivity",
+      "Tian §3.2"
+    ],
+    "locator": "§3.2.1–3.2.2 pp. 13–14，抽取 L1161–1280，Lemma 3.1，另读第 15 页 Lemma 3.2（L1377–1394）",
+    "borrow": "平方自由反射按乘积平方类分组，经 Walsh 正交、次数与超收缩控制固定高矩。",
+    "gap": "这里允许任意带权窗口，给定公因子后直接解二次式，将重数界 τ(n)τ(s) 换成 2τ(n)。随机素数符号并未估出全正赋值。",
+    "id": "X102-mirror-1"
+  },
+  {
+    "title": "Mangerel · On Shusterman's Goldbach-type problem for sign patterns of the Liouville function",
+    "url": "https://arxiv.org/abs/2412.17199",
+    "access": "摘要",
+    "topics": [
+      "Pylaiev Mangerel Goldbach Liouville",
+      "averaged and fixed-shift Chowla and uniformity"
+    ],
+    "locator": "Abstract，抽取 L16–18",
+    "borrow": "GRH 下大偶数的双负号表示，素数中心的各符号对频率下界。",
+    "gap": "负 Liouville 符号可以来自合数。",
+    "id": "X102-mirror-10"
+  },
+  {
+    "title": "Matomäki、Radziwiłł、Tao、Teräväinen、Ziegler · Higher uniformity of bounded multiplicative functions in short intervals on average",
+    "url": "https://arxiv.org/abs/2007.15644",
+    "access": "摘要",
+    "topics": [
+      "short interval uniformity and sign patterns",
+      "averaged and fixed-shift Chowla and uniformity"
+    ],
+    "locator": "Abstract，抽取 L16–19",
+    "borrow": "固定阶的多项式相位与 Gowers 一致性，Liouville 符号词种数。",
+    "gap": "词的种数不确定两端的镜像词频。",
+    "id": "X102-mirror-9"
+  },
+  {
+    "title": "Siddarth Menon · Improved bounds for multiplicative functions in almost all short intervals",
+    "url": "https://arxiv.org/abs/2607.15574",
+    "access": "摘要",
+    "topics": [
+      "short interval uniformity and sign patterns",
+      "averaged and fixed-shift Chowla and uniformity"
+    ],
+    "locator": "Abstract，抽取 L16–17",
+    "borrow": "改进几乎所有短区间上的积性函数均值与平均 Chowla。",
+    "gap": "未控制所需的双窗归一尾。",
+    "id": "X102-mirror-8"
+  },
+  {
+    "title": "Ihor Pylaiev · Random Chowla and Goldbach Conjectures",
+    "url": "https://arxiv.org/pdf/2611.14579",
+    "access": "正文",
+    "topics": [
+      "Pylaiev and Tian reflection theorems, de la Peña et al."
+    ],
+    "locator": "Theorem 1.13 p. 6，抽取 L262–268，§1.3",
+    "borrow": "平方自由 Rademacher 反射和，以两倍平方自由对数的平方根归一，给出正态极限。",
+    "gap": "全长随机分布极限不提供确定性短窗的越界概率。",
+    "id": "X102-mirror-2"
+  },
+  {
+    "title": "de la Peña、Klass、Lai · Self-normalized processes",
+    "url": "https://arxiv.org/pdf/math/0410102",
+    "access": "正文",
+    "topics": [
+      "Pylaiev and Tian reflection theorems, de la Peña et al.",
+      "Jaming and de la Peña"
+    ],
+    "locator": "Lemma 1.4 p. 5，抽取 L320–338，正文第 1 节",
+    "borrow": "条件对称增量的指数超鞅，以平方和为归一量。",
+    "gap": "给定分离窗后，独立积性符号使平方和固定，可直接用 cosh 上界。",
+    "id": "X102-mirror-3"
+  },
+  {
+    "title": "Hinich、Rothman · A frequency-domain test of time reversibility",
+    "url": "https://www.la.utexas.edu/hinich/files/Statistics/TR-test.pdf",
+    "access": "正文",
+    "topics": [
+      "Hinich–Rothman and Radcliffe"
+    ],
+    "locator": "pp. 72–73，抽取 L8–15、L33–50。p. 75 检索片段。",
+    "borrow": "时间反演对称下的高阶谱虚部、双谱检验。",
+    "gap": "本文要求对称与反对称能量差的上界，平稳过程时间反演检验的原假设不同。",
+    "id": "X102-mirror-5"
+  },
+  {
+    "title": "Jaming、Kolountzakis · Reconstruction of functions from their triple correlations",
+    "url": "https://arxiv.org/pdf/math/0207051",
+    "access": "正文",
+    "topics": [
+      "Jaming and de la Peña"
+    ],
+    "locator": "§1 pp. 1–2，抽取 L24–33、L57–66",
+    "borrow": "平移不变的 k-deck 与实函数多点相关。",
+    "gap": "此处截断直径，仅取不同位置，以镜像二次式检验。",
+    "id": "X102-mirror-4"
+  },
+  {
+    "title": "NIST DLMF §18.22 · Hahn Class: Recurrence Relations and Differences",
+    "url": "https://dlmf.nist.gov/18.22",
+    "access": "正文",
+    "topics": [
+      "Krawtchouk recurrence and zeros",
+      "DLMF Krawtchouk"
+    ],
+    "locator": "式 18.22.2，表 18.22.1，抽取 L59、95–99",
+    "borrow": "Krawtchouk 的三项递推，p=1/2 后转换为首一系数。",
+    "gap": "此处额外使用真实重合数 Q、镜像位集和单阶条件。",
+    "id": "X102-mirror-6"
+  },
+  {
+    "title": "Matomäki、Radziwiłł、Tao · An averaged form of Chowla’s conjecture",
+    "url": "https://arxiv.org/abs/1503.05121",
+    "access": "摘要",
+    "topics": [
+      "averaged and fixed-shift Chowla and uniformity"
+    ],
+    "locator": "Abstract，抽取 L16–18",
+    "borrow": "固定阶 Liouville 多点相关对全部位移的绝对值平均为 o(1)。",
+    "gap": "本题要求复合数残差、镜像乘积的 X 级节约或随 X 增长的阶数。",
+    "id": "X102-mirror-7"
+  },
+  {
+    "title": "Lichtman · Improved bounds for the binary Chowla conjecture",
+    "url": "https://arxiv.org/abs/2611.28392",
+    "access": "摘要",
+    "topics": [
+      "averaged and fixed-shift Chowla and uniformity"
+    ],
+    "locator": "Abstract，抽取 L16–18",
+    "borrow": "Möbius 固定差一与素数平移二之和。",
+    "gap": "固定差的两点估计与局部镜像多点谱的量词不同。",
+    "id": "X102-mirror-11"
+  },
+  {
+    "title": "Distribution of Rademacher random multiplicative functions in short intervals, with proper normalization",
+    "url": "https://arxiv.org/abs/2611.30763",
+    "access": "检索命中",
+    "topics": [
+      "random multiplicative functions, short intervals, Rényi entropy, Chowla and Goldbach"
+    ]
+  },
+  {
+    "title": "Distribution of Rademacher random multiplicative functions in short intervals, with proper normalization",
+    "url": "https://borowiecki.dev/pdf/2611.30763#page=3",
+    "access": "检索命中",
+    "topics": [
+      "random multiplicative functions, short intervals, Rényi entropy, Chowla and Goldbach"
+    ]
+  },
+  {
+    "title": "Distribution of Rademacher random multiplicative functions in short intervals, with proper normalization",
+    "url": "https://arcxiv.org/abs/2611.30763",
+    "access": "检索命中",
+    "topics": [
+      "random multiplicative functions, short intervals, Rényi entropy, Chowla and Goldbach"
+    ]
+  },
+  {
+    "title": "Random multiplicative functions and a model for",
+    "url": "https://www.mat.ufmg.br/wp-content/uploads/2020/08/RMF-presentation-1.pdf#page=60",
+    "access": "检索命中",
+    "topics": [
+      "random multiplicative functions, short intervals, Rényi entropy, Chowla and Goldbach"
+    ]
+  },
+  {
+    "title": "Finding the distribution of random multiplicative functions in short intervals",
+    "url": "https://www.cirm-math.fr/RepOrga/3213/Slides/Harper-slides.pdf#page=13",
+    "access": "检索命中",
+    "topics": [
+      "random multiplicative functions, short intervals, Rényi entropy, Chowla and Goldbach"
+    ]
+  },
+  {
+    "title": "Distribution of Rademacher random multiplicative functions in short intervals, with proper normalization",
+    "url": "https://arxiv.cnoctave.top/pdf/2611.30763#page=2",
+    "access": "检索命中",
+    "topics": [
+      "random multiplicative functions, short intervals, Rényi entropy, Chowla and Goldbach"
+    ]
+  },
+  {
+    "title": "J. Inst. Math. Jussieu (2025), 24(4), 1395–14",
+    "url": "https://wrap.warwick.ac.uk/id/eprint/189285/8/a-note-on-character-sums-over-short-moving-intervals.pdf#page=9",
+    "access": "检索命中",
+    "topics": [
+      "random multiplicative functions, short intervals, Rényi entropy, Chowla and Goldbach"
+    ]
+  },
+  {
+    "title": "Sums of random multiplicative functions over function fields with few irreducible factors",
+    "url": "https://www.researchgate.net/publication/353995813_Sums_of_random_multiplicative_functions_over_function_fields_with_few_irreducible_factors",
+    "access": "检索命中",
+    "topics": [
+      "random multiplicative functions, short intervals, Rényi entropy, Chowla and Goldbach"
+    ]
+  },
+  {
+    "title": "Distribution of Rademacher random multiplicative functions in short intervals, with proper normalization",
+    "url": "https://arxiv.cnoctave.top/pdf/2611.30763#page=6",
+    "access": "检索命中",
+    "topics": [
+      "random multiplicative functions, short intervals, Rényi entropy, Chowla and Goldbach"
+    ]
+  },
+  {
+    "title": "A sharp almost sure upper bound for partial sums of random multiplicative functions",
+    "url": "https://www.researchgate.net/publication/411138560_A_sharp_almost_sure_upper_bound_for_partial_sums_of_random_multiplicative_functions",
+    "access": "检索命中",
+    "topics": [
+      "random multiplicative functions, short intervals, Rényi entropy, Chowla and Goldbach"
+    ]
+  },
+  {
+    "title": "Random Multiplicative Functions and Making Squares from Polynomial Values",
+    "url": "https://www.researchgate.net/publication/408571642_Random_Multiplicative_Functions_and_Making_Squares_from_Polynomial_Values",
+    "access": "检索命中",
+    "topics": [
+      "random multiplicative functions, short intervals, Rényi entropy, Chowla and Goldbach"
+    ]
+  },
+  {
+    "title": "Random Multiplicative Functions and Making Squares from Polynomial Values",
+    "url": "https://pith.science/paper/2607.06398",
+    "access": "检索命中",
+    "topics": [
+      "random multiplicative functions, short intervals, Rényi entropy, Chowla and Goldbach"
+    ]
+  },
+  {
+    "title": "Theorem 1.17 (p. 9): few Liouville sign patterns imply the binary Chowla conjecture — Erdős Problems",
+    "url": "https://erdosproblems.ai/wiki/library/arithmetic_functions/tao_2019_structure_correlations_multiplicative_functions_at_almost/theorem_1_17",
+    "access": "检索命中",
+    "topics": [
+      "random multiplicative functions, short intervals, Rényi entropy, Chowla and Goldbach"
+    ]
+  },
+  {
+    "title": "Almost sure large fluctuations of random multiplicative functions",
+    "url": "https://arxiv.org/abs/2012.15809",
+    "access": "检索命中",
+    "topics": [
+      "random multiplicative functions, short intervals, Rényi entropy, Chowla and Goldbach"
+    ]
+  },
+  {
+    "title": "How well can moving orbits follow the Möbius function?",
+    "url": "https://hexagonmath.org/2612.02242v1",
+    "access": "检索命中",
+    "topics": [
+      "random multiplicative functions, short intervals, Rényi entropy, Chowla and Goldbach"
+    ]
+  },
+  {
+    "title": "Distribution of random multiplicative functions in short intervals, with proper normalization",
+    "url": "https://www.researchgate.net/publication/408236671_Distribution_of_random_multiplicative_functions_in_short_intervals_with_proper_normalization",
+    "access": "检索命中",
+    "topics": [
+      "random multiplicative functions, short intervals, Rényi entropy, Chowla and Goldbach"
+    ]
+  },
+  {
+    "title": "A NOTE ON CHARACTER SUMS OVER SHORT MOVING INTERVALS",
+    "url": "https://www.researchgate.net/publication/388957924_A_NOTE_ON_CHARACTER_SUMS_OVER_SHORT_MOVING_INTERVALS",
+    "access": "检索命中",
+    "topics": [
+      "random multiplicative functions, short intervals, Rényi entropy, Chowla and Goldbach"
+    ]
+  },
+  {
+    "title": "Random Multiplicative Functions in Short Intervals",
+    "url": "https://www.emergentmind.com/papers/2606.29040",
+    "access": "检索命中",
+    "topics": [
+      "random multiplicative functions, short intervals, Rényi entropy, Chowla and Goldbach"
+    ]
+  },
+  {
+    "title": "Large fluctuations of extended Rademacher random multiplicative functions — Valency Hub™",
+    "url": "https://hub.valency.io/works/W_75uferyw",
+    "access": "检索命中",
+    "topics": [
+      "random multiplicative functions, short intervals, Rényi entropy, Chowla and Goldbach"
+    ]
+  },
+  {
+    "title": "A self-normalized law of the iterated logarithm for Rademacher random multiplicative functions",
+    "url": "https://arcxiv.org/abs/2610.40605",
+    "access": "检索命中",
+    "topics": [
+      "random multiplicative functions, short intervals, Rényi entropy, Chowla and Goldbach"
+    ]
+  },
+  {
+    "title": "Moments of random multiplicative functions, I: Low moments, better than squareroot cancellation, and critical multiplicative chaos",
+    "url": "https://arxiv.org/abs/1703.06654",
+    "access": "检索命中",
+    "topics": [
+      "random multiplicative functions, short intervals, Rényi entropy, Chowla and Goldbach"
+    ]
+  },
+  {
+    "title": "Moments of random multiplicative functions, II: High moments",
+    "url": "https://arxiv.org/abs/1804.04114",
+    "access": "检索命中",
+    "topics": [
+      "random multiplicative functions, short intervals, Rényi entropy, Chowla and Goldbach"
+    ]
+  },
+  {
+    "title": "Fonction de Liouville",
+    "url": "https://fr.wikipedia.org/wiki/Fonction_de_Liouville",
+    "access": "检索命中",
+    "topics": [
+      "random multiplicative functions, short intervals, Rényi entropy, Chowla and Goldbach"
+    ]
+  },
+  {
+    "title": "Liouville function",
+    "url": "https://en.wikipedia.org/wiki/Liouville_function",
+    "access": "检索命中",
+    "topics": [
+      "random multiplicative functions, short intervals, Rényi entropy, Chowla and Goldbach"
+    ]
+  },
+  {
+    "title": "Terence Tao (UCLA):  Pseudorandomness of the Liouville function - YouTube",
+    "url": "https://www.youtube.com/watch?v=pIabrz9SvTE",
+    "access": "检索命中",
+    "topics": [
+      "random multiplicative functions, short intervals, Rényi entropy, Chowla and Goldbach"
+    ]
+  },
+  {
+    "title": "Entropy (information theory)",
+    "url": "https://en.wikipedia.org/wiki/Entropy_%28information_theory%29",
+    "access": "检索命中",
+    "topics": [
+      "random multiplicative functions, short intervals, Rényi entropy, Chowla and Goldbach"
+    ]
+  },
+  {
+    "title": "Möbius inversion formula",
+    "url": "https://en.wikipedia.org/wiki/M%C3%B6bius_inversion_formula",
+    "access": "检索命中",
+    "topics": [
+      "random multiplicative functions, short intervals, Rényi entropy, Chowla and Goldbach"
+    ]
+  },
+  {
+    "title": "Möbiusfunktion",
+    "url": "https://de.wikipedia.org/wiki/M%C3%B6biusfunktion",
+    "access": "检索命中",
+    "topics": [
+      "random multiplicative functions, short intervals, Rényi entropy, Chowla and Goldbach"
+    ]
+  },
+  {
+    "title": "Liouville-Funktion",
+    "url": "https://de.wikipedia.org/wiki/Liouville-Funktion",
+    "access": "检索命中",
+    "topics": [
+      "random multiplicative functions, short intervals, Rényi entropy, Chowla and Goldbach"
+    ]
+  },
+  {
+    "title": "A Goldbach-Type Problem for Random Multiplicative Functions",
+    "url": "https://arxiv.org/abs/2611.29521",
+    "access": "检索命中",
+    "topics": [
+      "Tian Cao Lin random Goldbach reflection"
+    ]
+  },
+  {
+    "title": "A Goldbach-Type Problem for Random Multiplicative Functions",
+    "url": "https://arcxiv.org/abs/2611.29521",
+    "access": "检索命中",
+    "topics": [
+      "Tian Cao Lin random Goldbach reflection"
+    ]
+  },
+  {
+    "title": "A Goldbach-Type Problem for Random Multiplicative… - arXiv",
+    "url": "https://arxiv-troller.com/paper/3396013/",
+    "access": "检索命中",
+    "topics": [
+      "Tian Cao Lin random Goldbach reflection"
+    ]
+  },
+  {
+    "title": "A Goldbach-Type Problem for Random Multiplicative Functions",
+    "url": "https://arxiv.cnoctave.top/pdf/2611.29521#page=24",
+    "access": "检索命中",
+    "topics": [
+      "Tian Cao Lin random Goldbach reflection"
+    ]
+  },
+  {
+    "title": "A Goldbach-Type Problem for Random Multiplicative Functions",
+    "url": "https://arxiv.cnoctave.top/abs/2611.29521",
+    "access": "检索命中",
+    "topics": [
+      "Tian Cao Lin random Goldbach reflection"
+    ]
+  },
+  {
+    "title": "A Goldbach-Type Problem for Random Multiplicative Functions",
+    "url": "https://borowiecki.dev/pdf/2611.29521#page=1",
+    "access": "检索命中",
+    "topics": [
+      "Tian Cao Lin random Goldbach reflection"
+    ]
+  },
+  {
+    "title": "A Goldbach-Type Problem for Random Multiplicative Functions",
+    "url": "https://arxiv.cnoctave.top/pdf/2611.29521#page=10",
+    "access": "检索命中",
+    "topics": [
+      "Tian Cao Lin random Goldbach reflection"
+    ]
+  },
+  {
+    "title": "A Goldbach-Type Problem for Random Multiplicative Functions",
+    "url": "https://arxiv.cnoctave.top/pdf/2611.29521#page=6",
+    "access": "检索命中",
+    "topics": [
+      "Tian Cao Lin random Goldbach reflection"
+    ]
+  },
+  {
+    "title": "A Goldbach-Type Problem for Random Multiplicative Functions",
+    "url": "https://arxiv.cnoctave.top/pdf/2611.29521#page=2",
+    "access": "检索命中",
+    "topics": [
+      "Tian Cao Lin random Goldbach reflection"
+    ]
+  },
+  {
+    "title": "A Goldbach-Type Problem for Random Multiplicative Functions",
+    "url": "https://arxiv.cnoctave.top/pdf/2611.29521#page=12",
+    "access": "检索命中",
+    "topics": [
+      "Tian Cao Lin random Goldbach reflection"
+    ]
+  },
+  {
+    "title": "Random Chowla and Goldbach Conjectures",
+    "url": "https://arxiv.cnoctave.top/abs/2611.14579",
+    "access": "检索命中",
+    "topics": [
+      "Tian Cao Lin random Goldbach reflection"
+    ]
+  },
+  {
+    "title": "Random Chowla and Goldbach Conjectures",
+    "url": "https://arxiv.org/abs/2611.14579",
+    "access": "检索命中",
+    "topics": [
+      "Tian Cao Lin random Goldbach reflection",
+      "Pylaiev Mangerel Goldbach Liouville"
+    ]
+  },
+  {
+    "title": "A Goldbach-Type Problem for Random Multiplicative Functions",
+    "url": "https://pith.science/paper/2611.29521",
+    "access": "检索命中",
+    "topics": [
+      "Tian Cao Lin random Goldbach reflection"
+    ]
+  },
+  {
+    "title": "On a Goldbach-Type Problem for the Liouville Function",
+    "url": "https://academic.oup.com/imrn/article/2024/16/11865/7704606",
+    "access": "检索命中",
+    "topics": [
+      "Tian Cao Lin random Goldbach reflection"
+    ]
+  },
+  {
+    "title": "Number Theory Papers (@PQBW) | teapawt",
+    "url": "https://www.teapawt.org/PQBW?cursor=DAAHCgABHX_r5y4__-wLAAIAAAATMjEyNTQ4OTc2MjEwMjM0MjA5NwgAAwAAAAIAAA",
+    "access": "检索命中",
+    "topics": [
+      "Tian Cao Lin random Goldbach reflection"
+    ]
+  },
+  {
+    "title": "Number Theory Papers (@PQBW): \"A Goldbach-Type Problem for Random Multiplicative Functions Tian Caolin https://t.co/5At3s9M7fZ [𝚖𝚊𝚝𝚑.𝙽𝚃 𝚖𝚊𝚝𝚑.𝙿𝚁]\" | teapawt",
+    "url": "https://xitter.gq/PQBW/status/2125356617843532197",
+    "access": "检索命中",
+    "topics": [
+      "Tian Cao Lin random Goldbach reflection"
+    ]
+  },
+  {
+    "title": "A Goldbach-Type Problem for the Unitary M\\\"obius Function",
+    "url": "https://arxiv.cnoctave.top/abs/2611.10499",
+    "access": "检索命中",
+    "topics": [
+      "Tian Cao Lin random Goldbach reflection"
+    ]
+  },
+  {
+    "title": "Random Chowla and Goldbach Conjectures",
+    "url": "https://pith.science/paper/2611.14579",
+    "access": "检索命中",
+    "topics": [
+      "Tian Cao Lin random Goldbach reflection"
+    ]
+  },
+  {
+    "title": "On a Goldbach-type problem for the Liouville function",
+    "url": "https://arxiv.org/abs/2404.12117",
+    "access": "检索命中",
+    "topics": [
+      "Pylaiev Mangerel Goldbach Liouville"
+    ]
+  },
+  {
+    "title": "# COMBINATORIAL IDENTITIES AND TITCHMARSH’S DIVISOR PROBLEM FOR MULTIPLICATIVE FUNCTIONS",
+    "url": "https://arxiv.org/pdf/1807.09569#page=1",
+    "access": "检索命中",
+    "topics": [
+      "Pylaiev Mangerel Goldbach Liouville"
+    ]
+  },
+  {
+    "title": "KAISA MATOMÄKI, MAKSYM RADZIWIŁŁ, AND TERENCE T",
+    "url": "https://arxiv.org/pdf/1707.01315#page=8",
+    "access": "检索命中",
+    "topics": [
+      "Pylaiev Mangerel Goldbach Liouville"
+    ]
+  },
+  {
+    "title": "g(n):",
+    "url": "https://arxiv.org/pdf/1508.05702#page=8",
+    "access": "检索命中",
+    "topics": [
+      "Pylaiev Mangerel Goldbach Liouville"
+    ]
+  },
+  {
+    "title": "CORRELATIONS OF VON MANGOLDT AND DIVISOR FUNCTIONS — 35",
+    "url": "https://arxiv.org/pdf/1707.01315#page=35",
+    "access": "检索命中",
+    "topics": [
+      "Pylaiev Mangerel Goldbach Liouville"
+    ]
+  },
+  {
+    "title": "The ternary Goldbach problem",
+    "url": "https://arxiv.org/pdf/1501.05438#page=27",
+    "access": "检索命中",
+    "topics": [
+      "Pylaiev Mangerel Goldbach Liouville"
+    ]
+  },
+  {
+    "title": "CORRELATIONS OF VON MANGOLDT AND DIVISOR FUNCTIONS — 3",
+    "url": "https://arxiv.org/pdf/1707.01315#page=3",
+    "access": "检索命中",
+    "topics": [
+      "Pylaiev Mangerel Goldbach Liouville"
+    ]
+  },
+  {
+    "title": "CORRELATIONS OF MULTIPLICATIVE FUNCTIONS　　　　　　　　　　　　　　　　　3",
+    "url": "https://arxiv.org/pdf/1708.02610#page=3",
+    "access": "检索命中",
+    "topics": [
+      "short interval uniformity and sign patterns"
+    ]
+  },
+  {
+    "title": "Value patterns of multiplicative functions and related sequences",
+    "url": "https://arxiv.org/abs/1904.05096",
+    "access": "检索命中",
+    "topics": [
+      "short interval uniformity and sign patterns"
+    ]
+  },
+  {
+    "title": "A note on the Liouville function in short intervals",
+    "url": "https://arxiv.org/abs/1502.02374",
+    "access": "检索命中",
+    "topics": [
+      "short interval uniformity and sign patterns"
+    ]
+  },
+  {
+    "title": "ZERO-SUM SUBSEQUENCES IN BOUNDED-SUM \\(\\{-r,s\\}\\)-SEQUENCES — 3",
+    "url": "https://arxiv.org/pdf/1907.06623#page=3",
+    "access": "检索命中",
+    "topics": [
+      "short interval uniformity and sign patterns"
+    ]
+  },
+  {
+    "title": "16 BEN GREEN AND TERENCE TAO",
+    "url": "https://arxiv.org/pdf/0807.1725#page=16",
+    "access": "检索命中",
+    "topics": [
+      "short interval uniformity and sign patterns"
+    ]
+  },
+  {
+    "title": "GOLDBACH VARIATIONS — 29",
+    "url": "https://arxiv.org/pdf/math/0502034#page=29",
+    "access": "检索命中",
+    "topics": [
+      "short interval uniformity and sign patterns"
+    ]
+  },
+  {
+    "title": "GOLDBACH VARIATIONS　　　　　　　　　　　　　　　　　　　　　　　　　33",
+    "url": "https://arxiv.org/pdf/math/0502034#page=33",
+    "access": "检索命中",
+    "topics": [
+      "short interval uniformity and sign patterns"
+    ]
+  },
+  {
+    "title": "[18] B. Gre",
+    "url": "https://arxiv.org/pdf/1708.02610#page=40",
+    "access": "检索命中",
+    "topics": [
+      "short interval uniformity and sign patterns",
+      "2026 Goldbach, Chowla and Liouville"
+    ]
+  },
+  {
+    "title": "Self-normalized processes: exponential inequalities, moment bounds and iterated logarithm laws",
+    "url": "https://arxiv.org/abs/math/0410102",
+    "access": "检索命中",
+    "topics": [
+      "self-normalized sums and Rademacher bounds"
+    ]
+  },
+  {
+    "title": "Random signs (also called Rademacher v",
+    "url": "https://web.stanford.edu/~lindrew/stats311.pdf#page=15",
+    "access": "检索命中",
+    "topics": [
+      "self-normalized sums and Rademacher bounds"
+    ]
+  },
+  {
+    "title": "Probability in High Dimensions / Caltech ACM 217 / Winter 2023",
+    "url": "https://tropp.caltech.edu/notes/Tro21-Probability-High-LN-corr.pdf#page=64",
+    "access": "检索命中",
+    "topics": [
+      "self-normalized sums and Rademacher bounds"
+    ]
+  },
+  {
+    "title": "40  *Sums of independent random variables*",
+    "url": "https://www.math.uci.edu/~rvershyn/papers/HDP-book/HDP-2.pdf#page=48",
+    "access": "检索命中",
+    "topics": [
+      "self-normalized sums and Rademacher bounds"
+    ]
+  },
+  {
+    "title": "2.7 Subgaussian Hoeffding and Khintchine inequalities 39",
+    "url": "https://www.math.uci.edu/~rvershyn/papers/HDP-book/HDP-2.pdf#page=47",
+    "access": "检索命中",
+    "topics": [
+      "self-normalized sums and Rademacher bounds"
+    ]
+  },
+  {
+    "title": "§2.4 Subgaussian tails — 8",
+    "url": "https://www.stat.yale.edu/~pollard/Courses/600.spring2017/Handouts/Basic.pdf#page=9",
+    "access": "检索命中",
+    "topics": [
+      "self-normalized sums and Rademacher bounds"
+    ]
+  },
+  {
+    "title": "Lecture 4: Tails of Random Variables – High-Dimensional Probability",
+    "url": "https://elliotpaquette.github.io/high-dimensional-probability/lectures/04-tails.html",
+    "access": "检索命中",
+    "topics": [
+      "self-normalized sums and Rademacher bounds"
+    ]
+  },
+  {
+    "title": "§7.3 Hoeffding’s inequality for independent summands 5",
+    "url": "https://www.stat.yale.edu/~pollard/Books/Pttm/Subgaussian23oct23.pdf#page=6",
+    "access": "检索命中",
+    "topics": [
+      "self-normalized sums and Rademacher bounds"
+    ]
+  },
+  {
+    "title": "Lecture 3 - 14 January: N I I N N | PDF | Expected Value | Variance",
+    "url": "https://www.scribd.com/document/1045832032/l3",
+    "access": "检索命中",
+    "topics": [
+      "self-normalized sums and Rademacher bounds"
+    ]
+  },
+  {
+    "title": "September 25 — Sub-Gaussian Bounds and Bernstein’s Inequality - Joseph Weaver Public Notebook",
+    "url": "https://josephweaver.github.io/content/notes/STT961/old/2026-09-25.html",
+    "access": "检索命中",
+    "topics": [
+      "self-normalized sums and Rademacher bounds"
+    ]
+  },
+  {
+    "title": "Lecture 10 - September 25, 2026 - Joseph Weaver Public Notebook",
+    "url": "https://josephweaver.github.io/content/notes/STT961/L10%20-%202026-09-25.html",
+    "access": "检索命中",
+    "topics": [
+      "self-normalized sums and Rademacher bounds"
+    ]
+  },
+  {
+    "title": "An asymptotically Gaussian bound on the Rademacher tails",
+    "url": "https://emis.muni.cz/journals/EJP-ECP/article/view/2026/0.html",
+    "access": "检索命中",
+    "topics": [
+      "self-normalized sums and Rademacher bounds"
+    ]
+  },
+  {
+    "title": "Hoeffding Bound for Rademacher Sums — Statement & Proof - Androma",
+    "url": "https://androma.org/theorems/10113",
+    "access": "检索命中",
+    "topics": [
+      "self-normalized sums and Rademacher bounds"
+    ]
+  },
+  {
+    "title": "18.656 Lecture 2 Reading Notes: Sub-Gaussian random variables and tail bounds - HackMD",
+    "url": "https://hackmd.io/MrvlnvtiR7arMxS2plIFtw",
+    "access": "检索命中",
+    "topics": [
+      "self-normalized sums and Rademacher bounds"
+    ]
+  },
+  {
+    "title": "CS229 Supplemental Lecture notes Hoeffding`s inequality",
+    "url": "https://studyres.com/doc/5043620/cs229-supplemental-lecture-notes-hoeffding-s-inequality",
+    "access": "检索命中",
+    "topics": [
+      "self-normalized sums and Rademacher bounds"
+    ]
+  },
+  {
+    "title": "A Rademacher sum — Alphabeta Math",
+    "url": "https://alphabetamath.cc/item/ex-rademacher-sum-concentration",
+    "access": "检索命中",
+    "topics": [
+      "self-normalized sums and Rademacher bounds"
+    ]
+  },
+  {
+    "title": "Tail bound for finite sums of independent signs — Alphabeta Math",
+    "url": "https://alphabetamath.cc/item/lem-finite-independent-sign-sum-tail",
+    "access": "检索命中",
+    "topics": [
+      "self-normalized sums and Rademacher bounds"
+    ]
+  },
+  {
+    "title": "18.656 Lecture 2 Reading Notes: Sub-Gaussian random variables and tail bounds - HackMD",
+    "url": "https://hackmd.io/%4018656spring23/BkrdRzvps",
+    "access": "检索命中",
+    "topics": [
+      "self-normalized sums and Rademacher bounds"
+    ]
+  },
+  {
+    "title": "2022-Q1 – Exponential Markov Bounds, MGFs, and Rademacher Tails - Joseph Weaver Public Notebook",
+    "url": "https://josephweaver.github.io/content/notes/prelim/2022.q1.html",
+    "access": "检索命中",
+    "topics": [
+      "self-normalized sums and Rademacher bounds"
+    ]
+  },
+  {
+    "title": "Pseudo-maximization and self-normalized processes",
+    "url": "https://arxiv.org/abs/0709.2233",
+    "access": "检索命中",
+    "topics": [
+      "self-normalized sums and Rademacher bounds"
+    ]
+  },
+  {
+    "title": "Rademacher distribution",
+    "url": "https://en.wikipedia.org/wiki/Rademacher_distribution",
+    "access": "检索命中",
+    "topics": [
+      "self-normalized sums and Rademacher bounds"
+    ]
+  },
+  {
+    "title": "An asymptotically Gaussian bound on the Rademacher tails",
+    "url": "https://arxiv.org/abs/1007.2137",
+    "access": "检索命中",
+    "topics": [
+      "self-normalized sums and Rademacher bounds"
+    ]
+  },
+  {
+    "title": "Exponential inequalities for martingales with applications",
+    "url": "https://arxiv.org/abs/1311.6273",
+    "access": "检索命中",
+    "topics": [
+      "self-normalized sums and Rademacher bounds"
+    ]
+  },
+  {
+    "title": "Lecture 9: Chernoff Bounds - YouTube",
+    "url": "https://www.youtube.com/watch?v=FPj3OOM6DEc",
+    "access": "检索命中",
+    "topics": [
+      "self-normalized sums and Rademacher bounds"
+    ]
+  },
+  {
+    "title": "Sub-Gaussian distribution",
+    "url": "https://en.wikipedia.org/wiki/Sub-Gaussian_distribution",
+    "access": "检索命中",
+    "topics": [
+      "self-normalized sums and Rademacher bounds"
+    ]
+  },
+  {
+    "title": "Chernoff, Hoeffding, etc. bounds || @ CMU || Lecture 5c of CS Theory Toolkit - YouTube",
+    "url": "https://www.youtube.com/watch?v=zz4C-xECIp4",
+    "access": "检索命中",
+    "topics": [
+      "self-normalized sums and Rademacher bounds"
+    ]
+  },
+  {
+    "title": "Bernstein inequalities (probability theory)",
+    "url": "https://en.wikipedia.org/wiki/Bernstein_inequalities_%28probability_theory%29",
+    "access": "检索命中",
+    "topics": [
+      "self-normalized sums and Rademacher bounds"
+    ]
+  },
+  {
+    "title": "Khintchine inequality",
+    "url": "https://en.wikipedia.org/wiki/Khintchine_inequality",
+    "access": "检索命中",
+    "topics": [
+      "self-normalized sums and Rademacher bounds"
+    ]
+  },
+  {
+    "title": "Hoeffding's inequality",
+    "url": "https://en.wikipedia.org/wiki/Hoeffding%27s_inequality",
+    "access": "检索命中",
+    "topics": [
+      "self-normalized sums and Rademacher bounds"
+    ]
+  },
+  {
+    "title": "Rademacher complexity",
+    "url": "https://en.wikipedia.org/wiki/Rademacher_complexity",
+    "access": "检索命中",
+    "topics": [
+      "self-normalized sums and Rademacher bounds"
+    ]
+  },
+  {
+    "title": "FREQUENCY-DOMAIN TEST OF TIME REVERSIBILITY",
+    "url": "https://www.la.utexas.edu/hinich/files/Statistics/TR-test.pdf#page=2",
+    "access": "检索命中",
+    "topics": [
+      "time reversal, polyspectrum, k-deck"
+    ]
+  },
+  {
+    "title": "FREQUENCY-DOMAIN TEST OF TIME REVERSIBILITY",
+    "url": "https://www.la.utexas.edu/hinich/files/Statistics/TR-test.pdf#page=4",
+    "access": "检索命中",
+    "topics": [
+      "time reversal, polyspectrum, k-deck"
+    ]
+  },
+  {
+    "title": "FINITE SUBSETS OF THE PLANE ARE",
+    "url": "https://www.math.unl.edu/~aradcliffe1/Papers/Plane.pdf#page=3",
+    "access": "检索命中",
+    "topics": [
+      "time reversal, polyspectrum, k-deck"
+    ]
+  },
+  {
+    "title": "Reconstructing subsets of reals",
+    "url": "https://www.math.unl.edu/~aradcliffe1/Papers/ZQR.pdf#page=3",
+    "access": "检索命中",
+    "topics": [
+      "time reversal, polyspectrum, k-deck"
+    ]
+  },
+  {
+    "title": "FREQUENCY-DOMAIN TEST OF TIME REVERSIBILITY",
+    "url": "https://www.la.utexas.edu/hinich/files/Statistics/TR-test.pdf#page=3",
+    "access": "检索命中",
+    "topics": [
+      "time reversal, polyspectrum, k-deck"
+    ]
+  },
+  {
+    "title": "Article Submitted to Journal of the American Statistical Association",
+    "url": "https://www.la.utexas.edu/hinich/files/Statistics/Bispec-shuffle.pdf#page=5",
+    "access": "检索命中",
+    "topics": [
+      "time reversal, polyspectrum, k-deck"
+    ]
+  },
+  {
+    "title": "Higher order statistics",
+    "url": "https://www.pks.mpg.de/tisean/TISEAN_2.1/docs/surropaper/node3.html",
+    "access": "检索命中",
+    "topics": [
+      "time reversal, polyspectrum, k-deck"
+    ]
+  },
+  {
+    "title": "Reversibility of time series: revealing the hidden messages in X-ray binaries and cataclysmic variables",
+    "url": "https://academic.oup.com/mnras/article/445/1/1031/1750251",
+    "access": "检索命中",
+    "topics": [
+      "time reversal, polyspectrum, k-deck"
+    ]
+  },
+  {
+    "title": "Reconstruction Of Functions From Their Triple Correlations",
+    "url": "https://www.researchgate.net/publication/2475364_Reconstruction_Of_Functions_From_Their_Triple_Correlations",
+    "access": "检索命中",
+    "topics": [
+      "time reversal, polyspectrum, k-deck",
+      "Jaming Kolountzakis 3-deck"
+    ]
+  },
+  {
+    "title": "On the determination of sets by their triple correlation in finite cyclic groups",
+    "url": "https://www.researchgate.net/publication/2126660_On_the_determination_of_sets_by_their_triple_correlation_in_finite_cyclic_groups",
+    "access": "检索命中",
+    "topics": [
+      "time reversal, polyspectrum, k-deck",
+      "Jaming Kolountzakis 3-deck"
+    ]
+  },
+  {
+    "title": "Reconstructing Subsets of Reals",
+    "url": "https://www.researchgate.net/publication/220342227_Reconstructing_Subsets_of_Reals",
+    "access": "检索命中",
+    "topics": [
+      "time reversal, polyspectrum, k-deck"
+    ]
+  },
+  {
+    "title": "When the bispectrum is real-valued",
+    "url": "https://ideas.repec.org/a/eee/stapro/v95y2014icp1-5.html",
+    "access": "检索命中",
+    "topics": [
+      "time reversal, polyspectrum, k-deck"
+    ]
+  },
+  {
+    "title": "Autocorrelation Phase Lattices on Cyclic Groups: Unit Supports, 2pq Orbit Profiles, and Binary Reconstruction — Valency Hub™",
+    "url": "https://hub.valency.io/works/W_bent7gm9",
+    "access": "检索命中",
+    "topics": [
+      "time reversal, polyspectrum, k-deck"
+    ]
+  },
+  {
+    "title": "Combinatorial reconstruction problems",
+    "url": "https://www.academia.edu/15251691/Combinatorial_reconstruction_problems",
+    "access": "检索命中",
+    "topics": [
+      "time reversal, polyspectrum, k-deck"
+    ]
+  },
+  {
+    "title": "Identifying statistical indicators of temporal asymmetry using a data-driven approach",
+    "url": "https://journals.aps.org/prresearch/abstract/10.1103/4nb2-398s",
+    "access": "检索命中",
+    "topics": [
+      "time reversal, polyspectrum, k-deck"
+    ]
+  },
+  {
+    "title": "Reconstructing Colourings of Finite Groups",
+    "url": "https://publications.rwth-aachen.de/record/698365",
+    "access": "检索命中",
+    "topics": [
+      "time reversal, polyspectrum, k-deck"
+    ]
+  },
+  {
+    "title": "On the determination of sets by their triple correlation in finite cyclic groups",
+    "url": "https://arxiv.org/abs/math/0603415",
+    "access": "检索命中",
+    "topics": [
+      "time reversal, polyspectrum, k-deck",
+      "Jaming Kolountzakis 3-deck"
+    ]
+  },
+  {
+    "title": "Set Reconstruction on the Hypercube",
+    "url": "https://discreteanalysisjournal.com/article/2108-set-reconstruction-on-the-hypercube",
+    "access": "检索命中",
+    "topics": [
+      "time reversal, polyspectrum, k-deck"
+    ]
+  },
+  {
+    "title": "FREQUENCY-DOMAIN TEST OF TIME REVERSIBILITY",
+    "url": "https://www.researchgate.net/publication/23775201_FREQUENCY-DOMAIN_TEST_OF_TIME_REVERSIBILITY",
+    "access": "检索命中",
+    "topics": [
+      "time reversal, polyspectrum, k-deck"
+    ]
+  },
+  {
+    "title": "Time reversibility",
+    "url": "https://en.wikipedia.org/wiki/Time_reversibility",
+    "access": "检索命中",
+    "topics": [
+      "time reversal, polyspectrum, k-deck"
+    ]
+  },
+  {
+    "title": "Time-reversal symmetry",
+    "url": "https://en.wikipedia.org/wiki/Time-reversal_symmetry",
+    "access": "检索命中",
+    "topics": [
+      "time reversal, polyspectrum, k-deck"
+    ]
+  },
+  {
+    "title": "Reconstruction of functions from their triple correlations",
+    "url": "https://arxiv.org/abs/math/0207051",
+    "access": "检索命中",
+    "topics": [
+      "Jaming Kolountzakis 3-deck"
+    ]
+  },
+  {
+    "title": "Reconstruction of functions from their triple correlations",
+    "url": "https://nyjm.albany.edu/j/2003/9-12.pdf#page=1",
+    "access": "检索命中",
+    "topics": [
+      "Jaming Kolountzakis 3-deck"
+    ]
+  },
+  {
+    "title": "New York Journal of Mathematics",
+    "url": "https://ftp5.gwdg.de/pub/EMIS/journals/NYJM/j/2003/9-12.pdf#page=1",
+    "access": "检索命中",
+    "topics": [
+      "Jaming Kolountzakis 3-deck"
+    ]
+  },
+  {
+    "title": "NYJM Abstract - 9-12 - Philippe Jaming and Mihail N. Kolountzakis",
+    "url": "https://nyjm.albany.edu/j/2003/9-12.html",
+    "access": "检索命中",
+    "topics": [
+      "Jaming Kolountzakis 3-deck"
+    ]
+  },
+  {
+    "title": "Reconstruction of functions from their triple correlations - arXiv Combinatorics",
+    "url": "https://arxiv.symmetricfunctions.com/paper/math/0207051v2",
+    "access": "检索命中",
+    "topics": [
+      "Jaming Kolountzakis 3-deck"
+    ]
+  },
+  {
+    "title": "RECONSTRUCTION OF FUNCTIONS FROM THEIR TRIPLE",
+    "url": "https://eigen-space.org/ps/triples.pdf#page=1",
+    "access": "检索命中",
+    "topics": [
+      "Jaming Kolountzakis 3-deck"
+    ]
+  },
+  {
+    "title": "RECONSTRUCTION OF FUNCTIONS FROM THEIR TRIPLE CORRELATIONS",
+    "url": "https://eigen-space.org/mk/ps/triples.pdf#page=1",
+    "access": "检索命中",
+    "topics": [
+      "Jaming Kolountzakis 3-deck"
+    ]
+  },
+  {
+    "title": "Reconstruction of functions from their triple correlations",
+    "url": "https://nyjm.albany.edu/j/2003/9-12.pdf#page=4",
+    "access": "检索命中",
+    "topics": [
+      "Jaming Kolountzakis 3-deck"
+    ]
+  },
+  {
+    "title": "Mihail N. Kolountzakis - arXiv Combinatorics",
+    "url": "https://www.arxiv.symmetricfunctions.com/author/mihail-n-kolountzakis",
+    "access": "检索命中",
+    "topics": [
+      "Jaming Kolountzakis 3-deck"
+    ]
+  },
+  {
+    "title": "Mihail N. Kolountzakis - arXiv Combinatorics",
+    "url": "https://arxiv.symmetricfunctions.com/author/mihail-n-kolountzakis",
+    "access": "检索命中",
+    "topics": [
+      "Jaming Kolountzakis 3-deck"
+    ]
+  },
+  {
+    "title": "Reconstruction of functions from their triple correlations",
+    "url": "https://nyjm.albany.edu/j/2003/9-12.pdf#page=6",
+    "access": "检索命中",
+    "topics": [
+      "Jaming Kolountzakis 3-deck"
+    ]
+  },
+  {
+    "title": "Reconstruction of functions from their triple correlations",
+    "url": "https://scispace.com/papers/reconstruction-of-functions-from-their-triple-correlations-3j0nbq5cc1",
+    "access": "检索命中",
+    "topics": [
+      "Jaming Kolountzakis 3-deck"
+    ]
+  },
+  {
+    "title": "Philippe Jaming - arXiv Combinatorics",
+    "url": "https://arxiv.symmetricfunctions.com/author/philippe-jaming",
+    "access": "检索命中",
+    "topics": [
+      "Jaming Kolountzakis 3-deck"
+    ]
+  },
+  {
+    "title": "au:Jaming_P in:math - SciRate Search",
+    "url": "https://scirate.com/search?q=au%3AJaming_P+in%3Amath",
+    "access": "检索命中",
+    "topics": [
+      "Jaming Kolountzakis 3-deck"
+    ]
+  },
+  {
+    "title": "On the determination of sets by their triple correlation in finite cyclic groups - Open Access Library",
+    "url": "https://www.oalib.com/research/2657507",
+    "access": "检索命中",
+    "topics": [
+      "Jaming Kolountzakis 3-deck"
+    ]
+  },
+  {
+    "title": "au:Keleti_T in:math - SciRate Search",
+    "url": "https://scirate.com/search?q=au%3AKeleti_T+in%3Amath",
+    "access": "检索命中",
+    "topics": [
+      "Jaming Kolountzakis 3-deck"
+    ]
+  },
+  {
+    "title": "On the determination of sets by their triple correlation in finite cyclic groups - MaRDI portal",
+    "url": "https://portal.mardi4nfdi.de/wiki/On_the_determination_of_sets_by_their_triple_correlation_in_finite_cyclic_groups",
+    "access": "检索命中",
+    "topics": [
+      "Jaming Kolountzakis 3-deck"
+    ]
+  },
+  {
+    "title": "# 1. Mathematical Background",
+    "url": "https://ebooks.karbust.me/Mathematics/J.%20H.%20van%20Lint%20-%20Introduction%20to%20Coding%20Theory%20%281999%29%20%5B978-3-642-58575-3%5D.pdf#page=29",
+    "access": "检索命中",
+    "topics": [
+      "Krawtchouk recurrence and zeros"
+    ]
+  },
+  {
+    "title": "CslibFrontier.Foundations.Data.Code.Krawtchouk",
+    "url": "https://www.cslib.io/cslib-frontier/CslibFrontier/Foundations/Data/Code/Krawtchouk.html",
+    "access": "检索命中",
+    "topics": [
+      "Krawtchouk recurrence and zeros"
+    ]
+  },
+  {
+    "title": "E:/Joris/tex/artik/Chakrabarti-state-transfer/state-transfer2c.dvi",
+    "url": "https://users.ugent.be/~jvdjeugt/files/tex/state-transfer2c.pdf#page=5",
+    "access": "检索命中",
+    "topics": [
+      "Krawtchouk recurrence and zeros"
+    ]
+  },
+  {
+    "title": "Spectral approach to linear programming bounds on",
+    "url": "https://ita.ucsd.edu/workshop/06/papers/37.pdf#page=1",
+    "access": "检索命中",
+    "topics": [
+      "Krawtchouk recurrence and zeros"
+    ]
+  },
+  {
+    "title": "ENERGY BOUNDS FOR CODES AND DESIGNS IN HAMMING",
+    "url": "https://www.math.vanderbilt.edu/saffeb/texts/257.pdf#page=3",
+    "access": "检索命中",
+    "topics": [
+      "Krawtchouk recurrence and zeros"
+    ]
+  },
+  {
+    "title": "C:/TOM/TOM.RUS/tom507/RHGoginHirvensalo.dvi",
+    "url": "https://ftp.pdmi.ras.ru/pub/publicat/znsl/v507/p173.pdf#page=5",
+    "access": "检索命中",
+    "topics": [
+      "Krawtchouk recurrence and zeros"
+    ]
+  },
+  {
+    "title": "The theory of error correcting codes - MacWilliams F.J., Sloane N.J.A. - 1977",
+    "url": "https://djvu.online/file/aEh6LCFIL2mRo",
+    "access": "检索命中",
+    "topics": [
+      "Krawtchouk recurrence and zeros"
+    ]
+  },
+  {
+    "title": "BOUNDS ON THE SIZE",
+    "url": "https://ppurka.github.io/files/punarbasu_thesis.pdf#page=29",
+    "access": "检索命中",
+    "topics": [
+      "Krawtchouk recurrence and zeros"
+    ]
+  },
+  {
+    "title": "DLMF: §18.2 General Orthogonal Polynomials ‣ General Orthogonal Polynomials ‣ Chapter 18 Orthogonal Polynomials",
+    "url": "https://dlmf.nist.gov/18.2",
+    "access": "检索命中",
+    "topics": [
+      "Krawtchouk recurrence and zeros"
+    ]
+  },
+  {
+    "title": "Zeros of Jacobi, Meixner and Krawtchouk Polynomials",
+    "url": "https://www.academia.edu/70633804/Zeros_of_Jacobi_Meixner_and_Krawtchouk_Polynomials",
+    "access": "检索命中",
+    "topics": [
+      "Krawtchouk recurrence and zeros"
+    ]
+  },
+  {
+    "title": "Krylov complexity and orthogonal polynomials",
+    "url": "https://www.sciencedirect.com/science/article/pii/S0550321322002991",
+    "access": "检索命中",
+    "topics": [
+      "Krawtchouk recurrence and zeros"
+    ]
+  },
+  {
+    "title": "Introduction to Coding Theory - Van Lint J.H. - 1999",
+    "url": "https://ru.djvu.online/file/kWViDjtCEbY8i",
+    "access": "检索命中",
+    "topics": [
+      "Krawtchouk recurrence and zeros"
+    ]
+  },
+  {
+    "title": "Reliable Recurrence Algorithm for High-Order Krawtchouk Polynomials",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8470097/",
+    "access": "检索命中",
+    "topics": [
+      "Krawtchouk recurrence and zeros"
+    ]
+  },
+  {
+    "title": "On Quantum Computation Theory - Institute for Logic, Language and",
+    "url": "https://paperzz.com/doc/7121271/on-quantum-computation-theory---institute-for-logic--lang...",
+    "access": "检索命中",
+    "topics": [
+      "Krawtchouk recurrence and zeros"
+    ]
+  },
+  {
+    "title": "Krawtchouk Polynomial",
+    "url": "https://mathworld.wolfram.com/KrawtchoukPolynomial.html",
+    "access": "检索命中",
+    "topics": [
+      "Krawtchouk recurrence and zeros"
+    ]
+  },
+  {
+    "title": "Unique optima of the Delsarte linear program",
+    "url": "https://link.springer.com/article/10.1007/s10623-023-01191-y",
+    "access": "检索命中",
+    "topics": [
+      "Krawtchouk recurrence and zeros"
+    ]
+  },
+  {
+    "title": "INTEGRAL ZEROES OF KRAWTCHOUK POLYNOMIALS",
+    "url": "https://www.researchgate.net/publication/387516394_INTEGRAL_ZEROES_OF_KRAWTCHOUK_POLYNOMIALS",
+    "access": "检索命中",
+    "topics": [
+      "Krawtchouk recurrence and zeros"
+    ]
+  },
+  {
+    "title": "Kravchuk polynomials",
+    "url": "https://en.wikipedia.org/wiki/Kravchuk_polynomials",
+    "access": "检索命中",
+    "topics": [
+      "Krawtchouk recurrence and zeros"
+    ]
+  },
+  {
+    "title": "Jacobi polynomials",
+    "url": "https://en.wikipedia.org/wiki/Jacobi_polynomials",
+    "access": "检索命中",
+    "topics": [
+      "Krawtchouk recurrence and zeros"
+    ]
+  },
+  {
+    "title": "Krawtchouk matrices",
+    "url": "https://en.wikipedia.org/wiki/Krawtchouk_matrices",
+    "access": "检索命中",
+    "topics": [
+      "Krawtchouk recurrence and zeros"
+    ]
+  },
+  {
+    "title": "Integral zeros of Krawtchouk polynomials and quantum entanglements",
+    "url": "https://arxiv.org/abs/2611.08518",
+    "access": "检索命中",
+    "topics": [
+      "Krawtchouk recurrence and zeros"
+    ]
+  },
+  {
+    "title": "Q-Krawtchouk polynomials",
+    "url": "https://en.wikipedia.org/wiki/Q-Krawtchouk_polynomials",
+    "access": "检索命中",
+    "topics": [
+      "Krawtchouk recurrence and zeros"
+    ]
+  },
+  {
+    "title": "Two linear transformations each tridiagonal with respect to an eigenbasis of the other; an algebraic approach to the Askey scheme of orthogonal polynomials",
+    "url": "https://arxiv.org/abs/math/0408390",
+    "access": "检索命中",
+    "topics": [
+      "Krawtchouk recurrence and zeros"
+    ]
+  },
+  {
+    "title": "Spectral approach to linear programming bounds",
+    "access": "检索命中",
+    "url": "https://ita.ucsd.edu/workshop/06/papers/37.pdf",
+    "topics": [
+      "Krawtchouk，打开后返回脚本页，未援用"
+    ]
+  },
+  {
+    "title": "KAISA MATOMÄKI, MAKSYM RADZIWIŁŁ, AND TERENCE",
+    "url": "https://arxiv.org/pdf/1707.01315#page=78",
+    "access": "检索命中",
+    "topics": [
+      "2026 Goldbach, Chowla and Liouville"
+    ]
+  },
+  {
+    "title": "ON THE DEFINITION OF EULER GAMMA FUNCTION — 5",
+    "url": "https://arxiv.org/pdf/2001.04445#page=5",
+    "access": "检索命中",
+    "topics": [
+      "2026 Goldbach, Chowla and Liouville"
+    ]
+  },
+  {
+    "title": "Reconstructing subsets of reals",
+    "access": "检索命中",
+    "url": "https://www.math.unl.edu/~aradcliffe1/Papers/ZQR.pdf",
+    "topics": [
+      "k-deck，正文未打开，未援用"
+    ]
+  },
+  {
+    "id": "X102-mirror-12",
+    "title": "James Leng · Efficient Equidistribution of Nilsequences",
+    "url": "https://arxiv.org/pdf/2312.10772",
+    "access": "正文",
+    "topics": [
+      "Gowers uniformity of primes",
+      "Siegel model",
+      "exp(-log^c)"
+    ],
+    "locator": "§5 定理 7，第 32 页，抽取 L3721–3757",
+    "borrow": "Λ−ΛSiegel 的固定阶 Gowers 范数具有 exp(−log^c N) 上界。",
+    "gap": "使用项目 GRH 时可去掉 Siegel 修正。硬截短核与同一 Cramér 模型的逼近另做 CRT。"
+  },
+  {
+    "id": "X102-mirror-13",
+    "title": "Tao–Teräväinen · Quantitative bounds for Gowers uniformity of the Möbius and von Mangoldt functions",
+    "url": "https://arxiv.org/pdf/2107.02158",
+    "access": "正文",
+    "topics": [
+      "Siegel correction",
+      "Cramér model"
+    ],
+    "locator": "Theorem 2.5 (2.9)，第 9 页，抽取 L616–626",
+    "borrow": "ΛSiegel 与 ΛCramér,Q 的固定阶 Gowers 范数差受导子负幂控制。",
+    "gap": "无 GRH 时取 Siegel 下界，可得任意对数幂节省，常数无效。"
+  }
+]

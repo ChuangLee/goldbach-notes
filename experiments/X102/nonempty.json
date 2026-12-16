@@ -1,0 +1,92 @@
+[
+  {
+    "N": 16384,
+    "test_R_div_sqrtN": 0.5,
+    "actual_prime_pairs": 158,
+    "max_abs_point_error_bound": "1e-11",
+    "first": {
+      "full": -0.18379436,
+      "kept": -0.127950634,
+      "removed": -0.055843726,
+      "shifted": -0.18889091
+    },
+    "second": {
+      "full": -0.003731488,
+      "kept": 0.012142262,
+      "removed": -0.01587375,
+      "shifted": -0.130685108
+    }
+  },
+  {
+    "N": 65536,
+    "test_R_div_sqrtN": 0.5,
+    "actual_prime_pairs": 490,
+    "max_abs_point_error_bound": "1e-11",
+    "first": {
+      "full": -0.114919744,
+      "kept": -0.071483572,
+      "removed": -0.043436172,
+      "shifted": 0.080396274
+    },
+    "second": {
+      "full": 0.010402608,
+      "kept": 0.048484352,
+      "removed": -0.038081743,
+      "shifted": -0.005171452
+    }
+  },
+  {
+    "N": 131072,
+    "test_R_div_sqrtN": 0.5,
+    "actual_prime_pairs": 828,
+    "max_abs_point_error_bound": "1e-11",
+    "first": {
+      "full": -0.061604734,
+      "kept": -0.038497039,
+      "removed": -0.023107695,
+      "shifted": 0.013216861
+    },
+    "second": {
+      "full": -0.005400143,
+      "kept": -0.002239073,
+      "removed": -0.003161071,
+      "shifted": -0.010968726
+    }
+  },
+  {
+    "N": 200002,
+    "test_R_div_sqrtN": 0.5,
+    "actual_prime_pairs": 1320,
+    "max_abs_point_error_bound": "1e-11",
+    "first": {
+      "full": -0.078214074,
+      "kept": -0.058340579,
+      "removed": -0.019873495,
+      "shifted": 0.030229057
+    },
+    "second": {
+      "full": -0.014148032,
+      "kept": -0.007290089,
+      "removed": -0.006857943,
+      "shifted": -0.000579105
+    }
+  },
+  {
+    "N": 524288,
+    "test_R_div_sqrtN": 0.5,
+    "actual_prime_pairs": 2708,
+    "max_abs_point_error_bound": "1e-11",
+    "first": {
+      "full": 0.001226631,
+      "kept": 0.014508227,
+      "removed": -0.013281596,
+      "shifted": 0.041190219
+    },
+    "second": {
+      "full": 0.011711344,
+      "kept": 0.008284422,
+      "removed": 0.003426921,
+      "shifted": -0.009169351
+    }
+  }
+]

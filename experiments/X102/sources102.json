@@ -1,0 +1,93 @@
+{
+  "work": "X102",
+  "branch": "[B] MIRROR, CIRCLE, LINES, SLOPE, HALF",
+  "date": "2026-12-16",
+  "sources": [
+    {
+      "authors": "Tao–Teräväinen",
+      "title": "Quantitative bounds for Gowers uniformity of the Möbius and von Mangoldt functions",
+      "url": "https://arxiv.org/pdf/2107.02158#page=4",
+      "locator": "v4，页 1–4，定义 1.1、命题 1.2、定理 1.4",
+      "use": "MIRROR §3 实用定理 1.4 的 k=3，w=log log X。初段的三阶均匀性乘回未归一范数。",
+      "limit": "处理任一仿射平面，未提供全部三间距有号和。"
+    },
+    {
+      "authors": "Ren Xiumin",
+      "title": "On exponential sum over primes and application in Waring-Goldbach problem",
+      "url": "https://hkumath.hku.hk/~imr/IMRPreprintSeries/2004/IMR2004-9.pdf#page=1",
+      "locator": "第 1 页，定理 1.1、推论 1.2 及其后 Vaughan 版本说明",
+      "use": "MIRROR §3 用推论后的 Vaughan 版本，不含 τ(q)^{1/2}，损失五次对数。",
+      "limit": "只用于 Fourier 小弧，全部线性相关估计另证。"
+    },
+    {
+      "authors": "Bettin–Chandee",
+      "title": "Trilinear forms with Kloosterman fractions",
+      "url": "https://arxiv.org/pdf/1502.00769#page=2",
+      "locator": "第 2 页定理 1，式 (1.2)，独立整数乘子 ϑ。",
+      "use": "LINES (6) 经 X75 GATE 的 Poisson 转换取双模指数，RECIPROCAL 和 CIRCLE 沿用。",
+      "limit": "14(u+v)+5 max(u,v)<17 且 7(u+v)+max(u,v)<8 时有余量，未知的高盒仍需额外假设。"
+    },
+    {
+      "authors": "Tao–Teräväinen",
+      "title": "The structure of correlations of multiplicative functions at almost all scales, with applications to the Chowla and Elliott conjectures",
+      "url": "https://arxiv.org/pdf/1809.02518#page=8",
+      "locator": "第 7 页注 1.9，第 8–9 页推论 1.13、1.14。",
+      "use": "LINES §6 比较固定移位无权二点、伸缩和例外集。",
+      "limit": "只比对，未给随中心增长且方向相反的仿射观测，更未给所有盒的高阶矩。"
+    },
+    {
+      "authors": "Huang–Li",
+      "title": "On the connection between the Goldbach conjecture and the Elliott-Halberstam conjecture",
+      "url": "https://arxiv.org/pdf/2005.03811#page=4",
+      "locator": "第 4 页 EH 与 EHμ 定义、定理 1、推论 1。",
+      "use": "LINES §6 比较其互补分布水平。",
+      "limit": "EHμ 直接有 Λ(v)μ(N−v) 的进程中心化，本文未调用其条件结论或移动截点。"
+    },
+    {
+      "authors": "Bettin–Chandee–Radziwiłł",
+      "title": "The mean square of the product of ζ(s) with Dirichlet polynomials",
+      "url": "https://www.math.mcgill.ca/radziwill/BCR.pdf#page=3",
+      "locator": "作者稿第 2–3 页式 (1.3)、猜想 1 式 (1.4)。",
+      "use": "倒数相位理论最优尺度之对照。",
+      "limit": "相位 a m^{-1}/r，a≤(MR)^{1/2+ε}，未给 n≈X 的独立大乘子。直接套 a=nk 会超长。即使作乘子推广，√(M+R) 在一端接近 X 时吞尽幂余量。"
+    },
+    {
+      "authors": "Alexandru Pascadi",
+      "title": "Sums of Kloosterman fractions and applications",
+      "url": "https://arxiv.org/pdf/2611.34917#page=43",
+      "locator": "v1，第 2 页定理 1.1、1.2，页 43–44 推论 4.8、4.9。",
+      "use": "核对近年谱估计的额外整数乘子允许范围。",
+      "limit": "推论 4.8 确有独立大乘子，但损失 √(|ϑ|A)/N 在 M≈R≈N、ϑ≈X、A≈N²/X 时已达常数，未覆盖 CIRCLE 高盒。"
+    },
+    {
+      "authors": "Kevin Ford",
+      "title": "Sieve methods lecture notes, Spring 2023",
+      "url": "https://ford126.web.illinois.edu/sieve2023.pdf#page=38",
+      "locator": "第 38 页定理 3.6 (a)(b)，基本引理的参数和误差。",
+      "use": "尝试在一个指定中心同时取两端真粗合数。",
+      "limit": "MIRROR §9 最终只需不同中心的贪心匹配，取指定半素数即可。未调用筛基本引理。"
+    }
+  ],
+  "local": [
+    "X75 PAIRED §§1–7，折线极限、临界 BV、缩放可用的固定内距。",
+    "X75 GATE §2，大乘子 Poisson、双模 17/33 与 (6) 前非对称域。",
+    "X75 CROSS §§1–3，粗筛、互补约数、Euler 主项。",
+    "X89 DIRECT §2，整表光滑除数核的绝对包络，平方行和小素因子界。",
+    "X98 CYCLE，短标记与循环分割模型。",
+    "X102 WORDS，合数列与两段局部独立词碰撞。MIRROR 四阶推导已见其 (9)。",
+    "ONEORDER §5。MIRROR §§1–8 写定后阅读，§9 比较单中心局部正负抵消和多中心整段小偏差的区别。",
+    "collision102/MIRROR-WORDS §1–3，复核短词与固定阶窗口的不同量词，不用于 MIRROR 证明。"
+  ],
+  "excluded": [
+    "BCR 原猜想没有独立大乘子；Pascadi 推论 4.8 有该乘子，尺度不足。",
+    "把 b(1)=0 当作末端可任意删短无效。HALF 的 λ 观测仍看见 −b′(1)，PAIRED 缩放要求固定内距。",
+    "一般几乎处处尺度的二点相关与随中心变的 78 阶矩不能互换。",
+    "固定短移位、单段四点平方和、全部一般三间距镜面有号和是三种不同对象。",
+    "检索遇到 arXiv:1708.02610、1301.5663、math/0606088、2601.00292、2604.25177、2610.03707 及 hexagonmath 2611.00798v1 的标题或摘要，没有逐条阅读全文或作证明依据。"
+  ],
+  "pending": [
+    "对固定真系数证明 MIRROR (Q) 的一般三间距有号和。",
+    "CIRCLE 圆周两项和的有号方差，非平方标签四元组。",
+    "用实际整数近半长核测试 HALF 的左、右迹可否分开。"
+  ]
+}

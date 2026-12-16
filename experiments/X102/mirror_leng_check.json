@@ -1,0 +1,50 @@
+[
+  {
+    "H": 5,
+    "T": 0,
+    "shapes_deleted": 0,
+    "shapes_kept": 4,
+    "deleted": 0,
+    "kept": 1189936,
+    "m4": 603772618,
+    "correction": 575214154,
+    "centers": 83,
+    "pairs": 1700
+  },
+  {
+    "H": 13,
+    "T": 1,
+    "shapes_deleted": 176,
+    "shapes_kept": 44,
+    "deleted": 3311020,
+    "kept": 1199168,
+    "m4": 2727067322,
+    "correction": 2618822810,
+    "centers": 99,
+    "pairs": 2436
+  },
+  {
+    "H": 26,
+    "T": 1,
+    "shapes_deleted": 1070,
+    "shapes_kept": 1230,
+    "deleted": 17209460,
+    "kept": 55350949,
+    "m4": 11910093012,
+    "correction": 10168643196,
+    "centers": 125,
+    "pairs": 3905
+  },
+  {
+    "H": 28,
+    "T": 2,
+    "shapes_deleted": 2903,
+    "shapes_kept": 22,
+    "deleted": 87439065,
+    "kept": 375772,
+    "m4": 13582865360,
+    "correction": 11475309272,
+    "centers": 129,
+    "pairs": 4161
+  }
+]

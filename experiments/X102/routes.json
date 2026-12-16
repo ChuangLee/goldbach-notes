@@ -1,0 +1,91 @@
+{
+  "id": "X102",
+  "source": "X102-observe",
+  "read": "RESULTS.md",
+  "target": "rev:R0",
+  "decision": [
+    [
+      "use",
+      "D",
+      "GRH + 修正后的异常总量",
+      "先试能给同量级异常的乘法关系",
+      "DILATE.md"
+    ],
+    [
+      "compare",
+      "T",
+      "GRH + 同向素斜率合数字串总量上界",
+      "可换成同一 b 全段二次型",
+      "TRACE.md",
+      "TRACE_REVIEW.md"
+    ],
+    [
+      "hold",
+      "M4",
+      "阈值四倍对数的起点匹配数",
+      "短词反演地址会改变问题",
+      "ORDER_WEAK.md",
+      "DECODE_WORDS.md"
+    ],
+    [
+      "hold",
+      "F Q",
+      "合数四阶反向间距内积",
+      "实际小例尚不支持 F 的常数量级",
+      "ONEORDER.md",
+      "MIRROR.md"
+    ],
+    [
+      "stop",
+      "PP",
+      "临界跨度与最少改动",
+      "重开条件为能产生逐中心有号控制的新读数",
+      "SPAN.md",
+      "COUNT.md"
+    ],
+    [
+      "stop",
+      "tr",
+      "同谱两商、零谱的另一个延拓",
+      "改为指定输入上的混合伴随乘积",
+      "LIFTS.md"
+    ]
+  ],
+  "test": [
+    {
+      "source": "合数的短词",
+      "extra": "可分辨字母的精度",
+      "control": [
+        "ORDER.md",
+        "DECODE_WORDS.md"
+      ],
+      "change": "给出精度和恢复地址的成本"
+    },
+    {
+      "source": "从 u=N-b 到单位群",
+      "extra": "up<N",
+      "control": [
+        "DILATE.md",
+        "dilation.json"
+      ],
+      "change": "取矩前减去整乘"
+    },
+    {
+      "source": "两种乘法次序",
+      "extra": "延拓行",
+      "control": [
+        "LIFTS.md",
+        "lifts.json"
+      ],
+      "change": "能区分次序的行与伴随算子"
+    }
+  ],
+  "results": {
+    "D,T,P,K,S,U": "GRH + 任一条件 + X93 PAIRGAIN => liminf g_N >= .899201495316，I 为中段三分之一",
+    "M4": "liminf g_N >= 1-pi/4，A 为 [X/8,X/4]",
+    "F": "liminf g_N > .19，A 为 [X/8,X/4]",
+    "Q": "g_N -> 1，A 为 [X/8,X/4]",
+    "R": "g_N -> 1，I 为中段三分之一"
+  },
+  "next": "在相同真行上造不同延拓，先找非整乘的强制异常。比较能读取具体方向的估计和只依赖谱的估计，回到逐中心充分条件。"
+}

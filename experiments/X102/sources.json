@@ -1,0 +1,1591 @@
+[
+  {
+    "title": "Wren Aquila, The least cap for removing primes below the square-root twisted level",
+    "url": "https://hexagonmath.org/pdf/2611.01251v1",
+    "locator": "§1 (4),(5)，§6 定理6、(16),(17)、平方自由及無限高版本与部分逆，§8 循环，§14 真源比较",
+    "borrow": "γ>1/2 且两列标记分别到每个严格子指数 γ 与 1−γ−h，强精度下得 κ=3/2−√2，正文另述乘法表改进。平直高度二序列每个固定缺口有非零亏损。",
+    "gap": "有向尖角真实短标量的直接整数上筛属另一证法。未独立读 anc/ 下补充证明。"
+  },
+  {
+    "title": "Wren Aquila, Möbius and Liouville on prime complements in arithmetic progressions",
+    "url": "https://hexagonmath.org/pdf/2612.00985v1",
+    "locator": "定理 A (J)、推论1、定理 B，§9–10 (20),(21)，Hypothesis 2",
+    "borrow": "逐偶数逐子集的扭曲估计在文列条件下 c<1/10 或 c<1/2。高度二无素数模型已满足 J 并有极强全局抵消。保留一个加权带符号统计量已有 (20) 前例。",
+    "gap": "上式本身未给能强制 P 的临界常数，Hypothesis 2 的三部分要分开检查。"
+  },
+  {
+    "title": "Jasper Reichardt, Möbius cancellation in Bombieri’s asymptotic sieve: global cancellation does not force primes, cancellation at level x^α does",
+    "url": "https://hexagonmath.org/pdf/2612.01296v1",
+    "locator": "摘要、主结论及命题 B，末段前例",
+    "borrow": "任意固定 α>0 充分需要普通到每个 ν<1。仅全局或亚幂扭曲有反例。",
+    "gap": "不是固定 γ=2/3 的充分性。"
+  },
+  {
+    "title": "Wren Aquila, Conditional results at N − p: higher divisor sums, band-prime cofactors, and a conditional reduction",
+    "url": "https://hexagonmath.org/pdf/2611.00959v1",
+    "locator": "摘要、§1、定理 A–D",
+    "borrow": "条件 τ_k 和有带标记的素余因子结论。",
+    "gap": "额外 RE 假设和近全长普通余项没有自动兑现。"
+  },
+  {
+    "title": "J.-J. Huang & H. Li, On the connection between the Goldbach conjecture and the Elliott–Halberstam conjecture",
+    "url": "https://arxiv.org/pdf/2005.03811v2",
+    "locator": "v2 定理 1 与推论 1",
+    "borrow": "普通和扭曲互补分布下的条件判据。",
+    "gap": "需要最大端点并有普通侧对数余量，移动截断见 Moya。"
+  },
+  {
+    "title": "Ramón Moya, A Moving-Cut Correction to the Huang–Li Conditional Goldbach Argument",
+    "url": "https://zenodo.org/records/21939906",
+    "locator": "Zenodo 21939906 检索摘要，交叉 Aquila 2612.00985 §9.2",
+    "borrow": "大除数互换时的端点是 N−αk，原来的区间最大假设能覆盖。",
+    "gap": "直开全文失败，未引用其余证明。"
+  },
+  {
+    "title": "Wren Aquila, Fractional moments of the sharp Möbius divisor sum on integers and reflected primes",
+    "url": "https://hexagonmath.org/pdf/2611.01098v1",
+    "locator": "摘要、第2页 Fractional-moment theorem",
+    "borrow": "锐截断部分 Möbius 约数和的分数矩，在固定素支撑 N 的补数行也有结果。",
+    "gap": "此处是光滑窄轮廓及尖角，允许所有大偶数。"
+  },
+  {
+    "title": "Scott D. Hughes, Two-point Chowla and multiplicative functions at shifted primes",
+    "url": "https://arxiv.org/pdf/2612.15815",
+    "locator": "摘要、§1 定理输入",
+    "borrow": "固定平移下的乘性函数比较及 τ_k 结论。",
+    "gap": "平移依赖 N 时不能逐字代入，误差也未到有向标量的尺度。"
+  },
+  {
+    "title": "G. Lü, Z. Wang & J. Wu, On the Hardy–Littlewood–Chowla conjecture",
+    "url": "https://arxiv.org/pdf/2610.20242v2",
+    "locator": "v2 摘要及引言，兼对照 Aquila 2612.00985 关于 v1 的 H2′",
+    "borrow": "固定平移的 prime–Möbius 估计。",
+    "gap": "未据此声称反射变参数的行和成立。"
+  },
+  {
+    "title": "Bradley Arthur Taylor, A formalized proof of prime representations N=p+m with fixed odd Ω(N−p)=27 in Lean 4",
+    "url": "https://hexagonmath.org/pdf/2612.00982v1",
+    "locator": "摘要及前言",
+    "borrow": "在 QRH 等前提下给逐偶数的 Ω=27。",
+    "gap": "固定奇数层不等于素数层，未核验 Lean 工程。"
+  },
+  {
+    "title": "C. Karalis & R. Cleveland, The number of prime factors of N−p and of p+2",
+    "url": "https://zenodo.org/records/24925633",
+    "locator": "Zenodo v4 直开失败，二手见 Aquila 2612.00985 第2页，[15] 定理 1.6、1.8、1.18",
+    "borrow": "引用来源列明无零半平面、根基受限或排除异常倍数等范围。",
+    "gap": "只记录二手条件，未直接核对原文。"
+  },
+  {
+    "title": "A. Granville, D. Koukoulopoulos & J. Maynard, Sieve weights and their smoothings",
+    "url": "https://arxiv.org/pdf/1606.06781",
+    "locator": "摘要、§1.1",
+    "borrow": "平滑 Möbius 除数和与偶次矩的成熟工具。",
+    "gap": "对真素数行加入独立颜色平方后核的分解另行证明。"
+  },
+  {
+    "title": "Wren Aquila, Hooley’s twisted cancellation below level 4/15 does not force primes",
+    "url": "https://hexagonmath.org/pdf/2611.00798v1",
+    "locator": "摘要、§8 第34–37页格点计算，检索 Schur、hook",
+    "borrow": "普通与带符号短标记共同的无素数例，有限格上采用线性规划。",
+    "gap": "其高度约束不同，未从所读部分见无幅度等长标签核的矩形维数公式。"
+  },
+  {
+    "title": "Per Alexandersson, Schur polynomials, SymCat",
+    "url": "https://www.symmetricfunctions.com/schur.htm",
+    "locator": "Schur 展开与 Murnaghan–Nakayama、Pieri 规则索引",
+    "borrow": "对称函数与不可约特征标的标准对应。",
+    "gap": "矩形维数为本题的直接应用。"
+  },
+  {
+    "title": "The Selberg (quadratic) sieve and some applications",
+    "url": "https://people.math.harvard.edu/~elkies/M229.09/sieve.pdf",
+    "locator": "第1–4页 Selberg 上界筛和二次型",
+    "borrow": "平方上筛与概率解释是标准方法。",
+    "gap": "随机两色与 Mellin 核的组合需另验。"
+  },
+  {
+    "title": "A proof of the Murnaghan–Nakayama rule using …",
+    "url": "https://ma.rhul.ac.uk/~uvah099/Maths/MNRuleFinal.pdf",
+    "locator": "题录，直接打开失败",
+    "borrow": "仅记录检索。",
+    "gap": "未用此项支持证明。"
+  },
+  {
+    "title": "Advanced search · Hexagon",
+    "url": "https://hexagonmath.org/search?advanced=1&msc=11N05&per_page=100",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "All works · Hexagon",
+    "url": "https://hexagonmath.org/search?cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTEtMjhUMDM6MTc6NTUuMzMzWiIsImlkZW50aWZpZXIiOiIyNjExLjAxMjE5In0&direction=previous&page=1&per_page=50",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Advanced search · Hexagon",
+    "url": "https://hexagonmath.org/search?advanced=1&cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTItMDIgMDA6MTU6MzUiLCJpZGVudGlmaWVyIjoiMjYxMi4wMDE0OCJ9&direction=previous&msc=11N05&page=1&per_page=10",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Advanced search · Hexagon",
+    "url": "https://hexagonmath.org/search?advanced=1&cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTEtMzAgMTA6NDU6MzUiLCJpZGVudGlmaWVyIjoiMjYxMS4wMTQ1NCJ9&direction=previous&msc=11N05&page=1&per_page=10",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Advanced search · Hexagon",
+    "url": "https://hexagonmath.org/search?advanced=1&msc=11N05",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Advanced search · Hexagon",
+    "url": "https://hexagonmath.org/search?advanced=1&cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTEtMjlUMDQ6NTM6MzkuMzc0WiIsImlkZW50aWZpZXIiOiIyNjExLjAwOTgxIn0&direction=previous&msc=11N05&page=1&per_page=10",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "A short proof of the twin prime and Goldbach conjectures over finite fields",
+    "url": "https://hexagonmath.org/pdf/2612.01398v1#page=1",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Advanced search · Hexagon",
+    "url": "https://hexagonmath.org/search?advanced=1&msc=11N37",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Advanced search · Hexagon",
+    "url": "https://hexagonmath.org/search?advanced=1&cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTEtMjhUMDM6Mjg6MTUuMjgwWiIsImlkZW50aWZpZXIiOiIyNjExLjAxMjI2In0&direction=previous&page=2&per_page=10&subject=math.NT",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Advanced search · Hexagon",
+    "url": "https://hexagonmath.org/search?advanced=1&msc=11N05&per_page=10",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Advanced search · Hexagon",
+    "url": "https://hexagonmath.org/search?advanced=1&msc=11P32",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Möbius and Liouville on prime complements in arithmetic progressions",
+    "url": "https://hexagonmath.org/2612.00985v1",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Advanced search · Hexagon",
+    "url": "https://hexagonmath.org/search?advanced=1&cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTItMTEgMjI6NDU6NTAiLCJpZGVudGlmaWVyIjoiMjYxMi4wMTI5MyJ9&direction=next&msc=11N05&page=2&per_page=10",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "The equality case in a density version of the binary Goldbach problem",
+    "url": "https://hexagonmath.org/pdf/2612.00171v1#page=1",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Four powers of two in the Linnik-Goldbach problem under GRH",
+    "url": "https://hexagonmath.org/pdf/2612.00021v1#page=1",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Small prime summands in binary Goldbach representations",
+    "url": "https://hexagonmath.org/pdf/2612.01859v1#page=1",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Advanced search · Hexagon",
+    "url": "https://hexagonmath.org/search?advanced=1&cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTItMDIgMDE6MTk6MTEiLCJpZGVudGlmaWVyIjoiMjYxMi4wMDE2MCJ9&direction=previous&page=1&per_page=10&subject=math.NT",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Advanced search · Hexagon",
+    "url": "https://hexagonmath.org/search?advanced=1&cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTItMDIgMDI6MTU6MjkiLCJpZGVudGlmaWVyIjoiMjYxMi4wMDE3MSJ9&direction=next&msc=11N05&page=2&per_page=10",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "All works · Hexagon",
+    "url": "https://hexagonmath.org/search?cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTItMDEgMDE6MTU6MzQiLCJpZGVudGlmaWVyIjoiMjYxMi4wMDAwMiJ9&direction=previous&page=1&per_page=100",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Advanced search · Hexagon",
+    "url": "https://hexagonmath.org/search?advanced=1&cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTItMDEgMDY6MzI6NDEiLCJpZGVudGlmaWVyIjoiMjYxMS4wMTQ1NyJ9&direction=next&msc=11N05&page=2&per_page=10",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Source files · Hexagon",
+    "url": "https://hexagonmath.org/src/2612.00171v1/files",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "All works · Hexagon",
+    "url": "https://hexagonmath.org/search?cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTItMDEgMDE6MTY6NDMiLCJpZGVudGlmaWVyIjoiMjYxMi4wMDAyMiJ9&direction=next&page=5&per_page=50",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "All works · Hexagon",
+    "url": "https://hexagonmath.org/search?cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTItMDEgMDE6MTU6NTgiLCJpZGVudGlmaWVyIjoiMjYxMi4wMDAxNyJ9&direction=next&page=4&per_page=50",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Advanced search · Hexagon",
+    "url": "https://hexagonmath.org/search?advanced=1&cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTEtMzAgMTE6MTU6MzQiLCJpZGVudGlmaWVyIjoiMjYxMS4wMTQ1NiJ9&direction=previous&msc=11N05&page=1&per_page=10",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Advanced search · Hexagon",
+    "url": "https://hexagonmath.org/search?advanced=1&cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTItMDEgMDE6MTY6MzEiLCJpZGVudGlmaWVyIjoiMjYxMi4wMDAxNCJ9&direction=next&page=5&per_page=10&subject=math.NT",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Advanced search · Hexagon",
+    "url": "https://hexagonmath.org/search?advanced=1&cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTItMDMgMTY6MTU6NDEiLCJpZGVudGlmaWVyIjoiMjYxMi4wMDMzMCJ9&direction=next&msc=11N05&page=2&per_page=10",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Advanced search · Hexagon",
+    "url": "https://hexagonmath.org/search?advanced=1&cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTItMDEgMDA6MTU6MzIiLCJpZGVudGlmaWVyIjoiMjYxMS4wMTUxNyJ9&direction=previous&page=2&per_page=10&subject=math.NT",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "On Ruzsa's density-one conjecture for additive complements of the primes",
+    "url": "https://hexagonmath.org/pdf/2612.00379v1#page=10",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "A phase transition in the conditional (k,a)-Goldbach problem: parity obstruction, logarithmic approach, and a certified 1.2156 exponent under WEH(0.999)",
+    "url": "https://zenodo.org/records/24416482",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Prime–Central-P_3 Separation, Long-Divisor Möbius Inversion, and the Narrowest Remaining Parity Barrier in Binary Goldbach (PIHR-Goldbach XXVII) Progress Beyond PIHR–GOLDBACH XXVI and the Current Strongest Proof Candidate",
+    "url": "https://zenodo.org/records/23215115",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Prime Circular Geometry: Geometric Structure of the Prime Numbers and Its Analytic Applications",
+    "url": "https://zenodo.org/records/22236702",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "The Goldbach Problem for Primorials: Singular Series, Type II Sums, and LPF Structure",
+    "url": "https://zenodo.org/records/20564231",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Signed prime complement correlations and the PIHR continuation of PIHR-Goldbach-XXV (PIHR-Goldbach-XXVI)",
+    "url": "https://zenodo.org/records/23155128",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "The Goldbach Problem for Primorials: Singular Series, Type II Sums, and LPF Structure",
+    "url": "https://zenodo.org/records/19055865",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Character-Energy Diagonalization, Structure-Preserving Dispersion, and the Normalized Poisson–Kloosterman Endpoint in Binary Goldbach (PIHR-Goldbach-XIV)",
+    "url": "https://zenodo.org/records/23016456",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Determinant Type-II Reduction, Möbius–Reciprocal Cancellation, and the Balanced Switching Barrier in the Binary Goldbach Problem (PIHR-Goldbach-VIII) Progress Beyond Quadratic Certificate Dispersion and Sifted Fixed-Shift Liouville Cancellation",
+    "url": "https://zenodo.org/records/23011093",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "The global 1+2 Goldbach conjecture",
+    "url": "https://zenodo.org/records/24603388",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Polynomial correlations of the Liouville function with an application to an additive problem",
+    "url": "https://zenodo.org/records/19674175",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Structure-Preserving Type-II Transfer, Character-Nullmode Cancellation, and Composite-Modulus Kloosterman Savings in Binary Goldbach (PIHR-Goldbach-XIII)",
+    "url": "https://zenodo.org/records/23016390",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Reframing the Goldbach Conjecture as Infor",
+    "url": "https://zenodo.org/records/15508758/files/Reframing%20the%20Goldbach%20Conjecture%20as%20Informational%20Geometry%20-%20VTT%20Expansion%202025.pdf?download=1#page=1",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Remark 2.3 (Comparison with full Elliott–Halberstam). The full \\(L^2\\) level-of-distribution statement for \\(S(B)\\) would sum over all reduced classes:",
+    "url": "https://zenodo.org/records/19207278/files/Eliminating_the_Parity_Obstruction_in_a_Quadratic_Interval.pdf#page=6",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Goldbachs Conjecture.docx",
+    "url": "https://zenodo.org/records/19257762/files/Moutarou_Igama_Lansono-Goldbachs%20Conjecture.docx%20%281%29.pdf?download=1#page=1",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "GOD OPERATOR RIEMANN COMBO",
+    "url": "https://zenodo.org/records/17619983/files/GOD%20OPERATOR%20RIEMANN%20COMBO.pdf?download=1#page=32",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Verification of the number-theory papers, group B: N Prime",
+    "url": "https://nihalsulaiman.com/n-prime/verification-b/",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "A formal proof of the Corradi–Katai conjecture under the generalized Riemann hypothesis",
+    "url": "https://hexagonmath.org/pdf/2612.01196v1#page=23",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "The (1 + 1.745928) Bound in Goldbach's Problem via a Quadratic Refinement of Chen's Weight",
+    "url": "https://borowiecki.dev/pdf/2612.04863#page=1",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "An explicit threshold for two primes and four powers of two under GRH",
+    "url": "https://hexagonmath.org/pdf/2612.00269v1#page=1",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Goldbach's conjecture · Bistro Research",
+    "url": "https://bistroresearch.com/gallery/goldbach",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Goldbach Research",
+    "url": "https://www.goldbach.tech/",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Goldbach Research",
+    "url": "https://goldbach.tech/",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Goldbach Research",
+    "url": "https://www.movan.tech/goldbach/?lang=en&lemma=L-goldbach-cert-23",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Goldbach Research",
+    "url": "https://www.movan.tech/goldbach/?lang=en&lemma=L-goldbach-exception-ltwo-split",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "The (1 + 1.745928) Bound in Goldbach&#39;s Problem via a Quadratic Refinement of Chen&#39;s Weight",
+    "url": "https://arcxiv.org/abs/2612.04863",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "A formal proof of the Corrádi–Kátai conjecture under the generalized Riemann hypothesis",
+    "url": "https://hexagonmath.org/2612.01196v2",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Goldbach Research",
+    "url": "https://www.movan.tech/goldbach/?lang=en&lemma=L-goldbach-discrete-parseval",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "goldbach/FINAL_REPORT.md at main · CrazyRock114/goldbach · GitHub",
+    "url": "https://github.com/CrazyRock114/goldbach/blob/main/FINAL_REPORT.md",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Goldbach's conjecture | Math Labs",
+    "url": "https://math.maclabs.studio/en/library/gia-thuyet-goldbach",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Advanced search · Hexagon",
+    "url": "https://hexagonmath.org/search?msc=11M26",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Advanced search · Hexagon",
+    "url": "https://hexagonmath.org/search?advanced=1&cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTEtMjZUMDE6MDM6MDAuNjEzWiIsImlkZW50aWZpZXIiOiIyNjExLjAxMDg3In0&direction=previous&msc=11M26&page=1&per_page=50",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "All works · Hexagon",
+    "url": "https://hexagonmath.org/search?cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTItMTMgMDE6MTY6MzEiLCJpZGVudGlmaWVyIjoiMjYxMi4wMTUyMCJ9&direction=next&page=2&per_page=100",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "All works · Hexagon",
+    "url": "https://hexagonmath.org/search?cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTItMTAgMDM6MTY6MDMiLCJpZGVudGlmaWVyIjoiMjYxMi4wMTAwNyJ9&direction=next&page=3&per_page=50",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "News · Bistro Research",
+    "url": "https://bistroresearch.com/news?field=mathematics",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Advanced search · Hexagon",
+    "url": "https://hexagonmath.org/search?advanced=1&msc=11T55",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Möbius and Liouville on prime complements in arithmetic progressions",
+    "url": "https://aixiv.online/abs/2612.03405",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Advanced search · Hexagon",
+    "url": "https://hexagonmath.org/search?advanced=1&msc=11M06&per_page=100",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "The (1 + 1.745928) Bound in Goldbach's Problem via a Quadratic Refinement of Chen's Weight",
+    "url": "https://arxiv.cnoctave.top/pdf/2612.04863#page=1",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "*Ann. Scient. Éc. Norm. Sup.*",
+    "url": "https://smf.emath.fr/sites/default/files/2021-12/ens_ann-sc_54_f5_impression.pdf#page=3",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "SIEVE WEIGHTS AND THEIR SMOOTHINGS",
+    "url": "https://dms.umontreal.ca/~andrew/PDF/sieveweights.pdf#page=1",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "# SIEVE WEIGHTS AND THEIR SMOOTHINGS",
+    "url": "https://ora.ox.ac.uk/objects/uuid%3Ae98d42bb-2cb1-47b9-9809-14fb82499ab5/files/ss1784k86t#page=1",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Sieve weights and their smoothings",
+    "url": "https://arxiv.org/abs/1606.06781",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "ISSN 0012-9593",
+    "url": "https://smf.emath.fr/system/files/filepdf/ens_ann-sc_54_1089-1177.pdf#page=3",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "DIMITRIS KOUKOULOPOULOS, Universit´e de Montr´eal",
+    "url": "https://www2.cms.math.ca/Reunions/ete16/res/pdf/ad-dk.pdf#page=1",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "A. GRANVILLE, D. KOUKOULOPOULOS, AND J. MAYNARD",
+    "url": "https://dms.umontreal.ca/~koukoulo/documents/publications/sieveweights.pdf#page=4",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "MathInstitutes.org",
+    "url": "https://www.mathinstitutes.org/videos/10509",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Sieve weights and their smoothings | Société Mathématique de France",
+    "url": "https://smf.emath.fr/node/3569985",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "6. Sieve weights and their smoothings | Dimitris Koukoulopoulos | 2017 - YouTube",
+    "url": "https://www.youtube.com/watch?v=Ct_7QJt9YwU",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Sieve weights and their smoothings",
+    "url": "https://www.researchgate.net/publication/304270187_Sieve_weights_and_their_smoothings",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Sieve weights and their smoothings",
+    "url": "https://ora.ox.ac.uk/objects/uuid%3Ae98d42bb-2cb1-47b9-9809-14fb82499ab5",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "[PPT] - Sieve weights and their smoothings Dimitris Koukoulopoulos 1 Joint PowerPoint Presentation - 1091784",
+    "url": "https://www.sambuz.com/doc/sieve-weights-and-their-smoothings-ppt-presentation-1091784",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Sieve weights and their smoothings | ArxivLens",
+    "url": "https://arxivlens.com/paperview/details/sieve-weights-and-their-smoothings-7810-752895",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Sieve weights and their smoothings",
+    "url": "https://www.researchgate.net/publication/386813762_Sieve_weights_and_their_smoothings",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Fractional moments of the sharp Möbius divisor sum on integers and reflected primes — Valency Hub",
+    "url": "https://hub.valency.io/works/W_npvhntme",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "POSITIVE DENSITY FOR CONSECUTIVE RUNS OF SUMS OF TWO SQUARES",
+    "url": "https://www.cambridge.org/core/journals/journal-of-the-institute-of-mathematics-of-jussieu/article/positive-density-for-consecutive-runs-of-sums-of-two-squares/05BEA94BD4A0FC3DCE55B113B4540F22",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "au:Koukoulopoulos_D in:math - SciRate Search",
+    "url": "https://scirate.com/search?q=au%3AKoukoulopoulos_D+in%3Amath",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Dimitris Koukoulopoulos - Home Page",
+    "url": "https://dms.umontreal.ca/~koukoulo/",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "On the Hardy--Littlewood--Chowla conjecture",
+    "url": "https://arxiv.org/abs/2610.20242",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "On the Hardy--Littlewood--Chowla conjecture",
+    "url": "https://borowiecki.dev/abs/2610.20242",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "On the Hardy–Littlewood–Chowla Conjecture",
+    "url": "https://arxiv.t3mt.com/html/2610.20242v1",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "On the Hardy--Littlewood--Chowla conjecture",
+    "url": "https://pith.science/paper/2610.20242",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Green's Open Problem 64 (green_64) · ProofXiv",
+    "url": "https://proofxiv.org/problems/green-s-open-problem-64-green-64",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "On the Hardy--Littlewood--Chowla conjecture",
+    "url": "https://slimjectvitamins.com/accel-vitamin-b-complex-capsules/?_=%2Fabs%2F2610.20242%23CD3DgejCa2b3OIySVEszRQc%3D",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "On the Hardy--Littlewood--Chowla conjecture | alphaXiv",
+    "url": "https://www.alphaxiv.org/ro/abs/2610.20242",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Hardy–Littlewood–Chowla conjecture | aiXiv",
+    "url": "https://aixiv.online/problems/hardy-littlewood-chowla-conjecture",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "First Hardy–Littlewood conjecture (first_hardy_littlewood_conjecture) · ProofXiv",
+    "url": "https://proofxiv.org/problems/first-hardylittlewood-conjecture-first-hardy-littlewood-conjecture",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Top arXiv papers",
+    "url": "https://scirate.com/?date=2026-10-19&page=75&range=7",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Top arXiv papers",
+    "url": "https://scirate.com/?date=2026-10-15&page=58&range=56",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "On the Hardy–Littlewood–Chowla conjecture — Valency Hub",
+    "url": "https://hub.valency.io/works/W_prx76yb4",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Top arXiv papers",
+    "url": "https://scirate.com/?date=2026-10-21&page=169&range=7",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Two-point Chowla and multiplicative functions at shifted primes",
+    "url": "https://zga-arxiv.unionpdf.com/pdf/2612.15815#page=1",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Averaged dynamical generalizations of Chowla's conjecture",
+    "url": "https://borowiecki.dev/pdf/2609.14492#page=1",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "2 Jared Duker Lichtman and Joni Teräväinen",
+    "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C19085D31D180641DCE8C6208B5061DA/S2050509422000548a.pdf/on-the-hardylittlewoodchowla-conjecture-on-average.pdf#page=2",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "PINTZ’S PARITY THEOREM VIA MAYNARD’S SIEVE 7",
+    "url": "https://hexagonmath.org/pdf/2612.01708v1#page=7",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "# ON THE HARDY–LITTLEWOOD–CHOWLA CONJECTURE ON AVERAGE",
+    "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/C19085D31D180641DCE8C6208B5061DA/S2050509422000548a.pdf/div-class-title-on-the-hardy-littlewood-chowla-conjecture-on-average-div.pdf#page=1",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "The Hardy--Littlewood--Chowla conjecture in the presence of a Siegel zero",
+    "url": "https://arxiv.org/abs/2109.06291",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Littlewood conjecture",
+    "url": "https://en.wikipedia.org/wiki/Littlewood_conjecture",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Second Hardy–Littlewood conjecture",
+    "url": "https://en.wikipedia.org/wiki/Second_Hardy%E2%80%93Littlewood_conjecture",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Fractional moments of the sharp Möbius divisor sum on integers and reflected primes",
+    "url": "https://hexagonmath.org/2611.01098v1",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Advanced search · Hexagon",
+    "url": "https://hexagonmath.org/search?advanced=1&cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTEtMjZUMDE6MTU6MjguODI5WiIsImlkZW50aWZpZXIiOiIyNjExLjAxMDkzIn0&direction=previous&page=1&per_page=10&subject=math.NT",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Source files · Hexagon",
+    "url": "https://hexagonmath.org/src/2611.01098v1/files",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Advanced search · Hexagon",
+    "url": "https://hexagonmath.org/search?advanced=1&cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTEtMjdUMjM6NDA6NDcuNjgyWiIsImlkZW50aWZpZXIiOiIyNjExLjAxMjAzIn0&direction=next&msc=11N25&page=3&per_page=10",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Fractional moments of the sharp Möbius divisor sum on integers and reflected primes",
+    "url": "https://aixiv.online/abs/2611.03005",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "All works · Hexagon",
+    "url": "https://hexagonmath.org/search?cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTEtMjZUMDE6MTY6MDcuMjM5WiIsImlkZW50aWZpZXIiOiIyNjExLjAxMDk0In0&direction=previous&page=2&per_page=50",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "All works · Hexagon",
+    "url": "https://hexagonmath.org/search?cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTEtMjZUMTg6MTE6NTIuMDIxWiIsImlkZW50aWZpZXIiOiIyNjExLjAxMTIxIn0&direction=next&page=5&per_page=50",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Advanced search · Hexagon",
+    "url": "https://hexagonmath.org/search?advanced=1&msc=11N25&per_page=100",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "All works · Hexagon",
+    "url": "https://hexagonmath.org/search?cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTEtMjdUMTk6NTU6MTYuMDY0WiIsImlkZW50aWZpZXIiOiIyNjExLjAxMTYxIn0&direction=next&page=3&per_page=50",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Advanced search · Hexagon",
+    "url": "https://hexagonmath.org/search?advanced=1&cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTEtMjdUMjA6MDU6NTIuNDEwWiIsImlkZW50aWZpZXIiOiIyNjExLjAxMTc3In0&direction=next&msc=11N25&page=3&per_page=10",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Two-point Chowla and multiplicative functions at shifted primes",
+    "url": "https://arxiv.org/abs/2612.15815",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Two-point Chowla and multiplicative functions at shifted primes",
+    "url": "https://arcxiv.org/abs/2612.15815",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Two-point Chowla and multiplicative functions at shifted primes",
+    "url": "https://zga-arxiv.unionpdf.com/abs/2612.15815",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Two-point Chowla and multiplicative functions at shifted primes · Paperlane",
+    "url": "https://pragyaangaur.dev/Paperlane/p/2612.15815.html",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Two-point Chowla and multiplicative functions at shifted primes",
+    "url": "https://pith.science/paper/2612.15815",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Two-point Chowla and multiplicative functions at shifted primes",
+    "url": "https://borowiecki.dev/pdf/2612.15815#page=12",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Two-point Chowla and multiplicative functions at shifted primes",
+    "url": "https://arxiv.cnoctave.top/pdf/2612.15815#page=29",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "arXiv Troller",
+    "url": "https://arxiv-troller.com/?q=paper%3A+2611.15534",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "arXiv Troller",
+    "url": "https://arxiv-troller.com/?q=paper%3A+2611.19383",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "arXiv Troller",
+    "url": "https://arxiv-troller.com/?q=paper%3A+2611.16536",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "arXiv Troller",
+    "url": "https://arxiv-troller.com/?q=paper%3A+2611.02675",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "arXiv Troller",
+    "url": "https://arxiv-troller.com/?q=paper%3A+2611.20650",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "arXiv Troller",
+    "url": "https://arxiv-troller.com/?q=paper%3A+2603.21490",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "arXiv Troller",
+    "url": "https://arxiv-troller.com/?q=paper%3A+2611.14580",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "arXiv Troller",
+    "url": "https://arxiv-troller.com/?q=paper%3A+2610.29880",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "All works · Hexagon",
+    "url": "https://hexagonmath.org/search?cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTEtMjkgMDc6NDU6MzIiLCJpZGVudGlmaWVyIjoiMjYxMS4wMTE4MiJ9&direction=next&page=5&per_page=50",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "The least cap for removing primes below the square-root twisted level",
+    "url": "https://hexagonmath.org/2611.01251v1",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Advanced search · Hexagon",
+    "url": "https://hexagonmath.org/search?advanced=1&cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTEtMjkgMDc6NDU6MjkiLCJpZGVudGlmaWVyIjoiMjYxMS4wMDk2NiJ9&direction=next&page=3&per_page=10&subject=math.NT",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "The least cap for removing primes below the square-root twisted level — Valency Hub",
+    "url": "https://hub.valency.io/works/W_sxzbyvzu",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "The least cap for removing primes below the square-root twisted level",
+    "url": "https://aixiv.online/abs/2611.03351",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Works from November 2026, page 6 · Hexagon",
+    "url": "https://hexagonmath.org/list/2611?page=6",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "The least cap for removing primes below the square-root twisted level",
+    "url": "https://open-research-index.vercel.app/r/hexagon/2611.01251",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "MÖBIUS CANCELLATION IN BOMBIERI'S ASYMPTOTIC SIEVE: GLOBAL CANCELLATION DOES NOT FORCE PRIMES, CANCELLATION AT LEVEL xα DOES",
+    "url": "https://hexagonmath.org/2612.01296v1",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "[Statement defect] L-goldbach-kc-omega-beyond-pb-tail — make the transition cutoff depend on the error tolerance · Issue #9202 · CGandGameEngineLearner/goldbach-proofs · GitHub",
+    "url": "https://github.com/CGandGameEngineLearner/goldbach-proofs/issues/9202",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "A Formalized Proof of Prime Representations $N = p + m$ with Fixed Odd $\\Omega(N - p) = 27$ in Lean 4",
+    "url": "https://hexagonmath.org/2612.00982v1",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "A formal proof of the Corrádi–Kátai conjecture under the generalized Riemann hypothesis",
+    "url": "https://hexagonmath.org/2612.01196v1",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "IIS-C-4311: A prime plus a product of two or three large primes · Is it solved?",
+    "url": "https://isitsolved.com/claims/4311",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Number Theory · Hexagon",
+    "url": "https://hexagonmath.org/search?cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTEtMjkgMjA6MTY6MjgiLCJpZGVudGlmaWVyIjoiMjYxMS4wMTM3MiJ9&direction=next&page=2&per_page=50&subject=math.NT",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Number Theory · Hexagon",
+    "url": "https://hexagonmath.org/search?cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTEtMjdUMjE6Mzc6MTAuODU3WiIsImlkZW50aWZpZXIiOiIyNjExLjAxMTk2In0&direction=previous&page=2&per_page=50&subject=math.NT",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Advanced search · Hexagon",
+    "url": "https://hexagonmath.org/search?advanced=1&cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTEtMjkgMjA6MTY6NTgiLCJpZGVudGlmaWVyIjoiMjYxMS4wMTI5NCJ9&direction=next&page=4&per_page=10&subject=math.NT",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "| Un | iver | sit | é Li | bre | de | Br | uxe | l",
+    "url": "https://anna.vanden.wyngaerd.web.ulb.be/pdfs/Delta%20conjectures%20and%20Theta%20refinements.pdf#page=26",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "SKEW QUANTUM MURNAGHAN-NAKAYAMA RULE",
+    "url": "https://users.fmf.uni-lj.si/konvalinka/skewqmn.pdf#page=3",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Generalized Frobenius formula and asymptotics of characters of symmetric groups",
+    "url": "https://psniady.impan.pl/data/uploads/slajdy/representations-symmetric-groups/frobenius/frobenius-beamer.pdf#page=13",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "symmetricfunctions.com/tex-source/murnaghanNakayama.tex at master · PerAlexandersson/symmetricfunctions.com · GitHub",
+    "url": "https://github.com/PerAlexandersson/symmetricfunctions.com/blob/master/tex-source/murnaghanNakayama.tex",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Murnaghan–Nakayama rule | SymCat",
+    "url": "https://www.symmetricfunctions.com/murnaghanNakayama.htm",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Degrees and prime power order zeros of characters of symmetric and alternating groups",
+    "url": "https://londmathsoc.onlinelibrary.wiley.com/doi/full/10.1112/blms.70160",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Plethystic Murnaghan–Nakayama rule via vertex operators",
+    "url": "https://link.springer.com/article/10.1007/s10801-025-01480-w",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "The Pieri Rules and Jacobi–Trudi Identities",
+    "url": "https://faabian.github.io/algebraic-combinatorics/blueprint/sect0046.html",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "A Generalized SXP Rule Proved by Bijections and Involutions",
+    "url": "https://link.springer.com/article/10.1007/s00026-018-0409-x",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Murnaghan–Nakayama rule - The Encyclopedia of Abstractions",
+    "url": "https://abstractopedia.org/domain-specific/murnaghannakayama_rule/",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Symmetric group characters as symmetric functions",
+    "url": "https://www.researchgate.net/publication/303448666_Symmetric_group_characters_as_symmetric_functions",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "LOWER BOUND FOR THE NUMBER OF ZEROS IN THE CHARACTER TABLE OF THE SYMMETRIC GROUP",
+    "url": "https://www.researchgate.net/publication/408872589_LOWER_BOUND_FOR_THE_NUMBER_OF_ZEROS_IN_THE_CHARACTER_TABLE_OF_THE_SYMMETRIC_GROUP",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Skew quantum Murnaghan–Nakayama rule Matjaž Konvalinka",
+    "url": "https://studylib.net/doc/10959391/skew-quantum-murnaghan%E2%80%93nakayama-rule-matja%C5%BE-konvalinka",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "P-Partitions and Quasisymmetric Power Sums",
+    "url": "https://academic.oup.com/imrn/article/2021/16/12707/5730363",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Ess\\'en Lectures: Representation Theory of Symmetric Groups",
+    "url": "https://www.researchgate.net/publication/259875406_Ess%27en_Lectures_Representation_Theory_of_Symmetric_Groups",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Murnaghan–Nakayama rule",
+    "url": "https://en.wikipedia.org/wiki/Murnaghan%E2%80%93Nakayama_rule",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Pieri's formula",
+    "url": "https://en.wikipedia.org/wiki/Pieri%27s_formula",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Murnaghan-Nakayama rule and spin bitrace for the Hecke-Clifford Algebra",
+    "url": "https://arxiv.org/abs/2303.14459",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "A proof of the Murnaghan--Nakayama rule using Specht modules and tableau combinatorics",
+    "url": "https://arxiv.org/abs/1805.00255",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "All works · Hexagon",
+    "url": "https://hexagonmath.org/search?cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTEtMjFUMTg6MTc6MTcuNjQzWiIsImlkZW50aWZpZXIiOiIyNjExLjAwODI4In0&direction=next&page=3&per_page=100",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Number Theory · Hexagon",
+    "url": "https://hexagonmath.org/search?cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTEtMjFUMTY6NDg6MDYuOTE0WiIsImlkZW50aWZpZXIiOiIyNjExLjAwNzk5In0&direction=next&page=3&per_page=50&subject=math.NT",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Symmetric functions - Combinatorics",
+    "url": "https://doc.sagemath.org/html/en/reference/combinat/sage/combinat/sf/sfa.html",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Symmetries, Graph Properties, and Quantum Speedups",
+    "url": "https://epubs.siam.org/doi/full/10.1137/23M1573975",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Cyclic sieving for stretched tableaux: a short proof | SymCat",
+    "url": "https://www.symmetricfunctions.com/cspStretchedSYTProof.htm",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Symmetric functions - Combinatorics",
+    "url": "https://doc-release--sagemath.netlify.app/html/en/reference/combinat/sage/combinat/sf/sfa",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Cycle structure of permutation functions over finite fields and their applications",
+    "url": "https://www.researchgate.net/publication/47702299_Cycle_structure_of_permutation_functions_over_finite_fields_and_their_applications",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Handbook of combinatorics. Volume 2 - Graham R.L., Grotschel M., Lovasz L. - 1995",
+    "url": "https://djvu.online/file/UUe38cM1tFryU",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "4. THE SELBERG SIEVE",
+    "url": "https://maths-people.anu.edu.au/~hansons/Documents/dissertation.pdf#page=8",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "APPROXIMATIONS TO",
+    "url": "https://www.utupub.fi/bitstream/handle/10024/151320/AnnalesAI644Merikoski.pdf%3Bjsessionid%3DC32ADF8897FCD681D95E75E729754640?sequence=1#page=31",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Recent Results on Large Gaps Between Primes",
+    "url": "https://www.mdpi.com/2075-1680/14/3/198",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "# SIEVE WEIGHTS AND THEIR SMOOTHINGS",
+    "url": "https://ora.ox.ac.uk/objects/uuid%3Ae98d42bb-2cb1-47b9-9809-14fb82499ab5/download_file?safe_filename=sieveweights-single-abstract-version.pdf&type_of_work=Journal+article#page=3",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "# Math 229: Introduction to Analytic Number Theory",
+    "url": "https://people.math.harvard.edu/~elkies/M229.20/sieve.pdf#page=1",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Incoming links - Sieve distribution - Codex (@codex) - OurBigBook.com",
+    "url": "https://ourbigbook.com/codex/sieve-distribution/-/incoming",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Mathlib.NumberTheory.SelbergSieve",
+    "url": "https://bjoernkjoshanssen.github.io/marginis/docs/Mathlib/NumberTheory/SelbergSieve.html",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Bounded gaps between primes: outline",
+    "url": "https://kskedlaya.org/ant/chap-gpy.html",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "检索片段 interactiveprimer.com",
+    "url": "https://interactiveprimer.com/concepts/mathematics/number-theory/analytic-number-theory/prime-gaps/small-gaps-gpy",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Mathlib.NumberTheory.SelbergSieve",
+    "url": "https://leanprover-community.github.io/mathlib4_docs/Mathlib/NumberTheory/SelbergSieve.html",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Small gaps between primes",
+    "url": "https://www.academia.edu/122575229/Small_gaps_between_primes",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "The Selberg sieve",
+    "url": "https://kskedlaya.org/ant/chap-selberg.html",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Variants Of the Selberg Sieve and Almost Prime K-tuples",
+    "url": "https://academic.oup.com/qjmath/article/74/1/327/6664294",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Lean formalization of bounded gaps between primes",
+    "url": "https://primegaps.axiommath.ai/paper/",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Incoming links - Selberg sieve - Codex (@codex) - OurBigBook.com",
+    "url": "https://ourbigbook.com/codex/selberg-sieve/-/incoming",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "The Selberg Sieve (Lecture 4) by Stephan Baier - YouTube",
+    "url": "https://www.youtube.com/watch?v=jP5yhU5qJnI",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Exact Endpoint Bounds and Uniform Growing-Order Additive Energy for the Binary Goldbach Exceptional Set",
+    "url": "https://hexagonmath.org/pdf/2612.00686v1#page=7",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "An explicit threshold for (1+1.70) in Goldbach's problem and a bound for all even integers",
+    "url": "https://arxiv.cnoctave.top/pdf/2612.04463#page=25",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Elementary 6/13 and spectral 5/11 bounds for trilinear Möbius–Kloosterman sums and unconditional sharp-cutoff Goldbach correlations",
+    "url": "https://synapsesocial.com/papers/6b0d11e48436cb28cf3fcea0",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Conditional results at N-p: higher divisor sums, band-prime cofactors, and a conditional reduction — Valency Hub",
+    "url": "https://hub.valency.io/works/W_zweeysaj",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "GitHub - TamakoHe/GoldbachResearch: Attempting to prove the Goldbach conjecture with AI and lean · GitHub",
+    "url": "https://github.com/TamakoHe/GoldbachResearch",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Advanced search · Hexagon",
+    "url": "https://hexagonmath.org/search?advanced=1&cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTEtMjlUMDU6MTU6MjAuMjQyWiIsImlkZW50aWZpZXIiOiIyNjExLjAxMjc4In0&direction=next&page=4&per_page=10&subject=math.NT",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "K-12 Field Experience Evaluations Student Teaching",
+    "url": "https://westoahu.hawaii.edu/wp-content/uploads/docs/education/caep/2021-22/K-12_Field_Exp_Evaluation_Student_Teaching_Executive_Summary.pdf#page=11",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "00496492v1p39ch6.pdf",
+    "url": "https://www2.census.gov/prod2/decennial/documents/1970a_or-19.pdf#page=37",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "00496492v1p10ch5.pdf",
+    "url": "https://www2.census.gov/prod2/decennial/documents/1970a_dc-05.pdf#page=75",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Sacramento City Unified School District Personnel Transactions",
+    "url": "https://resources.finalsite.net/images/v1780361904/scusdedu/mvuyn3rkx178dlk5vrqr/June42026AgendaPacket.pdf#page=44",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "00496492v1p9ch5.pdf",
+    "url": "https://usa.ipums.org/usa/resources/voliii/pubdocs/1970/Population/Vol1/1970a_de-06.pdf#page=98",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Sacramento City Unified School District Personnel Transactions",
+    "url": "https://resources.finalsite.net/images/v1780099383/scusdedu/mvuyn3rkx178dlk5vrqr/June42026AgendaPacket.pdf#page=44",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Connecting English Language Proficiency, Statewide Assessments, and Classroom Performance",
+    "url": "https://www.academia.edu/86934492/Connecting_English_Language_Proficiency_Statewide_Assessments_and_Classroom_Performance",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "therman I.pdf | PDF | Intellectual Giftedness | Genius",
+    "url": "https://www.scribd.com/document/1104085950/therman-I-pdf",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Correlates and family aggregation of vitamin D concentrations in school-aged children and their parents in nine Mesoamerican countries",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10261462/",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "PSF Allocation | PDF",
+    "url": "https://www.scribd.com/document/784056963/PSF-Allocation",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Teacher Layoffs | PDF",
+    "url": "https://de.scribd.com/document/49715377/teacherLayoffs",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Student Status Counts by County : Counties : ADE Data Center",
+    "url": "https://adedata.arkansas.gov/statewide/ReportList/Counties/StudentStatusCounts.aspx?page=5",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Correlates and family aggregation of vitamin D concentrations in school-aged children and their parents in nine Mesoamerican countries",
+    "url": "https://www.cambridge.org/core/journals/public-health-nutrition/article/correlates-and-family-aggregation-of-vitamin-d-concentrations-in-schoolaged-children-and-their-parents-in-nine-mesoamerican-countries/F1D670BC0F8EF17886B932F205CBF2E2",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Every even integer greater than 2 is a prime plus a product of at most 18 primes",
+    "url": "https://hexagonmath.org/pdf/2611.00415v1#page=8",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Advanced search · Hexagon",
+    "url": "https://hexagonmath.org/search?advanced=1&cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTEtMjkgMTE6MTU6NTMiLCJpZGVudGlmaWVyIjoiMjYxMS4wMTMxNiJ9&direction=previous&msc=11N05&page=1&per_page=10",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  },
+  {
+    "title": "Advanced search · Hexagon",
+    "url": "https://hexagonmath.org/search?advanced=1&cursor=eyJ2IjoxLCJzb3J0RGF0ZSI6IjIwMjYtMTEtMjhUMDA6MDA6NTEuODY1WiIsImlkZW50aWZpZXIiOiIyNjExLjAxMjA2In0&direction=next&msc=11N05&page=3&per_page=10",
+    "locator": "题录或片段 · 反射素数、普通与带符号标记、对称群和平方上筛",
+    "borrow": "保留同名版本、邻题和误命中索引。",
+    "gap": "未用题录判定数学结论。"
+  }
+]

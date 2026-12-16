@@ -1,0 +1,42 @@
+{
+  "order": [
+    "T/L",
+    "L^-1 T",
+    "p then q",
+    "q then p"
+  ],
+  "controls": [
+    {
+      "N": 16,
+      "u": 7,
+      "a": 15,
+      "p": 3,
+      "q": 5,
+      "y": 9,
+      "coefficients": [
+        0,
+        1,
+        1,
+        0
+      ]
+    },
+    {
+      "N": 116,
+      "u": 111,
+      "a": 15,
+      "p": 3,
+      "q": 5,
+      "y": 41,
+      "coefficients": [
+        1,
+        1,
+        1,
+        1
+      ]
+    }
+  ],
+  "rows": 2916,
+  "different": 1312,
+  "targets": 134,
+  "different_on_target": 0
+}

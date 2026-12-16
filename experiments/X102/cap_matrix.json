@@ -1,0 +1,138 @@
+{
+  "degree": 175,
+  "rough_composites": 359,
+  "primes": 247,
+  "extra_block": [
+    [
+      2002,
+      2006
+    ],
+    [
+      2001,
+      2019
+    ]
+  ],
+  "threshold": 4,
+  "rows": [
+    {
+      "case": "deleted-diagonal",
+      "mode": "all",
+      "dims": [
+        247,
+        247
+      ],
+      "sum_D": 60762,
+      "peak": "60762/62825"
+    },
+    {
+      "case": "deleted-diagonal",
+      "mode": "matching",
+      "dims": [
+        247,
+        247
+      ],
+      "sum_D": 2,
+      "peak": "1/359"
+    },
+    {
+      "case": "deleted-diagonal",
+      "mode": "alternating",
+      "dims": [
+        247,
+        247
+      ],
+      "sum_D": 0,
+      "peak": "0"
+    },
+    {
+      "case": "deleted-diagonal",
+      "mode": "random",
+      "dims": [
+        247,
+        247
+      ],
+      "sum_D": -124,
+      "peak": "39/359"
+    },
+    {
+      "case": "include-diagonal",
+      "mode": "all",
+      "dims": [
+        247,
+        247
+      ],
+      "sum_D": 61009,
+      "peak": "61009/62825"
+    },
+    {
+      "case": "include-diagonal",
+      "mode": "matching",
+      "dims": [
+        247,
+        247
+      ],
+      "sum_D": 1,
+      "peak": "1/359"
+    },
+    {
+      "case": "include-diagonal",
+      "mode": "alternating",
+      "dims": [
+        247,
+        247
+      ],
+      "sum_D": 0,
+      "peak": "0"
+    },
+    {
+      "case": "include-diagonal",
+      "mode": "random",
+      "dims": [
+        247,
+        247
+      ],
+      "sum_D": -210,
+      "peak": "43/359"
+    },
+    {
+      "case": "disjoint-prime-sets",
+      "mode": "all",
+      "dims": [
+        113,
+        134
+      ],
+      "sum_D": 15142,
+      "peak": "134/359"
+    },
+    {
+      "case": "disjoint-prime-sets",
+      "mode": "matching",
+      "dims": [
+        113,
+        134
+      ],
+      "sum_D": 2,
+      "peak": "1/359"
+    },
+    {
+      "case": "disjoint-prime-sets",
+      "mode": "alternating",
+      "dims": [
+        113,
+        134
+      ],
+      "sum_D": 0,
+      "peak": "0"
+    },
+    {
+      "case": "disjoint-prime-sets",
+      "mode": "random",
+      "dims": [
+        113,
+        134
+      ],
+      "sum_D": 112,
+      "peak": "34/359"
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+{
+  "trials": 676,
+  "examples": [
+    {
+      "M": 3,
+      "E": [
+        2
+      ],
+      "d": 2,
+      "U": 2,
+      "V": 1,
+      "marginal": true,
+      "full": false,
+      "success": "1"
+    },
+    {
+      "M": 5,
+      "E": [
+        4
+      ],
+      "d": 2,
+      "U": 2,
+      "V": 1,
+      "marginal": false,
+      "full": false,
+      "success": "2/3"
+    },
+    {
+      "M": 15,
+      "E": [
+        14
+      ],
+      "d": 2,
+      "U": 2,
+      "V": 1,
+      "marginal": false,
+      "full": false,
+      "success": "1"
+    },
+    {
+      "M": 21,
+      "E": [
+        20
+      ],
+      "d": 2,
+      "U": 2,
+      "V": 1,
+      "marginal": false,
+      "full": false,
+      "success": "1"
+    },
+    {
+      "M": 35,
+      "E": [
+        34
+      ],
+      "d": 2,
+      "U": 2,
+      "V": 1,
+      "marginal": false,
+      "full": false,
+      "success": "11/15"
+    },
+    {
+      "M": 105,
+      "E": [
+        104
+      ],
+      "d": 2,
+      "U": 2,
+      "V": 1,
+      "marginal": false,
+      "full": false,
+      "success": "1"
+    },
+    {
+      "M": 385,
+      "E": [
+        384
+      ],
+      "d": 2,
+      "U": 2,
+      "V": 1,
+      "marginal": false,
+      "full": false,
+      "success": "103/135"
+    }
+  ],
+  "product_tests": 416,
+  "physical": {
+    "N": 1000006,
+    "Z": 100,
+    "rows": 873,
+    "count_by_k_nmod3_OmegaN": {
+      "(1, 1, 1)": 640,
+      "(1, 1, 2)": 33,
+      "(2, 2, 1)": 197,
+      "(2, 2, 2)": 3
+    },
+    "examples": [
+      {
+        "N": 1000006,
+        "p": 200183,
+        "n": 15091,
+        "B": 53,
+        "marks": [
+          53
+        ],
+        "omega_n": 1
+      },
+      {
+        "N": 1000006,
+        "p": 202409,
+        "n": 15049,
+        "B": 53,
+        "marks": [
+          53
+        ],
+        "omega_n": 2
+      },
+      {
+        "N": 1000006,
+        "p": 205421,
+        "n": 14447,
+        "B": 55,
+        "marks": [
+          5,
+          11
+        ],
+        "omega_n": 1
+      },
+      {
+        "N": 1000006,
+        "p": 252611,
+        "n": 13589,
+        "B": 55,
+        "marks": [
+          5,
+          11
+        ],
+        "omega_n": 2
+      }
+    ]
+  }
+}
