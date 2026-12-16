@@ -1,0 +1,50 @@
+[
+  {
+    "title": "Deterministic one-third mean time from short descriptions of the scalar tests",
+    "url": "https://raw.githubusercontent.com/gldanoob/int-fac/2b406e74ae68e4df1e401a34724b6bb50148b336/research/cogentic-universal-score-sampler.md",
+    "part": "A common trial space；The elementary test family；Few original inputs miss any elementary expectation，第 10–41 行",
+    "note": "取整数盒、两场的标记数、得分系数总变差、强度为 exp(O(V)) 的全局例外数。该稿用 GUV 并对所有测试取并集。本文的短平移处理每个模数下的条件均值，末段对手针对从参数到避开的推论。"
+  },
+  {
+    "title": "A deterministic conditional score for Cogentic's two polynomial fields",
+    "url": "https://raw.githubusercontent.com/gldanoob/int-fac/2b406e74ae68e4df1e401a34724b6bb50148b336/research/cogentic-conditional-score.md",
+    "part": "A computable nonnegative score；Fixing the two fields，第 5–36 行",
+    "note": "采用质量项 64(Ĉ−1)²、乘积标记和根行同余的分解。原文给 P<1 的充分性，故本文构造 P≥1 的类只证明得分门槛会失效。"
+  },
+  {
+    "title": "Deterministic factoring at the two-thirds scale from the Cogentic extractor",
+    "url": "https://raw.githubusercontent.com/gldanoob/int-fac/2b406e74ae68e4df1e401a34724b6bb50148b336/research/cogentic-deterministic-two-thirds.md",
+    "part": "第 13–30、36、57–67 行，固定参数、网格及质量均值",
+    "note": "取重定参数后的网格筛、每个单点均干净、近邻和 ℓ² 外的干净双点公式、P₀ 与 c_d 的尺度。原文控制总质量，本文再用二阶表的逐格非负下界推出任意预定位置子集的集中。"
+  },
+  {
+    "title": "Unconditional Deterministic Subexponential Factoring and Nonresidues",
+    "url": "https://github.com/google-research/google-research/blob/4a7bc8ab0bc770e71a259b7966c500496b99010a/cogentic_research_papers/deterministic_factoring_l34/paper.pdf",
+    "part": "§8 首项与网格，Lemma 8.2(2)，§9.2 的 γ 乘积，Lemma 9.5(2)，§10 首段的 π₀ 和 w_eq。实读本轮 cogentic.txt 的 822、850–868、879–912、1383–1400、1981–2019、2097–2116 行。",
+    "note": "采用原文公式的结构，参数和误差用 gldanoob 重定版。原文的根行条件限于带内。这里在带外固定一个根，另用真实直积格和碰撞计数处理条件二阶矩。"
+  },
+  {
+    "title": "Uniform squarefree smooth windows in the deterministic Cogentic construction",
+    "url": "https://raw.githubusercontent.com/gldanoob/int-fac/2b406e74ae68e4df1e401a34724b6bb50148b336/research/cogentic-dirichlet-smooth-windows.md",
+    "part": "An individual character estimate，式 (1) 及第 4–20 行",
+    "note": "采用 Dirichlet GRH 下允许删掉多项式个素数的非主特征欧拉积界。有限区间用 X100/windows/LIFT.md §2 的截断 Perron。两标记直积格上的同状态比较由本文给出。"
+  },
+  {
+    "title": "Unbalanced Expanders and Randomness Extractors from Parvaresh–Vardy Codes",
+    "url": "https://eccc.weizmann.ac.il/report/2006/134/revision/1/download/",
+    "part": "Revision 1，Theorems 4.17、4.19，Remark 4.22 与脚注 4",
+    "note": "采用强提取器版本，去掉输出中的种子后联合分布仍接近均匀。预先按居中余数压缩与随后按种子异或是本文的对照构造。"
+  },
+  {
+    "title": "Approximate common divisors via lattices",
+    "url": "https://arxiv.org/pdf/1108.2714",
+    "part": "§5 Theorem 5，第 13 页，m=1 的无条件情形",
+    "note": "对单个一次首一式 A₀+z，已知精确倍数 x，宽 x^{o(1)} 的区间内寻找 ≥x^β 的约数。只用单变量定理，所找的约数是整个原输入。"
+  },
+  {
+    "title": "254A, Notes 4: Some sieve theory",
+    "url": "https://terrytao.wordpress.com/2015/01/21/254a-notes-4-some-sieve-theory/",
+    "part": "Lemma 17、Corollary 19 及其后双线性式筛例",
+    "note": "仅在无建议的平方差例中使用固定维数二的基本筛。前文的联合整除位比较允许 H^{1−δ} 条仿射式，另用有序差分截断和有限素数集合的质量估计。"
+  }
+]

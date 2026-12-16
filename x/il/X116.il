@@ -1,0 +1,10 @@
+> X116 : 同一张偏移表贯穿全部层，只需互素数对在指定短余数段里相消 | fact:X116-move.shift | src:experiments/X116/prior/direction.md
+> X116 : 两个相邻长步长把个别剩余类的要求换成两种有符号面积，小格只需平均 | fact:X116-move.grid | src:experiments/X116/independent/DECISION.md
+> X116 : 四个短平移在所有起点上同时修正大模数的同余条件均值 | fact:X116-move.local | src:experiments/X116/opponent/CUT.md
+> X116 : 固定截距的真切片可以几乎全部得分不合格，放开截距后质量项集中 | fact:X116-move.slice | src:experiments/X116/opponent/CUT.md
+> X116 : 按二元多项式的根数把频率分组，组内先相加，组间绝对和的界直接给出幂表异或的代价 | fact:X116-move.root | src:experiments/X116/POWER.md
+> X116 : 读出短线性递推就能拒绝整张异或表而只损失指数小的随机成功率 | fact:X116-move.reject | src:experiments/X116/POWER.md
+> X116 : 验证器在少数改字处全部失败会使生成多项式有高重零点，取值码先造出频率空带 | fact:X116-move.ball | src:experiments/X116/BALL.md
+> X116 : 按真实词的字典序取整可在布尔判据上逼近系数平方和的锋利下界 | fact:X116-move.edge | src:experiments/X116/BALL.md
+> X116 : 对每道题只要对数负幂比例的有偏素数权达标，便能恢复全正估计。短平移均方下反过来也成立 | fact:X116-move.bias | src:experiments/X116/DRIFT.md
+> X116 : 一般乘性权多项式中，从随机赋权恢复全正结论的均值门槛达到对数负幂 | fact:X116-move.threshold | src:experiments/X116/DRIFT.md

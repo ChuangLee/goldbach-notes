@@ -2549,3 +2549,7 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 ### [B] X114 · 整张素数表中的相消，bus 434
 
 [推过] [互素组的最疏格](../experiments/X114/SHAPE.md)把全域同胞类估计化成一个实数的单边上界。[删法门槛](../experiments/X114/ROBUST.md)按改权的加权质量定。[有限重算](../experiments/X114/independent/DECISION.md)另给一条不看长窗真值的工作假设。下一步移动访问位置。
+
+### [B] X116 · 允许例外与微偏向，bus 437
+
+[推过] [小比例有偏赋权](../experiments/X116/DRIFT.md)可恢复真实短平移均方。[四维短表](../experiments/X116/opponent/CUT.md)修正大模数条件均值。另有[相邻步长](../experiments/X116/independent/DECISION.md)、[按根数分组](../experiments/X116/POWER.md)和[少量改字](../experiments/X116/BALL.md)三条确定性路线。下一次追真实残差在引入偏向时的首次增长。

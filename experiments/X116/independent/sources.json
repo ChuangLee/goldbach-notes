@@ -1,0 +1,32 @@
+[
+  {
+    "title": "Uniform squarefree smooth windows in the deterministic Cogentic construction",
+    "url": "https://github.com/gldanoob/int-fac/blob/2b406e74ae68e4df1e401a34724b6bb50148b336/research/cogentic-dirichlet-smooth-windows.md#L4-L21",
+    "part": "An individual character estimate，式 (1) 和其后的非主特征结论",
+    "note": "直接使用 Dirichlet GRH 下的单特征输入，沿项目 X100 LIFT §2 的 Perron 截断与正交求全体余数二阶矩。相邻方格内所有行有同一截区间，故大方格可以直接用。"
+  },
+  {
+    "title": "Deterministic one-third mean time from short descriptions of the scalar tests",
+    "url": "https://github.com/gldanoob/int-fac/blob/2b406e74ae68e4df1e401a34724b6bb50148b336/research/cogentic-universal-score-sampler.md#L21-L35",
+    "part": "整数标记、根条件、系数绝对和界，第 21–35 行",
+    "note": "每场至多两次标记，根模数由有界个小素数给出，单项描述长 O(V)。本轮据此只需控制两组二斜率投影后的面积总和。"
+  },
+  {
+    "title": "Smooth numbers with few non-zero binary digits",
+    "url": "https://arxiv.org/pdf/2212.10209#page=2",
+    "part": "Hauck 与 Shparlinski，Theorem 1.1 及其后对短特征和方法的说明",
+    "note": "原文给零位多的奇光滑整数存在性。本轮要求固定等差地址和整带中两个二进位符号的平均，非任取数字位置。"
+  },
+  {
+    "title": "Smooth numbers in arithmetic progressions to large moduli",
+    "url": "https://doi.org/10.1112/S0010437X2500747X",
+    "part": "Pascadi，Theorem 1.1，模数 q≤x^(66/107−ε) 的平均及其固定余数条件",
+    "note": "直接阅读 Cambridge PDF。定理对模数求和，本轮每层固定模数，在相邻余数 c+ds 上取有符号和，读数不同。"
+  },
+  {
+    "title": "Bounding the Additive Energy of Smooth Numbers",
+    "url": "https://arxiv.org/pdf/2612.05935#page=1",
+    "part": "Harper、Matthiesen、Shparlinski 摘要及第一页的加法能量问题",
+    "note": "全局四元加法关系的上界可作对照。其目标包括处理对数光滑区间，不能据此控制这里固定步长和真实短行的符号。"
+  }
+]

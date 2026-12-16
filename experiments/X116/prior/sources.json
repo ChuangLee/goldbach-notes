@@ -1,0 +1,110 @@
+[
+  {
+    "title": "gldanoob, Deterministic one-third mean time from short descriptions of the scalar tests",
+    "url": "https://github.com/gldanoob/int-fac/blob/2b406e74ae68e4df1e401a34724b6bb50148b336/research/cogentic-universal-score-sampler.md#L31-L48",
+    "part": "第 31–48 行，得分总变差、Few original inputs miss any elementary expectation、通用建议",
+    "note": "一个好主串支持给定位长以下的所有模数与目标，种子因目标而异。坏主串数至多 exp(O(V))，单靠这个计数不能把任意一小撮倍数都排除在坏集外。"
+  },
+  {
+    "title": "Zhiyuan Yang, Smooth numbers in simultaneous arithmetic progressions",
+    "url": "https://arxiv.org/pdf/2611.01522#page=3",
+    "part": "2026 年 11 月版，定理 1.1、1.3，第 3–4 页",
+    "note": "定理 1.1 在相同整数上放两个同余，再对模数平均。定理 1.3 对固定 a 的模数平均可到 x^(153/256−ε)。这里固定一个偶模数，短等差段由余数组成，统计两个互素数的符号。"
+  },
+  {
+    "title": "Ryan O’Donnell, Analysis of Boolean Functions",
+    "url": "https://arxiv.org/pdf/2105.10386#page=262",
+    "part": "§9.5 定理 9.21，第 262 页",
+    "note": "符号多项式的 L^q 范数至多为 L² 范数乘 (q−1)^(度数/2)。在真实互素对上乘随机素数符号后使用，不能直接选取全正号。"
+  },
+  {
+    "title": "OpenAI, Exact derandomization of logarithmic space, L = RL = BPL",
+    "url": "https://raw.githubusercontent.com/openai/math/main/preprints/Exact-Derandomization-of-Logarithmic-Space-L-equals-RL-equals-BPL-September-23-2026/build/sections/compiler.tex",
+    "part": "编译器原始 TeX，第 69–95 行，fresh fair bits 及 one-way read-only random-tape convention",
+    "note": "每一步取新币。可选的单向随机带只缓存当前格。反复访问同一串所有位置的操作不能免费计入该编译器。"
+  },
+  {
+    "title": "OpenAI, Mathematical manuscripts, families 103 and 112",
+    "url": "https://github.com/openai/math/blob/main/CONTENTS.md#L2353-L2361",
+    "part": "目录第 2186–2194、2353–2361 行，另读 107、108、109 摘要",
+    "note": "核到 #112 给出了深度三 OR–AND–OR 的准确最坏情形下界。带检测包含多模数加权和与阈值，这一结果没有直接提供所需的小误差相关界。"
+  },
+  {
+    "title": "Minglong Qin, Penghui Yao, Mingnan Zhao, Haigang Zhou, Fooling Thresholds of Halfspaces",
+    "url": "https://arxiv.org/pdf/2609.21329#page=30",
+    "part": "定理 1.1、5.11，特别是第 30 页的 κ 与误差指数",
+    "note": "种子长度上界含 δ^(−2−2ε) 和 κ^(6+2ε)。代入单项精度 exp(−CH) 时，即使 κ 很小，该保证也未把种子长度压进目标。"
+  },
+  {
+    "title": "Gil Cohen, Tal Yankovitz, Nearly Optimal High-Density Hitting Sets for Low-Degree Polynomials",
+    "url": "https://eccc.weizmann.ac.il/report/2026/357/",
+    "part": "ECCC TR26-357，2026 年 12 月 2 日，报告页摘要",
+    "note": "在 F₂ 上为任意非零低次多项式构造高密度命中集，种长接近 d log n。带内素因子个数和原扰动比特上的 F₂ 次数需分别处理。下载页未能打开，使用摘要。"
+  },
+  {
+    "title": "Gil Cohen, Noam Goldgraber, Optimal PRGs for Low-Degree Polynomials over Polynomial-Size Fields",
+    "url": "https://arxiv.org/pdf/2602.10030#page=1",
+    "part": "摘要与 §1，域大小约为 d 的四次幂",
+    "note": "适用同一个有限域上的低次多项式，未直接给混合素数模数整除门的低次表示。"
+  },
+  {
+    "title": "Optimal Bitwise Pseudorandom Generators for Modular Sums Modulo Every Fixed Integer",
+    "url": "https://eccc.weizmann.ac.il/report/2026/130/",
+    "part": "ECCC TR26-130，报告页摘要，固定模数 M",
+    "note": "单个固定 M 上的线性和近似与全带中随输入增长的许多模数、其后再判阈值的量词不同。"
+  },
+  {
+    "title": "Jiatu Li, Tianqi Yang, Generalized Range Avoidance, Collision Avoidance, and Reductions",
+    "url": "https://arxiv.org/pdf/2612.15900#page=1",
+    "part": "2026 年 12 月 9 日版，摘要及第 5 页定理 1",
+    "note": "研究 CollisionAvoid 与 Avoid 间的归约，包括带 NP 访问的情形。坏主串的个数界本身没有给出高效像集枚举或无预言机的确定性求补算法。"
+  },
+  {
+    "title": "OpenAI, VP and VNP are different",
+    "url": "https://raw.githubusercontent.com/openai/math/main/preprints/VP-and-VNP-are-different-November-23-2026/README.md",
+    "part": "2026 年 11 月 23 日稿 README，第 3–7 行及后续强化说明",
+    "note": "结论涉及形式多项式的算术电路。这里还需在布尔输入上构造小误差命中，直接换用算术电路下界缺少这一转换。"
+  },
+  {
+    "title": "Tejasvi Singh Tomar, Lower bounds for inner product and Kronecker powers: composite moduli, threshold gates, and linear circuits of every depth",
+    "url": "https://arxiv.org/pdf/2612.00720#page=1",
+    "part": "摘要及 §1.1，区分无条件结果和以 OpenAI 预印本为条件的部分",
+    "note": "顶门取固定模数和下层受限制时有强的准确计算下界。该结论不直接覆盖多模数阈值与接近指数小的平均相关。"
+  },
+  {
+    "title": "Fooling Low-Degree Polynomials: PRGs with Optimal Dependence on Input Length and Expander Walks",
+    "url": "https://eccc.weizmann.ac.il/report/2026/243/",
+    "part": "ECCC TR26-243 报告页摘要",
+    "note": "针对低次 F₂ 多项式，与带内素因子稀疏度控制的门数不同。"
+  },
+  {
+    "title": "Pseudorandom Bits for Low-Degree Modular Polynomials",
+    "url": "https://eccc.weizmann.ac.il/report/2026/251/",
+    "part": "ECCC TR26-251 报告页摘要",
+    "note": "种长上界含 2^O(dm²)，对固定次数与固定模数有效，未直接控制本题全部模数。"
+  },
+  {
+    "title": "A Little Derandomization Goes a Long Way: Unconditional Circuit Lower Bounds using Low-Degree PIT",
+    "url": "https://eccc.weizmann.ac.il/report/2026/313/",
+    "part": "ECCC TR26-313 报告页摘要",
+    "note": "NE 的强布尔下界与算术分离二择一。不能仅凭算术分离选中第一项。"
+  },
+  {
+    "title": "Trading Time, Space, and Alternations: General Plasticity for Algorithms from Hardness of Range Avoidance",
+    "url": "https://eccc.weizmann.ac.il/report/2026/233/",
+    "part": "ECCC TR26-233 报告页摘要与假设说明",
+    "note": "资源转换使用 Range Avoidance 的复杂性假设。没有从少量例外直接提取好主串。"
+  },
+  {
+    "title": "Improved Error Reduction for Weighted PRGs",
+    "url": "https://eccc.weizmann.ac.il/report/2026/064/",
+    "part": "ECCC TR26-064 报告页摘要",
+    "note": "起点为只读一次的分支程序，当前重复读取同一扰动串仍需其他变换。"
+  },
+  {
+    "title": "Exponential Lower Bounds for Non-Commutative Circuits",
+    "url": "https://eccc.weizmann.ac.il/report/2026/359/",
+    "part": "ECCC TR26-359 报告页摘要",
+    "note": "研究非交换算术电路的指数下界，未给本题布尔验证器的伪随机性。"
+  }
+]
