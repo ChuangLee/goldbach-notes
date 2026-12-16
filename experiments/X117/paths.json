@@ -1,0 +1,59 @@
+{
+  "id": "X117",
+  "status": "推过",
+  "scale": {
+    "L": "log X",
+    "z": "log L",
+    "D": "(L/z)^(1/3)",
+    "H": "D*z",
+    "V": "D*H"
+  },
+  "scope": "almost all N in [X,2X], also balanced semiprimes",
+  "fields": [
+    "distinct primitive irreducible f,g",
+    "N divides nonzero resultant",
+    "d,e <= C*D",
+    "v,w log heights <= C*V"
+  ],
+  "relation": "true nonzero squares on both sides, t distinct primitive linear factors of height exp(o(H))",
+  "budget": "B=(d+1)v+(e+1)w",
+  "lower": [
+    [
+      "HEIGHT.md",
+      "t>=1",
+      "B>L+C*V"
+    ],
+    [
+      "HEIGHT.md",
+      "1<=t<=A*D^2",
+      "B>=(2-o(1))*L"
+    ],
+    [
+      "prior/direction.md",
+      "1<=t<=A*D",
+      "(d-h)_+ v+(e-h)_+ w >= (2-o(1))*L for h=floor((t-1)/2)"
+    ],
+    [
+      "independent/DECISION.md",
+      "t=1, 1-X, root exp(O(V)), d,e>=2",
+      "each >= 2L-O(V)"
+    ]
+  ],
+  "upper": {
+    "input": "known balanced factors p,q",
+    "file": "independent/DECISION.md",
+    "row": [
+      1,
+      1
+    ],
+    "free": "2L+O(V)",
+    "small_root_nonlinear": "4L+O(V)",
+    "read": "gcd(N,Res(J1,J2)) via rational polynomial factoring in poly(L)"
+  },
+  "other": [
+    "opponent/CUT.md",
+    "irreducible high degree rows, fixed family of small dictionaries or prescribed prime support"
+  ],
+  "cost": "height bound, time only if enumerating full box",
+  "next": "mixed local signs, coarse aggregate"
+}

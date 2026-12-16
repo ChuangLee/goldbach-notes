@@ -1,0 +1,38 @@
+[
+  {
+    "title": "Factoring polynomials with rational coefficients",
+    "url": "https://pub.math.leidenuniv.nl/~lenstrahw/PUBLICATIONS/1982f/art.pdf#page=4",
+    "part": "A. K. Lenstra、H. W. Lenstra Jr. 与 L. Lovász，p. 518 命题 (1.12) 及开篇的多项式分解结论",
+    "note": "独立的 2d 个短方向只用来界定整格的 LLL 基长度。整格模 9 可逆使局部条件得以同时实现。逆向读出时用有理多项式分解。"
+  },
+  {
+    "title": "Irreducible compositions of degree two polynomials over finite fields have regular structure",
+    "url": "https://arxiv.org/pdf/1701.06040#page=3",
+    "part": "§3.1，Lemma 3.1，Capelli’s Lemma",
+    "note": "复合多项式的不可约判据对一般域成立。这里把 1−α 的域内平方根直接写进 J，再由 J(Y)J(−Y) 约回原域。"
+  },
+  {
+    "title": "Bounds on Factors in Z[x]",
+    "url": "https://arxiv.org/pdf/0904.3057#page=4",
+    "part": "John Abbott，第 4 页 Mahler 测度、乘法性和二范数上界",
+    "note": "利用两个反射因子的 Mahler 测度相同，系数高度在指数主项上开平方。用于分别计数受限小根和自由公共根。"
+  },
+  {
+    "title": "Prime polynomials in short intervals and in arithmetic progressions",
+    "url": "https://arxiv.org/pdf/1302.0625#page=4",
+    "part": "Bank、Bary-Soroker 与 Rosenzweig，§2.2 式 (3)",
+    "note": "小根补充只需经典函数域等差列公式。模多项式 Y²−T₀ 固定为二次，单位余类来自整数范数非零并选择不整除此范数的小素数。"
+  },
+  {
+    "title": "Rigorous Analysis of a Randomised Number Field Sieve",
+    "url": "https://arxiv.org/pdf/1805.08873#page=6",
+    "part": "Lee 与 Venkatesan，Theorem 2.6，§6 对代数开方障碍的讨论及第 34–35 页的证明",
+    "note": "数域筛的关系提取给平方同余。本构造预先选择能分裂的局部号，给出单列的容量上界，不提供未知因子时的关系搜寻。"
+  },
+  {
+    "title": "Bounds for moments of cubic and quartic Dirichlet L-functions",
+    "url": "https://arxiv.org/pdf/2104.09909#page=4",
+    "part": "Gao 与 Zhao，Lemma 2.2 式 (2.3)",
+    "note": "初版用 Dirichlet GRH 的素数特征和界找小的共同 d 次幂素数。现取同一陪集中的 s,t 并令 c=s t^(d−1)，总费用仍合格，最终构造无须 GRH。"
+  }
+]

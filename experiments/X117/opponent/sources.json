@@ -1,0 +1,38 @@
+[
+  {
+    "title": "Laurent Grémy, Higher-dimensional sieving for the number field sieve algorithms",
+    "url": "https://msp.org/obs/2019/2-1/obs-v2-n1-p17-s.pdf",
+    "part": "§§2B1–2C，第 277–279 页",
+    "note": "高维筛以次数 μ 的多项式作为关系，两侧按理想分解。文中对象为有限域离散对数，含塔式数域。这里至多处理有理系数的一元行，目标为整数分解的真平方。"
+  },
+  {
+    "title": "Pavol Zajac, Remarks on the NFS complexity",
+    "url": "https://eprint.iacr.org/2008/064.pdf",
+    "part": "§5，Sieving higher dimensions，第 7–8 页",
+    "note": "原文论及更高次的取值、首项与高度对范数的影响及可约行拆分。原文是启发式的离散对数应用，这里不假定范数有独立光滑概率，且保留任意剩余次数的素理想。"
+  },
+  {
+    "title": "Emmanuel Thomé, CSE291-14, The Number Field Sieve, lecture 6",
+    "url": "https://cseweb.ucsd.edu/~ethome/teaching/2022-cse-291-14/slides/cse-291-14-lecture-06.pdf",
+    "part": "第 25–27 张，Important caveat for non-monic f；Summary of the information we have",
+    "note": "J=(1,α)⁻¹ 为整理想，其范数是首项绝对值。本文将之用于任意次数的行，再换到行自身的域，在最大整环直接处理共用素理想。"
+  },
+  {
+    "title": "Gregory S. Call and Joseph H. Silverman, Canonical heights on varieties with morphisms",
+    "url": "https://www.numdam.org/item/CM_1993__89_2_163_0.pdf",
+    "part": "§3 开头的族条件、式 (23)–(24)、Theorem 3.1，印刷第 177–180 页",
+    "note": "在一般光滑射影参数底上比较纤维典范高与总空间高，误差受参数高线性控制。固定次数双覆叠族取对称射影嵌入的倍二映射，通用纤维的拉回等于四倍，差支持在边界。此处不把不同次数族的常数看成一致。"
+  },
+  {
+    "title": "Andrew Snowden, Lecture 4, Abelian varieties (algebraic theory)",
+    "url": "https://websites.umich.edu/asnowden/teaching/2013/679/L04.html",
+    "part": "The Mordell–Weil theorem，Kummer 正合列及膨胀限制部分",
+    "note": "二下降在坏素数与二以上以外无分歧。原讲义证明有限性，本文应用固定次数分裂域、类数及 S 单位估计取得对数秩界。"
+  },
+  {
+    "title": "Fabien Pazuki and Martin Widmer, Bertini and Northcott",
+    "url": "https://www.ma.rhul.ac.uk/mwidmer/Publications/Bertini-Northcott.pdf",
+    "part": "§1，式 (1) 及后续两项不等式的说明",
+    "note": "交叉核对经典二下降型秩界与坏约化素数积的关系。本文直接使用坏素数和固定次 Jacobian 的二扭点分裂域，不需要通过 Faltings 高再转一遍。"
+  }
+]

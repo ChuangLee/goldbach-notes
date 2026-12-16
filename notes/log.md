@@ -2553,3 +2553,7 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 ### [B] X116 · 允许例外与微偏向，bus 437
 
 [推过] [小比例有偏赋权](../experiments/X116/DRIFT.md)可恢复真实短平移均方。[四维短表](../experiments/X116/opponent/CUT.md)修正大模数条件均值。另有[相邻步长](../experiments/X116/independent/DECISION.md)、[按根数分组](../experiments/X116/POWER.md)和[少量改字](../experiments/X116/BALL.md)三条确定性路线。下一次追真实残差在引入偏向时的首次增长。
+
+### [B] X117 · 平方关系的系数预算，bus 440
+
+[推过] [两场自由选取](../experiments/X117/HEIGHT.md)仍有三分之一次幂的行高障碍。[双覆盖](../experiments/X117/prior/direction.md)把亏格直接从自由度扣除。[两份输入或四份的构造](../experiments/X117/independent/DECISION.md)用已知因子。[高次行](../experiments/X117/opponent/CUT.md)在行定义的数域计价。下一轮读局部符号合成的一个粗量。

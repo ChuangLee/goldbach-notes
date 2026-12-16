@@ -1,0 +1,68 @@
+[
+  {
+    "title": "Buggenhout, Cluckers, Salberger, Santens, Vermeulen, Serre's question on thin sets in projective space",
+    "url": "https://arxiv.org/pdf/2506.13471#page=4",
+    "part": "v2，第 3–4 页，§1.1，定理 1.1",
+    "note": "有理点在准有限支配覆盖的像上，覆盖度至少 5 时高度至多 M 的投影点数为 O_f(M^n)。对称幂双覆盖的度是 2^d，d≥3 时取 n=d，常数依赖覆盖。"
+  },
+  {
+    "title": "Bonolis, Santens, Woo, Integral points on thin sets of type II: a Galois-group-dependent polynomial sieve",
+    "url": "https://arxiv.org/pdf/2612.18231#page=1",
+    "part": "v1，第 1–2 页，摘要、引言及定理 1.1",
+    "note": "统计首一多项式特化后带给定次数因子的仿射薄集。通用提示是固定方程下省接近一个高度幂，量词和本题的随次数变动的射影双覆盖不同。"
+  },
+  {
+    "title": "Poonen, Schaefer, Explicit descent for Jacobians of cyclic covers of the projective line",
+    "url": "https://math.mit.edu/~poonen/papers/descent.pdf#page=2",
+    "part": "第 1–2 页引言，§11 第 23 页关于 (x−T) 的核",
+    "note": "引言回溯奇次超椭圆曲线的显式二下降。正文用有理分歧点和 Weil 配对重新给出所需注入，并分别计算每个分量的平方类支持。"
+  },
+  {
+    "title": "Poonen, Weak Mordell-Weil theorem",
+    "url": "https://math.mit.edu/~poonen/f01/weakmw.pdf#page=8",
+    "part": "第 7–9 页，定理 2 证明提纲和有理二挠例子",
+    "note": "标准 Kummer 下降在全部坏处之外不分歧。若每个分量都支付全部坏素数会多一个亏格因子。"
+  },
+  {
+    "title": "Jef Laga, Jack A. Thorne, Kummers, spinors, and heights",
+    "url": "https://arxiv.org/pdf/2507.06865#page=19",
+    "part": "§3.2 引理 3.2–3.3，§5.1 定理 5.3–5.4 及其证明，PDF 第 19–20、46–49 页",
+    "note": "约化除子的唯一性包括约化纤维。所读局部高度比较从奇次首一整模型出发。正文用原有理分歧坐标和二挠定标排掉好素数处的垂直因子，不依赖固定亏格的隐常数。"
+  },
+  {
+    "title": "J. Bernatska, General derivative Thomae formula for singular half-periods",
+    "url": "https://arxiv.org/pdf/1904.09333#page=5",
+    "part": "§2.4 特征与分划，第 5 页，§2.6 第一 Thomae 定理式 (13)，第 7 页",
+    "note": "分歧值子集给出半特征及原点消失阶。非零 theta 常数四次方的比由两组 Vandermonde 积给出，至多差根单位。"
+  },
+  {
+    "title": "NIST Digital Library of Mathematical Functions, §21.6 Products",
+    "url": "https://dlmf.nist.gov/21.6.E7",
+    "part": "§21.6(i) Riemann identity，式 21.6.4、21.6.7",
+    "note": "四个变量经过 Hadamard 矩阵除以 2 的乘积公式，特征和为零保证变换仍落在半特征中。用于同一射影向量的两条高度不等式。"
+  },
+  {
+    "title": "Alexander Bobenko, Compact Riemann Surfaces",
+    "url": "https://page.math.tu-berlin.de/~bobenko/Lehre/Skripte/RS.pdf#page=74",
+    "part": "第 7 章，定理 7.3，PDF 第 74 页",
+    "note": "theta 函数限制到基曲线时，若非恒零则恰有 g 个带重零点。正文用在 Abel 单点的初始高度。"
+  },
+  {
+    "title": "Jordi Guàrdia, Jacobian nullwerte and algebraic equations",
+    "url": "https://pub.math.leidenuniv.nl/~stevenhagenp/CMpapers/Guardia.pdf#page=4",
+    "part": "第 115–116 页，定理 2.1、2.2",
+    "note": "Abel 像与 theta 除子的平移关系及 Riemann 奇点定理，核对由分歧点构成的二挠平移上的零点重数。"
+  },
+  {
+    "title": "David Holmes, An Arakelov-Theoretic Approach to Naïve Heights on Hyperelliptic Jacobians",
+    "url": "https://arxiv.org/pdf/1207.5948#page=22",
+    "part": "引言及第 19–22 页引理 30–36、定理 37",
+    "note": "从规范高度推约化投影多项式的高度，有依曲线可计算的误差。逐系数数点还会多付亏格，本文用高阶消失分离好约化后的点。"
+  },
+  {
+    "title": "OpenAI, Hilbert's tenth problem over the rational numbers, §4 Height",
+    "url": "https://github.com/openai/math/blob/main/preprints/Hilberts-tenth-problem-over-the-rational-numbers-September-24-2026/build/sections/04-height.tex#L373-L411",
+    "part": "04-height.tex 第 373–411 行，theta-null map 与 Pazuki 高度比较",
+    "note": "通过固定模曲线覆盖上 theta-null 向量高度控制参数高度。这里需要的是随亏格变动、每个 Jacobian 内点的统一计数，使用不同的分量及约化估计。"
+  }
+]
