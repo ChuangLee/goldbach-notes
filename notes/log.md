@@ -2413,3 +2413,7 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 ### [A] R25 · 困难地图，bus 373
 
 [指针] [分类与事实](../x/kg/surveys/R25-difficulty.json)。
+
+### 2026-12-16 [B] X87 · 两端同时命中，bus 368、374
+
+[推过] [三阶恢复](../experiments/X87/RESULTS.md) · [两尺度](../experiments/X87/SCALES.md) · [独立复核](../x/kg/research-X87.md)。任意内窗按短素因子集合分组，三阶以内的整数计数恢复整个联合分布。[数值] 四对四见证保全部二阶及两边完整边际。另在 8394750 的 72000 行窗口，补一个三项汇总即可消去所有二阶同值子表的双素差。逐行半长读数本身藏有素性，余项的解析估计仍缺。此处仅归档本次验证，X89 原暂停状态保留。复演用 `python3 -B experiments/X87/check.py` 和 `python3 -B experiments/X87/scales.py`。

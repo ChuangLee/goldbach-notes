@@ -1,0 +1,159 @@
+{
+  "id": "X87-joint",
+  "date": "2026-12-16",
+  "question": "只有整除命中总量，固定和的两端需要几项同时命中才能恢复双素数？",
+  "targets": [
+    "X87",
+    "X51",
+    "X73",
+    "rev:R0"
+  ],
+  "aliases": [
+    "联合分布",
+    "高阶边际",
+    "布尔交换",
+    "三标签",
+    "同一地址",
+    "divisibility",
+    "t-trade",
+    "binomial convolution",
+    "joint moments",
+    "两尺度"
+  ],
+  "queries": [
+    "Gijswijt Moree Besser short Mobius Q(n) parity",
+    "Toth Haukkanen binomial convolution",
+    "GKKK-trades",
+    "Goldbach divisor joint moments truncated divisor sums parity problem fixed sum short divisors product sieve weights",
+    "trades short divisors inclusion matrices integer reconstruction t-wise marginals number theory sieve pair sums"
+  ],
+  "scope": "固定公开地址集、右端 N−x、带侧别的整除标签、任意未知子表。与逐行输入、按比例误差、主尺度渐近分开。",
+  "next": "冻结。若重开，在 X89 高层检查新汇总对反例的分离度和可证误差，先去掉逐行素性。",
+  "facts": [
+    {
+      "id": "inverse",
+      "grade": "推过",
+      "relation": "local",
+      "statement": "至多三标签整系数恢复两端可见素数支持的联合分布。两边各自取值比小于二时恢复完整签名分布。",
+      "locator": "RESULTS §§1–2, decoder.py",
+      "sources": [
+        "kg:research-X87",
+        "fact:X51-locks.two"
+      ]
+    },
+    {
+      "id": "cube",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "同一余类固定和，两端二阶及全部单边统计仍分不清四对四。平方自由见证另有九对九。",
+      "locator": "RESULTS §§3–4, checks.json",
+      "sources": [
+        "paper:GKKK-trades",
+        "kg:research-X87",
+        "fact:X51-locks.fail"
+      ]
+    },
+    {
+      "id": "pooled",
+      "grade": "数值",
+      "relation": "local",
+      "statement": "在 N=8394750 指定窗口的二阶零空间中，3ΔG+2ΔC=0，补一项覆盖 10877 个地址的总量即可。",
+      "locator": "RESULTS §4, check.py peel",
+      "sources": [
+        "kg:research-X87"
+      ]
+    },
+    {
+      "id": "scale",
+      "grade": "推过",
+      "relation": "boundary",
+      "statement": "半长门加固定尺度倍增给逐行 3T8−T64≤2G。半长门模二本身识素。",
+      "locator": "SCALES，例 1.2 命题 1，定理 2.4 注 2.5，式 (13)",
+      "sources": [
+        "paper:X87-gm",
+        "paper:X87-bm",
+        "paper:X87-th",
+        "paper:X87-oe",
+        "kg:research-X87"
+      ]
+    },
+    {
+      "id": "cost",
+      "grade": "数值",
+      "relation": "boundary",
+      "statement": "硬半长门在两个真窗下给正数，删净双素后转负。逐行可读取的总量仍需统一估计。",
+      "locator": "scales.json, SCALES",
+      "sources": [
+        "kg:research-X87",
+        "fact:X89-pause.remainder"
+      ]
+    },
+    {
+      "id": "prior",
+      "grade": "灵感",
+      "relation": "lead",
+      "statement": "截断筛平方、互补与平方根筛限是不同的输入。关联条目来自既有登记、分路复核和题录，未当作固定和定理。",
+      "locator": "reading_log、reading_notes",
+      "sources": [
+        "paper:X50-gpy",
+        "paper:X54-t9",
+        "paper:X51-src-AqC",
+        "paper:X87-lead-1",
+        "paper:X87-lead-2",
+        "paper:X87-lead-3",
+        "paper:X87-lead-4",
+        "paper:X87-lead-5",
+        "paper:X87-lead-6",
+        "paper:X87-lead-7",
+        "paper:X87-lead-8",
+        "paper:X87-lead-9",
+        "paper:X87-lead-10",
+        "paper:X87-lead-11",
+        "paper:X87-lead-12",
+        "paper:X87-lead-13",
+        "paper:X87-lead-14"
+      ]
+    }
+  ],
+  "reading_log": {
+    "read": [
+      "paper:X87-gm",
+      "paper:X87-bm",
+      "paper:X87-th",
+      "paper:X87-oe"
+    ],
+    "reused": [
+      "paper:GKKK-trades",
+      "paper:X50-gpy",
+      "paper:X54-t9",
+      "paper:X51-src-AqC"
+    ],
+    "pending": [
+      "paper:X87-lead-1",
+      "paper:X87-lead-2",
+      "paper:X87-lead-3",
+      "paper:X87-lead-4",
+      "paper:X87-lead-5",
+      "paper:X87-lead-6",
+      "paper:X87-lead-7",
+      "paper:X87-lead-8",
+      "paper:X87-lead-9",
+      "paper:X87-lead-10",
+      "paper:X87-lead-11",
+      "paper:X87-lead-12",
+      "paper:X87-lead-13",
+      "paper:X87-lead-14"
+    ]
+  },
+  "reading_notes": {
+    "excluded": [
+      "交换的一般最小体积不提供真算术实现。",
+      "单边线性互补不能直接估计双端联合平方矩。",
+      "检索片段不作为论文结论。"
+    ],
+    "pending": [
+      "一般三阶逆的完整前例与主尺度下界。",
+      "高层有号余项的可估计投影。"
+    ]
+  }
+}

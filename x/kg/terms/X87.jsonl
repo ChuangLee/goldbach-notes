@@ -1,0 +1,6 @@
+["term:real87","json",[],"两个中心的真实地址、整逆与低阶冲突",{"file":"experiments/X87/checks.json","sha256":"c75b96598e9c1afff0ac1b9d9a62a6bb93f17b288e88281aedbb97d2ebfbf65a"},null,["X87"]]
+["term:pooled87","take",["term:real87"],"单个混合标签与多行汇总的实际覆盖",["cubes",1,"added"],"汇总项数与输出数分开计价",["X87"]]
+["term:pivot87","take",["term:real87"],"删除唯一命中的二阶标签后，目标还剩几个自由度",["cubes",1,"peel"],null,["X87"]]
+["term:minimum87","take",["term:real87"],"给全体二阶和完整左右边际仍会失手的最小整数例",["cubes",0],null,["X87"]]
+["term:radii87","json",[],"同一行两个尺度的非负权与删除控制",{"file":"experiments/X87/scales.json","sha256":"54497c075b861c33ff3fc8df12693347266536c468006a16b7d008623c3de977"},null,["X87"]]
+["term:scale87","take",["term:radii87"],"二尺度界、零双素对照和直接计数",["scores"],"硬半长门的奇偶已经读回素性",["X87"]]
