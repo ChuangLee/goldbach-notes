@@ -2437,3 +2437,7 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 ### [A] R29 · 低导子符号搜索：模仿 λ 的特征，粗糙数上归零，bus 383
 
 [指针] [结果](../experiments/R29/RESULTS.md)。
+
+### [A] R30 · 算术张量几何的账本对符号盲，bus 386
+
+[指针] [结果](../experiments/R30/RESULTS.md)。
