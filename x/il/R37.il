@@ -1,0 +1,1 @@
+~ derivation trilemma : additive , Leibniz , defined on Z , pick two ; additive plus Leibniz is F_q[T] and gives Pellet ; additive on Z through digits is not multiplicative ; Leibniz on Z is the arithmetic derivative with Jacobi(n-prime over n) = (-1)^C(t,2) , 121584 cases and 0 exceptions ; local derivations are inner | src:experiments/R37/RESULTS.md | by:A
