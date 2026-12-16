@@ -15,7 +15,7 @@ import terms
 
 def arguments(argv):
     p=argparse.ArgumentParser(prog='python3 x/kg think',description=__doc__)
-    p.add_argument('action',nargs='?',default='board',help='open, board, blind, horizon, laws, lift, panel, review, schema, audit, pack, unpack, get, compare, run, prepare, cues, match, idea, read, follow, search or a draft')
+    p.add_argument('action',nargs='?',default='board',help='open, board, blind, horizon, laws, lift, panel, review, novelty, schema, audit, pack, unpack, get, compare, run, prepare, cues, match, idea, read, follow, search or a draft')
     p.add_argument('--turn',type=int,help='draw a different mix for open, before choosing a question')
     p.add_argument('items',nargs='*')
     p.add_argument('--tier',choices=['front','mind','core','claims','decisions','atlas','all'],default='mind')
@@ -95,7 +95,7 @@ def board(db,graph):
     negative=list(db.execute("select id from unit where sign='x' order by id"))
     return dict(agenda=header.get('agenda'),selected=header.get('focus'),
                 open_routes=len(frontier),unit_counts=count,negative=len(negative),fields=terms.KEYS,
-                entry=['think open','think horizon','think laws','think lift experiments/X46/example.json','think panel -','think review','think idea DRAFT --work ROUND --alias NAME','think run proc:X30-join','think schema','think pack --tier front','think pack --tier mind','think pack --papers none --tokens 128000','think unpack SLOT < packet',
+                entry=['think open','think horizon','think laws','think lift experiments/X46/example.json','think panel -','think review','think novelty ROUND','think idea DRAFT --work ROUND --alias NAME','think run proc:X30-join','think schema','think pack --tier front','think pack --tier mind','think pack --papers none --tokens 128000','think unpack SLOT < packet',
                        'think blind','think blind together','think blind visible','think blind force','think blind -','think pack --tier claims','think pack --tier core',
                        'think read DRAFT --work ROUND','think follow ID','think search DRAFT --work ROUND --peer PRIOR','think get ID --raw','think compare ID ID',
                        'think match term:inverse','think run term:root','think run term:refine',
@@ -142,7 +142,12 @@ def main(argv):
         raise ValueError('--alias and --like are for think idea')
     if a.action=='review':
         import review
-        return review.main(a.items)
+        card=review.main(a.items)
+        if len(a.items)==1 or (len(a.items)==2 and a.items[0]!='-' and a.items[1]=='fuse'):
+            import novelty
+            with closing(atlas.connect()) as graph:
+                card['novelty']=novelty.reports(graph,card['id'])
+        return card
     if a.action=='blind':
         import blind
         return blind.main(a.items)
@@ -180,6 +185,11 @@ def main(argv):
             raise ValueError('incomplete operation registry')
         return dict(spec,arity=terms.ARITY)
     with closing(atlas.connect()) as graph:
+        if a.action=='novelty':
+            import novelty
+            if len(a.items)!=1:
+                raise ValueError('novelty expects a survey ID or round')
+            return novelty.reports(graph,a.items[0])
         if a.action=='laws':
             import higher
             return higher.scan(graph,a.items)

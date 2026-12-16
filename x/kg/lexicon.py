@@ -382,3 +382,66 @@ def encoder():
     except ImportError as exc:
         raise ValueError('token pricing requires tiktoken and o200k_base. Plain think pack and unpack use the standard library.') from exc
     return tiktoken.get_encoding('o200k_base')
+
+
+def shrink(data, protect=False):
+    """Byte-only fallback for full packets. Use the existing one-pass dictionary."""
+    from collections import Counter
+    # Keys absent from the source make the substitution reversible even when a
+    # literal contains tabs, punctuation or an address-looking string.
+    used = set(data)
+    glyphs = (chr(c) for lo,hi in ((0x100,0x800),(0x3400,0x4dc0))
+              for c in range(lo,hi) if chr(c) not in used and unicodedata.bidirectional(chr(c)) == 'L'
+              and unicodedata.category(chr(c))[0] in 'LN')
+    table = []
+    protected = list(segments(data.split('\n'), True)) if protect else None
+    body = '\n'.join(v for a,v,b in protected) if protect else data
+    for width, slots in [(32, 320), (18, 640), (9, 1060), (5, 1360), (3, 1560), (2, 1500)]:
+        counts = Counter(body[i:i+width] for i in range(len(body)-width+1))
+        candidates = []
+        for word, n in counts.items():
+            if n < 3 or '\n' in word or any(c not in used for c in word):
+                continue
+            size = len(word.encode())
+            gain = (size-3)*n-size-4
+            if gain > 0:
+                candidates.append((-gain, word))
+        if not candidates:
+            continue
+        words = {w for _,w in sorted(candidates)[:slots]}
+        # Count the non-overlapping occurrences before paying for each symbol.
+        def parts():
+            i = 0
+            while i+width <= len(body):
+                w = body[i:i+width]
+                if w in words:
+                    yield i, w
+                    i += width
+                else:
+                    i += 1
+        count = Counter(w for i,w in parts())
+        sub = {}
+        for w,n in count.items():
+            size = len(w.encode())
+            if (size-3)*n > size+4:
+                marker = next(glyphs, None)
+                if not marker:
+                    break
+                sub[w] = marker
+                table.append((marker,w))
+        out = []
+        start = 0
+        for i,w in parts():
+            if w in sub:
+                out.extend((body[start:i],sub[w]))
+                start = i+width
+        body = ''.join(out)+body[start:]
+    if protected is not None:
+        body = '\n'.join(a+v+b for (a,_,b),v in zip(protected,body.split('\n')))
+    head = dict(format='mind-dict/1', size=len(table), width=1,
+                decode='Replace the first character by the remaining text, once, for every key.',
+                sha256=hashlib.sha256(data.encode()).hexdigest())
+    packed = '!'+terms.code(head)+'\n'+''.join(c+s+'\n' for c,s in table)+body
+    if expand(packed) != data:
+        raise ValueError('byte dictionary failed roundtrip')
+    return packed if len(packed.encode()) < len(data.encode()) else data

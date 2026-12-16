@@ -1,0 +1,3874 @@
+{
+ "note": "一次检索会返回多个无关网页。下表保存检索组、定位过的原文与分路逐卡说明。原文查阅以 access 为准，未用命中数作新颖性推断。",
+ "direct": [
+  [
+   "start1",
+   {
+    "open": [
+     {
+      "ref_id": "https://web.mit.edu/pcappell/www/pubs/Layden19.pdf"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/1706.02445"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/0906.2527"
+     },
+     {
+      "ref_id": "https://eccc.weizmann.ac.il/report/2015/182/revision/1/download/"
+     }
+    ]
+   }
+  ],
+  [
+   "start2",
+   {
+    "search_query": [
+     {
+      "q": "sieve theory parity barrier duality polynomials indistinguishability by low degree secret sharing moment matching goldbach additive primes linear programming witnesses optimality 2026 Ford Maynard"
+     },
+     {
+      "q": "sieve parity phenomenon quantum error correction polynomials t-wise indistinguishability orthogonal arrays trades sieve low degree approximation parity barrier optimal sieve weights extremal distributions"
+     },
+     {
+      "q": "parity problem sieve Selberg dual linear programming extremal sequences weights deficit approximation theory sieves ford maynard optimal sieve bounds example arxiv 2026"
+     }
+    ]
+   }
+  ],
+  [
+   "start3",
+   {
+    "search_query": [
+     {
+      "q": "approximation theory dual polynomial construct quantum error correcting codes secret sharing same low moments metrology Hahn Banach weighted L1 error decoding through correctable errors tradeoff distribution"
+     },
+     {
+      "q": "quantum metrology ancilla free diagonal codes optimal approximation Chebyshev uniform bounded probabilities amplitude constrained moment extension Hamiltonian Lindblad span 2026"
+     },
+     {
+      "q": "quantum error correcting codes orthogonal arrays combinatorial trades signed measures moment equal low degree approximate secret sharing moment matching"
+     }
+    ]
+   }
+  ],
+  [
+   "start4",
+   {
+    "search_query": [
+     {
+      "q": "weighted arithmetic linear sieve parity problem extremal sequences duality maximal bias exact linear programming via moment constraints Krein L infinity weights arithmetic sieve parity barrier Goldbach 2026 arxiv optimal"
+     },
+     {
+      "q": "approximation theory moment constraints exact equivalence k-wise indistinguishability secret sharing multiparty communication Hamiltonian Lindblad subspace resource theoretic comparison experiments one shot decision theory generalized optimal recovery"
+     }
+    ]
+   }
+  ],
+  [
+   "m1",
+   {
+    "search_query": [
+     {
+      "q": "\"minimum cost\" flow \"matroid\" minimum weight packing circuits regular matroids max flow min cut minimum cost augmenting curves Hoffmann shortest paths"
+     },
+     {
+      "q": "sensitivity of min-cost flow shortest path parametric network minimum L1 norm data disclosure two dimensional contingency table capacity constraints minimum cost attacker"
+     },
+     {
+      "q": "regular matroid \"minimum cost\" flow s-t path cycle packing duality gap length girth cocircuit bottleneck"
+     }
+    ]
+   }
+  ],
+  [
+   "m2",
+   {
+    "search_query": [
+     {
+      "q": "conductor product codes Schur product orthogonal dual star powers code product of codes Castelnous Randriambololona inequalities Mathews Mihalczyk"
+     },
+     {
+      "q": "\"higher order\" graded secret sharing product Schur powers conductor algebra codes parity check readouts"
+     }
+    ]
+   }
+  ],
+  [
+   "m3",
+   {
+    "search_query": [
+     {
+      "q": "rank-one additive grid of positive matrices normalized Hermitian affine embedding simplex product Segre quantum graph complexity realisable operator systems projectors"
+     },
+     {
+      "q": "\"Complexity and capacity\" operator systems quantum channel noncommutative graph Choi rank Levene realization minimal Kraus dimension diagonal statistical model"
+     },
+     {
+      "q": "\"rank-one\" affine image \"product of simplices\" PSD quantum states polytope convex hull Bloch sphere"
+     }
+    ]
+   }
+  ],
+  [
+   "m4",
+   {
+    "search_query": [
+     {
+      "q": "combinatorial trades dual Hahn Banach k-wise indistinguishability polynomials secret sharing KL ancilla codes quantum metrology masked problem local tests conditions stabilizer codes"
+     },
+     {
+      "q": "joint marginals distances total variation duality quantum error correction optimal recovery indistinguishable graph cycle codes girth Chebyshev approximation transportation"
+     }
+    ]
+   }
+  ],
+  [
+   "cp",
+   {
+    "find": [
+     {
+      "ref_id": "https://arxiv.org/pdf/1710.06456",
+      "pattern": "Proposition IV.7"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/1710.06456",
+      "pattern": "complexity of an operator system"
+     },
+     {
+      "ref_id": "https://web.mit.edu/pcappell/www/pubs/Layden19.pdf",
+      "pattern": "span"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/0906.2527",
+      "pattern": "Lemma 2"
+     }
+    ]
+   }
+  ],
+  [
+   "chprior",
+   {
+    "search_query": [
+     {
+      "q": "\"complexity\" \"operator systems\" γ(S) minimum semidefinite rank Levene Paulsen Todorov diagonal operator systems quantum channel output dimension minimal noncommutative graph bound"
+     },
+     {
+      "q": "\"quantum complexity\" \"diagonal\" operator system \"rank\" Levene Paulsen quantum channel noncommutative graph 2026 gamma diagonal subspace latest Arxiv"
+     },
+     {
+      "q": "\"operator system\" \"realization\" noncommutative graph minimum dimension tracial rank Gram block minimum positive matrices maximal commutative graph gamma Paulsen Cartesian product quantum error correction"
+     }
+    ]
+   }
+  ],
+  [
+   "flowtext",
+   {
+    "find": [
+     {
+      "ref_id": "https://www.academia.edu/12915711/Models_and_algorithms_for_the_2_dimensional_cell_suppression_problem_in_statistical_disclosure_control",
+      "pattern": "incremental network"
+     },
+     {
+      "ref_id": "https://www.roeglin.org/publications/SODA13.pdf",
+      "pattern": "Lemma 4.2"
+     },
+     {
+      "ref_id": "https://www.tdp.cat/issues21/tdp.a459a22.pdf",
+      "pattern": "controlled tabular adjustment"
+     },
+     {
+      "ref_id": "https://cs-www.cs.yale.edu/publications/techreports/tr326.pdf",
+      "pattern": "Theorem 6"
+     }
+    ]
+   }
+  ],
+  [
+   "readcodes",
+   {
+    "find": [
+     {
+      "ref_id": "https://arxiv.org/pdf/1509.06802",
+      "pattern": "Theorem 6.1"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/1101.1803",
+      "pattern": "Theorem 9"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/1204.0992",
+      "pattern": "Theorem 4"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/1401.3146",
+      "pattern": "Example 18"
+     }
+    ]
+   }
+  ],
+  [
+   "readorigins",
+   {
+    "find": [
+     {
+      "ref_id": "https://eccc.weizmann.ac.il/report/2015/182/revision/1/download/",
+      "pattern": "Theorem 1.2"
+     },
+     {
+      "ref_id": "https://web.mit.edu/pcappell/www/pubs/Layden19.pdf",
+      "pattern": "Theorem 1"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/1706.02445",
+      "pattern": "Theorem 1"
+     },
+     {
+      "ref_id": "https://foucart.github.io/publi/OR_Uncertainty_v2.pdf",
+      "pattern": "Theorem 4"
+     }
+    ]
+   }
+  ],
+  [
+   "h1",
+   {
+    "search_query": [
+     {
+      "q": "\"unique linear dependence\" \"rank-one\" POVM frames Hermitian matrices conic positive dependence Hilbert dimension quantum tomography minimal informationally complete POVMs signed linear dependency prescribed rates"
+     },
+     {
+      "q": "\"rank one\" \"quantum\" \"operator systems\" prescribed linear relation projectors frames rescaling minimally dependent outer products full spark scalable frame prescribed weights POVM"
+     },
+     {
+      "q": "full spark linearly independent outer products Parseval frames fixed first row POVM prescribed probability vector scale moment balanced quantum ensembles real"
+     }
+    ]
+   }
+  ],
+  [
+   "h2",
+   {
+    "search_query": [
+     {
+      "q": "minimal dependent set rank-one Hermitian operators projectors full spark \"circuit\" POVM tensor matroids separable operators linearly independent product vectors prescribed coefficients negative positive"
+     },
+     {
+      "q": "\"scalable frames\" \"minimal\" outer products linear dependence generic POVMs rank one designated vector Gram Schur squared rank frames scaling polytope"
+     },
+     {
+      "q": "quantum observables rank-one extremal POVM prescribed ranks rank-1 normalized non-zero graph Tr gamma codimension one operator system Choi rank diagonal"
+     }
+    ]
+   }
+  ],
+  [
+   "h3",
+   {
+    "search_query": [
+     {
+      "q": "\"operator system\" \"codimension one\" \"quantum\" complexity γ(S) rank noncommutative graph Levene Paulsen Todorov quantum channels hyperplane diagonal rank noncommutative graph"
+     },
+     {
+      "q": "\"prescribed\" extremal POVM rank-1 weights probability state prescribed probabilities tight frames two measurements distinct quantum partitions state estimation"
+     },
+     {
+      "q": "rank one minimal linear dependence frames operator system Schur products hyperplane Dirac measure irreducible orthogonal rank self-orthogonal codes geometric points circuits quadratic Veronese"
+     }
+    ]
+   }
+  ],
+  [
+   "h4",
+   {
+    "search_query": [
+     {
+      "q": "realization circuit points Veronese variety rank one matrices Minimal dependence Segre circuits sizes 2r r^2+1 rank one decompositions arbitrary coefficients complex Hermitian"
+     },
+     {
+      "q": "simultaneous quantum measurements two rank one extremal POVMs informationally complete span r squared 2 basis tomography complementary existence rank-one effects applied to state"
+     }
+    ]
+   }
+  ],
+  [
+   "h5",
+   {
+    "search_query": [
+     {
+      "q": "\"Hyperplane\" \"operator system\" channel complexity abelian diagonal DSW rank \"quantum\" minrank PSD Levene quantum graph Toeplitz arxiv"
+     },
+     {
+      "q": "inverse problem Schur square of codes hyperplanes MDS code prescribed Schur square product dual code conductors quotient existence random self-orthogonal codes"
+     }
+    ]
+   }
+  ],
+  [
+   "povm",
+   {
+    "find": [
+     {
+      "ref_id": "https://arxiv.org/pdf/2612.01360",
+      "pattern": "Theorem 1"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/1301.7292",
+      "pattern": "linearly independent"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/1508.02266",
+      "pattern": "linear dependence"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/2606.24349",
+      "pattern": "Theorem 1"
+     }
+    ]
+   }
+  ],
+  [
+   "povm2",
+   {
+    "open": [
+     {
+      "ref_id": "https://arxiv.org/pdf/2612.01360"
+     },
+     {
+      "ref_id": "https://arxiv.org/abs/2612.01360"
+     }
+    ]
+   }
+  ],
+  [
+   "q1",
+   {
+    "search_query": [
+     {
+      "q": "\"operator system\" \"moment curve\" gamma quantum complexity tracial lowest rank quantum channel independent diagonal \"Levene\" Bloch sphere quadratic polynomials"
+     },
+     {
+      "q": "quantum channel orthogonal representations minimum rank \"moment curve\" affine map convex polygon density matrices pure images moment polygon quantum complexity POVM"
+     },
+     {
+      "q": "polynomial \"Bloch sphere\" \"parabola\" affine maps convex polygons pure states informational completeness quantum channels pairwise summation argument"
+     }
+    ]
+   }
+  ],
+  [
+   "q2",
+   {
+    "search_query": [
+     {
+      "q": "known theorems affine embedding polygon unit ball ellipsoid through four vertices parabola cyclic polytope optimal contact Delaunay minimal enclosing sphere circumscribed ellipse"
+     },
+     {
+      "q": "\"ellipsoid\" through \"four\" vertices consecutive polygon cyclic polytope points parabola conic enclosing min rank psd constraint"
+     },
+     {
+      "q": "maximizing number of pure states affine quantum measurements matrix convex hull affine rank 1 channel extreme density moment curve ellipsoid polynomial"
+     }
+    ]
+   }
+  ],
+  [
+   "q3",
+   {
+    "search_query": [
+     {
+      "q": "Rado independent transversal vector subspace dimension representatives theorem pdf independent representatives vector spaces Rado theorem 1942"
+     },
+     {
+      "q": "positive univariate polynomials sum of squares positive definite gram matrix interior sos cone theorem relative interior positive definite SOS spectral factorization positive quartic"
+     }
+    ]
+   }
+  ],
+  [
+   "q4",
+   {
+    "search_query": [
+     {
+      "q": "quantum extremal measurements rank problem flagged instruments Hexagonmath measurements arxiv \"rank problem\" extreme complex quantum observables 2026 \"flagged\""
+     },
+     {
+      "q": "\"The rank problem for extreme complex quantum observables and flagged instruments\" journal Dec 2026 arxiv solution"
+     }
+    ]
+   }
+  ],
+  [
+   "hex",
+   {
+    "open": [
+     {
+      "ref_id": "https://hexagonmath.org/pdf/2612.01360v1"
+     },
+     {
+      "ref_id": "https://aixiv.online/abs/2612.03968"
+     },
+     {
+      "ref_id": "https://mathoverflow.net/questions/443133/linearly-independent-vectors-from-a-family-of-subspaces/443138"
+     }
+    ]
+   }
+  ],
+  [
+   "rrado",
+   {
+    "find": [
+     {
+      "ref_id": "https://arxiv.org/pdf/2507.10937",
+      "pattern": "Theorem 1.6"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/quant-ph/9909020",
+      "pattern": "Theorem 3"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/1104.4886",
+      "pattern": "Proposition 4"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/1809.09935",
+      "pattern": "Theorem 1"
+     }
+    ]
+   }
+  ],
+  [
+   "rmin",
+   {
+    "search_query": [
+     {
+      "q": "\"minimal bases\" polynomial matrices rational subspace column reduced theorem Forney rank all lambda degree sum polynomial left inverse grade d compound matrix zeros Smith form elementary divisors"
+     },
+     {
+      "q": "\"positive\" sum squares polynomial rank factoring unit norm univariate complex Han Papp polynomial matrix SOS factorization Hermite Biehler interlacing Re Im roots strictly upper half plane rational"
+     }
+    ]
+   }
+  ],
+  [
+   "rpol",
+   {
+    "search_query": [
+     {
+      "q": "\"operator systems\" \"Reed-Solomon\" quantum graphs Levene Paulsen minimum channel output dimension diagonal Veronese codewords complexity quantum independence number"
+     },
+     {
+      "q": "quantum channel \"operator system\" rank moment matrices polynomial curve rank trigonometric \"minimal\" Hilbert output polynomial hyperplanes positivity extreme points polytopes"
+     },
+     {
+      "q": "\"operator system\" \"moment curve\" quantum complexity gamma rank polynomial graph Levene Paulsen operator systems 2026 capacity bounds channel diagonal norm graph"
+     }
+    ]
+   }
+  ],
+  [
+   "rbridge",
+   {
+    "search_query": [
+     {
+      "q": "\"Lindblad span\" moment matching Hamiltonian degree maximum likelihood quantum polynomial error correction higher power Lindblad span diagonal polynomial hamiltonian classical information Hermite quantum Fisher signal"
+     },
+     {
+      "q": "\"moment matching\" \"error correction\" quantum metrology polynomial approximation codes error correcting moment constraints optimal qubit sensor Layden ancilla-free binomial codes"
+     },
+     {
+      "q": "quantum error correction optimal metrology code orthogonal polynomials moment matching channel moment matching independent secret sharing distributions construction dual polynomial Reed Solomon"
+     }
+    ]
+   }
+  ],
+  [
+   "rstar",
+   {
+    "search_query": [
+     {
+      "q": "\"The conductor\" \"Schur product\" code orthogonal conductor C D formula arxiv squared codes Schur product code"
+     },
+     {
+      "q": "\"Schur product\" code \"conductor\" dual code algebra secret sharing product conductor C D perpendicular"
+     }
+    ]
+   }
+  ],
+  [
+   "rsieve",
+   {
+    "search_query": [
+     {
+      "q": "Ford Maynard The limitation of sieve methods optimal sieves parity upper bound lower bound sequence theorem arxiv 2026 optimality of sieves Type I II prime correlations Goldbach"
+     },
+     {
+      "q": "Goldbach lower bound Selberg linear program twin prime parity obstruction bounded weights conditions worst case indistinguishable Liouville 2026 arxiv parity problem"
+     }
+    ]
+   }
+  ],
+  [
+   "mread1",
+   {
+    "find": [
+     {
+      "ref_id": "https://arxiv.org/pdf/2312.00676",
+      "pattern": "Theorem 3.11."
+     },
+     {
+      "ref_id": "https://gauss.uc3m.es/fdopico/papers/simax2014.pdf",
+      "pattern": "Theorem 2.14"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/math/0605678",
+      "pattern": "Theorem 5.1"
+     },
+     {
+      "ref_id": "https://ems.press/content/serial-article-files/52329",
+      "pattern": "Theorem 2.5"
+     }
+    ]
+   }
+  ],
+  [
+   "mread2",
+   {
+    "find": [
+     {
+      "ref_id": "https://arxiv.org/pdf/2407.14368",
+      "pattern": "parity problem"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/2609.12087",
+      "pattern": "operator systems"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/2612.22790",
+      "pattern": "conductor"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/2609.16226",
+      "pattern": "metrology"
+     }
+    ]
+   }
+  ],
+  [
+   "mread3",
+   {
+    "find": [
+     {
+      "ref_id": "https://arxiv.org/pdf/1710.06456",
+      "pattern": "Proposition IV.5."
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/quant-ph/9604034",
+      "pattern": "Theorem 3.2."
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/1301.7292",
+      "pattern": "Theorem 2.1."
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/1809.09935",
+      "pattern": "Adding"
+     }
+    ]
+   }
+  ],
+  [
+   "mread4",
+   {
+    "find": [
+     {
+      "ref_id": "https://www.roeglin.org/publications/SODA13.pdf",
+      "pattern": "Lemma 4.2."
+     },
+     {
+      "ref_id": "https://www.tdp.cat/issues21/tdp.a459a22.pdf",
+      "pattern": "(5)"
+     },
+     {
+      "ref_id": "https://arinaldo.github.io/papers/IMA_final.pdf",
+      "pattern": "moves"
+     },
+     {
+      "ref_id": "https://www.cs.toronto.edu/tss/files/papers/book.pdf",
+      "pattern": "prize-collecting vertex cover"
+     }
+    ]
+   }
+  ],
+  [
+   "mread5",
+   {
+    "find": [
+     {
+      "ref_id": "https://arxiv.org/pdf/2609.05201",
+      "pattern": "Theorem 1.6."
+     },
+     {
+      "ref_id": "https://www.cse.cuhk.edu.hk/~cslui/PUBLICATION/RANDOM.2023.43.pdf",
+      "pattern": "Theorem 2"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/2008.11998",
+      "pattern": "Theorem 1."
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/1706.02445",
+      "pattern": "(36)"
+     }
+    ]
+   }
+  ],
+  [
+   "cdual",
+   {
+    "find": [
+     {
+      "ref_id": "https://theses.fr/2018SACLX095/abes",
+      "pattern": "Proposition 4.5."
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/1312.0022",
+      "pattern": "D⊥"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/2302.07018",
+      "pattern": "Theorem 2.4"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/2511.19247",
+      "pattern": "rank"
+     }
+    ]
+   }
+  ],
+  [
+   "gridlit",
+   {
+    "search_query": [
+     {
+      "q": "\"quantum complexity\" operator systems \"diagonal\" Levene Paulsen Todorov \"gamma\" output dimension example operator spaces direct sums tensor products"
+     },
+     {
+      "q": "\"complexity and capacity bounds for quantum channels\" noncommutative graphs diagonal quantum complexity codimension one maximal abelian subspace Levene Todorov rank theorem 2026"
+     },
+     {
+      "q": "\"quantum complexity\" \"operator system\" minimum rank grid classical quantum channels commutative diagonal matrix rank gamma(S) noncommutative graph parameter n"
+     }
+    ]
+   }
+  ],
+  [
+   "purlit",
+   {
+    "search_query": [
+     {
+      "q": "moment curve qubit realizations \"pure states\" quantum convex embedding cyclic polytopes rank constraints affine statistical experiment spectrahedra positive semidefinite information projection"
+     },
+     {
+      "q": "\"cyclic polytopes\" matrix convex \"quantum\" purity faces Vandermonde pure states ranks operator system minimum total rank polynomial matrix positive semiconductor collinear"
+     },
+     {
+      "q": "\"pure-state\" embeddings probabilistic theories quantum convex state polytopes rank-one affine maps classical simplex quantum state embedding probabilistic realization spectrahedra"
+     }
+    ]
+   }
+  ],
+  [
+   "onelit",
+   {
+    "search_query": [
+     {
+      "q": "\"circuits\" affine dependence \"pure states\" rank-one projections Hermitian projectors signatures positive circuits scalable frames quantum ensembles two decompositions probability distributions"
+     },
+     {
+      "q": "\"minimal dependence\" rank-one hermitian matrices collection pure projections equal sums two POVMs linearly independent frames partition quantum measurement circuit prescribed marginal probability"
+     },
+     {
+      "q": "\"ensemble\" \"rank-one\" circuit ensemble probabilities independent POVM pair intersection informationally complete quantum state tomography two ensemble common density matrix operator systems blind direction"
+     }
+    ]
+   }
+  ],
+  [
+   "plusread",
+   {
+    "open": [
+     {
+      "ref_id": "https://arxiv.org/pdf/2012.00554",
+      "lineno": 47
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/2511.19247",
+      "lineno": 36
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/2609.12087",
+      "lineno": 18
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/2312.00676",
+      "lineno": 1024
+     }
+    ]
+   }
+  ],
+  [
+   "aflow",
+   {
+    "find": [
+     {
+      "ref_id": "https://www.keisu.t.u-tokyo.ac.jp/data/2007/METR07-49.pdf",
+      "pattern": "basic move"
+     },
+     {
+      "ref_id": "https://www.academia.edu/12915711/Models_and_algorithms_for_the_2_dimensional_cell_suppression_problem_in_statistical_disclosure_control",
+      "pattern": "maximum flow"
+     },
+     {
+      "ref_id": "https://arinaldo.github.io/papers/IMA_final.pdf",
+      "pattern": "(2.1)"
+     },
+     {
+      "ref_id": "https://www.sci.brooklyn.cuny.edu/~kletenik/publications/ESA2018.pdf",
+      "pattern": "threshold"
+     }
+    ]
+   }
+  ],
+  [
+   "recheck",
+   {
+    "open": [
+     {
+      "ref_id": "https://arxiv.org/pdf/1401.3146",
+      "lineno": 295
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/1301.7292",
+      "lineno": 61
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/1809.09935",
+      "lineno": 111
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/quant-ph/9909020",
+      "lineno": 90
+     }
+    ]
+   }
+  ],
+  [
+   "recheck2",
+   {
+    "open": [
+     {
+      "ref_id": "https://arxiv.org/pdf/0906.2527",
+      "lineno": 252
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/2312.00676",
+      "lineno": 1030
+     },
+     {
+      "ref_id": "https://foucart.github.io/publi/OR_Uncertainty_v2.pdf",
+      "lineno": 414
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/2609.05201",
+      "lineno": 450
+     }
+    ]
+   }
+  ],
+  [
+   "check70",
+   {
+    "open": [
+     {
+      "ref_id": "https://arxiv.org/pdf/1508.02266",
+      "lineno": 182
+     },
+     {
+      "ref_id": "https://foucart.github.io/publi/OR_Uncertainty_v2.pdf",
+      "lineno": 720
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/2008.11998",
+      "lineno": 120
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/2609.05201",
+      "lineno": 542
+     }
+    ]
+   }
+  ],
+  [
+   "checkmore",
+   {
+    "find": [
+     {
+      "ref_id": "https://arxiv.org/pdf/1301.7292",
+      "pattern": "Theorem 3.5"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/1508.02266",
+      "pattern": "Theorem 4.13"
+     },
+     {
+      "ref_id": "https://cs-www.cs.yale.edu/publications/techreports/tr326.pdf",
+      "pattern": "Theorem 6"
+     },
+     {
+      "ref_id": "https://www.cs.toronto.edu/tss/files/papers/book.pdf",
+      "pattern": "Exercise 11.3"
+     }
+    ]
+   }
+  ],
+  [
+   "duanextra",
+   {
+    "open": [
+     {
+      "ref_id": "https://arxiv.org/pdf/2407.14368",
+      "lineno": 146
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/2008.11998",
+      "lineno": 192
+     },
+     {
+      "ref_id": "https://web.mit.edu/pcappell/www/pubs/Layden19.pdf",
+      "lineno": 245
+     }
+    ]
+   }
+  ],
+  [
+   "gauge1",
+   {
+    "search_query": [
+     {
+      "q": "\"Cuntz\" \"Q_N\" gauge action outer automorphisms integral dynamics Q_N ax+b inner automorphism projection commutant irreducible representations diagonal Masa"
+     },
+     {
+      "q": "\"The C*-algebra of the ax+b-semigroup\" Cuntz Q_N gauge action fixed point Bunce Deddens irreducible representation UHF"
+     },
+     {
+      "q": "automorphisms arithmetic dynamical systems boundary quotient integral dynamics fixed point pointwise characters automorphisms Q_N shift fixing automorphism outerness Cuntz"
+     }
+    ]
+   }
+  ],
+  [
+   "gauge2",
+   {
+    "search_query": [
+     {
+      "q": "\"Cuntz\" \"integral dynamics\" \"gauge automorphisms\" outer Cartan fixing the diagonal Cuntz-Li semigroup extensions rigidity Q2 maximal abelian"
+     },
+     {
+      "q": "site:arxiv.org outer gauge automorphisms boundary quotient algebraic dynamical systems Aiello Conti Rossi Q_N shift fixing subgroup automorphisms of Q_N"
+     },
+     {
+      "q": "site:arxiv.org Gauge automorphisms impure Cuntz ax+b N semigroup KMS time evolution outer Q_N irreducible diagonal"
+     }
+    ]
+   }
+  ],
+  [
+   "gauge3",
+   {
+    "find": [
+     {
+      "ref_id": "https://arxiv.org/pdf/1709.08839",
+      "pattern": "outer"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/1709.08839",
+      "pattern": "gauge automorphisms"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/math/0611541",
+      "pattern": "Definition 1.1."
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/1701.04033",
+      "pattern": "outer"
+     }
+    ]
+   }
+  ],
+  [
+   "fixlaw",
+   {
+    "search_query": [
+     {
+      "q": "fixed point algebra unital completely positive map faithful invariant state quantum channel fixed points multiplicative domain Choi theorem Kribs Markov Schwarz faithful state"
+     },
+     {
+      "q": "Markov kernels convex order local martingale transport irreducible components finite support minimal face barycenter martingale transport support theorem convex paving"
+     }
+    ]
+   }
+  ],
+  [
+   "markmove",
+   {
+    "search_query": [
+     {
+      "q": "Markov basis graph bipartite chordless even cycles Ohsugi Hibi toric ideal degree half chordless cycle minimal generating bipartite"
+     },
+     {
+      "q": "span of elementary moves Markov degree lattice basis Markov basis contingency table irreducible t trade permuting orthogonal designs Markov basis circuit defects"
+     }
+    ]
+   }
+  ],
+  [
+   "minanc",
+   {
+    "search_query": [
+     {
+      "q": "minimum ancilla dimension quantum error correction metrology purification orthogonal support diagonal logical states signal Lindblad ancilla cost lower bound QEC Zhou Jiang"
+     },
+     {
+      "q": "\"ancilla dimension\" \"purifications\" correctable code HNLS minimal ancilla quantum error correction Hermitian jump operators error corrected sensing optimal ancilla dimension"
+     },
+     {
+      "q": "ancilla cost quantum error corrected metrology Hamiltonian estimation purification two orthogonal states \"Lindblad span\" dimension rank minimization pure ancilla-free quantum error correction minimal ancilla"
+     }
+    ]
+   }
+  ],
+  [
+   "regpower",
+   {
+    "search_query": [
+     {
+      "q": "coding theory Schur powers conductor Hilbert function associated graded algebra finite set X projective vanishing ideal Randriambololona regularity powers parity checks"
+     },
+     {
+      "q": "\"quantum error correction\" Knill Laflamme word length error order distance confusability generated operator powers noncommutative graphs Knill Laflamme Viola abstract quantum codes filtration"
+     },
+     {
+      "q": "real-valued t trade vanishing low moments minimal support Newton identities equal moments power sums Tarry Escott over reals entropy boolean labels trade volume 2^t"
+     }
+    ]
+   }
+  ],
+  [
+   "therm",
+   {
+    "search_query": [
+     {
+      "q": "asymptotic equivalence theorem conserved charges noncommuting unitary exact commuting sublinear ancilla compact Lie quantum states same expectations asymptotic first order conversion resource theory references"
+     },
+     {
+      "q": "resource theory asymmetry pure state transformations compact lie groups asymptotically sublinear ancillary transformations same expected first moments observables conservation charges thermodynamics asymptotic equivalence non abelian exact symmetries"
+     },
+     {
+      "q": "\"asymptotic equivalence\" \"non-commuting\" conservation laws exact charge conservation compact Lie groups Baghali Khanian Winter 2026"
+     }
+    ]
+   }
+  ],
+  [
+   "charge",
+   {
+    "search_query": [
+     {
+      "q": "\"exact\" \"asymptotic equivalence\" commuting charges sublinear ancillas exact conservation laws quantum thermodynamics systems average conserved quantities Lie algebra noncommuting asymptotic equivalence arxiv 2025 2026"
+     },
+     {
+      "q": "resource theory asymmetry asymptotic convertibility pure states sublinear quantum reference frame compact Lie groups collective commutant first moments conservation laws quantum clock 2026"
+     },
+     {
+      "q": "collective Lie algebra symmetries \"conservation laws\" norm distance commutant of tensor powers quantum control Tannaka Krein commutant distance formula collective sums"
+     }
+    ]
+   }
+  ],
+  [
+   "ham",
+   {
+    "search_query": [
+     {
+      "q": "asymptotic maximum extractable work local Hamiltonian symmetry protected complete passivity Lie group compact commuting charges noncommuting conserved quantities norm distance ergotropy reference frame"
+     },
+     {
+      "q": "symmetry protected complete passivity many copies arbitrary Hamiltonian noncommuting charges asymptotic ergotropy compact group Y. Mitsuhashi T. Sagawa formula maximum work"
+     },
+     {
+      "q": "unbounded activable ergotropy maximum over initial state symmetric unitaries compact Lie symmetry tensor powers distance Hamiltonian operator norm asymptotic work extraction charge conservation"
+     }
+    ]
+   }
+  ],
+  [
+   "syma",
+   {
+    "find": [
+     {
+      "ref_id": "https://arxiv.org/pdf/1104.0018",
+      "pattern": "characteristic function"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/2103.06060",
+      "pattern": "asymptotically"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/2411.04766",
+      "pattern": "theorem 1"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/2609.11926",
+      "pattern": "Abstract"
+     }
+    ]
+   }
+  ],
+  [
+   "symb",
+   {
+    "find": [
+     {
+      "ref_id": "https://link.springer.com/content/pdf/10.1007/s00023-022-01254-1.pdf",
+      "pattern": "asymptotic equivalence"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/quant-ph/9908066",
+      "pattern": "distance"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/1312.0022",
+      "pattern": "regularity"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/math/0611541",
+      "pattern": "generated"
+     }
+    ]
+   }
+  ],
+  [
+   "symc",
+   {
+    "find": [
+     {
+      "ref_id": "https://arxiv.org/pdf/1709.08839",
+      "pattern": "Example 2.1."
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/2303.00881",
+      "pattern": "ancilla dimension"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/2504.06216",
+      "pattern": "chordless"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/2312.15758",
+      "pattern": "Theorem 2"
+     }
+    ]
+   }
+  ],
+  [
+   "tannaka",
+   {
+    "search_query": [
+     {
+      "q": "\"tensor powers\" \"Tannaka\" \"commutant\" fixed point unitaries Lie group characterized equality of commutant tensor powers normalizer general compact subgroup U(d) tensor power Tannaka duality 2010"
+     },
+     {
+      "q": "Tannaka Krein tensor invariants characterization compact subgroup of U(N) unitary group tensor powers Schur Weyl duality Doplicher Roberts dense invariant tensors Schrijver"
+     }
+    ]
+   }
+  ],
+  [
+   "graver",
+   {
+    "search_query": [
+     {
+      "q": "rational approximation finite function space optimal uniform approximation extreme annihilating measure support signed integer finite convex duality Golomb Rivlin Shapiro Haar theorem"
+     },
+     {
+      "q": "trade robustness asummability asummable threshold function Chow parameters convex integer trades coalition weighted voting Farkas characterization extreme gap trade robustness"
+     },
+     {
+      "q": "integer kernel empirical measures same sufficient statistics Markov bases Diaconis Sturmfels theorem integer toric ideals random walks fibers measures exchangeability"
+     }
+    ]
+   }
+  ],
+  [
+   "genlaws",
+   {
+    "search_query": [
+     {
+      "q": "Galois correspondence mathematical theories invariance under transformations Klein Tannaka Pol Inv preservation relational clones Galois connection theorem finite relational structures primitive positive definability"
+     },
+     {
+      "q": "counterexample guided abstraction refinement precision generation invariant theorem abstract interpretation complete shell Giacobazzi complete core counterexamples tool refinement failure knowledge prior theorem"
+     }
+    ]
+   }
+  ],
+  [
+   "symbol",
+   {
+    "search_query": [
+     {
+      "q": "\"product\" \"commutant\" symmetries quantum observables non-commuting charges algebra conserved observables local Hamiltonian preserving collective tensor product irreducible quantum control terms circuits Lie controllability"
+     },
+     {
+      "q": "\"additive conserved quantities\" quantum symmetries characterization Lie algebra sums k copies unitary charges commuting exact theorem Lie algebra compact charge von Neumann algebra"
+     }
+    ]
+   }
+  ],
+  [
+   "signroot",
+   {
+    "search_query": [
+     {
+      "q": "sign rank concept class all dichotomies VC dimension Hadamard Forster lower bound communication complexity index matrix definition arXiv sign rank"
+     },
+     {
+      "q": "orthant sign rank index matrix sign rank biased low rank approximation arbitrary row column effects dual polynomial rectangle sign rank Paturi Simon"
+     },
+     {
+      "q": "low rank separation linear maps bilinear measurements min rank separator convex hull unknown adversary dual sign rank rank one measurements supervised classifier separating matrices margin rank"
+     }
+    ]
+   }
+  ],
+  [
+   "plateau",
+   {
+    "search_query": [
+     {
+      "q": "\"best approximation\" subspace enlargement equal error Kolmogorov criterion convex hull Chebyshev approximation extreme points almost active constraints multiple functions nonlinear data dual witness plateau"
+     },
+     {
+      "q": "dual polynomial approximate degree bootstrapping pattern matrix method hard distributions conditioning restriction conditional correlation threshold degree lifting sign rank block composition k-wise symmetric distributions"
+     },
+     {
+      "q": "conditioning dual polynomial low degree indistinguishability hard core lemma pure high degree Boolean functions conditional expectation composition secret sharing martingale dual witness"
+     }
+    ]
+   }
+  ],
+  [
+   "squares",
+   {
+    "search_query": [
+     {
+      "q": "minimal support higher trade decomposition Ghorbani disjoint combinatorial designs signed hypergraphs circuits toric ideal primitive balanced hypergraphs conditional expectation hierarchy trades"
+     },
+     {
+      "q": "parity learning inability two bit marginals orthogonal arrays dual polynomials k-wise independence characterization lower bound error secret sharing Shannon"
+     },
+     {
+      "q": "\"strength\" quadratic polynomials \"rank\" signature real polynomial decomposition product of forms Schmidt rank slice rank matrix quadratic inertia"
+     }
+    ]
+   }
+  ],
+  [
+   "dil",
+   {
+    "search_query": [
+     {
+      "q": "Diliberto Straus Ismailov finite set error best approximation sums univariate functions closed bolts lightning path cycle 2 functions dual formula projection cycles approximation superposition theorem finite"
+     },
+     {
+      "q": "Kolmogorov criterion best uniform approximation finite-dimensional subspace convex hull Rockafellar norms extremal signatures approximation Rivlin Shapiro alternation dual criterion best approximation"
+     }
+    ]
+   }
+  ],
+  [
+   "zero",
+   {
+    "search_query": [
+     {
+      "q": "circuit decomposition conformal Rockafellar 1969 elementary vectors of a subspace positive dependence L1 unit ball extreme points zero vector signed support annihilator multivariate Chebyshev approximation"
+     },
+     {
+      "q": "Gordan theorem signed dual polynomial pure degree threshold degree sign rank Sherstov concept classes sign rank weak learning minimax dual characterization Forster"
+     },
+     {
+      "q": "known rank improvement low rank entrywise approximation infinity norm additive plus bilinear sign rank threshold approximation matrix affine rank under translations sign matrices lift"
+     }
+    ]
+   }
+  ],
+  [
+   "activ",
+   {
+    "search_query": [
+     {
+      "q": "\"approximation\" \"extremal\" “dual polynomials” degree growth nesting error polynomials signed measures exact plateau higher degree unchanged best approximant orthogonality product moment matrices"
+     },
+     {
+      "q": "cryptography secret sharing indistinguishability conditional distributions perfect secret sharing restriction shares conditioning projections resilient functions adversary"
+     },
+     {
+      "q": "empirical distributions test functions de Finetti exact symmetries integer multisets collisions distinguishing powers likelihood hierarchy kernels"
+     }
+    ]
+   }
+  ],
+  [
+   "readlevel",
+   {
+    "find": [
+     {
+      "ref_id": "https://arxiv.org/pdf/1503.07648",
+      "pattern": "VC dimension"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/1810.02296",
+      "pattern": "Lemma 7."
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/math/0604240",
+      "pattern": "Theorem 1"
+     },
+     {
+      "ref_id": "https://epub.uni-bayreuth.de/id/eprint/2766/1/Characterization_Threshold_Functions.pdf",
+      "pattern": "asummable"
+     }
+    ]
+   }
+  ],
+  [
+   "level2",
+   {
+    "find": [
+     {
+      "ref_id": "https://people.cs.georgetown.edu/jthaler/DualPolys.pdf",
+      "pattern": "degree"
+     },
+     {
+      "ref_id": "https://web.cs.ucla.edu/~sherstov/pdf/pattern-matrix.pdf",
+      "pattern": "dual"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/2605.01038",
+      "pattern": "abstract"
+     },
+     {
+      "ref_id": "https://profs.sci.univr.it/~giaco/abstracts/sas01.abstract.html",
+      "pattern": "counterexamples"
+     }
+    ]
+   }
+  ],
+  [
+   "ismax",
+   {
+    "find": [
+     {
+      "ref_id": "https://arxiv.org/pdf/0708.3503",
+      "pattern": "Theorem 2.8"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/0708.3503",
+      "pattern": "minimal projection cycle"
+     },
+     {
+      "ref_id": "https://people.math.ethz.ch/~hiptmair/Seminars/RAP_22/PEP87.pdf",
+      "pattern": "convex hull"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/quant-ph/0603115",
+      "pattern": "Theorem VI.1"
+     }
+    ]
+   }
+  ],
+  [
+   "readnext",
+   {
+    "open": [
+     {
+      "ref_id": "https://arxiv.org/pdf/1709.08839",
+      "lineno": 393
+     },
+     {
+      "ref_id": "https://link.springer.com/content/pdf/10.1007/s00023-022-01254-1.pdf",
+      "lineno": 368
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/2103.06060",
+      "lineno": 52
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/math/0604240",
+      "lineno": 160
+     }
+    ]
+   }
+  ],
+  [
+   "qanext",
+   {
+    "find": [
+     {
+      "ref_id": "https://arxiv.org/pdf/2609.11926",
+      "pattern": "symmetry breaking"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/2312.15758",
+      "pattern": "Theorem 1"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/2303.00881",
+      "pattern": "ancilla-free"
+     }
+    ]
+   }
+  ],
+  [
+   "wta",
+   {
+    "search_query": [
+     {
+      "q": "equivalence probabilistic automata tests traces Tzeng linear span weighted automata reachable space forward backward linear algebra observability words equality probabilities"
+     },
+     {
+      "q": "equivalence quantum Markov chains quantum Mealy automata superoperators trace equality measurement outcomes word equivalence backward reachability Li Qiu Ying"
+     },
+     {
+      "q": "quantum error correcting general noise error spaces products minimum distance Knill Laflamme Viola word length noncommutative powers"
+     }
+    ]
+   }
+  ],
+  [
+   "ml",
+   {
+    "search_query": [
+     {
+      "q": "CEGAR spurious counterexamples abstraction refinement preserving precision property original model checking Clarke abstract interpretation complete core complete shell Giacobazzi shell counterexamples origins"
+     },
+     {
+      "q": "boosting weak learning minimax any distribution there is a weak hypothesis convex combination target minimax Schapire Freund hard core lemma uniform all examples any distribution weak learning sign rank"
+     }
+    ]
+   }
+  ],
+  [
+   "gorf",
+   {
+    "search_query": [
+     {
+      "q": "\"Gorenstein\" filtered evaluation codes Cayley-Bacharach points self dual flag evaluation code residue diagonal multipliers weighted Reed Muller code self-orthogonality theorem n−r affine complete intersection"
+     },
+     {
+      "q": "\"Gorenstein\" degree \"evaluation codes\" projective finite set duality with weighted inner product affine flags zero-dimensional filtered affine algebra evaluation codes degree-compatible basis complete intersection"
+     }
+    ]
+   }
+  ],
+  [
+   "frobsplit",
+   {
+    "search_query": [
+     {
+      "q": "\"Poincaré duality\" algebra map nonzero degree injective cohomology split module target Poincare duality graded algebra transfer one top class projection formula Frobenius extensions"
+     },
+     {
+      "q": "\"Gorenstein\" graded Frobenius algebra top element \"splits\" module map top degree nonzero socle self injective finite graded algebra duality direct summand homomorphism"
+     },
+     {
+      "q": "Poincare duality degree one maps split injective as modules umkehr projection formula unitary positive conditional expectation commutative algebras filtered"
+     }
+    ]
+   }
+  ],
+  [
+   "degreelift",
+   {
+    "search_query": [
+     {
+      "q": "\"approximate degree\" \"parity\" all functions lifting gadget dual polynomial \"threshold degree\" composition equality conditional expectations degree preserving distributions subcube full restriction secret sharing"
+     },
+     {
+      "q": "\"pure high degree\" parity \"lifting\" approximation degree preservation quotient functions \"threshold degree\" dual block composition witness all functions degree-preserving fractional lifting function projection"
+     },
+     {
+      "q": "\"degree preserving\" distribution lift approximate degree boolean functions conditional expectation on fibers dual block composition Sherstov perfect threshold degree gadget pattern matrix"
+     }
+    ]
+   }
+  ],
+  [
+   "secshare",
+   {
+    "search_query": [
+     {
+      "q": "secret sharing linear secret sharing all functions parity hardest function approximate degree perfect private decoding equivalence polynomial reconstruction equal degree sections any function correlation immunity trade signs equidistributed"
+     },
+     {
+      "q": "\"degree-preserving\" averaging operator polynomial retraction filtered algebra algebraic statistics conditional expectation sufficient statistic uniform approximation lifting all functions parity duality"
+     },
+     {
+      "q": "sum of squares pseudodistribution degree preserving reduction averaging operator approximate degree lifting theorem parity gadget perfect threshold degree lifts degree preservation restriction signed measures"
+     }
+    ]
+   }
+  ],
+  [
+   "gfread",
+   {
+    "find": [
+     {
+      "ref_id": "https://arxiv.org/pdf/2012.10016",
+      "pattern": "Gorenstein"
+     },
+     {
+      "ref_id": "https://bpb-us-e1.wpmucdn.com/sites.northeastern.edu/dist/0/2652/files/2023/04/poinres.pdf",
+      "pattern": "degree"
+     },
+     {
+      "ref_id": "https://people.cs.georgetown.edu/jthaler/adegFnT.pdf",
+      "pattern": "dual block composition"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/quant-ph/0603115",
+      "pattern": "Theorem VI.1"
+     }
+    ]
+   }
+  ],
+  [
+   "gfnext",
+   {
+    "search_query": [
+     {
+      "q": "\"strict Gorenstein\" affine algebras Cayley-Bacharach property Kreuzer Long Robbiano perfect pairing zero-dimensional K algebra filtration symmetric Hilbert function arxiv"
+     },
+     {
+      "q": "dual of evaluation codes degree \"dual\" v-numbers indicator functions projective footprints full support symmetric Hilbert function generalized Reed Muller affine C_X(d) dual C_X(r-d-1) monomial equivalence"
+     },
+     {
+      "q": "\"duality\" Gorenstein evaluation codes number of affine points evaluation code dual affine finite point set Cayley Bacharach projective point codes diagonal isometry weighted multipliers arxiv"
+     }
+    ]
+   }
+  ],
+  [
+   "gflift",
+   {
+    "search_query": [
+     {
+      "q": "\"degree\" \"projection\" preservation threshold degree lifting distributions fibers conditional expectation inputs Boolean functions all functions secret sharing parity is hardest bounded indistinguishability composition leaky structure"
+     },
+     {
+      "q": "\"degree-preserving\" \"conditional expectation\" Boolean cube approximate degree parity sign witness lifting theorem PTF distributions XOR gadgets approximate degree equivariant sections cubature formula"
+     },
+     {
+      "q": "\"degree-preserving\" approximation \"symmetrization\" approximation polynomials restriction symmetrization of boolean functions Minsky Papert univariate expectation Hamming slice"
+     }
+    ]
+   }
+  ],
+  [
+   "fg2",
+   {
+    "find": [
+     {
+      "ref_id": "https://arxiv.org/pdf/1804.09469",
+      "pattern": "strict Gorenstein"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/2012.10016",
+      "pattern": "Theorem 6.5."
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/2011.08020",
+      "pattern": "open problem"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/quant-ph/0603115",
+      "pattern": "rate"
+     }
+    ]
+   }
+  ],
+  [
+   "gfull1",
+   {
+    "find": [
+     {
+      "ref_id": "https://arxiv.org/pdf/2308.13728",
+      "pattern": "Corollary 5.3."
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/2308.13728",
+      "pattern": "Theorem 4.7."
+     },
+     {
+      "ref_id": "https://cs-people.bu.edu/mbun/files/adeg_survey.pdf",
+      "pattern": "Theorem 43"
+     },
+     {
+      "ref_id": "https://cs-people.bu.edu/mbun/files/adeg_survey.pdf",
+      "pattern": "Lemma 22."
+     }
+    ]
+   }
+  ],
+  [
+   "gfull2",
+   {
+    "find": [
+     {
+      "ref_id": "https://www.schapire.net/papers/FreundSc96b.pdf",
+      "pattern": "minimax"
+     },
+     {
+      "ref_id": "https://www.cs.ox.ac.uk/files/2736/PAwP.pdf",
+      "pattern": "equivalence"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/2011.08020",
+      "pattern": "exactly commuting"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/quant-ph/0603115",
+      "pattern": "Theorem VI"
+     }
+    ]
+   }
+  ],
+  [
+   "keykahn",
+   {
+    "open": [
+     {
+      "ref_id": "https://arxiv.org/pdf/quant-ph/0603115",
+      "lineno": 1866
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/quant-ph/0603115",
+      "lineno": 442
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/quant-ph/0603115",
+      "lineno": 1163
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/2011.08020",
+      "lineno": 2083
+     }
+    ]
+   }
+  ],
+  [
+   "xmore",
+   {
+    "find": [
+     {
+      "ref_id": "https://publicatio.bibl.u-szeged.hu/4414/1/totikproceedings.pdf",
+      "pattern": "(10)"
+     },
+     {
+      "ref_id": "https://personal.math.vt.edu/hhlopez/pdfs/Papers/21paper.pdf",
+      "pattern": "Theorem 3.3"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/1104.0018",
+      "pattern": "Theorem 11"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/2011.08020",
+      "pattern": "strictly"
+     }
+    ]
+   }
+  ],
+  [
+   "msfix",
+   {
+    "search_query": [
+     {
+      "q": "constructing symmetric observables maps \"relativization\" quantum reference frames approximately invariant \"unitaries\" norm bound Lipshitz representations Loveridge Miyadera resource theory 2026"
+     },
+     {
+      "q": "quantum reference frames universal implementation of arbitrary unitary channels approximation conservation laws nonabelian compact group ancilla Heisenberg scaling error commutator coherence cost general Lie groups catalysis"
+     }
+    ]
+   }
+  ],
+  [
+   "qconnections",
+   {
+    "find": [
+     {
+      "ref_id": "https://arxiv.org/pdf/2612.09507",
+      "pattern": "Main Theorem 3.1"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/1804.03730",
+      "pattern": "Theorem 1"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/1906.04076",
+      "pattern": "Theorem 1"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/2301.09877",
+      "pattern": "Theorem 1"
+     }
+    ]
+   }
+  ],
+  [
+   "refer",
+   {
+    "find": [
+     {
+      "ref_id": "https://arxiv.org/pdf/1510.02063",
+      "pattern": "Proposition 1"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/2007.10363",
+      "pattern": "(B5)"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/2301.09877",
+      "pattern": "Theorem 5"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/2011.08020",
+      "pattern": "reference frame"
+     }
+    ]
+   }
+  ],
+  [
+   "reatest",
+   {
+    "open": [
+     {
+      "ref_id": "https://arxiv.org/pdf/2609.09352",
+      "lineno": 875
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/2612.09507",
+      "lineno": 775
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/1804.03730",
+      "lineno": 155
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/1701.04033",
+      "lineno": 18
+     }
+    ]
+   }
+  ],
+  [
+   "support",
+   {
+    "search_query": [
+     {
+      "q": "site:arxiv.org prime factors parity problem sieve marked rough primes parity preserving weights Goldbach Ford Maynard limitations type I II arithmetic 2026"
+     },
+     {
+      "q": "Hughes 2026 mark prime dilation theorem 12 arbitrary weights small prime factors Möbius shifted primes Hardy Littlewood LWW logarithmic savings"
+     }
+    ]
+   }
+  ],
+  [
+   "supporttext",
+   {
+    "find": [
+     {
+      "ref_id": "https://arxiv.org/pdf/2612.15815",
+      "pattern": "Theorem 12."
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/2610.20242",
+      "pattern": "Remark 3."
+     }
+    ]
+   }
+  ],
+  [
+   "controlpath",
+   {
+    "search_query": [
+     {
+      "q": "site:stanford.edu control unobservable subspace invariant largest subspace ker C linear system observability lecture notes output C A x reachability"
+     },
+     {
+      "q": "site:edu observability function linear systems structural reachability necessary directed graph target observability functional observability node unreachable distinguish output walk numerical cancellations"
+     }
+    ]
+   }
+  ],
+  [
+   "ctrtext",
+   {
+    "find": [
+     {
+      "ref_id": "https://stanford.edu/class/ee363/lectures/inv-sub.pdf",
+      "pattern": "unobservable"
+     },
+     {
+      "ref_id": "https://lall.stanford.edu/engr210a/lectures/lecture4_2001_10_10_01.pdf",
+      "pattern": "unobservable"
+     }
+    ]
+   }
+  ],
+  [
+   "control2",
+   {
+    "find": [
+     {
+      "ref_id": "https://web.stanford.edu/class/ee363/lectures/inv-sub.pdf",
+      "pattern": "unobservable"
+     }
+    ]
+   }
+  ]
+ ],
+ "reviews": [
+  {
+   "card": "paper:X103-p0",
+   "reader": "p0",
+   "access": "secondary",
+   "branch_locator": "PDF pp.5–7，Proposition IV.1 后的 γ(S) 定义 (b)，Proposition IV.7",
+   "branch_detail": "secondary",
+   "use": "最接近参数。γ(S) 是以 S 为非交换图的信道最小输出维数，也等于最小 rank B，B=[B_ab] 半正定，各块张成 S 且 ΣB_aa=I。S 为对角读数时，按输入 x 重排，恰为最小 Σ_x rank M_x，tr M_x=1，M_x 的条目函数张成 S。行列和空间给 M_ij=A_i+B_j。",
+   "gap": "压缩 Lindblad 输入含恒等误差要求 (M_x)₀₀=1。迹约束与固定矩阵元在大行列表产生不同的极小值，命题本身没有求该表。",
+   "search": [
+    144,
+    145,
+    146,
+    147,
+    148,
+    149,
+    150,
+    151
+   ]
+  },
+  {
+   "card": "paper:X103-p1",
+   "reader": "p1",
+   "access": "secondary",
+   "branch_locator": "PDF p.4 Lemma 2 与证明最后的正交输出分解",
+   "branch_detail": "secondary",
+   "use": "给定含 I 的自伴矩阵空间 M，总能构造量子信道使 Kraus 乘积张成 M。取正算子分解，输出放在正交子空间，于是 A_i†A_j=δ_ij F_i。",
+   "gap": "把输出块并入探针、跳跃在输出块为零，原块压缩得到 M 且整个空间包含 M⊕0，故保留给定 h⊕0 的最优距离。此转移为短推论，额外维数另计。",
+   "search": [
+    152,
+    153,
+    154,
+    155
+   ]
+  },
+  {
+   "card": "paper:X103-p2",
+   "reader": "p2",
+   "access": "secondary",
+   "branch_locator": "PDF pp.3–4 Theorem 1，pp.6–7 (33)–(38)，尤以 (36) 为准",
+   "branch_detail": "secondary",
+   "use": "有限维探针、H=ωG、已知 Markov 跳跃、任意快量子控制及无噪声辅助系统等设定下，海森堡标度等价于 G 在 Lindblad span 外。纠错码最优 QFI 为 4t² dist_op(G,S)²。原式用 G⊥，移去 S 中的分量不改距离。",
+   "gap": "S 必含 I、L_i、L_i† 和 L_i†L_j。仅旧线性读数相同不能直接把全部旧读数各当作一个对角跳跃。正文用 arXiv，另试 PMC 页面遇到浏览器检查。",
+   "search": [
+    156,
+    157,
+    149
+   ]
+  },
+  {
+   "card": "paper:X103-p3",
+   "reader": "p3",
+   "access": "secondary",
+   "branch_locator": "PDF p.2 Theorem 1 与 (3)–(7)，pp.3–4 (13)–(15)",
+   "branch_detail": "secondary",
+   "use": "在可同时对角化且 HNLS 成立的情形，最大化 ⟨β,h⟩ 且 β⊥S_diag、‖β‖₁≤2 恰得 2dist∞(h,S_diag)。将正负部开平方即得最优逻辑码字，无需外部无噪声辅助。后文用 Chebyshev 极值点近似设计玻色码。",
+   "gap": "失效分布转纠错、逼近误差转灵敏度均有直接前例。玻色损耗例还需支撑间距，不能将近最优连续 Chebyshev 例作为任意离散表的精确式。",
+   "search": [
+    156,
+    157,
+    158,
+    159
+   ]
+  },
+  {
+   "card": "paper:X103-p4",
+   "reader": "p4",
+   "access": "secondary",
+   "branch_locator": "PDF p.10 Theorem 4 (43)–(44)，前提 (36)、(42)",
+   "branch_detail": "secondary",
+   "use": "确定性有界噪声下，线性目标存在全局最优线性恢复。取 X=U^⊥ 配 ℓ₁、U 含常数，模型子空间 V=0、半径 2，观测为每个旧查询事件 ℓ_i、误差为 ℓ∞ 球 δ。按零数据下的对称对手及 (44)，新事件 h 最大差为 min_a [2 dist∞(h−Σa_iℓ_i,U)+δ‖a‖₁]。",
+   "gap": "所有受预算约束的查询事件决定原子清单。此式可直接推，锐常数、取等及变换后对同一物理表的可实现性需再证。",
+   "search": [
+    160,
+    161,
+    162
+   ]
+  },
+  {
+   "card": "paper:X103-p5",
+   "reader": "p5",
+   "access": "secondary",
+   "branch_locator": "PDF p.5 Remark (14)，p.8 Theorem 4 (28)–(30)",
+   "branch_detail": "secondary",
+   "use": "多种近似先验交下，权重通过分解对偶误差得到，线性目标仍可最优线性恢复。",
+   "gap": "多先验是更宽的已知框架。直接处理查询事件的有界读数误差以 Ettehad–Foucart 为准。",
+   "search": [
+    161
+   ]
+  },
+  {
+   "card": "paper:X103-p6",
+   "reader": "p6",
+   "access": "secondary",
+   "branch_locator": "PDF p.3 Theorem 1，p.11 Proposition 6 (10)",
+   "branch_detail": "secondary",
+   "use": "包含原点的凸模型与线性泛函上确界为目标时，可取仿射泛函的上确界作为最优估计器，并有凸规划。",
+   "gap": "适用于先取多目标上确界再估计，和先对每个可选判决分别求两律差、再择最大有不同量词。",
+   "search": [
+    160
+   ]
+  },
+  {
+   "card": "paper:X103-p7",
+   "reader": "p7",
+   "access": "secondary",
+   "branch_locator": "PDF pp.6–7 Theorem 1 A1–A4",
+   "branch_detail": "secondary",
+   "use": "仿射目标、凸模型、平方可积稠密性及紧性连续性前提下，样本均方极小极大风险由 χ² 模平方上下控制。",
+   "gap": "有限样本常数因子界，区别于确定误差的精确总变差曲线。",
+   "search": [
+    163,
+    164
+   ]
+  },
+  {
+   "card": "paper:X103-p8",
+   "reader": "p8",
+   "access": "secondary",
+   "branch_locator": "ECCC 原版 PDF p.2 Theorem 1.2 及证明",
+   "branch_detail": "secondary",
+   "use": "布尔目标两律差大于 ε，当且仅当 ε/2 逼近度超过 k。对偶函数 ℓ₁ 范数一，消去低阶项，正负部乘二直接造分布。与 X101-a23、X101-bivw 同工作。",
+   "gap": "是预置 k 问完全相同及固定重构函数的直接前例。逼近误差换区分优势要保留二倍系数。",
+   "search": [
+    165,
+    166
+   ]
+  },
+  {
+   "card": "paper:X101-bm",
+   "reader": "p9",
+   "access": "secondary",
+   "branch_locator": "PDF p.2 引言，p.7 Lemma 2.1，p.20 Claim 5.1 附近",
+   "branch_detail": "secondary",
+   "use": "加权次数及显式对偶多项式转成一比特分享，使用 Chebyshev 展开估计逼近误差。与 X101-bm、X101-a35 同工作。",
+   "gap": "提供密码、逼近和查询的直接共同对象。度数阈值和常数按 BIVW Theorem 1.2 统一。",
+   "search": [
+    165,
+    166
+   ]
+  },
+  {
+   "card": "paper:X101-a32",
+   "reader": "p10",
+   "access": "secondary",
+   "branch_locator": "PDF p.4 Theorems 1–3 方法综述，near (k,δ) 与低权重多项式的讨论",
+   "branch_detail": "secondary",
+   "use": "低次低权重给近似不可分布的重构困难，文中指出直接沿用精确对偶去控制系数权有障碍。对应 X101-a32。",
+   "gap": "把全部 k 地址事件列为原子可得精确对偶，但此原子范数一般不同于单项式系数绝对值之和。",
+   "search": [
+    166,
+    167
+   ]
+  },
+  {
+   "card": "paper:X101-a33",
+   "reader": "p11",
+   "access": "secondary",
+   "branch_locator": "PDF p.3 Definition 1.6 与前后回顾",
+   "branch_detail": "secondary",
+   "use": "用 k 元边际统计距离和低度多项式权衡研究近似不可分布。对应 X101-a33。",
+   "gap": "核对的是定义和已有权重界，未据此推断对偶权重恰等全部查询事件范数。",
+   "search": [
+    168
+   ]
+  },
+  {
+   "card": "paper:X101-sym",
+   "reader": "p12",
+   "access": "secondary",
+   "branch_locator": "PDF pp.2–3 Introduction, Our contribution",
+   "branch_detail": "secondary",
+   "use": "讨论对称分布在低阶完全或近似相同下的高阶恢复优势。对应 X101-sym。",
+   "gap": "完整同址表、非对称策略的取等需要额外工作。",
+   "search": [
+    168
+   ]
+  },
+  {
+   "card": "paper:X103-p13",
+   "reader": "p13",
+   "access": "secondary",
+   "branch_locator": "PDF pp.5–6 Lemmas 7–10, Proposition 9，p.8 Example 18",
+   "branch_detail": "secondary",
+   "use": "二值决策的全体效用序等价于 zonotope 包含。三输入例可逐个模拟所有二值决策，却不存在实现全通道的同一随机后处理。",
+   "gap": "单对假设的 TV 优势、所有二值效用与全决策 Blackwell 序是三层不同主张。",
+   "search": [
+    169,
+    170
+   ]
+  },
+  {
+   "card": "paper:X103-p14",
+   "reader": "p14",
+   "access": "secondary",
+   "branch_locator": "PDF p.10 Theorem 2 (34)，p.24 Theorem 14",
+   "branch_detail": "secondary",
+   "use": "测量受自由效应锥限制时，最优辨别成功率相对自由测量的比为 1+广义鲁棒性。文中指定自由操作下，全体优化的系综成功率给出测量可转换的充要判据。",
+   "gap": "成功概率之比与去掉随机猜测基线后的偏差比值不同。自由操作、凸性与闭性应随用途固定。",
+   "search": [
+    171,
+    170
+   ]
+  },
+  {
+   "card": "paper:X103-p15",
+   "reader": "p15",
+   "access": "secondary",
+   "branch_locator": "PDF pp.4–5 Theorem 1.3",
+   "branch_detail": "secondary",
+   "use": "布尔符号函数 β 可作 t 问量子算法的输出符号均值，当且仅当存在 2t 次齐次形式 p，完全有界范数至多一，且 β(x)=p(x,1)。",
+   "gap": "普通次数仅控消失层。完全有界范数约束才对应查询预算。",
+   "search": [
+    172
+   ]
+  },
+  {
+   "card": "paper:X103-p16",
+   "reader": "p16",
+   "access": "secondary",
+   "branch_locator": "PDF p.8 Theorem 1.6，pp.24–26 §4",
+   "branch_detail": "secondary",
+   "use": "原文 t 问量子算法的接受概率最高阶 Fourier 绝对和至多 √binom(n−1,2t−1)。量子一问取 t=1。",
+   "gap": "本文献对象是接受概率。将其直接换成符号均值引入二倍，故一问分支另外用观测量收缩求锐常数及 conference 取等。",
+   "search": [
+    172,
+    173
+   ]
+  },
+  {
+   "card": "paper:X103-p17",
+   "reader": "p17",
+   "access": "secondary",
+   "branch_locator": "PDF pp.2–3 Proposition 1，Theorems 2–4，p.5 Proposition 6",
+   "branch_detail": "secondary",
+   "use": "已有一问量子与固定或自适应经典辨别的比较。Proposition 1 取 n 为二的幂，量子优势 ε、非自适应 2k 问优势 O(εk/√n)。Proposition 6 给一问接受概率的双线性表示。",
+   "gap": "根号量级已经明确。两端任意分布、各单点同律、满区分及精确符号矩阵取等需独立核对。",
+   "search": [
+    174,
+    175,
+    176,
+    177
+   ]
+  },
+  {
+   "card": "paper:X103-p18",
+   "reader": "p18",
+   "access": "secondary",
+   "branch_locator": "PDF p.3 Theorem 1 (c)–(d)",
+   "branch_detail": "secondary",
+   "use": "部分布尔函数可一问精确计算等价于存在迹一非负对角加权，使异标签相位向量彼此正交，且有相应投影读出。",
+   "gap": "包住满区分条件。相位分支还约束各地址及每对地址的分布并优化总变差。",
+   "search": [
+    178
+   ]
+  },
+  {
+   "card": "paper:X103-p19",
+   "reader": "p19",
+   "access": "secondary",
+   "branch_locator": "PDF p.3 Theorem 1 与 Lemma 1",
+   "branch_detail": "secondary",
+   "use": "核对一问精确算法及输入分离必要条件。",
+   "gap": "该版本定理针对全布尔函数。两种随机表的支持只给部分函数，采用后续版本。",
+   "search": [
+    178
+   ]
+  },
+  {
+   "card": "paper:X103-p20",
+   "reader": "p20",
+   "access": "secondary",
+   "branch_locator": "PDF p.131 Proposition 9.1.7 之前的 net 点图参数，pp.166–167 §10.4 Lemma 10.4.1、Theorem 10.4.2",
+   "branch_detail": "secondary",
+   "use": "取 m=q,t=(q+1)/2，平行类点图参数直接成为 conference graph 参数。加一个归一化首行首列就给相位分支的实对称 conference 矩阵。",
+   "gap": "矩阵与谱结构是经典构造。量子一问、双侧满区分和每个二点边际恰取同一锐值同时成立，需再给两概率律。",
+   "search": [
+    179,
+    180,
+    181,
+    182
+   ]
+  },
+  {
+   "card": "paper:X103-p21",
+   "reader": "p21",
+   "access": "secondary",
+   "branch_locator": "PDF pp.3–4 Theorem 2, §3 Symmetric conference matrices",
+   "branch_detail": "secondary",
+   "use": "对称 conference 矩阵与 Seidel 图、Paley 域构造、等角线和切换类的对应。",
+   "gap": "存在 conference 矩阵足以比例取等。满区分还要 I±C/√(n−1) 同时是符号向量二阶矩。",
+   "search": [
+    183,
+    184,
+    185,
+    186,
+    187,
+    188,
+    189
+   ]
+  },
+  {
+   "card": "paper:X103-p22",
+   "reader": "p22",
+   "access": "secondary",
+   "branch_locator": "PDF pp.1–2 Abstract, Introduction",
+   "branch_detail": "secondary",
+   "use": "传统 PSD rank 是非负矩阵逐项写成两组半正定矩阵迹内积所需的最小矩阵阶。",
+   "gap": "行列表针对一族仿射矩阵的秩之和，目标和可行集合不同。",
+   "search": [
+    190,
+    191
+   ]
+  },
+  {
+   "card": "paper:X103-p23",
+   "reader": "p23",
+   "access": "secondary",
+   "branch_locator": "PDF p.4 Theorem 2.4",
+   "branch_detail": "secondary",
+   "use": "proper K-lift 导出 slack operator 的 K 分解，反向 K 分解给 K-lift。",
+   "gap": "行列表要从直积单纯形到态空间的单射仿射映射并优化顶点秩之和，不是给定 slack 矩阵的锥提升阶数。",
+   "search": [
+    190,
+    191
+   ]
+  },
+  {
+   "card": "paper:X103-p24",
+   "reader": "p24",
+   "access": "secondary",
+   "branch_locator": "PDF pp.3–4 Definitions 1–2，pp.8–9 Theorem 1, Corollary 1",
+   "branch_detail": "secondary",
+   "use": "谱面极点可按支撑内线性扰动的消失判定，并有极点秩限制。",
+   "gap": "整族像张成满维涉及开条件，各纯格的相互制约超出单一可行域的极点秩界。",
+   "search": [
+    192,
+    151,
+    193,
+    194
+   ]
+  },
+  {
+   "card": "paper:X103-p25",
+   "reader": "p25",
+   "access": "secondary",
+   "branch_locator": "PDF pp.2–3 §2 (2.1), (A)–(C)",
+   "branch_detail": "secondary",
+   "use": "对给定 POVM，按各效应秩拆解最小 Naimark 扩张，可用支撑矩阵的线性无关性检测极端性。",
+   "gap": "固定 POVM 的正交扩张与行列表上同时设计各个 Gram 块的最小总秩有不同可选变量。",
+   "search": [
+    195,
+    196
+   ]
+  },
+  {
+   "card": "paper:X103-p26",
+   "reader": "p26",
+   "access": "secondary",
+   "branch_locator": "PDF p.3 非交换图与算子系统定义",
+   "branch_detail": "secondary",
+   "use": "信道的 Kraus 乘积生成自伴含恒等的算子系统，反向每个算子系统均能实现。",
+   "gap": "作为回溯到 Duan 引理的旁证，本文优化的 Haemers 型参数不直接给迹一行列表的总秩。",
+   "search": [
+    152,
+    148
+   ]
+  },
+  {
+   "card": "paper:X103-p27",
+   "reader": "p27",
+   "access": "secondary",
+   "branch_locator": "PDF 全文工具查找 optimal recovery 未抽取可读行",
+   "branch_detail": "secondary",
+   "use": "留作历史检索线索。",
+   "gap": "核实定量式采用 Ettehad–Foucart 与 Polyanskiy–Wu 可读原文。",
+   "search": [
+    164
+   ]
+  },
+  {
+   "card": "paper:X103-p28",
+   "reader": "p28",
+   "access": "secondary",
+   "branch_locator": "PDF 查找 affine plane 未抽取可读行",
+   "branch_detail": "secondary",
+   "use": "留作 conference 矩阵相关的反查线索。",
+   "gap": "未据此判断取等与否。平行类点图用 Spectra of Graphs 核实。",
+   "search": [
+    197,
+    198
+   ]
+  },
+  {
+   "card": "paper:X103-p29",
+   "reader": "p29",
+   "access": "secondary",
+   "branch_locator": "题录，原页工具未打开",
+   "branch_detail": "secondary",
+   "use": "检索 q=5 的小阶矩阵分类。",
+   "gap": "未作定理依据。q=5 的概率律和二点总变差直接枚举核算。",
+   "search": [
+    181
+   ]
+  },
+  {
+   "card": "paper:X103-p30",
+   "reader": "p30",
+   "access": "secondary",
+   "branch_locator": "PDF p.3 §II 非交换图定义与直积",
+   "branch_detail": "secondary",
+   "use": "Kraus 算子乘积的线性空间定义非交换混淆图，独立信道直积对应空间张量积。",
+   "gap": "观测空间作为可运算对象有直接前例。行列观测是两空间之和，仅留下各自读数，不能自动获得乘积读数。",
+   "search": [
+    155
+   ]
+  },
+  {
+   "card": "paper:X103-a0",
+   "reader": "a0",
+   "access": "secondary",
+   "branch_locator": "M. Fischetti, J. J. Salazar, Math. Program. 84 (1999), 286–287，式 (4) 前，DOI 10.1007/s10107980022a",
+   "branch_detail": "原论文全文转载，已核增量网络和双方向界",
+   "use": "最直接前例。逐格名义值、可增量和可减量给出正反弧容量，删敏感格两弧后用行到列最大流得到可减量，同时给出最小割。此处还将可减量截断在目标格本身的可减范围内。",
+   "gap": "直接覆盖本例的二维有界表最大可删量。这里把一个聚合格拆回原始整数行并比较不同标签选择。",
+   "search": [
+    199,
+    200,
+    201
+   ]
+  },
+  {
+   "card": "paper:X103-a1",
+   "reader": "a1",
+   "access": "secondary",
+   "branch_locator": "D. Gusfield, YALEU/DCS/TR-326 (1984), §5.1, Theorem 6",
+   "branch_detail": "技术报告原文",
+   "use": "固定行列和，目标格最小值等于满流值减去删除目标弧后的最大流值。",
+   "gap": "此技术报告的 Theorem 5 是另一命题。期刊版编号见下列二手核对。",
+   "search": [
+    202
+   ]
+  },
+  {
+   "card": "paper:X103-a2",
+   "reader": "a2",
+   "access": "secondary",
+   "branch_locator": "D. Gusfield, SIAM J. Comput. 17 (1988), 552–571",
+   "branch_detail": "期刊检索摘要、书目，正文用报告和后作交叉核对",
+   "use": "1988 年正式版。",
+   "gap": "期刊版 Theorem 5 编号据 Kirkendall 等引文，未直接据此页判断编号。",
+   "search": [
+    202
+   ]
+  },
+  {
+   "card": "paper:X103-a3",
+   "reader": "a3",
+   "access": "secondary",
+   "branch_locator": "N. J. Kirkendall et al., 2001, §3, Theorems 1–2",
+   "branch_detail": "论文全文",
+   "use": "定理 1 转述 Gusfield 1988 Theorem 5，定理 2 将隐匿格网络扩展到已知舍入幅度的格。",
+   "gap": "实例中的舍入格增减幅度为半单位。本文一单位对称或上下不等按 Fischetti–Salazar。",
+   "search": [
+    203,
+    201,
+    204
+   ]
+  },
+  {
+   "card": "paper:X103-a4",
+   "reader": "a4",
+   "access": "secondary",
+   "branch_locator": "D. Gusfield, Theorem 1 [G]，其后 The adversaries problem",
+   "branch_detail": "论文全文",
+   "use": "作者后作重述单格精确上下界，并解释从任意可行表求界。",
+   "gap": "讨论批量求格的效率。当前试验只取指定 PP 格。",
+   "search": [
+    202
+   ]
+  },
+  {
+   "card": "paper:X103-a5",
+   "reader": "a5",
+   "access": "secondary",
+   "branch_locator": "J. Castro, Transactions on Data Privacy 16 (2023), §2.2, (4)–(5)",
+   "branch_detail": "综述全文",
+   "use": "Controlled Tabular Adjustment 在固定线性约束、格上界下界与指定改动幅度下，最小化改变量范数。取单敏感格向下改 q 和 ℓ¹ 即给成本曲线的一个点。",
+   "gap": "把目标格的改动也计入成本时须加 q。用等值改 q 或把 ≥q 的可行改动缩至 q 即可。",
+   "search": [
+    205,
+    206
+   ]
+  },
+  {
+   "card": "paper:X103-a6",
+   "reader": "a6",
+   "access": "secondary",
+   "branch_locator": "§4.4.3 Network, §4.5 Controlled Tabular Adjustment",
+   "branch_detail": "公开手册正文，另核同名镜像目录",
+   "use": "术语定位，区分补充抑制与最小调整。",
+   "gap": "用 Castro 的原公式作数学对照，镜像不另计前例。",
+   "search": [
+    203,
+    205
+   ]
+  },
+  {
+   "card": "paper:X103-a7",
+   "reader": "a7",
+   "access": "secondary",
+   "branch_locator": "T. Brunsch, K. Cornelissen, B. Manthey, H. Röglin, Corollary 4.1, Lemma 4.2，Figure 2",
+   "branch_detail": "论文全文",
+   "use": "最小费用随流量分段线性，残量网络最短增广路长度依次不减并给出左右导数，长度改变时有断点。",
+   "gap": "这里沿用确定性的斜率结论，无需平滑复杂度假设。逆向撤销旧流的成本要取负。",
+   "search": [
+    207,
+    208,
+    209,
+    210
+   ]
+  },
+  {
+   "card": "paper:X103-a8",
+   "reader": "a8",
+   "access": "secondary",
+   "branch_locator": "W. W. Bein, P. Brucker, A. Tamir, Discrete Applied Math. 10 (1985), p.119, (6)",
+   "branch_detail": "论文全文",
+   "use": "用每段长度、斜率与路径表达参数流量函数。",
+   "gap": "文中原图贪心算法针对串并网络，不直接用于一般反射图。",
+   "search": [
+    209,
+    210
+   ]
+  },
+  {
+   "card": "paper:X103-a9",
+   "reader": "a9",
+   "access": "secondary",
+   "branch_locator": "Y. Disser, M. Skutella, Corollary 1.7 及证明",
+   "branch_detail": "论文全文",
+   "use": "接续最短路算法与参数最小费用流联系的补充出处。",
+   "gap": "其 NP 难命题针对一般参数流问题，不能外推为当前单位成本特例的困难性。",
+   "search": [
+    207
+   ]
+  },
+  {
+   "card": "paper:X103-a10",
+   "reader": "a10",
+   "access": "secondary",
+   "branch_locator": "E. Jelínková et al., DMTCS 13:2 (2011), pp.30–31，Observation 4.6 至 Lemma 4.7",
+   "branch_detail": "论文全文",
+   "use": "把切换写成与割字异或，最近割字为二元码最近字，独立回路构成校验。",
+   "gap": "其引理具体处理完全图。这里只需割码的一般定义，在有平行边的二分图上另证单格距离。",
+   "search": [
+    211,
+    212
+   ]
+  },
+  {
+   "card": "paper:X103-a11",
+   "reader": "a11",
+   "access": "secondary",
+   "branch_locator": "Theorem 2.11 后 Covering radius and maximum frustration 段，cutset code 与 frustration index 定义",
+   "branch_detail": "预印本全文",
+   "use": "标负边的符号图切换后最小负边数等于相对于割空间的最小汉明距离。",
+   "gap": "本例固定负边即 PP 的全体平行边。最大化任意符号的覆盖半径是不同问题。",
+   "search": [
+    211,
+    212
+   ]
+  },
+  {
+   "card": "paper:X103-a12",
+   "reader": "a12",
+   "access": "secondary",
+   "branch_locator": "Lemma 1 证明，式 (72) 后 graph coarea formula",
+   "branch_detail": "论文全文",
+   "use": "将图上全变差分解为各阈值集合的切边量积分。",
+   "gap": "这里只用两端给定势差的阈值公式，正文逐边证明。",
+   "search": [
+    213
+   ]
+  },
+  {
+   "card": "paper:X103-a13",
+   "reader": "a13",
+   "access": "secondary",
+   "branch_locator": "Exercise 11.3, Prize Collecting Vertex Cover",
+   "branch_detail": "书稿全文，核题面",
+   "use": "顶点花费加未覆盖边的罚金，完全对应合数交集版本的表达式。",
+   "gap": "本题的惩罚为每条 CC 行 2，顶点花费为整类大小。二分图的精确有向割归约在本文直接列出。",
+   "search": [
+    214,
+    215,
+    216,
+    217
+   ]
+  },
+  {
+   "card": "paper:X103-a14",
+   "reader": "a14",
+   "access": "secondary",
+   "branch_locator": "R. W. Irving, M. Jerrum, SIAM J. Comput. 23 (1994), Theorem 5.3",
+   "branch_detail": "论文全文，排除",
+   "use": "检索到的 Theorem 5.3 为拉丁方非唯一性。",
+   "gap": "不能当作二维约束表最小割命题。",
+   "search": [
+    202
+   ]
+  },
+  {
+   "card": "paper:X103-a15",
+   "reader": "a15",
+   "access": "secondary",
+   "branch_locator": "M. Mansour, 2020 工作论文，摘要与数对分类段落，ETH 库原文",
+   "branch_detail": "工作论文全文，排除",
+   "use": "使用双素、双合与混合对的计数分类。",
+   "gap": "文中概率估计及整体正性未采纳。检索未在该文核到有界权、双边际守恒与最小割联立判据。",
+   "search": [
+    218,
+    219,
+    220
+   ]
+  },
+  {
+   "card": "paper:X103-a16",
+   "reader": "a16",
+   "access": "secondary",
+   "branch_locator": "CMU tr691，检索标题和摘要",
+   "branch_detail": "仅检索线索。UC Davis PDF 镜像无可读文本，标题据 CMU 记录。",
+   "use": "固定边际下的格界及披露控制。",
+   "gap": "进一步引用采用 Fischetti–Salazar 的逐格上下幅直接构造。",
+   "search": [
+    221,
+    222,
+    223,
+    224
+   ]
+  },
+  {
+   "card": "paper:X103-b0",
+   "reader": "b0",
+   "access": "secondary",
+   "branch_locator": "Dobra, Fienberg, Rinaldo, Slavković, Zhou，式 (2.1)",
+   "branch_detail": "论文全文",
+   "use": "给出固定行列边际下 2×2 表各格的 Fréchet 上下界。用素合二分类得到未查格前的缺口。",
+   "gap": "指定若干双合格已知时，本文用局部交换得到下界的可达性。这个值也可由通用披露模型推出。",
+   "search": [
+    225,
+    226,
+    227,
+    228
+   ]
+  },
+  {
+   "card": "paper:X103-b1",
+   "reader": "b1",
+   "access": "secondary",
+   "branch_locator": "Hara, Takemura, Yoshida, METR 2007–49，basic move 定义及 Theorem 1",
+   "branch_detail": "技术报告全文",
+   "use": "固定行列和的基本移动是四格交替加减。带额外子表和时，定理 1 判何时这类移动仍给 Markov 基。",
+   "gap": "本实验给出一类单向消元，保持已问的双合格。出现原始行上限时另在实际支撑求可行流。",
+   "search": [
+    229,
+    230
+   ]
+  },
+  {
+   "card": "paper:X103-a0",
+   "reader": "b2",
+   "access": "secondary",
+   "branch_locator": "M. Fischetti, J. J. Salazar, Math. Program. 84 (1999), 286–287，式 (4) 前，DOI 10.1007/s10107980022a",
+   "branch_detail": "原论文全文转载，已核增量网络和双方向界",
+   "use": "最直接前例。逐格名义值、可增量和可减量给出正反弧容量，删敏感格两弧后用行到列最大流得到可减量，同时给出最小割。此处还将可减量截断在目标格本身的可减范围内。",
+   "gap": "直接覆盖本例的二维有界表最大可删量。这里把一个聚合格拆回原始整数行并比较不同标签选择。",
+   "search": [
+    199,
+    200,
+    201
+   ]
+  },
+  {
+   "card": "paper:X103-b3",
+   "reader": "b3",
+   "access": "secondary",
+   "branch_locator": "Details，density 与不放回抽样公式",
+   "branch_detail": "官方文档正文",
+   "use": "在固定类规模的均匀随机配对假设下，指定一对标签相交数为超几何分布。",
+   "gap": "这里只当作选格先验。真实反射整数不服从独立随机重配。",
+   "search": [
+    231
+   ]
+  },
+  {
+   "card": "paper:X103-b4",
+   "reader": "b4",
+   "access": "secondary",
+   "branch_locator": "Details，2×2 固定边际与条件独立段",
+   "branch_detail": "官方文档正文",
+   "use": "条件于两边际的列联表检验使用超几何分布，便于核对抽样模型。",
+   "gap": "这里比较过固定缺口的概率，未按 Fisher 检验报告显著性。",
+   "search": [
+    231
+   ]
+  },
+  {
+   "card": "paper:X103-b5",
+   "reader": "b5",
+   "access": "secondary",
+   "branch_locator": "Gkenosis, Grammel, Hellerstein, Kletenik，摘要与 §1 题面",
+   "branch_detail": "论文全文，核题面",
+   "use": "付费观察若干测试的结果并判定总分落在哪个区间。",
+   "gap": "该模型常以独立二元测试和完整分类的期望成本为目标。这里单个收费格是整数，相邻格有关联，只要单向证得正性。",
+   "search": [
+    232,
+    233
+   ]
+  },
+  {
+   "card": "paper:X103-b6",
+   "reader": "b6",
+   "access": "secondary",
+   "branch_locator": "Cai, Balazinska, Suciu, SIGMOD 2019，摘要",
+   "branch_detail": "论文全文，核摘要",
+   "use": "数据连接估计中借助公开统计控制最坏规模，与最大预期相交量的选择目标接近。",
+   "gap": "本文要在固定成本内越过一个桶的保证阈值，已有连接上界不能直接替代该选择。",
+   "search": [
+    234
+   ]
+  },
+  {
+   "card": "paper:X103-b7",
+   "reader": "b7",
+   "access": "secondary",
+   "branch_locator": "Kedlaya 18.785，导言和 §2",
+   "branch_detail": "讲义正文",
+   "use": "经典筛法用受限除数和构造上下界，适用于比较本实验中的预筛操作。",
+   "gap": "本文保留真实有限窗口和按标签计费的交集。未在此讲义核到本有限试题的具体选格规则。",
+   "search": [
+    235
+   ]
+  },
+  {
+   "card": "paper:X103-c0",
+   "reader": "c0",
+   "access": "secondary",
+   "branch_locator": "§6, pp.26–27, Theorem 6.1, Example 6.2",
+   "branch_detail": "secondary",
+   "use": "原文把多生成元轨道的框架条件转成每个不可约分量上重数矩阵的行形成 Riesz 序列。有限维复表示上即各块满行秩，故任意线性仪器的最小数为 max ceil(mπ/dπ)。",
+   "gap": "强前例。直接包含 V₄ 例的分块判定及任意线性仪器定价，并未替特定格点字典选出同时满秩的最短公共地址集。",
+   "search": [
+    236,
+    237
+   ]
+  },
+  {
+   "card": "paper:X103-c1",
+   "reader": "c1",
+   "access": "secondary",
+   "branch_locator": "Ch. II §§2–4, pp.83–84, 91–92，矩阵分解证明、Corollary 2.11、Theorem 2.13",
+   "branch_detail": "secondary",
+   "use": "原文给左 Artin 环半单分解的除环矩阵及其简单左模，最大幂零理想和模根后半单性。",
+   "gap": "普遍价格比来自此分解与顶层生成的短推论。自由地址取等字典是转译到同一原件的操作。",
+   "search": [
+    238,
+    239,
+    240
+   ]
+  },
+  {
+   "card": "paper:X103-c2",
+   "reader": "c2",
+   "access": "secondary",
+   "branch_locator": "§2，Theorem 2.12 及之前的根幂零证明，Proposition 2.16，PDF pp.26–27",
+   "branch_detail": "secondary",
+   "use": "原文给有限维代数的根幂零、模根后按简单表示的自同态代数分解。",
+   "gap": "这里的简单表示矩阵形式用代数闭域前提。一般域的除环版本沿 Knapp。没有单独计价格点模板。",
+   "search": [
+    241
+   ]
+  },
+  {
+   "card": "paper:X103-c3",
+   "reader": "c3",
+   "access": "secondary",
+   "branch_locator": "Lemma 2，正文 Theorem 及证明，2022-08-14",
+   "branch_detail": "secondary",
+   "use": "非平凡有限群的群代数局部性等价于域特征 p>0 且群为 p 群，局部时根为增广理想。",
+   "gap": "群代数局部性刻画已知。对所有稳定核的不可删补全等价性，可用最坏比短推。此条是有证明的教学博客。",
+   "search": [
+    242,
+    243
+   ]
+  },
+  {
+   "card": "paper:X103-c4",
+   "reader": "c4",
+   "access": "secondary",
+   "branch_locator": "Chapter 1，Definitions 1.6.2, 1.6.5，Theorem 1.6.6，Proposition 1.6.7，Theorem 1.7.3",
+   "branch_detail": "secondary",
+   "use": "原文给范数余核、负次 Tate 群、诱导模消失和移维。把增广理想的张量幂移回平凡模即得式 (3) 的同调项。",
+   "gap": "强前例。相邻最小观测价格与同调维数的等式由固定方向判据和移维推出。",
+   "search": [
+    244,
+    245
+   ]
+  },
+  {
+   "card": "paper:X103-c5",
+   "reader": "c5",
+   "access": "secondary",
+   "branch_locator": "Ch. 3，§3.2 余不变量，Theorem 3.3.4、Corollary 3.3.5，PDF pp.32–33",
+   "branch_detail": "secondary",
+   "use": "原文给循环群以 g−1 和范数交替的周期自由分解。匹配特征下取余不变量后微分为零，多个因子的张量积给二项系数。",
+   "gap": "周期分解及其用法属于旧工具。未据此断言循环合数阶、任意特征下同一批真实格子可达最优。",
+   "search": [
+    244
+   ]
+  },
+  {
+   "card": "paper:X103-c6",
+   "reader": "c6",
+   "access": "secondary",
+   "branch_locator": "§II 信息集定义，Theorem 9，PDF pp.1,6",
+   "branch_detail": "secondary",
+   "use": "原文把阿贝尔码的定义集变成校验位置，其补集是信息集。",
+   "gap": "与寻找张量积码信息集最接近。其定理给逐点信息集，未要求沿指定子群一次取整轨道并最小化轨道数。这里还追求同一格子集跨特征。",
+   "search": [
+    246,
+    247
+   ]
+  },
+  {
+   "card": "paper:OSW-universal",
+   "reader": "c7",
+   "access": "secondary",
+   "branch_locator": "§B A Characterization of Universal Sampling Sets, Theorem 4，PDF p.7",
+   "branch_detail": "secondary",
+   "use": "原文用各阶同余类频数平衡描述长度 p^M 循环 DFT 的通用采样集。",
+   "gap": "要求覆盖所有同规模频带，但环境是一维循环 DFT。对角轨道的商通常是多因子群，V₄ 的例子只检验四个指定频带。",
+   "search": [
+    248,
+    249
+   ]
+  },
+  {
+   "card": "paper:X103-c8",
+   "reader": "c8",
+   "access": "secondary",
+   "branch_locator": "复用 paper:X97-code-2，另读 §2.2, §3.4，PDF pp.4,9–10，附录式 (42)–(43)",
+   "branch_detail": "secondary",
+   "use": "原文给经典积码的分轴校验矩阵与 SPC 积 CSS 构造。式 (42)–(43) 后用正交见证区分不可检出与非稳定子。",
+   "gap": "旧边际核确实为经典单校验积码。全表补全与 CSS 逻辑商问题目标不同。",
+   "search": [
+    250,
+    251
+   ]
+  },
+  {
+   "card": "paper:X103-c9",
+   "reader": "c9",
+   "access": "secondary",
+   "branch_locator": "复用 paper:X98-doc-f001e5acdc，另读 Theorem 1.2 与 §4，PDF pp.3,9–10",
+   "branch_detail": "secondary",
+   "use": "完全多部复形是各颜色离散顶点集的 join。取最大面的链，边界为各轴的带号边际，故旧核也能视作顶维循环。",
+   "gap": "加权枚举生成树相邻。要优化的是指定同步作用下最少删除多少完整顶面轨道使剩余顶维循环消失。",
+   "search": [
+    252,
+    253
+   ]
+  },
+  {
+   "card": "paper:X103-c10",
+   "reader": "c10",
+   "access": "secondary",
+   "branch_locator": "PDF pp.3–4，R 模同构和 §3.1，§3.2",
+   "branch_detail": "secondary",
+   "use": "以群代数模描述准阿贝尔码并枚举单生成元码与生成元。",
+   "gap": "排除近义误命中。指定一个码后限制生成元为格点在对偶码的像，并同时考虑多轨道。",
+   "search": [
+    254
+   ]
+  },
+  {
+   "card": "paper:X103-c11",
+   "reader": "c11",
+   "access": "secondary",
+   "branch_locator": "Theorem 1.1，§3.2，PDF pp.3,15",
+   "branch_detail": "secondary",
+   "use": "一般系统中稀疏与对角输入选址有对数近似难度，下文讨论按秩贪心。",
+   "gap": "对偶观测选址的强邻题。一般矩阵作用与有限群稳定旧核的假设不同，不能直接将复杂度下界移来。",
+   "search": [
+    255
+   ]
+  },
+  {
+   "card": "paper:X103-c12",
+   "reader": "c12",
+   "access": "secondary",
+   "branch_locator": "Theorem 2.3，PDF p.6",
+   "branch_detail": "secondary",
+   "use": "有限初始向量的算子正幂框架，条件显式依赖重数。",
+   "gap": "排除近义误命中。算子无限次幂的框架界与一次取有限轨道的张成条件相异。",
+   "search": [
+    256
+   ]
+  },
+  {
+   "card": "paper:X103-c13",
+   "reader": "c13",
+   "access": "secondary",
+   "branch_locator": "仅检索返回的 PDF 首页片段，直接获取原文失败",
+   "branch_detail": "secondary",
+   "use": "二维 SPC 乘积码的擦除模式和译码后擦除率线索。",
+   "gap": "未据片段使用数学结论。仍可沿行列图恢复条件查同构。",
+   "search": [
+    257
+   ]
+  },
+  {
+   "card": "paper:X103-c14",
+   "reader": "c14",
+   "access": "secondary",
+   "branch_locator": "仅检索返回的 pp.4399–4400 原文片段，Introduction, (1.1)–(1.2)",
+   "branch_detail": "secondary",
+   "use": "Loewy 长二的 p 群模，最小生成元数出现在分类条件中。",
+   "gap": "非一般字典中最长不可删与最短之比，未据片段使用数学结论。",
+   "search": [
+    258
+   ]
+  },
+  {
+   "card": "paper:X103-p0",
+   "reader": "h0",
+   "access": "secondary",
+   "branch_locator": "复用 prior.json，PDF pp.5–7 Proposition IV.1 后的定义与 Proposition IV.7",
+   "branch_detail": "secondary",
+   "use": "输入对角算子系统可按地址拆成半正定 Gram 块，目标是秩之和。",
+   "gap": "原文固定各块迹一。单一实关系超平面这里固定首矩阵元并允许不等秩。",
+   "search": [
+    259,
+    260
+   ]
+  },
+  {
+   "card": "paper:X103-p25",
+   "reader": "h1",
+   "access": "secondary",
+   "branch_locator": "PDF p.3 Theorem 1 (Adding of rank-1 operators)，复用 prior.json 原书并补读",
+   "branch_detail": "secondary",
+   "use": "给定极端 POVM，若各效应秩的平方和小于 d²，可增加一个秩一结果且保留原秩列表。特别是 d 至 d² 的任意结果数都存在秩一极端 POVM。",
+   "gap": "强构造前例。单侧极端性没有固定同一输入向量的全部概率，也没有控制两侧效应合并后的核恰一维。",
+   "search": [
+    261,
+    262
+   ]
+  },
+  {
+   "card": "paper:X103-h2",
+   "reader": "h2",
+   "access": "secondary",
+   "branch_locator": "PDF pp.5–6 Corollaries 1–5",
+   "branch_detail": "secondary",
+   "use": "秩一 POVM 极端等价于效应线性无关。极端测量的非零结果数至多 d²。",
+   "gap": "适用于每侧内部，联合张成空间只交于恒等及预设输出概率是另加约束。",
+   "search": [
+    261,
+    262
+   ]
+  },
+  {
+   "card": "paper:X103-h3",
+   "reader": "h3",
+   "access": "secondary",
+   "branch_locator": "PDF p.2 Theorem 2.1，p.5 Theorem 3.5",
+   "branch_detail": "secondary",
+   "use": "d² 个一般位置复向量的外积张成 Herm(d)。极小缩放支撑中的投影线性无关，所有可行缩放构成它们的凸包。",
+   "gap": "对任意向量的一般性不能直接施加到给定概率和两套 Parseval 条件的纤维。缩放定理固定框架后研究可行权。",
+   "search": [
+    263,
+    264
+   ]
+  },
+  {
+   "card": "paper:X103-h4",
+   "reader": "h4",
+   "access": "secondary",
+   "branch_locator": "PDF pp.21–23 Theorem 8.6、Theorem 9.1、Proposition 9.2，pp.24–25 Theorem 10.5",
+   "branch_detail": "secondary",
+   "use": "外积无关是相应框架族中的开稠密条件，对原外积 Gram 添加一个向量可由扩阶秩条件刻画依赖。",
+   "gap": "对给定原族判别可添加方向，未要求联合唯一关系为任意指定实向量 δ，或允许将超额秩集中在单格。",
+   "search": [
+    265,
+    266,
+    267,
+    268
+   ]
+  },
+  {
+   "card": "paper:X103-h5",
+   "reader": "h5",
+   "access": "secondary",
+   "branch_locator": "PDF p.4 Theorems 2.1–2.2，p.14 Theorem 4.13",
+   "branch_detail": "secondary",
+   "use": "实框架用图向量刻画紧性，极小缩放仿射无关条件下讨论各严格缩放的分解结构。",
+   "gap": "关心同一框架的缩放结构，未处理两组复测量共同给定边际和首元一。",
+   "search": [
+    264
+   ]
+  },
+  {
+   "card": "paper:X103-h6",
+   "reader": "h6",
+   "access": "secondary",
+   "branch_locator": "原文 Theorems 9–11",
+   "branch_detail": "secondary",
+   "use": "Hermitian 形式在点集上的独立约束数等于 n−dim P(C)，其中 P(C) 是穿孔码。非平凡关系对应存在等价于 Hermitian 自正交码的截短。",
+   "gap": "有限域上同构的关系空间。缺复正半定、固定 δ 的正负支撑和首元一要求。",
+   "search": [
+    269,
+    270,
+    271
+   ]
+  },
+  {
+   "card": "paper:X101-x6",
+   "reader": "h7",
+   "access": "secondary",
+   "branch_locator": "PDF p.14 Corollary 10，p.22 Corollary 21",
+   "branch_detail": "secondary",
+   "use": "乘积张量族若 n≤1+Σ(d_i−1) 则可分裂。秩一 Hermitian 唯一关系中的两轴同为 r 维时，得到回路长度 n≥2r。",
+   "gap": "维数下界未固定符号个数。正半定性还要求纯格情况下正负两侧各至少 r。",
+   "search": [
+    272,
+    273
+   ]
+  },
+  {
+   "card": "paper:X103-h8",
+   "reader": "h8",
+   "access": "secondary",
+   "branch_locator": "PDF pp.2–3 Theorems 1.2–1.3，pp.9–11 Theorem 4.4 与 Lemma 5.2",
+   "branch_detail": "secondary",
+   "use": "特征零域中 m 次幂极小依赖迫原线性形式秩不超过 ⌊(t+m−2)/m⌋。证明把回路化为满支撑超平面和 Schur 幂。",
+   "gap": "Veronese 用同一向量的对称幂，复投影用共轭因子。原文回路系数可自由选择。",
+   "search": [
+    273,
+    274
+   ]
+  },
+  {
+   "card": "paper:X46-D-MZ",
+   "reader": "h9",
+   "access": "secondary",
+   "branch_locator": "PDF p.7 Theorem 3.3，pp.5–6 稳定子定义",
+   "branch_detail": "secondary",
+   "use": "逐项乘积下 dim ST≥dim S+dim T−dim St(ST)。若 ST 是法向全支撑的超平面，稳定子仅为常数。",
+   "gap": "控制乘积空间维数的必要条件。未生成预定法向的正半定回路。",
+   "search": [
+    275,
+    276
+   ]
+  },
+  {
+   "card": "paper:X103-h10",
+   "reader": "h10",
+   "access": "secondary",
+   "branch_locator": "PDF p.5 Main Theorem 2.2 与 Theorem 2.3",
+   "branch_detail": "secondary",
+   "use": "有限域随机线性码的逐项平方在维数阈值两侧以高概率达到相应上限。",
+   "gap": "固定一条实系数盲向量的确定存在性无法由无条件随机码的典型性推出。",
+   "search": [
+    271,
+    277
+   ]
+  },
+  {
+   "card": "paper:X103-h11",
+   "reader": "h11",
+   "access": "secondary",
+   "branch_locator": "PDF pp.16–18 Rado’s Theorem – the Hall-Rado Theorem",
+   "branch_detail": "secondary",
+   "use": "有限拟阵中，任意若干集合之并的秩至少是其个数，等价于存在独立代表系。对每个 L_j/W 的像取一组有限基即可套用。",
+   "gap": "直接覆盖独立选取这一步。每组的可用切向量维数、取整后的需求和固定概率的精确复原则需另证。",
+   "search": [
+    278
+   ]
+  },
+  {
+   "card": "paper:X103-h12",
+   "reader": "h12",
+   "access": "secondary",
+   "branch_locator": "题录，两条机构链接均未取到原文",
+   "branch_detail": "secondary",
+   "use": "Segre 回路的相关候选。",
+   "gap": "未用作定理依据，采用 Lovitz–Petrov 的可读版本。",
+   "search": [
+    273
+   ]
+  },
+  {
+   "card": "paper:X103-h13",
+   "reader": "h13",
+   "access": "secondary",
+   "branch_locator": "题录，原页未成功打开",
+   "branch_detail": "secondary",
+   "use": "Rado 的独立代表系出处候选。",
+   "gap": "实际引用改为已核实的 Brualdi 讲义第 16 页。",
+   "search": [
+    278
+   ]
+  },
+  {
+   "card": "paper:X103-p0",
+   "reader": "t0",
+   "access": "secondary",
+   "branch_locator": "复用 prior.json，PDF pp.5–7，Proposition IV.7",
+   "branch_detail": "secondary",
+   "use": "输入对角算子系统的 γ(S) 重排为逐点迹一的半正定块最小总秩。",
+   "gap": "所查原文给变分式，另需计算 S 为任意实采样点上 V_d 时的封闭值，首元固定还改变可行集。",
+   "search": [
+    279,
+    280,
+    281,
+    282
+   ]
+  },
+  {
+   "card": "paper:X103-t1",
+   "reader": "t1",
+   "access": "secondary",
+   "branch_locator": "PDF pp.6–7 Definitions 2.9–2.10 与 Theorem 2.14",
+   "branch_detail": "secondary",
+   "use": "Forney 最小基判据为每个有限复点满列秩及各最高次列向量独立。",
+   "gap": "直接覆盖下界中最小基两项结构。还需用完整条目张成求次数下限。",
+   "search": [
+    283,
+    284
+   ]
+  },
+  {
+   "card": "paper:X103-t2",
+   "reader": "t2",
+   "access": "secondary",
+   "branch_locator": "PDF pp.14–15 Theorem 3.11(i) 与 Definition 3.12",
+   "branch_detail": "secondary",
+   "use": "任意正正规秩多项式矩阵可写成多项式三因子，左右分别为列、行空间的最小基。Hermitian 情形可由同一列基和多项式左逆直接构造 BHB*。",
+   "gap": "分解已有。有限采样点的纯格重数与条目恰张成所有 ≤d 次多项式并未包含在分解命题中。",
+   "search": [
+    285,
+    286,
+    287
+   ]
+  },
+  {
+   "card": "paper:X103-t3",
+   "reader": "t3",
+   "access": "secondary",
+   "branch_locator": "PDF p.8 Theorem 5.1 (Hermite–Biehler) 与紧前 Wronskian 约定",
+   "branch_detail": "secondary",
+   "use": "实部、虚部的根交错和 Wronskian 符号刻画单变量稳定性。选上半平面根时可先作系数共轭。",
+   "gap": "直接支持谱因子的交错。联合拉格朗日插值与低位读数说明采样前恰满秩仍需组合。",
+   "search": [
+    288,
+    289
+   ]
+  },
+  {
+   "card": "paper:X103-t4",
+   "reader": "t4",
+   "access": "secondary",
+   "branch_locator": "PDF pp.4–5 Hermite-Biehler Theorem 与证明",
+   "branch_detail": "secondary",
+   "use": "稳定多项式实虚部的根交错及方向，交叉核对符号约定。",
+   "gap": "与 Brändén 的判据属于同一层前例。",
+   "search": [
+    289
+   ]
+  },
+  {
+   "card": "paper:X103-t5",
+   "reader": "t5",
+   "access": "secondary",
+   "branch_locator": "PDF p.23 Lemma 3.5",
+   "branch_detail": "secondary",
+   "use": "实轴非负的单变量多项式可以写成两个实多项式平方之和。严格正时可按共轭根选取同一半平面。",
+   "gap": "保证 |c|² 分解。不能用任一分解替代所需的同半平面根选择。",
+   "search": [
+    290
+   ]
+  },
+  {
+   "card": "paper:X103-t6",
+   "reader": "t6",
+   "access": "secondary",
+   "branch_locator": "PDF p.1 Problem 1，Gale’s evenness condition",
+   "branch_detail": "secondary",
+   "use": "矩曲线循环多面体的面由偶性条件给出。首尾两点与其余相邻对给偶次数多项式在剩余采样点同号。",
+   "gap": "本题仅需因子符号。样点数恰为所选根数时无其余点需判断。",
+   "search": [
+    291
+   ]
+  },
+  {
+   "card": "paper:X103-t7",
+   "reader": "t7",
+   "access": "secondary",
+   "branch_locator": "PDF p.1 摘要与矩阵 Fejér–Riesz 背景",
+   "branch_detail": "secondary",
+   "use": "全实线上半正定的多项式矩阵可作平方分解。",
+   "gap": "本题矩阵只需在指定有限样点半正定，构造放在整条实线上的严格正对象是标量 |c|²。",
+   "search": [
+    292,
+    290
+   ]
+  },
+  {
+   "card": "paper:X103-t8",
+   "reader": "t8",
+   "access": "secondary",
+   "branch_locator": "PDF p.1 Proposition 1 前后，p.7 Theorem 9",
+   "branch_detail": "secondary",
+   "use": "讨论二次模意义下的正矩阵多项式与 Hermitian 平方和。",
+   "gap": "pure states 的术语命中不表示研究离散采样矩阵中的秩一格数量。",
+   "search": [
+    293,
+    292,
+    294
+   ]
+  },
+  {
+   "card": "paper:X103-p0",
+   "reader": "g0",
+   "access": "secondary",
+   "branch_locator": "交叉复读原文 Proposition IV.5(ii)–(v)、IV.7 两式及其证明、IV.12，PDF pp.6–8",
+   "branch_detail": "secondary",
+   "use": "IV.7 用分块半正定矩阵全张成并使对角块之和为 I 定义 γ 的秩最小化。β 可舍张成。交换因子后在对角 S 上正是迹一、逐格秩和、全组张满。IV.5(iv) 对两子空间之和给可加上界，纯行、纯列各为 mn，故已给 mn≤γ(S)≤2mn。",
+   "gap": "原文覆盖迹一模型与粗上下界。共享一个投影省到 2mn−1 是直接构造，主要缺口为排除第二次省秩。B_00=I 是另一泛函归一化，不属于原命题的同一参数。IV.12 的三维例在 M₂ 内且包含非对角元。",
+   "search": [
+    295,
+    296,
+    297,
+    298
+   ]
+  },
+  {
+   "card": "paper:X103-p22",
+   "reader": "g1",
+   "access": "secondary",
+   "branch_locator": "交叉复读原文 Theorem 3.3、Proposition 6.2，PDF pp.10–11,23",
+   "branch_detail": "secondary",
+   "use": "松弛矩阵的半正定秩与半正定提升相关。全秩一的半正定分解与实平方根秩相关。",
+   "gap": "本题没有给定双侧配对值、松弛矩阵或第二侧正因子。允许秩混合且目标是每个格子的秩相加，故不能套用分解大小的结论。",
+   "search": [
+    299,
+    300
+   ]
+  },
+  {
+   "card": "paper:X103-g2",
+   "reader": "g2",
+   "access": "secondary",
+   "branch_locator": "原文 §1，Theorems 4.4、4.6，PDF pp.1,16–17",
+   "branch_detail": "secondary",
+   "use": "自由积生成的算子系统和非交换凸集。一级包含多边形与区间的积。原文用不可约表示处理非交换极点。",
+   "gap": "排除近义误命中。一级几何外观接近 2×3，但此处取具体对角表示的所有矩阵格，问总秩。",
+   "search": [
+    301,
+    302
+   ]
+  },
+  {
+   "card": "paper:X103-g3",
+   "reader": "g3",
+   "access": "secondary",
+   "branch_locator": "原文引言及 §3 Definition 3.1 前后，PDF pp.3,17",
+   "branch_detail": "secondary",
+   "use": "从通道及算子系统出发研究量子图的团、独立集及其近似判定复杂性。",
+   "gap": "排除复杂度同名。这里要最小化实现给定 S 的通道输出维数。",
+   "search": [
+    303,
+    304
+   ]
+  },
+  {
+   "card": "paper:X103-g4",
+   "reader": "g4",
+   "access": "secondary",
+   "branch_locator": "检索返回期刊 PDF 首页与正文片段，期刊页另开失败",
+   "branch_detail": "secondary",
+   "use": "研究对角代数与其他矩阵代数的高维满压缩，量子团条件取 PVP=PM_NP。",
+   "gap": "仅作误命中线索。压缩代数本身成为全矩阵空间与 B_00=I 的秩最小化不同。未据此片段使用定理。",
+   "search": [
+    305,
+    306
+   ]
+  },
+  {
+   "card": "paper:X103-v0",
+   "reader": "v0",
+   "access": "secondary",
+   "branch_locator": "PDF p.4，Theorem 1.6 (Rado) 及其前一段，原文参考文献 [17] 指向 Rado 1942",
+   "branch_detail": "secondary",
+   "use": "原文明述有限维向量空间的一族子空间可重复，独立代表存在当且仅当每个子族的和空间维数均至少为子族大小。",
+   "gap": "已知强定理。HYPER 的实商空间和复制方向逐项适用。额外工作是证明本题中所有混合子族都达标，并保留两边给定概率。",
+   "search": [
+    307,
+    308
+   ]
+  },
+  {
+   "card": "paper:X103-v1",
+   "reader": "v1",
+   "access": "secondary",
+   "branch_locator": "Theorems 2–3，PDF pp.1–2，尤其式 (2.2)、(2.3)",
+   "branch_detail": "secondary",
+   "use": "给定密度矩阵的纯态系综按酉变换分类。给定概率可作系综权重的充要条件是它被密度矩阵的谱主序支配。两侧项数均至少 r 时，取近纯而满秩的共同密度可同时满足两侧主序。",
+   "gap": "强前例。两次独立调用只保证同一和，不能保证并集恰有一条线性关系。固定首元而非迹时还需锁住给定向量的读数。",
+   "search": [
+    309,
+    310
+   ]
+  },
+  {
+   "card": "paper:X103-v2",
+   "reader": "v2",
+   "access": "secondary",
+   "branch_locator": "§3.2，Proposition 4 及证明，PDF pp.7–8",
+   "branch_detail": "secondary",
+   "use": "原文给出 d 到 d² 任意结果数的极端秩一 POVM。逐项添加旧实张成之外的射线投影，再以总和的逆平方根同时合同。",
+   "gap": "增添投影和逆平方根归一化已有直接原文。未锁定同一向量在两个 POVM 上的给定概率，也未要求两组张成空间仅交于恒等方向。",
+   "search": [
+    311,
+    312
+   ]
+  },
+  {
+   "card": "paper:X103-p25",
+   "reader": "v3",
+   "access": "secondary",
+   "branch_locator": "与 prior 分路复读同一原文，PDF p.3，Theorem 1 (Adding of rank-1 operators)",
+   "branch_detail": "secondary",
+   "use": "在秩平方和未满时可为单套极端 POVM 增添一个秩一项，旧各项秩保留。原文也使用逆平方根同时归一化。",
+   "gap": "此处的秩条件比单侧的张成维数约束更强。未处理给定权重下两套分解同时生成唯一关系的逆问题。",
+   "search": [
+    313,
+    314
+   ]
+  },
+  {
+   "card": "paper:X103-h4",
+   "reader": "v4",
+   "access": "secondary",
+   "branch_locator": "§8，Lemma 8.4、Theorem 8.6，PDF pp.20–21",
+   "branch_detail": "secondary",
+   "use": "张成维数允许时，使外积无关的标架在一般标架中开且稠密。",
+   "gap": "给定两侧和相同以及固定概率的约束子集可完全落入例外集。整体开稠密不能推出对约束子集的相对稠密，也不能直接导致唯一依赖结论。",
+   "search": [
+    315,
+    316
+   ]
+  },
+  {
+   "card": "paper:X103-v5",
+   "reader": "v5",
+   "access": "secondary",
+   "branch_locator": "PDF p.3，Theorem 3 及证明",
+   "branch_detail": "secondary",
+   "use": "给定单位范数标架，极小缩放的支持上外积线性无关，全部缩放构成由极小缩放生成的凸多面体。",
+   "gap": "两侧全秩一且并集仅一条关系时，归一化后的缩放多面体恰为具有不交支持端点的线段。原定理描述给定标架的缩放，未替两列给定概率反向生成此类标架。",
+   "search": [
+    317,
+    318
+   ]
+  },
+  {
+   "card": "paper:X103-v6",
+   "reader": "v6",
+   "access": "secondary",
+   "branch_locator": "仅检索返回的 PDF p.15 片段",
+   "branch_detail": "secondary",
+   "use": "讨论一般向量的正张成与极小正依赖。",
+   "gap": "题名相近。这里对归一化半正定矩阵施加有正负两侧的预定关系，未据片段采用数学结论。",
+   "search": [
+    319,
+    320
+   ]
+  },
+  {
+   "card": "paper:X103-m0",
+   "reader": "m0",
+   "access": "secondary",
+   "branch_locator": "JEMS 28 (2026), pp.1396–1398，Definitions 2.3–2.4，Theorems 2.5, 2.7",
+   "branch_detail": "secondary",
+   "use": "原文固定上侧面外法向的末坐标为正，并明确在每个缺失顶点右方都有奇数个选中点。偶维 2L 时正是首尾加 L−1 对相邻点。Theorem 2.7 另列循环多胞体交替回路。",
+   "gap": "强前例覆盖集合族的组合命名与上下侧方向。还须证明矩阵纯点恰构成这一侧面复形，及每个子集对应的精确秩实现。",
+   "search": [
+    321,
+    322
+   ]
+  },
+  {
+   "card": "paper:X103-m1",
+   "reader": "m1",
+   "access": "secondary",
+   "branch_locator": "§5.4, Proposition 5.4.4，PDF p.64",
+   "branch_detail": "secondary",
+   "use": "对任意两个未选顶点，夹在其间的选中顶点数为偶数，等价于所选顶点构成侧面。",
+   "gap": "这是 Gale 判据的无方向版本。按末坐标区分上、下侧还应核 Williams 的定义。",
+   "search": [
+    321
+   ]
+  },
+  {
+   "card": "paper:X103-t2",
+   "reader": "m2",
+   "access": "secondary",
+   "branch_locator": "arXiv v2，Theorem 3.11(i)，PDF pp.14–15",
+   "branch_detail": "secondary",
+   "use": "矩阵多项式可分解为列空间最小基、中间同秩多项式、行空间最小基。中间因子保留不变多项式。",
+   "gap": "强前例。Hermitian 时取同一基及其共轭转置可由左逆直接推出。条目全张成导致 u+v≥⌊d/4⌋ 和样点可取等集合另需论证。",
+   "search": [
+    323,
+    324
+   ]
+  },
+  {
+   "card": "paper:X103-m3",
+   "reader": "m3",
+   "access": "secondary",
+   "branch_locator": "Definition 2.1、Theorem 2.2，PDF pp.4–5，文内归于 Forney [13]",
+   "branch_detail": "secondary",
+   "use": "多项式列基为最小基等价于最高列系数满秩、每个代数闭包有限点处都满秩。",
+   "gap": "覆盖秩二论证中首项独立、无共同零点两步，本文的降次证明为已知判据的特例。",
+   "search": [
+    325
+   ]
+  },
+  {
+   "card": "paper:X103-m4",
+   "reader": "m4",
+   "access": "secondary",
+   "branch_locator": "§2, Theorem 2.1、Corollary 2.2、Lemma 2.3、Theorem 2.4 及证明，PDF pp.2–3",
+   "branch_detail": "secondary",
+   "use": "零点全在开上半平面时沿实轴的辐角严格递增，实部和虚部的零点单而严格交错。",
+   "gap": "原文覆盖 c=U+iV 的交错与留数同号。这里另由低次拉格朗日最高项推出两平移族补全所有高次项。",
+   "search": [
+    326,
+    327
+   ]
+  },
+  {
+   "card": "paper:X103-m5",
+   "reader": "m5",
+   "access": "secondary",
+   "branch_locator": "§1，式 (1.2)–(1.3) 及 Theorem 1.1 的问题设定，PDF pp.1–2",
+   "branch_detail": "secondary",
+   "use": "有限原子矩阵测度以原子矩阵的秩为重数，最小总重数由截断矩阵矩的秩控制。原文处理给定矩、指定一个原子和该原子秩。",
+   "gap": "最强邻题之一。交替点的偶侧和奇侧给两个矩相同的矩阵测度，非临界三维论证可解释为矩秩下界。此处要让质量同时来自同一低次全张成矩阵多项式，且指定若干纯点、样点位置和归一化。",
+   "search": [
+    328,
+    329
+   ]
+  },
+  {
+   "card": "paper:X103-m6",
+   "reader": "m6",
+   "access": "secondary",
+   "branch_locator": "§2.4，Theorem 2.1 (引用 BW11 Theorem 2.7.6)，引言与 §2.5",
+   "branch_detail": "secondary",
+   "use": "实对称截断矩阵 Hamburger 问题有表示测度时，可以用重数为矩矩阵秩的测度。",
+   "gap": "与前条互核。已有秩下界可逐项在复向量上直接证明。临界 4k 的首系数无迹约束和全域的上侧面反向实现不在该原文问题中。",
+   "search": [
+    330
+   ]
+  },
+  {
+   "card": "paper:X103-m7",
+   "reader": "m7",
+   "access": "secondary",
+   "branch_locator": "PDF p.5，Theorem 3 后关于 trigonometric cyclic polytope 的应用",
+   "branch_detail": "secondary",
+   "use": "利用有限群傅里叶稀疏性为三角矩曲线采样的多面体给半正定提升。",
+   "gap": "排除近义误命中。三角矩曲线的提升阶数，与非周期多项式采样的逐点矩阵秩和目标不同。",
+   "search": [
+    331,
+    332
+   ]
+  },
+  {
+   "card": "paper:X103-m8",
+   "reader": "m8",
+   "access": "secondary",
+   "branch_locator": "PDF p.2，Theorem 1 及其后说明",
+   "branch_detail": "secondary",
+   "use": "以最大公因子控制秩一自相关矩阵多项式分解的唯一性。",
+   "gap": "排除同名线索。单位圆自相关的共轭变换和实轴系数共轭不同，不处理有限样点的间隔纯集。",
+   "search": [
+    324
+   ]
+  },
+  {
+   "card": "paper:X103-d0",
+   "reader": "d0",
+   "access": "secondary",
+   "branch_locator": "González-Sarabia 等，Theorems 3.8、4.7，Corollary 5.3 (b′)–(c′)",
+   "branch_detail": "预印本全文，核对推论原文和定理说明",
+   "use": "互补次数求值码经统一满支撑校验向量乘法对偶。顶层校验字同时给所有层。",
+   "gap": "论文为有限域求值码，实数滤过的有序性、正截面及一致逼近的保留另证。",
+   "search": [
+    333,
+    334,
+    335,
+    336
+   ]
+  },
+  {
+   "card": "paper:X103-d1",
+   "reader": "d1",
+   "access": "secondary",
+   "branch_locator": "López、Soprunov、Villarreal，Theorem 6.5、Corollary 6.15，亦见 2308.13728 Cor.5.3 对其重述",
+   "branch_detail": "预印本全文，核对导言和后作重述",
+   "use": "仿射码对偶判据和 Gorenstein 情形。",
+   "gap": "同一代数判据的前作，没有重复计作新的逼近结果。",
+   "search": [
+    333,
+    334
+   ]
+  },
+  {
+   "card": "paper:X103-d2",
+   "reader": "d2",
+   "access": "secondary",
+   "branch_locator": "Camps、López、Matthews、Sarmiento，Theorem 3.3 与此前 residue 定义",
+   "branch_detail": "作者稿全文",
+   "use": "笛卡尔积上单项式下降集的对偶由互补单项式和逐点留数给出。",
+   "gap": "加权次数为下降集特例。本文在实数上另由拉格朗日首项直接验证。",
+   "search": [
+    337,
+    338
+   ]
+  },
+  {
+   "card": "paper:X103-d3",
+   "reader": "d3",
+   "access": "secondary",
+   "branch_locator": "V. Totik，式 (10) 及其后的对称多项式证明",
+   "branch_detail": "论文全文",
+   "use": "将次数 n 的多项式在次数 N 映射的各逆支求和，得到次数至多 ⌊n/N⌋ 的多项式。",
+   "gap": "直接覆盖单轴的降次操作。多读数独立取根及保持全部层误差是这里的用法。",
+   "search": [
+    339,
+    340,
+    341
+   ]
+  },
+  {
+   "card": "paper:X103-d4",
+   "reader": "d4",
+   "access": "secondary",
+   "branch_locator": "V. Totik，逆支对称化 S(x) 与次数 (n+2√n)/N 的论证",
+   "branch_detail": "论文全文",
+   "use": "对修正多项式应用各逆支求和降次。",
+   "gap": "与前一项同源。",
+   "search": [
+    339,
+    340
+   ]
+  },
+  {
+   "card": "paper:X103-d5",
+   "reader": "d5",
+   "access": "secondary",
+   "branch_locator": "A. Sherstov, Theorem 3.3",
+   "branch_detail": "综述全文",
+   "use": "阈值次数的线性规划对偶给出与目标符号一致且灭低次多项式的概率见证。",
+   "gap": "这里只靠概率见证还不够，须用乘法互补对偶让同一个截面同时处理所有层。",
+   "search": [
+    342,
+    343,
+    344
+   ]
+  },
+  {
+   "card": "paper:X103-d6",
+   "reader": "d6",
+   "access": "secondary",
+   "branch_locator": "Bun、Thaler，Lemma 22，Definition 38，Lemmas 39–40，§7.2.1 Theorem 43",
+   "branch_detail": "综述全文，核对定理及证明",
+   "use": "固定重量层平均不升次数。对偶块复合传递纯高次，内函数阈值次数给所有外函数的近似次数下界。",
+   "gap": "独立分块模型的直接强前例。当前准许任意有限相关纤维，并要求全部次数的最佳误差同时不变。",
+   "search": [
+    345,
+    346,
+    347,
+    348,
+    349,
+    350,
+    351,
+    352
+   ]
+  },
+  {
+   "card": "paper:X103-d7",
+   "reader": "d7",
+   "access": "secondary",
+   "branch_locator": "Definition 2.3 和 Definition 2.4",
+   "branch_detail": "预印本全文，核定义",
+   "use": "部分布尔函数的精确表示须在域内正确、在整个立方取值于 [0,1]。",
+   "gap": "有界精确次数是已有参数。这里让它表示额外读数失去所有逼近增益的最低成本。",
+   "search": [
+    353,
+    354,
+    355
+   ]
+  },
+  {
+   "card": "paper:X103-d8",
+   "reader": "d8",
+   "access": "secondary",
+   "branch_locator": "Xu、Xue、Zhang、Wu，§3 Main Theorem 3.1",
+   "branch_detail": "预印本全文，核定义、定理和模型",
+   "use": "按重量给出的完整承诺层，有界精确次数与带空地址的顺序相位模型精确量子查询复杂度在常数倍内相同。",
+   "gap": "只在作者要求的对称承诺和查询模型下作跨域对照。",
+   "search": [
+    356,
+    355
+   ]
+  },
+  {
+   "card": "paper:X103-d9",
+   "reader": "d9",
+   "access": "secondary",
+   "branch_locator": "PrOR composition 段落，Definition 7",
+   "branch_detail": "论文全文",
+   "use": "权重 0 和 1 上的承诺 OR 无界时一次可表，有界近似次数为 √n 量级。",
+   "gap": "有界精确上界在短稿另给显式 Chebyshev 公式。",
+   "search": [
+    357,
+    356,
+    355,
+    353
+   ]
+  },
+  {
+   "card": "paper:X103-d10",
+   "reader": "d10",
+   "access": "secondary",
+   "branch_locator": "Pednekar、Podder，摘要，§1",
+   "branch_detail": "预印本，核摘要",
+   "use": "对总布尔函数的独立块复合给近似次数乘性结果。",
+   "gap": "不直接推出相关纤维上保持所有误差的判据。",
+   "search": [
+    358
+   ]
+  },
+  {
+   "card": "paper:GKKK-trades",
+   "reader": "d11",
+   "access": "secondary",
+   "branch_locator": "Ghorbani、Kamali、Khosrovshahi、Krotov，Lemmas 4、7、9",
+   "branch_detail": "预印本全文",
+   "use": "布尔 [t]-trade 最小体积为 2^t，按一位拆为两个低一阶交换，附加新位也能反向构造。",
+   "gap": "覆盖布尔分裂及最低包长，不能单凭实张成推出整数可分性。",
+   "search": [
+    359,
+    360,
+    361,
+    362
+   ]
+  },
+  {
+   "card": "paper:X103-d12",
+   "reader": "d12",
+   "access": "secondary",
+   "branch_locator": "Bernstein、O’Neill，Graver basis 定义，Corollary 5.4",
+   "branch_detail": "预印本全文",
+   "use": "整数核内同号不可分的元素构成 Graver 基。",
+   "gap": "后半部分的特定基构造需要幺模层次模型。本文只用同号不可分的定义。",
+   "search": [
+    363,
+    364,
+    365,
+    366
+   ]
+  },
+  {
+   "card": "paper:X103-d13",
+   "reader": "d13",
+   "access": "secondary",
+   "branch_locator": "Tao、Vu，§5.5，Definition 5.37 及 Theorem 5.39",
+   "branch_detail": "书本文本，核指定章节",
+   "use": "指定 k 的同和关系给 Freiman 同态的通用群。S_m 的正交补就是相同标签集上的实值 Freiman m 同态。",
+   "gap": "实张成与单个非负整数包的提升代价不同。",
+   "search": [
+    367,
+    368
+   ]
+  },
+  {
+   "card": "paper:X103-d14",
+   "reader": "d14",
+   "access": "secondary",
+   "branch_locator": "Moran、Rashtchian，Definition 2",
+   "branch_detail": "论文全文，核插值次数定义",
+   "use": "立方子集的插值次数与单项式矩阵秩联系。",
+   "gap": "精确次数和秩不保证概率截面。",
+   "search": [
+    369
+   ]
+  },
+  {
+   "card": "paper:X103-d15",
+   "reader": "d15",
+   "access": "secondary",
+   "branch_locator": "Poincaré duality 定义及其后等价说明",
+   "branch_detail": "论文全文",
+   "use": "Artin 分次环的互补乘法配对完美即 Gorenstein 对偶。",
+   "gap": "无有限概率核或凸性要求。",
+   "search": [
+    370,
+    371
+   ]
+  },
+  {
+   "card": "paper:X103-d16",
+   "reader": "d16",
+   "access": "secondary",
+   "branch_locator": "Kustin、Vraciu，Theorem 1.10",
+   "branch_detail": "论文全文",
+   "use": "转述 Artin 局部环 Gorenstein 与自内射等价。",
+   "gap": "模分裂的代数背景，不能直接当作单顶层一致误差判据。",
+   "search": [
+    372
+   ]
+  },
+  {
+   "card": "paper:X103-d17",
+   "reader": "d17",
+   "access": "secondary",
+   "branch_locator": "引言首段",
+   "branch_detail": "论文全文，核引言",
+   "use": "全立方次数一的非常值布尔函数是一个位或其反位。",
+   "gap": "承诺位上的 [0,1] 仿射延拓在两端极值处也给相同的单一位选择，短稿另证。",
+   "search": [
+    373,
+    374,
+    375
+   ]
+  },
+  {
+   "card": "paper:X103-r0",
+   "reader": "r0",
+   "access": "secondary",
+   "branch_locator": "§II，Theorem II.1 及式 (2.4) 后注；§V 式 (5.1) 后对重数的说明；§VI Theorem VI.1，PDF pp.2–3,5,7",
+   "branch_detail": "secondary",
+   "use": "对 r 个平行物理站有协变估计，投影损失 1−|tr(U*Û)|²/d² 的全局风险为 O_d(r⁻²)。§V 全正行长的选择无需外部辅助。该处 D、M 不等号疑反向，应按 §II 和其后阶乘比取 M≥D。",
+   "gap": "强前例覆盖参考块制备与读出。把估计最近舍入到闭群，再整体平均而保留指定矩阵元，是到平均约化态可达对的附加步骤。",
+   "search": [
+    376,
+    377
+   ]
+  },
+  {
+   "card": "paper:X103-j1",
+   "reader": "r1",
+   "access": "secondary",
+   "branch_locator": "PDF p.6，U(A) 的积分定义及相位协变 POVM 的种子表示",
+   "branch_detail": "secondary",
+   "use": "原文对相位群把旋转后的系统算子与协变参考测量积分得到不变量。",
+   "gap": "关系化这一步已有前例。这里允许一般闭矩阵群，任意测量先舍入后再整体平均，只要求一个增长系统上的指定矩阵元趋一。",
+   "search": [
+    378,
+    379
+   ]
+  },
+  {
+   "card": "paper:X103-j9",
+   "reader": "r2",
+   "access": "secondary",
+   "branch_locator": "Definitions 2–3，Theorem 4（AET），PDF pp.5–6",
+   "branch_detail": "secondary",
+   "use": "乘积态列的渐近等价由单站平均量及熵比较刻画，允许次指数维辅助系统和渐近几乎对易酉。",
+   "gap": "最接近的宏观等价前例。这里酉在每个 n 严格对易，外部系统禁用，只约束平均约化态，输入和目标的纯态实现都可选。原文的弱对易条件不会自动补出闭李代数的严格对易。",
+   "search": [
+    380,
+    381
+   ]
+  },
+  {
+   "card": "paper:X103-j11",
+   "reader": "r3",
+   "access": "secondary",
+   "branch_locator": "Definition 10、Theorem 11、式 (4.12)，PDF p.13",
+   "branch_detail": "secondary",
+   "use": "指定两纯态可由不变酉精确互转，当且仅当它们在整个群上的特征函数相同。",
+   "gap": "同均值只匹配一阶导数，对指定纯态不足。内部参考和自由选择多体实现让宏观目标可达，不要求每个 n 指定纯态精确互转。",
+   "search": [
+    382
+   ]
+  },
+  {
+   "card": "paper:X103-j12",
+   "reader": "r4",
+   "access": "secondary",
+   "branch_locator": "§III，Theorem 1，式 (8)，PDF pp.6–7",
+   "branch_detail": "secondary",
+   "use": "指定纯态独立同分布转化率受稳定子群包含关系与量子几何张量矩阵序控制。",
+   "gap": "该结论是对误换量词的强约束。平均单站约化态只固定一体均值，不预设独立同分布纯态输入。",
+   "search": [
+    383,
+    384
+   ]
+  },
+  {
+   "card": "paper:X103-r5",
+   "reader": "r5",
+   "access": "secondary",
+   "branch_locator": "Supplemental Material Theorem S3，PDF p.18",
+   "branch_detail": "secondary",
+   "use": "对连通紧李群、忠实表示和对称 Hamiltonian，以含李代数元素的 Gibbs 型态刻画满秩态的完全被动性。",
+   "gap": "工作提取主题相近。该定理固定输入并要求 Hamiltonian 对称，这里输入可选且 h 可不对称。",
+   "search": [
+    385
+   ]
+  },
+  {
+   "card": "paper:X103-j5",
+   "reader": "r6",
+   "access": "secondary",
+   "branch_locator": "PDF p.5，Theorem 1 的参考系解释及紧随讨论",
+   "branch_detail": "secondary",
+   "use": "协变操作借助量子参考系实现非协变作用时，精确归还参考会受反作用或关联限制。",
+   "gap": "本论证只在原站点内选一个次线性参考块，输出与目标接近，不主张有限 n 的参考精确无关联归还。",
+   "search": [
+    384
+   ]
+  },
+  {
+   "card": "paper:X103-r7",
+   "reader": "r7",
+   "access": "secondary",
+   "branch_locator": "Theorem 1，PDF p.3",
+   "branch_detail": "secondary",
+   "use": "有限群的指定纯态协变转化率。",
+   "gap": "排除检索标题将有限群与李群并列造成的误命中。连续群对应另文 2411.04766。",
+   "search": [
+    386
+   ]
+  },
+  {
+   "card": "paper:X103-r8",
+   "reader": "r8",
+   "access": "secondary",
+   "branch_locator": "原文摘要范围，PDF p.1",
+   "branch_detail": "secondary",
+   "use": "研究受几何局域性约束的对称破缺操作。",
+   "gap": "这里允许任意全局对易酉，未假设局域实现或浅电路。未据摘要使用数学结论。",
+   "search": [
+    384
+   ]
+  },
+  {
+   "card": "paper:X103-r9",
+   "reader": "r9",
+   "access": "secondary",
+   "branch_locator": "检索片段及 PDF 检索，未通过文本搜索定位辅助空间条件",
+   "branch_detail": "secondary",
+   "use": "同一作者博士论文中估计酉变换的相关章节。",
+   "gap": "参数和无外辅助条件改用可定位的 quant-ph/0603115 原文。",
+   "search": [
+    377
+   ]
+  },
+  {
+   "card": "paper:X103-j0",
+   "reader": "j0",
+   "access": "secondary",
+   "branch_locator": "PDF pp.4–5，Theorem 1",
+   "branch_detail": "secondary",
+   "use": "固定有限系统、给定误差。存在由多份同种系统组成的固定参考态，对每个酉都可选联合酉严格守恒所有可加量，约化至系统后对任意输入逼近目标。",
+   "gap": "同种参考和严格联合守恒已有先例。将一个增长中的 n 站系统当作单个系统来套，复制一次已费 n 站。定理对系统取偏迹后的输出给界，未要求同一纯参考近似联合返还。",
+   "search": [
+    387,
+    388,
+    389
+   ]
+  },
+  {
+   "card": "paper:X103-j1",
+   "reader": "j1",
+   "access": "secondary",
+   "branch_locator": "PDF pp.6–7，Proposition 1 及证明",
+   "branch_detail": "secondary",
+   "use": "对 U(1) 的效应 A，把群共轭与协变相位 POVM 积分，再按参考态压缩，误差由 ‖[N_S,A]‖ 乘以相位宽度和尾项控制。沿一参数群求导的步骤可直接复用。",
+   "gap": "预期的 T 与压缩控制有明确来源。由收缩在同一对易代数内延拓为联合酉、按增长中目标的所有生成元缺陷统一计站数，仍需接续。",
+   "search": [
+    390,
+    391
+   ]
+  },
+  {
+   "card": "paper:X103-j2",
+   "reader": "j2",
+   "access": "secondary",
+   "branch_locator": "PDF p.14，Theorem 1，(39)–(40)",
+   "branch_detail": "secondary",
+   "use": "G 为圆群或加法实群，协变测量具 norm-1 性质，参考向量趋向在单位元局域化，对每个有界 A 和系统向量给出矩阵元收敛。",
+   "gap": "先固定 A 和系统。逐点收敛不足以给增长系统的算子范数控制。",
+   "search": [
+    390,
+    391
+   ]
+  },
+  {
+   "card": "paper:X103-r0",
+   "reader": "j3",
+   "access": "secondary",
+   "branch_locator": "PDF pp.2–3，损失 Δ 和 Theorem II.1，p.7 Theorem VI.1",
+   "branch_detail": "secondary",
+   "use": "固定 d，对 N 次并行酉作用有协变估计，均匀先验与逐点风险均为 O(N⁻²)，损失 1−|tr(U*Û)|²/d²。故平均射影距离 O(1/N)，限制到 G 并取射影最近点即可。",
+   "gap": "估计定理允许辅助维。可用纯探针的 Schmidt 秩≤d^N，再以两个独立的 det² 张量在每 2d 站编码一个静止比特，辅助并入 O(N) 同种站。",
+   "search": [
+    392,
+    393
+   ]
+  },
+  {
+   "card": "paper:X103-j4",
+   "reader": "j4",
+   "access": "secondary",
+   "branch_locator": "PDF p.3 Theorem 2 (5)–(6)，Appendix B pp.8–10 (B5)–(B9)",
+   "branch_detail": "secondary",
+   "use": "显式纯并行探针、协变估计及其平均信道。式 B9 将纠缠保真度写成归一化迹模方的期望，配合定理 2 也可取出 O(1/N) 的射影平均距离。",
+   "gap": "平均信道的钻石误差与逐个估计的钻石误差均值须区分。此处用 B9 换元。可编程估计未直接提供严格联合酉。",
+   "search": [
+    394,
+    395
+   ]
+  },
+  {
+   "card": "paper:X103-j5",
+   "reader": "j5",
+   "access": "secondary",
+   "branch_locator": "PDF p.8，Theorem 5 (34)–(35) 及其后评注，p.10 Note added",
+   "branch_detail": "secondary",
+   "use": "一般群的射影表示，给定联合协变通道及参考态。若诱导系统通道在钻石范数内近酉，存在另一个协变通道，系统通道完全相同，催化剂边际对任意输入的扰动随误差平方根消失。",
+   "gap": "最接近联合返还思想。文中仅承诺协变通道，并指出尚不能保证热操作。还需同一空间的严格守恒酉、增长目标与次线性参考。纯参考时边际控制有利于联合控制。",
+   "search": [
+    396,
+    397,
+    398
+   ]
+  },
+  {
+   "card": "paper:X103-j6",
+   "reader": "j6",
+   "access": "secondary",
+   "branch_locator": "PDF p.4，Theorems 1–2，(14)–(15)",
+   "branch_detail": "secondary",
+   "use": "单个守恒量 A，用 U*AU−A 的谱直径之半控制高精度实现 U 所需的外部相干资源，计价为量子 Fisher 信息平方根。",
+   "gap": "该缺陷与对易子范数同量级。充分条件含 ‖A‖ 的加项，在 A 为 n 站总和时可达线性。外部系统也未限同种站。",
+   "search": [
+    399,
+    400
+   ]
+  },
+  {
+   "card": "paper:X103-j7",
+   "reader": "j7",
+   "access": "secondary",
+   "branch_locator": "PDF p.2，式 (1) 及后续储库平移讨论",
+   "branch_detail": "secondary",
+   "use": "以等距能阶上的双边移位补偿能差，给定系统酉直接提升为守恒联合酉，考察反复使用时储库的可用相干性。",
+   "gap": "无限梯子、特殊平移结构。重复使用能力不等价于整套输入下原参考联合近似返回。",
+   "search": [
+    396,
+    401
+   ]
+  },
+  {
+   "card": "paper:X103-j8",
+   "reader": "j8",
+   "access": "secondary",
+   "branch_locator": "PDF p.3，Theorem 1 及其后时钟例",
+   "branch_detail": "secondary",
+   "use": "有限维时钟保持原边际时不能将时间平移相干性广播到原无相干的系统，允许相关性也有阻碍。",
+   "gap": "澄清严格守恒与参考精确返回是两个条件。参考可增长且只须近似返回，故不冲突。",
+   "search": [
+    398,
+    396
+   ]
+  },
+  {
+   "card": "paper:X103-j9",
+   "reader": "j9",
+   "access": "secondary",
+   "branch_locator": "PDF pp.5–6，Theorem 4，p.22 open questions",
+   "branch_detail": "secondary",
+   "use": "两列乘积态的熵及给定电荷均值之差次线性，等价于允许次指数尺寸零荷辅助态变更和总荷对易子 o(n) 的酉渐近转换。结尾明确提出严格守恒及次指数参考。",
+   "gap": "结合修复时先用整套 W 作电荷，并允许次线性带荷同种参考。若仅匹配原 V 均值可能漏掉 Lie 闭包所生电荷，若仅准零荷辅助则扇区仍不通。",
+   "search": [
+    402,
+    403,
+    404
+   ]
+  },
+  {
+   "card": "paper:X103-j10",
+   "reader": "j10",
+   "access": "secondary",
+   "branch_locator": "PDF pp.3–4，Theorems 2–3，p.8 结尾 open question",
+   "branch_detail": "secondary",
+   "use": "对可交换电荷、同一熵与电荷均值类给严格守恒态转换，加辅助系统并控制开销。p.8 仍将严格不对易情形的态转换结构列为问题。",
+   "gap": "同一操作适用未知态的量词值得借鉴。原文处理的是态转换，不能直接获得给定酉在全部输入上的等距近似。",
+   "search": [
+    405,
+    406,
+    407
+   ]
+  },
+  {
+   "card": "paper:X103-j11",
+   "reader": "j11",
+   "access": "secondary",
+   "branch_locator": "PDF pp.12–13，Theorems 8, 11，(4.4) 和 (4.12)",
+   "branch_detail": "secondary",
+   "use": "两个给定纯态能由严格群不变酉精确互换，等价于各不可约块在表示空间的约化矩阵相同，亦等价于整群特征函数相同。",
+   "gap": "对固定态逐扇区条件远强于均值。题设允许自选多体态或可增长的带荷参考，量词不同。",
+   "search": [
+    408,
+    409
+   ]
+  },
+  {
+   "card": "paper:X103-j12",
+   "reader": "j12",
+   "access": "secondary",
+   "branch_locator": "PDF p.6，Theorem 1，式 (8)",
+   "branch_detail": "secondary",
+   "use": "紧 Lie 群的有限维射影表示、固定纯态独立同分布输入输出、协变操作，转换率由稳定子包含与量子几何张量的序决定。",
+   "gap": "固定输入态不带可自由选择的参考时，均值匹配通常不够。此结果并不直接覆盖最优自选输入。",
+   "search": [
+    410,
+    411
+   ]
+  },
+  {
+   "card": "paper:X103-r5",
+   "reader": "j13",
+   "access": "secondary",
+   "branch_locator": "PDF pp.18–19，Theorem S3，Proposition S1，(S14)",
+   "branch_detail": "secondary",
+   "use": "对称完全被动态刻画需忠实表示、紧连通 Lie 群、与群对易且非群平凡的 H 和正定态。S1 给 H 与群对易时可提取功的表示分块公式。",
+   "gap": "本题 h 任意，输入优化。固定态在群不变 H 下不能提功的刻画未推出操作修复。",
+   "search": [
+    412,
+    413
+   ]
+  },
+  {
+   "card": "paper:X103-j14",
+   "reader": "j14",
+   "access": "secondary",
+   "branch_locator": "PDF p.3，(3) 前后编码、估计、解码构造",
+   "branch_detail": "secondary",
+   "use": "以 SU(d) 平均构造协变编码，把数据和参考一起转动，解码时从参考估计旋转再纠正。",
+   "gap": "群平均加参考估计为成熟构造。纠错信道允许编码和解码，未要求同空间内严格守恒酉和参考联合返还。",
+   "search": [
+    414,
+    415
+   ]
+  },
+  {
+   "card": "paper:X103-j15",
+   "reader": "j15",
+   "access": "secondary",
+   "branch_locator": "PDF p.15，Theorem 25，另见 p.21",
+   "branch_detail": "secondary",
+   "use": "紧群输入为不可约表示、输出为任意表示，由对易代数分块给协变信道族的可编程处理器。",
+   "gap": "被编程的目标信道本来协变。本题目标酉允许破坏守恒，只要求扩大的联合实现严格守恒。",
+   "search": [
+    401,
+    395
+   ]
+  },
+  {
+   "card": "paper:X103-j16",
+   "reader": "j16",
+   "access": "secondary",
+   "branch_locator": "PDF p.9，式 (2.6)，Arveson distance formula",
+   "branch_detail": "secondary",
+   "use": "令 M 为集体表示对易代数，T 为总目标。导子在 M 上的完全有界范数等于 T 到 M 的对易代数之距离的两倍。",
+   "gap": "完全有界范数允许矩阵放大，距离对象为全体群代数。原式在同一张量幂优化普通范数，最终距离对象为一体 Lie 代数。",
+   "search": [
+    416,
+    417
+   ]
+  },
+  {
+   "card": "paper:X103-j17",
+   "reader": "j17",
+   "access": "secondary",
+   "branch_locator": "摘要及关键词检索",
+   "branch_detail": "secondary",
+   "use": "用有效生成元处理含干扰参数的局部 Hamiltonian 估计。",
+   "gap": "仅作近名检索，未采为严格守恒酉实现或同种参考开销的依据。",
+   "search": [
+    418,
+    419
+   ]
+  }
+ ],
+ "stages": {
+  "read": 161,
+  "reused": 39,
+  "pending": 12
+ }
+}

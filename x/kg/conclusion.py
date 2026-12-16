@@ -70,6 +70,16 @@ def normalize(doc,record):
     elif 'map' in f:
         raise ValueError('map requires same or implied '+fid)
     sources = f.get('sources',[])
+    if 'contrast' in f:
+        c = f['contrast']
+        if (f['relation'] in ('same','implied') or not isinstance(c,dict)
+            or set(c)!={'from','via','delta','test'} or not isinstance(c['from'],list)
+            or not c['from'] or not all(isinstance(x,str) and x.startswith('paper:') and x[6:].strip()
+                                        for x in c['from'])
+            or not all(isinstance(c[k],str) and c[k].strip() for k in ('via','delta','test'))
+            or not isinstance(sources,list)):
+            raise ValueError('expected contrast.from (papers), via, delta and test '+fid)
+        sources = sources+c['from']
     for refs in (sources,basis,f['targets']):
         if not isinstance(refs,list) or not all(isinstance(k,str) and k.strip() for k in refs):
             raise ValueError('expected lists of graph IDs '+fid)
@@ -86,7 +96,7 @@ def normalize(doc,record):
 
 def view(f):
     return {k:f[k] for k in ('date','survey','grade','relation','statement','scope','locator',
-                             'sources','targets','map','basis','form') if k in f}
+                             'sources','targets','map','basis','form','contrast') if k in f}
 
 
 def compact(f):

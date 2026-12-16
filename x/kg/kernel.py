@@ -201,6 +201,9 @@ def render(graph,budget=900000,papers='all'):
                 fields.append('@')
             lines.append('\t'.join(fields))
     data='\n'.join(lines)+'\n'
+    if len(data.encode())>budget:
+        import lexicon
+        data=lexicon.shrink(data,protect=True)
     used=len(data.encode())
     if used>budget:
         raise ValueError('mind projection needs '+str(used)+' bytes')
@@ -211,7 +214,10 @@ def render(graph,budget=900000,papers='all'):
 
 def parse(data):
     try:
-        if data.startswith('!'):
+        # A token-priced packet can wrap the byte-budgeted projection once.
+        for _ in range(2):
+            if not data.startswith('!'):
+                break
             import lexicon
             data=lexicon.expand(data)
         rows=[]

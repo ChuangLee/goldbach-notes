@@ -2505,3 +2505,7 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 ### [B] X102 · 辅助空间自己制造的规律，bus 398、409
 
 [推过，用 GRH] [同向因子串总量](../experiments/X102/TRACE.md)与[删整乘后异常数](../experiments/X102/DILATE.md)各给逐偶数的充分条件，未删格版本被推翻。[数值] 真实反射行都保留，另有[同谱异行](../experiments/X102/LIFTS.md)。[证过] 临界尺度至少改 576 格。冻结宽度。先[比较延拓与方向读数](../x/kg/research-X102.md)。
+
+### [B] X103 · 让同一失效生成下一步，bus 400、408
+
+[推过] [两条选题规律](../x/kg/research-X103.md)。逐一击破每个最小反例，整体仍可能不动。在互补层乘法配对无缺的有限表，一条最高符号的最坏失效能给全部新读数同一套撤回。配对有缺可反造漏判。[数值] [同一组整数给四种读法](../experiments/X103/RESULTS.md)与[纯二值反例](../experiments/X103/dualapp/DUALAPP.md)。[勘误](../experiments/X103/REPAIR.md)补 R36、R38，指定模型内非平凡规范扭曲全外。[灵感] 下轮先核真实算术支持和同址乘积能否用同一估计。[搬运检验](../experiments/X103/support.py)区分支撑、相消和换权。查新前置，`python3.11 -B x/kg think novelty X103` 查看逐条换元、剩余问题与缺口。`python3.11 -B x/kg think run term:hole103` 重放。

@@ -183,12 +183,21 @@ def project(spec,fetch,rows):
     if shared:
         h['control_scope'] = shared
     small = dict(spec,header=h)
-    try:
-        view = allocate(small,typed)
-    except pulse.FrameTooSmall:
-        return full
-    if required<=view['cards'].keys():
-        return view
+    agenda = h.get('agenda',{})
+    variants = [small]
+    if agenda.get('active') or agenda.get('carried'):
+        # The full claim list is in pulse. Keep a versioned pointer when it
+        # would otherwise split controls or displace the measured comparison.
+        live = {k:v for k,v in agenda.items() if k not in ('active','carried')}
+        live['claims'] = ['pulse',pulse.digest(agenda)]
+        variants.append(dict(small,header=dict(h,agenda=live)))
+    for variant in variants:
+        try:
+            view = allocate(variant,typed)
+        except pulse.FrameTooSmall:
+            continue
+        if required<=view['cards'].keys():
+            return view
     return full
 
 

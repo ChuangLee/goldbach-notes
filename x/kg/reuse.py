@@ -12,6 +12,7 @@ import unicodedata
 import atlas
 import prior
 import conclusion
+import novelty
 
 
 def name(s):
@@ -37,8 +38,10 @@ def audit(db,survey):
     refs=defaultdict(list)
     facts=linked(db,key,'records')
     coverage = dict(graded=0,forms=0,maps=0,bound=0)
+    rows=[]
     for f in facts:
         _,record=content(db,f)
+        rows.append((f,record))
         coverage['graded'] += record['grade'] is not None
         coverage['forms'] += 'form' in record
         coverage['maps'] += 'map' in record
@@ -67,9 +70,11 @@ def audit(db,survey):
                           locator=card['locator'],facts=refs.get(p,[]),gap=card['gap']))
     uncited=sorted(set(registered)-set(refs))
     unlogged=sorted(set(refs)-set(registered)) if ledger is not None else []
-    return dict(survey=key,explicit=ledger is not None,ok=not(missing or uncited or unlogged),
+    result=dict(survey=key,explicit=ledger is not None,ok=not(missing or uncited or unlogged),
                 missing=missing,uncited=uncited,unlogged=unlogged,knowledge=len(facts),coverage=coverage,
                 cards=cards,next=doc['next'])
+    result['comparison']=novelty.compare(db,result,rows)
+    return result
 
 
 def audit_all(db,prefix=''):

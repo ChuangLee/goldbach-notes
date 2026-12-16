@@ -1,0 +1,71 @@
+{
+  "trace": [
+    {
+      "m": 7,
+      "n": 7,
+      "ranks": {
+        "1": 1,
+        "2": 48
+      },
+      "span": 13,
+      "gamma": 97
+    },
+    {
+      "m": 7,
+      "n": 9,
+      "ranks": {
+        "1": 1,
+        "2": 62
+      },
+      "span": 15,
+      "gamma": 125
+    },
+    {
+      "m": 13,
+      "n": 8,
+      "ranks": {
+        "1": 1,
+        "2": 103
+      },
+      "span": 20,
+      "gamma": 207
+    },
+    {
+      "m": 20,
+      "n": 21,
+      "ranks": {
+        "1": 1,
+        "2": 419
+      },
+      "span": 40,
+      "gamma": 839
+    }
+  ],
+  "checked_scalar_cases": 14904,
+  "phase": [
+    {
+      "q": 3,
+      "n": 10,
+      "support_each": 12,
+      "quantum_tv": 1,
+      "fixed_two_tv": "1/3",
+      "swap_eigenvector_failure": 6
+    },
+    {
+      "q": 5,
+      "n": 26,
+      "support_each": 60,
+      "quantum_tv": 1,
+      "fixed_two_tv": "1/5",
+      "swap_eigenvector_failure": 14
+    },
+    {
+      "q": 7,
+      "n": 50,
+      "support_each": 280,
+      "quantum_tv": 1,
+      "fixed_two_tv": "1/7",
+      "swap_eigenvector_failure": 26
+    }
+  ]
+}

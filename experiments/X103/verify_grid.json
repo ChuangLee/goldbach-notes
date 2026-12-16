@@ -1,0 +1,92 @@
+{
+  "fixed": {
+    "border_det": "-3/2318",
+    "ranks": [
+      [
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      [
+        1,
+        1,
+        1,
+        2,
+        2
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        2
+      ],
+      [
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    ],
+    "minor_count": 175
+  },
+  "trace_4": [
+    {
+      "first_column_ranks": [
+        1,
+        1,
+        2,
+        2
+      ],
+      "first_column_det": "64/625",
+      "later_columns": [
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    {
+      "first_column_ranks": [
+        1,
+        1,
+        1,
+        2
+      ],
+      "first_column_det": "16/125",
+      "later_columns": [
+        2,
+        2,
+        2,
+        2
+      ]
+    }
+  ],
+  "trace_bound": {
+    "branches": 8760,
+    "two_exceptions": [
+      [
+        4,
+        5,
+        4,
+        1
+      ],
+      [
+        6,
+        5,
+        3,
+        2
+      ]
+    ]
+  }
+}

@@ -88,7 +88,23 @@ def render(db,budget=256000,tier='core'):
     available=budget-len(header.encode())-sum(len(k.encode())+1 for k,*_ in rows)
     minimum=sum(min(8,len(s.encode())) for _,s,r,w in rows)
     if available<minimum:
-        raise ValueError('not enough room even for handles, minimum '+str(budget-available+minimum))
+        # Preserve the whole address of every item. An integer prefix length
+        # counts Unicode characters of the previous ID, without its sign.
+        from os.path import commonprefix
+        meta=decode(header[1:])
+        meta['prefix']='sign + prefix length in previous ID + space + suffix TAB excerpt'
+        header='#'+code(meta)+'\n'
+        compact=[]
+        prev=''
+        for key,s,r,w in rows:
+            k=key[1:-1]
+            n=len(commonprefix([prev,k]))
+            compact.append((key[0]+str(n)+' '+k[n:]+'\t',s,r,w))
+            prev=k
+        rows=compact
+        available=budget-len(header.encode())-sum(len(k.encode())+1 for k,*_ in rows)
+        if available<minimum:
+            raise ValueError('not enough room even for handles, minimum '+str(budget-available+minimum))
     # Saturated records pay no further cost. Allocate the surplus proportionally.
     caps=[len(s.encode())+min(200,len(r.encode())+1) if r else len(s.encode()) for _,s,r,_ in rows]
     lo,hi=0,100000
@@ -113,8 +129,17 @@ def parse(text):
         raise ValueError('pack header or tail')
     head=decode(lines[0][1:])
     data={}
+    prev=''
     for l in lines[1:-1]:
-        k,_,value=l[1:].partition('\t')
+        k,sep,value=l[1:].partition('\t')
+        if not sep:
+            raise ValueError('missing record delimiter')
+        if 'prefix' in head:
+            length,rest=k.split(' ',1)
+            n=int(length)
+            if str(n)!=length or not 0<=n<=len(prev):
+                raise ValueError('invalid common prefix length')
+            k=prev=prev[:n]+rest
         if not k or k in data or l[0] not in head['signs']:
             raise ValueError('ambiguous pack record')
         data[k]=(l[0],value)
@@ -185,6 +210,9 @@ def decisions(db,graph,budget,tier='decisions'):
     text='#'+code(header)+'\n'+'\n'.join(parts)+'\n'
     if len(text.encode())>budget:
         text=fold_decisions(header,prefix,labels,data)
+    if len(text.encode())>budget:
+        import lexicon
+        text=lexicon.shrink(text)
     if len(text.encode())>budget:
         raise ValueError('uncut decisions need '+str(len(text.encode()))+' bytes')
     if read_decisions(text)[1]!=data:
@@ -265,6 +293,9 @@ def unfold_decision(prefix,body,head,scopes,slot):
 
 
 def read_decisions(text):
+    if text.startswith('!'):
+        import lexicon
+        text=lexicon.expand(text)
     lines=text.split('\n')
     if not lines[0].startswith('#') or lines[-1]:
         raise ValueError('missing decision frame')

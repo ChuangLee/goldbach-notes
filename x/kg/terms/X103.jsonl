@@ -1,0 +1,6 @@
+["term:atlas103","json",[],"同址见证、误差积、条件平均、反射留题与控制组",{"file":"experiments/X103/checks.json","sha256":"56d97fb1e0849571d19a1d84d28544ab40d716fd0e6fa42621333a7119dc4661"},null,["X103","X97"]]
+["term:support103","take",["term:atlas103"],"支撑未到、到后抵消和确实读出差别",["support"],"N=94 只核搬动前后的权，5 为示意标记。",["X103","X97"]]
+["term:cycle103","take",["term:atlas103"],"同一组整数给出秘密、逼近、纠错和反射筛见证",["same_rows"],"原址合成权重，和真实配对分开计。",["X103","X97"]]
+["term:transfer103","take",["term:atlas103"],"一条顶层见证和互补层乘法生成全部失效",["transfer"],"核对实际层、全支撑和每项乘法成本。",["X103","X97"]]
+["term:hole103","take",["term:atlas103"],"删去重量一后，最高符号仍隐蔽，低层却有改进",["other","nonsymmetric"],"实值和零一两版都要保留旧投影。",["X103","X97"]]
+["term:sieve103","take",["term:atlas103"],"先选格再查双合，留题与首次失手",["choice"],"不把事后核验用的素性信息计为选择时已知。",["X103","X97"]]

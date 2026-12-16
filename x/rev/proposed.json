@@ -1,5 +1,5 @@
 {
-"round": 28,
+"round": 36,
 "proposed": [
 {
 "id": "M58loop",
@@ -209,6 +209,96 @@
 "id": "LAYHcount",
 "round": "R27",
 "adv": "passes",
+"dropped_parents": []
+},
+{
+"id": "PowSign",
+"round": "R31",
+"adv": "kills",
+"dropped_parents": []
+},
+{
+"id": "IntDisc",
+"round": "R31",
+"adv": "kills",
+"dropped_parents": []
+},
+{
+"id": "ParityWindow",
+"round": "R31",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "X102D",
+"round": "X102",
+"adv": "kills",
+"dropped_parents": []
+},
+{
+"id": "X102T",
+"round": "X102",
+"adv": "kills",
+"dropped_parents": []
+},
+{
+"id": "X102E",
+"round": "X102",
+"adv": "kills",
+"dropped_parents": []
+},
+{
+"id": "X102P",
+"round": "X102",
+"adv": "kills",
+"dropped_parents": []
+},
+{
+"id": "X102S",
+"round": "X102",
+"adv": "kills",
+"dropped_parents": []
+},
+{
+"id": "X102K",
+"round": "X102",
+"adv": "kills",
+"dropped_parents": []
+},
+{
+"id": "X102U",
+"round": "X102",
+"adv": "kills",
+"dropped_parents": []
+},
+{
+"id": "X102W",
+"round": "X102",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "X102M4",
+"round": "X102",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "X102F",
+"round": "X102",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "X102Q",
+"round": "X102",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "X102R",
+"round": "X102",
+"adv": "blind",
 "dropped_parents": []
 },
 {
@@ -490,6 +580,12 @@
 {
 "id": "QTnonzero",
 "round": "X54",
+"adv": "kills",
+"dropped_parents": []
+},
+{
+"id": "X93R8",
+"round": "X93",
 "adv": "kills",
 "dropped_parents": []
 }

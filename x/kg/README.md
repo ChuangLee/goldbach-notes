@@ -88,6 +88,14 @@ python3 x/kg prior --export > /tmp/goldbach-prior.json
 | 与已有工作的关系 | `same / implied` 给换元 `"map":{"from":["paper:编号"],"via":"换元及方向"}`。`from` 列表是共同依据，自动计入 `sources`，输出为 `basis` 和换元文本 `map`。旧字符串保留文本、依据未单列。`component / analogy` 记部件和类比，`boundary / rejected` 记边界和排除，`lead` 记线索，`local` 记项目推导或计算。 |
 | 复用 | IL 写 `\| fact:M67-zero.invert M67-zero.basis`。`prior`、`start`、`state` 和 `reuse.py` 读取同一判断。`form` 可选，用有序前缀项跨术语找候选。`steps` 与 `measure` 供 `grow` 和读数回放。 |
 
+**判断潜力之前。** `think idea` 自动提示联网核对并列出已登记的后续换元线索。`python3 x/kg think novelty X97` 或 `think review X97-tools` 会看到旧记录里哪些本地命题缺对照、哪些后来被 X101 拆开处理。逐条打开 `follow`，后文可能只解决原句的一部分。按单一命题拆写。原定理换元即得，用已有 `same / implied` 与 `map.from / via`。有剩余问题时，在那一条事实内写
+
+```json
+{"contrast":{"from":["paper:..."],"via":"最接近原定理怎样代入","delta":"尚须增加哪条结论或改变哪个前提","test":"能改变判断的特例、反例或实算位置"}}
+```
+
+`from` 入原有引用图。命题对照复用阅读清单，`mapped` 列已声明的换元，`residual` 列具体差额，`gaps` 列未逐项比较的本地命题。缺少已登记原文或含间接资料的对照进 `indirect`，待查卡另列 `pending`。完整的 `think review ID` 和单表 `reuse.py --audit ID` 自带这份核对，分路题面仍只给各自输入。`ok` 只检查账目。程序既不联网也不判首创，研究者须同步查原文，复核最强定理、同构和反例后再报告范围。
+
 **核对。** `build` 检查引用、换元和勘误链。`reuse.py --audit X31-unify` 查缺卡、漏引、漏记，`--audit-all [前缀]` 跨表核对，按新读、复用、待查、推断顺序去重。`without_ledger` 只可从引用推断。`coverage` 显示分级、结构、换元和明确依据的覆盖量。`prior --export` 导出文献位置、阅读卡、调研、结论和边，保留历史。
 
 ## 研究调度
@@ -383,3 +391,7 @@ python3 x/kg think run term:probe49-right
 用 `python3 x/kg think blind` 取现树上的题和固定材料上的对手。`inventory_only` 只计库存。取 `think blind visible rev:AG53` 看哪项输入缺失，`think blind together o:I7` 看同一背景下不能同时改变的任务组，`think blind term:root term:census51` 看两条推演的共同原件。`think blind -` 接 JSON，输出分组、反例、新公式或干预计划。[操作与输入格式](research-X51.md)　[按问题找实验](../../experiments/X51/RESULTS.md)　[算子表](operations.json)
 
 高密度工作包可先用 `python3 x/kg think pack --papers none --tokens 128000`。保留 IL、判断、工具、程序、规律、项的指定字段和包内关系，独立文献卡回到图谱查。相同适用域、相同文献字段允许反向指到已出现的槽，编号和边仍各自独立。用 `think unpack` 恢复。词元依 `o200k_base` 实测，预算约束整个输出，随内容变化重测。仅需开题时用 `think open --bytes 96000` 或 `think pack --tier front` 给推演留空间。
+
+### X103 · 随前例库增长保留可读的地址和对照
+
+超过字节限额时，`think pack` 摘要的 `prefix` 表示借用上条地址的前若干字符，`pack.parse` 还原全名。`decisions` 和 `mind` 超限时再试已有的单次替换词典，`mind` 保留 IL、事实的原命题和边。显式预算仍不够就报告所需空间。定向 `pulse` 在整组读数和对照仍放不下时，把认领清单换成带校验值的指针。完整清单读不带任务的 `pulse`。

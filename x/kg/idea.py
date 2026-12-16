@@ -6,6 +6,7 @@ import atlas
 import attention
 import horizon
 import opening
+import novelty
 import prior
 import pulse
 import reading
@@ -120,7 +121,8 @@ def compose(graph,db,q,work=None,peers=(),read=(),aliases=(),shape=None,budget=1
     # Every suggested body travels with its closure of corrective links.
     # A previous read has already paid for its body but not its successors.
     agenda=[k for k in all_ids if k not in read]
-    packet=dict(recall=recall,reserve=old['reserve'],known=known,
+    packet=dict(novelty=novelty.prompt(graph,work,[*explicit,*prior_ids,*via]),
+                recall=recall,reserve=old['reserve'],known=known,
                 fresh=[ranked[k]['fresh'] for k in ('il','fact')],
                 prior=lookups,roles={a:v[0] if v else None for a,v in groups.items()},
                 run=steps,links=[],via=via,body=[],missing=dict(links=len(links),body=len(agenda)))
