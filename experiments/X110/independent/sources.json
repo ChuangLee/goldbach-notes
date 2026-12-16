@@ -1,0 +1,62 @@
+[
+  {
+    "url": "https://arxiv.org/pdf/1507.06277#page=30",
+    "title": "Eva Bayer-Fluckiger, Ting-Yu Lee and Raman Parimala, Hasse principles for multinorm equations",
+    "part": "Theorem 7.1, Corollary 7.12 and Theorem 8.3(c), pp. 22, 28, 30",
+    "note": "原文核对。至少 p+2 个同素次 p 的互异循环域之积具有平凡障碍群，局部均可解即可整体可解。本文选两排共 2h−1 个域，使共同惰性恰好标识一个射影方向。定理本身未给出免分解的判定算法。"
+  },
+  {
+    "url": "https://math.mit.edu/classes/18.785/2021fa/LectureNotes27.pdf#page=3",
+    "title": "Andrew V. Sutherland, 18.785 Number Theory I, Lecture 27",
+    "part": "Theorem 27.2, Local Artin Reciprocity, pp. 2–3",
+    "note": "非分歧局部扩张的 Artin 映射把任一均匀化元送到 Frobenius，核为局部范数群。由此读出惰性 h 次处的赋值限制及全部单位的可解性。"
+  },
+  {
+    "url": "https://api.pageplace.de/preview/DT0400.9781108389860_A35309221/preview-9781108389860_A35309221.pdf#page=28",
+    "title": "Pierre Guillot, A Gentle Course in Local Class Field Theory",
+    "part": "Chapter 1, Definition 1.21 and Theorem 1.22, printed p. 12",
+    "note": "Kummer 配对的非退化性及根元对应的子群。每个关系只用一个 U 的 h 次根，因某处赋值非 h 的倍数而有相对次数 h。"
+  },
+  {
+    "url": "https://sites.unimi.it/molteni/research/papers-pdf/44-molteni-An_explicit_Chebotarev_density_theorem_under_GRH.pdf#page=2",
+    "title": "Loïc Grenié and Giuseppe Molteni, An explicit Chebotarev density theorem under GRH",
+    "part": "Theorem 1.1 and equation (1.5), pp. 2–3",
+    "note": "原文为带对数权的 Chebotarev 显式界，控制项依赖扩张次数和判别式对数。用于单个乘积的 Kummer 扩张及分圆域上的全分裂计数，给出辅助素数、无碰撞坐标与满列秩。需相应 Dedekind ζ 的 GRH。"
+  },
+  {
+    "url": "https://www.wisdom.weizmann.ac.il/~oded/PSX/crt.pdf#page=9",
+    "title": "Oded Goldreich, Dana Ron and Madhu Sudan, Chinese Remaindering with Errors",
+    "part": "Original manuscript, 7 October 1998, pp. 9–10, List-Decode and Theorem 11",
+    "note": "读原稿检索片段。用缩放系数格寻找在许多模上消失的多项式，再从整数根得到消息。原稿每模给单个可能有误的余数，本文在每模同时施加整张无标签表的零约束。"
+  },
+  {
+    "url": "https://people.csail.mit.edu/madhu/papers/2000/gss-conf.pdf#page=1",
+    "title": "Venkatesan Guruswami, Amit Sahai and Madhu Sudan, “Soft-decision” Decoding of Chinese Remainder Codes",
+    "part": "Abstract and §3.1",
+    "note": "原文按各模的可信权重衡量与单个收到的余数是否吻合。这里每个模数提供许多余数，并保证每个待恢复素数幂都包含在所有表中。"
+  },
+  {
+    "url": "https://pub.math.leidenuniv.nl/~lenstrahw/PUBLICATIONS/1982f/art.pdf#page=3",
+    "title": "A. K. Lenstra, H. W. Lenstra, Jr. and L. Lovász, Factoring Polynomials with Rational Coefficients",
+    "part": "Introduction, Proposition (1.6), inequality (1.9), and Proposition (1.26), pp. 515, 517, 522",
+    "note": "格基首向量的行列式界、格基约化位复杂度及有理多项式分解。给出本稿最后一次整数提取的算法成本。"
+  },
+  {
+    "url": "https://msp.org/obs/2013/1-1/obs-v1-n1-p11-p.pdf#page=16",
+    "title": "Pierre Castel, Solving quadratic equations in dimension 5 or more without factoring",
+    "part": "Algorithms 2.9, 2.11, 2.12, 2.19 and Theorem 2.20",
+    "note": "前路筛查。五元不定二次型可免分解找零点。最小化可同时改写退化方向，没有保证两个素因子处的方向不同。本稿改用多个循环域的惰性检测。"
+  },
+  {
+    "url": "https://jvoight.github.io/articles/quatalgs-051919.pdf#page=34",
+    "title": "John Voight, Identifying the Matrix Ring: Algorithms for Quaternion Algebras and Quadratic Forms",
+    "part": "Introduction and §8, Residuosity, Proposition 8.1",
+    "note": "前路筛查。四元数代数分裂判定与平方剩余相关，给出点及求极大整环具有不同费用。本稿转问指定高素次乘积范数的有理可解性。"
+  },
+  {
+    "url": "https://www.math.rwth-aachen.de/~Timo.Hanke/thanke_isomorphism-problem.pdf#page=6",
+    "title": "Timo Hanke, The Isomorphism Problem for Cyclic Algebras and Application",
+    "part": "Discussion preceding §4, p. 6",
+    "note": "旧有算法把代数分裂或显式同构归入范数方程求解，指出实现牵涉分解代数整数。这里仅问有理多范数是否有解，反向代价由共同惰性描述。"
+  }
+]

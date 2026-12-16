@@ -1,0 +1,80 @@
+[
+  {
+    "url": "https://eprint.iacr.org/2010/047.pdf",
+    "title": "Daniel R. L. Brown, Lower Bounds for Straight Line Factoring",
+    "part": "2010-05-31 版，pp. 1, 7–10，§§1.1, 4–5 及附录 A",
+    "note": "核读索引中的原页。固定无输入加减乘直线程序、末次 gcd、分布成功率和整数直线长度。这里允许自适应高精度测试和额外回答，要求逐输入成功，目标换成任意阶乘倍数。"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2610.28338",
+    "title": "Liang Zhang, Unconditional Subexponential Arithmetic Circuits for Positive Factorial Multiples",
+    "part": "Theorem 1.2，§3 尤其 Lemma 3.1，§5 Proposition 5.1 与证明",
+    "note": "作者在属二 Jacobian 上沿有理默认分支记录非零测试、用分母捕获例外素数再平方补赋值，得无条件 L[2/3] 上界。本文将之反用到分解器，加入截断级数和全对覆盖。"
+  },
+  {
+    "url": "https://arxiv.org/pdf/2610.36588",
+    "title": "Liang Zhang, Square-root logarithmic bounds for the arithmetic complexity of factorial multiples",
+    "part": "§1，Theorem A",
+    "note": "固定无零右半平面已给阶乘正倍数 L[1/2] 非一致电路存在性，未给构造和分解下界。"
+  },
+  {
+    "url": "https://janos.cs.technion.ac.il/COURSES/238900-13/Papers-1/BCSS-chapter6.pdf#page=2",
+    "title": "Blum, Cucker, Shub, Smale, Algebraic Settings for the Problem P ≠ NP?",
+    "part": "Chapter 6 讲义 p. 2，Definition 1，Theorem 2，脚注 1",
+    "note": "任意阶乘非零倍数的最终困难性是超多项式假设。脚注只对 p<k<q 的精确 k! 取 gcd，本文只推分解器给倍数电路。"
+  },
+  {
+    "url": "https://qcheng2023.github.io/paper/factorial.pdf",
+    "title": "Qi Cheng, On the Ultimate Complexity of Factorials",
+    "part": "§1 和 Conjecture 1、Theorem 1",
+    "note": "椭圆 Hasse 区间光滑猜想下的阶乘倍数上界，与任意分解器的逆向必要条件区分。"
+  },
+  {
+    "url": "https://www.math.ksu.edu/about/personal/xiannan/papers/QuaResL1ver2Sound.pdf#page=3",
+    "title": "Lamzouri, Li, Soundararajan, Conditional bounds for the least quadratic non-residue and related problems",
+    "part": "Theorem 1.4，pp. 2–3",
+    "note": "对模 8N 单位群由两处二次特征与模 8 类定义的常指数陪集用 GRH 最小素数界。实际枚举只验 Jacobi 符号。"
+  },
+  {
+    "url": "https://link.springer.com/chapter/10.1007/978-3-030-56694-4_23",
+    "title": "John Voight, Quaternion Algebras, Chapter 23, Quaternion orders",
+    "part": "§23.1.2–23.1.3",
+    "note": "平方自由约化判别式、局部上三角序和两个极大序之交。这里的极大序只在证明中选择。"
+  },
+  {
+    "url": "https://link.springer.com/chapter/10.1007/978-3-030-56694-4_26",
+    "title": "John Voight, Quaternion Algebras, Chapter 26, Classical zeta functions",
+    "part": "§26.1，(26.1.2)，Definition 26.1.4，Main Theorem 26.1.5",
+    "note": "极大定四元序判别式 q 的质量是 (q−1)/12，权取单位群模正负一。"
+  },
+  {
+    "url": "https://link.springer.com/chapter/10.1007/978-3-030-56694-4_41",
+    "title": "John Voight, Quaternion Algebras, Chapter 41, Brandt matrices",
+    "part": "§41.1.3、§41.1.9 和 §41.4",
+    "note": "右理想范数比、乘回 2w_i 的表示数公式和权自伴性。只在极大序上使用与判别式互素的指标。"
+  },
+  {
+    "url": "https://www.math.mcgill.ca/goren/PAPERSpublic/FinalRamanujan.pdf#page=4",
+    "title": "Charles, Goren, Lauter, Families of Ramanujan Graphs and Quaternion Algebras",
+    "part": "§2.1，p. 4",
+    "note": "核读索引中的原页。素判别式下 Brandt 谱对应权二 Hecke 谱，非主素指标特征值至多 2√p。用 Hecke 递推推到固定素幂。"
+  },
+  {
+    "url": "https://arxiv.org/pdf/1303.1320",
+    "title": "Ricardo Menares, Equidistribution of Hecke points on the supersingular module",
+    "part": "Theorems 1.2、1.5 及 §1.2 证明",
+    "note": "固定特征下给主项及误差，不能直接把随特征变化的一致常数读入，故正文采用加权谱范数。"
+  },
+  {
+    "url": "https://msp.org/obs/2013/1-1/obs-v1-n1-p11-s.pdf",
+    "title": "Pierre Castel, Solving quadratic equations in dimension 5 or more without factoring",
+    "part": "Algorithms 2.9、2.11、2.19，Theorem 2.20",
+    "note": "可求齐次不定五元非零零点；齐次化 Q=N⁶t² 后未指定 t=1 或排除两轴点。"
+  },
+  {
+    "url": "https://arxiv.org/pdf/1404.6091",
+    "title": "Chinburg et al., Presentations for quaternionic S-unit groups",
+    "part": "§§1–2，Theorem 2.1",
+    "note": "Hurwitz 序及给定素数集上的树作用，未提供匿名 p 邻序的生成步骤。"
+  }
+]

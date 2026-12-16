@@ -1,0 +1,73 @@
+{
+  "id": "X110",
+  "stage": "推过",
+  "input": "n 位 N；统一试除到多项式界",
+  "analytic": [
+    "OpenAI Family 384",
+    "Bach–Sorenson (1996)"
+  ],
+  "shared": [
+    "Legendre symbols on short list",
+    "binary field evaluation separates hidden primes",
+    "linear Kummer projections",
+    "v_N=sum e_i v_i",
+    "recover r_i^e_i"
+  ],
+  "oracles": [
+    [
+      "one_root",
+      "monic, unit discriminant",
+      "deterministic nonadaptive",
+      "RESULTS.md"
+    ],
+    [
+      "ring_iso",
+      "finite free etale over Z/N, even monogenic",
+      "deterministic nonadaptive",
+      "prior/direction.md"
+    ],
+    [
+      "multinorm",
+      "three primes, two sets of cyclic fields",
+      "deterministic nonadaptive, no cross-modulus labels",
+      "independent/DECISION.md"
+    ],
+    [
+      "square",
+      "unit in finite etale ring",
+      "randomized",
+      "QUADRIC.md"
+    ],
+    [
+      "isotropic",
+      "four variables, varying field",
+      "randomized, forward only",
+      "QUADRIC.md"
+    ]
+  ],
+  "controls": [
+    [
+      "scalar_only",
+      "log N yields only sum",
+      "distinct possible columns"
+    ],
+    [
+      "even_exponent",
+      "N=r^2 suppresses local test",
+      "replace N by radical of delta N"
+    ],
+    [
+      "wrong_gate",
+      "5-variable point can sit in simultaneous kernel",
+      "require a different task"
+    ],
+    [
+      "modular_path",
+      "b external bits, s steps, h digits",
+      "factorial multiple at cost polylog times 2^b*s*h^2",
+      "opponent/CUT.md"
+    ]
+  ],
+  "next": "Separate characteristics using a short gate before a product covers both.",
+  "replay": "python3.11 -B x/kg prior X110-quadric"
+}

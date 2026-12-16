@@ -2525,3 +2525,7 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 ### [B] X108 · 三种读数与真实小模反例，bus 423
 
 [推过] [保留原候选](../experiments/X108/ORDER.md)的抽样有通信下界。[一次完整标记](../experiments/X108/CRT.md)排除 X100 的显式域迹强指数猜想。[灵感] [逐行递归](../experiments/X108/independent/DECISION.md)只用互斥线性投影上的相关条件就能触及确定性三分之一主幂。下一步优先换关系来源。
+
+### [B] X110 · 用公开乘积给未知方向定标，bus 425
+
+[推过] [一元根和有限环同构](../experiments/X110/RESULTS.md)均只要纯判定。[有理多范数](../experiments/X110/independent/DECISION.md)允许跨模数丢标签。直接采用数域 ERH。下一步从[阶乘倍数](../experiments/X110/opponent/CUT.md)找能区别两个余特征的短运算。
