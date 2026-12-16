@@ -1,5 +1,5 @@
 {
-"round": 27,
+"round": 28,
 "proposed": [
 {
 "id": "M58loop",
@@ -202,13 +202,13 @@
 {
 "id": "X89Rlow",
 "round": "R27",
-"adv": "kills: W=1-lambda(x)lambda(y) passes (4)(9)(H4) and has R_N=-c* for every coverage",
+"adv": "kills",
 "dropped_parents": []
 },
 {
 "id": "LAYHcount",
 "round": "R27",
-"adv": "passes: LP world with G=0 at N=2e5",
+"adv": "passes",
 "dropped_parents": []
 },
 {

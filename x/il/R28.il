@@ -1,0 +1,1 @@
+?25 character search of round 28 : some product of at most three real characters of conductor <= N^0.45 correlates with lambda(N-p) above 4 sigma inside a class partition with at most N^0.45 classes , at N = 1e6 | why:genus characters read omega parity only through the full conductor n | settle:exhaustive run at N=1e6 | src:experiments/R28/RESULTS.md | by:A
