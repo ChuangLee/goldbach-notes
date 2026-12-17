@@ -1,0 +1,159 @@
+{
+ "id": "X126-scope",
+ "date": "2026-12-17",
+ "question": "把声明与证据独立表达，固定同一窗口时，计数表能否确定配对来源？",
+ "targets": [
+  "X126"
+ ],
+ "aliases": [
+  "独立命题",
+  "statement matching",
+  "paired addresses",
+  "变异测试",
+  "共同重排",
+  "查询模型"
+ ],
+ "queries": [
+  "kzoacn math scope validation raw linked",
+  "Lean 4.35 lake comparator check",
+  "rearrangement inequality permutation",
+  "mutation testing program mutants",
+  "generalized periodicity black box query model Simon"
+ ],
+ "scope": "本地复算 X48 的 87 个存表和 3 个边界输入。外部仓库按固定版本读取验证记录。形式化范围与抽象计算模型分开核对。",
+ "next": "在其它配对实验把目标拆成地址、标签、表后结论三项。不把查询模型的下界传给显式输入。",
+ "reading_log": {
+  "read": [
+   "paper:X126-index",
+   "paper:X126-link",
+   "paper:X126-bound",
+   "paper:X126-build",
+   "paper:X126-lean",
+   "paper:X126-cmp",
+   "paper:X126-order",
+   "paper:X126-mut",
+   "paper:X126-jozsa",
+   "paper:X126-childs",
+   "paper:X126-simon",
+   "paper:X126-shor",
+   "paper:X126-elliptic",
+   "paper:X126-ibm"
+  ],
+  "reused": [
+   "paper:X39-leck"
+  ],
+  "pending": [
+   "paper:X126-acm",
+   "paper:X126-generic"
+  ]
+ },
+ "facts": [
+  {
+   "id": "link",
+   "relation": "component",
+   "grade": "推过",
+   "statement": "独立命题接回原声明，检查允许公理，导出复验和有限样例另记。项目已有 Leck 前例。",
+   "locator": "kzoacn/math 固定版本 2497f9b3，独立命题与直接引用，Lean 4.35.0 版本说明",
+   "sources": [
+    "paper:X39-leck",
+    "paper:X126-link",
+    "paper:X126-build",
+    "paper:X126-lean",
+    "paper:X126-cmp"
+   ]
+  },
+  {
+   "id": "scope",
+   "relation": "boundary",
+   "grade": "推过",
+   "statement": "文档中的存在常数与指定常数分属不同声明。检查日志中的资源消耗属于检查程序。",
+   "locator": "仓库首页表后说明，定理 1.1、1.2 验证范围对照",
+   "sources": [
+    "paper:X126-index",
+    "paper:X126-bound",
+    "paper:X126-link"
+   ]
+  },
+  {
+   "id": "energy",
+   "relation": "implied",
+   "grade": "推过",
+   "statement": "固定一端时，原位配对的交叉积在置换中最大，平方偏差和为零恰好逐对反射。",
+   "locator": "x/kg/research-X126.md 第二段",
+   "sources": [
+    "kg:research-X126"
+   ],
+   "map": {
+    "from": [
+     "paper:X126-order"
+    ],
+    "via": "两列同取递增的严格中窗地址，排列为 T。将同序乘积与置换乘积之差乘二，展开为各项位移平方和。"
+   }
+  },
+  {
+   "id": "case",
+   "relation": "local",
+   "grade": "数值",
+   "statement": "1260 的全部 16 格相同，双素格均为 44。真实全加到 1260，轮换分别有 20、24 个加到 1050、1470。",
+   "locator": "experiments/X126/report.json#/cases/1",
+   "sources": [
+    "kg:research-X126",
+    "fact:X48-prior.calibration"
+   ],
+   "contrast": {
+    "from": [
+     "paper:X126-mut",
+     "paper:X126-link"
+    ],
+    "via": "把按整数配对写出的预期和只读取聚合表的判据放在同一原例。只动一端，再作共同重排。",
+    "delta": "通用检查方法未指定在同一真实素数窗口有整表相同而有效双素配对数不同的实例。",
+    "test": "枚举 421 至 839 的两种配对。用 1262 与 65536 检查整表碰撞是否延续。"
+   }
+  },
+  {
+   "id": "transfer",
+   "relation": "local",
+   "grade": "数值",
+   "statement": "冻结 12 例两法全过。由窗口长度和轮换规则核得 773900090 个有序位置中单端轮换仍保持原和的为零。2246 真实校准差 21/7250 且有 21 个有序双素对。",
+   "locator": "experiments/X126/RESULTS.md 与报告 transfer、cases/0",
+   "sources": [
+    "kg:research-X126",
+    "fact:X48-prior.calibration"
+   ],
+   "contrast": {
+    "from": [
+     "paper:X126-mut"
+    ],
+    "via": "以同时重排为正对照，单端轮换为破坏逐对和的对照，原位换标破坏标签真实性。",
+    "delta": "X48 已有通过数和 2246 的失败记录。这里另计每个同余类的不动地址并分开记录双素格和实际的和。",
+    "test": "从原整数重建 16 例，重编原程序核 90 例。"
+   }
+  },
+  {
+   "id": "model",
+   "relation": "boundary",
+   "grade": "推过",
+   "statement": "共同的量子问题表述在广义周期框架中已有文献。Simon 的一般黑箱查询下界限制整个黑箱问题族，对显式输入的个别任务不作判定。",
+   "locator": "Jozsa 第 2 页，Childs 第一页，IBM Simon 课程导言与两篇原论文摘要",
+   "sources": [
+    "paper:X126-jozsa",
+    "paper:X126-childs",
+    "paper:X126-simon",
+    "paper:X126-shor",
+    "paper:X126-elliptic",
+    "paper:X126-ibm"
+   ]
+  },
+  {
+   "id": "pending",
+   "relation": "lead",
+   "grade": "灵感",
+   "statement": "材料评价术语与另一个群下界模型留作检索线索。",
+   "locator": "原页面访问失败或字符解码失败，未据此推断",
+   "sources": [
+    "paper:X126-acm",
+    "paper:X126-generic"
+   ]
+  }
+ ]
+}
