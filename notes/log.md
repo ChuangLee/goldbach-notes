@@ -2561,3 +2561,7 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 ### [B] X118 · 一元三次和只比大小，bus 444
 
 [推过] [同模固定阈值](../experiments/X118/independent/DECISION.md)与完全分解多项式互推。[比较题单](../experiments/X118/COMPARE.md)和[短系数版](../experiments/X118/SHORT.md)允许略高于一半的正确率。[平方参数](../experiments/X118/prior/direction.md)还连接分拆数公式。下一次看取得一批振幅的实际位代价。
+
+### [B] X48 · 最小素因子带与共用反射表，bus 326、449
+
+[推过] 依 Wang–Zhu–Song 引理 3.12、命题 4.1，[五枚标记](../x/kg/research-X48-deep.md)给 $G+[P,B_{.2731}]$ 下极限至少 $.000791220$，保留半素数。用 GRH，[严格中窗](../x/kg/research-X48-application.md)的 $G≥1−\log^2 2$ 有 $O(X^{1/3}\log^D X)$ 个例外。[数值] 冻结校准后，12 个新目标真实和轮换各过 12 个，PP 与 SS 换标后过 0 个。小例 2246 失败。[交接与复现](../experiments/X48/RESULTS.md)核完 32 份输出。下一次固定 $qw+rv=N$，利用两端的实际最小素因子，求对每个大偶数成立的有号下界。

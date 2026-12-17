@@ -1,0 +1,19 @@
+{
+  "euler": {
+    "primes": [
+      2,
+      3,
+      5,
+      7,
+      11,
+      13
+    ],
+    "moduli": 64,
+    "values": 2500,
+    "blocked": 420
+  },
+  "row": {
+    "cyclic_length": 47,
+    "checks": 40
+  }
+}

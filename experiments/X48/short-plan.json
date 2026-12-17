@@ -1,0 +1,7 @@
+{
+ "work": "X48",
+ "candidate": "I=(N/3,2N/3), P prime, H composite rough at N^(1/3), S survives N^(1/8) and fails N^(1/3). Only read pairs whose first entry is S. Ask 11[S,Z3] <= [S,Z8] + 22[S,H], equivalently 10[S,P] <= [S,S]+12[S,H].",
+ "expectation": "On the same N this should pass at large N, reject at t=1 under W2, and may fail frequently at finite size because actual H is thin. Compute ordinary finite means and class rotation, then one common-label swap on PP and HH or SS edges and a separate real-factor rotation within residue classes.",
+ "basis": "Previous majority and race panels have been seen. Add eight N=2^24+2*(677*i+181), i=0..7, and a fresh multiple of 6, a multiple of 30030 and a root boundary on either side.",
+ "challenge": "Keep all S and the full S rows fixed and delete PP via HH. This tests whether the proposed comparison necessarily kills a synthetic labelling, even though it implies true arithmetic PP using one-ended distribution. Recheck single screen bounds and record which breaks."
+}

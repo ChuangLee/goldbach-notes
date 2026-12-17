@@ -1,0 +1,139 @@
+{
+  "work": "X48",
+  "date": "2026-12-17",
+  "claim": 326,
+  "result": 449,
+  "entry": "experiments/X48/RESULTS.md",
+  "tree": 36,
+  "prior": "x/kg/surveys/X48-prior.json",
+  "nodes": "x/rev/gen/X48/nodes.jsonl",
+  "targets": [
+    {
+      "id": "deep",
+      "grade": "推过",
+      "fact": "fact:X48-prior.deep",
+      "assumes": [
+        "Wang–Zhu–Song 引理 3.12 与命题 4.1",
+        "每格标记子集的支撑和放大条件"
+      ],
+      "quantity": "liminf (G+[P,B_beta])，B_beta 为最小素因子大于 N^beta 的半素数",
+      "doc": "x/kg/research-X48-deep.md",
+      "evidence": "experiments/X48/deep.json#/five",
+      "next": "核分布输入、第四枚可用的水平上包与第五枚只计差值的条件。保留 beta=0.27315 的负余量。"
+    },
+    {
+      "id": "strip",
+      "grade": "灵感",
+      "target": "rev:PSshort",
+      "fact": "fact:X48-prior.strip",
+      "assumes": [
+        "三个普通半水平边际界"
+      ],
+      "open": "对所有充分大偶数 10[S,P]≤12[S,H]+[S,S]+o(1)，S=Z8−Z3，H=Z3−P",
+      "doc": "x/kg/research-X48-application.md",
+      "evidence": "experiments/X48/short.json#/certificate",
+      "next": "在 qw+rv=N 上同时保留两端最小素因子。给同一 N 的单向界，并用 W2 与保边际换标复核。"
+    },
+    {
+      "id": "calibration",
+      "grade": "数值",
+      "fact": "fact:X48-prior.calibration",
+      "plan": "experiments/X48/calibration-plan.json",
+      "evidence": "experiments/X48/calibration.json#/transfer",
+      "controls": [
+        "rot210",
+        "SS_table",
+        "extended_clears"
+      ],
+      "first_small_failure": 2246,
+      "next": "保留原 1/50。1/40 与 13/500 是事后阈值。先解释 815730722 在保 S 行时丢失的两个边际。"
+    },
+    {
+      "id": "cube",
+      "grade": "推过",
+      "fact": "fact:X48-prior.cube",
+      "assumes": [
+        "Dirichlet GRH"
+      ],
+      "quantity": "严格中窗 G≥1−log²2，例外 O(X^(1/3) log^D X)",
+      "doc": "x/kg/research-X48-application.md",
+      "evidence": "experiments/X48/short.json#/certificate/exceptions/4",
+      "next": "复核小素因子补集、辅助筛相消和移动窗的误差项。"
+    },
+    {
+      "id": "eight",
+      "grade": "推过",
+      "fact": "fact:X48-prior.eight",
+      "assumes": [
+        "Dirichlet GRH"
+      ],
+      "quantity": "严格中窗 N=pq+r，log^8 N<p≤2 log^8 N，例外 O(log^11 X (log log X)^6)",
+      "doc": "x/kg/research-X48-eight.md",
+      "evidence": "experiments/X48/local.json",
+      "next": "分别核局部乘积与高弧的两次对数损失。有限核验只覆盖局部因子和对称行。"
+    },
+    {
+      "id": "periods",
+      "grade": "数值",
+      "fact": "fact:X48-prior.obstruction",
+      "doc": "x/kg/research-X48-periods.md",
+      "evidence": "experiments/X48/slices.json#/all_three",
+      "search": "experiments/X48/scan.json#/shared",
+      "N": 262322,
+      "reports": [
+        324,
+        810,
+        540
+      ],
+      "two_min": 0,
+      "three_min": 1,
+      "refined_min": 14,
+      "actual": 1368,
+      "next": "在全细分已经排除零的区间，检查哪些投影同时抬升容量下界。"
+    }
+  ],
+  "replay": {
+    "mac": "python3 -B experiments/X48/replay.py --search",
+    "linux": "tools/run-limited.sh python3 -B experiments/X48/replay.py --search",
+    "dependencies": [
+      "experiments/X28/limits.py",
+      "x/rev/gen/X22/shell.py",
+      "x/rev/gen/V3/run.py"
+    ],
+    "checked": 32,
+    "sha256": {
+      "bounds.json": "d906b9641399e254c080009bd28c7b835d3336bf7c416adccfb99d98af0adf5c",
+      "nested.json": "8dfef496928fe139e328486330ffef69af03c8aeafd1c2b37b19ca150fc88f4f",
+      "periods.json": "f7a8225b24441b087cd0f2344c50da07586fcf0c470cd19ef7a0b1f869767a7c",
+      "cover.json": "07442ed138398c2b3ef2b9e71ae9b7fe5e69e054635866ce1779eac378876098",
+      "boost.json": "096a5f5966ce069751430c50942d6c30db0a6bccd814327421908d305b71d8aa",
+      "third.json": "f65c624580cd2ba1d5c23e9e666abdc331319eb75a1b4bc7e61015e60f37cbb9",
+      "exception.json": "fe92cd79b715364864381a2f6e745a894b04daa40d29a4bdd02a693287e8e5cf",
+      "tri.json": "a8bc23a796e6c2b54b144ea8e04dd68aa30ada1ff2772afa515faf4ddf5e21d5",
+      "slices.json": "d3b466df05a80b210b1e76c513f43cbacb5899b655ae730b716cff162c918d3b",
+      "recover.json": "6503ba8ab01bcaafdcca4dc34a343b5fef646b0ecbb2474c24a9da8697e24f99",
+      "extensions.json": "7410ed5128bff549d864e029ed4a9888853ee11c6d185ef1a7c37fe80ebce342",
+      "local.json": "b0ead3a8f7c36a38b3c5631da1a2dd54df789970c78001fa41266203cfd3a59f",
+      "fourth.jsonl": "1c482d56e0f8ea9597ce26ef920eaf308589122fba3136456caf4aadc87c8d13",
+      "fifth.jsonl": "6a43ecba86eafb4c14860f8f3938206db115649bb4959299b92d7cef88c54d0b",
+      "deep.json": "4e2337ea8818bec82f2d727666e43d3505a829913058d0bfc2a883a4dd17263d",
+      "short.json": "97606fa9e68c8716cd78e6cdc2691f016a895ce98ec2a7daafa597b1f2b80604",
+      "calibration.json": "d62d0e87f4fff8fd86201d250e04873293d2ddea803908623eb64806271cfed8",
+      "readings.json": "fd340619748365a579eca3566b20bcab421ed5d78ed0f0b70a7026dbb274bf61",
+      "real.jsonl": "7989839cc13a1130ec85aed7d659c1df50379dded806e9850289190305ff765c",
+      "summary.json": "017415cfd2f9e0069240cadb094f74a7cdd746b062283d41159b8b0aaefa70ce",
+      "swaps.json": "ab801dad70cba417f92e1b7c7cdd99bd87f92a92621be3812c840dd06c9ef71e",
+      "swap-stats.json": "9ecc9a84285a5ebc4744e052552e071ab52af46e81bc2ea6899bdaf4fb5d05bc",
+      "colors.jsonl": "8e7d50d4bb0034f2a3ba9d8df31fb72b68472999a110a212e17dba636eaaacc3",
+      "color.json": "75ceaa163b6074c12483a1d95062d7eca25b4a4e8083dcd44adf23e23ae17087",
+      "relative.json": "b4aaaf9687828f834fea189b64a84c9b2919bed2941f272076089e7c55f64833",
+      "relative.jsonl": "6d74f60fb1ab2b912342c6a9b9b26669775cecaf9951a92034c1515599386bca",
+      "cover-real.json": "08aee818ca50d02778e264adc887f4d9b47da9a89e609f9c65a522b6f069409e",
+      "race.json": "288d34c3a387ff7b8fab6ab9ff4f94ffa6007b204e7395a12712920818cd9983",
+      "majority.json": "a4f8e0d89575db511ad0aae174a72eb1ca2d4268bd6c34e06b0ea7aa9bf345af",
+      "audit.json": "751007def83044014ea6db3433a7365fd5b4c6b1fea5ee2516692f1758ef885a",
+      "check.json": "639d96bacb080e5b341ca187eeb87d4cfbd1bb0f7ff08c296d81bcf9dac07b3e",
+      "scan.json": "62de99025c5d79e8faa665fa181e5f97868e9affaab8f988394f91a7f356500d"
+    }
+  }
+}

@@ -1,0 +1,113 @@
+{
+  "pool": {
+    "k": "13/2",
+    "beta": "499/1000",
+    "s": 6,
+    "alpha": "7/5",
+    "H_upper": "2.645539152",
+    "marked_lower": "3.470706551",
+    "charge_upper": "3.623595816",
+    "gap_lower": "-0.152889265",
+    "critical_ratio_lower": "1.336255538"
+  },
+  "least": [
+    {
+      "k": "13/2",
+      "beta": "499/1000",
+      "s": "6",
+      "alpha": "7/5",
+      "marked": true,
+      "ordinary_level": "s",
+      "source_lower": "3.470706551",
+      "fee_upper": "3.460963390",
+      "gap_lower": "0.009743161"
+    },
+    {
+      "k": "13/2",
+      "beta": "499/1000",
+      "s": "6",
+      "alpha": "7/5",
+      "marked": true,
+      "ordinary_level": "2s",
+      "source_lower": "3.470706551",
+      "fee_upper": "3.460634672",
+      "gap_lower": "0.010071879"
+    },
+    {
+      "k": "13/2",
+      "beta": "499/1000",
+      "s": "9/2",
+      "alpha": "10/7",
+      "marked": true,
+      "ordinary_level": "2s",
+      "source_lower": "3.470706551",
+      "fee_upper": "3.459483191",
+      "gap_lower": "0.011223360"
+    },
+    {
+      "k": "35/4",
+      "beta": "499/1000",
+      "s": "9/2",
+      "alpha": "7/5",
+      "marked": false,
+      "ordinary_level": "2s",
+      "source_lower": "4.854037586",
+      "fee_upper": "4.835107155",
+      "gap_lower": "0.018930432"
+    },
+    {
+      "k": "36/5",
+      "beta": "499/1000",
+      "s": "9/2",
+      "alpha": "10/7",
+      "marked": true,
+      "ordinary_level": "2s",
+      "source_lower": "3.950016443",
+      "fee_upper": "3.918602770",
+      "gap_lower": "0.031413674"
+    }
+  ],
+  "average": {
+    "p": 257,
+    "corr_upper": "0.000279980",
+    "loss_upper": "0.020725981",
+    "ordinary_lower": "0.673719217",
+    "theta_lower": "0.265872065",
+    "G_fixed_lower": "0.042162736",
+    "G_relative_lower": "0.022527208"
+  },
+  "shift": [
+    {
+      "p": 3,
+      "J_range": [
+        -1,
+        1
+      ],
+      "checked": 93
+    },
+    {
+      "p": 17,
+      "J_range": [
+        -6,
+        6
+      ],
+      "checked": 4059
+    },
+    {
+      "p": 19,
+      "J_range": [
+        -8,
+        8
+      ],
+      "checked": 4059
+    },
+    {
+      "p": 257,
+      "J_range": [
+        -30,
+        30
+      ],
+      "checked": 4059
+    }
+  ]
+}

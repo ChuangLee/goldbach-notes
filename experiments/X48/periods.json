@@ -1,0 +1,182 @@
+{
+  "wide": {
+    "k_epsilon_gt": "46/5",
+    "e_minus_gamma_upper": "0.561468366",
+    "common_lower": "0.312080693",
+    "prime_mix_upper": "0.155963435",
+    "spare_lower": "0.000153823",
+    "refined": [
+      {
+        "k_epsilon_gt": "4587/500",
+        "mesh": 24000,
+        "debit_units": 13587576451554133,
+        "scale": 1000000000000000,
+        "common_lower": "0.313058896",
+        "prime_mix_upper": "0.156528678",
+        "spare_lower": "0.000001541"
+      },
+      {
+        "k_epsilon_gt": "367/40",
+        "mesh": 24000,
+        "debit_units": 13586078718040697,
+        "scale": 1000000000000000,
+        "common_lower": "0.313061826",
+        "prime_mix_upper": "0.156506862",
+        "spare_lower": "0.000048103"
+      },
+      {
+        "k_epsilon_gt": "459/50",
+        "mesh": 24000,
+        "debit_units": 13578588511061740,
+        "scale": 1000000000000000,
+        "common_lower": "0.313076416",
+        "prime_mix_upper": "0.156397874",
+        "spare_lower": "0.000280669"
+      }
+    ]
+  },
+  "dirichlet_grh": [
+    {
+      "k": 6,
+      "s": "253/100",
+      "theta": "253/600",
+      "period_power": "0.078000000",
+      "lcm_power_for_small_forced_mass": "0.156000000",
+      "limit_composite_mass_lower": "2.368711321",
+      "lower": "2.017045938",
+      "upper": "4.743083004",
+      "spare_lower": "0.034716546",
+      "exponent_slack": "0.000333333"
+    },
+    {
+      "k": 7,
+      "s": "241/100",
+      "theta": "241/700",
+      "period_power": "0.155000000",
+      "lcm_power_for_small_forced_mass": "0.310000000",
+      "limit_composite_mass_lower": "2.930157880",
+      "lower": "1.995921598",
+      "upper": "5.809128631",
+      "spare_lower": "0.039236768",
+      "exponent_slack": "0.000714285"
+    },
+    {
+      "k": 8,
+      "s": "467/200",
+      "theta": "467/1600",
+      "period_power": "0.208000000",
+      "lcm_power_for_small_forced_mass": "0.416000000",
+      "limit_composite_mass_lower": "3.491605686",
+      "lower": "1.979793158",
+      "upper": "6.852248395",
+      "spare_lower": "0.060408657",
+      "exponent_slack": "0.000125000"
+    },
+    {
+      "k": 9,
+      "s": "57/25",
+      "theta": "19/75",
+      "period_power": "0.246000000",
+      "lcm_power_for_small_forced_mass": "0.492000000",
+      "limit_composite_mass_lower": "4.053053473",
+      "lower": "1.948859373",
+      "upper": "7.894736843",
+      "spare_lower": "0.004094413",
+      "exponent_slack": "0.000666666"
+    },
+    {
+      "k": 10,
+      "s": "9/4",
+      "theta": "9/40",
+      "period_power": "0.274000000",
+      "lcm_power_for_small_forced_mass": "0.548000000",
+      "limit_composite_mass_lower": "4.614501260",
+      "lower": "1.983461197",
+      "upper": "8.888888889",
+      "spare_lower": "0.263795306",
+      "exponent_slack": "0.001000000"
+    },
+    {
+      "k": 12,
+      "s": "11/5",
+      "theta": "11/60",
+      "period_power": "0.316000000",
+      "lcm_power_for_small_forced_mass": "0.632000000",
+      "limit_composite_mass_lower": "5.737396833",
+      "lower": "1.988924559",
+      "upper": "10.909090910",
+      "spare_lower": "0.502158560",
+      "exponent_slack": "0.000666666"
+    }
+  ],
+  "same_sign_swap": {
+    "u": 4,
+    "s": 30,
+    "exclude_s": 3,
+    "ordinary_C3_lower": "0.147211050",
+    "L30_lower": "16.843480387",
+    "U3_upper": "2.000000000",
+    "unused_minus_demand_times_theta": "0.185124334"
+  },
+  "thin": {
+    "u": 4,
+    "t": "19/40",
+    "band_mass_upper": "0.100083459",
+    "thin_mass_upper": "0.998528831",
+    "P_plus_thin_lower": "0.003157501",
+    "P_if_thin_le_P_lower": "0.001578750"
+  },
+  "shared": [
+    {
+      "k": 6,
+      "p": "77/100",
+      "values": [
+        "49/10",
+        "41/10",
+        "23/10",
+        "8"
+      ],
+      "gap": "0.028200500",
+      "averages": [
+        [
+          "17434929/5000000",
+          "62195213/10000000"
+        ],
+        [
+          "192077/50000",
+          "568769/100000"
+        ],
+        [
+          "2151/500",
+          "4997/1000"
+        ]
+      ]
+    },
+    {
+      "k": 8,
+      "p": "3/4",
+      "values": [
+        "36/5",
+        "53/10",
+        "17/5",
+        "20"
+      ],
+      "gap": "0.217187500",
+      "averages": [
+        [
+          "1601/320",
+          "8831/640"
+        ],
+        [
+          "443/80",
+          "1877/160"
+        ],
+        [
+          "25/4",
+          "359/40"
+        ]
+      ]
+    }
+  ],
+  "finite_Selberg_checks": 420
+}

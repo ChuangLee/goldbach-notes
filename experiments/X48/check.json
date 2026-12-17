@@ -1,0 +1,27 @@
+{
+  "evens": [
+    64,
+    86,
+    100,
+    242,
+    312,
+    352,
+    384,
+    432,
+    488,
+    630,
+    770,
+    1280,
+    1610,
+    2246,
+    5104,
+    8128,
+    8192,
+    13566
+  ],
+  "majority_tables": 72,
+  "race_tables": 54,
+  "same_residue_swaps": 464,
+  "with_two_disjoint_RR": 236,
+  "large_prime_column": 4294967366
+}

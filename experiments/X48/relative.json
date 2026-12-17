@@ -1,0 +1,1445 @@
+{
+  "certificate": {
+    "relative": "39/40",
+    "G_lower": "0.065262665",
+    "theta_lower": "0.265886828",
+    "G_lower_separate": "0.064903934",
+    "relative_if_sparse_upper": "0.965368686"
+  },
+  "rows": [
+    {
+      "N": 1048582,
+      "rotation": 0,
+      "batch": "old",
+      "ordinary": [
+        26536,
+        27255,
+        3387,
+        0
+      ],
+      "treated": [
+        10491,
+        10867,
+        1432,
+        0
+      ],
+      "base": 0.253143692,
+      "share": 0.254124616,
+      "relative": 1.003874971,
+      "fixed": false,
+      "passes": true,
+      "maxima": [
+        152,
+        194
+      ],
+      "accepted": 257,
+      "relative_range": [
+        0.98045871,
+        1.024312429
+      ]
+    },
+    {
+      "N": 1048582,
+      "rotation": 1,
+      "batch": "old",
+      "ordinary": [
+        26536,
+        27255,
+        3387,
+        0
+      ],
+      "treated": [
+        10481,
+        10906,
+        1409,
+        0
+      ],
+      "base": 0.253143692,
+      "share": 0.254660905,
+      "relative": 1.005993488,
+      "fixed": false,
+      "passes": true,
+      "maxima": [
+        152,
+        65
+      ],
+      "accepted": 257,
+      "relative_range": [
+        0.988684987,
+        1.023700834
+      ]
+    },
+    {
+      "N": 16777230,
+      "rotation": 0,
+      "batch": "old",
+      "ordinary": [
+        351245,
+        384601,
+        56654,
+        72
+      ],
+      "treated": [
+        272675,
+        299289,
+        44594,
+        61
+      ],
+      "base": 0.260532797,
+      "share": 0.260802659,
+      "relative": 1.001035809,
+      "fixed": false,
+      "passes": true,
+      "maxima": [
+        152,
+        152
+      ],
+      "accepted": 257,
+      "relative_range": [
+        0.999308229,
+        1.003142054
+      ]
+    },
+    {
+      "N": 16777230,
+      "rotation": 1,
+      "batch": "old",
+      "ordinary": [
+        351245,
+        384601,
+        56654,
+        72
+      ],
+      "treated": [
+        271655,
+        299667,
+        45166,
+        61
+      ],
+      "base": 0.260532797,
+      "share": 0.261370751,
+      "relative": 1.003216308,
+      "fixed": false,
+      "passes": true,
+      "maxima": [
+        152,
+        152
+      ],
+      "accepted": 257,
+      "relative_range": [
+        1.000203215,
+        1.005743026
+      ]
+    },
+    {
+      "N": 67108926,
+      "rotation": 0,
+      "batch": "old",
+      "ordinary": [
+        1292417,
+        1462352,
+        237376,
+        585
+      ],
+      "treated": [
+        770952,
+        873420,
+        141814,
+        349
+      ],
+      "base": 0.264220085,
+      "share": 0.264363349,
+      "relative": 1.000542213,
+      "fixed": false,
+      "passes": true,
+      "maxima": [
+        152,
+        152
+      ],
+      "accepted": 257,
+      "relative_range": [
+        0.998968252,
+        1.002265268
+      ]
+    },
+    {
+      "N": 67108926,
+      "rotation": 1,
+      "batch": "old",
+      "ordinary": [
+        1292417,
+        1462352,
+        237376,
+        585
+      ],
+      "treated": [
+        772344,
+        872788,
+        141359,
+        336
+      ],
+      "base": 0.264220085,
+      "share": 0.264076908,
+      "relative": 0.999458116,
+      "fixed": false,
+      "passes": true,
+      "maxima": [
+        152,
+        152
+      ],
+      "accepted": 257,
+      "relative_range": [
+        0.99793533,
+        1.000952205
+      ]
+    },
+    {
+      "N": 8388690,
+      "rotation": 0,
+      "batch": "old",
+      "ordinary": [
+        183607,
+        201595,
+        30612,
+        61
+      ],
+      "treated": [
+        138775,
+        151861,
+        22742,
+        43
+      ],
+      "base": 0.26083168,
+      "share": 0.260455186,
+      "relative": 0.998556564,
+      "fixed": false,
+      "passes": true,
+      "maxima": [
+        152,
+        152
+      ],
+      "accepted": 257,
+      "relative_range": [
+        0.995349603,
+        1.002782285
+      ]
+    },
+    {
+      "N": 8388690,
+      "rotation": 1,
+      "batch": "old",
+      "ordinary": [
+        183607,
+        201595,
+        30612,
+        61
+      ],
+      "treated": [
+        137191,
+        150495,
+        22712,
+        43
+      ],
+      "base": 0.26083168,
+      "share": 0.260731105,
+      "relative": 0.999614406,
+      "fixed": false,
+      "passes": true,
+      "maxima": [
+        152,
+        152
+      ],
+      "accepted": 257,
+      "relative_range": [
+        0.996397782,
+        1.003032317
+      ]
+    },
+    {
+      "N": 8389136,
+      "rotation": 0,
+      "batch": "old",
+      "ordinary": [
+        183618,
+        201602,
+        30616,
+        61
+      ],
+      "treated": [
+        72597,
+        79681,
+        12006,
+        30
+      ],
+      "base": 0.260828703,
+      "share": 0.260800966,
+      "relative": 0.999893661,
+      "fixed": false,
+      "passes": true,
+      "maxima": [
+        152,
+        152
+      ],
+      "accepted": 257,
+      "relative_range": [
+        0.991425629,
+        1.005993216
+      ]
+    },
+    {
+      "N": 8389136,
+      "rotation": 1,
+      "batch": "old",
+      "ordinary": [
+        183618,
+        201602,
+        30616,
+        61
+      ],
+      "treated": [
+        72717,
+        79479,
+        12165,
+        27
+      ],
+      "base": 0.260828703,
+      "share": 0.260304128,
+      "relative": 0.997988815,
+      "fixed": false,
+      "passes": true,
+      "maxima": [
+        152,
+        152
+      ],
+      "accepted": 257,
+      "relative_range": [
+        0.990592744,
+        1.00432297
+      ]
+    },
+    {
+      "N": 8389582,
+      "rotation": 0,
+      "batch": "old",
+      "ordinary": [
+        183629,
+        201608,
+        30618,
+        61
+      ],
+      "treated": [
+        75332,
+        83475,
+        12816,
+        25
+      ],
+      "base": 0.260825203,
+      "share": 0.261878233,
+      "relative": 1.004037304,
+      "fixed": false,
+      "passes": true,
+      "maxima": [
+        152,
+        152
+      ],
+      "accepted": 257,
+      "relative_range": [
+        0.999034771,
+        1.01217288
+      ]
+    },
+    {
+      "N": 8389582,
+      "rotation": 1,
+      "batch": "old",
+      "ordinary": [
+        183629,
+        201608,
+        30618,
+        61
+      ],
+      "treated": [
+        74765,
+        82250,
+        12390,
+        20
+      ],
+      "base": 0.260825203,
+      "share": 0.261059466,
+      "relative": 1.000898161,
+      "fixed": false,
+      "passes": true,
+      "maxima": [
+        152,
+        152
+      ],
+      "accepted": 257,
+      "relative_range": [
+        0.994299789,
+        1.009162156
+      ]
+    },
+    {
+      "N": 8390028,
+      "rotation": 0,
+      "batch": "old",
+      "ordinary": [
+        183645,
+        201620,
+        30619,
+        61
+      ],
+      "treated": [
+        151823,
+        166299,
+        25148,
+        44
+      ],
+      "base": 0.260822044,
+      "share": 0.260557391,
+      "relative": 0.998985311,
+      "fixed": false,
+      "passes": true,
+      "maxima": [
+        152,
+        152
+      ],
+      "accepted": 257,
+      "relative_range": [
+        0.996828995,
+        1.002455923
+      ]
+    },
+    {
+      "N": 8390028,
+      "rotation": 1,
+      "batch": "old",
+      "ordinary": [
+        183645,
+        201620,
+        30619,
+        61
+      ],
+      "treated": [
+        152031,
+        166169,
+        25283,
+        50
+      ],
+      "base": 0.260822044,
+      "share": 0.26030687,
+      "relative": 0.998024808,
+      "fixed": false,
+      "passes": true,
+      "maxima": [
+        152,
+        152
+      ],
+      "accepted": 257,
+      "relative_range": [
+        0.995210229,
+        1.000923892
+      ]
+    },
+    {
+      "N": 8390474,
+      "rotation": 0,
+      "batch": "old",
+      "ordinary": [
+        183655,
+        201624,
+        30622,
+        61
+      ],
+      "treated": [
+        75612,
+        83201,
+        12878,
+        26
+      ],
+      "base": 0.260817995,
+      "share": 0.261067629,
+      "relative": 1.000957117,
+      "fixed": false,
+      "passes": true,
+      "maxima": [
+        152,
+        152
+      ],
+      "accepted": 257,
+      "relative_range": [
+        0.99238148,
+        1.006354679
+      ]
+    },
+    {
+      "N": 8390474,
+      "rotation": 1,
+      "batch": "old",
+      "ordinary": [
+        183655,
+        201624,
+        30622,
+        61
+      ],
+      "treated": [
+        75932,
+        83217,
+        12457,
+        30
+      ],
+      "base": 0.260817995,
+      "share": 0.260632967,
+      "relative": 0.999290586,
+      "fixed": false,
+      "passes": true,
+      "maxima": [
+        152,
+        152
+      ],
+      "accepted": 257,
+      "relative_range": [
+        0.992849814,
+        1.004109204
+      ]
+    },
+    {
+      "N": 8390920,
+      "rotation": 0,
+      "batch": "old",
+      "ordinary": [
+        183671,
+        201630,
+        30621,
+        61
+      ],
+      "treated": [
+        70815,
+        77172,
+        11873,
+        23
+      ],
+      "base": 0.260811439,
+      "share": 0.259958063,
+      "relative": 0.996727995,
+      "fixed": false,
+      "passes": true,
+      "maxima": [
+        152,
+        152
+      ],
+      "accepted": 257,
+      "relative_range": [
+        0.991133224,
+        1.00306713
+      ]
+    },
+    {
+      "N": 8390920,
+      "rotation": 1,
+      "batch": "old",
+      "ordinary": [
+        183671,
+        201630,
+        30621,
+        61
+      ],
+      "treated": [
+        68095,
+        74897,
+        11305,
+        22
+      ],
+      "base": 0.260811439,
+      "share": 0.261037202,
+      "relative": 1.000865617,
+      "fixed": false,
+      "passes": true,
+      "maxima": [
+        152,
+        152
+      ],
+      "accepted": 257,
+      "relative_range": [
+        0.993041986,
+        1.00693534
+      ]
+    },
+    {
+      "N": 8391366,
+      "rotation": 0,
+      "batch": "old",
+      "ordinary": [
+        183677,
+        201646,
+        30625,
+        61
+      ],
+      "treated": [
+        150123,
+        164820,
+        24959,
+        52
+      ],
+      "base": 0.260816773,
+      "share": 0.2608272,
+      "relative": 1.000039978,
+      "fixed": false,
+      "passes": true,
+      "maxima": [
+        152,
+        152
+      ],
+      "accepted": 257,
+      "relative_range": [
+        0.997224784,
+        1.002665273
+      ]
+    },
+    {
+      "N": 8391366,
+      "rotation": 1,
+      "batch": "old",
+      "ordinary": [
+        183677,
+        201646,
+        30625,
+        61
+      ],
+      "treated": [
+        150703,
+        165241,
+        24993,
+        51
+      ],
+      "base": 0.260816773,
+      "share": 0.260677429,
+      "relative": 0.999465737,
+      "fixed": false,
+      "passes": true,
+      "maxima": [
+        152,
+        152
+      ],
+      "accepted": 257,
+      "relative_range": [
+        0.996229426,
+        1.001667388
+      ]
+    },
+    {
+      "N": 8391812,
+      "rotation": 0,
+      "batch": "old",
+      "ordinary": [
+        183686,
+        201655,
+        30626,
+        61
+      ],
+      "treated": [
+        71219,
+        78144,
+        11734,
+        22
+      ],
+      "base": 0.260816279,
+      "share": 0.260762232,
+      "relative": 0.999792775,
+      "fixed": false,
+      "passes": true,
+      "maxima": [
+        152,
+        152
+      ],
+      "accepted": 257,
+      "relative_range": [
+        0.99428832,
+        1.007534313
+      ]
+    },
+    {
+      "N": 8391812,
+      "rotation": 1,
+      "batch": "old",
+      "ordinary": [
+        183686,
+        201655,
+        30626,
+        61
+      ],
+      "treated": [
+        75893,
+        83182,
+        12650,
+        29
+      ],
+      "base": 0.260816279,
+      "share": 0.260630757,
+      "relative": 0.999288685,
+      "fixed": false,
+      "passes": true,
+      "maxima": [
+        152,
+        152
+      ],
+      "accepted": 257,
+      "relative_range": [
+        0.991275645,
+        1.006185771
+      ]
+    },
+    {
+      "N": 16777462,
+      "rotation": 0,
+      "batch": "holdout",
+      "ordinary": [
+        351249,
+        384611,
+        56656,
+        72
+      ],
+      "treated": [
+        99589,
+        109401,
+        16243,
+        15
+      ],
+      "base": 0.260534477,
+      "share": 0.260898543,
+      "relative": 1.001397381,
+      "fixed": false,
+      "passes": true,
+      "maxima": [
+        152,
+        152
+      ],
+      "accepted": 257,
+      "relative_range": [
+        0.99656614,
+        1.006658654
+      ]
+    },
+    {
+      "N": 16777462,
+      "rotation": 1,
+      "batch": "holdout",
+      "ordinary": [
+        351249,
+        384611,
+        56656,
+        72
+      ],
+      "treated": [
+        101292,
+        110622,
+        16182,
+        19
+      ],
+      "base": 0.260534477,
+      "share": 0.260235517,
+      "relative": 0.998852514,
+      "fixed": false,
+      "passes": true,
+      "maxima": [
+        152,
+        152
+      ],
+      "accepted": 257,
+      "relative_range": [
+        0.994575195,
+        1.003750509
+      ]
+    },
+    {
+      "N": 16777916,
+      "rotation": 0,
+      "batch": "holdout",
+      "ordinary": [
+        351264,
+        384613,
+        56658,
+        72
+      ],
+      "treated": [
+        102461,
+        112297,
+        16483,
+        25
+      ],
+      "base": 0.260530124,
+      "share": 0.26064629,
+      "relative": 1.000445885,
+      "fixed": false,
+      "passes": true,
+      "maxima": [
+        152,
+        152
+      ],
+      "accepted": 257,
+      "relative_range": [
+        0.993748727,
+        1.004958678
+      ]
+    },
+    {
+      "N": 16777916,
+      "rotation": 1,
+      "batch": "holdout",
+      "ordinary": [
+        351264,
+        384613,
+        56658,
+        72
+      ],
+      "treated": [
+        102644,
+        112173,
+        16435,
+        21
+      ],
+      "base": 0.260530124,
+      "share": 0.260311947,
+      "relative": 0.999162566,
+      "fixed": false,
+      "passes": true,
+      "maxima": [
+        152,
+        152
+      ],
+      "accepted": 257,
+      "relative_range": [
+        0.993088914,
+        1.003989677
+      ]
+    },
+    {
+      "N": 16778370,
+      "rotation": 0,
+      "batch": "holdout",
+      "ordinary": [
+        351271,
+        384620,
+        56662,
+        72
+      ],
+      "treated": [
+        257237,
+        282161,
+        42033,
+        49
+      ],
+      "base": 0.260529885,
+      "share": 0.260726293,
+      "relative": 1.00075388,
+      "fixed": false,
+      "passes": true,
+      "maxima": [
+        152,
+        152
+      ],
+      "accepted": 257,
+      "relative_range": [
+        0.998137286,
+        1.00352501
+      ]
+    },
+    {
+      "N": 16778370,
+      "rotation": 1,
+      "batch": "holdout",
+      "ordinary": [
+        351271,
+        384620,
+        56662,
+        72
+      ],
+      "treated": [
+        248883,
+        273266,
+        39956,
+        54
+      ],
+      "base": 0.260529885,
+      "share": 0.26085547,
+      "relative": 1.001249702,
+      "fixed": false,
+      "passes": true,
+      "maxima": [
+        152,
+        152
+      ],
+      "accepted": 257,
+      "relative_range": [
+        0.999216124,
+        1.004583937
+      ]
+    },
+    {
+      "N": 16778824,
+      "rotation": 0,
+      "batch": "holdout",
+      "ordinary": [
+        351279,
+        384633,
+        56665,
+        72
+      ],
+      "treated": [
+        100896,
+        110205,
+        16293,
+        9
+      ],
+      "base": 0.260531143,
+      "share": 0.260238981,
+      "relative": 0.998878591,
+      "fixed": false,
+      "passes": true,
+      "maxima": [
+        152,
+        152
+      ],
+      "accepted": 257,
+      "relative_range": [
+        0.993870126,
+        1.005467144
+      ]
+    },
+    {
+      "N": 16778824,
+      "rotation": 1,
+      "batch": "holdout",
+      "ordinary": [
+        351279,
+        384633,
+        56665,
+        72
+      ],
+      "treated": [
+        100594,
+        109940,
+        16183,
+        17
+      ],
+      "base": 0.260531143,
+      "share": 0.260314399,
+      "relative": 0.99916807,
+      "fixed": false,
+      "passes": true,
+      "maxima": [
+        152,
+        152
+      ],
+      "accepted": 257,
+      "relative_range": [
+        0.992168065,
+        1.004988432
+      ]
+    },
+    {
+      "N": 16779278,
+      "rotation": 0,
+      "batch": "holdout",
+      "ordinary": [
+        351290,
+        384645,
+        56665,
+        72
+      ],
+      "treated": [
+        101506,
+        111440,
+        16361,
+        19
+      ],
+      "base": 0.260531153,
+      "share": 0.260839918,
+      "relative": 1.001185137,
+      "fixed": false,
+      "passes": true,
+      "maxima": [
+        152,
+        152
+      ],
+      "accepted": 257,
+      "relative_range": [
+        0.995871806,
+        1.006140503
+      ]
+    },
+    {
+      "N": 16779278,
+      "rotation": 1,
+      "batch": "holdout",
+      "ordinary": [
+        351290,
+        384645,
+        56665,
+        72
+      ],
+      "treated": [
+        98690,
+        108904,
+        16269,
+        20
+      ],
+      "base": 0.260531153,
+      "share": 0.261416677,
+      "relative": 1.00339892,
+      "fixed": false,
+      "passes": true,
+      "maxima": [
+        152,
+        152
+      ],
+      "accepted": 257,
+      "relative_range": [
+        0.995910346,
+        1.008116698
+      ]
+    },
+    {
+      "N": 16779732,
+      "rotation": 0,
+      "batch": "holdout",
+      "ordinary": [
+        351297,
+        384659,
+        56666,
+        72
+      ],
+      "treated": [
+        204709,
+        224595,
+        33162,
+        36
+      ],
+      "base": 0.260533068,
+      "share": 0.260758872,
+      "relative": 1.000866701,
+      "fixed": false,
+      "passes": true,
+      "maxima": [
+        152,
+        152
+      ],
+      "accepted": 257,
+      "relative_range": [
+        0.997530571,
+        1.005069996
+      ]
+    },
+    {
+      "N": 16779732,
+      "rotation": 1,
+      "batch": "holdout",
+      "ordinary": [
+        351297,
+        384659,
+        56666,
+        72
+      ],
+      "treated": [
+        205237,
+        224431,
+        32818,
+        41
+      ],
+      "base": 0.260533068,
+      "share": 0.26038561,
+      "relative": 0.999434013,
+      "fixed": false,
+      "passes": true,
+      "maxima": [
+        152,
+        152
+      ],
+      "accepted": 257,
+      "relative_range": [
+        0.996340095,
+        1.002771502
+      ]
+    },
+    {
+      "N": 16780186,
+      "rotation": 0,
+      "batch": "holdout",
+      "ordinary": [
+        351309,
+        384668,
+        56666,
+        72
+      ],
+      "treated": [
+        102773,
+        112018,
+        16448,
+        19
+      ],
+      "base": 0.260531843,
+      "share": 0.260004519,
+      "relative": 0.99797597,
+      "fixed": false,
+      "passes": true,
+      "maxima": [
+        152,
+        152
+      ],
+      "accepted": 257,
+      "relative_range": [
+        0.994001849,
+        1.006558111
+      ]
+    },
+    {
+      "N": 16780186,
+      "rotation": 1,
+      "batch": "holdout",
+      "ordinary": [
+        351309,
+        384668,
+        56666,
+        72
+      ],
+      "treated": [
+        102652,
+        111957,
+        16572,
+        19
+      ],
+      "base": 0.260531843,
+      "share": 0.260071907,
+      "relative": 0.998234628,
+      "fixed": false,
+      "passes": true,
+      "maxima": [
+        152,
+        152
+      ],
+      "accepted": 257,
+      "relative_range": [
+        0.993190856,
+        1.004956671
+      ]
+    },
+    {
+      "N": 16780640,
+      "rotation": 0,
+      "batch": "holdout",
+      "ordinary": [
+        351313,
+        384685,
+        56667,
+        72
+      ],
+      "treated": [
+        136734,
+        149698,
+        21932,
+        33
+      ],
+      "base": 0.260535651,
+      "share": 0.260522557,
+      "relative": 0.999949744,
+      "fixed": false,
+      "passes": true,
+      "maxima": [
+        152,
+        152
+      ],
+      "accepted": 257,
+      "relative_range": [
+        0.995409011,
+        1.004411175
+      ]
+    },
+    {
+      "N": 16780640,
+      "rotation": 1,
+      "batch": "holdout",
+      "ordinary": [
+        351313,
+        384685,
+        56667,
+        72
+      ],
+      "treated": [
+        134742,
+        148253,
+        22186,
+        33
+      ],
+      "base": 0.260535651,
+      "share": 0.26108034,
+      "relative": 1.002090654,
+      "fixed": false,
+      "passes": true,
+      "maxima": [
+        152,
+        152
+      ],
+      "accepted": 257,
+      "relative_range": [
+        0.995875636,
+        1.006889479
+      ]
+    },
+    {
+      "N": 8378370,
+      "rotation": 0,
+      "batch": "holdout",
+      "ordinary": [
+        183406,
+        201336,
+        30570,
+        61
+      ],
+      "treated": [
+        119190,
+        131116,
+        19559,
+        41
+      ],
+      "base": 0.260809862,
+      "share": 0.261065426,
+      "relative": 1.000979886,
+      "fixed": false,
+      "passes": true,
+      "maxima": [
+        152,
+        152
+      ],
+      "accepted": 257,
+      "relative_range": [
+        0.996366951,
+        1.004875082
+      ]
+    },
+    {
+      "N": 8378370,
+      "rotation": 1,
+      "batch": "holdout",
+      "ordinary": [
+        183406,
+        201336,
+        30570,
+        61
+      ],
+      "treated": [
+        132756,
+        145049,
+        21828,
+        48
+      ],
+      "base": 0.260809862,
+      "share": 0.260275093,
+      "relative": 0.997949579,
+      "fixed": false,
+      "passes": true,
+      "maxima": [
+        152,
+        152
+      ],
+      "accepted": 257,
+      "relative_range": [
+        0.994158186,
+        1.001810509
+      ]
+    },
+    {
+      "N": 16756740,
+      "rotation": 0,
+      "batch": "holdout",
+      "ordinary": [
+        350797,
+        384160,
+        56571,
+        70
+      ],
+      "treated": [
+        233627,
+        256265,
+        37216,
+        46
+      ],
+      "base": 0.260547652,
+      "share": 0.26074686,
+      "relative": 1.000764574,
+      "fixed": false,
+      "passes": true,
+      "maxima": [
+        152,
+        152
+      ],
+      "accepted": 257,
+      "relative_range": [
+        0.997519813,
+        1.003733518
+      ]
+    },
+    {
+      "N": 16756740,
+      "rotation": 1,
+      "batch": "holdout",
+      "ordinary": [
+        350797,
+        384160,
+        56571,
+        70
+      ],
+      "treated": [
+        258005,
+        281418,
+        41156,
+        54
+      ],
+      "base": 0.260547652,
+      "share": 0.260092434,
+      "relative": 0.998252841,
+      "fixed": false,
+      "passes": true,
+      "maxima": [
+        152,
+        152
+      ],
+      "accepted": 257,
+      "relative_range": [
+        0.995424322,
+        1.00090946
+      ]
+    },
+    {
+      "N": 134217788,
+      "rotation": 0,
+      "batch": "large",
+      "ordinary": [
+        2485275,
+        2839852,
+        473034,
+        1347
+      ],
+      "treated": [
+        728573,
+        831258,
+        137876,
+        393
+      ],
+      "base": 0.265313821,
+      "share": 0.265146561,
+      "relative": 0.999369578,
+      "fixed": false,
+      "passes": true
+    },
+    {
+      "N": 268435518,
+      "rotation": 0,
+      "batch": "large",
+      "ordinary": [
+        4786689,
+        5455428,
+        892242,
+        1934
+      ],
+      "treated": [
+        2814659,
+        3205513,
+        523208,
+        1122
+      ],
+      "base": 0.265034312,
+      "share": 0.264952054,
+      "relative": 0.999689635,
+      "fixed": false,
+      "passes": true
+    },
+    {
+      "N": 536870976,
+      "rotation": 0,
+      "batch": "large",
+      "ordinary": [
+        9230087,
+        10685882,
+        1835608,
+        5501
+      ],
+      "treated": [
+        4511419,
+        5220693,
+        894526,
+        2693
+      ],
+      "base": 0.266759437,
+      "share": 0.266713669,
+      "relative": 0.999828432,
+      "fixed": true,
+      "passes": true
+    },
+    {
+      "N": 1073741890,
+      "rotation": 0,
+      "batch": "large",
+      "ordinary": [
+        17824086,
+        20331639,
+        3286288,
+        5072
+      ],
+      "treated": [
+        5638428,
+        6430945,
+        1037997,
+        1612
+      ],
+      "base": 0.265140323,
+      "share": 0.265129378,
+      "relative": 0.999958722,
+      "fixed": false,
+      "passes": true
+    },
+    {
+      "N": 2147483716,
+      "rotation": 0,
+      "batch": "large",
+      "ordinary": [
+        34458115,
+        39754446,
+        6665746,
+        13397
+      ],
+      "treated": [
+        10293170,
+        11873084,
+        1987958,
+        3973
+      ],
+      "base": 0.266389287,
+      "share": 0.266370233,
+      "relative": 0.999928473,
+      "fixed": false,
+      "passes": true
+    },
+    {
+      "N": 4294967366,
+      "rotation": 0,
+      "batch": "large",
+      "ordinary": [
+        66692368,
+        77397725,
+        13208964,
+        29662
+      ],
+      "treated": [
+        16389216,
+        19018515,
+        3241330,
+        7223
+      ],
+      "base": 0.267034697,
+      "share": 0.2670277,
+      "relative": 0.999973801,
+      "fixed": true,
+      "passes": true
+    }
+  ]
+}

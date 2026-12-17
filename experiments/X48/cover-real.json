@@ -1,0 +1,2897 @@
+{
+  "stats": {
+    "small": {
+      "5/7-real": {
+        "n": 4065,
+        "share": {
+          "success": 909,
+          "first": [
+            64,
+            68,
+            70
+          ],
+          "min": [
+            0.210526316,
+            384
+          ],
+          "max": [
+            0.95,
+            210
+          ]
+        },
+        "relative": {
+          "success": 3766,
+          "first": [
+            64,
+            68,
+            76
+          ],
+          "min": [
+            0.465373961,
+            384
+          ],
+          "max": [
+            1.714285714,
+            84
+          ]
+        }
+      },
+      "5/7-rot210": {
+        "n": 4065,
+        "share": {
+          "success": 899,
+          "first": [
+            64,
+            68,
+            70
+          ],
+          "min": [
+            0.210526316,
+            384
+          ],
+          "max": [
+            0.95,
+            210
+          ]
+        },
+        "relative": {
+          "success": 3793,
+          "first": [
+            64,
+            68,
+            76
+          ],
+          "min": [
+            0.465373961,
+            384
+          ],
+          "max": [
+            1.714285714,
+            84
+          ]
+        }
+      },
+      "6/8-real": {
+        "n": 4065,
+        "share": {
+          "success": 607,
+          "first": [
+            64,
+            66,
+            68
+          ],
+          "min": [
+            0.25,
+            86
+          ],
+          "max": [
+            0.95,
+            210
+          ]
+        },
+        "relative": {
+          "success": 3920,
+          "first": [
+            64,
+            68,
+            76
+          ],
+          "min": [
+            0.46875,
+            86
+          ],
+          "max": [
+            1.714285714,
+            84
+          ]
+        }
+      },
+      "6/8-rot210": {
+        "n": 4065,
+        "share": {
+          "success": 594,
+          "first": [
+            64,
+            66,
+            68
+          ],
+          "min": [
+            0.25,
+            86
+          ],
+          "max": [
+            0.95,
+            210
+          ]
+        },
+        "relative": {
+          "success": 3920,
+          "first": [
+            64,
+            68,
+            76
+          ],
+          "min": [
+            0.46875,
+            86
+          ],
+          "max": [
+            1.714285714,
+            84
+          ]
+        }
+      },
+      "5/8-real": {
+        "n": 4065,
+        "share": {
+          "success": 3471,
+          "first": [
+            64,
+            68,
+            76
+          ],
+          "min": [
+            0.210526316,
+            384
+          ],
+          "max": [
+            0.95,
+            210
+          ]
+        },
+        "relative": {
+          "success": 3892,
+          "first": [
+            64,
+            68,
+            76
+          ],
+          "min": [
+            0.465373961,
+            384
+          ],
+          "max": [
+            1.714285714,
+            84
+          ]
+        }
+      },
+      "5/8-rot210": {
+        "n": 4065,
+        "share": {
+          "success": 3472,
+          "first": [
+            64,
+            68,
+            76
+          ],
+          "min": [
+            0.210526316,
+            384
+          ],
+          "max": [
+            0.95,
+            210
+          ]
+        },
+        "relative": {
+          "success": 3895,
+          "first": [
+            64,
+            68,
+            76
+          ],
+          "min": [
+            0.465373961,
+            384
+          ],
+          "max": [
+            1.714285714,
+            84
+          ]
+        }
+      }
+    },
+    "unseen": {
+      "5/7-real": {
+        "n": 10,
+        "share": {
+          "success": 10,
+          "first": [],
+          "min": [
+            0.595089589,
+            4198808
+          ],
+          "max": [
+            0.607889599,
+            4195844
+          ]
+        },
+        "relative": {
+          "success": 10,
+          "first": [],
+          "min": [
+            0.994986202,
+            4198808
+          ],
+          "max": [
+            1.016385732,
+            4195844
+          ]
+        }
+      },
+      "5/7-rot210": {
+        "n": 10,
+        "share": {
+          "success": 10,
+          "first": [],
+          "min": [
+            0.593650432,
+            4196338
+          ],
+          "max": [
+            0.606607629,
+            4198808
+          ]
+        },
+        "relative": {
+          "success": 10,
+          "first": [],
+          "min": [
+            0.992609547,
+            4196338
+          ],
+          "max": [
+            1.014244295,
+            4198808
+          ]
+        }
+      },
+      "6/8-real": {
+        "n": 10,
+        "share": {
+          "success": 10,
+          "first": [],
+          "min": [
+            0.665386424,
+            4197326
+          ],
+          "max": [
+            0.673915167,
+            4195844
+          ]
+        },
+        "relative": {
+          "success": 10,
+          "first": [],
+          "min": [
+            0.994303934,
+            4198808
+          ],
+          "max": [
+            1.007045479,
+            4195844
+          ]
+        }
+      },
+      "6/8-rot210": {
+        "n": 10,
+        "share": {
+          "success": 10,
+          "first": [],
+          "min": [
+            0.664637651,
+            4197326
+          ],
+          "max": [
+            0.67479505,
+            4198314
+          ]
+        },
+        "relative": {
+          "success": 10,
+          "first": [],
+          "min": [
+            0.993208738,
+            4197326
+          ],
+          "max": [
+            1.008359122,
+            4198314
+          ]
+        }
+      },
+      "5/8-real": {
+        "n": 10,
+        "share": {
+          "success": 10,
+          "first": [],
+          "min": [
+            0.595585418,
+            4198808
+          ],
+          "max": [
+            0.60554456,
+            4195844
+          ]
+        },
+        "relative": {
+          "success": 10,
+          "first": [],
+          "min": [
+            0.995815225,
+            4198808
+          ],
+          "max": [
+            1.01246485,
+            4195844
+          ]
+        }
+      },
+      "5/8-rot210": {
+        "n": 10,
+        "share": {
+          "success": 10,
+          "first": [],
+          "min": [
+            0.59462532,
+            4197326
+          ],
+          "max": [
+            0.604563018,
+            4198808
+          ]
+        },
+        "relative": {
+          "success": 10,
+          "first": [],
+          "min": [
+            0.994249967,
+            4197326
+          ],
+          "max": [
+            1.010825718,
+            4198808
+          ]
+        }
+      }
+    },
+    "original": {
+      "5/7-real": {
+        "n": 6,
+        "share": {
+          "success": 6,
+          "first": [],
+          "min": [
+            0.606787844,
+            1048582
+          ],
+          "max": [
+            0.6221181,
+            67108926
+          ]
+        },
+        "relative": {
+          "success": 6,
+          "first": [],
+          "min": [
+            0.998189164,
+            67087020
+          ],
+          "max": [
+            1.01922549,
+            1021020
+          ]
+        }
+      },
+      "5/7-rot210": {
+        "n": 6,
+        "share": {
+          "success": 6,
+          "first": [],
+          "min": [
+            0.602373144,
+            1021020
+          ],
+          "max": [
+            0.622680118,
+            67087020
+          ]
+        },
+        "relative": {
+          "success": 6,
+          "first": [],
+          "min": [
+            0.997318452,
+            16756740
+          ],
+          "max": [
+            1.004728845,
+            1048582
+          ]
+        }
+      },
+      "6/8-real": {
+        "n": 6,
+        "share": {
+          "success": 6,
+          "first": [],
+          "min": [
+            0.660517772,
+            67087020
+          ],
+          "max": [
+            0.7076419,
+            1021020
+          ]
+        },
+        "relative": {
+          "success": 6,
+          "first": [],
+          "min": [
+            0.997495446,
+            67087020
+          ],
+          "max": [
+            1.060978678,
+            1021020
+          ]
+        }
+      },
+      "6/8-rot210": {
+        "n": 6,
+        "share": {
+          "success": 6,
+          "first": [],
+          "min": [
+            0.660943355,
+            67108926
+          ],
+          "max": [
+            0.673338157,
+            16777230
+          ]
+        },
+        "relative": {
+          "success": 6,
+          "first": [],
+          "min": [
+            0.994804771,
+            1021020
+          ],
+          "max": [
+            1.001172158,
+            16777230
+          ]
+        }
+      },
+      "5/8-real": {
+        "n": 6,
+        "share": {
+          "success": 6,
+          "first": [],
+          "min": [
+            0.606839945,
+            1048582
+          ],
+          "max": [
+            0.622020121,
+            67108926
+          ]
+        },
+        "relative": {
+          "success": 6,
+          "first": [],
+          "min": [
+            0.998189164,
+            67087020
+          ],
+          "max": [
+            1.01922549,
+            1021020
+          ]
+        }
+      },
+      "5/8-rot210": {
+        "n": 6,
+        "share": {
+          "success": 6,
+          "first": [],
+          "min": [
+            0.602373144,
+            1021020
+          ],
+          "max": [
+            0.622458244,
+            67087020
+          ]
+        },
+        "relative": {
+          "success": 6,
+          "first": [],
+          "min": [
+            0.997318452,
+            16756740
+          ],
+          "max": [
+            1.004715005,
+            1048582
+          ]
+        }
+      }
+    },
+    "large": {
+      "5/7-real": {
+        "n": 6,
+        "share": {
+          "success": 6,
+          "first": [],
+          "min": [
+            0.613737416,
+            268435518
+          ],
+          "max": [
+            0.621167424,
+            1073741890
+          ]
+        },
+        "relative": {
+          "success": 6,
+          "first": [],
+          "min": [
+            0.99771182,
+            134217788
+          ],
+          "max": [
+            0.999618725,
+            4294967366
+          ]
+        }
+      },
+      "5/7-rot210": {
+        "n": 6,
+        "share": {
+          "success": 6,
+          "first": [],
+          "min": [
+            0.61380816,
+            268435518
+          ],
+          "max": [
+            0.62263476,
+            536870976
+          ]
+        },
+        "relative": {
+          "success": 6,
+          "first": [],
+          "min": [
+            0.999166599,
+            268435518
+          ],
+          "max": [
+            1.00263411,
+            536870976
+          ]
+        }
+      },
+      "6/8-real": {
+        "n": 6,
+        "share": {
+          "success": 6,
+          "first": [],
+          "min": [
+            0.673568815,
+            1073741890
+          ],
+          "max": [
+            0.688827623,
+            4294967366
+          ]
+        },
+        "relative": {
+          "success": 6,
+          "first": [],
+          "min": [
+            0.998779773,
+            536870976
+          ],
+          "max": [
+            1.007916214,
+            268435518
+          ]
+        }
+      },
+      "6/8-rot210": {
+        "n": 6,
+        "share": {
+          "success": 6,
+          "first": [],
+          "min": [
+            0.672101142,
+            268435518
+          ],
+          "max": [
+            0.686288316,
+            4294967366
+          ]
+        },
+        "relative": {
+          "success": 6,
+          "first": [],
+          "min": [
+            0.998682988,
+            268435518
+          ],
+          "max": [
+            1.000943675,
+            536870976
+          ]
+        }
+      },
+      "5/8-real": {
+        "n": 6,
+        "share": {
+          "success": 6,
+          "first": [],
+          "min": [
+            0.613737416,
+            268435518
+          ],
+          "max": [
+            0.621271874,
+            1073741890
+          ]
+        },
+        "relative": {
+          "success": 6,
+          "first": [],
+          "min": [
+            0.998462043,
+            134217788
+          ],
+          "max": [
+            0.99968228,
+            4294967366
+          ]
+        }
+      },
+      "5/8-rot210": {
+        "n": 6,
+        "share": {
+          "success": 6,
+          "first": [],
+          "min": [
+            0.613891894,
+            268435518
+          ],
+          "max": [
+            0.622473247,
+            536870976
+          ]
+        },
+        "relative": {
+          "success": 6,
+          "first": [],
+          "min": [
+            0.999302903,
+            268435518
+          ],
+          "max": [
+            1.002374025,
+            536870976
+          ]
+        }
+      }
+    }
+  },
+  "readings": [
+    {
+      "N": 64,
+      "G": 2,
+      "observations": {
+        "5/7": {
+          "raw": [
+            10,
+            5,
+            5,
+            2,
+            5,
+            2,
+            5,
+            5,
+            5
+          ],
+          "real": {
+            "share": 0.4,
+            "pass_fixed": false,
+            "relative": 0.8,
+            "pass_relative": false
+          },
+          "rot210": {
+            "share": 0.4,
+            "pass_fixed": false,
+            "relative": 0.8,
+            "pass_relative": false
+          }
+        },
+        "6/8": {
+          "raw": [
+            10,
+            5,
+            5,
+            2,
+            5,
+            2,
+            5,
+            5,
+            5
+          ],
+          "real": {
+            "share": 0.4,
+            "pass_fixed": false,
+            "relative": 0.8,
+            "pass_relative": false
+          },
+          "rot210": {
+            "share": 0.4,
+            "pass_fixed": false,
+            "relative": 0.8,
+            "pass_relative": false
+          }
+        },
+        "5/8": {
+          "raw": [
+            10,
+            5,
+            5,
+            2,
+            5,
+            2,
+            5,
+            5,
+            5
+          ],
+          "real": {
+            "share": 0.4,
+            "pass_fixed": false,
+            "relative": 0.8,
+            "pass_relative": false
+          },
+          "rot210": {
+            "share": 0.4,
+            "pass_fixed": false,
+            "relative": 0.8,
+            "pass_relative": false
+          }
+        }
+      }
+    },
+    {
+      "N": 66,
+      "G": 4,
+      "observations": {
+        "5/7": {
+          "raw": [
+            11,
+            5,
+            5,
+            3,
+            5,
+            3,
+            6,
+            6,
+            5
+          ],
+          "real": {
+            "share": 0.6,
+            "pass_fixed": true,
+            "relative": 1.32,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.6,
+            "pass_fixed": true,
+            "relative": 1.32,
+            "pass_relative": true
+          }
+        },
+        "6/8": {
+          "raw": [
+            11,
+            5,
+            5,
+            3,
+            5,
+            3,
+            6,
+            6,
+            5
+          ],
+          "real": {
+            "share": 0.6,
+            "pass_fixed": false,
+            "relative": 1.32,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.6,
+            "pass_fixed": false,
+            "relative": 1.32,
+            "pass_relative": true
+          }
+        },
+        "5/8": {
+          "raw": [
+            11,
+            5,
+            5,
+            3,
+            5,
+            3,
+            6,
+            6,
+            5
+          ],
+          "real": {
+            "share": 0.6,
+            "pass_fixed": true,
+            "relative": 1.32,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.6,
+            "pass_fixed": true,
+            "relative": 1.32,
+            "pass_relative": true
+          }
+        }
+      }
+    },
+    {
+      "N": 68,
+      "G": 2,
+      "observations": {
+        "5/7": {
+          "raw": [
+            12,
+            6,
+            6,
+            2,
+            6,
+            2,
+            6,
+            6,
+            6
+          ],
+          "real": {
+            "share": 0.333333333,
+            "pass_fixed": false,
+            "relative": 0.666666667,
+            "pass_relative": false
+          },
+          "rot210": {
+            "share": 0.333333333,
+            "pass_fixed": false,
+            "relative": 0.666666667,
+            "pass_relative": false
+          }
+        },
+        "6/8": {
+          "raw": [
+            12,
+            6,
+            6,
+            2,
+            6,
+            2,
+            6,
+            6,
+            6
+          ],
+          "real": {
+            "share": 0.333333333,
+            "pass_fixed": false,
+            "relative": 0.666666667,
+            "pass_relative": false
+          },
+          "rot210": {
+            "share": 0.333333333,
+            "pass_fixed": false,
+            "relative": 0.666666667,
+            "pass_relative": false
+          }
+        },
+        "5/8": {
+          "raw": [
+            12,
+            6,
+            6,
+            2,
+            6,
+            2,
+            6,
+            6,
+            6
+          ],
+          "real": {
+            "share": 0.333333333,
+            "pass_fixed": false,
+            "relative": 0.666666667,
+            "pass_relative": false
+          },
+          "rot210": {
+            "share": 0.333333333,
+            "pass_fixed": false,
+            "relative": 0.666666667,
+            "pass_relative": false
+          }
+        }
+      }
+    },
+    {
+      "N": 70,
+      "G": 2,
+      "observations": {
+        "5/7": {
+          "raw": [
+            11,
+            6,
+            6,
+            3,
+            6,
+            3,
+            5,
+            5,
+            6
+          ],
+          "real": {
+            "share": 0.5,
+            "pass_fixed": false,
+            "relative": 0.916666667,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.5,
+            "pass_fixed": false,
+            "relative": 0.916666667,
+            "pass_relative": true
+          }
+        },
+        "6/8": {
+          "raw": [
+            11,
+            6,
+            6,
+            3,
+            6,
+            3,
+            5,
+            5,
+            6
+          ],
+          "real": {
+            "share": 0.5,
+            "pass_fixed": false,
+            "relative": 0.916666667,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.5,
+            "pass_fixed": false,
+            "relative": 0.916666667,
+            "pass_relative": true
+          }
+        },
+        "5/8": {
+          "raw": [
+            11,
+            6,
+            6,
+            3,
+            6,
+            3,
+            5,
+            5,
+            6
+          ],
+          "real": {
+            "share": 0.5,
+            "pass_fixed": true,
+            "relative": 0.916666667,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.5,
+            "pass_fixed": true,
+            "relative": 0.916666667,
+            "pass_relative": true
+          }
+        }
+      }
+    },
+    {
+      "N": 76,
+      "G": 2,
+      "observations": {
+        "5/7": {
+          "raw": [
+            12,
+            6,
+            6,
+            2,
+            6,
+            2,
+            6,
+            6,
+            6
+          ],
+          "real": {
+            "share": 0.333333333,
+            "pass_fixed": false,
+            "relative": 0.666666667,
+            "pass_relative": false
+          },
+          "rot210": {
+            "share": 0.333333333,
+            "pass_fixed": false,
+            "relative": 0.666666667,
+            "pass_relative": false
+          }
+        },
+        "6/8": {
+          "raw": [
+            12,
+            6,
+            6,
+            2,
+            6,
+            2,
+            6,
+            6,
+            6
+          ],
+          "real": {
+            "share": 0.333333333,
+            "pass_fixed": false,
+            "relative": 0.666666667,
+            "pass_relative": false
+          },
+          "rot210": {
+            "share": 0.333333333,
+            "pass_fixed": false,
+            "relative": 0.666666667,
+            "pass_relative": false
+          }
+        },
+        "5/8": {
+          "raw": [
+            12,
+            6,
+            6,
+            2,
+            6,
+            2,
+            6,
+            6,
+            6
+          ],
+          "real": {
+            "share": 0.333333333,
+            "pass_fixed": false,
+            "relative": 0.666666667,
+            "pass_relative": false
+          },
+          "rot210": {
+            "share": 0.333333333,
+            "pass_fixed": false,
+            "relative": 0.666666667,
+            "pass_relative": false
+          }
+        }
+      }
+    },
+    {
+      "N": 4194362,
+      "G": 9058,
+      "observations": {
+        "5/7": {
+          "raw": [
+            239114,
+            142992,
+            52776,
+            31797,
+            52708,
+            31571,
+            30037,
+            21943,
+            44682
+          ],
+          "real": {
+            "share": 0.602489768,
+            "pass_fixed": true,
+            "relative": 1.007495093,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.598979282,
+            "pass_fixed": true,
+            "relative": 1.001624791,
+            "pass_relative": true
+          }
+        },
+        "6/8": {
+          "raw": [
+            290519,
+            194397,
+            81940,
+            54960,
+            81889,
+            54751,
+            36038,
+            27004,
+            72906
+          ],
+          "real": {
+            "share": 0.670734684,
+            "pass_fixed": true,
+            "relative": 1.002387741,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.668600178,
+            "pass_fixed": true,
+            "relative": 0.999197802,
+            "pass_relative": true
+          }
+        },
+        "5/8": {
+          "raw": [
+            239114,
+            142992,
+            67721,
+            40741,
+            67653,
+            40515,
+            36038,
+            21943,
+            53626
+          ],
+          "real": {
+            "share": 0.601600685,
+            "pass_fixed": true,
+            "relative": 1.006008352,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.598864795,
+            "pass_fixed": true,
+            "relative": 1.001433344,
+            "pass_relative": true
+          }
+        }
+      }
+    },
+    {
+      "N": 4194856,
+      "G": 8766,
+      "observations": {
+        "5/7": {
+          "raw": [
+            239140,
+            143018,
+            52758,
+            31496,
+            52801,
+            31502,
+            30028,
+            21975,
+            44705
+          ],
+          "real": {
+            "share": 0.59699003,
+            "pass_fixed": true,
+            "relative": 0.998225369,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.596617488,
+            "pass_fixed": true,
+            "relative": 0.997602443,
+            "pass_relative": true
+          }
+        },
+        "6/8": {
+          "raw": [
+            290553,
+            194431,
+            81909,
+            54667,
+            81932,
+            54653,
+            36008,
+            27048,
+            72949
+          ],
+          "real": {
+            "share": 0.667411396,
+            "pass_fixed": true,
+            "relative": 0.997363503,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.667053166,
+            "pass_fixed": true,
+            "relative": 0.996828173,
+            "pass_relative": true
+          }
+        },
+        "5/8": {
+          "raw": [
+            239140,
+            143018,
+            67703,
+            40461,
+            67746,
+            40467,
+            36008,
+            21975,
+            53670
+          ],
+          "real": {
+            "share": 0.597624921,
+            "pass_fixed": true,
+            "relative": 0.999286967,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.59733416,
+            "pass_fixed": true,
+            "relative": 0.998800787,
+            "pass_relative": true
+          }
+        }
+      }
+    },
+    {
+      "N": 4195350,
+      "G": 23188,
+      "observations": {
+        "5/7": {
+          "raw": [
+            239172,
+            143043,
+            140814,
+            83889,
+            140730,
+            83871,
+            80113,
+            58495,
+            119196
+          ],
+          "real": {
+            "share": 0.595743321,
+            "pass_fixed": true,
+            "relative": 0.996099925,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.595971008,
+            "pass_fixed": true,
+            "relative": 0.996480625,
+            "pass_relative": true
+          }
+        },
+        "6/8": {
+          "raw": [
+            290587,
+            194458,
+            218454,
+            145513,
+            218469,
+            145594,
+            96129,
+            72133,
+            194458
+          ],
+          "real": {
+            "share": 0.666103619,
+            "pass_fixed": true,
+            "relative": 0.995387448,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.666428647,
+            "pass_fixed": true,
+            "relative": 0.995873151,
+            "pass_relative": true
+          }
+        },
+        "5/8": {
+          "raw": [
+            239172,
+            143043,
+            180677,
+            107736,
+            180593,
+            107718,
+            96129,
+            58495,
+            143043
+          ],
+          "real": {
+            "share": 0.596290618,
+            "pass_fixed": true,
+            "relative": 0.997015021,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.596468302,
+            "pass_fixed": true,
+            "relative": 0.997312113,
+            "pass_relative": true
+          }
+        }
+      }
+    },
+    {
+      "N": 4195844,
+      "G": 9378,
+      "observations": {
+        "5/7": {
+          "raw": [
+            239200,
+            143063,
+            52753,
+            32068,
+            52821,
+            31377,
+            30063,
+            21994,
+            44684
+          ],
+          "real": {
+            "share": 0.607889599,
+            "pass_fixed": true,
+            "relative": 1.016385732,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.594025104,
+            "pass_fixed": true,
+            "relative": 0.993204426,
+            "pass_relative": true
+          }
+        },
+        "6/8": {
+          "raw": [
+            290620,
+            194483,
+            81902,
+            55195,
+            81960,
+            54494,
+            36085,
+            27079,
+            72896
+          ],
+          "real": {
+            "share": 0.673915167,
+            "pass_fixed": true,
+            "relative": 1.007045479,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.66488531,
+            "pass_fixed": true,
+            "relative": 0.993551975,
+            "pass_relative": true
+          }
+        },
+        "5/8": {
+          "raw": [
+            239200,
+            143063,
+            67706,
+            40999,
+            67774,
+            40308,
+            36085,
+            21994,
+            53615
+          ],
+          "real": {
+            "share": 0.60554456,
+            "pass_fixed": true,
+            "relative": 1.01246485,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.594741346,
+            "pass_fixed": true,
+            "relative": 0.994401977,
+            "pass_relative": true
+          }
+        }
+      }
+    },
+    {
+      "N": 4196338,
+      "G": 8713,
+      "observations": {
+        "5/7": {
+          "raw": [
+            239226,
+            143074,
+            52798,
+            31439,
+            52728,
+            31302,
+            30072,
+            21959,
+            44685
+          ],
+          "real": {
+            "share": 0.595458161,
+            "pass_fixed": true,
+            "relative": 0.995632149,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.593650432,
+            "pass_fixed": true,
+            "relative": 0.992609547,
+            "pass_relative": true
+          }
+        },
+        "6/8": {
+          "raw": [
+            290655,
+            194503,
+            81940,
+            54586,
+            81911,
+            54490,
+            36067,
+            27055,
+            72928
+          ],
+          "real": {
+            "share": 0.666170369,
+            "pass_fixed": true,
+            "relative": 0.995489779,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.665234218,
+            "pass_fixed": true,
+            "relative": 0.994090844,
+            "pass_relative": true
+          }
+        },
+        "5/8": {
+          "raw": [
+            239226,
+            143074,
+            67748,
+            40394,
+            67678,
+            40257,
+            36067,
+            21959,
+            53640
+          ],
+          "real": {
+            "share": 0.596239003,
+            "pass_fixed": true,
+            "relative": 0.996937751,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.594831408,
+            "pass_fixed": true,
+            "relative": 0.994584189,
+            "pass_relative": true
+          }
+        }
+      }
+    },
+    {
+      "N": 4196832,
+      "G": 17526,
+      "observations": {
+        "5/7": {
+          "raw": [
+            239251,
+            143088,
+            105655,
+            63085,
+            105686,
+            63160,
+            60096,
+            43873,
+            89432
+          ],
+          "real": {
+            "share": 0.597084852,
+            "pass_fixed": true,
+            "relative": 0.998358687,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.597619363,
+            "pass_fixed": true,
+            "relative": 0.99925242,
+            "pass_relative": true
+          }
+        },
+        "6/8": {
+          "raw": [
+            290688,
+            194525,
+            163947,
+            109367,
+            163970,
+            109434,
+            72106,
+            54069,
+            145910
+          ],
+          "real": {
+            "share": 0.667087534,
+            "pass_fixed": true,
+            "relative": 0.99686077,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.667402574,
+            "pass_fixed": true,
+            "relative": 0.997331548,
+            "pass_relative": true
+          }
+        },
+        "5/8": {
+          "raw": [
+            239251,
+            143088,
+            135562,
+            80982,
+            135593,
+            81057,
+            72106,
+            43873,
+            107329
+          ],
+          "real": {
+            "share": 0.597379797,
+            "pass_fixed": true,
+            "relative": 0.998851852,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.597796346,
+            "pass_fixed": true,
+            "relative": 0.999548346,
+            "pass_relative": true
+          }
+        }
+      }
+    },
+    {
+      "N": 4197326,
+      "G": 10464,
+      "observations": {
+        "5/7": {
+          "raw": [
+            239282,
+            143106,
+            63422,
+            37808,
+            63334,
+            37660,
+            36078,
+            26308,
+            53652
+          ],
+          "real": {
+            "share": 0.596133834,
+            "pass_fixed": true,
+            "relative": 0.996772295,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.59462532,
+            "pass_fixed": true,
+            "relative": 0.994249967,
+            "pass_relative": true
+          }
+        },
+        "6/8": {
+          "raw": [
+            290722,
+            194546,
+            76548,
+            50934,
+            76556,
+            50882,
+            36078,
+            32473,
+            72943
+          ],
+          "real": {
+            "share": 0.665386424,
+            "pass_fixed": true,
+            "relative": 0.994327676,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.664637651,
+            "pass_fixed": true,
+            "relative": 0.993208738,
+            "pass_relative": true
+          }
+        },
+        "5/8": {
+          "raw": [
+            239282,
+            143106,
+            63422,
+            37808,
+            63334,
+            37660,
+            36078,
+            26308,
+            53652
+          ],
+          "real": {
+            "share": 0.596133834,
+            "pass_fixed": true,
+            "relative": 0.996772295,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.59462532,
+            "pass_fixed": true,
+            "relative": 0.994249967,
+            "pass_relative": true
+          }
+        }
+      }
+    },
+    {
+      "N": 4197820,
+      "G": 13088,
+      "observations": {
+        "5/7": {
+          "raw": [
+            239311,
+            143127,
+            67193,
+            40225,
+            70376,
+            41944,
+            40056,
+            32520,
+            59657
+          ],
+          "real": {
+            "share": 0.598648669,
+            "pass_fixed": true,
+            "relative": 1.000951683,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.595998636,
+            "pass_fixed": true,
+            "relative": 0.996520779,
+            "pass_relative": true
+          }
+        },
+        "6/8": {
+          "raw": [
+            290756,
+            194572,
+            105322,
+            70324,
+            109306,
+            72844,
+            48086,
+            40056,
+            97292
+          ],
+          "real": {
+            "share": 0.667704753,
+            "pass_fixed": true,
+            "relative": 0.997775441,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.666422703,
+            "pass_fixed": true,
+            "relative": 0.995859628,
+            "pass_relative": true
+          }
+        },
+        "5/8": {
+          "raw": [
+            239311,
+            143127,
+            87137,
+            52139,
+            90320,
+            53858,
+            48086,
+            32520,
+            71571
+          ],
+          "real": {
+            "share": 0.598356611,
+            "pass_fixed": true,
+            "relative": 1.000463357,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.596302037,
+            "pass_fixed": true,
+            "relative": 0.997028072,
+            "pass_relative": true
+          }
+        }
+      }
+    },
+    {
+      "N": 4198314,
+      "G": 17352,
+      "observations": {
+        "5/7": {
+          "raw": [
+            239339,
+            143145,
+            105760,
+            62981,
+            97502,
+            58181,
+            60131,
+            43830,
+            89459
+          ],
+          "real": {
+            "share": 0.595508699,
+            "pass_fixed": true,
+            "relative": 0.995692874,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.596715965,
+            "pass_fixed": true,
+            "relative": 0.997711428,
+            "pass_relative": true
+          }
+        },
+        "6/8": {
+          "raw": [
+            290793,
+            194599,
+            163983,
+            109154,
+            157965,
+            106594,
+            72181,
+            54111,
+            145913
+          ],
+          "real": {
+            "share": 0.66564217,
+            "pass_fixed": true,
+            "relative": 0.9946818,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.67479505,
+            "pass_fixed": true,
+            "relative": 1.008359122,
+            "pass_relative": true
+          }
+        },
+        "5/8": {
+          "raw": [
+            239339,
+            143145,
+            135674,
+            80845,
+            127416,
+            76045,
+            72181,
+            43830,
+            107323
+          ],
+          "real": {
+            "share": 0.595876881,
+            "pass_fixed": true,
+            "relative": 0.996308477,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.596824575,
+            "pass_fixed": true,
+            "relative": 0.997893024,
+            "pass_relative": true
+          }
+        }
+      }
+    },
+    {
+      "N": 4198808,
+      "G": 8610,
+      "observations": {
+        "5/7": {
+          "raw": [
+            239366,
+            143162,
+            52908,
+            31485,
+            52848,
+            32058,
+            30033,
+            21896,
+            44771
+          ],
+          "real": {
+            "share": 0.595089589,
+            "pass_fixed": true,
+            "relative": 0.994986202,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.606607629,
+            "pass_fixed": true,
+            "relative": 1.014244295,
+            "pass_relative": true
+          }
+        },
+        "6/8": {
+          "raw": [
+            290828,
+            194624,
+            82025,
+            54579,
+            82049,
+            55236,
+            36056,
+            27034,
+            73003
+          ],
+          "real": {
+            "share": 0.665394697,
+            "pass_fixed": true,
+            "relative": 0.994303934,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.673207474,
+            "pass_fixed": true,
+            "relative": 1.005978621,
+            "pass_relative": true
+          }
+        },
+        "5/8": {
+          "raw": [
+            239366,
+            143162,
+            67866,
+            40420,
+            67806,
+            40993,
+            36056,
+            21896,
+            53706
+          ],
+          "real": {
+            "share": 0.595585418,
+            "pass_fixed": true,
+            "relative": 0.995815225,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.604563018,
+            "pass_fixed": true,
+            "relative": 1.010825718,
+            "pass_relative": true
+          }
+        }
+      }
+    },
+    {
+      "N": 1048582,
+      "G": 2786,
+      "observations": {
+        "5/7": {
+          "raw": [
+            67043,
+            40507,
+            14084,
+            8546,
+            14068,
+            8540,
+            8324,
+            6865,
+            12625
+          ],
+          "real": {
+            "share": 0.606787844,
+            "pass_fixed": true,
+            "relative": 1.004292528,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.607051464,
+            "pass_fixed": true,
+            "relative": 1.004728845,
+            "pass_relative": true
+          }
+        },
+        "6/8": {
+          "raw": [
+            79892,
+            53356,
+            21635,
+            14450,
+            21635,
+            14460,
+            9971,
+            8324,
+            19988
+          ],
+          "real": {
+            "share": 0.667899237,
+            "pass_fixed": true,
+            "relative": 1.00007133,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.668361451,
+            "pass_fixed": true,
+            "relative": 1.000763421,
+            "pass_relative": true
+          }
+        },
+        "5/8": {
+          "raw": [
+            67043,
+            40507,
+            18275,
+            11090,
+            18259,
+            11084,
+            9971,
+            6865,
+            15169
+          ],
+          "real": {
+            "share": 0.606839945,
+            "pass_fixed": true,
+            "relative": 1.00437876,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.607043102,
+            "pass_fixed": true,
+            "relative": 1.004715005,
+            "pass_relative": true
+          }
+        }
+      }
+    },
+    {
+      "N": 16777230,
+      "G": 78570,
+      "observations": {
+        "5/7": {
+          "raw": [
+            914855,
+            563610,
+            558229,
+            344102,
+            558242,
+            345135,
+            292697,
+            204148,
+            469680
+          ],
+          "real": {
+            "share": 0.616417277,
+            "pass_fixed": true,
+            "relative": 1.000572076,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.618253374,
+            "pass_fixed": true,
+            "relative": 1.00355244,
+            "pass_relative": true
+          }
+        },
+        "6/8": {
+          "raw": [
+            1072667,
+            721422,
+            652407,
+            438280,
+            652378,
+            439271,
+            292697,
+            241481,
+            601191
+          ],
+          "real": {
+            "share": 0.671789236,
+            "pass_fixed": true,
+            "relative": 0.998869101,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.673338157,
+            "pass_fixed": true,
+            "relative": 1.001172158,
+            "pass_relative": true
+          }
+        },
+        "5/8": {
+          "raw": [
+            914855,
+            563610,
+            558229,
+            344102,
+            558242,
+            345135,
+            292697,
+            204148,
+            469680
+          ],
+          "real": {
+            "share": 0.616417277,
+            "pass_fixed": true,
+            "relative": 1.000572076,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.618253374,
+            "pass_fixed": true,
+            "relative": 1.00355244,
+            "pass_relative": true
+          }
+        }
+      }
+    },
+    {
+      "N": 67108926,
+      "G": 198350,
+      "observations": {
+        "5/7": {
+          "raw": [
+            3419254,
+            2126837,
+            1238072,
+            770227,
+            1238264,
+            768930,
+            666195,
+            524969,
+            1096846
+          ],
+          "real": {
+            "share": 0.6221181,
+            "pass_fixed": true,
+            "relative": 1.000161179,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.620974203,
+            "pass_fixed": true,
+            "relative": 0.998322169,
+            "pass_relative": true
+          }
+        },
+        "6/8": {
+          "raw": [
+            3825752,
+            2533335,
+            1801251,
+            1191924,
+            1801230,
+            1190511,
+            807677,
+            589848,
+            1583422
+          ],
+          "real": {
+            "share": 0.661720105,
+            "pass_fixed": true,
+            "relative": 0.999306058,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.660943355,
+            "pass_fixed": true,
+            "relative": 0.99813304,
+            "pass_relative": true
+          }
+        },
+        "5/8": {
+          "raw": [
+            3419254,
+            2126837,
+            1612062,
+            1002735,
+            1612249,
+            1001530,
+            807677,
+            524969,
+            1329354
+          ],
+          "real": {
+            "share": 0.622020121,
+            "pass_fixed": true,
+            "relative": 1.000003661,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.621200571,
+            "pass_fixed": true,
+            "relative": 0.998686095,
+            "pass_relative": true
+          }
+        }
+      }
+    },
+    {
+      "N": 1021020,
+      "G": 10738,
+      "observations": {
+        "5/7": {
+          "raw": [
+            65280,
+            39373,
+            39373,
+            24204,
+            43908,
+            26449,
+            25907,
+            25907,
+            39373
+          ],
+          "real": {
+            "share": 0.614735987,
+            "pass_fixed": true,
+            "relative": 1.01922549,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.602373144,
+            "pass_fixed": true,
+            "relative": 0.998728033,
+            "pass_relative": true
+          }
+        },
+        "6/8": {
+          "raw": [
+            77792,
+            51885,
+            51885,
+            36716,
+            51885,
+            34426,
+            25907,
+            25907,
+            51885
+          ],
+          "real": {
+            "share": 0.7076419,
+            "pass_fixed": true,
+            "relative": 1.060978678,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.66350583,
+            "pass_fixed": true,
+            "relative": 0.994804771,
+            "pass_relative": true
+          }
+        },
+        "5/8": {
+          "raw": [
+            65280,
+            39373,
+            39373,
+            24204,
+            43908,
+            26449,
+            25907,
+            25907,
+            39373
+          ],
+          "real": {
+            "share": 0.614735987,
+            "pass_fixed": true,
+            "relative": 1.01922549,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.602373144,
+            "pass_fixed": true,
+            "relative": 0.998728033,
+            "pass_relative": true
+          }
+        }
+      }
+    },
+    {
+      "N": 16756740,
+      "G": 117170,
+      "observations": {
+        "5/7": {
+          "raw": [
+            913733,
+            562936,
+            617304,
+            383677,
+            669155,
+            411150,
+            350797,
+            296429,
+            562936
+          ],
+          "real": {
+            "share": 0.621536552,
+            "pass_fixed": true,
+            "relative": 1.008850844,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.614431634,
+            "pass_fixed": true,
+            "relative": 0.997318452,
+            "pass_relative": true
+          }
+        },
+        "6/8": {
+          "raw": [
+            1071360,
+            720563,
+            720563,
+            486936,
+            781890,
+            523885,
+            350797,
+            350797,
+            720563
+          ],
+          "real": {
+            "share": 0.675771584,
+            "pass_fixed": true,
+            "relative": 1.004762449,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.670023916,
+            "pass_fixed": true,
+            "relative": 0.996216602,
+            "pass_relative": true
+          }
+        },
+        "5/8": {
+          "raw": [
+            913733,
+            562936,
+            617304,
+            383677,
+            669155,
+            411150,
+            350797,
+            296429,
+            562936
+          ],
+          "real": {
+            "share": 0.621536552,
+            "pass_fixed": true,
+            "relative": 1.008850844,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.614431634,
+            "pass_fixed": true,
+            "relative": 0.997318452,
+            "pass_relative": true
+          }
+        }
+      }
+    },
+    {
+      "N": 67087020,
+      "G": 381938,
+      "observations": {
+        "5/7": {
+          "raw": [
+            3418136,
+            2126130,
+            2400526,
+            1490458,
+            1980219,
+            1233043,
+            1292006,
+            1017610,
+            2126130
+          ],
+          "real": {
+            "share": 0.620888089,
+            "pass_fixed": true,
+            "relative": 0.998189164,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.622680118,
+            "pass_fixed": true,
+            "relative": 1.001070173,
+            "pass_relative": true
+          }
+        },
+        "6/8": {
+          "raw": [
+            3824497,
+            2532491,
+            2680753,
+            1770685,
+            2880763,
+            1907315,
+            1292006,
+            1143744,
+            2532491
+          ],
+          "real": {
+            "share": 0.660517772,
+            "pass_fixed": true,
+            "relative": 0.997495446,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.662086746,
+            "pass_fixed": true,
+            "relative": 0.999864865,
+            "pass_relative": true
+          }
+        },
+        "5/8": {
+          "raw": [
+            3418136,
+            2126130,
+            2400526,
+            1490458,
+            2578385,
+            1604937,
+            1292006,
+            1017610,
+            2126130
+          ],
+          "real": {
+            "share": 0.620888089,
+            "pass_fixed": true,
+            "relative": 0.998189164,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.622458244,
+            "pass_fixed": true,
+            "relative": 1.000713471,
+            "pass_relative": true
+          }
+        }
+      }
+    },
+    {
+      "N": 134217788,
+      "G": 203256,
+      "observations": {
+        "5/7": {
+          "raw": [
+            6491384,
+            4006109,
+            1138854,
+            701227,
+            1195032,
+            739294,
+            640883,
+            534696,
+            1032667
+          ],
+          "real": {
+            "share": 0.615730375,
+            "pass_fixed": true,
+            "relative": 0.99771182,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.618639501,
+            "pass_fixed": true,
+            "relative": 1.002425685,
+            "pass_relative": true
+          }
+        },
+        "6/8": {
+          "raw": [
+            7651488,
+            5166213,
+            1785858,
+            1212510,
+            1823815,
+            1232023,
+            776604,
+            605235,
+            1614489
+          ],
+          "real": {
+            "share": 0.678950958,
+            "pass_fixed": true,
+            "relative": 1.005569284,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.675519721,
+            "pass_fixed": true,
+            "relative": 1.000487405,
+            "pass_relative": true
+          }
+        },
+        "5/8": {
+          "raw": [
+            6491384,
+            4006109,
+            1493846,
+            920498,
+            1550023,
+            958231,
+            776604,
+            534696,
+            1251938
+          ],
+          "real": {
+            "share": 0.616193369,
+            "pass_fixed": true,
+            "relative": 0.998462043,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.618204375,
+            "pass_fixed": true,
+            "relative": 1.001720619,
+            "pass_relative": true
+          }
+        }
+      }
+    },
+    {
+      "N": 268435518,
+      "G": 775338,
+      "observations": {
+        "5/7": {
+          "raw": [
+            12411042,
+            7624353,
+            4962549,
+            3045702,
+            5154358,
+            3163787,
+            2692185,
+            2018693,
+            4289057
+          ],
+          "real": {
+            "share": 0.613737416,
+            "pass_fixed": true,
+            "relative": 0.99905144,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.61380816,
+            "pass_fixed": true,
+            "relative": 0.999166599,
+            "pass_relative": true
+          }
+        },
+        "6/8": {
+          "raw": [
+            14637632,
+            9850943,
+            5958770,
+            4041923,
+            6830527,
+            4590805,
+            2692185,
+            2274906,
+            5541491
+          ],
+          "real": {
+            "share": 0.678314988,
+            "pass_fixed": true,
+            "relative": 1.007916214,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.672101142,
+            "pass_fixed": true,
+            "relative": 0.998682988,
+            "pass_relative": true
+          }
+        },
+        "5/8": {
+          "raw": [
+            12411042,
+            7624353,
+            4962549,
+            3045702,
+            5800764,
+            3561042,
+            2692185,
+            2018693,
+            4289057
+          ],
+          "real": {
+            "share": 0.613737416,
+            "pass_fixed": true,
+            "relative": 0.99905144,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.613891894,
+            "pass_fixed": true,
+            "relative": 0.999302903,
+            "pass_relative": true
+          }
+        }
+      }
+    },
+    {
+      "N": 536870976,
+      "G": 1257442,
+      "observations": {
+        "5/7": {
+          "raw": [
+            24353726,
+            15123639,
+            8444125,
+            5239685,
+            9006537,
+            5607783,
+            4461882,
+            3328445,
+            7310688
+          ],
+          "real": {
+            "share": 0.620512486,
+            "pass_fixed": true,
+            "relative": 0.999216596,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.62263476,
+            "pass_fixed": true,
+            "relative": 1.00263411,
+            "pass_relative": true
+          }
+        },
+        "6/8": {
+          "raw": [
+            29275248,
+            20045161,
+            12445187,
+            8510991,
+            12176383,
+            8345203,
+            5191638,
+            4022142,
+            11275691
+          ],
+          "real": {
+            "share": 0.683878113,
+            "pass_fixed": true,
+            "relative": 0.998779773,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.685359766,
+            "pass_fixed": true,
+            "relative": 1.000943675,
+            "pass_relative": true
+          }
+        },
+        "5/8": {
+          "raw": [
+            24353726,
+            15123639,
+            10370484,
+            6436288,
+            10148102,
+            6316922,
+            5191638,
+            3328445,
+            8507291
+          ],
+          "real": {
+            "share": 0.620635257,
+            "pass_fixed": true,
+            "relative": 0.999414294,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.622473247,
+            "pass_fixed": true,
+            "relative": 1.002374025,
+            "pass_relative": true
+          }
+        }
+      }
+    },
+    {
+      "N": 1073741890,
+      "G": 1788412,
+      "observations": {
+        "5/7": {
+          "raw": [
+            47096991,
+            29272905,
+            10903273,
+            6772758,
+            10873068,
+            6753562,
+            5918927,
+            4734401,
+            9718747
+          ],
+          "real": {
+            "share": 0.621167424,
+            "pass_fixed": true,
+            "relative": 0.999392324,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.621127542,
+            "pass_fixed": true,
+            "relative": 0.999328159,
+            "pass_relative": true
+          }
+        },
+        "6/8": {
+          "raw": [
+            54707920,
+            36883834,
+            14997939,
+            10102144,
+            13657160,
+            9196977,
+            6684207,
+            5517545,
+            13831277
+          ],
+          "real": {
+            "share": 0.673568815,
+            "pass_fixed": true,
+            "relative": 0.999070456,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.673417973,
+            "pass_fixed": true,
+            "relative": 0.998846719,
+            "pass_relative": true
+          }
+        },
+        "5/8": {
+          "raw": [
+            47096991,
+            29272905,
+            12926938,
+            8031143,
+            11772475,
+            7312292,
+            6684207,
+            4734401,
+            10977132
+          ],
+          "real": {
+            "share": 0.621271874,
+            "pass_fixed": true,
+            "relative": 0.999560374,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.621134638,
+            "pass_fixed": true,
+            "relative": 0.999339576,
+            "pass_relative": true
+          }
+        }
+      }
+    },
+    {
+      "N": 2147483716,
+      "G": 2627856,
+      "observations": {
+        "5/7": {
+          "raw": [
+            90228260,
+            55770145,
+            17818027,
+            11007710,
+            17819435,
+            11007679,
+            9438173,
+            6897755,
+            15277609
+          ],
+          "real": {
+            "share": 0.617785011,
+            "pass_fixed": true,
+            "relative": 0.999489361,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.617734457,
+            "pass_fixed": true,
+            "relative": 0.999407572,
+            "pass_relative": true
+          }
+        },
+        "6/8": {
+          "raw": [
+            109415837,
+            74957722,
+            25452033,
+            17420325,
+            25453568,
+            17420324,
+            10659564,
+            8398486,
+            23190955
+          ],
+          "real": {
+            "share": 0.684437467,
+            "pass_fixed": true,
+            "relative": 0.999073829,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.684396152,
+            "pass_fixed": true,
+            "relative": 0.999013522,
+            "pass_relative": true
+          }
+        },
+        "5/8": {
+          "raw": [
+            90228260,
+            55770145,
+            21016570,
+            12984862,
+            21017999,
+            12984755,
+            10659564,
+            6897755,
+            17254761
+          ],
+          "real": {
+            "share": 0.617839257,
+            "pass_fixed": true,
+            "relative": 0.999577124,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.61779216,
+            "pass_fixed": true,
+            "relative": 0.999500927,
+            "pass_relative": true
+          }
+        }
+      }
+    },
+    {
+      "N": 4294967366,
+      "G": 4452020,
+      "observations": {
+        "5/7": {
+          "raw": [
+            176025365,
+            109332997,
+            28842585,
+            17907896,
+            27504059,
+            17076536,
+            15386709,
+            11768795,
+            25224671
+          ],
+          "real": {
+            "share": 0.620883877,
+            "pass_fixed": true,
+            "relative": 0.999618725,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.620873305,
+            "pass_fixed": true,
+            "relative": 0.999601704,
+            "pass_relative": true
+          }
+        },
+        "6/8": {
+          "raw": [
+            212917320,
+            146224952,
+            40947796,
+            28205973,
+            41721229,
+            28632792,
+            17193843,
+            13944958,
+            37698911
+          ],
+          "real": {
+            "share": 0.688827623,
+            "pass_fixed": true,
+            "relative": 1.00299798,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.686288316,
+            "pass_fixed": true,
+            "relative": 0.999300509,
+            "pass_relative": true
+          }
+        },
+        "5/8": {
+          "raw": [
+            176025365,
+            109332997,
+            33612788,
+            20870965,
+            34530581,
+            21442144,
+            17193843,
+            11768795,
+            28187740
+          ],
+          "real": {
+            "share": 0.620923352,
+            "pass_fixed": true,
+            "relative": 0.99968228,
+            "pass_relative": true
+          },
+          "rot210": {
+            "share": 0.620960997,
+            "pass_fixed": true,
+            "relative": 0.999742888,
+            "pass_relative": true
+          }
+        }
+      }
+    }
+  ]
+}

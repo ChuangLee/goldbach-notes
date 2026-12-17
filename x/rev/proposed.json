@@ -302,6 +302,66 @@
 "dropped_parents": []
 },
 {
+"id": "X106H",
+"round": "X106",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "X106C",
+"round": "X106",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "X106P",
+"round": "X106",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "X106B",
+"round": "X106",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "X109Z",
+"round": "X109",
+"adv": "kills",
+"dropped_parents": []
+},
+{
+"id": "X109F",
+"round": "X109",
+"adv": "kills",
+"dropped_parents": []
+},
+{
+"id": "X112S",
+"round": "X112",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "X112D",
+"round": "X112",
+"adv": "kills",
+"dropped_parents": []
+},
+{
+"id": "X112G",
+"round": "X112",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "X112B",
+"round": "X112",
+"adv": "blind",
+"dropped_parents": []
+},
+{
 "id": "RXhold",
 "round": "X27",
 "adv": "blind",
@@ -443,6 +503,78 @@
 "id": "XNwide",
 "round": "X30",
 "adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "PS48",
+"round": "X48",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "PSbase",
+"round": "X48",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "PStest",
+"round": "X48",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "PSshort",
+"round": "X48",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "PSfour",
+"round": "X48",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "PSrelative",
+"round": "X48",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "PD48",
+"round": "X48",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "PDbase",
+"round": "X48",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "PDrace",
+"round": "X48",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "PH48",
+"round": "X48",
+"adv": "kills",
+"dropped_parents": []
+},
+{
+"id": "PHprice",
+"round": "X48",
+"adv": "passes",
+"dropped_parents": []
+},
+{
+"id": "PHnegative",
+"round": "X48",
+"adv": "kills",
 "dropped_parents": []
 },
 {

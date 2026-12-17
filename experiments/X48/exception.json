@@ -1,0 +1,72 @@
+{
+  "naive_half": {
+    "25": "1/2",
+    "49": "1/2",
+    "121": "1/2"
+  },
+  "tests": [
+    {
+      "T": 2,
+      "limit": 729,
+      "counts": [
+        1,
+        128,
+        148,
+        66,
+        17,
+        4,
+        1
+      ],
+      "rational_classes": 156,
+      "nonunit_incidences": 1756,
+      "first_shared_factor": {
+        "q": 3,
+        "d": 3,
+        "m": 3,
+        "n": 9,
+        "k": 2
+      }
+    },
+    {
+      "T": 4,
+      "limit": 4096,
+      "counts": [
+        1,
+        562,
+        598,
+        181,
+        22,
+        1
+      ],
+      "rational_classes": 315,
+      "nonunit_incidences": 6966,
+      "first_shared_factor": {
+        "q": 5,
+        "d": 5,
+        "m": 5,
+        "n": 25,
+        "k": 2
+      }
+    },
+    {
+      "T": 11,
+      "limit": 10000,
+      "counts": [
+        1,
+        1224,
+        813,
+        39,
+        0
+      ],
+      "rational_classes": 396,
+      "nonunit_incidences": 3732,
+      "first_shared_factor": {
+        "q": 13,
+        "d": 13,
+        "m": 13,
+        "n": 169,
+        "k": 2
+      }
+    }
+  ]
+}
