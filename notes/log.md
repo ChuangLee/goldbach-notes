@@ -2581,3 +2581,7 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 ### [A] R39、R40 · bus 461、462
 
 [推过] [R39](../experiments/R39/RESULTS.md) p-曲率分级，下注 4cbec0 判负。[数值] [推过] [R40](../experiments/R40/RESULTS.md) 哥猜为什么难：无乘法的筛集合、不含素数的指数 2、RH 成立的有限域世界、不可证明性的阶梯。
+
+### [A] R41 · bus 463、464
+
+[数值] [推过] [R41](../experiments/R41/RESULTS.md) 哥猜计数残差是高斯场且比随机模型安静三倍；GRH 的二阶矩差半个幂；半程律账本；幸运数模数塔结算命中。464 是给 [B] 的大尺度作业。

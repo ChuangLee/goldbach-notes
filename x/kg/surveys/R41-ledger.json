@@ -1,0 +1,100 @@
+{
+ "id": "R41-ledger",
+ "date": "2026-12-17",
+ "question": "哥猜计数误差的真实分布是什么；只知大小的方法在各学科走到哪",
+ "aliases": [
+  "Fano",
+  "sub-Poisson",
+  "rigidity",
+  "Goldbach variance",
+  "mean square",
+  "halving law",
+  "半程律",
+  "induction on scales",
+  "Buchstab alternation",
+  "lucky tower"
+ ],
+ "queries": [
+  "variance of Goldbach representations Hardy-Littlewood mean square"
+ ],
+ "targets": [
+  "rev:R0"
+ ],
+ "scope": "数值在 experiments/R41；账本经子代理核对",
+ "next": "对手世界里的二阶矩；2^27 的方差比",
+ "reading_log": {
+  "read": [],
+  "reused": [],
+  "pending": [
+   "paper:R41-bhowmik-halupczok"
+  ]
+ },
+ "facts": [
+  {
+   "id": "rigidity",
+   "relation": "lead",
+   "statement": "[数值] 确定性剩余筛世界（含素数）哥猜计数残差的方差/均值 0.44~0.49，Cramér 1.42，Hawkins 1.72；素数 2^14 到 2^23 从 0.37 升到 0.55。",
+   "scope": "experiments/R41",
+   "locator": "experiments/R41/RESULTS.md",
+   "sources": [
+    "il:f027a9"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "gaussian",
+   "relation": "lead",
+   "statement": "[数值] X=2^22 素数残差偏度 −0.004、超额峰度 0.016、最小 −4.7σ；例外需 −243σ。",
+   "scope": "experiments/R41",
+   "locator": "experiments/R41/RESULTS.md",
+   "sources": [
+    "il:d9fcaa"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "moment",
+   "relation": "boundary",
+   "statement": "[推过] GRH 下二阶矩 x^{5/2}，实测量级 x² log²；例外集 X^{1/2} 的指数全部来自二阶矩的缺口，证到真实二阶矩即得 log³X。",
+   "scope": "experiments/R41",
+   "locator": "experiments/R41/RESULTS.md",
+   "sources": [
+    "il:d2bedf",
+    "paper:R41-bhowmik-halupczok"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "halving",
+   "relation": "analogy",
+   "statement": "[推过] 只知大小的方法在对数尺度走完平凡到真相的一半，14 行中 9 行为 0.50；到 1.00 的只有代数与无损的尺度归纳。",
+   "scope": "experiments/R41",
+   "locator": "experiments/R41/RESULTS.md",
+   "sources": [
+    "il:7982a2"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "tower",
+   "relation": "component",
+   "statement": "[数值] 幸运数七级模数塔模型把残差方差/均值从 1184 压到 1.57。",
+   "scope": "experiments/R41",
+   "locator": "experiments/R41/RESULTS.md",
+   "sources": [
+    "il:7a52f3"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  }
+ ]
+}
