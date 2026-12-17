@@ -1,0 +1,401 @@
+[
+ {
+  "N": 1048576,
+  "Y": 194,
+  "after_gate": 3666,
+  "continuous": [
+   {
+    "bucket_count": 349525,
+    "mirror_excess": 0,
+    "mirrored": 2668,
+    "occupied": 3666,
+    "quadratic_score": 3666,
+    "shifted_same_sizes": 0,
+    "twice_same_bucket": 0,
+    "width": 1
+   },
+   {
+    "bucket_count": 6855,
+    "mirror_excess": 1344,
+    "mirrored": 4012,
+    "occupied": 3048,
+    "quadratic_score": 2354,
+    "shifted_same_sizes": 1848,
+    "twice_same_bucket": 1312,
+    "width": 51
+   },
+   {
+    "bucket_count": 1823,
+    "mirror_excess": 6540,
+    "mirrored": 9208,
+    "occupied": 1650,
+    "quadratic_score": -2804,
+    "shifted_same_sizes": 7246,
+    "twice_same_bucket": 6470,
+    "width": 192
+   },
+   {
+    "bucket_count": 229,
+    "mirror_excess": 58028,
+    "mirrored": 60696,
+    "occupied": 228,
+    "quadratic_score": -54198,
+    "shifted_same_sizes": 58202,
+    "twice_same_bucket": 57864,
+    "width": 1536
+   }
+  ],
+  "exact_ordered": 2668,
+  "permuted": [
+   {
+    "bucket_count": 349525,
+    "mirror_excess": 0,
+    "mirrored": 2668,
+    "occupied": 3666,
+    "quadratic_score": 3666,
+    "shifted_same_sizes": 20,
+    "twice_same_bucket": 0,
+    "width": 1
+   },
+   {
+    "bucket_count": 6855,
+    "mirror_excess": 1960,
+    "mirrored": 4628,
+    "occupied": 2845,
+    "quadratic_score": 1714,
+    "shifted_same_sizes": 2014,
+    "twice_same_bucket": 1952,
+    "width": 51
+   },
+   {
+    "bucket_count": 1823,
+    "mirror_excess": 7398,
+    "mirrored": 10066,
+    "occupied": 1578,
+    "quadratic_score": -3752,
+    "shifted_same_sizes": 7548,
+    "twice_same_bucket": 7418,
+    "width": 192
+   },
+   {
+    "bucket_count": 229,
+    "mirror_excess": 60046,
+    "mirrored": 62714,
+    "occupied": 228,
+    "quadratic_score": -56480,
+    "shifted_same_sizes": 58958,
+    "twice_same_bucket": 60146,
+    "width": 1536
+   }
+  ],
+  "prime_input": 26535,
+  "without_gate": [
+   {
+    "bucket_count": 349525,
+    "mirror_excess": 0,
+    "mirrored": 2668,
+    "occupied": 26535,
+    "quadratic_score": 26535,
+    "shifted_same_sizes": 0,
+    "twice_same_bucket": 0,
+    "width": 1
+   },
+   {
+    "bucket_count": 6855,
+    "mirror_excess": 99870,
+    "mirrored": 102538,
+    "occupied": 6811,
+    "quadratic_score": -65751,
+    "shifted_same_sizes": 102376,
+    "twice_same_bucket": 92286,
+    "width": 51
+   },
+   {
+    "bucket_count": 1823,
+    "mirror_excess": 383396,
+    "mirrored": 386064,
+    "occupied": 1822,
+    "quadratic_score": -347495,
+    "shifted_same_sizes": 386980,
+    "twice_same_bucket": 374030,
+    "width": 192
+   },
+   {
+    "bucket_count": 229,
+    "mirror_excess": 3087950,
+    "mirrored": 3090618,
+    "occupied": 228,
+    "quadratic_score": -3049149,
+    "shifted_same_sizes": 3087448,
+    "twice_same_bucket": 3075684,
+    "width": 1536
+   }
+  ]
+ },
+ {
+  "N": 314158,
+  "Y": 146,
+  "after_gate": 1437,
+  "continuous": [
+   {
+    "bucket_count": 104719,
+    "mirror_excess": 0,
+    "mirrored": 1092,
+    "occupied": 1437,
+    "quadratic_score": 1437,
+    "shifted_same_sizes": 0,
+    "twice_same_bucket": 0,
+    "width": 1
+   },
+   {
+    "bucket_count": 2329,
+    "mirror_excess": 722,
+    "mirrored": 1814,
+    "occupied": 1115,
+    "quadratic_score": 719,
+    "shifted_same_sizes": 812,
+    "twice_same_bucket": 718,
+    "width": 45
+   },
+   {
+    "bucket_count": 657,
+    "mirror_excess": 2830,
+    "mirrored": 3922,
+    "occupied": 598,
+    "quadratic_score": -1373,
+    "shifted_same_sizes": 3022,
+    "twice_same_bucket": 2810,
+    "width": 160
+   },
+   {
+    "bucket_count": 83,
+    "mirror_excess": 24624,
+    "mirrored": 25716,
+    "occupied": 82,
+    "quadratic_score": -23193,
+    "shifted_same_sizes": 25080,
+    "twice_same_bucket": 24630,
+    "width": 1280
+   }
+  ],
+  "exact_ordered": 1092,
+  "permuted": [
+   {
+    "bucket_count": 104719,
+    "mirror_excess": 0,
+    "mirrored": 1092,
+    "occupied": 1437,
+    "quadratic_score": 1437,
+    "shifted_same_sizes": 28,
+    "twice_same_bucket": 0,
+    "width": 1
+   },
+   {
+    "bucket_count": 2329,
+    "mirror_excess": 990,
+    "mirrored": 2082,
+    "occupied": 1058,
+    "quadratic_score": 451,
+    "shifted_same_sizes": 916,
+    "twice_same_bucket": 986,
+    "width": 45
+   },
+   {
+    "bucket_count": 657,
+    "mirror_excess": 3264,
+    "mirrored": 4356,
+    "occupied": 567,
+    "quadratic_score": -1799,
+    "shifted_same_sizes": 3162,
+    "twice_same_bucket": 3236,
+    "width": 160
+   },
+   {
+    "bucket_count": 83,
+    "mirror_excess": 25528,
+    "mirrored": 26620,
+    "occupied": 82,
+    "quadratic_score": -24001,
+    "shifted_same_sizes": 25128,
+    "twice_same_bucket": 25438,
+    "width": 1280
+   }
+  ],
+  "prime_input": 8758,
+  "without_gate": [
+   {
+    "bucket_count": 104719,
+    "mirror_excess": 0,
+    "mirrored": 1092,
+    "occupied": 8758,
+    "quadratic_score": 8758,
+    "shifted_same_sizes": 0,
+    "twice_same_bucket": 0,
+    "width": 1
+   },
+   {
+    "bucket_count": 2329,
+    "mirror_excess": 32392,
+    "mirrored": 33484,
+    "occupied": 2312,
+    "quadratic_score": -20350,
+    "shifted_same_sizes": 32812,
+    "twice_same_bucket": 29108,
+    "width": 45
+   },
+   {
+    "bucket_count": 657,
+    "mirror_excess": 116042,
+    "mirrored": 117134,
+    "occupied": 656,
+    "quadratic_score": -103522,
+    "shifted_same_sizes": 117202,
+    "twice_same_bucket": 112280,
+    "width": 160
+   },
+   {
+    "bucket_count": 83,
+    "mirror_excess": 934440,
+    "mirrored": 935532,
+    "occupied": 82,
+    "quadratic_score": -920432,
+    "shifted_same_sizes": 935774,
+    "twice_same_bucket": 929190,
+    "width": 1280
+   }
+  ]
+ },
+ {
+  "N": 4194304,
+  "Y": 269,
+  "after_gate": 12669,
+  "continuous": [
+   {
+    "bucket_count": 1398101,
+    "mirror_excess": 0,
+    "mirrored": 8702,
+    "occupied": 12669,
+    "quadratic_score": 12669,
+    "shifted_same_sizes": 0,
+    "twice_same_bucket": 0,
+    "width": 1
+   },
+   {
+    "bucket_count": 23699,
+    "mirror_excess": 5024,
+    "mirrored": 13726,
+    "occupied": 10381,
+    "quadratic_score": 7671,
+    "shifted_same_sizes": 6444,
+    "twice_same_bucket": 4998,
+    "width": 59
+   },
+   {
+    "bucket_count": 6029,
+    "mirror_excess": 24170,
+    "mirrored": 32872,
+    "occupied": 5443,
+    "quadratic_score": -11547,
+    "shifted_same_sizes": 26222,
+    "twice_same_bucket": 24216,
+    "width": 232
+   },
+   {
+    "bucket_count": 755,
+    "mirror_excess": 208368,
+    "mirrored": 217070,
+    "occupied": 754,
+    "quadratic_score": -195707,
+    "shifted_same_sizes": 212424,
+    "twice_same_bucket": 208376,
+    "width": 1856
+   }
+  ],
+  "exact_ordered": 8702,
+  "permuted": [
+   {
+    "bucket_count": 1398101,
+    "mirror_excess": 0,
+    "mirrored": 8702,
+    "occupied": 12669,
+    "quadratic_score": 12669,
+    "shifted_same_sizes": 128,
+    "twice_same_bucket": 0,
+    "width": 1
+   },
+   {
+    "bucket_count": 23699,
+    "mirror_excess": 6658,
+    "mirrored": 15360,
+    "occupied": 9846,
+    "quadratic_score": 6023,
+    "shifted_same_sizes": 6868,
+    "twice_same_bucket": 6646,
+    "width": 59
+   },
+   {
+    "bucket_count": 6029,
+    "mirror_excess": 26204,
+    "mirrored": 34906,
+    "occupied": 5337,
+    "quadratic_score": -13525,
+    "shifted_same_sizes": 26462,
+    "twice_same_bucket": 26194,
+    "width": 232
+   },
+   {
+    "bucket_count": 755,
+    "mirror_excess": 212080,
+    "mirrored": 220782,
+    "occupied": 754,
+    "quadratic_score": -199489,
+    "shifted_same_sizes": 212752,
+    "twice_same_bucket": 212158,
+    "width": 1856
+   }
+  ],
+  "prime_input": 96120,
+  "without_gate": [
+   {
+    "bucket_count": 1398101,
+    "mirror_excess": 0,
+    "mirrored": 8702,
+    "occupied": 96120,
+    "quadratic_score": 96120,
+    "shifted_same_sizes": 0,
+    "twice_same_bucket": 0,
+    "width": 1
+   },
+   {
+    "bucket_count": 23699,
+    "mirror_excess": 382050,
+    "mirrored": 390752,
+    "occupied": 23545,
+    "quadratic_score": -256868,
+    "shifted_same_sizes": 389728,
+    "twice_same_bucket": 352988,
+    "width": 59
+   },
+   {
+    "bucket_count": 6029,
+    "mirror_excess": 1524284,
+    "mirrored": 1532986,
+    "occupied": 6028,
+    "quadratic_score": -1391848,
+    "shifted_same_sizes": 1532430,
+    "twice_same_bucket": 1487968,
+    "width": 232
+   },
+   {
+    "bucket_count": 755,
+    "mirror_excess": 12245214,
+    "mirrored": 12253916,
+    "occupied": 754,
+    "quadratic_score": -12105306,
+    "shifted_same_sizes": 12256644,
+    "twice_same_bucket": 12201426,
+    "width": 1856
+   }
+  ]
+ }
+]

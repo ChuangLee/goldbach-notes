@@ -1,0 +1,2859 @@
+{
+ "date": "2026-12-17",
+ "scope": "2026-12-17，有限维实分层及复矩阵代数，独立复用、共用置换和反射门。逐卡按 access、locator 分开原文、摘要、分路代读及未取得的入口。复核了定理位置的卡保留分路页码。检索命中数不用来推断优先权。",
+ "direct": [
+  [
+   "vec1",
+   {
+    "search_query": [
+     {
+      "q": "Simultaneous Chebyshev approximation several functions different subspaces euclidean vector-valued best approximation Hahn Banach finite support characterization positive extension operator linear projection"
+     },
+     {
+      "q": "\"best approximation\" \"vector-valued\" euclidean Chebyshev simultaneous approximation Kolmogorov criterion least squares positive weights extremal functions norming functional"
+     },
+     {
+      "q": "\"existence\" regular averaging operator finite fiber probability linear selection operator isometry lift positive linear extension operator Choquet ordered function systems"
+     }
+    ]
+   }
+  ],
+  [
+   "bl1",
+   {
+    "search_query": [
+     {
+      "q": "Blackwell comparison of experiments vector-valued optimal risk decision conditional expectation deficiency one decision problem finite experiment randomization criterion convex separation dual witness deficiency distance"
+     },
+     {
+      "q": "Blackwell order right quotient channels garbling single decision complete criterion guessing probability channel simulation noisiness compare statistical experiments less noisy dependent decisions"
+     },
+     {
+      "q": "Channel incompatibility robustness discrimination games complete quantum measurement witness simulation feasibility ensemble Takagi post-processing compatible"
+     }
+    ]
+   }
+  ],
+  [
+   "mul1",
+   {
+    "search_query": [
+     {
+      "q": "\"simultaneous\" \"positive projection\" stochastic matrix one norm projective tensor positive extension finite function systems Blackwell statistical experiments linear subspaces"
+     },
+     {
+      "q": "Macaulay inverse system filtered function space interpolation socle degree affine Hilbert function level type canonical module generators evaluation codes separator v-numbers"
+     },
+     {
+      "q": "approximate degree dual block composition using polynomial ensembles distributions symmetrization all degree preserving lifting correlated parity query complexity"
+     }
+    ]
+   }
+  ],
+  [
+   "tens1",
+   {
+    "search_query": [
+     {
+      "q": "Banach space \"locally complemented\" tensor norm injectivity projective tensor product all Banach spaces linear extensions criteria metric quotient injective tensor exact functor complemented subspace"
+     },
+     {
+      "q": "\"locally complemented\" \"projective tensor product\" subspace extends identity finite dimensional 1 complemented characterization dual map bilinear forms"
+     },
+     {
+      "q": "quotient norm vector valued functions distance subspace finite Banach space Chebyshev approximations complete isometry tensor product subspace local complementability extension operator"
+     }
+    ]
+   }
+  ],
+  [
+   "tens2",
+   {
+    "search_query": [
+     {
+      "q": "classical statistical comparison ancillary decision problem complete information ordering Blackwell complete channel preordering min entropy side information guessing correlations analogue tensoring positive map"
+     },
+     {
+      "q": "operator system \"complete order\" inclusion induced quotient completely isometric tensor ancilla classical Buscemi sufficiency quantum channel comparison guessing probability relational ancilla"
+     },
+     {
+      "q": "quantum information resource simulation comparison with side information distinguishability complete statistical comparison witness positive tensor test teleportation"
+     }
+    ]
+   }
+  ],
+  [
+   "triv",
+   {
+    "search_query": [
+     {
+      "q": "Gorenstein trivial extension idealization graded ring socle Artinian doubling Stanley Reisner spheres Bier sphere Alexander dual polarized ideal Gorenstein cover simplicial complex"
+     },
+     {
+      "q": "\"trivial extension\" \"Gorenstein\" graded algebra level idealization point set Artin reductions reduced sets points link Cayley Bacharach evaluations"
+     },
+     {
+      "q": "toric polynomial interpolation dualized space filtration codes Cartesian diagonal tensor product parity check socle universal dual basis trace Casimir element Gorenstein"
+     }
+    ]
+   }
+  ],
+  [
+   "alt1",
+   {
+    "search_query": [
+     {
+      "q": "\"permutation sign\" \"approximate degree\" functions quantum query polynomial sign permutation parity upper lower Vandermonde alternating witness bounded error"
+     },
+     {
+      "q": "\"parity of a permutation\" threshold degree polynomial approximation degree permutation oracle sign tensor lower bound alternation injection"
+     },
+     {
+      "q": "\"permutation parity\" \"polynomial method\" query complexity degree Banach determinant sign separated variables function approximation table multiple copies"
+     }
+    ]
+   }
+  ],
+  [
+   "alt2",
+   {
+    "search_query": [
+     {
+      "q": "\"determinant\" \"statistical experiments\" Blackwell order tensor power comparison complete information ancillary experiment repeated independent experiments determinant decision problem"
+     },
+     {
+      "q": "\"sign of a permutation\" simulation garbling comparison of channels full distinguishability Blackwell determinant ordered information maps multiple copies"
+     },
+     {
+      "q": "Blackwell dominance \"product experiments\" comparison with independent products with additional experiment sufficiency simulation all tests k decisions randomized guessing ordering"
+     }
+    ]
+   }
+  ],
+  [
+   "alt3",
+   {
+    "search_query": [
+     {
+      "q": "\"Chebyshev approximation\" \"determinants\" antisymmetric functions cross approximation finite interpolation lower sets simplex best approximation determinant test extension positive projections"
+     },
+     {
+      "q": "\"alternating\" \"approximation\" multivariate approximation alternating polynomials tensor products determinant degree Vandermonde interpolation grading minimal degree Fekete simplex"
+     },
+     {
+      "q": "residue determinant \"alternating\" finite functions tensor product sign representation total degree Cayley Bacharach duality combinatorial nullstellensatz determinant minimum total degree polynomial"
+     }
+    ]
+   }
+  ],
+  [
+   "alt4",
+   {
+    "search_query": [
+     {
+      "q": "tensor power amplification positive projection filtered vector spaces alternating tensor top wedge \"positive extension\" function spaces simultaneous projection duality codimension polarization Hahn Banach theorem"
+     },
+     {
+      "q": "\"subspace\" \"tensor powers\" metric pushout extension tensor-stable isometry quotient subspace Banach contractive projection complementability complete isometries tensor stable positive maps"
+     },
+     {
+      "q": "linear maps preserve determinant top exterior power trace identities alternating contractions channel comparison mathematical experiment witness"
+     }
+    ]
+   }
+  ],
+  [
+   "basisdual",
+   {
+    "search_query": [
+     {
+      "q": "\"minimum degree\" \"alternating polynomial\" determinant antisymmetric many electronic wavefunction first orbitals Slater determinant polynomial basis energy"
+     },
+     {
+      "q": "\"Slater determinant\" non-interacting fermions minimum total degree antisymmetric polynomial harmonic oscillator exterior ground state minimal oscillator occupation"
+     },
+     {
+      "q": "total degree of determinant antisymmetric multivariate functions polynomial approximation separated rank \"antisymmetric\" Slater determinants total degree Fourier theorem"
+     }
+    ]
+   }
+  ],
+  [
+   "flaglin",
+   {
+    "search_query": [
+     {
+      "q": "linear algebra subspace strictly upper triangular matrices orthogonal complement nilpotent space Farkas alternative common stochastic section filtration positivity order filtered modules positive cone comparison"
+     },
+     {
+      "q": "strictly lower triangular trace tests probability distributions \"flags\" operator systems complete order Hahn Banach separation positive linear section simultaneous positivity unital subspaces"
+     },
+     {
+      "q": "nilpotent subalgebra trace dual preservation flag Hilbert Mumford lower filtration orbit polytope matroid tensor blowup operator scaling rank noncommutative"
+     }
+    ]
+   }
+  ],
+  [
+   "resprob",
+   {
+    "search_query": [
+     {
+      "q": "\"complete family\" resource witnesses process discrimination incompatibility resource theory ensemble guessing games arbitrary set of channels convex compact families single fixed discrimination game robustness"
+     },
+     {
+      "q": "\"complete set\" \"classical\" Blackwell order functions \"single\" guessing decision comparison a supplied measurement incompatibility witness postprocessing garbling game 2026"
+     },
+     {
+      "q": "\"determinant\" resource theories witnesses quantum measurement compatibility determinant witness normalized joint set positive channel selection trace functional"
+     }
+    ]
+   }
+  ],
+  [
+   "altsign",
+   {
+    "search_query": [
+     {
+      "q": "π parity \"permutation\" \"threshold degree\" symmetric group sign polynomial threshold functions sign representation rank product low polynomial subspace approximation on permutations degree"
+     },
+     {
+      "q": "\"sign of the permutation\" \"degree\" polynomial function permutation matrices parity degree query complexity tight degree  permutations symmetric group antisymmetric tensor real functions approximate degree"
+     },
+     {
+      "q": "permutation group parity query oracle lower bound adversary sign ancilla parity number inversions sign representation Karp Lipton Aaronson"
+     }
+    ]
+   }
+  ],
+  [
+   "direct1",
+   {
+    "find": [
+     {
+      "ref_id": "https://homepage.rub.de/Dietrich.Braess/discrimination.pdf",
+      "pattern": "Theorem 4.2"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/1804.09469",
+      "pattern": "canonical module"
+     },
+     {
+      "ref_id": "https://academicweb.nd.edu/~jmiglior/GHMS.pdf",
+      "pattern": "Theorem 5.2"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/0906.5462",
+      "pattern": "Lemma 11"
+     }
+    ]
+   }
+  ],
+  [
+   "direct2",
+   {
+    "find": [
+     {
+      "ref_id": "https://maxim.ece.illinois.edu/pubs/raginsky_ISIT11.pdf",
+      "pattern": "Theorem"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/quant-ph/0410233",
+      "pattern": "Theorem"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/1202.1015",
+      "pattern": "Theorem"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/2412.15615",
+      "pattern": "Theorem"
+     }
+    ]
+   }
+  ],
+  [
+   "direct3",
+   {
+    "find": [
+     {
+      "ref_id": "https://kconrad.math.uconn.edu/blurbs/linmultialg/extmod.pdf",
+      "pattern": "determinant"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/cond-mat/0607340",
+      "pattern": "Slater"
+     },
+     {
+      "ref_id": "https://homepage.divms.uiowa.edu/~atkinson/papers/Multivariate%20polynomial%20approximation/Sukhorukova-etal%202021.pdf",
+      "pattern": "Theorem"
+     },
+     {
+      "ref_id": "https://people.cs.georgetown.edu/jthaler/adegFnT.pdf",
+      "pattern": "threshold degree"
+     }
+    ]
+   }
+  ],
+  [
+   "alttrace",
+   {
+    "search_query": [
+     {
+      "q": "minimal degree antisymmetric determinants homogeneous polynomials Han Li Lin Slater lowest degree occupation total degree permutation symmetric function query complexity polynomial approximation"
+     },
+     {
+      "q": "Cauchy Binet \"Jacobi's formula\" cofactor trace derivative determinant matrix calculus adjugate row linearity pdf lecture notes"
+     },
+     {
+      "q": "\"sign of a permutation\" degree function S_n representation parity exact degree Filmus Ellis permutations threshold degree exteriors dual alternant"
+     }
+    ]
+   }
+  ],
+  [
+   "neg1",
+   {
+    "search_query": [
+     {
+      "q": "signed stochastic postprocessing negative probability minimum negativity classical channel comparison Blackwell deficiency quasiprobability simulation average total variation costs multiplicativity robustness"
+     },
+     {
+      "q": "negativity contextual fraction minimal signed hidden variable representations quasiprobability negativity operational advantage games quasiprobability norm multiplicativity nonlocal games simulation classical networks"
+     },
+     {
+      "q": "signed channel extension linear map invertibility negativity simulatability arbitrary operations channel robustness sampling quasiprobability norm trace distance diamond norm min l1"
+     }
+    ]
+   }
+  ],
+  [
+   "neg2",
+   {
+    "search_query": [
+     {
+      "q": "\"approximate degree\" XOR direct product tensor dual error product uniform Chebyshev error exact multiplicative tensor total degree d1+d2−1 pure high degree Sherstov BIVW"
+     },
+     {
+      "q": "polynomial approximation \"XOR\" uniform norm best error product tensor threshold degree sum direct product theorem Chebyshev AND"
+     },
+     {
+      "q": "operator ideal \"multiplicative\" signed measure quantum channel regular quasiprobability overhead multiplicative average negativity minimal l1 Monte Carlo classical site:arxiv.org"
+     }
+    ]
+   }
+  ],
+  [
+   "neg3",
+   {
+    "search_query": [
+     {
+      "q": "\"permutation sign\" interpolation dual polynomial query complexity distinguishing even and odd permutations k-wise indistinguishability k-wise uniform permutations alternative characterization polynomial degree"
+     },
+     {
+      "q": "\"positivity\" \"quasi-probability\" \"conditional expectation\" optimal negative lifting a convex projection simultaneous linear constraints Dvoretsky local dependence"
+     },
+     {
+      "q": "signed measure total variation minimum common joint distribution incompatible marginal observables contextuality norm monotones sheaf theory signed probability operational contextual fraction l1 norm"
+     }
+    ]
+   }
+  ],
+  [
+   "menu",
+   {
+    "search_query": [
+     {
+      "q": "\"superactivation\" \"incompatible\" statistical experiment Blackwell ordering quantum classical nontrivial joint no advantage binary decision problems multiple copies two measurements query complexity"
+     },
+     {
+      "q": "classical channels \"Blackwell\" zonotope order binary decision problems universal side information activation multiple copies no improvement simulation guessing games constrained input output alphabets"
+     },
+     {
+      "q": "resource witness activation useless channels jointly useful pairwise compatible triple incompatible Specker scenario incompatible measurements games robustness classical activation superactivation"
+     }
+    ]
+   }
+  ],
+  [
+   "menutwo",
+   {
+    "search_query": [
+     {
+      "q": "Boolean query complexity randomized unbounded error characterization \"threshold degree\" polynomial decision tree parity adversary XOR depth optimal probabilities query complexity"
+     },
+     {
+      "q": "communication games side information random access forbidden color promise cyclic shift two binary queries marginal channel comparison two decision experiments broadwell"
+     },
+     {
+      "q": "classical activation non-signalling statistical experiments comparing channels just two actions and tensor product Blackwell Shannon decision rules partial garbling individually not jointly"
+     }
+    ]
+   }
+  ],
+  [
+   "numcase",
+   {
+    "search_query": [
+     {
+      "q": "Goldbach sieve row least prime divisor labels multiplicative cofactor p+q=N Hall CRT compatible distinct prime factors smallest prime factors n and N−n joint distribution"
+     },
+     {
+      "q": "\"least prime factor\" two linear forms exact density Chinese remainder theorem simultaneous prescribed smallest prime divisor shifted n"
+     },
+     {
+      "q": "Chinese remainder theorem prescribed smallest prime factors simultaneous progressions primes avoiding residue classes elementary theorem direct modular construction"
+     }
+    ]
+   }
+  ],
+  [
+   "proof1",
+   {
+    "find": [
+     {
+      "ref_id": "https://arxiv.org/pdf/1004.3794",
+      "pattern": "Proposition 5"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/2002.04240",
+      "pattern": "Theorem 2"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/2011.04362",
+      "pattern": "Proposition 8"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/quant-ph/0604109",
+      "pattern": "determinant"
+     }
+    ]
+   }
+  ],
+  [
+   "proof2",
+   {
+    "find": [
+     {
+      "ref_id": "https://www.matem.unam.mx/~roli/investigacion/articulos/HellyHom.pdf",
+      "pattern": "Lemma 3.1"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/1401.3146",
+      "pattern": "Example 18"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/1512.07016",
+      "pattern": "Theorem 1"
+     },
+     {
+      "ref_id": "https://math.vanderbilt.edu/peters10/teaching/spring2013/vonNeumannAlgebras.pdf",
+      "pattern": "6.2.1."
+     }
+    ]
+   }
+  ],
+  [
+   "proof3",
+   {
+    "find": [
+     {
+      "ref_id": "https://arxiv.org/pdf/1804.09469",
+      "pattern": "Proposition 4.2"
+     },
+     {
+      "ref_id": "https://academicweb.nd.edu/~jmiglior/GHMS.pdf",
+      "pattern": "Remark 5.3"
+     },
+     {
+      "ref_id": "https://homepage.rub.de/Dietrich.Braess/discrimination.pdf",
+      "pattern": "(4.7)"
+     },
+     {
+      "ref_id": "https://cs-people.bu.edu/mbun/files/adeg_survey.pdf",
+      "pattern": "Theorem 43"
+     }
+    ]
+   }
+  ],
+  [
+   "proof4",
+   {
+    "find": [
+     {
+      "ref_id": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/2A642B29431D84EB19FB1FD635998E51/S0008414X00019465a.pdf/div-class-title-primes-in-short-segments-of-arithmetic-progressions-div.pdf",
+      "pattern": "Prachar"
+     },
+     {
+      "ref_id": "https://ford126.web.illinois.edu/sieve2023.pdf",
+      "pattern": "linear sieve"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/2612.15815",
+      "pattern": "Theorem 12"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/math/0405581",
+      "pattern": "upper bound"
+     }
+    ]
+   }
+  ],
+  [
+   "jac",
+   {
+    "open": [
+     {
+      "ref_id": "https://people.eecs.berkeley.edu/~wkahan/MathH110/jacobi.pdf"
+     },
+     {
+      "ref_id": "https://yingzhouli.com/download_file/Paper/antisym.pdf"
+     },
+     {
+      "ref_id": "https://www.math.uci.edu/~ndonalds/math180a/notes-full.pdf"
+     }
+    ]
+   }
+  ],
+  [
+   "old0",
+   {
+    "open": [
+     {
+      "ref_id": "https://research.tue.nl/files/4424819/252855.pdf"
+     },
+     {
+      "ref_id": "https://www.stat.cmu.edu/tr/tr691/tr691.html"
+     },
+     {
+      "ref_id": "https://faculty.kfupm.edu.sa/EE/muqaibel/research/papers/C21%20Erasures%20REcoverability%20Abalysis%20for%20SPC%20Product%20Codes.pdf#page=1"
+     },
+     {
+      "ref_id": "https://citeseerx.ist.psu.edu/document?doi=c46fd916a15185422d71776a60d9dddfc681cd5b&repid=rep1&type=pdf#page=2"
+     }
+    ]
+   }
+  ],
+  [
+   "old1",
+   {
+    "open": [
+     {
+      "ref_id": "https://iris.unitn.it/retrieve/handle/11572/262210/331276/rpunti%281%29.pdf"
+     },
+     {
+      "ref_id": "https://www.sciencedirect.com/science/article/pii/S0024379526003800"
+     },
+     {
+      "ref_id": "https://borowiecki.dev/pdf/2611.25201#page=15"
+     },
+     {
+      "ref_id": "https://math.leidenuniv.nl/scripties/KahnPhd.pdf#page=90"
+     }
+    ]
+   }
+  ],
+  [
+   "old2",
+   {
+    "open": [
+     {
+      "ref_id": "https://arxiv.org/pdf/2612.22790"
+     },
+     {
+      "ref_id": "https://people.math.ethz.ch/~hiptmair/Seminars/RAP_22/PEP87.pdf"
+     },
+     {
+      "ref_id": "https://profs.sci.univr.it/~giaco/abstracts/sas01.abstract.html"
+     },
+     {
+      "ref_id": "https://stanford.edu/class/ee363/lectures/inv-sub.pdf"
+     }
+    ]
+   }
+  ],
+  [
+   "PTF",
+   {
+    "search_query": [
+     {
+      "q": "unbounded-error probabilistic query complexity threshold degree equality polynomial degree Buhrman Vereshchagin Montanaro queries sign representation arxiv"
+     },
+     {
+      "q": "unbounded error classical black box queries sign polynomials threshold degree rational nondeterministic query complexity postselection randomized decision tree arbitrary sign"
+     }
+    ]
+   }
+  ],
+  [
+   "mnu",
+   {
+    "find": [
+     {
+      "ref_id": "https://arxiv.org/pdf/1401.3146",
+      "pattern": "binary"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/2002.04240",
+      "pattern": "theorem 2."
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/2412.15615",
+      "pattern": "Theorem 1."
+     },
+     {
+      "ref_id": "https://theoryofcomputing.org/articles/v004a007/v004a007.pdf",
+      "pattern": "XOR"
+     }
+    ]
+   }
+  ],
+  [
+   "negtest",
+   {
+    "find": [
+     {
+      "ref_id": "https://www.mdpi.com/1099-4300/22/8/829",
+      "pattern": "norm"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/1401.2561",
+      "pattern": "distribution"
+     },
+     {
+      "ref_id": "https://web.cs.ucla.edu/~sherstov/pdf/qsdpt.pdf",
+      "pattern": "XOR lemma"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/2004.10237",
+      "pattern": "idealization"
+     }
+    ]
+   }
+  ],
+  [
+   "group1",
+   {
+    "search_query": [
+     {
+      "q": "\"k-wise uniform\" permutations k-transitive Alon Lovett indistinguishable permutations adaptive"
+     },
+     {
+      "q": "permutations \"k-wise independent\" k-transitive groups alternating affine adversary adaptive queries cryptography permutation distinguishability"
+     }
+    ]
+   }
+  ],
+  [
+   "group2",
+   {
+    "search_query": [
+     {
+      "q": "\"exterior powers\" permutation group invariants \"setwise stabilizer\" alternating simplex orbits group invariants hook multiplicities"
+     },
+     {
+      "q": "multiplicity trivial character exterior power permutation representation oriented subsets \"homogeneous\" group transitive hook exterior invariant 2 transitive"
+     }
+    ]
+   }
+  ],
+  [
+   "group3",
+   {
+    "search_query": [
+     {
+      "q": "permutation parity lower bound query complexity classical determine even odd adaptive hidden permutation sign adversary permutation submatrix minors"
+     },
+     {
+      "q": "exterior power Fourier analysis ordered subsets symmetric group k-wise uniform permutations hook design transitive representations k-transitive"
+     },
+     {
+      "q": "Affine group 5 sharplY 2-transitive orbit triples cross ratios set transitive stabilizer AGL(1,5)"
+     }
+    ]
+   }
+  ],
+  [
+   "group4",
+   {
+    "search_query": [
+     {
+      "q": "permutation k-wise uniformity designs Delsarte Martin Sagan transitive sets t-wise uniform permutations representation character hooks"
+     },
+     {
+      "q": "invariant differential forms exterior powers permutation module transitive group invariants Sundaram hypergraph tournament orientable orbit"
+     }
+    ]
+   }
+  ],
+  [
+   "cost1",
+   {
+    "search_query": [
+     {
+      "q": "Gordan Stiemke theorem subspace positive vector orthogonal alternative lecture notes pdf"
+     },
+     {
+      "q": "quasiprobability l1 negativity simulation cost channel decompositions exact signed robustness multiplicative overhead universal simulation"
+     }
+    ]
+   }
+  ],
+  [
+   "cost2",
+   {
+    "search_query": [
+     {
+      "q": "unbounded error query complexity Buhrman sign degree classical PDF Montanaro Nishimura Ozols de wolf"
+     },
+     {
+      "q": "threshold degree XOR direct product dual witness approximate degree product error XOR function Sherstov"
+     }
+    ]
+   }
+  ],
+  [
+   "cost3",
+   {
+    "search_query": [
+     {
+      "q": "permutation determinant alternation universal test for filtered interpolation decision Blackwell tensorization cost affine measure all simulations signed map"
+     },
+     {
+      "q": "approximation theory permutation test determinant Chebyshev systems characterization Kolmogorov alternation matrix positive weights signed joint lift approximation"
+     }
+    ]
+   }
+  ],
+  [
+   "gperm",
+   {
+    "find": [
+     {
+      "ref_id": "https://theoryofcomputing.org/articles/v009a015/v009a015.pdf",
+      "pattern": "transitive"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/math/0206163",
+      "pattern": "Theorem 4"
+     }
+    ]
+   }
+  ],
+  [
+   "gproof",
+   {
+    "find": [
+     {
+      "ref_id": "https://people.math.wisc.edu/hans/saunders.pdf",
+      "pattern": "theorem 1"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/0712.1446",
+      "pattern": "Buhrman"
+     },
+     {
+      "ref_id": "https://quantum-journal.org/papers/q-2021-01-28-388/pdf/",
+      "pattern": "overhead"
+     }
+    ]
+   }
+  ],
+  [
+   "gproduct",
+   {
+    "find": [
+     {
+      "ref_id": "https://web.cs.ucla.edu/~sherstov/pdf/qsdpt.pdf",
+      "pattern": "XOR"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/0712.1446",
+      "pattern": "udeg"
+     }
+    ]
+   }
+  ],
+  [
+   "gproofb",
+   {
+    "find": [
+     {
+      "ref_id": "https://people.math.wisc.edu/hans/saunders.pdf",
+      "pattern": "subspace"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/math/0206163",
+      "pattern": "irreducible"
+     }
+    ]
+   }
+  ],
+  [
+   "gclassic",
+   {
+    "search_query": [
+     {
+      "q": "invariant exterior powers permutation representation multiplicity trivial character hook permutation group wreath simplex equivariant alternating forms finite group"
+     },
+     {
+      "q": "orientable orbits of simplices alternating invariant chains stabilizer orientation group actions finite simplex invariant chains"
+     }
+    ]
+   }
+  ],
+  [
+   "gquery",
+   {
+    "search_query": [
+     {
+      "q": "classification invariant function query complexity permutation parity lower bound oracle hidden group permutation indices even odd distinguishability"
+     },
+     {
+      "q": "low degree polynomial on symmetric group parity k-juntas Young tableau representation Fourier permutations Ellis Friedgut Filmus"
+     }
+    ]
+   }
+  ],
+  [
+   "g5",
+   {
+    "search_query": [
+     {
+      "q": "affine map F5 triple midpoint weakly 3-transitive AGL(1,5) not 3-transitive set-transitive ordered tuples permutation groups finite"
+     }
+    ]
+   }
+  ],
+  [
+   "hookG",
+   {
+    "search_query": [
+     {
+      "q": "\"exterior power\" \"permutation representation\" hook \"standard\" Specht module sign power alternating character invariant subgroups"
+     },
+     {
+      "q": "multiplicity trivial representation \"hook characters\" transitive subgroups permutation sign stabilizers transitive groups character theory"
+     }
+    ]
+   }
+  ],
+  [
+   "hookD",
+   {
+    "search_query": [
+     {
+      "q": "symmetric group \"exterior powers\" subgroup descent hook trace Young permutation k-wise rank polynomial method"
+     },
+     {
+      "q": "permutation groups \"signed\" \"orbits\" k subsets chains simplex orientability homology sign stabilizer"
+     }
+    ]
+   }
+  ],
+  [
+   "queryG",
+   {
+    "search_query": [
+     {
+      "q": "\"permutation\" sign of permutation parity quantum classical query complexity oracle adversary when permutation odd or even Nayak"
+     },
+     {
+      "q": "\"k-transitive\" permutations adaptive adversary oracle hidden subgroup distinguisher k-wise independent classical transcript lower bound random permutation"
+     }
+    ]
+   }
+  ],
+  [
+   "quantproof",
+   {
+    "search_query": [
+     {
+      "q": "\"Stiemke\" subspace positive vector orthogonal complement Stiemke Gordan theorem alternative proof arxiv"
+     },
+     {
+      "q": "\"Tomiyama\" \"competitive\" comparison channels quantum Blackwell statistical experiment universal single measurement norm tensor order quantum conditional expectation filtration cost operator system"
+     }
+    ]
+   }
+  ],
+  [
+   "quantmore",
+   {
+    "search_query": [
+     {
+      "q": "\"conditional expectation\" operator system inclusion contractive tensors norm distinguishability \"statistical comparison\" complete comparison of channels Blackwell extension"
+     },
+     {
+      "q": "distinguishing all entangled states observable universal determinant multicopy positive maps tensor symmetric tomography basis antisymmetrizer expectation"
+     }
+    ]
+   }
+  ],
+  [
+   "recheck1",
+   {
+    "find": [
+     {
+      "ref_id": "https://arxiv.org/pdf/2011.04362",
+      "pattern": "Proposition 8"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/1512.07016",
+      "pattern": "Theorem 1"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/2002.04240",
+      "pattern": "Theorem 2"
+     }
+    ]
+   }
+  ],
+  [
+   "recheck2",
+   {
+    "find": [
+     {
+      "ref_id": "https://math.vanderbilt.edu/peters10/teaching/spring2013/vonNeumannAlgebras.pdf",
+      "pattern": "Tomiyama"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/quant-ph/0604109",
+      "pattern": "determinant"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/2310.09154",
+      "pattern": "multi-copy"
+     }
+    ]
+   }
+  ],
+  [
+   "recheck3",
+   {
+    "find": [
+     {
+      "ref_id": "https://arxiv.org/pdf/1804.09469",
+      "pattern": "Definition 4.1"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/1501.06419",
+      "pattern": "Lemma 2.7"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/2611.00510",
+      "pattern": "Theorem 1"
+     }
+    ]
+   }
+  ],
+  [
+   "recheck4",
+   {
+    "find": [
+     {
+      "ref_id": "https://ford126.web.illinois.edu/sieve2023.pdf",
+      "pattern": "Theorem 3.4"
+     },
+     {
+      "ref_id": "https://terrytao.wordpress.com/2015/01/29/254a-supplement-5-the-linear-sieve-and-chens-theorem-optional/",
+      "pattern": "fundamental lemma"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/math/0405581",
+      "pattern": "restriction"
+     }
+    ]
+   }
+  ],
+  [
+   "recheck5",
+   {
+    "find": [
+     {
+      "ref_id": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/2A642B29431D84EB19FB1FD635998E51/S0008414X00019465a.pdf/div-class-title-primes-in-short-segments-of-arithmetic-progressions-div.pdf",
+      "pattern": "Prachar"
+     },
+     {
+      "ref_id": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/2A642B29431D84EB19FB1FD635998E51/S0008414X00019465a.pdf/div-class-title-primes-in-short-segments-of-arithmetic-progressions-div.pdf",
+      "pattern": "GRH"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/2612.15815",
+      "pattern": "Goldbach"
+     }
+    ]
+   }
+  ],
+  [
+   "buck1",
+   {
+    "search_query": [
+     {
+      "q": "prime pairs almost primes in short intervals higher moments sieve Selberg upper bound Bombieri Vinogradov 4 linear forms prime twins mean spacing short intervals singular series Gallagher"
+     },
+     {
+      "q": "Goldbach pairs short intervals variance Selberg sieve local correlation sieve four forms primes pairs Chebyshev rare events collisions"
+     }
+    ]
+   }
+  ],
+  [
+   "buck2",
+   {
+    "search_query": [
+     {
+      "q": "primes short intervals length log squared twin primes poisson heuristic sieve Selberg Gallagher k tuples Poisson distribution Short intervals pair adjacent conditional Goldbach"
+     },
+     {
+      "q": "primes in short intervals with rough shifts Chen primes small gaps upper bound sieve distribution weights four linear forms"
+     }
+    ]
+   }
+  ],
+  [
+   "ORcomp",
+   {
+    "search_query": [
+     {
+      "q": "\"one test\" ordering Blackwell comparison statistical experiment all decision problems compactness tensor product complete resource monotones statistical comparison optimal guessing probability"
+     },
+     {
+      "q": "\"universal observable\" decision problem comparison statistical experiments sufficiency complete families Blackwell measurements entanglement comparison auxiliary dimension"
+     }
+    ]
+   }
+  ],
+  [
+   "Gordon",
+   {
+    "search_query": [
+     {
+      "q": "theorem Gordan-Stiemke orthogonal complement subspace of R^n positive vector theorem separation lecture theorem  alternative site:arxiv.org pdf"
+     }
+    ]
+   }
+  ],
+  [
+   "Cplus1",
+   {
+    "search_query": [
+     {
+      "q": "\"relative commutant\" orthogonal projection \"quantum error correction\" compressed operators conditional expectation Knill Laflamme operator systems"
+     },
+     {
+      "q": "finite dimensional \"relative commutant\" conditional expectations parametrization Radon Nikodym trace minimal index Kosaki density matrix"
+     }
+    ]
+   }
+  ],
+  [
+   "Cplus2",
+   {
+    "search_query": [
+     {
+      "q": "\"conditional expectation\" \"trace vectors\" separating sufficient statistics tensor determinant alternating tensor full dimension norm quotient operator algebra"
+     },
+     {
+      "q": "\"antisymmetric\" \"conditional expectation\" operator algebra quantum query comparative channel one observable antisymmetric tensor wedge Blackwell"
+     }
+    ]
+   }
+  ],
+  [
+   "Cplus3",
+   {
+    "search_query": [
+     {
+      "q": "\"alternating tensor\" matrix algebras determinant central polynomials Regev Huber Procesi swap operator compression central polynomial product sign matrices universal polynomial"
+     },
+     {
+      "q": "\"antisymmetric subspace\" \"Schur-Weyl\" expectation central polynomial alternating matrix determinant quantum circuit projector implementation permutation universal test"
+     }
+    ]
+   }
+  ],
+  [
+   "Cplus4",
+   {
+    "search_query": [
+     {
+      "q": "\"quasiprobability\" \"conditional expectations\" trace norm cost positive decomposition simulation signed maps unital pseudostates"
+     },
+     {
+      "q": "noncommutative error graph noncommutative Lovasz number graph complement tensor multiplicative channel operator system distinguishability theta condition expectation"
+     }
+    ]
+   }
+  ],
+  [
+   "Cplus5",
+   {
+    "search_query": [
+     {
+      "q": "\"operator system\" quantum anticlique relative commutant correctable algebras Knill-Laflamme dual compression exact correction multiplicative domain algebra Bény detectability code condition"
+     },
+     {
+      "q": "quantum comparison statistical experiments conditional expectation universal problem game single complete games guessing probability decision theory quantum statistical models compression"
+     }
+    ]
+   }
+  ],
+  [
+   "Cplus6",
+   {
+    "search_query": [
+     {
+      "q": "\"Heisenberg\" observable universal comparison experiment Blackwell resource theory universal witness single games class restrictions filtered algebra cb norm statistical sufficiency channel comparative testing norm conic optimization"
+     }
+    ]
+   }
+  ],
+  [
+   "Cplus7",
+   {
+    "search_query": [
+     {
+      "q": "quantum hypothesis testing \"universal\" \"one observable\" detection error correcting codes exterior projection Schur transform antisymmetric subspaces determinant comparison resources conditional expectation"
+     }
+    ]
+   }
+  ],
+  [
+   "orthog",
+   {
+    "search_query": [
+     {
+      "q": "Gordan theorem orthogonal subspace positive vector Stiemke matrix theorem alternatives linear programming proof PDF positive dependence subspace orthogonal vector convex analysis norm duality linear subspace Chebyshev distance l1"
+     }
+    ]
+   }
+  ],
+  [
+   "recheck6",
+   {
+    "find": [
+     {
+      "ref_id": "https://arxiv.org/pdf/1812.09428",
+      "pattern": "parity"
+     },
+     {
+      "ref_id": "https://cayley.academic.csusb.edu/content/papers/kronecker.pdf",
+      "pattern": "exterior"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/1112.3127",
+      "pattern": "exterior"
+     }
+    ]
+   }
+  ],
+  [
+   "recheck7",
+   {
+    "find": [
+     {
+      "ref_id": "https://arxiv.org/pdf/1405.2994",
+      "pattern": "Stiemke"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/math/0206163",
+      "pattern": "Theorem 4."
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/2303.13363",
+      "pattern": "Stiemke"
+     }
+    ]
+   }
+  ],
+  [
+   "fordfull",
+   {
+    "find": [
+     {
+      "ref_id": "https://ford126.web.illinois.edu/sieve2023.pdf",
+      "pattern": "Theorem 2.4"
+     },
+     {
+      "ref_id": "https://ford126.web.illinois.edu/sieve2023.pdf",
+      "pattern": "Theorem 3.6"
+     }
+    ]
+   }
+  ],
+  [
+   "help1",
+   {
+    "find": [
+     {
+      "ref_id": "https://www.cip.ifi.lmu.de/~grinberg/algebra/linopt.pdf",
+      "pattern": "Gordan"
+     },
+     {
+      "ref_id": "https://researchonline.lse.ac.uk/id/eprint/120779/1/Zero_Sum_Games_and_Linear_Programming.pdf",
+      "pattern": "Stiemke"
+     }
+    ]
+   }
+  ],
+  [
+   "qec",
+   {
+    "find": [
+     {
+      "ref_id": "https://arxiv.org/pdf/quant-ph/0608071",
+      "pattern": "commutant"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/quant-ph/0608071",
+      "pattern": "Knill"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/quant-ph/9604034",
+      "pattern": "Theorem 3.2"
+     }
+    ]
+   }
+  ],
+  [
+   "prods",
+   {
+    "find": [
+     {
+      "ref_id": "https://arxiv.org/pdf/2005.10296",
+      "pattern": "multiplicative"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/1002.2514",
+      "pattern": "orthogonal"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/2005.14333",
+      "pattern": "overhead"
+     }
+    ]
+   }
+  ],
+  [
+   "p3",
+   {
+    "find": [
+     {
+      "ref_id": "https://arxiv.org/pdf/1812.09428",
+      "pattern": "alternating group"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/2011.04362",
+      "pattern": "determinant"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/0712.1446",
+      "pattern": "classical"
+     }
+    ]
+   }
+  ],
+  [
+   "qecx",
+   {
+    "search_query": [
+     {
+      "q": "Beny Kempf Kribs correction algebras quantum error correction algebra \"if and only if\" commutant arxiv projected products errors Theorem"
+     },
+     {
+      "q": "characterization \"conditional expectations\" finite dimensional C* algebras density matrix commutant entropy index classical matrix product conditional expectations algebras arxiv Magan"
+     }
+    ]
+   }
+  ],
+  [
+   "findt1",
+   {
+    "open": [
+     {
+      "ref_id": "https://arxiv.org/abs/quant-ph/0410233"
+     },
+     {
+      "ref_id": "https://arxiv.org/abs/1202.1015"
+     },
+     {
+      "ref_id": "https://arxiv.org/abs/2412.15615"
+     },
+     {
+      "ref_id": "https://arxiv.org/abs/cond-mat/0607340"
+     }
+    ]
+   }
+  ],
+  [
+   "findt2",
+   {
+    "open": [
+     {
+      "ref_id": "https://arxiv.org/abs/1401.2561"
+     },
+     {
+      "ref_id": "https://arxiv.org/abs/1405.2994"
+     },
+     {
+      "ref_id": "https://arxiv.org/abs/2005.10296"
+     },
+     {
+      "ref_id": "https://arxiv.org/abs/2005.14333"
+     }
+    ]
+   }
+  ],
+  [
+   "findt3",
+   {
+    "open": [
+     {
+      "ref_id": "https://theoryofcomputing.org/articles/v004a007/v004a007.pdf"
+     },
+     {
+      "ref_id": "https://arxiv.org/abs/2303.13363"
+     },
+     {
+      "ref_id": "https://www.cip.ifi.lmu.de/~grinberg/algebra/linopt.pdf"
+     },
+     {
+      "ref_id": "https://arxiv.org/abs/1002.2514"
+     }
+    ]
+   }
+  ],
+  [
+   "checkquan",
+   {
+    "find": [
+     {
+      "ref_id": "https://arxiv.org/pdf/2005.01760",
+      "pattern": "conditional expectations"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/2102.07773",
+      "pattern": "Theorem 3"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/quant-ph/0608071",
+      "pattern": "Theorem 2"
+     }
+    ]
+   }
+  ],
+  [
+   "checkbucket",
+   {
+    "find": [
+     {
+      "ref_id": "https://courses.grainger.illinois.edu/cs473/fa2013/misc/count-min-sketch.pdf#page=8",
+      "pattern": "Theorem 3"
+     },
+     {
+      "ref_id": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/DCE557AC8750333E68426FCEEC11858C/S0025579300016442a.pdf/div-class-title-on-the-distribution-of-primes-in-short-intervals-div.pdf#page=2",
+      "pattern": "sieve"
+     },
+     {
+      "ref_id": "https://ford126.web.illinois.edu/sieve2023.pdf#page=35",
+      "pattern": "Fundamental Lemma"
+     }
+    ]
+   }
+  ],
+  [
+   "checkcom",
+   {
+    "find": [
+     {
+      "ref_id": "https://arxiv.org/pdf/1812.09428",
+      "pattern": "Theorem 6.3"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/0712.1446",
+      "pattern": "sdeg"
+     },
+     {
+      "ref_id": "https://researchonline.lse.ac.uk/id/eprint/120779/1/Zero_Sum_Games_and_Linear_Programming.pdf",
+      "pattern": "Theorem of Gordan"
+     }
+    ]
+   }
+  ],
+  [
+   "atgx1",
+   {
+    "open": [
+     {
+      "ref_id": "https://www.zhihu.com/question/2115989795662984809/answer/2116510282231052039"
+     },
+     {
+      "ref_id": "https://raw.githubusercontent.com/openai/math/main/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex"
+     },
+     {
+      "ref_id": "https://raw.githubusercontent.com/openai/math/main/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/build/main.tex"
+     }
+    ]
+   }
+  ],
+  [
+   "atgx2",
+   {
+    "search_query": [
+     {
+      "q": "site:github.com/openai/math \"Simultaneous adelic comparison\" Arithmetic tensor geometry new results December 2026"
+     },
+     {
+      "q": "filtered comparison quantum information simulation universal observable order theory tensor decision costs arxiv 2026 simultaneous group permutation"
+     }
+    ]
+   }
+  ],
+  [
+   "lag1",
+   {
+    "search_query": [
+     {
+      "q": "positive retract filtered algebra price loss delay Blackwell comparison tensor product minimal overhead convex tensorization degree amortization filtration operator systems signs"
+     },
+     {
+      "q": "\"degree\" positive conditional expectation filtration tensor product comparison complexity common lift Gordan nonnegative matrix exact Blackwell tensorization regularized positive integral conditional expectation filtered"
+     }
+    ]
+   }
+  ],
+  [
+   "lag2",
+   {
+    "search_query": [
+     {
+      "q": "constrained matrix completion filtration degree tensor power strict subadditivity probability signed positive linear map operator system channels \"amortization\" parallel repetition"
+     },
+     {
+      "q": "positive cubature degree algebra complexity exact recovery sign simulation cost k out of n activation nonnegative polynomial SOS compression products signed tensor minimax"
+     }
+    ]
+   }
+  ],
+  [
+   "lag3",
+   {
+    "search_query": [
+     {
+      "q": "\"tensor\" \"Blackwell\" deficiency order experiments joint simulation cost regularization asymptotic conversion rate catalysts stochastic matrices positive maps tensor channels resource theory relative comparison"
+     },
+     {
+      "q": "gap cost stochastic representation parallel repeated relations simulation sign problem tensor advantage \"hedging\" classical conjunction entangled games negative values zero sum matrix product minima"
+     }
+    ]
+   }
+  ],
+  [
+   "lag4",
+   {
+    "search_query": [
+     {
+      "q": "degree of tuple function nonnegative minimax positive linear maps constraints LP hierarchy dual tensor complexity xor lemma parity degenerate sign promise weighted approximation direct sum simulation composition discrepancy "
+     },
+     {
+      "q": "quantum hedging classical under correlated randomness repetitions simulating channels common randomness zero-sum game probability degree positive subspace perfect parallel repetitions"
+     }
+    ]
+   }
+  ],
+  [
+   "lag5",
+   {
+    "search_query": [
+     {
+      "q": "\"collective\" \"Blackwell\" tensor products stochastic comparison statistical experiments multiple copies MPT results Renyi original experiment distribution"
+     },
+     {
+      "q": "\"information ordering\" \"compression\" tensorization asymptotic spectrum comparison filtered measurement channels asymptotic relative submajorization semiring flags"
+     }
+    ]
+   }
+  ],
+  [
+   "lag6",
+   {
+    "search_query": [
+     {
+      "q": "tensorization degree exact simulation randomized decision tree minimax zero error positive conversion subadditive query savings distributed data storage coordinate per address"
+     },
+     {
+      "q": "asymptotic tensor spectrum monotone cost positive maps additive nonnegative restriction asymptotic restriction operator systems conditional expectation filtered stochastic transformation probability deficiency"
+     }
+    ]
+   }
+  ],
+  [
+   "rel1",
+   {
+    "search_query": [
+     {
+      "q": "\"partial Boolean functions\" exact polynomial degree \"bounded\" tensor product direct sum composition partial function boolean don't care min degree extension nonnegative"
+     },
+     {
+      "q": "\"degree\" \"relations\" \"XOR lemma\" polynomial degree exact relation polynomial method direct product partial Boolean functions bounded polynomial total extension Sherstov quantum"
+     }
+    ]
+   }
+  ],
+  [
+   "rel2",
+   {
+    "search_query": [
+     {
+      "q": "minimum degree total extension partial boolean function Boolean relation degree direct sum polynomial \"product\" relation degree exact k copies decision tree"
+     },
+     {
+      "q": "\"degree\" \"direct sum\" total relation functions computing several functions Boolean exact degree XOR partial functions fractional extensions nonlocal correlation positive"
+     }
+    ]
+   }
+  ],
+  [
+   "rel3",
+   {
+    "search_query": [
+     {
+      "q": "\"polynomial degree\" \"relational\" polynomial method approximate degree relations partial concept classes direct product relation JUKNA multiple copies total completion minimization witnesses"
+     },
+     {
+      "q": "\"bounded polynomial\" exact degree partial boolean functions shortest representing polynomial \"total\" quantum query complexity probabilistic completion degree 2026"
+     }
+    ]
+   }
+  ],
+  [
+   "rel4",
+   {
+    "search_query": [
+     {
+      "q": "amortized query complexity relations \"direct sum\" polynomial degree partial boolean function xor zero-error randomized quantum oracle direct product many outputs degree"
+     },
+     {
+      "q": "\"direct sum\" relation functions approximate degree hypergraph partial Boolean functions low degree simulator XOR Blais Ben David Kothari"
+     }
+    ]
+   }
+  ],
+  [
+   "rel5",
+   {
+    "search_query": [
+     {
+      "q": "nonnegative degree conical junta degree tensor product additivity randomized query relation AND OR adversary nonnegative degree exact positive multisets Feldman polynomial extension"
+     },
+     {
+      "q": "\"totalization\" \"relations\" \"polynomial degree\" quantum query complexity joint nonlinear simulator task output moments adaptivity exact separation"
+     }
+    ]
+   }
+  ],
+  [
+   "rel6",
+   {
+    "search_query": [
+     {
+      "q": "\"nonnegative degree\" \"additive\" tensor degree problem minimization sum of squares degree proof complexity boolean function sum of squares approximate degree tensor product extension Houdayer"
+     },
+     {
+      "q": "\"direct sum\" \"bounded degree\" partial function composition approximate degree query complexity adversary Ambainis multiplicative Sherstov AND"
+     }
+    ]
+   }
+  ],
+  [
+   "lagrefs",
+   {
+    "open": [
+     {
+      "ref_id": "https://arxiv.org/abs/2608.04152"
+     },
+     {
+      "ref_id": "https://arxiv.org/abs/1104.1140"
+     },
+     {
+      "ref_id": "https://arxiv.org/abs/1709.07851"
+     },
+     {
+      "ref_id": "https://arxiv.org/abs/2005.01760"
+     }
+    ]
+   }
+  ],
+  [
+   "lagpapers",
+   {
+    "find": [
+     {
+      "ref_id": "https://arxiv.org/pdf/2608.04152",
+      "pattern": "Theorem 1"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/1104.1140",
+      "pattern": "classical"
+     },
+     {
+      "ref_id": "https://eccc.weizmann.ac.il/report/2023/099/revision/1/download/",
+      "pattern": "Theorem 2.6"
+     }
+    ]
+   }
+  ],
+  [
+   "newc",
+   {
+    "find": [
+     {
+      "ref_id": "https://arxiv.org/pdf/1708.04302",
+      "pattern": "informationally complete"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/2012.10959",
+      "pattern": "additivity"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/2005.01760",
+      "pattern": "states"
+     }
+    ]
+   }
+  ],
+  [
+   "ATG2",
+   {
+    "find": [
+     {
+      "ref_id": "https://raw.githubusercontent.com/openai/math/main/preprints/Simultaneous-adelic-comparison-and-arithmetic-tensor-geometry-December-14-2026/build/main.tex",
+      "pattern": "probability distribution"
+     },
+     {
+      "ref_id": "https://raw.githubusercontent.com/openai/math/main/preprints/Arithmetic-tensor-geometry-December-11-2026/build/main.tex",
+      "pattern": "simultaneous"
+     }
+    ]
+   }
+  ],
+  [
+   "nofl1",
+   {
+    "search_query": [
+     {
+      "q": "perfect parallel repetition non signaling values product duality LP zero sum non-signalling strategy classical independent questions XOR functional direct product norm tensor optimal positive tensor games"
+     },
+     {
+      "q": "parallel repetition no-signalling classical strategies min product multiplicative direct product signed rank degree perfect product all win probability constraints nonlocal games"
+     }
+    ]
+   }
+  ],
+  [
+   "nofl2",
+   {
+    "search_query": [
+     {
+      "q": "direct product conjecture non-signaling positive maps tensor LP query complexity perfect parallel repetition non-signaling box no-communication correlated sampling input game"
+     },
+     {
+      "q": "\"non-signalling\" pseudo-telepathy XOR distributions weighted tensor contextuality graph direct product norm tensor multiplicativity simulation cost positive operator systems"
+     }
+    ]
+   }
+  ],
+  [
+   "nofl3",
+   {
+    "search_query": [
+     {
+      "q": "exact additivity amortized \"polynomial degree\" \"non-signaling\" relations decision tree complexity upper bound direct sum independent products joint sampling positive linear maps overhead zero-error simulation"
+     },
+     {
+      "q": "\"degree\" \"no-signaling\" multi party computation exact secret sharing multiplication conditional distributions randomized encoding simulating queries nonlocal boxes"
+     }
+    ]
+   }
+  ],
+  [
+   "nofl4",
+   {
+    "search_query": [
+     {
+      "q": "\"non-signalling\" \"Blackwell\" comparison experiments decentralized team decision ordering information structures comparison of channels statistical decision theory non signalling garbling Blackwell games"
+     }
+    ]
+   }
+  ],
+  [
+   "nofl5",
+   {
+    "search_query": [
+     {
+      "q": "\"parallel repetition\" \"nonsignaling\" imperfect multiplicativity value counterexample tensor no-signaling games anchoring two-player theorem Holenstein Lancien Winter"
+     }
+    ]
+   }
+  ],
+  [
+   "nofl6",
+   {
+    "search_query": [
+     {
+      "q": "\"tensor product\" cost simulation probability operator simulation measurement comparison quantum channel conditional expectation complete bounded norm cost constrained Blackwell additive delay nonlocality"
+     }
+    ]
+   }
+  ],
+  [
+   "pnon",
+   {
+    "find": [
+     {
+      "ref_id": "https://arxiv.org/pdf/1312.7455",
+      "pattern": "Definition 11"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/1011.4935",
+      "pattern": "Theorem 1.5"
+     }
+    ]
+   }
+  ],
+  [
+   "pgordo",
+   {
+    "find": [
+     {
+      "ref_id": "https://researchonline.lse.ac.uk/id/eprint/120779/1/Zero_Sum_Games_and_Linear_Programming.pdf",
+      "pattern": "Gordan"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/2005.01760",
+      "pattern": "relative commutant"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/2611.00510",
+      "pattern": "Theorem 6"
+     }
+    ]
+   }
+  ],
+  [
+   "newchecks",
+   {
+    "find": [
+     {
+      "ref_id": "https://arxiv.org/pdf/1011.4935",
+      "pattern": "strong direct product theorem"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/1708.04302",
+      "pattern": "complete POVM"
+     },
+     {
+      "ref_id": "https://arxiv.org/pdf/2005.01760",
+      "pattern": "conditional expectation from"
+     }
+    ]
+   }
+  ],
+  [
+   "bucketre",
+   {
+    "find": [
+     {
+      "ref_id": "https://courses.grainger.illinois.edu/cs473/fa2013/misc/count-min-sketch.pdf",
+      "pattern": "inner product"
+     },
+     {
+      "ref_id": "https://ford126.web.illinois.edu/sieve2023.pdf",
+      "pattern": "Fundamental lemma of sieve theory"
+     }
+    ]
+   }
+  ],
+  [
+   "gendet",
+   {
+    "search_query": [
+     {
+      "q": "operator systems \"antisymmetric\" \"comparison\" measurable sufficiency \"conditional expectation\" restriction anticlique Kraus algebra 2026"
+     },
+     {
+      "q": "2026 permutation labels sign determinant comparison channels polynomial exact filtered simulations estimator Blackwell common prior quantitative negative quasiprobability"
+     },
+     {
+      "q": "universal one single quantum test complete comparison statistical model guessing Blackwell tensor enough characteristic resource theory 2026 game hierarchy"
+     }
+    ]
+   }
+  ],
+  [
+   "ee",
+   {
+    "open": [
+     {
+      "ref_id": "https://eccc.weizmann.ac.il/report/2023/099/revision/1/download/"
+     },
+     {
+      "ref_id": "https://www.cip.ifi.lmu.de/~grinberg/algebra/linopt.pdf"
+     },
+     {
+      "ref_id": "https://people.math.wisc.edu/hans/saunders.pdf"
+     },
+     {
+      "ref_id": "https://www.math.uci.edu/~ndonalds/math180a/notes-full.pdf"
+     }
+    ]
+   }
+  ],
+  [
+   "pend1",
+   {
+    "search_query": [
+     {
+      "q": "\"Kahn\" Fast estimation unitary operations ancilla optimal small auxiliary space thesis \"ancilla\" Hilbert space"
+     },
+     {
+      "q": "\"Roller Coaster Gorenstein algebras\" \"Koszul algebras\" failing thesis idealization diva abstract"
+     }
+    ]
+   }
+  ],
+  [
+   "pend2",
+   {
+    "search_query": [
+     {
+      "q": "\"The q,t-Catalan Numbers and the Space of Diagonal Harmonics\" Haglund \"Garsia\" determinantal polynomials lecture pdf alternant"
+     },
+     {
+      "q": "\"Applications of the Gordan-Stiemke Theorem\" subspaces theorem statement positive vectors origin article Saunders"
+     }
+    ]
+   }
+  ],
+  [
+   "pend3",
+   {
+    "search_query": [
+     {
+      "q": "\"Grinberg\" linear optimization Gordan Stiemke theorem statement PDF darijgrinberg linear programming Gordan Stiemke theorem"
+     },
+     {
+      "q": "Donaldson UCI Math 180a notes group permutations sign even odd worksheets groups 180A sites"
+     }
+    ]
+   }
+  ],
+  [
+   "pend4",
+   {
+    "search_query": [
+     {
+      "q": "\"permutation\" \"Blackwell\" decision \"single\" comparison experiments test channel simulation tensorization adaptive query complexity filtration conditional expectation n-copy product decisive observable 2026"
+     }
+    ]
+   }
+  ],
+  [
+   "pendorigin",
+   {
+    "find": [
+     {
+      "ref_id": "https://www2.math.upenn.edu/~jhaglund/books/qtcat.pdf",
+      "pattern": "Garsia-Haiman"
+     },
+     {
+      "ref_id": "https://www.diva-portal.org/smash/get/diva2%3A2053155/FULLTEXT01.pdf",
+      "pattern": "idealization"
+     },
+     {
+      "ref_id": "https://math.leidenuniv.nl/scripties/KahnPhd.pdf#page=90",
+      "pattern": "ancilla"
+     }
+    ]
+   }
+  ],
+  [
+   "pendA",
+   {
+    "find": [
+     {
+      "ref_id": "https://arxiv.org/pdf/2502.00155",
+      "pattern": "idealization"
+     },
+     {
+      "ref_id": "https://www.math.uci.edu/~ndonalds/math180a/notes.pdf",
+      "pattern": "sign of"
+     },
+     {
+      "ref_id": "https://darijgrinberg.gitlab.io/algebra/linopt.pdf",
+      "pattern": "Stiemke"
+     }
+    ]
+   }
+  ],
+  [
+   "pendB",
+   {
+    "find": [
+     {
+      "ref_id": "https://math.leidenuniv.nl/scripties/KahnPhd.pdf",
+      "pattern": "auxiliary"
+     },
+     {
+      "ref_id": "https://math.leidenuniv.nl/scripties/KahnPhd.pdf",
+      "pattern": "unitary operation"
+     },
+     {
+      "ref_id": "https://math.leidenuniv.nl/scripties/KahnPhd.pdf",
+      "pattern": "ancillary"
+     },
+     {
+      "ref_id": "https://math.leidenuniv.nl/scripties/KahnPhd.pdf",
+      "pattern": "supplementary"
+     }
+    ]
+   }
+  ],
+  [
+   "pendC",
+   {
+    "search_query": [
+     {
+      "q": "site:ams.org \"The q,t-Catalan Numbers and the Space of Diagonal Harmonics\" Garsia Haiman determinant Haglund Chapter"
+     },
+     {
+      "q": "site:math.upenn.edu/~jhaglund \"diagonal harmonics\" Garsia-Haiman determinants Catalan Haglund q,t filetype:pdf"
+     },
+     {
+      "q": "site:arxiv.org Kahn fast rate estimation unitary operations ancilla dimension states operations estimation d^(2)"
+     }
+    ]
+   }
+  ]
+ ],
+ "reviews": [
+  {
+   "card": "paper:X119-a0",
+   "reader": "a0",
+   "access": "secondary",
+   "branch_locator": "Theorem 3 及证明开头的碰撞恒等式，pp.7–8",
+   "branch_detail": "原文正文",
+   "use": "非负向量每行桶内积恰为逐点内积加其余同桶异址乘积。随机哈希以两点碰撞概率控制误差。",
+   "gap": "若任意重排可用，该证明直接支撑同价随机分桶。BUCKET §2 的额外断言针对全部预设连续算术窗口。另有过分数的无帽表转移。",
+   "search": [
+    267,
+    268
+   ]
+  },
+  {
+   "card": "paper:X119-a1",
+   "reader": "a1",
+   "access": "secondary",
+   "branch_locator": "Mathematika 23 (1976)，pp.4–5，特别是式 (4) 后",
+   "branch_detail": "原文正文",
+   "use": "用素元组统一上筛界控制短区间素数矩。文中 Poisson 分布定理另需均匀 Hardy–Littlewood 猜想。",
+   "gap": "取近碰撞上界不需 Poisson 极限。本文有两个筛限和镜像，直接用普通筛。",
+   "search": [
+    269,
+    270
+   ]
+  },
+  {
+   "card": "paper:X119-u3",
+   "reader": "a2",
+   "access": "secondary",
+   "branch_locator": "PDF pp.18, 35, 38，Theorems 2.4, 3.4, 3.6(b)",
+   "branch_detail": "原文正文",
+   "use": "上筛定理允许模数上各自的禁余类数。基本引理在 s=log D/log z 增大时配合 Bombieri–Vinogradov 给粗门定标至 o(M)。",
+   "gap": "要另验固定偶数的局部根重合、额外长半素数及真实地址上两种桶碰撞。",
+   "search": [
+    271,
+    234,
+    233,
+    272
+   ]
+  },
+  {
+   "card": "paper:X102-2ab8eedad72f",
+   "reader": "a3",
+   "access": "secondary",
+   "branch_locator": "Theorem 1.1",
+   "branch_detail": "原文正文，排除直接覆盖",
+   "use": "几乎所有长 log^{2.1} x 的窗口有很多两素乘积，其中小因子在规定对数带。",
+   "gap": "该定理控制绝大多数窗口中半素数存在，未给本题反射粗素集的全局多占用损失。",
+   "search": [
+    273
+   ]
+  },
+  {
+   "card": "paper:X119-c0",
+   "reader": "c0",
+   "access": "secondary",
+   "branch_locator": "原文 pp.390–391，Lemma 3.1、Theorem 3.2 的投影步骤、Example 3.1",
+   "branch_detail": "secondary",
+   "use": "k+1 个凸集空交时，某 k 维投影后仍空交。所有 k+1 个子族有交时，每个 k 维投影的整族有交，后者直接用 Helly。",
+   "gap": "两行表按列取新增读数半差凸集，首次分离维数为最少空交列数减一，是此几何的短推论。一般线性失效空间与复制成本另需论证。",
+   "search": [
+    207,
+    208
+   ]
+  },
+  {
+   "card": "paper:X119-p6",
+   "reader": "c1",
+   "access": "secondary",
+   "branch_locator": "原文 §3 Definition 13、Lemma 14，§5 Example 18，PDF pp.7–9。旧条目 X51-p-BR",
+   "branch_detail": "secondary",
+   "use": "二行动序等价于 zonotope 序，所有有限行动序同时成立导出后处理，三输入反例中逐列非负表示不能合成随机核。",
+   "gap": "这是约束行动数的统计决策序，本文的参数是最大欧氏误差下的输出维数。",
+   "search": [
+    209,
+    210
+   ]
+  },
+  {
+   "card": "paper:X119-c10",
+   "reader": "c10",
+   "access": "secondary",
+   "branch_locator": "讲义原文 §6.2，Theorems 6.2.1 (Tomiyama)、6.2.2 (Umegaki)",
+   "branch_detail": "secondary",
+   "use": "保幺 C* 子代数上的收缩投影给条件期望，有限 von Neumann 代数有指定忠实正规迹下的保迹期望。",
+   "gap": "普通条件期望存在不足以判定同时保留每一层，新判据不要求所取期望保给定迹。",
+   "search": [
+    223,
+    224
+   ]
+  },
+  {
+   "card": "paper:X119-c11",
+   "reader": "c11",
+   "access": "secondary",
+   "branch_locator": "原文摘要及 PDF pp.3–4 单观测量构造、结论",
+   "branch_detail": "secondary",
+   "use": "用同一两比特态的四份副本和部分转置行列式构造单个通用纠缠观测量。",
+   "gap": "单行列式观测量跨副本这一形式已有。本文目标为交错算子的谱符号，比较工具逼近误差，副本上不要求同态独立分布。",
+   "search": [
+    225,
+    226
+   ]
+  },
+  {
+   "card": "paper:X119-c12",
+   "reader": "c12",
+   "access": "secondary",
+   "branch_locator": "原文 Theorem 2，PDF pp.2–3",
+   "branch_detail": "secondary",
+   "use": "为指定资源态及鲁棒度阈值构造多副本见证族，允许副本数从二到空间维数。",
+   "gap": "见证族取决于被检验资源，目标与同一个守成本条件期望不同。",
+   "search": [
+    227
+   ]
+  },
+  {
+   "card": "paper:X119-c13",
+   "reader": "c13",
+   "access": "secondary",
+   "branch_locator": "题录与摘要页 Comments、Submission history",
+   "branch_detail": "secondary",
+   "use": "短版已撤，作者指向 arXiv:1512.07016。",
+   "gap": "仅用于版本判断，不另作证明来源。",
+   "search": [
+    216
+   ]
+  },
+  {
+   "card": "paper:X119-c14",
+   "reader": "c14",
+   "access": "secondary",
+   "branch_locator": "题录及检索片段，k-statistical morphism 与 k-decision 关键词",
+   "branch_detail": "secondary",
+   "use": "记录另一种有限行动与统计态射的术语。",
+   "gap": "未据其引用定理，改查 Buscemi 与 Jenčová 原文。",
+   "search": [
+    217
+   ]
+  },
+  {
+   "card": "paper:X51-index-133",
+   "reader": "c15",
+   "access": "secondary",
+   "branch_locator": "检索片段，乘积实验定义，旧题录 X51-index-133",
+   "branch_detail": "secondary",
+   "use": "同一未知参数下反复独立观察。",
+   "gap": "二份原件的问题按不同输入上的总成本比较，与大样本信息序有别。",
+   "search": [
+    228
+   ]
+  },
+  {
+   "card": "paper:X119-c16",
+   "reader": "c16",
+   "access": "secondary",
+   "branch_locator": "检索片段，operator systems 和 order-unit spaces 术语",
+   "branch_detail": "secondary",
+   "use": "排除仅因术语命中的一般矩阵序空间文献。",
+   "gap": "未用作本次推论依据。",
+   "search": [
+    224
+   ]
+  },
+  {
+   "card": "paper:X119-c2",
+   "reader": "c2",
+   "access": "secondary",
+   "branch_locator": "原文 pp.221、226–228、234，积实验定义、Blackwell 乘方问题、Corollary 6 后的例子及 Stein 说明",
+   "branch_detail": "secondary",
+   "use": "决策实验比较可向积延伸，平方比较不能推出单份比较。文中另提 k 决策可不能推出 k+1 决策。",
+   "gap": "其乘方是给定同一未知参数时的独立重复抽样。本例是两个自由标签，允许任一跨地址标量目标，按两份成本相加。",
+   "search": [
+    211
+   ]
+  },
+  {
+   "card": "paper:X119-c3",
+   "reader": "c3",
+   "access": "secondary",
+   "branch_locator": "原文 §3 定义、Example 2、Remark 3.14，PDF pp.5、7、11",
+   "branch_detail": "secondary",
+   "use": "逐方向主序不必有共同双随机矩阵。",
+   "gap": "约束是全局双随机混合，这里要求每个纤维选概率，且不同层守成本。",
+   "search": [
+    212,
+    213
+   ]
+  },
+  {
+   "card": "paper:X119-c4",
+   "reader": "c4",
+   "access": "secondary",
+   "branch_locator": "原文摘要及引言，PDF pp.1–3",
+   "branch_detail": "secondary",
+   "use": "多维凸序的逐直线投影比较不足，作者重访 Pinelis 反例。",
+   "gap": "概率分布与凸序只作量词类比，未调用正文中的分布结论。",
+   "search": [
+    214
+   ]
+  },
+  {
+   "card": "paper:X119-c5",
+   "reader": "c5",
+   "access": "secondary",
+   "branch_locator": "原文 p.113，Definition 段及 Theorem 2.2，排除同名",
+   "branch_detail": "secondary",
+   "use": "研究同一子空间内同时最佳逼近的存在唯一性和函数空间传递。",
+   "gap": "此处取向量各坐标各自选择表达式，关心共同核与欧氏误差是否下降。",
+   "search": [
+    215
+   ]
+  },
+  {
+   "card": "paper:X119-p12",
+   "reader": "c6",
+   "access": "secondary",
+   "branch_locator": "原文 v4，Proposition 5 及证明，PDF p.18",
+   "branch_detail": "secondary",
+   "use": "量子统计模型充分性等价于任意辅助模型的比较，也等价于用某一个完备辅助模型后比较全部决策。",
+   "gap": "完整辅助器能暴露共同 CP 操作已有。本文只用由旧代数决定的一个自伴目标、一个总成本检验保全层条件期望。",
+   "search": [
+    216,
+    217
+   ]
+  },
+  {
+   "card": "paper:X119-c7",
+   "reader": "c7",
+   "access": "secondary",
+   "branch_locator": "原文 v2，Theorem 1，PDF pp.14–15",
+   "branch_detail": "secondary",
+   "use": "后处理缺陷等价于所有带辅助判别任务的比较，辅助空间和等概率系综大小可以预先限制。",
+   "gap": "仍需量化全部该规格的系综。本文让其余副本全用同一旧语言，并固定一个观测量。",
+   "search": [
+    218
+   ]
+  },
+  {
+   "card": "paper:X119-c8",
+   "reader": "c8",
+   "access": "secondary",
+   "branch_locator": "原文 Theorem 2，PDF p.6，并查第 3 节 Theorem 4 的前提",
+   "branch_detail": "secondary",
+   "use": "在凸操作范畴中，转换误差等价于对所有适当测试逐个允许更换转换。",
+   "gap": "所取测试需完整。旧表单份标量逼近只给受限方向，这一前例不能直接把它换成共同核。",
+   "search": [
+    219,
+    220
+   ]
+  },
+  {
+   "card": "paper:X119-c9",
+   "reader": "c9",
+   "access": "secondary",
+   "branch_locator": "原文 §2，Proposition 8 与公式 (7)，另见 Proposition 11、Remark 12",
+   "branch_detail": "secondary",
+   "use": "全维交错矩阵张量等于行列式乘固定的共轭不变张量。",
+   "gap": "左右乘的特征值式由最高外幂直接给出。这里还用目标的取等支撑提取完全正双模映射并逐层验证成本。",
+   "search": [
+    221,
+    222
+   ]
+  },
+  {
+   "card": "paper:X119-h0",
+   "reader": "h0",
+   "access": "secondary",
+   "branch_locator": "原文 §2，PDF pp.3–4，式 (1)–(3) 与紧随的取系数公式",
+   "branch_detail": "secondary",
+   "use": "对称群标准表示的外幂为钩表示，任一给定循环型置换的钩角色由去掉常数的一次特征多项式系数给出。",
+   "gap": "按点稳定子平均立得各外幂不变量维数，新的问题在于它何时等价于付费查询的严格优势。",
+   "search": [
+    257,
+    258
+   ]
+  },
+  {
+   "card": "paper:X119-h1",
+   "reader": "h1",
+   "access": "secondary",
+   "branch_locator": "原文引言，Theorem 1.1 前，PDF p.1",
+   "branch_detail": "secondary",
+   "use": "钩形表示与标准表示外幂的对应。",
+   "gap": "参考基本命名，表示环生成性未用于双读价格。",
+   "search": [
+    259
+   ]
+  },
+  {
+   "card": "paper:X119-h2",
+   "reader": "h2",
+   "access": "secondary",
+   "branch_locator": "原文 §6.3，Theorem 6.3 前的经典说明与量子结论",
+   "branch_detail": "secondary",
+   "use": "标准置换接口在少于 n−1 次经典查询时对符号没有信息。量子查询的阈值另有结论。",
+   "gap": "所查原文在此处只设标准置换接口，另加一个共用未知群元作用的廉价标签不在该段。",
+   "search": [
+    260,
+    261
+   ]
+  },
+  {
+   "card": "paper:X119-p0",
+   "reader": "p0",
+   "access": "secondary",
+   "branch_locator": "原文 PDF pp.12–13，Definition 4.1，Proposition 4.2(b)，Theorem 4.5。本地 X103-cb 先前引用 §6。",
+   "branch_detail": "secondary",
+   "use": "有限点代数 R 的典范模为 Hom(R,k)，作用 fφ(g)=φ(fg)。其过滤 G_i 由消去 F_{−i−1} 定义，代入 F_d=A_d 得 G_{−d−1}=K_d。",
+   "gap": "这里的核分层与作用已有原名。任意成本采用同一有限维对偶，正概率共同提升、通用目标的层数与坐标数另需证明。",
+   "search": [
+    165,
+    166
+   ]
+  },
+  {
+   "card": "paper:X119-p1",
+   "reader": "p1",
+   "access": "secondary",
+   "branch_locator": "原文 PDF pp.31–32，§5.1，Theorem 5.2 (Macaulay)，Remark 5.3。",
+   "branch_detail": "secondary",
+   "use": "标准分次多项式环的 Artin 商，逆系在 j 次的最小生成元数就是 j 次 socle 维数。用 gr A，K_d/K_{d+1}=(gr_{d+1}A)*，标号上移一度。只用顶层生成即 level 条件。",
+   "gap": "标准分次计数直接归旧。带权和跳层可由乘法转置直接得出，式中完全没有扩张概率约束。",
+   "search": [
+    167,
+    168,
+    169
+   ]
+  },
+  {
+   "card": "paper:X119-p10",
+   "reader": "p10",
+   "access": "secondary",
+   "branch_locator": "题录。交叉核对搜索镜像声称的排列逆序标题与标识符。",
+   "branch_detail": "secondary",
+   "use": "该 arXiv 编号实际为语言接触论文。",
+   "gap": "误命中。该镜像没有提供可采的排列奇偶定理。",
+   "search": [
+    186
+   ]
+  },
+  {
+   "card": "paper:X119-p11",
+   "reader": "p11",
+   "access": "secondary",
+   "branch_locator": "原文 PDF p.10，Theorem 7。",
+   "branch_detail": "secondary",
+   "use": "闭函数子模的范数一湮灭泛函极点可由单点刻画。",
+   "gap": "本题 ∏B_{d_i} 一般不是按全体纯量连续函数封闭的子模，改用 Braess–Dette。",
+   "search": [
+    172,
+    187
+   ]
+  },
+  {
+   "card": "paper:X119-p12",
+   "reader": "p12",
+   "access": "secondary",
+   "branch_locator": "原文 PDF pp.17–18，Theorem 3、Proposition 5，(55)–(57)。",
+   "branch_detail": "secondary",
+   "use": "量子统计模型间存在统一充分通道，等价于和任意辅助模型作乘积后比较全部决策，且只取一个完整辅助模型即可。",
+   "gap": "这是从分开表现走向共同实现的重要前例。其试题仍遍历决策，允许外部完整辅助模型。标签全排列的标量试题只取同种原件、固定一次符号和总价 T−1。",
+   "search": [
+    188,
+    189,
+    190
+   ]
+  },
+  {
+   "card": "paper:X119-p13",
+   "reader": "p13",
+   "access": "secondary",
+   "branch_locator": "原文 PDF p.5 引言 consistent comparisons 段。",
+   "branch_detail": "secondary",
+   "use": "实验按后验、信息价值、知识与信息技术建序，考察兼容性。",
+   "gap": "该文一致性的对象是实验偏序的解释，未从引言找到跨层同一概率或置换符号测试的等价，未作定理依据。",
+   "search": [
+    188
+   ]
+  },
+  {
+   "card": "paper:X119-p14",
+   "reader": "p14",
+   "access": "secondary",
+   "branch_locator": "原文 PDF pp.3–4，Theorem 2.1 前的定义、乘法与定理 (1)。",
+   "branch_detail": "secondary",
+   "use": "标准分次 Artin 代数 R 的移位典范模理想化 R⋉ω_R，乘法为 (rr′,rz′+r′z)。取 R=gr A，奇部分 i 次为 R_{2s−i}*，即同址加符号后所得的相伴分次环。原文的标准分次结论使用 level 与其选定移位。",
+   "gap": "本案移位选 2s，原来的函数表有 σ²=1，奇部乘积仅在相伴分次环中消失。有限实表同址实现及其共同概率模拟仍须论证。",
+   "search": [
+    191,
+    192,
+    193
+   ]
+  },
+  {
+   "card": "paper:X119-p15",
+   "reader": "p15",
+   "access": "secondary",
+   "branch_locator": "原文 PDF p.4，Definition 2.1。",
+   "branch_detail": "secondary",
+   "use": "对一般环及模直接定义 Nagata idealization，给出第二分量平方为零的乘法。",
+   "gap": "分次计算可直接套定义，不能据此把扩张前的有限实函数代数本身认作理想化。",
+   "search": [
+    194,
+    195
+   ]
+  },
+  {
+   "card": "paper:X119-p16",
+   "reader": "p16",
+   "access": "secondary",
+   "branch_locator": "原文 PDF p.3，Lemma 2.2 (Stanley)。",
+   "branch_detail": "secondary",
+   "use": "level 代数通过 trivial extension 形成对称的 Gorenstein h 向量。",
+   "gap": "数值对称机制已有来源，不给任意过滤的正提升。",
+   "search": [
+    196,
+    197
+   ]
+  },
+  {
+   "card": "paper:X119-p17",
+   "reader": "p17",
+   "access": "secondary",
+   "branch_locator": "原文 PDF p.3，§2 的 Δ_μ 定义，Theorems 2.3–2.4。",
+   "branch_detail": "secondary",
+   "use": "用格图单项式评估行列式生成交替多项式，以同时置换变量对给出符号。",
+   "gap": "排列签名和行列式本身是既有工具。所查段落研究 Garsia–Haiman 模；未见带所有独立细代表、概率消元、T−1 阈值的双向测试。",
+   "search": [
+    198,
+    199,
+    200,
+    201,
+    202,
+    203
+   ]
+  },
+  {
+   "card": "paper:X119-p18",
+   "reader": "p18",
+   "access": "secondary",
+   "branch_locator": "原文 PDF p.2，导言中 T(A)=A⋉Hom_k(A,k)。",
+   "branch_detail": "secondary",
+   "use": "有限维代数与其线性对偶的平方零扩张是通用代数操作。",
+   "gap": "专门讨论 almost gentle 代数，本案只取别名。",
+   "search": [
+    204
+   ]
+  },
+  {
+   "card": "paper:X119-p19",
+   "reader": "p19",
+   "access": "secondary",
+   "branch_locator": "原文 PDF p.21，Theorem 5.10 之后的例。",
+   "branch_detail": "secondary",
+   "use": "文中以 R⋉ω_R(−3) 给二次 Gorenstein 代数的例子。",
+   "gap": "仅确认移位理想化的先例，未给同址概率扩张。",
+   "search": [
+    205,
+    191
+   ]
+  },
+  {
+   "card": "paper:X119-p2",
+   "reader": "p2",
+   "access": "secondary",
+   "branch_locator": "原文 PDF pp.11–12，Theorem 4.2(i)–(iii)，式 (4.7)–(4.10)。",
+   "branch_detail": "secondary",
+   "use": "向量一致逼近、有限维线性子空间和欧氏内积。最佳逼近等价于极值点上存在概率，按误差向量内积同时消掉整个子空间。取 V=∏ B_{d_i}，u=0，f=h∘π 即本案向量见证。",
+   "gap": "向量概率见证与至多 dim V+1 点的支持界已有。生成元强制推回每个纤维的质量、缺一生成元的二值逆例和通用目标最少坐标数未由该定理给出。",
+   "search": [
+    170,
+    171,
+    172
+   ]
+  },
+  {
+   "card": "paper:X119-p20",
+   "reader": "p20",
+   "access": "secondary",
+   "branch_locator": "原文 PDF p.3 术语定位，题录已核。",
+   "branch_detail": "secondary",
+   "use": "曾追索典范模移位及 idealization 术语。",
+   "gap": "未据此引述理想化定理，直接定义采用 McCullough–Seceleanu。",
+   "search": [
+    191
+   ]
+  },
+  {
+   "card": "paper:X119-p21",
+   "reader": "p21",
+   "access": "secondary",
+   "branch_locator": "题录及摘要，Constructive Function Theory ’81，pp.241–247。PDF 未取到逐行正文。",
+   "branch_detail": "secondary",
+   "use": "精化 Kolmogorov 最佳逼近判据。",
+   "gap": "查到更贴近混合成本向量情形的 Braess–Dette 原定理后未采。",
+   "search": [
+    172
+   ]
+  },
+  {
+   "card": "paper:X119-p22",
+   "reader": "p22",
+   "access": "secondary",
+   "branch_locator": "待查。检索定位 Garsia–Haiman 模章节，PDF 无法通过当前检索器打开。",
+   "branch_detail": "secondary",
+   "use": "追查排列轨道的交替多项式和最小次数。",
+   "gap": "不作为覆盖判据依据，实际读取 Assaf–Garsia。",
+   "search": [
+    199,
+    198
+   ]
+  },
+  {
+   "card": "paper:X119-p23",
+   "reader": "p23",
+   "access": "secondary",
+   "branch_locator": "待查。PDF 未能读取。",
+   "branch_detail": "secondary",
+   "use": "移位理想化在 Hilbert 函数构造中的近名线索。",
+   "gap": "未用，改读直接定义及标准分次定理。",
+   "search": [
+    206
+   ]
+  },
+  {
+   "card": "paper:X119-p3",
+   "reader": "p3",
+   "access": "secondary",
+   "branch_locator": "原文 PDF pp.5–6，Lemma 2.7、Remark 2.8 后的稳定子定义、Lemma 2.10。本地 X101-x13 原仅检索 Kneser。",
+   "branch_detail": "secondary",
+   "use": "任意域 K 上 Kⁿ 的子代数有不交支撑的投影基，码的对角稳定子给出不可分解块。对正层各稳定子取交仍为含幺子代数。",
+   "gap": "单项欧氏测试需跨不同块绑定归一化，块数减一的零成本代价是新增量词。",
+   "search": [
+    173,
+    174
+   ]
+  },
+  {
+   "card": "paper:X119-p4",
+   "reader": "p4",
+   "access": "secondary",
+   "branch_locator": "原文 PDF pp.16–18，§2.6、2.8、2.14，p.26 复述。本地 X103-schur 原读 §3.3。",
+   "branch_detail": "secondary",
+   "use": "码的对角稳定子区分支撑内和扩至全坐标的两种定义，支撑外可视为自由单点。",
+   "gap": "直接借用活跃点概念。各层的共同稳定子与测试数目还须额外论证。",
+   "search": [
+    173,
+    175
+   ]
+  },
+  {
+   "card": "paper:X119-p5",
+   "reader": "p5",
+   "access": "secondary",
+   "branch_locator": "原文 PDF p.8，Lemmas 11–12，pp.20–21 对应有向拟阵版本。",
+   "branch_detail": "secondary",
+   "use": "实矩阵核向量可分解为有限个同号相容回路之和，一范数相加。取矩阵的行张成 A_d，便能把各自的标量最坏证书检查缩至支撑最小的回路。",
+   "gap": "逐条提升后按符号线性合并不迫使不同回路在共享纤维使用同一份概率。",
+   "search": [
+    176
+   ]
+  },
+  {
+   "card": "paper:X119-p6",
+   "reader": "p6",
+   "access": "secondary",
+   "branch_locator": "原文 PDF p.6，Proposition 9、Lemma 10，pp.8–9 Example 18。",
+   "branch_detail": "secondary",
+   "use": "二动作决策全比较等价于通道的 zonotope 包含。例 18 给三输入通道，所有二动作均比较得过，仍不存在同一随机后处理。",
+   "gap": "与分开和共同证书的逻辑相似。通道收益和本题的逐层一致逼近是两套量词，误差测试的阈值不可直接搬用。",
+   "search": [
+    177,
+    178
+   ]
+  },
+  {
+   "card": "paper:X119-p7",
+   "reader": "p7",
+   "access": "secondary",
+   "branch_locator": "原文预印本 PDF pp.8–11，§3.3，Theorem 6、Corollary 7。",
+   "branch_detail": "secondary",
+   "use": "在凸且对动作后处理闭合的约束下，全体损失与动作的风险比较等价于约束随机化缺陷为零。",
+   "gap": "强框架。要求核支撑在 y 的纤维内且保持分层，事后对所有细标签任意后处理会破坏这一约束。原文也未把全体损失压成一项固定测试。",
+   "search": [
+    179,
+    180
+   ]
+  },
+  {
+   "card": "paper:X119-p8",
+   "reader": "p8",
+   "access": "secondary",
+   "branch_locator": "原文 PDF pp.39–40，Definition 38、Lemmas 39–40。本地另有 X103-adeg。",
+   "branch_detail": "secondary",
+   "use": "内外布尔对偶多项式的分块复合，按绝对权重和符号传递见证。纯高次下界相乘并保持一范数。",
+   "gap": "该构造内层依赖独立块。任意相关的有限纤维不能直接写成此形式。",
+   "search": [
+    181,
+    182
+   ]
+  },
+  {
+   "card": "paper:X119-p9",
+   "reader": "p9",
+   "access": "secondary",
+   "branch_locator": "原文 PDF pp.5、7，Theorem 2.9，转述 Curto–Fialkow Theorem 3.9。",
+   "branch_detail": "secondary",
+   "use": "有限偶截断时，正定 Hankel 矩阵足以给有限原子实测度，可供高阶矩法。",
+   "gap": "排除绕路。先将 b 减最佳逼近并归一，仅需符号 z=±1，任意阶都归约为 1 或 z。",
+   "search": [
+    183,
+    184,
+    185
+   ]
+  },
+  {
+   "card": "paper:X119-r0",
+   "reader": "r0",
+   "access": "secondary",
+   "branch_locator": "原文 Theorem 1.5 及后续部分函数说明，PDF pp.5–6，另查 Theorem 6.1 与 6.4",
+   "branch_detail": "secondary",
+   "use": "量子查询与逼近次数有按常数比例的直积下界，部分函数要求未承诺点也在指定范围内。",
+   "gap": "本文要求同一核同时实现所有输出子集的精确边际矩，每个子集有自身次数上限。该比例界不直接判定能否省一次。",
+   "search": [
+    262,
+    263,
+    264
+   ]
+  },
+  {
+   "card": "paper:X119-r1",
+   "reader": "r1",
+   "access": "secondary",
+   "branch_locator": "原文 Definition 11，PDF p.6，及 PDF p.2 关于子集量词的说明",
+   "branch_detail": "secondary",
+   "use": "无信号性要求对任意子集，输出的联合边际与补集的输入无关。",
+   "gap": "借用完整条件来切除跨份旧地址依赖。其平行重复定理针对游戏成功率，不给这里的精确次数。",
+   "search": [
+    265,
+    266
+   ]
+  },
+  {
+   "card": "paper:X119-u0",
+   "reader": "u0",
+   "access": "secondary",
+   "branch_locator": "Can. J. Math. 50 (1998), p.563, §1 (1.1)–(1.4) 及文献 [11]",
+   "branch_detail": "原文正文已读",
+   "use": "(1.1) 对所有既约类的 Selberg 均方求和，(1.3) 1≤q,h≤x，(1.4) 引 Prachar 给 GRH 下 I≪hx log²(qx)，无需后文的素对猜想。",
+   "gap": "提供本稿 §1 全窗估计的核心。按外移矩阵重排、减一元项、桶内重置由本稿完成。",
+   "search": [
+    229,
+    230,
+    231
+   ]
+  },
+  {
+   "card": "paper:X119-u0",
+   "reader": "u1",
+   "access": "secondary",
+   "branch_locator": "Topics in Number Theory, Colloq. Math. Soc. János Bolyai 13, Debrecen, pp.267–280，定位为 Goldston–Yıldırım 文献 [11]",
+   "branch_detail": "仅题录及他文转引，链接指向转引资料",
+   "use": "GRH 短进程均方归属 Prachar。",
+   "gap": "未核原文，使用前条原文明确列出的范围与式 (1.4)。",
+   "search": [
+    232,
+    229
+   ]
+  },
+  {
+   "card": "paper:X119-u2",
+   "reader": "u2",
+   "access": "secondary",
+   "branch_locator": "Mathematika 63 (2017), Theorem 1 的证明，式 (2)",
+   "branch_detail": "原文正文已读",
+   "use": "逐一既约类的 GRH 短区间均方，常数为绝对常数。",
+   "gap": "本题余类随 x 改变，选择前条较强的合遍既约类公式。",
+   "search": [
+    230,
+    231
+   ]
+  },
+  {
+   "card": "paper:X119-u3",
+   "reader": "u3",
+   "access": "secondary",
+   "branch_locator": "PDF pp.18, 35, 45，Theorem 2.4、3.4、4.1",
+   "branch_detail": "原文正文已读",
+   "use": "定理 3.4 对 π 的模数最大误差和，足以定标真分数和筛出粗合收票点。定理 2.4 为上筛，定理 4.1 为经典 Selberg 筛。",
+   "gap": "经典二次筛对除数权平方，本文对可替换的地址权平方，不能直接调用该定理传递。",
+   "search": [
+    233,
+    234,
+    235
+   ]
+  },
+  {
+   "card": "paper:X119-u4",
+   "reader": "u4",
+   "access": "secondary",
+   "branch_locator": "式 (3)–(5)，Theorem 2 式 (12)–(13)，Exercise 14",
+   "branch_detail": "原文正文已读",
+   "use": "基本引理适用于筛比趋无穷，固定筛比可用线性上筛。",
+   "gap": "需要另核对反射素数序列的局部密度、除 N 的素数和 BV 余项。",
+   "search": [
+    236,
+    237
+   ]
+  },
+  {
+   "card": "paper:X119-u5",
+   "reader": "u5",
+   "access": "secondary",
+   "branch_locator": "摘要及 Remark 44 末段，PDF pp.43–44",
+   "branch_detail": "原文正文已读",
+   "use": "固定平移的比较。备注指出常数与起始阈值依赖 ν，增长余类不在证明范围。",
+   "gap": "不能领取 N+b−ah 的反射承诺，更不能把它用于同次外移的两份因子。",
+   "search": [
+    238,
+    239
+   ]
+  },
+  {
+   "card": "paper:X119-u6",
+   "reader": "u6",
+   "access": "secondary",
+   "branch_locator": "Proposition 5.1，式 (5.3)–(5.7)",
+   "branch_detail": "原文正文已读，排除直接覆盖",
+   "use": "正函数由伪随机主函数控制且满足 Fourier ℓq 条件，推出三项等差平均的下界。",
+   "gap": "不控制固定中心的反射误差，不提供逐点平方总量的替代。",
+   "search": [
+    240,
+    241
+   ]
+  },
+  {
+   "card": "paper:X42-index-sum-20",
+   "reader": "u7",
+   "access": "secondary",
+   "branch_locator": "摘要",
+   "branch_detail": "仅摘要，排除误命中",
+   "use": "由伪随机背景向正相对密度子集迁移等差数列。",
+   "gap": "这是另一篇论文，未据此援引任何具体转移定理。",
+   "search": [
+    241
+   ]
+  },
+  {
+   "card": "paper:X119-v0",
+   "reader": "v0",
+   "access": "secondary",
+   "branch_locator": "原文 PDF pp.6–7，Theorem 3，(18)、(22)。",
+   "branch_detail": "secondary",
+   "use": "有限维矩阵代数之间保自伴且保迹或与保迹成比例的固定映射，其钻石范数等于分解为两条 CPTP 映射之差的最小非负系数和。将单矩阵块的保幺有符号左逆取预伴随可用。",
+   "gap": "所给映射固定，分解中每一通道无需满足本案过滤。压缩交错测试还在同一保层双模左逆上取极小。直和时读数是各输出块完全有界范数的加权平均，一般与整映射范数不同。",
+   "search": [
+    242,
+    243
+   ]
+  },
+  {
+   "card": "paper:X119-v1",
+   "reader": "v1",
+   "access": "secondary",
+   "branch_locator": "原文 PDF p.6，Lemma 2、Theorem 3，(11)–(15)。",
+   "branch_detail": "secondary",
+   "use": "保迹保自伴线性映射的物理实现开销可以由两条量子通道的带符号分解计算，原定义取最小系数和的对数。",
+   "gap": "该处未要求双模或过滤条件。此结果提供成本概念，算子逼近与压缩支撑仍需另证。",
+   "search": [
+    243
+   ]
+  },
+  {
+   "card": "paper:X119-c9",
+   "reader": "v2",
+   "access": "secondary",
+   "branch_locator": "复核原文 PDF p.4，Remark 7、Proposition 8，(6)–(7)。",
+   "branch_detail": "secondary",
+   "use": "全维矩阵多线性交错式带行列式因子，左右乘在线性空间上的行列式相同。",
+   "gap": "交错工具直接复用。只知道共轭不变性不足以由支撑恢复双模，须分别使用左右乘。本案 Q³∈∧ᴺA 是同一维数理由的一行推论。",
+   "search": [
+    244,
+    245
+   ]
+  },
+  {
+   "card": "paper:X119-c10",
+   "reader": "v3",
+   "access": "secondary",
+   "branch_locator": "复核原文 PDF p.98，Theorem 6.2.1 (Tomiyama)。",
+   "branch_detail": "secondary",
+   "use": "含幺 C* 代数到含幺子代数的线性收缩左逆是条件期望。",
+   "gap": "正性和双模结构可归旧。如何用单一分层测试找出同时保持所有旧层的左逆，需另做证明。",
+   "search": [
+    245,
+    246,
+    247
+   ]
+  },
+  {
+   "card": "paper:X119-v4",
+   "reader": "v4",
+   "access": "secondary",
+   "branch_locator": "原文 PDF pp.3–4，Theorem 1，(4)–(6)。",
+   "branch_detail": "secondary",
+   "use": "同一边际的二分态间量子主序等价于对所有辅助通道的条件最小熵比较。可固定一个信息完备 POVM，仍要遍历重新制备的态。",
+   "gap": "有单一固定测量的表述，但后续态可自由变化。单个旧代数决定的交错目标和只换第一份的总成本不在此定理中。",
+   "search": [
+    248,
+    249
+   ]
+  },
+  {
+   "card": "paper:X119-c7",
+   "reader": "v5",
+   "access": "secondary",
+   "branch_locator": "复核原文 PDF p.14，Theorem 1 (i)–(iii) 及 moreover。",
+   "branch_detail": "secondary",
+   "use": "同输入量子通道可模拟性与含辅助系统的态系综判别成功率比较等价，辅助维数可限在目标输出维，概率可等权并固定系综大小。",
+   "gap": "仍遍历系综中的态。不是仅一次特定自伴目标的滤过子代数收缩判据。",
+   "search": [
+    250,
+    251,
+    252
+   ]
+  },
+  {
+   "card": "paper:X119-c8",
+   "reader": "v6",
+   "access": "secondary",
+   "branch_locator": "复核原文 PDF p.6，Theorem 2 (i)–(iii)。",
+   "branch_detail": "secondary",
+   "use": "凸允许操作的有序向量空间框架下，对每个正泛函各自存在操作满足目标不等式，便可推出统一的近似模拟。",
+   "gap": "强抽象前例。遍历正测试的条件怎样压成一项固定旧目标、总成本只差一层，原文未给这套实现。",
+   "search": [
+    244,
+    253
+   ]
+  },
+  {
+   "card": "paper:X119-c11",
+   "reader": "v7",
+   "access": "secondary",
+   "branch_locator": "复核原文摘要、PDF p.3 单个集体纠缠见证段。",
+   "branch_detail": "secondary",
+   "use": "同一未知两比特态取四份，通过一个集体可观测量的期望检出纠缠。",
+   "gap": "CSTAR 在不同副本上比较算子范数。交错目标对同一态的独立重复期望恒零，两种模型的取值域不同。",
+   "search": [
+    254,
+    255
+   ]
+  },
+  {
+   "card": "paper:X119-v8",
+   "reader": "v8",
+   "access": "secondary",
+   "branch_locator": "题录与关键词定位。",
+   "branch_detail": "secondary",
+   "use": "以半量子游戏验证通道的近名结果。",
+   "gap": "未取作过滤与有符号模拟等价依据。",
+   "search": [
+    255,
+    256
+   ]
+  }
+ ],
+ "earlier": [
+  {
+   "card": "paper:X103-p29",
+   "status": "仍沿旧定位，未据此下结论"
+  },
+  {
+   "card": "paper:X103-a16",
+   "status": "复核摘要或原文入口"
+  },
+  {
+   "card": "paper:X103-c13",
+   "status": "仍沿旧定位，未据此下结论"
+  },
+  {
+   "card": "paper:X103-c14",
+   "status": "仍沿旧定位，未据此下结论"
+  },
+  {
+   "card": "paper:X103-h12",
+   "status": "仍沿旧定位，未据此下结论"
+  },
+  {
+   "card": "paper:X103-g4",
+   "status": "仍沿旧定位，未据此下结论"
+  },
+  {
+   "card": "paper:X103-v6",
+   "status": "仍沿旧定位，未据此下结论"
+  },
+  {
+   "card": "paper:X103-r9",
+   "status": "复核摘要或原文入口"
+  },
+  {
+   "card": "paper:X103-mds",
+   "status": "复核摘要或原文入口"
+  },
+  {
+   "card": "paper:X103-pep",
+   "status": "仍沿旧定位，未据此下结论"
+  },
+  {
+   "card": "paper:X103-refine",
+   "status": "仍沿旧定位，未据此下结论"
+  },
+  {
+   "card": "paper:X103-ctrl2",
+   "status": "仍沿旧定位，未据此下结论"
+  }
+ ]
+}

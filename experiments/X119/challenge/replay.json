@@ -1,0 +1,26 @@
+[
+  {
+    "r": 2,
+    "old_rows": 6,
+    "refined_rows": 12,
+    "top_failure_rank": 2,
+    "lower_generated_rank": 5,
+    "tested_common_kernel_rank": 1,
+    "vector_old_squared": "2/3",
+    "vector_new_squared_upper": "1/2",
+    "two_copies_old": 1,
+    "two_copies_new_upper": "3/4"
+  },
+  {
+    "r": 3,
+    "old_rows": 8,
+    "refined_rows": 24,
+    "top_failure_rank": 3,
+    "lower_generated_rank": 7,
+    "tested_common_kernel_rank": 2,
+    "vector_old_squared": "3/4",
+    "vector_new_squared_upper": "2/3",
+    "two_copies_old": 1,
+    "two_copies_new_upper": "5/6"
+  }
+]

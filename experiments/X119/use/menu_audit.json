@@ -1,0 +1,28 @@
+[
+  {
+    "N": 131358,
+    "records": 759,
+    "old_worst": "1/2",
+    "new_guarantee": "5/9",
+    "physical_old_s_z0": [
+      235048,
+      389977
+    ]
+  },
+  {
+    "N": 1048576,
+    "records": 3026,
+    "old_worst": "1/2",
+    "new_guarantee": "5/9",
+    "physical_old_s_z0": [
+      3739422,
+      6198463
+    ]
+  },
+  {
+    "N": 197722,
+    "records": 955,
+    "old_worst": "1/2",
+    "new_guarantee": "2/3"
+  }
+]

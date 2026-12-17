@@ -1,0 +1,45 @@
+{
+ "cofactor_checks": 16,
+ "examples": [
+  {
+   "compressed_error": "1",
+   "flag": [
+    0,
+    2
+   ],
+   "name": "common",
+   "raw_multiplier": "0",
+   "signed_state_diagonal": [
+    "1",
+    "0"
+   ]
+  },
+  {
+   "compressed_error": "1/3",
+   "flag": [
+    1,
+    2
+   ],
+   "name": "signed",
+   "raw_multiplier": "8/3",
+   "signed_state_diagonal": [
+    "2",
+    "-1"
+   ]
+  },
+  {
+   "compressed_error": "0",
+   "flag": [
+    1,
+    1
+   ],
+   "name": "exact",
+   "raw_multiplier": "4",
+   "signed_state_diagonal": null
+  }
+ ],
+ "lower_price": 5,
+ "old_support_rank": 2,
+ "price": 6,
+ "raw_q_squared": 192
+}

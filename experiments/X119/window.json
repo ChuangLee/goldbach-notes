@@ -1,0 +1,79 @@
+{
+  "labels": [
+    29,
+    31
+  ],
+  "H": 32,
+  "B": 28768,
+  "Y": 31,
+  "units": "unit primes, changes measured as a/B times raw sum, no division by N",
+  "rule": "delete all PP, add pp/rough_composite to each eligible prime row",
+  "examples": [
+    {
+      "N": 1048576,
+      "prime_rows": 26535,
+      "pp": 2668,
+      "removed_pp": 2668,
+      "cap_two": false,
+      "rough_composite": 2686,
+      "cap": "2677/1343",
+      "preserved_marked": true,
+      "preserved_M_1_to_Y": true,
+      "first_move": [
+        349637,
+        349529
+      ],
+      "exact_diagonal_change": -2668,
+      "reset_change": "-27936019/343808",
+      "offdiag_changes": {
+        "(29, 31)": "-757957/666128",
+        "(31, 29)": "-50993/623152"
+      },
+      "same_side_score_drop": "7142236/1343"
+    },
+    {
+      "N": 314158,
+      "prime_rows": 8758,
+      "pp": 1092,
+      "removed_pp": 1092,
+      "cap_two": false,
+      "rough_composite": 860,
+      "cap": "488/215",
+      "preserved_marked": true,
+      "preserved_M_1_to_Y": true,
+      "first_move": [
+        104801,
+        104849
+      ],
+      "exact_diagonal_change": -1092,
+      "reset_change": "-469417/13760",
+      "offdiag_changes": {
+        "(29, 31)": "3121/213280",
+        "(31, 29)": "-25101/99760"
+      },
+      "same_side_score_drop": "532896/215"
+    },
+    {
+      "N": 314158,
+      "prime_rows": 8758,
+      "pp": 1092,
+      "removed_pp": 860,
+      "cap_two": true,
+      "rough_composite": 860,
+      "cap": "2",
+      "preserved_marked": true,
+      "preserved_M_1_to_Y": true,
+      "first_move": [
+        104801,
+        104849
+      ],
+      "exact_diagonal_change": -860,
+      "reset_change": "-833/32",
+      "offdiag_changes": {
+        "(29, 31)": "1197/992",
+        "(31, 29)": "795/928"
+      },
+      "same_side_score_drop": "1720"
+    }
+  ]
+}

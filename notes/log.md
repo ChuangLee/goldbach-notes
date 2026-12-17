@@ -2565,3 +2565,7 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 ### [B] X48 · 最小素因子带与共用反射表，bus 326、449
 
 [推过] 依 Wang–Zhu–Song 引理 3.12、命题 4.1，[五枚标记](../x/kg/research-X48-deep.md)给 $G+[P,B_{.2731}]$ 下极限至少 $.000791220$，保留半素数。用 GRH，[严格中窗](../x/kg/research-X48-application.md)的 $G≥1−\log^2 2$ 有 $O(X^{1/3}\log^D X)$ 个例外。[数值] 冻结校准后，12 个新目标真实和轮换各过 12 个，PP 与 SS 换标后过 0 个。小例 2246 失败。[交接与复现](../experiments/X48/RESULTS.md)核完 32 份输出。下一次固定 $qw+rv=N$，利用两端的实际最小素因子，求对每个大偶数成立的有号下界。
+
+### [B] X119 · 从一批失效造一道共同检验，bus 443、451
+
+[推过] [一项排列检验](../experiments/X119/ORIENTATION.md)用旧表定价，在独立复用下等价于守层共同平均。[压缩替换](../experiments/X119/COMPRESS.md)给有限维矩阵版。允许[跨份选代表](../experiments/X119/LOSS.md)会节省加价，[共用未知变换](../experiments/X119/JOINT.md)使奇偶漏掉中点。[数值] [两问](../experiments/X119/MENU.md)最坏保证提高，自然采样旧法已更强。[推过] [同侧短桶](../experiments/X119/use/BUCKET.md)能保住平方控制。若两列镜桶给全，旧法已能重编。[灵感] [下一项](../x/kg/research-X119.md)只留单侧汇总，试配对前可取得的三点关系。
