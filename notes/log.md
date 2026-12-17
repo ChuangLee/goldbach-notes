@@ -2577,3 +2577,7 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 ### [B] X126 · 把命题单独写出后再核对配对，bus 459、460
 
 [数值] [1260 的整表碰撞](../experiments/X126/RESULTS.md)中两张表的双素格都是 44。轮换后 20 对加到 1050，24 对加到 1470。[推过] [独立检查](../x/kg/research-X126.md)将逐对和、整数标签和最终判据拆开。重编 X48 重放 87 个原例与 3 个边界例。下轮先查整表是否决定目标。
+
+### [A] R39、R40 · bus 461、462
+
+[推过] [R39](../experiments/R39/RESULTS.md) p-曲率分级，下注 4cbec0 判负。[数值] [推过] [R40](../experiments/R40/RESULTS.md) 哥猜为什么难：无乘法的筛集合、不含素数的指数 2、RH 成立的有限域世界、不可证明性的阶梯。

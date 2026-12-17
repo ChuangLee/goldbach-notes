@@ -1,0 +1,13 @@
+{"language":{"generators":["s","u_k","e_k=u_k u_k^*","d (invariant derivation on CM curve)"],"relations":["u_k u_l=u_kl","u_k s=s^k u_k","sum_{j<k} s^j e_k s^-j=1","d x=2y, d y=f'(x)"]},
+ "symmetries":[
+  {"id":"G","name":"gauge twist","action":"u_k->chi(k)u_k, s->s","fixes":["s","e_k","translates of e_k"],"blind":"chi=lambda: parity barrier","inner_when":"chi factors through profinite units times R (Dirichlet character times n^it) [conjectural]"},
+  {"id":"Gamma","name":"unit action","action":"s->s^a, a profinite unit","fixes":["u_k","e_k"],"blind":"residue classes when only multiplicative structure is used"},
+  {"id":"R","name":"reflection","action":"n->N-n","fixes":[],"note":"symmetry of the Goldbach problem itself"},
+  {"id":"D","name":"role swap","action":"element <-> modulus","note":"duality, not an automorphism; with translation generates the modular group"}],
+ "grades":[
+  {"id":"P","name":"p-curvature nilpotency (supersingular/ordinary)","on":"CM curve with CM field Q(sqrt(Delta)), prime p of good reduction","values":{"nilpotent":"d^p=0, Hasse h_p=0, supersingular, p inert/ramified, (Delta/p)=-1","multiplicative":"d^p=h_p d, Hasse h_p!=0, ordinary, p split, (Delta/p)=+1"},"governed_by":"Kronecker character chi_Delta(p)=(Delta/p), a Dirichlet character mod |disc|","class":"inner (twist by a single Dirichlet character)","gives":"additive access: Hasse invariant is a weight p-1 modular form, not a sign","refs":["Deuring reduction","Deligne Hasse invariant"],"round":"R39"}],
+ "not_symmetries":[{"action":"s->zeta s","broken_by":"relation u_k s=s^k u_k"}],
+ "breakers":[
+  {"generator":"derivation d","relation":"[d,u_f]=u_f'","breaks":["G"],"exists_on":"F_q[T]","on_Z":"Der(Z)=0"},
+  {"generator":"invariant derivation on CM curve","relation":"d^p nilpotent iff (Delta/p)=-1","breaks_half_of":"G (supplies additive grading via Hasse invariant)","passes_adversary":"grading is chi_Delta, blind to lambda for fixed Delta","reaches_lambda_only_if":"Delta ranges over -(N-p): mod-2 content of the Kronecker family is lambda","round":"R39"}],
+ "version":2,"round":"R39"}

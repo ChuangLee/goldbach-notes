@@ -1,0 +1,115 @@
+{
+ "id": "R40-why-hard",
+ "date": "2026-12-17",
+ "question": "离开解析数论，哥猜的困难在逻辑、有限域、显式构造、无乘法筛集合里各长什么样",
+ "aliases": [
+  "why hard",
+  "unprovable",
+  "独立性",
+  "open induction",
+  "lucky numbers",
+  "幸运数",
+  "Jacobsthal",
+  "multiplicative subgroup sumset",
+  "Jacobi sum",
+  "Paley",
+  "RIP",
+  "square-root barrier",
+  "superselection",
+  "universality class"
+ ],
+ "queries": [
+  "Goldbach weak arithmetic countermodel",
+  "H+H multiplicative subgroup F_p threshold",
+  "lucky numbers Goldbach",
+  "Jacobsthal Iwaniec exponent",
+  "parity problem superselection"
+ ],
+ "targets": [
+  "rev:R0"
+ ],
+ "scope": "三个子代理二手阅读，逐条带 URL；数值在 experiments/R40",
+ "next": "幸运数的模数塔奇异级数；更强的覆盖对手；F_p 里 k 对 k^2 的差距能否用陪集外的第二个对称补",
+ "reading_log": {
+  "read": [],
+  "reused": [],
+  "pending": [
+   "paper:R40-farland",
+   "paper:R40-granville-siegel",
+   "paper:R40-cochrane-pinner"
+  ]
+ },
+ "facts": [
+  {
+   "id": "logic",
+   "relation": "boundary",
+   "statement": "[已有] 哥猜的独立性只在开归纳加 Bezout 加素数共尾这一层被证明（Farland 2026-12-05，Lean）。IΔ0 连素数共尾未知。快增长、力迫、BFH 构造三条技术对 Π1 且见证慢增长的命题都不适用。",
+   "scope": "experiments/R40",
+   "locator": "experiments/R40/RESULTS.md",
+   "sources": [
+    "il:4c2ddf",
+    "paper:R40-farland",
+    "paper:R40-pww",
+    "paper:R40-bfh"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "zoo",
+   "relation": "analogy",
+   "statement": "[数值] X=2^20 内幸运数、ludic 数、随机剩余类筛的哥猜零例外；幸运数 r(N) 的模 3 谐波 0.2500 与素数相同，模 5 为 0，模 7 为 0.0119。",
+   "scope": "experiments/R40",
+   "locator": "experiments/R40/RESULTS.md",
+   "sources": [
+    "il:e51b23",
+    "il:52463e"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "adv",
+   "relation": "analogy",
+   "statement": "[数值] 每个 ℓ≤√N 任选类 a_ℓ 去杀 N，贪心加局部搜索把存活对压到随机均值的 0.32 到 0.42；1300 个随机世界零例外。筛法在此尺度下界为 0。",
+   "scope": "experiments/R40",
+   "locator": "experiments/R40/RESULTS.md",
+   "sources": [
+    "il:d612c1"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "fp",
+   "relation": "analogy",
+   "statement": "[数值] p≈10^6 的 1107 个子群：最后一个 H+H 漏陪集的在 θ=0.606，|H|^2/p=3.5 log k；Fano 因子 2（x↔y 强制值）。可证门槛 p^{3/4}，猜想 p^{1/2+ε}，扩域上猜想为假。",
+   "scope": "experiments/R40",
+   "locator": "experiments/R40/RESULTS.md",
+   "sources": [
+    "il:d4a291",
+    "paper:R40-cochrane-pinner",
+    "paper:R40-schoen-shkredov"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "law",
+   "relation": "boundary",
+   "statement": "[推过] 显式对象的一般性凡可证者只有两种来源：反射在生成结构上代数作用，或独立性是规定的。其余在各学科都停在平方根。哥猜：检验等于对象自身，对称群平凡，窗口是周期的对数平方。",
+   "scope": "experiments/R40",
+   "locator": "experiments/R40/RESULTS.md",
+   "sources": [
+    "il:b4341e"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  }
+ ]
+}

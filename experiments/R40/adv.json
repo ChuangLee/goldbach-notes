@@ -1,0 +1,102 @@
+{
+ "ensemble": [
+  {
+   "X": 4096,
+   "worlds": 1000,
+   "frac_no_exception": 1.0,
+   "last_quantiles": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "mean_n_exceptions": 0.0
+  },
+  {
+   "X": 16384,
+   "worlds": 300,
+   "frac_no_exception": 1.0,
+   "last_quantiles": [
+    0,
+    0,
+    0,
+    0
+   ],
+   "mean_n_exceptions": 0.0
+  }
+ ],
+ "adversary": [
+  {
+   "N": 210,
+   "n_primes": 5,
+   "random_mean": 15.8,
+   "class0": 34,
+   "adversary": 5,
+   "adv_over_random": 0.3164556962025316,
+   "class0_over_random": 2.151898734177215
+  },
+  {
+   "N": 1024,
+   "n_primes": 10,
+   "random_mean": 48.4,
+   "class0": 38,
+   "adversary": 16,
+   "adv_over_random": 0.3305785123966942,
+   "class0_over_random": 0.7851239669421488
+  },
+  {
+   "N": 2310,
+   "n_primes": 14,
+   "random_mean": 86.45,
+   "class0": 216,
+   "adversary": 29,
+   "adv_over_random": 0.33545401966454597,
+   "class0_over_random": 2.4985540775014456
+  },
+  {
+   "N": 4096,
+   "n_primes": 17,
+   "random_mean": 147.0,
+   "class0": 96,
+   "adversary": 48,
+   "adv_over_random": 0.32653061224489793,
+   "class0_over_random": 0.6530612244897959
+  },
+  {
+   "N": 16384,
+   "n_primes": 30,
+   "random_mean": 469.2,
+   "class0": 296,
+   "adversary": 152,
+   "adv_over_random": 0.32395566922421143,
+   "class0_over_random": 0.6308610400682012
+  },
+  {
+   "N": 30030,
+   "n_primes": 39,
+   "random_mean": 696.05,
+   "class0": 1784,
+   "adversary": 249,
+   "adv_over_random": 0.3577329214855255,
+   "class0_over_random": 2.563034264779829
+  },
+  {
+   "N": 65536,
+   "n_primes": 53,
+   "random_mean": 1248.1,
+   "class0": 860,
+   "adversary": 510,
+   "adv_over_random": 0.4086211040781989,
+   "class0_over_random": 0.689047351975002
+  },
+  {
+   "N": 131072,
+   "n_primes": 71,
+   "random_mean": 2264.7,
+   "class0": 1488,
+   "adversary": 956,
+   "adv_over_random": 0.42213096657393917,
+   "class0_over_random": 0.6570406676380978
+  }
+ ]
+}

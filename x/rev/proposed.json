@@ -1,5 +1,5 @@
 {
-"round": 36,
+"round": 37,
 "proposed": [
 {
 "id": "M58loop",
@@ -226,6 +226,30 @@
 {
 "id": "ParityWindow",
 "round": "R31",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "HasseAdd",
+"round": "R39",
+"adv": "passes",
+"dropped_parents": []
+},
+{
+"id": "MovingHasse",
+"round": "R39",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "JAC2",
+"round": "R40",
+"adv": "blind",
+"dropped_parents": []
+},
+{
+"id": "FP34",
+"round": "R40",
 "adv": "blind",
 "dropped_parents": []
 },
