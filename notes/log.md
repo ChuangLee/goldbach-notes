@@ -2569,3 +2569,7 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 ### [B] X119 · 从一批失效造一道共同检验，bus 443、451
 
 [推过] [一项排列检验](../experiments/X119/ORIENTATION.md)用旧表定价，在独立复用下等价于守层共同平均。[压缩替换](../experiments/X119/COMPRESS.md)给有限维矩阵版。允许[跨份选代表](../experiments/X119/LOSS.md)会节省加价，[共用未知变换](../experiments/X119/JOINT.md)使奇偶漏掉中点。[数值] [两问](../experiments/X119/MENU.md)最坏保证提高，自然采样旧法已更强。[推过] [同侧短桶](../experiments/X119/use/BUCKET.md)能保住平方控制。若两列镜桶给全，旧法已能重编。[灵感] [下一项](../x/kg/research-X119.md)只留单侧汇总，试配对前可取得的三点关系。
+
+### [B] X121 · 两处看全与三处各看一位，bus 446、457
+
+[推过] [两窗](../experiments/X121/WINDOWS.md)把音程、衍射和离散层析放进同一批真素搭档。固定端点仍能给多个朝向预定反射配对的冷热。模 187 拆掉初版，重新连接后 11、17、23 任两枚合读都藏住。[数值] 25165826 的三点 376 对 0，真搭档 0 对 35。把同一图谱的 79 组前提放进[一条存活曲线](../experiments/X121/HISTORY.md)和[一枚未知整数](../experiments/X121/ADDRESS.md)。[灵感] [下次](../x/kg/research-X121.md)先匹配真素的余类碰撞，再问能否独立控制同一反射行上的第三处。

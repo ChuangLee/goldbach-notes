@@ -1,0 +1,51 @@
+[
+  {
+    "title": "E. M. Purcell · Life at Low Reynolds Number",
+    "url": "https://www.math.uwaterloo.ca/~mdunphy/purcell.pdf#page=3",
+    "locator": "代读原文，Am. J. Phys. 45 (1977) p. 5，图 5–7，文本行 132–176",
+    "borrow": "无外力矩的自由游动，忽略惯性，形状路径原路反演，变速也退回。对照组取这一操作。",
+    "gap": "回文控制只复制驱动次序，概率网络仍向前弛豫。"
+  },
+  {
+    "title": "Directed Flow in Nonadiabatic Stochastic Pumps",
+    "url": "https://arxiv.org/pdf/0808.0015",
+    "locator": "代读原文，v2，式 (1)–(3)，式 (11a) 后至式 (12) 前，文本行 23–81、187–216",
+    "borrow": "令 m=exp(−E)，c=exp(−B)，温度和速率常数归一。固定势垒时点质量任意变，周期稳态全边累计流为零。覆盖缺 Z。",
+    "gap": "缺 Y 时点质量与势垒可同时变，需额外对称。"
+  },
+  {
+    "title": "Pumping-Restriction Theorem for Stochastic Networks",
+    "url": "https://arxiv.org/pdf/0808.0205",
+    "locator": "代读原文，PRT 式 (6)–(8)，文本行 246–304，图 5 后例子行 321–324",
+    "borrow": "X1={e}，其余边电导固定且删除 e 后仍连通，允许流空间维数为 1。式 (8) 把其余边流写成势差。",
+    "gap": "一维上界与哪些控制子集实际激活它分开。固定 e 流为零即可推出全边为零，触发所需门数另定。"
+  },
+  {
+    "title": "Singular Optimal Driving Cycles of Stochastic Pumps",
+    "url": "https://link.aps.org/pdf/10.1103/PhysRevResearch.4.023204#page=4",
+    "locator": "代读原文，§III 式 (2)–(6)，§V 式 (10)–(16)，文本行 84–159、185–263、300",
+    "borrow": "排除弱主张。两点双通道分段交替已可令概率回返而沿不同通道输运，取负载 f=0 时仍可看有向流。",
+    "gap": "零负载时不计输出功。该例轮流关闭一通道，未给全正速任意删门族。"
+  },
+  {
+    "title": "Influence of Different Disorder Types on Aharonov-Bohm Caging in the Diamond Chain",
+    "url": "https://arxiv.org/pdf/1909.07055#page=2",
+    "locator": "代读原文，v1 §II，图 1 与式 (1)，文本行 68–112",
+    "borrow": "构造后核对同形。菱形链的不同路径因相位相消而局域化。双列取反对称差后也有带号去路。",
+    "gap": "原式为复振幅演化。这里正跳率、质量门和整周期期望边流另算。"
+  },
+  {
+    "title": "Simple Games to Illustrate Parrondo’s Paradox",
+    "url": "https://sites.oxy.edu/lengyel/M372/Parrondo/UAdelaide%20PUBLICATIONS/AJP_martin2004.pdf#page=1",
+    "locator": "代读检索摘录，p. 1 摘要与引言首段",
+    "borrow": "只作排除。单局输、轮换赢可产生表面相近的现象。",
+    "gap": "输赢期望与每个真子字母表下任意周期词在每条边严格零流不同。"
+  },
+  {
+    "title": "Pumping-Like Results for Copyless Cost Register Automata and Polynomially Ambiguous Weighted Automata",
+    "url": "https://drops.dagstuhl.de/storage/00lipics/lipics-vol364-stacs2026/html/LIPIcs.STACS.2026.67/LIPIcs.STACS.2026.67.html",
+    "locator": "本地图谱 prior pumping 误命中 X51-index-706，仅题录",
+    "borrow": "排除自动机 pumping 同词命中。",
+    "gap": "未用于随机泵论证。"
+  }
+]

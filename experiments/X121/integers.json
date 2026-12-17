@@ -1,0 +1,815 @@
+{
+ "balance": [
+  {
+   "shifts": [
+    0,
+    6,
+    156
+   ],
+   "left": [
+    601,
+    613,
+    607,
+    619,
+    757,
+    769
+   ],
+   "right": [
+    1109,
+    1097,
+    1103,
+    1091,
+    953,
+    941
+   ],
+   "all": {
+    "0": 20,
+    "1": 180,
+    "2": 180,
+    "3": 20
+   },
+   "keep_sum": {
+    "0": 2,
+    "1": 12,
+    "3": 20
+   }
+  },
+  {
+   "shifts": [
+    0,
+    126,
+    156
+   ],
+   "left": [
+    601,
+    613,
+    727,
+    739,
+    757,
+    769
+   ],
+   "right": [
+    1109,
+    1097,
+    983,
+    971,
+    953,
+    941
+   ],
+   "all": {
+    "0": 20,
+    "1": 180,
+    "2": 180,
+    "3": 20
+   },
+   "keep_sum": {
+    "1": 12,
+    "3": 20
+   }
+  }
+ ],
+ "binary": {
+  "seen": [
+   {
+    "N": 60060,
+    "tau": [
+     5,
+     13
+    ],
+    "primes": 1945,
+    "true_pairs": 976,
+    "control_pairs": 278,
+    "forced_pairs": 0,
+    "low_omitted_each": 59,
+    "windows": 4,
+    "prime_holes": 976,
+    "rotation_overlap": 474,
+    "semiprime": 826,
+    "can_enter": 398,
+    "safe": 110,
+    "filled": 110,
+    "unfilled": 866,
+    "cross_bad": [
+     0,
+     110
+    ],
+    "self_bad": [
+     0,
+     0
+    ],
+    "joint_bad": [
+     0,
+     110
+    ],
+    "old_with_addresses": [
+     0,
+     278
+    ],
+    "sample": [
+     [
+      20093,
+      71,
+      283,
+      39967,
+      17
+     ],
+     [
+      20569,
+      67,
+      307,
+      39491,
+      17
+     ],
+     [
+      20659,
+      73,
+      283,
+      39401,
+      31
+     ]
+    ],
+    "first_H": 20021,
+    "first_pair_surviving_rotation": 20047
+   },
+   {
+    "N": 65536,
+    "tau": [
+     5,
+     13
+    ],
+    "primes": 2101,
+    "true_pairs": 278,
+    "control_pairs": 136,
+    "forced_pairs": 0,
+    "low_omitted_each": 61,
+    "windows": 4,
+    "prime_holes": 278,
+    "rotation_overlap": 85,
+    "semiprime": 897,
+    "can_enter": 445,
+    "safe": 368,
+    "filled": 87,
+    "unfilled": 191,
+    "cross_bad": [
+     0,
+     87
+    ],
+    "self_bad": [
+     0,
+     0
+    ],
+    "joint_bad": [
+     0,
+     87
+    ],
+    "old_with_addresses": [
+     0,
+     136
+    ],
+    "sample": [
+     [
+      22493,
+      83,
+      271,
+      43043,
+      7
+     ],
+     [
+      22577,
+      107,
+      211,
+      42959,
+      7
+     ],
+     [
+      22703,
+      73,
+      311,
+      42833,
+      7
+     ]
+    ],
+    "first_H": 21929,
+    "first_pair_surviving_rotation": 22037
+   }
+  ],
+  "holdout": [
+   {
+    "N": 131358,
+    "tau": [
+     5,
+     13
+    ],
+    "primes": 3942,
+    "true_pairs": 932,
+    "control_pairs": 488,
+    "forced_pairs": 0,
+    "low_omitted_each": 88,
+    "windows": 4,
+    "prime_holes": 932,
+    "rotation_overlap": 262,
+    "semiprime": 1694,
+    "can_enter": 902,
+    "safe": 592,
+    "filled": 365,
+    "unfilled": 567,
+    "cross_bad": [
+     0,
+     365
+    ],
+    "self_bad": [
+     0,
+     0
+    ],
+    "joint_bad": [
+     0,
+     365
+    ],
+    "old_with_addresses": [
+     0,
+     488
+    ],
+    "sample": [
+     [
+      43807,
+      71,
+      617,
+      87551,
+      29
+     ],
+     [
+      43921,
+      167,
+      263,
+      87437,
+      7
+     ],
+     [
+      43949,
+      71,
+      619,
+      87409,
+      7
+     ]
+    ],
+    "first_H": 43801,
+    "first_pair_surviving_rotation": 44021
+   },
+   {
+    "N": 200026,
+    "tau": [
+     5,
+     13
+    ],
+    "primes": 5801,
+    "true_pairs": 634,
+    "control_pairs": 328,
+    "forced_pairs": 0,
+    "low_omitted_each": 109,
+    "windows": 4,
+    "prime_holes": 634,
+    "rotation_overlap": 174,
+    "semiprime": 2491,
+    "can_enter": 1241,
+    "safe": 1030,
+    "filled": 257,
+    "unfilled": 377,
+    "cross_bad": [
+     0,
+     257
+    ],
+    "self_bad": [
+     0,
+     0
+    ],
+    "joint_bad": [
+     0,
+     257
+    ],
+    "old_with_addresses": [
+     0,
+     328
+    ],
+    "sample": [
+     [
+      66767,
+      179,
+      373,
+      133259,
+      7
+     ],
+     [
+      66887,
+      211,
+      317,
+      133139,
+      29
+     ],
+     [
+      66893,
+      151,
+      443,
+      133133,
+      7
+     ]
+    ],
+    "first_H": 66749,
+    "first_pair_surviving_rotation": 66923
+   },
+   {
+    "N": 350006,
+    "tau": [
+     5,
+     13
+    ],
+    "primes": 9684,
+    "true_pairs": 1085,
+    "control_pairs": 575,
+    "forced_pairs": 0,
+    "low_omitted_each": 148,
+    "windows": 4,
+    "prime_holes": 1085,
+    "rotation_overlap": 297,
+    "semiprime": 4200,
+    "can_enter": 2093,
+    "safe": 1774,
+    "filled": 466,
+    "unfilled": 619,
+    "cross_bad": [
+     0,
+     466
+    ],
+    "self_bad": [
+     0,
+     0
+    ],
+    "joint_bad": [
+     0,
+     466
+    ],
+    "old_with_addresses": [
+     0,
+     575
+    ],
+    "sample": [
+     [
+      116737,
+      107,
+      1091,
+      233269,
+      89
+     ],
+     [
+      116749,
+      313,
+      373,
+      233257,
+      17
+     ],
+     [
+      116887,
+      179,
+      653,
+      233119,
+      113
+     ]
+    ],
+    "first_H": 116833,
+    "first_pair_surviving_rotation": 116833
+   },
+   {
+    "N": 1000004,
+    "tau": [
+     5,
+     13
+    ],
+    "primes": 25405,
+    "true_pairs": 2612,
+    "control_pairs": 1436,
+    "forced_pairs": 0,
+    "low_omitted_each": 263,
+    "windows": 4,
+    "prime_holes": 2612,
+    "rotation_overlap": 665,
+    "semiprime": 11397,
+    "can_enter": 5771,
+    "safe": 4895,
+    "filled": 1288,
+    "unfilled": 1324,
+    "cross_bad": [
+     0,
+     1288
+    ],
+    "self_bad": [
+     0,
+     0
+    ],
+    "joint_bad": [
+     0,
+     1288
+    ],
+    "old_with_addresses": [
+     0,
+     1436
+    ],
+    "sample": [
+     [
+      333373,
+      389,
+      857,
+      666631,
+      7
+     ],
+     [
+      333607,
+      449,
+      743,
+      666397,
+      131
+     ],
+     [
+      333967,
+      337,
+      991,
+      666037,
+      37
+     ]
+    ],
+    "first_H": 333337,
+    "first_pair_surviving_rotation": 333493
+   }
+  ]
+ },
+ "other": {
+  "seen": [
+   {
+    "N": 60060,
+    "tau": [
+     3,
+     8
+    ],
+    "primes": 1945,
+    "true_pairs": 976,
+    "control_pairs": 278,
+    "forced_pairs": 0,
+    "low_omitted_each": 63,
+    "windows": 4,
+    "prime_holes": 976,
+    "rotation_overlap": 474,
+    "semiprime": 882,
+    "can_enter": 398,
+    "safe": 105,
+    "filled": 105,
+    "unfilled": 871,
+    "cross_bad": [
+     0,
+     105
+    ],
+    "self_bad": [
+     0,
+     0
+    ],
+    "joint_bad": [
+     0,
+     105
+    ],
+    "old_with_addresses": [
+     0,
+     278
+    ],
+    "sample": [
+     [
+      20093,
+      71,
+      283,
+      39967,
+      17
+     ],
+     [
+      20569,
+      67,
+      307,
+      39491,
+      17
+     ],
+     [
+      20659,
+      73,
+      283,
+      39401,
+      31
+     ]
+    ],
+    "first_H": 20021,
+    "first_pair_surviving_rotation": 20047
+   },
+   {
+    "N": 65536,
+    "tau": [
+     3,
+     8
+    ],
+    "primes": 2101,
+    "true_pairs": 278,
+    "control_pairs": 136,
+    "forced_pairs": 0,
+    "low_omitted_each": 65,
+    "windows": 4,
+    "prime_holes": 278,
+    "rotation_overlap": 85,
+    "semiprime": 955,
+    "can_enter": 445,
+    "safe": 365,
+    "filled": 84,
+    "unfilled": 194,
+    "cross_bad": [
+     0,
+     84
+    ],
+    "self_bad": [
+     0,
+     0
+    ],
+    "joint_bad": [
+     0,
+     84
+    ],
+    "old_with_addresses": [
+     0,
+     136
+    ],
+    "sample": [
+     [
+      22493,
+      83,
+      271,
+      43043,
+      7
+     ],
+     [
+      22577,
+      107,
+      211,
+      42959,
+      7
+     ],
+     [
+      22703,
+      73,
+      311,
+      42833,
+      7
+     ]
+    ],
+    "first_H": 21929,
+    "first_pair_surviving_rotation": 22037
+   }
+  ],
+  "holdout": [
+   {
+    "N": 131358,
+    "tau": [
+     3,
+     8
+    ],
+    "primes": 3942,
+    "true_pairs": 932,
+    "control_pairs": 488,
+    "forced_pairs": 0,
+    "low_omitted_each": 97,
+    "windows": 4,
+    "prime_holes": 932,
+    "rotation_overlap": 262,
+    "semiprime": 1872,
+    "can_enter": 1019,
+    "safe": 662,
+    "filled": 404,
+    "unfilled": 528,
+    "cross_bad": [
+     0,
+     404
+    ],
+    "self_bad": [
+     0,
+     0
+    ],
+    "joint_bad": [
+     0,
+     404
+    ],
+    "old_with_addresses": [
+     0,
+     488
+    ],
+    "sample": [
+     [
+      43807,
+      71,
+      617,
+      87551,
+      29
+     ],
+     [
+      43921,
+      167,
+      263,
+      87437,
+      7
+     ],
+     [
+      43949,
+      71,
+      619,
+      87409,
+      7
+     ]
+    ],
+    "first_H": 43801,
+    "first_pair_surviving_rotation": 44021
+   },
+   {
+    "N": 200026,
+    "tau": [
+     3,
+     8
+    ],
+    "primes": 5801,
+    "true_pairs": 634,
+    "control_pairs": 328,
+    "forced_pairs": 0,
+    "low_omitted_each": 121,
+    "windows": 4,
+    "prime_holes": 634,
+    "rotation_overlap": 174,
+    "semiprime": 2723,
+    "can_enter": 1422,
+    "safe": 1181,
+    "filled": 293,
+    "unfilled": 341,
+    "cross_bad": [
+     0,
+     293
+    ],
+    "self_bad": [
+     0,
+     0
+    ],
+    "joint_bad": [
+     0,
+     293
+    ],
+    "old_with_addresses": [
+     0,
+     328
+    ],
+    "sample": [
+     [
+      66767,
+      179,
+      373,
+      133259,
+      7
+     ],
+     [
+      66887,
+      211,
+      317,
+      133139,
+      29
+     ],
+     [
+      66893,
+      151,
+      443,
+      133133,
+      7
+     ]
+    ],
+    "first_H": 66749,
+    "first_pair_surviving_rotation": 66923
+   },
+   {
+    "N": 350006,
+    "tau": [
+     3,
+     8
+    ],
+    "primes": 9684,
+    "true_pairs": 1085,
+    "control_pairs": 575,
+    "forced_pairs": 0,
+    "low_omitted_each": 164,
+    "windows": 4,
+    "prime_holes": 1085,
+    "rotation_overlap": 297,
+    "semiprime": 4618,
+    "can_enter": 2275,
+    "safe": 1914,
+    "filled": 494,
+    "unfilled": 591,
+    "cross_bad": [
+     0,
+     494
+    ],
+    "self_bad": [
+     0,
+     0
+    ],
+    "joint_bad": [
+     0,
+     494
+    ],
+    "old_with_addresses": [
+     0,
+     575
+    ],
+    "sample": [
+     [
+      116737,
+      107,
+      1091,
+      233269,
+      89
+     ],
+     [
+      116749,
+      313,
+      373,
+      233257,
+      17
+     ],
+     [
+      116947,
+      83,
+      1409,
+      233059,
+      23
+     ]
+    ],
+    "first_H": 116833,
+    "first_pair_surviving_rotation": 116833
+   },
+   {
+    "N": 1000004,
+    "tau": [
+     3,
+     8
+    ],
+    "primes": 25405,
+    "true_pairs": 2612,
+    "control_pairs": 1436,
+    "forced_pairs": 0,
+    "low_omitted_each": 295,
+    "windows": 4,
+    "prime_holes": 2612,
+    "rotation_overlap": 665,
+    "semiprime": 12376,
+    "can_enter": 6226,
+    "safe": 5260,
+    "filled": 1362,
+    "unfilled": 1250,
+    "cross_bad": [
+     0,
+     1362
+    ],
+    "self_bad": [
+     0,
+     0
+    ],
+    "joint_bad": [
+     0,
+     1362
+    ],
+    "old_with_addresses": [
+     0,
+     1436
+    ],
+    "sample": [
+     [
+      333373,
+      389,
+      857,
+      666631,
+      7
+     ],
+     [
+      333607,
+      449,
+      743,
+      666397,
+      131
+     ],
+     [
+      333967,
+      337,
+      991,
+      666037,
+      37
+     ]
+    ],
+    "first_H": 333337,
+    "first_pair_surviving_rotation": 333493
+   }
+  ]
+ }
+}

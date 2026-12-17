@@ -1,0 +1,15 @@
+{
+ "question":"在同一个双端读数上，是能定量、只能判空，还是有一份共同伪装？逐行可伪装能推出共同可伪装吗？",
+ "scope":"标签 0 为不计入的端点。已知各标签总量及每行和指定特征的配对。星形 0j 和 00 都可用。用有理数，横向迁移时可指定允许的其余边。",
+ "tests":{
+   "inside":{"features":[[0],[1],[-1]]},
+   "outside":{"features":[[0],[1],[2]]},
+   "exact":{"features":[[0],[1],[1]]},
+   "inside_with_loops_only":{"features":[[0],[1],[-1]],"edges":[[1,1],[2,2]]},
+   "square":{"features":[[0,0],[1,0],[0,1],[-1,0],[0,-1]]},
+   "erase_one_key":{"features":[[0,0],[1,0],[0,0]]},
+   "translated":{"features":[[5,8],[5,11],[5,5]]}
+ },
+ "graph":"两层各有三行和三列，每层全连，把两条右下角边交叉换层。所有邻域能把零藏在凸包里。只动一个可见向量方向，看是否还能用同一张无向边表。",
+ "predictions":{"inside":"hidden","outside":"positive","exact":"count","inside_with_loops_only":"count","square":"hidden","erase_one_key":"hidden","translated":"hidden","straight":"hidden","bent":"count"}
+}

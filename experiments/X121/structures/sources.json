@@ -1,0 +1,30 @@
+[
+  {
+    "title": "Eric Baković & Lev Blumenfeld, Overapplication Conversion",
+    "url": "https://bpb-us-e1.wpmucdn.com/sites.ucsc.edu/dist/3/529/files/2017/12/Bakovic_Blumenfeld2018_overapplication_conversion-1po1ta7.pdf#page=2",
+    "locator": "代读原文，第 1–3 页，例 (1)、(3)、图 2、定义 (4) 及 §2 开头",
+    "borrow": "简化的波兰语例中，清化消掉先前元音升高的条件。形式上后一步可消除前一步的输入和非平凡输出。借用调换与改写箭头来构造试题。",
+    "gap": "排除把土耳其语例 (1) 也认成 counterbleeding 的读法。那里第一步创造了第二步所需的条件。原文没有给出名单审计问题。"
+  },
+  {
+    "title": "Paola Manzini & Marco Mariotti, Rationalizing Boundedly Rational Choice: Sequential Rationalizability and Rational Shortlist Methods",
+    "url": "https://docs.iza.org/dp1239.pdf#page=8",
+    "locator": "代读 IZA DP 1239，§2.3 定义 1、§3 命题 3 与 6",
+    "borrow": "固定次序逐轮取极大元。每轮只放一个有向对即得本题。命题 3 提供三循环原型，命题 6 说明无循环时按通常理性选择。",
+    "gap": "允许每轮多条边。识别类与发现循环本身没有指定哪一个输入能看出换序。"
+  },
+  {
+    "title": "Sean Horan, A Simple Model of Two-Stage Choice",
+    "url": "https://www.cireqmontreal.com/wp-content/uploads/cahiers/01-2016-cah.pdf#page=43",
+    "locator": "代读 CIREQ 01-2016，§4.1 推论 1（PDF 页 12）、附录 B.4.3 例 7–8（PDF 页 43）",
+    "borrow": "首阶段传递的两阶段 T1SM 由二元选择和三循环上的选择决定。例 7 把任意长度的相邻淘汰链与反向总序结合，推断端点的第二阶段关系要看完整名单。",
+    "gap": "排除推论 1 对任意多轮的直接套用。例 7 的第一轮同时删点，二元表中每个相邻三元组都有循环。本文固定一张只翻一边的表，差落在指定名单。"
+  },
+  {
+    "title": "The computational complexity of rationalizing boundedly rational choice behavior",
+    "url": "https://www.sciencedirect.com/science/article/abs/pii/S0304406811000504",
+    "locator": "代读检索摘要，误命中",
+    "borrow": "排查计算复杂度的另一种问题。",
+    "gap": "判定一张已给定选择表能否由模型解释，与预先要读哪些表项才能区分隐藏顺序的终值不同。"
+  }
+]
