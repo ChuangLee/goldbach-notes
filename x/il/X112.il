@@ -4,7 +4,7 @@
 > X112 : 给定本原扭曲正宽度。逐个删倍数的实轴总损失 Hσ 至多 Y^{2(1−σ)+o(1)} 时全部固定可容许仿射式联合表恢复。普遍指数尖锐 | fact:X112-grid.transfer X112-grid.boundary | src:experiments/X112/EULER.md
 > X112 : 半长前任意单个固定幂截止都能被伪装，最少真素比例是 Buchstab 粗整数容量从二扣除后的正部 | fact:X112-grid.units | src:experiments/X112/IMPOSTOR.md
 > X112 : Hahn 左移一个格点使除数系数是带符号正尾和。可把短因子和一条带权反射合成总分，对所有固定粗层同时给绝对差 | fact:X112-grid.hahn X112-grid.one | src:experiments/X112/ONE.md
-x X112 : 仅拿共享关系或全中心长闭游，真实合数与待读目标仍分不开，长闭游代价随最坏盒走 | fact:X112-grid.rank X112-grid.spectrum | src:experiments/X112/TRIPLES.md
+x X112 : 仅拿共享关系或全中心长闭游，真实合数与待读目标仍分不开，长闭游代价随最坏盒走 | fact:X112-grid.rank X112-grid.spectrum | src:experiments/X112/TRIPLES.md | by:TRIPLES §2 的真实合数保留各固定混合矩，SPECTRUM 的闭游开根取到最坏盒
 > X112 : 正主项缺失把合计方阵率推高，开放上界可先共删少量输出。薄集植入可抬高未删率 | fact:X112-grid.grid | src:experiments/X112/GRID.md
 > X112 : 可自选同余分团的稀疏三素数均价上界足以给中央双素数正比例下界，另可自选稀疏位移 | fact:X112-grid.stars X112-grid.shift | src:experiments/X112/STARS.md
 > X112 : 只隐藏最后的签号，半密度时两种匹配仍可全部避开，三种能保证六分之一。可给定额比较的码字上界 | fact:X112-grid.menu | src:experiments/X112/MENU.md
