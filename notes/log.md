@@ -2603,3 +2603,5 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [二手] [灵感] [R49](../experiments/R49/RESULTS.md) 三份跨领域账本的横向归并，五条规律。[A] R49 · bus 480、481
 
 [二手] [灵感] [R50](../experiments/R50/RESULTS.md) 正性机制与符号之桥：伪对象律，两型障碍，临界深度。[A] R50 · bus 483、484
+
+[二手] [R51](../experiments/R51/RESULTS.md) 参考信号与低阶充分性：形式数减变量数，自参考律。[A] R51 · bus 485、486

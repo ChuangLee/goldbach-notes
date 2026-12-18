@@ -1,0 +1,102 @@
+{
+ "id": "R51-reference-order",
+ "date": "2026-12-17",
+ "question": "参考信号要多强；只看 k 阶统计量时低阶何时够用，跨领域是否同形",
+ "aliases": [
+  "reference signal",
+  "heavy atom",
+  "holography",
+  "self-calibration",
+  "closure phase",
+  "Kruskal",
+  "bispectrum",
+  "Hohenberg-Kohn",
+  "N-representability",
+  "dual distance",
+  "forms and variables",
+  "Linnik powers of two",
+  "参考信号",
+  "低阶"
+ ],
+ "queries": [
+  "reference signal strength rules across fields",
+  "when do low-order statistics determine an object"
+ ],
+ "targets": [
+  "rev:R0"
+ ],
+ "scope": "experiments/R51",
+ "next": "自由变量从哪里来：对象的对称性；奇偶世界的对偶距离",
+ "reading_log": {
+  "read": [],
+  "reused": [],
+  "pending": []
+ },
+ "facts": [
+  {
+   "id": "variables",
+   "relation": "lead",
+   "statement": "[二手] 难度由形式数减自由变量数决定；多一个变量使一般纤维平凡（相位恢复 1D→2D、两天线→三天线、二元→三元）。固定位移 Chowla 的变量来自伸缩对称，素数没有。",
+   "scope": "experiments/R51；两份账本经子代理",
+   "locator": "experiments/R51/order.md (c)(d)",
+   "sources": [
+    "il:0e0c27"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "jump",
+   "relation": "component",
+   "statement": "[二手] 二到三的跳跃：二次型有连续自同构群与谱理论，三线性型稳定子有限；唯一性与计算困难同时到来。",
+   "scope": "experiments/R51；两份账本经子代理",
+   "locator": "experiments/R51/order.md (d)",
+   "sources": [
+    "il:67feab"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "selfref",
+   "relation": "boundary",
+   "statement": "[二手] 自参考恢复除「未知量与参考一起动的对称」之外的一切；十三个可证失败同形，含筛法奇偶。",
+   "scope": "experiments/R51；两份账本经子代理",
+   "locator": "experiments/R51/reference.md (c)",
+   "sources": [
+    "il:4e41c9"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "mirror",
+   "relation": "analogy",
+   "statement": "[二手] 一个参考留下镜像，十九例；重原子能量律与两素数小弧多出的 log 同形。",
+   "scope": "experiments/R51；两份账本经子代理",
+   "locator": "experiments/R51/reference.md (a)(b)(d)",
+   "sources": [
+    "il:90a0d0"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "duality",
+   "relation": "boundary",
+   "statement": "[二手] 存在却算不出的低阶映射只来自凸对偶，靠树、高斯、群轨道结构变显式，从不靠提高阶；盲纤维是线性码的陪集。",
+   "scope": "experiments/R51；两份账本经子代理",
+   "locator": "experiments/R51/order.md (b)(e)",
+   "sources": [
+    "il:230f4a"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  }
+ ]
+}
