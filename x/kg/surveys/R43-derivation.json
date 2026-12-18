@@ -1,0 +1,68 @@
+{
+ "id": "R43-derivation",
+ "date": "2026-12-17",
+ "question": "整数上的导数能否让加法看见奇偶；残差中有结构的份额",
+ "aliases": [
+  "arithmetic derivative",
+  "Leibniz",
+  "Pasten",
+  "no derivation on Z",
+  "one-body share",
+  "算术导数"
+ ],
+ "queries": [
+  "Pasten arithmetic derivatives abc"
+ ],
+ "targets": [
+  "rev:R0"
+ ],
+ "scope": "experiments/R43；Pasten 两文经子代理读全文",
+ "next": "k 条哥猜等式上同时可加的导数的最小范数",
+ "reading_log": {
+  "read": [],
+  "reused": [],
+  "pending": []
+ },
+ "facts": [
+  {
+   "id": "rigid",
+   "relation": "boundary",
+   "statement": "[证过] Z 上同时可加并满足 Leibniz 的映射恒零；万有 Leibniz 映射取 ψ(ξ_p)=p 得 nΩ(n)，奇偶性是对数导数的线性泛函 mod 2。",
+   "scope": "experiments/R43",
+   "locator": "experiments/R43/RESULTS.md §1",
+   "sources": [
+    "paper:R43-laniewski-muller",
+    "paper:R43-pasten-text"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "empty",
+   "relation": "rejected",
+   "statement": "[二手] Pasten 定理 3.3 在 p+q=N 上无内容（rad>N）；ABC 型导数不给奇偶信息。",
+   "scope": "experiments/R43",
+   "locator": "arXiv:2106.16165 Thm 3.3, Lemma 4.1",
+   "sources": [
+    "paper:R43-pasten-text"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "share",
+   "relation": "lead",
+   "statement": "[数值] 残差方差在模 q≤255 的类函数上的份额 0.198，每 e 倍 +0.03，外推 √X 处 0.26；Cramér 世界为 0。",
+   "scope": "experiments/R43",
+   "locator": "experiments/R43/share-22.json",
+   "sources": [
+    "il:58be57"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  }
+ ]
+}
