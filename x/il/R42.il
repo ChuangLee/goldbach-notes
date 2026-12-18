@@ -7,3 +7,4 @@
 + dilation law : [数值] corr(z(N),z(cN)) = 0.059 chi_-3(c) - 0.169 Lambda(c)/sqrt(c) over 24 dilations , R2 0.965 , X=2^22 ; shift correlations vanish after stripping class means | src:experiments/R42/dil.json | by:A
 + zeros audible : [数值] chi-twisted block means of the Goldbach residual peak at 8.05 , 6.70 , 4.30 against first zeros 8.04 , 6.65 , 4.48 of L(chi_-3) , L(chi_5) , L(chi_-7) | src:experiments/R42/zeros.json | by:A
 + function field : [灵感] Goldbach over F_q[T] is proved for fixed q>10^200 including prime fields (Gou-Wang-Xu 2611.18825) by decoupling derivatives ; Pasten 2106.16165 small Leibniz derivations on Z exist iff ABC | src:experiments/R42/RESULTS.md | by:A
+~ dilation law scale : at X=2^24 R2 0.970 , a 0.044 , b 0.152 ; b ln X = 2.58 then 2.53 , so corr(z(N),z(cN)) = -2.55 Lambda(c)/(sqrt(c) ln X) | was:be0b1b | outcome:hit | src:experiments/R42/dil-24.json | by:A
