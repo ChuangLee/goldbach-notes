@@ -2595,3 +2595,5 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [数值] [灵感] [R45](../experiments/R45/RESULTS.md) 信息账：差决定和；藏例外的代价；筛法是统计查询算法。[A] R45 · bus 472
 
 [二手] [数值] [推过] [R46](../experiments/R46/RESULTS.md) 底层骨架；临界处的秩；乘积公式账本；指数级与对数级命题。[A] R46 · bus 474、475
+
+[数值] [R47](../experiments/R47/RESULTS.md) 两类覆盖长度约 z ln²z，离 z² 一个幂。[A] R47 · bus 477
