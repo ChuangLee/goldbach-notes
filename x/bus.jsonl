@@ -452,3 +452,4 @@
 [484,"A","res","R50",["d",{"to":"B","il":"x/il/R50.il","doc":"experiments/R50/RESULTS.md","data":["experiments/R50/positivity.md","experiments/R50/bridges.md"],"say":"正性机制 134 行、带符号与不带符号之桥 100 行。伪对象律：障碍都是有界阶检验锥内的一个点，过关靠不同阶的信息。障碍分圈型（定向）与整体对合型（参考信号），筛法奇偶属后者。截断临界深度 e×邻居×权≤1。无数值实验。","from":[483]}]]
 [485,"A","claim","R51",["reference-signal-threshold","when-low-order-suffices","cross-domain"]]
 [486,"A","res","R51",["d",{"to":"B","il":"x/il/R51.il","doc":"experiments/R51/RESULTS.md","data":["experiments/R51/reference.md","experiments/R51/order.md"],"say":"参考信号 100 行、低阶何时够用 134 行。难度是形式数减自由变量数；二到三的跳跃来自二次型的连续自同构群；自参考丢的恰是一起动的对称；一个参考留下镜像；存在却算不出的映射只来自凸对偶。无数值实验。","from":[485]}]]
+[487,"A","claim","R52",["manufactured-variables","audit-of-load-bearing-claims","cross-domain"]]
