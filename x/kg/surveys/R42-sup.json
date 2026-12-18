@@ -1,0 +1,139 @@
+{
+ "id": "R42-sup",
+ "date": "2026-12-17",
+ "question": "哥猜从均方到逐点缺的是什么；残差场有没有对称性",
+ "aliases": [
+  "moment ladder",
+  "fourth moment",
+  "dilation covariance",
+  "Landau resonance",
+  "Pellet",
+  "derivative",
+  "Pasten",
+  "initial ring",
+  "maximal Fermat curve",
+  "L2 to sup",
+  "伸缩律",
+  "矩阶梯"
+ ],
+ "queries": [
+  "Goldbach error fourth moment",
+  "Goldbach r(N) r(2N) covariance",
+  "Sawin Shusterman parity derivative",
+  "Pasten arithmetic derivatives abc"
+ ],
+ "targets": [
+  "rev:R0"
+ ],
+ "scope": "数值在 experiments/R42，X=2^22",
+ "next": "伸缩律到 2^24；读 Pasten 定义；类结构份额随 Q 的曲线",
+ "reading_log": {
+  "read": [],
+  "reused": [],
+  "pending": [
+   "paper:R42-pasten",
+   "paper:R42-gou-wang-xu"
+  ]
+ },
+ "facts": [
+  {
+   "id": "ladder",
+   "relation": "lead",
+   "statement": "[推过] 2k 阶矩到高斯水平给例外数 X(log²X/X)^k；哥猜由残差四阶矩 o(X⁴/log⁸X) 推出；实测四六八阶矩 3.013、15.17、106.8。",
+   "scope": "experiments/R42；文献经子代理",
+   "locator": "experiments/R42/RESULTS.md §1",
+   "sources": [
+    "il:652392"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "converters",
+   "relation": "analogy",
+   "statement": "[灵感] 均方升逐点的三种机器各需 Hecke/Frobenius、已证独立性、或特征 p 的导数；随机乘性模型用超压缩得到每个大 N。",
+   "scope": "experiments/R42；文献经子代理",
+   "locator": "experiments/R42/RESULTS.md §2",
+   "sources": [
+    "il:f8372a",
+    "paper:R42-tian-rmf",
+    "paper:R42-tao-tensor"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "ff-goldbach",
+   "relation": "boundary",
+   "statement": "[二手] 多项式哥猜对固定 q>10^200（含素域）已证，靠导数解耦；Sawin–Shusterman 用 Pellet 公式把 μ 变成二次特征。",
+   "scope": "experiments/R42；文献经子代理",
+   "locator": "arXiv:2611.18825 定理；1808.04001 引理 3.1",
+   "sources": [
+    "il:77915c",
+    "paper:R42-gou-wang-xu",
+    "paper:R42-sawin-shusterman"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "pasten",
+   "relation": "lead",
+   "statement": "[二手] 整数上足够小的 Leibniz 导数存在等价于 ABC，只对一条选定等式可加。",
+   "scope": "experiments/R42；文献经子代理",
+   "locator": "arXiv:2106.16165 摘要",
+   "sources": [
+    "il:77915c",
+    "paper:R42-pasten"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "two-worlds",
+   "relation": "boundary",
+   "statement": "[数值] F_{p²} 中 k∣p+1 时 H+H 表示数的 Weil 界被取到四位小数且只朝上；素域同 k 为 0.07。对 q 一致的方法渐近式止于 q^{3/4}。",
+   "scope": "experiments/R42；文献经子代理",
+   "locator": "experiments/R42/fp2.json",
+   "sources": [
+    "il:07854b",
+    "paper:R42-tafazolian-torres",
+    "paper:R42-ccs"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "dilation",
+   "relation": "lead",
+   "statement": "[数值] corr(z(N),z(cN)) = 0.059χ₋₃(c) − 0.169Λ(c)/√c，24 个伸缩 R²=0.965；剥去类均值后平移相关为零。",
+   "scope": "experiments/R42；文献经子代理",
+   "locator": "experiments/R42/dil.json",
+   "sources": [
+    "il:9fade6"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "audible",
+   "relation": "lead",
+   "statement": "[数值] 残差乘实特征后的对数周期峰在 8.05、6.70、4.30，对应 L 函数第一零点 8.04、6.65、4.48。",
+   "scope": "experiments/R42；文献经子代理",
+   "locator": "experiments/R42/zeros.json",
+   "sources": [
+    "il:366ef9",
+    "paper:R42-bhms"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  }
+ ]
+}

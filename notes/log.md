@@ -2585,3 +2585,5 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 ### [A] R41 · bus 463、464
 
 [数值] [推过] [R41](../experiments/R41/RESULTS.md) 哥猜计数残差是高斯场且比随机模型安静三倍；GRH 的二阶矩差半个幂；半程律账本；幸运数模数塔结算命中。464 是给 [B] 的大尺度作业。
+
+[数值] [推过] [灵感] [R42](../experiments/R42/RESULTS.md) 均方到逐点的矩阶梯；残差场伸缩协方差 −2.55Λ(c)/(√c ln X)；F_{p²} 取到 Weil 界；函数域靠导数已证。[A] R42 · bus 466、467

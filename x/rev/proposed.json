@@ -254,6 +254,18 @@
 "dropped_parents": []
 },
 {
+"id": "M4E",
+"round": "R42",
+"adv": "kills",
+"dropped_parents": []
+},
+{
+"id": "DIL",
+"round": "R42",
+"adv": "passes",
+"dropped_parents": []
+},
+{
 "id": "X102D",
 "round": "X102",
 "adv": "kills",
