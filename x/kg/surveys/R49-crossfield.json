@@ -1,0 +1,103 @@
+{
+ "id": "R49-crossfield",
+ "date": "2026-12-17",
+ "question": "存在性原理、随机最优却证不出的缺口、模糊相似，三份跨领域账本里重复出现的形状",
+ "aliases": [
+  "existence principle",
+  "TFNP",
+  "PPA",
+  "bounded arithmetic",
+  "random heuristic gap",
+  "factor two exponent",
+  "algebraic closure",
+  "signed count",
+  "Kasteleyn",
+  "phase problem",
+  "direct methods",
+  "mute sign",
+  "跨领域",
+  "存在原理"
+ ],
+ "queries": [
+  "TFNP classes existence principles",
+  "heuristic versus proved bound gaps",
+  "phase problem sign recovery"
+ ],
+ "targets": [
+  "rev:R0"
+ ],
+ "scope": "experiments/R49",
+ "next": "筛权的定向；三重符号乘积的正性偏置",
+ "reading_log": {
+  "read": [],
+  "reused": [],
+  "pending": []
+ },
+ "facts": [
+  {
+   "id": "closure",
+   "relation": "lead",
+   "statement": "[二手] 解集有代数封闭性处：有显式存在证明且随机模型出错；无封闭性处：只有计数取正且随机模型未被推翻。25 条失败启发中 11 条是结构胜随机，反向 0 条。",
+   "scope": "experiments/R49；三份账本经子代理",
+   "locator": "experiments/R49/RESULTS.md 规律1",
+   "sources": [
+    "il:883677"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "signed",
+   "relation": "analogy",
+   "statement": "[灵感] 各领域的存在原理给出的都是带符号或奇偶的计数；不带符号的计数靠定向使符号一致。",
+   "scope": "experiments/R49；三份账本经子代理",
+   "locator": "experiments/R49/RESULTS.md 规律2",
+   "sources": [
+    "il:db05b3"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "two",
+   "relation": "boundary",
+   "statement": "[二手] 18 条已闭合缺口无一靠磨细二阶矩或对偶；靠形变到可解模型、新不变量、多项式方法、外来构造。",
+   "scope": "experiments/R49；三份账本经子代理",
+   "locator": "experiments/R49/gaps.md 末节",
+   "sources": [
+    "il:6b8914"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "bare",
+   "relation": "boundary",
+   "statement": "[二手] 搜索复杂性类以电路为输入；裸整数问题无黑箱版本，存在原理与预言机分离都不适用。",
+   "scope": "experiments/R49；三份账本经子代理",
+   "locator": "experiments/R49/existence.md (b)",
+   "sources": [
+    "il:d5fd29"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "mute",
+   "relation": "analogy",
+   "statement": "[灵感] 被偶测量消掉的符号靠非偶参考或正性先验下三重符号乘积的偏置恢复。",
+   "scope": "experiments/R49；三份账本经子代理",
+   "locator": "experiments/R49/resemblances.md (a)(c)",
+   "sources": [
+    "il:878514"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  }
+ ]
+}

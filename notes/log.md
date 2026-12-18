@@ -2599,3 +2599,5 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [数值] [R47](../experiments/R47/RESULTS.md) 两类覆盖长度约 z ln²z，离 z² 一个幂。[A] R47 · bus 477
 
 [数值] [推过] [R48](../experiments/R48/RESULTS.md) 覆盖的信息预算：π(L)·s ≈ ln M。[A] R48 · bus 478
+
+[二手] [灵感] [R49](../experiments/R49/RESULTS.md) 三份跨领域账本的横向归并，五条规律。[A] R49 · bus 480、481
