@@ -1,0 +1,91 @@
+{
+ "id": "R62-negative-definitions",
+ "date": "2026-12-18",
+ "question": "否定地定义的对象何时获得正把手；素数的把手与反射 n→N−n 的相容性",
+ "aliases": [
+  "negative definition",
+  "complement",
+  "positive handle",
+  "holes quasiparticle",
+  "thymic selection",
+  "negative selection",
+  "coNP",
+  "inductive counting",
+  "Babinet",
+  "Alexander duality",
+  "quadratic non-residue Goldbach",
+  "Jacobsthal",
+  "Pellet formula",
+  "Newhouse thickness",
+  "否定定义",
+  "正把手",
+  "胸腺"
+ ],
+ "queries": [
+  "negatively defined objects positive handle"
+ ],
+ "targets": [
+  "rev:R0"
+ ],
+ "scope": "experiments/R62",
+ "next": "筛看不见的扰动空间的维数；按密度归一的多尺度厚度",
+ "reading_log": {
+  "read": [],
+  "reused": [],
+  "pending": []
+ },
+ "facts": [
+  {
+   "id": "easy",
+   "relation": "lead",
+   "statement": "[灵感] 补集容易的两个条件：精确计数加唯一见证路径，或稀疏独立的排除。",
+   "scope": "experiments/R62；经子代理",
+   "locator": "experiments/R62/negative.md (b)",
+   "sources": [
+    "il:d75f31"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "repl",
+   "relation": "lead",
+   "statement": "[灵感] 把手对实际施行的运算原生则取代，对定义运算原生则装饰。",
+   "scope": "experiments/R62；经子代理",
+   "locator": "experiments/R62/negative.md (c)",
+   "sources": [
+    "il:bf0be3"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "refl",
+   "relation": "boundary",
+   "statement": "[二手] 素数十四种把手里与反射相容的只有 Λ 的 Fourier 侧、Ramanujan 展开与 Legendre 计数；非剩余的二元哥猜是恒等式。",
+   "scope": "experiments/R62；经子代理",
+   "locator": "experiments/R62/negative.md (d)",
+   "sources": [
+    "il:01fcbf"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "thymus",
+   "relation": "analogy",
+   "statement": "[二手] 胸腺是被理论化的筛，问覆盖、洞、险些失败者与稳健决策。",
+   "scope": "experiments/R62；经子代理",
+   "locator": "experiments/R62/negative.md (e)",
+   "sources": [
+    "il:d70866"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  }
+ ]
+}

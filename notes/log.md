@@ -2632,3 +2632,5 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [二手] [推过] [R60](../experiments/R60/RESULTS.md) 指定点上的非零性；删除检验；筛是 Euler 示性数。[A] R60 · bus 505、506
 
 [二手] [推过] [证过] [R61](../experiments/R61/RESULTS.md) 带符号和提升成秩；筛的同调语言；奇偶即补对偶的符号。[A] R61 · bus 507、508
+
+[二手] [灵感] [R62](../experiments/R62/RESULTS.md) 否定定义的对象与正把手；把手对反射的相容性；胸腺筛。[A] R62 · bus 509、510
