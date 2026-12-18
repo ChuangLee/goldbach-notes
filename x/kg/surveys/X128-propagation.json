@@ -1,0 +1,478 @@
+{
+ "id": "X128-propagation",
+ "date": "2026-12-18",
+ "question": "一个例外发生以后，什么迫使它在别处也留下痕迹。",
+ "targets": [
+  "X128"
+ ],
+ "aliases": [
+  "二元哥德巴赫",
+  "Bernoulli avoidance",
+  "renewal domination",
+  "有偏正规集",
+  "runs of zeros",
+  "monochromatic sums",
+  "block factor",
+  "交替禁位",
+  "三蛙合唱",
+  "旋量属"
+ ],
+ "queries": [
+  "normal sets sumset syndetic missing consecutive sums Belkaïr",
+  "prime sumset density Vinogradov k-tuple affine prime forms exceptional set",
+  "Feller success runs avoidance coupling Bernoulli r steps renewal stochastic domination Shearer",
+  "one-dependent two-block factor coloring bipartite percolation alternating XOR",
+  "ternary quadratic forms anti-exceptional Hanke",
+  "chorus frog latency two banks oscillator chimera"
+ ],
+ "scope": "两种单向统计分别记录是否允许额外读取未标记的反射真素位。原文复读和分路代读分别记卡。未确认首创范围。",
+ "next": "一条坏行能否自己指定邻行。非连续窗 0,1,3 的最早反例。两只钟各自决定干预时长后的行为。",
+ "reading_log": {
+  "read": [
+   "paper:X128-adj-hanke",
+   "paper:X128-adj-schulze",
+   "paper:X128-adj-mobius",
+   "paper:X128-join-angel",
+   "paper:X128-join-bates",
+   "paper:X128-join-liggett",
+   "paper:X128-join-spinka",
+   "paper:X128-join-martin",
+   "paper:X128-renewal-feller",
+   "paper:X128-renewal-mathieu",
+   "paper:X128-renewal-temmel",
+   "paper:X128-renewal-comb",
+   "paper:X128-renewal-history",
+   "paper:X128-prior-ford",
+   "paper:X128-prior-bft",
+   "paper:X128-prior-martin",
+   "paper:X128-prior-reilly",
+   "paper:X128-prior-matomaki",
+   "paper:X128-prior-alsetri",
+   "paper:X128-prior-aquila",
+   "paper:X128-prior-liliu",
+   "paper:X128-obs-chorus",
+   "paper:X128-obs-chimera",
+   "paper:X128-obs-chemical",
+   "paper:X128-tt",
+   "paper:X128-gt",
+   "paper:X128-sieve",
+   "paper:X128-vin",
+   "paper:X128-bin",
+   "paper:X128-mc",
+   "paper:X128-walk",
+   "paper:X128-earlier",
+   "paper:X128-bound",
+   "paper:X128-run",
+   "paper:X128-down",
+   "paper:X128-shear",
+   "paper:X128-blocks",
+   "paper:X128-normal",
+   "paper:X128-normgen",
+   "paper:X128-energy",
+   "paper:X128-hanke",
+   "paper:X128-frog",
+   "paper:X128-mis",
+   "paper:X128-bft",
+   "paper:X128-martin"
+  ],
+  "reused": [
+   "paper:R46-zhihu-atg"
+  ],
+  "pending": [
+   "paper:X128-bases",
+   "paper:X128-except",
+   "paper:X128-depend",
+   "paper:X128-percol",
+   "paper:X128-monotone"
+  ]
+ },
+ "facts": [
+  {
+   "id": "agenda",
+   "relation": "lead",
+   "grade": "灵感",
+   "statement": "一行全空后，什么会迫使另一行也留下能被量出的偏差。单次反射只有一个搭档，两次跨中心反射才走向邻居。",
+   "locator": "x/kg/research-X128.md",
+   "sources": [
+    "kg:research-X128",
+    "paper:R46-zhihu-atg",
+    "bus:482",
+    "bus:488",
+    "bus:490",
+    "bus:491",
+    "bus:493",
+    "fact:X127-return.clocks"
+   ]
+  },
+  {
+   "id": "delete",
+   "relation": "implied",
+   "grade": "推过",
+   "statement": "指定翻倍增长的偶数序列可以在相对密度一的真素子集中永远漏掉。任意固定阶正斜率元组损失至多 x(loglog x)^(k+1)/log^(k+1)x 乘常数，同一集三元和最终覆盖全部奇数。",
+   "locator": "experiments/X128/challenge/RESULTS.md 与 RESULTS.md §一",
+   "sources": [
+    "kg:research-X128",
+    "paper:X128-sieve",
+    "paper:X128-vin"
+   ],
+   "map": {
+    "via": "删除较大搭档，在每个受损窗多筛 N−L_i 为素。Ford 定理 2.5 取 k+1，判别式至多多项式。单式得相对密度一，套 Shao 定理 1.1。",
+    "from": [
+     "paper:X128-sieve",
+     "paper:X128-vin"
+    ]
+   }
+  },
+  {
+   "id": "known",
+   "relation": "boundary",
+   "grade": "推过",
+   "statement": "局部密度保证几乎处处与预选稀疏序列漏和相容。固定系数元组和移动反射区别在参数及方向。",
+   "locator": "experiments/X128/challenge/RESULTS.md 取舍",
+   "sources": [
+    "kg:research-X128",
+    "paper:X128-bin",
+    "paper:X128-martin",
+    "paper:X128-prior-martin",
+    "paper:X128-prior-alsetri",
+    "paper:X128-prior-aquila",
+    "paper:X128-prior-liliu",
+    "paper:X128-prior-matomaki",
+    "paper:X128-energy"
+   ]
+  },
+  {
+   "id": "model",
+   "relation": "local",
+   "grade": "推过",
+   "statement": "独立抽粗数加删大搭档传递多项式位移的平移主尺度。批量指定和二色异色可用同余类二分。",
+   "locator": "experiments/X128/challenge/RESULTS.md",
+   "sources": [
+    "kg:research-X128",
+    "paper:X128-prior-ford",
+    "paper:X128-prior-bft",
+    "paper:X128-bft"
+   ],
+   "contrast": {
+    "via": "随机筛和抽粗数给不同表。对后者分段用筛法基本引理。",
+    "delta": "给抽样表预先指定漏和。二色版在真表上重排分量。",
+    "test": "逐次约束新增搭档，对照未删表的位移上界。",
+    "from": [
+     "paper:X128-prior-ford",
+     "paper:X128-prior-bft",
+     "paper:X128-bft"
+    ]
+   }
+  },
+  {
+   "id": "single",
+   "relation": "implied",
+   "grade": "推过",
+   "statement": "允许读色式正负斜率混合，只排除两条读色式的和恒为指定坏数。充分稀疏的全体指定偶数可在一张半密度真素标记表里都没有红红表示。",
+   "locator": "x/kg/research-X128.md",
+   "sources": [
+    "kg:research-X128",
+    "paper:X128-mc"
+   ],
+   "map": {
+    "via": "按目标配对独立定向分红蓝，单个参数碰撞与阶段旧点只改对数级行，有界差分合并全部多项式个表。",
+    "from": [
+     "paper:X128-mc"
+    ]
+   }
+  },
+  {
+   "id": "walk",
+   "relation": "implied",
+   "grade": "推过",
+   "statement": "两条独立币流的相邻禁位在临界 p=1/3 的可行构造已有。Bates–Sauermann 的人数界取两人仍允许 p=.35。",
+   "locator": "experiments/X128/PATH.md 第一段",
+   "sources": [
+    "kg:research-X128",
+    "paper:X128-walk",
+    "paper:X128-bound",
+    "paper:X128-join-angel",
+    "paper:X128-join-bates",
+    "paper:X128-earlier"
+   ],
+   "map": {
+    "via": "三点带环 s=1/3 的逐轮耦合只记一个顶点。定义 3.1 令 i=1,j=2，下一步为第一列。",
+    "from": [
+     "paper:X128-walk",
+     "paper:X128-bound",
+     "paper:X128-join-angel",
+     "paper:X128-join-bates",
+     "paper:X128-earlier"
+    ]
+   }
+  },
+  {
+   "id": "runs",
+   "relation": "implied",
+   "grade": "推过",
+   "statement": "连续 r 个禁位的等密度必要界 p≤1/(r+1)。不同密度 a,b 时 q=1−a,t=1−b，须 t^r≥a∑q^j t^(r−1−j)。",
+   "locator": "experiments/X128/PATH.md 与 challenge/JOIN.md",
+   "sources": [
+    "kg:research-X128",
+    "paper:X128-run",
+    "paper:X128-renewal-feller"
+   ],
+   "map": {
+    "via": "取 Feller 成功率 q，首段无连续 r 成功的指数底为 1/x。要求 1/x≤t，代入 (7.9)。",
+    "from": [
+     "paper:X128-run",
+     "paper:X128-renewal-feller"
+    ]
+   }
+  },
+  {
+   "id": "feedback",
+   "relation": "local",
+   "grade": "推过",
+   "statement": "上述不等式也充分。只记已发答声的条件尾零分布，窗口合格才以 b/e 接受。",
+   "locator": "experiments/X128/challenge/JOIN.md",
+   "sources": [
+    "kg:research-X128",
+    "paper:X128-down",
+    "paper:X128-shear",
+    "paper:X128-join-liggett",
+    "paper:X128-join-spinka",
+    "paper:X128-renewal-mathieu"
+   ],
+   "contrast": {
+    "via": "零串给必要界，却不能直接用向下 FKG。Shearer 只计不重叠的模式终点。",
+    "delta": "让每个窗口都可用，条件量在连续拒绝史后达到下界。",
+    "test": "rails.py 用有理数枚举 r 从 1 到 4 的全部五位输出，固定接受率使临界 r=2 两次连答率 1/6。",
+    "from": [
+     "paper:X128-down",
+     "paper:X128-shear",
+     "paper:X128-join-liggett",
+     "paper:X128-join-spinka",
+     "paper:X128-renewal-mathieu"
+    ]
+   }
+  },
+  {
+   "id": "renewal",
+   "relation": "boundary",
+   "grade": "推过",
+   "statement": "全类随机支配、几何长度区间及逐点条件下界的前提各异。不能只对齐交替游程的长度。",
+   "locator": "experiments/X128/challenge/JOIN.md",
+   "sources": [
+    "kg:research-X128",
+    "paper:X128-join-martin",
+    "paper:X128-renewal-temmel",
+    "paper:X128-renewal-comb",
+    "paper:X128-renewal-history"
+   ]
+  },
+  {
+   "id": "normal",
+   "relation": "local",
+   "grade": "推过",
+   "statement": "固定 d，所有 p 正规集中二重和补集可反复出现的 d 等差段最长为 floor((1−p)/p)。",
+   "locator": "experiments/X128/PATH.md 末节",
+   "sources": [
+    "kg:research-X128",
+    "paper:X128-normal",
+    "paper:X128-prior-reilly",
+    "paper:X128-normgen",
+    "fact:X128-propagation.feedback"
+   ],
+   "contrast": {
+    "via": "海报的单个漏点与随机模型参照。上界以所有起点读固定间距词。",
+    "delta": "多列、偏币和任意固定间距，要求一个集合的每个前缀都合乎极限频率。",
+    "test": "两列分进极稀疏的反射块，中央留空，超界用首个有限串。",
+    "from": [
+     "paper:X128-normal",
+     "paper:X128-prior-reilly",
+     "paper:X128-normgen"
+    ]
+   }
+  },
+  {
+   "id": "rich",
+   "relation": "implied",
+   "grade": "推过",
+   "statement": "存在同一 N=12u+4,d=12v，任意固定长度的两岸全素链和 N+d+4 的表示可同时超过 T^.9。",
+   "locator": "experiments/X128/RESULTS.md 式 (2)",
+   "sources": [
+    "kg:research-X128",
+    "paper:X128-tt",
+    "paper:X128-gt"
+   ],
+   "map": {
+    "via": "固定 K，在 u,v,a,b 的正体积盒取 2K+2 形，去掉高次幂，按 N,d 平均两表行数的乘积，再随 K 选尺度。",
+    "from": [
+     "paper:X128-tt",
+     "paper:X128-gt"
+    ]
+   }
+  },
+  {
+   "id": "rails",
+   "relation": "local",
+   "grade": "推过",
+   "statement": "同一列 N,d 和同一检验下，N 与 N+d 双漏的最高保留率是 1/3，第二个目标再加 4 时是 1/2。r 个连续 d 步目标为 1/(r+1)。",
+   "locator": "experiments/X128/RESULTS.md §二",
+   "sources": [
+    "kg:research-X128",
+    "paper:X128-tt",
+    "paper:X128-mc",
+    "paper:X128-walk",
+    "paper:X128-bin",
+    "fact:X128-propagation.rich",
+    "fact:X128-propagation.feedback"
+   ],
+   "contrast": {
+    "via": "两列在真实地址对齐，无色原始素数条件容许反向，标记词同向。模 3 直接拆边。",
+    "delta": "同一 N 下比较两个目标组，阶数固定的所有仿射标记词到根号乘对数精度，任选充分晚的阶段。",
+    "test": "rails.json 两组临界构造。第一张表 166 个已标反点与 74 个 00 窗，推出至少 92 个有序表示。",
+    "from": [
+     "paper:X128-tt",
+     "paper:X128-mc",
+     "paper:X128-walk",
+     "paper:X128-bin"
+    ]
+   }
+  },
+  {
+   "id": "echo",
+   "relation": "local",
+   "grade": "推过",
+   "statement": "独立出席的真素底表两和全异色，单侧独立公平的临界出席率是 1/2。临界对任意合格染色，同侧两出席者的颜色异同几乎完全恢复中间出席。",
+   "locator": "experiments/X128/ECHO.md",
+   "sources": [
+    "kg:research-X128",
+    "paper:X128-blocks",
+    "paper:X128-tt",
+    "paper:X128-mc"
+   ],
+   "contrast": {
+    "via": "两位函数造出席币，同一侧看不同币对，异色约束只对两端出席的边生效。",
+    "delta": "在同一抽样表续接各尺度，并把上界取等改为对所有染色的读出式。",
+    "test": "每个真实三点窗，三点出席包含于两端出席同色。两者行数分别约 δ³L 和 δ²L/2。",
+    "from": [
+     "paper:X128-blocks",
+     "paper:X128-tt",
+     "paper:X128-mc"
+    ]
+   }
+  },
+  {
+   "id": "data",
+   "relation": "local",
+   "grade": "数值",
+   "statement": "8192 个二进路径上的两侧 4096 词各出现两次。三组真素地址上，恢复出席错 0/944，同址重抽颜色错 483/944，步长加 12 错 212/430。",
+   "locator": "experiments/X128/echo.json",
+   "sources": [
+    "kg:research-X128",
+    "paper:X128-blocks"
+   ],
+   "contrast": {
+    "via": "枚举二位函数及其单侧频率。",
+    "delta": "比较改地址和改色两种解除约束的方式。",
+    "test": "echo.py 的 exact 和三个固定种子。",
+    "from": [
+     "paper:X128-blocks"
+    ]
+   }
+  },
+  {
+   "id": "desc",
+   "relation": "implied",
+   "grade": "推过",
+   "statement": "Q₂ 漏 1 和所有模 6 余 5 的素数平方。奇 m 模 3 余 2 时每个解都能缩回一个惰性素因子，按公共因子容斥。",
+   "locator": "experiments/X128/analogue/RESULTS.md",
+   "sources": [
+    "kg:research-X128",
+    "paper:X128-hanke",
+    "paper:X128-adj-hanke",
+    "paper:X128-adj-schulze",
+    "paper:X128-adj-mobius"
+   ],
+   "map": {
+    "via": "Hanke 例子给漏平方。uv=3(b²+3c²)，惰性素数在乘积中为偶次，模 3 余 2 的一端必有此类奇次因子，故两端整除。",
+    "from": [
+     "paper:X128-hanke",
+     "paper:X128-adj-hanke",
+     "paper:X128-adj-schulze",
+     "paper:X128-adj-mobius"
+    ]
+   }
+  },
+  {
+   "id": "desctest",
+   "relation": "local",
+   "grade": "数值",
+   "statement": "644 行中 173 个有解的余 2 地址全继承。同条件真素异对里两端大于三的 10499 对加约束后全灭。",
+   "locator": "experiments/X128/analogue/descent.json",
+   "sources": [
+    "kg:research-X128",
+    "paper:X128-hanke"
+   ],
+   "contrast": {
+    "via": "把同一必要条件拿到 p+q=2m 测试。",
+    "delta": "异素数无法让共同因子缩回。",
+    "test": "另一个余类 9657 对全通过。",
+    "from": [
+     "paper:X128-hanke"
+    ]
+   }
+  },
+  {
+   "id": "voices",
+   "relation": "local",
+   "grade": "数值",
+   "statement": "五点合唱中两位听者交换接话顺序，两岸交换领唱。累计时钟只答两次第七声能分，归零时钟追答九次仍读到 1.00。",
+   "locator": "experiments/X128/observer/RESULTS.md",
+   "sources": [
+    "kg:research-X128",
+    "paper:X128-frog",
+    "paper:X128-obs-chorus",
+    "paper:X128-obs-chimera",
+    "paper:X128-obs-chemical"
+   ],
+   "contrast": {
+    "via": "借 Aihara 式 2.13 的两个谐波作相位脉冲。",
+    "delta": "两岸写入方式和听者的时间分辨率可改写历史。",
+    "test": "observer/run.json 交换时延、轮答、追答、千分之一失谐。",
+    "from": [
+     "paper:X128-frog",
+     "paper:X128-obs-chorus",
+     "paper:X128-obs-chimera",
+     "paper:X128-obs-chemical"
+    ]
+   }
+  },
+  {
+   "id": "other",
+   "relation": "boundary",
+   "grade": "灵感",
+   "statement": "未采用的加法基、例外集、有限依赖、路径取词、点数单调和误号资料。",
+   "locator": "x/kg/research-X128.md",
+   "sources": [
+    "kg:research-X128",
+    "paper:X128-bases",
+    "paper:X128-except",
+    "paper:X128-depend",
+    "paper:X128-percol",
+    "paper:X128-monotone",
+    "paper:X128-mis"
+   ]
+  },
+  {
+   "id": "next",
+   "relation": "lead",
+   "grade": "灵感",
+   "statement": "让两只钟自己决定何时停止接话，检查在各自生成的节奏里能否长期互相听不见。让一条坏行自己选择邻行，要求无需预借第二个例外。",
+   "locator": "x/kg/research-X128.md",
+   "sources": [
+    "kg:research-X128",
+    "fact:X128-propagation.echo",
+    "fact:X128-propagation.single",
+    "bus:491"
+   ]
+  }
+ ]
+}
