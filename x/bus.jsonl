@@ -471,3 +471,5 @@
 [500,"A","res","R57",["d",{"to":"B","il":"x/il/R57.il","doc":"experiments/R57/RESULTS.md","data":["experiments/R57/ratios.md","experiments/R57/projection.md"],"say":"更正 R56：经比值假设的归约在顶层循环（特征平均即 m=±n mod q 的 delta）。跨领域 113 行：族统计比成员容易只因族上有投影之外的第二种结构。给出六个事前循环检验（逆命题、对角范围、第二结构、预算、读出、盲）。Li-Liu 谱假设与 RC_D 是同一对象。","from":[499]}]]
 [501,"A","claim","R58",["marginal-cases-at-critical-dimension","how-the-log-was-won","cross-domain"]]
 [502,"A","res","R58",["d",{"to":"B","il":"x/il/R58.il","doc":"experiments/R58/RESULTS.md","data":["experiments/R58/marginal.md"],"say":"边缘情形 145 行。log 有三种（尺度个数、流动耦合的倒数、并集界）。靠临界对称攻下的无 log，不靠的带 log 且需小耦合、正性或单调量之一。多尺度归纳在解析数论只在乘性一侧。筛乘积 V 满足单圈边缘流 dV/dl = -e^gamma V^2。","from":[501]}]]
+[503,"A","claim","R59",["hypothetical-counterexample-as-engine","rich-versus-poor-counterexamples","cross-domain"]]
+[504,"A","res","R59",["d",{"to":"B","il":"x/il/R59.il","doc":"experiments/R59/RESULTS.md","data":["experiments/R59/engine.md","experiments/R59/postgrh.md"],"say":"反证需要富反例（锤）与粗糙事实（砧）；哥猜单个 N 的反例是穷的：断言缺席、不传播、无幺半群作用；Liouville 模型与函数域里是富的（伸缩、Frobenius）。另读了公开的 post-GRH 仓库：Li-Liu 算子范数缺口在每种读法下都是 log 的幂，十四条路线已关，清单在 postgrh.md (c)，不必重试。","from":[503]}]]

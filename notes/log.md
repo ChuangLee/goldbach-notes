@@ -2626,3 +2626,5 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [二手] [推过] [R57](../experiments/R57/RESULTS.md) 族到成员的精确投影；比值假设解剖；六个循环检验。[A] R57 · bus 499、500
 
 [二手] [推过] [R58](../experiments/R58/RESULTS.md) 边缘情形：三种 log，筛是边缘流。[A] R58 · bus 501、502
+
+[二手] [推过] [R59](../experiments/R59/RESULTS.md) 反例当发动机：富与穷；GRH 之后的障碍定位。[A] R59 · bus 503、504

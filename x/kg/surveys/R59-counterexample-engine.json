@@ -1,0 +1,101 @@
+{
+ "id": "R59-counterexample-engine",
+ "date": "2026-12-18",
+ "question": "假想反例何时能当发动机；哥猜反例为何是穷的；GRH 之后障碍的定位",
+ "aliases": [
+  "hypothetical counterexample",
+  "minimal criminal",
+  "Frey curve",
+  "amplification",
+  "tensor power trick",
+  "rich counterexample",
+  "poor counterexample",
+  "hammer and anvil",
+  "Hypothesis R",
+  "post-GRH",
+  "Li-Liu operator norm",
+  "closed routes",
+  "反例",
+  "锤与砧"
+ ],
+ "queries": [
+  "Goldbach arXiv December 2026"
+ ],
+ "targets": [
+  "rev:R0"
+ ],
+ "scope": "experiments/R59",
+ "next": "哪一种改写能让单个 N 的反例变富；近反例是否必然自相似",
+ "reading_log": {
+  "read": [],
+  "reused": [],
+  "pending": []
+ },
+ "facts": [
+  {
+   "id": "anvil",
+   "relation": "boundary",
+   "statement": "[二手] 反证需要富反例与粗糙事实；哥猜有后者无前者。",
+   "scope": "experiments/R59；经子代理",
+   "locator": "experiments/R59/engine.md (a)(b)",
+   "sources": [
+    "il:353d40"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "poor",
+   "relation": "lead",
+   "statement": "[灵感] 穷反例断言缺席，无运算闭合，无幺半群作用，不可向下自归约。",
+   "scope": "experiments/R59；经子代理",
+   "locator": "experiments/R59/engine.md (b)",
+   "sources": [
+    "il:a57dca"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "six",
+   "relation": "component",
+   "statement": "[二手] 使反例变富的六种改写。",
+   "scope": "experiments/R59；经子代理",
+   "locator": "experiments/R59/engine.md (b)",
+   "sources": [
+    "il:8f1c0d"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "oneN",
+   "relation": "boundary",
+   "statement": "[推过] 单个 N 的反例不传播；唯一可放大的形式是高阶矩，所缺的界更难。",
+   "scope": "experiments/R59；经子代理",
+   "locator": "experiments/R59/engine.md (c)",
+   "sources": [
+    "il:f485c6"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "postgrh",
+   "relation": "rejected",
+   "statement": "[二手] GRH 之后十四条路线已关；缺口在每种读法下都是 log 的幂。",
+   "scope": "experiments/R59；经子代理",
+   "locator": "experiments/R59/postgrh.md (c)",
+   "sources": [
+    "il:c29b63"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  }
+ ]
+}
