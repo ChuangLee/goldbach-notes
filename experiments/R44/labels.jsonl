@@ -1,0 +1,129 @@
+{"case": "Weil conjectures (RH over finite fields)", "object_type": "structured_class", "conclusion_type": "pointwise", "freedom": "no", "why": "every Frobenius eigenvalue of every variety; variety prescribed"}
+{"case": "Stepanov-Bombieri elementary RH for curves", "object_type": "structured_class", "conclusion_type": "bound", "freedom": "no", "why": "point-count bound for every curve over F_q"}
+{"case": "Ramanujan-Petersson for holomorphic forms", "object_type": "structured_class", "conclusion_type": "pointwise", "freedom": "no", "why": "every eigenform, every prime p; average known by Rankin-Selberg"}
+{"case": "Mordell conjecture", "object_type": "structured_class", "conclusion_type": "classification_or_structure", "freedom": "no", "why": "finiteness of rational points for every genus>=2 curve"}
+{"case": "Mordell-Lang", "object_type": "structured_class", "conclusion_type": "classification_or_structure", "freedom": "no", "why": "structure of rational points on subvarieties of abelian varieties"}
+{"case": "Fermat / modularity of semistable elliptic curves", "object_type": "structured_class", "conclusion_type": "classification_or_structure", "freedom": "yes", "why": "modularity equivalence; 3-5 switch and auxiliary primes chosen"}
+{"case": "Serre's modularity conjecture", "object_type": "structured_class", "conclusion_type": "classification_or_structure", "freedom": "yes", "why": "modularity of representations; switches primes and levels freely"}
+{"case": "Sato-Tate", "object_type": "structured_class", "conclusion_type": "bound", "freedom": "yes", "why": "equidistribution asymptotic; passes to freely chosen field extension"}
+{"case": "Fundamental lemma", "object_type": "structured_class", "conclusion_type": "classification_or_structure", "freedom": "yes", "why": "orbital integral identity; globalised into chosen Hitchin setting"}
+{"case": "Perfectoid tilting (weight-monodromy cases)", "object_type": "structured_class", "conclusion_type": "classification_or_structure", "freedom": "no", "why": "structural statement transferred canonically by tilting"}
+{"case": "Birch-Swinnerton-Dyer for analytic rank <= 1", "object_type": "structured_class", "conclusion_type": "classification_or_structure", "freedom": "yes", "why": "rank equality; auxiliary quadratic field and Kolyvagin primes chosen"}
+{"case": "Average rank of elliptic curves bounded", "object_type": "structured_class", "conclusion_type": "average", "freedom": "no", "why": "statement is an average over all curves"}
+{"case": "Catalan's conjecture", "object_type": "fixed", "conclusion_type": "classification_or_structure", "freedom": "no", "why": "one equation, no solutions; exponents prescribed"}
+{"case": "Linear forms in logarithms", "object_type": "structured_class", "conclusion_type": "bound", "freedom": "no", "why": "lower bound for every linear form in logarithms"}
+{"case": "Ax-Schanuel (exp 1971; j 2016; Shimura 2019; variations of Hodge structure 2019)", "object_type": "structured_class", "conclusion_type": "classification_or_structure", "freedom": "no", "why": "functional transcendence inequality for given period maps"}
+{"case": "Andre-Oort", "object_type": "structured_class", "conclusion_type": "classification_or_structure", "freedom": "no", "why": "structure of special-point closures in any Shimura variety"}
+{"case": "Uniform Mordell", "object_type": "structured_class", "conclusion_type": "bound", "freedom": "no", "why": "uniform count bound over all curves of a genus"}
+{"case": "Geometric Langlands (unramified, characteristic 0)", "object_type": "structured_class", "conclusion_type": "classification_or_structure", "freedom": "no", "why": "categorical equivalence for every reductive group"}
+{"case": "Milnor and Bloch-Kato conjectures", "object_type": "class", "conclusion_type": "classification_or_structure", "freedom": "yes", "why": "isomorphism for all fields; passes to chosen splitting extensions"}
+{"case": "Log-concavity of matroid invariants (Heron-Rota-Welsh)", "object_type": "class", "conclusion_type": "bound", "freedom": "no", "why": "inequalities for every matroid; matroid prescribed"}
+{"case": "Poincare and geometrisation", "object_type": "class", "conclusion_type": "classification_or_structure", "freedom": "no", "why": "classification of all closed 3-manifolds"}
+{"case": "Bieberbach conjecture", "object_type": "class", "conclusion_type": "bound", "freedom": "no", "why": "extremal coefficient bound over all univalent functions"}
+{"case": "Nash C^1 embedding and the h-principle", "object_type": "class", "conclusion_type": "existence", "freedom": "yes", "why": "constructs embedding with free choice of corrugations"}
+{"case": "Onsager conjecture (flexible side)", "object_type": "fixed", "conclusion_type": "existence", "freedom": "yes", "why": "constructs weak Euler solutions by convex integration"}
+{"case": "Navier-Stokes non-uniqueness of weak solutions", "object_type": "fixed", "conclusion_type": "existence", "freedom": "yes", "why": "constructs non-unique weak solutions freely"}
+{"case": "KAM theorem", "object_type": "class", "conclusion_type": "existence", "freedom": "yes", "why": "tori exist only on chosen Diophantine frequencies"}
+{"case": "Regularity structures (KPZ and singular SPDE)", "object_type": "class", "conclusion_type": "existence", "freedom": "no", "why": "solution theory for a class of singular equations"}
+{"case": "Kato square root problem", "object_type": "class", "conclusion_type": "classification_or_structure", "freedom": "no", "why": "domain identity for every elliptic operator"}
+{"case": "Carleson's theorem", "object_type": "class", "conclusion_type": "bound", "freedom": "yes", "why": "maximal bound for all L^2; exceptional sets discarded"}
+{"case": "Four colour theorem", "object_type": "class", "conclusion_type": "existence", "freedom": "yes", "why": "colouring for all planar graphs; minimal counterexample, chosen configurations"}
+{"case": "Kepler conjecture", "object_type": "fixed", "conclusion_type": "bound", "freedom": "no", "why": "extremal density in R^3; exact instance"}
+{"case": "Chromatic number of the plane >= 5", "object_type": "fixed", "conclusion_type": "existence", "freedom": "yes", "why": "constructs one witness graph in the plane"}
+{"case": "Mertens conjecture disproved", "object_type": "fixed", "conclusion_type": "existence", "freedom": "yes", "why": "existence of some x; height chosen by lattice reduction"}
+{"case": "Elementary proof of the prime number theorem", "object_type": "fixed", "conclusion_type": "bound", "freedom": "no", "why": "asymptotic for pi(x)"}
+{"case": "Vinogradov three primes (GRH removed)", "object_type": "fixed", "conclusion_type": "pointwise", "freedom": "no", "why": "every large odd N; almost-all version weaker"}
+{"case": "Vaughan and Heath-Brown identities", "object_type": "fixed", "conclusion_type": "classification_or_structure", "freedom": "no", "why": "exact identity for von Mangoldt"}
+{"case": "Large sieve", "object_type": "class", "conclusion_type": "bound", "freedom": "no", "why": "inequality for arbitrary sequences"}
+{"case": "Bombieri-Vinogradov", "object_type": "fixed", "conclusion_type": "average", "freedom": "no", "why": "average over moduli"}
+{"case": "Chen's theorem p + P2", "object_type": "fixed", "conclusion_type": "pointwise", "freedom": "no", "why": "every large even N, relaxed target P2"}
+{"case": "Goldbach exceptional set power saving", "object_type": "fixed", "conclusion_type": "average", "freedom": "no", "why": "almost-all even N statement"}
+{"case": "Primes x^2 + y^4", "object_type": "fixed", "conclusion_type": "bound", "freedom": "no", "why": "asymptotic count in one prescribed sequence"}
+{"case": "Primes x^3 + 2y^3", "object_type": "fixed", "conclusion_type": "bound", "freedom": "no", "why": "asymptotic count in one prescribed sequence"}
+{"case": "Level of distribution beyond 1/2 for fixed residue", "object_type": "fixed", "conclusion_type": "average", "freedom": "no", "why": "average over moduli for fixed residue"}
+{"case": "Bounded gaps between primes (Zhang)", "object_type": "fixed", "conclusion_type": "bound", "freedom": "yes", "why": "liminf gap bound; smooth moduli, unknown pair in tuple"}
+{"case": "Small gaps via Selberg weights (GPY)", "object_type": "fixed", "conclusion_type": "bound", "freedom": "yes", "why": "liminf gap ratio; unknown pair among tuple"}
+{"case": "Bounded gaps via multidimensional sieve (Maynard-Tao)", "object_type": "fixed", "conclusion_type": "bound", "freedom": "yes", "why": "liminf gap bound; pigeonhole among tuple members"}
+{"case": "Artin's conjecture with at most two exceptions", "object_type": "fixed", "conclusion_type": "average", "freedom": "yes", "why": "holds for all but two; choice among candidates"}
+{"case": "Ternary Goldbach for all odd N >= 7", "object_type": "fixed", "conclusion_type": "pointwise", "freedom": "no", "why": "every odd N>=7 exactly"}
+{"case": "Primes with a missing digit", "object_type": "fixed", "conclusion_type": "bound", "freedom": "no", "why": "asymptotic count in one prescribed set"}
+{"case": "Linear equations in primes of finite complexity", "object_type": "fixed", "conclusion_type": "bound", "freedom": "no", "why": "asymptotic count for prescribed systems in primes"}
+{"case": "Arithmetic progressions in primes", "object_type": "fixed", "conclusion_type": "existence", "freedom": "yes", "why": "existence of progressions; W-trick, dense model, subprogressions"}
+{"case": "Large gaps between primes (Erdos-Rankin)", "object_type": "fixed", "conclusion_type": "bound", "freedom": "yes", "why": "gap location free; random and covering choice"}
+{"case": "Multiplicative functions in short intervals", "object_type": "structured_class", "conclusion_type": "average", "freedom": "yes", "why": "almost all short intervals; restricts to typical integers"}
+{"case": "Logarithmically averaged two-point Chowla", "object_type": "fixed", "conclusion_type": "average", "freedom": "yes", "why": "log-averaged; entropy decrement picks a scale"}
+{"case": "Erdos discrepancy problem", "object_type": "class", "conclusion_type": "bound", "freedom": "yes", "why": "unbounded discrepancy for all sequences; witness d,n free"}
+{"case": "Holomorphic quantum unique ergodicity", "object_type": "structured_class", "conclusion_type": "pointwise", "freedom": "no", "why": "every eigenform; two methods cover, object prescribed"}
+{"case": "Duffin-Schaeffer conjecture", "object_type": "class", "conclusion_type": "average", "freedom": "yes", "why": "almost-every alpha criterion; passes to subgraphs"}
+{"case": "Zero density / large values of Dirichlet polynomials", "object_type": "class", "conclusion_type": "bound", "freedom": "no", "why": "large-value bound for Dirichlet polynomials"}
+{"case": "At least 1/3 of zeta zeros on the critical line", "object_type": "fixed", "conclusion_type": "bound", "freedom": "no", "why": "proportion of zeros on the line"}
+{"case": "Maximum of zeta on short intervals (Fyodorov-Hiary-Keating)", "object_type": "fixed", "conclusion_type": "average", "freedom": "no", "why": "almost all t statement"}
+{"case": "Kloosterman refinement / delta method (four squares, quaternary forms)", "object_type": "structured_class", "conclusion_type": "pointwise", "freedom": "no", "why": "every large n by quaternary forms; average easier"}
+{"case": "Equidistribution of integer points on spheres and CM points", "object_type": "fixed", "conclusion_type": "pointwise", "freedom": "no", "why": "every discriminant without Linnik's side condition"}
+{"case": "Burgess bound", "object_type": "fixed", "conclusion_type": "bound", "freedom": "no", "why": "character sum bound for short intervals"}
+{"case": "Exponential sums over small multiplicative subgroups", "object_type": "structured_class", "conclusion_type": "bound", "freedom": "no", "why": "sum bound for every small subgroup"}
+{"case": "Subconvexity for zeta (Weyl)", "object_type": "fixed", "conclusion_type": "bound", "freedom": "no", "why": "exponent for zeta on the line"}
+{"case": "Subconvexity for GL2 by amplification", "object_type": "structured_class", "conclusion_type": "bound", "freedom": "no", "why": "exponent for GL2 L-functions"}
+{"case": "Subconvexity for GL_n standard L-functions", "object_type": "structured_class", "conclusion_type": "bound", "freedom": "no", "why": "exponent for GL_n L-functions"}
+{"case": "Twin primes and Chowla over F_q[T]", "object_type": "fixed", "conclusion_type": "bound", "freedom": "no", "why": "asymptotic count over F_q[T], q constrained"}
+{"case": "Goldbach over F_q[T] for fixed q (2026 claim)", "object_type": "fixed", "conclusion_type": "pointwise", "freedom": "no", "why": "every polynomial of large degree, fixed q"}
+{"case": "Primality testing in P", "object_type": "fixed", "conclusion_type": "existence", "freedom": "yes", "why": "algorithm exists; auxiliary modulus r chosen freely"}
+{"case": "RH (project baseline)", "object_type": "fixed", "conclusion_type": "pointwise", "freedom": "no", "why": "every zero of zeta; density results weaker"}
+{"case": "GRH for Dirichlet L-functions (project baseline)", "object_type": "fixed", "conclusion_type": "pointwise", "freedom": "no", "why": "every zero of every Dirichlet L-function"}
+{"case": "ABC over number fields (project baseline)", "object_type": "fixed", "conclusion_type": "bound", "freedom": "no", "why": "inequality with finitely many exceptions per epsilon"}
+{"case": "Non-existence of Landau-Siegel zeros (project baseline)", "object_type": "fixed", "conclusion_type": "pointwise", "freedom": "no", "why": "every real character; all-but-one was known"}
+{"case": "Vinogradov mean value by efficient congruencing", "object_type": "fixed", "conclusion_type": "bound", "freedom": "no", "why": "mean value exponent"}
+{"case": "l^2 decoupling for the paraboloid", "object_type": "fixed", "conclusion_type": "bound", "freedom": "no", "why": "decoupling constant for the paraboloid"}
+{"case": "Vinogradov main conjecture, all degrees", "object_type": "fixed", "conclusion_type": "bound", "freedom": "no", "why": "mean value exponent, all degrees"}
+{"case": "Multilinear Kakeya", "object_type": "class", "conclusion_type": "bound", "freedom": "no", "why": "inequality for arbitrary transversal tube families"}
+{"case": "Kakeya over finite fields", "object_type": "class", "conclusion_type": "bound", "freedom": "no", "why": "size bound for every Kakeya set"}
+{"case": "Erdos distinct distances", "object_type": "class", "conclusion_type": "bound", "freedom": "no", "why": "lower bound over all planar point sets"}
+{"case": "Kakeya in R^3", "object_type": "class", "conclusion_type": "bound", "freedom": "yes", "why": "dimension bound; refinement to subsets across scales"}
+{"case": "Furstenberg set conjecture in the plane", "object_type": "class", "conclusion_type": "bound", "freedom": "yes", "why": "dimension bound; passes to uniform subsets"}
+{"case": "Erdos-Volkmann ring conjecture / discretised sum-product", "object_type": "class", "conclusion_type": "bound", "freedom": "yes", "why": "growth bound; passes to subsets via Balog-Szemeredi"}
+{"case": "Sum-product in F_p (Bourgain-Katz-Tao)", "object_type": "class", "conclusion_type": "bound", "freedom": "yes", "why": "growth bound for all subsets; passes to subsets"}
+{"case": "Decay of Fourier transform / dimension of self-similar measures (Furstenberg intersection conjecture)", "object_type": "structured_class", "conclusion_type": "pointwise", "freedom": "no", "why": "every direction or line; almost-every was Marstrand"}
+{"case": "Szemeredi regularity and hypergraph removal", "object_type": "class", "conclusion_type": "classification_or_structure", "freedom": "yes", "why": "regularity structure; partition refined freely"}
+{"case": "Furstenberg correspondence and ergodic Szemeredi", "object_type": "class", "conclusion_type": "existence", "freedom": "yes", "why": "pattern exists in dense set; passes to factors"}
+{"case": "Density Hales-Jewett", "object_type": "class", "conclusion_type": "existence", "freedom": "yes", "why": "line exists in dense set; density increment on subspaces"}
+{"case": "Gowers norms and quantitative Szemeredi", "object_type": "class", "conclusion_type": "bound", "freedom": "yes", "why": "density bound; increment on subprogressions"}
+{"case": "Cap set", "object_type": "class", "conclusion_type": "bound", "freedom": "no", "why": "size bound via slice rank; no passing to subsets"}
+{"case": "Three-term progressions: quasi-polynomial bounds", "object_type": "class", "conclusion_type": "bound", "freedom": "yes", "why": "density bound; sifting finds dense substructure"}
+{"case": "Polynomial Freiman-Ruzsa over F_2^n (Marton)", "object_type": "class", "conclusion_type": "classification_or_structure", "freedom": "yes", "why": "structure of small-doubling sets; chooses derived variables"}
+{"case": "Approximate groups", "object_type": "class", "conclusion_type": "classification_or_structure", "freedom": "yes", "why": "structure theorem; passes to subsets and ultralimits"}
+{"case": "Expansion in SL2(F_p) for arbitrary generators", "object_type": "class", "conclusion_type": "bound", "freedom": "no", "why": "spectral gap for arbitrary generating sets"}
+{"case": "Union-closed sets: constant fraction", "object_type": "class", "conclusion_type": "bound", "freedom": "yes", "why": "some frequent element; witness unspecified"}
+{"case": "Diagonal Ramsey upper bound", "object_type": "class", "conclusion_type": "bound", "freedom": "yes", "why": "bound over all colourings; adaptive book algorithm"}
+{"case": "Off-diagonal Ramsey r(4,t)", "object_type": "class", "conclusion_type": "bound", "freedom": "yes", "why": "lower bound by construction with random sampling"}
+{"case": "Erdos-Szekeres convex polygon problem", "object_type": "class", "conclusion_type": "bound", "freedom": "yes", "why": "bound over all point sets; passes to subsets"}
+{"case": "Sunflower lemma improvement", "object_type": "class", "conclusion_type": "bound", "freedom": "yes", "why": "bound over all families; random restriction"}
+{"case": "Kahn-Kalai conjecture", "object_type": "class", "conclusion_type": "bound", "freedom": "yes", "why": "threshold bound for all families; random set, fragments"}
+{"case": "Algorithmic Lovasz local lemma", "object_type": "class", "conclusion_type": "existence", "freedom": "yes", "why": "algorithm finds assignment by random resampling"}
+{"case": "Constructive discrepancy (Spencer's six standard deviations)", "object_type": "class", "conclusion_type": "existence", "freedom": "yes", "why": "algorithm finds colouring by adaptive walk"}
+{"case": "Kadison-Singer", "object_type": "class", "conclusion_type": "existence", "freedom": "yes", "why": "partition exists; chosen via interlacing family"}
+{"case": "Bipartite Ramanujan graphs of all degrees", "object_type": "class", "conclusion_type": "existence", "freedom": "yes", "why": "graph exists; chosen among lifts"}
+{"case": "Sensitivity conjecture", "object_type": "class", "conclusion_type": "bound", "freedom": "no", "why": "degree bound for all large induced subgraphs"}
+{"case": "Critical probability of planar bond percolation is 1/2", "object_type": "fixed", "conclusion_type": "classification_or_structure", "freedom": "no", "why": "exact critical value of one lattice model"}
+{"case": "Influences of Boolean functions (KKL)", "object_type": "class", "conclusion_type": "bound", "freedom": "no", "why": "influence bound for all Boolean functions"}
+{"case": "2-to-2 games theorem", "object_type": "class", "conclusion_type": "classification_or_structure", "freedom": "no", "why": "hardness equivalence; expansion for all sets"}
+{"case": "Conformal invariance of critical percolation and Ising", "object_type": "fixed", "conclusion_type": "classification_or_structure", "freedom": "no", "why": "scaling limit of one lattice model"}
+{"case": "Bernoulli conjecture / generic chaining", "object_type": "class", "conclusion_type": "bound", "freedom": "no", "why": "supremum characterisation for all Bernoulli processes"}
+{"case": "Sphere packing in dimension 8", "object_type": "fixed", "conclusion_type": "bound", "freedom": "no", "why": "exact optimum in dimension 8"}
+{"case": "Sphere packing in dimension 24", "object_type": "fixed", "conclusion_type": "bound", "freedom": "no", "why": "exact optimum in dimension 24"}
+{"case": "Unit distance conjecture disproved", "object_type": "fixed", "conclusion_type": "existence", "freedom": "yes", "why": "constructs point sets from chosen number fields"}
+{"case": "Oppenheim conjecture", "object_type": "structured_class", "conclusion_type": "pointwise", "freedom": "no", "why": "every irrational indefinite form; almost-every easy"}
+{"case": "Ratner's theorems", "object_type": "structured_class", "conclusion_type": "pointwise", "freedom": "no", "why": "every orbit closure; almost-every by ergodicity"}
+{"case": "Arithmetic quantum unique ergodicity", "object_type": "structured_class", "conclusion_type": "pointwise", "freedom": "no", "why": "every Hecke-Maass eigenfunction; density one known"}
+{"case": "Littlewood conjecture: exceptional set of dimension zero", "object_type": "fixed", "conclusion_type": "average", "freedom": "no", "why": "exceptional set small; almost-all type"}
+{"case": "Stationary measures and orbit closures without unipotents", "object_type": "structured_class", "conclusion_type": "pointwise", "freedom": "no", "why": "every non-rational orbit equidistributes"}
+{"case": "Measure rigidity on moduli space (magic wand)", "object_type": "structured_class", "conclusion_type": "classification_or_structure", "freedom": "no", "why": "classification of invariant measures on strata"}
+{"case": "Anderson localisation by multiscale analysis", "object_type": "fixed", "conclusion_type": "average", "freedom": "yes", "why": "almost-sure localisation; resonant regions excluded"}
+{"case": "Ten martini problem", "object_type": "fixed", "conclusion_type": "pointwise", "freedom": "no", "why": "every irrational frequency; two methods cover all"}
+{"case": "PCP theorem", "object_type": "class", "conclusion_type": "classification_or_structure", "freedom": "yes", "why": "characterisation of NP; encoding designed freely"}
+{"case": "IP = PSPACE (beating relativisation)", "object_type": "fixed", "conclusion_type": "classification_or_structure", "freedom": "yes", "why": "class equality; protocol and randomness designed"}
+{"case": "Parity is not in AC0 (exponential bound)", "object_type": "fixed", "conclusion_type": "bound", "freedom": "yes", "why": "size lower bound; random restriction of inputs"}
+{"case": "Razborov-Smolensky", "object_type": "fixed", "conclusion_type": "bound", "freedom": "yes", "why": "size lower bound; approximation off a small set"}
+{"case": "NEXP not in ACC", "object_type": "fixed", "conclusion_type": "bound", "freedom": "yes", "why": "lower bound for some unspecified NEXP function"}
+{"case": "SL = L", "object_type": "class", "conclusion_type": "existence", "freedom": "yes", "why": "algorithm; graph replaced by expander"}
+{"case": "MIP* = RE (Connes embedding refuted)", "object_type": "fixed", "conclusion_type": "classification_or_structure", "freedom": "yes", "why": "class equality; games constructed recursively"}
+{"case": "Cohen-Lenstra over function fields", "object_type": "fixed", "conclusion_type": "average", "freedom": "no", "why": "average over discriminants, q large"}

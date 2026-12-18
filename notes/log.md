@@ -2589,3 +2589,5 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [数值] [推过] [灵感] [R42](../experiments/R42/RESULTS.md) 均方到逐点的矩阶梯；残差场伸缩协方差 −2.55Λ(c)/(√c ln X)；F_{p²} 取到 Weil 界；函数域靠导数已证。[A] R42 · bus 466、467
 
 [证过] [数值] [R43](../experiments/R43/RESULTS.md) 整数上加法与 Leibniz 不相容；残差有结构份额约四分之一。[A] R43 · bus 468
+
+[二手] [推过] [数值] [R44](../experiments/R44/RESULTS.md) 四份账本与跨领域规律：零余量律、临界律、固定对象逐点的交叉表。[A] R44 · bus 469、470

@@ -1,0 +1,115 @@
+{
+ "id": "R44-atlas",
+ "date": "2026-12-17",
+ "question": "哥猜全部攻法停在哪；邻近与远领域的同形问题靠什么破；有没有跨领域规律",
+ "aliases": [
+  "ledger",
+  "atlas",
+  "converter database",
+  "zero slack",
+  "critical exponent",
+  "one log",
+  "quasirandom",
+  "Apollonian",
+  "practical numbers",
+  "Wiener norm",
+  "零余量",
+  "临界律",
+  "账本"
+ ],
+ "queries": [
+  "Goldbach methods ledger",
+  "resolved barriers database",
+  "average vs pointwise far fields"
+ ],
+ "targets": [
+  "rev:R0"
+ ],
+ "scope": "experiments/R44 四份账本与交叉表",
+ "next": "两个例外集是否不相交；伸缩律与 Chowla 伸缩图能否相接",
+ "reading_log": {
+  "read": [],
+  "reused": [],
+  "pending": []
+ },
+ "facts": [
+  {
+   "id": "stops",
+   "relation": "component",
+   "statement": "[二手] 哥猜 46 条攻法中 36 条停在同一个平衡双线性和（单点相位 22、奇偶 14），5 条是循环假设。",
+   "scope": "experiments/R44；账本经子代理",
+   "locator": "experiments/R44/ledger-goldbach.md 末节",
+   "sources": [
+    "il:f8413b"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "zero-slack",
+   "relation": "lead",
+   "statement": "[推过] 阿贝尔群二元计数的非平凡 Fourier 质量恰为主项的 1/密度 倍；余量只来自第三个加数、表示维数、短谱。",
+   "scope": "experiments/R44；账本经子代理",
+   "locator": "experiments/R44/RESULTS.md L1",
+   "sources": [
+    "il:f8413b"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "critical",
+   "relation": "analogy",
+   "statement": "[灵感] p=2 是素数指数和的临界指数，每个二进尺度质量相等，差一个 log 即尺度个数；对数余量要求逐尺度恒等式。",
+   "scope": "experiments/R44；账本经子代理",
+   "locator": "experiments/R44/RESULTS.md L2",
+   "sources": [
+    "il:313611"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "rigid",
+   "relation": "lead",
+   "statement": "[数值] 129 例独立标注：无结构突破占一般类对象的 28%，固定对象的 9%；固定且逐点的可判 6 例中 5 例为代数型或计算。",
+   "scope": "experiments/R44；账本经子代理",
+   "locator": "experiments/R44/crosstab.json",
+   "sources": [
+    "il:0d5c40"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "half",
+   "relation": "lead",
+   "statement": "[二手] 独立编制的数据库里 21 个停滞比中 15 个为 0.5。",
+   "scope": "experiments/R44；账本经子代理",
+   "locator": "experiments/R44/converters.md",
+   "sources": [
+    "il:2162bb"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "three-zeros",
+   "relation": "lead",
+   "statement": "[灵感] 哥猜同时处在加数 2、表示维数 1、对数余量三个零点；松任何一项即为定理。",
+   "scope": "experiments/R44；账本经子代理",
+   "locator": "experiments/R44/RESULTS.md §5",
+   "sources": [
+    "il:a42fba"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  }
+ ]
+}

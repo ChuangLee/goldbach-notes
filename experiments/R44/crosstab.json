@@ -1,0 +1,141 @@
+{
+ "pointwise": {
+  "n": 18,
+  "algebraic": 11,
+  "structureless": 3,
+  "classes": {
+   "frobenius_or_extra_endomorphism": 2,
+   "new_bilinear_structure": 1,
+   "other": 6,
+   "computer_exhaustion": 1,
+   "exact_identity_or_magic_function": 1,
+   "symmetry_or_eigenstructure": 2,
+   "monotone_quantity_or_entropy": 1,
+   "rigidity_of_measures": 4
+  }
+ },
+ "fixed+pointwise": {
+  "n": 9,
+  "algebraic": 4,
+  "structureless": 2,
+  "classes": {
+   "new_bilinear_structure": 1,
+   "other": 5,
+   "computer_exhaustion": 1,
+   "symmetry_or_eigenstructure": 2
+  }
+ },
+ "class": {
+  "n": 46,
+  "algebraic": 16,
+  "structureless": 13,
+  "classes": {
+   "other": 7,
+   "interlacing_or_real_rootedness": 4,
+   "monotone_quantity_or_entropy": 10,
+   "induction_on_scales": 7,
+   "symmetry_or_eigenstructure": 5,
+   "computer_exhaustion": 1,
+   "polynomial_or_rank_method": 4,
+   "transference_to_model": 2,
+   "derivative_or_differential": 1,
+   "frobenius_or_extra_endomorphism": 1,
+   "independence_or_hypercontractivity": 4
+  }
+ },
+ "fixed": {
+  "n": 54,
+  "algebraic": 30,
+  "structureless": 5,
+  "classes": {
+   "symmetry_or_eigenstructure": 6,
+   "induction_on_scales": 8,
+   "computer_exhaustion": 4,
+   "exact_identity_or_magic_function": 6,
+   "new_bilinear_structure": 6,
+   "other": 9,
+   "transference_to_model": 5,
+   "monotone_quantity_or_entropy": 1,
+   "derivative_or_differential": 3,
+   "frobenius_or_extra_endomorphism": 2,
+   "rigidity_of_measures": 1,
+   "polynomial_or_rank_method": 2,
+   "independence_or_hypercontractivity": 1
+  }
+ },
+ "structured_class": {
+  "n": 29,
+  "algebraic": 24,
+  "structureless": 2,
+  "classes": {
+   "frobenius_or_extra_endomorphism": 7,
+   "polynomial_or_rank_method": 4,
+   "transference_to_model": 1,
+   "exact_identity_or_magic_function": 2,
+   "symmetry_or_eigenstructure": 4,
+   "derivative_or_differential": 1,
+   "other": 3,
+   "new_bilinear_structure": 1,
+   "monotone_quantity_or_entropy": 1,
+   "rigidity_of_measures": 5
+  }
+ },
+ "freedom=yes": {
+  "n": 55,
+  "algebraic": 22,
+  "structureless": 14,
+  "classes": {
+   "frobenius_or_extra_endomorphism": 6,
+   "exact_identity_or_magic_function": 1,
+   "other": 9,
+   "induction_on_scales": 8,
+   "symmetry_or_eigenstructure": 3,
+   "computer_exhaustion": 3,
+   "new_bilinear_structure": 3,
+   "transference_to_model": 5,
+   "monotone_quantity_or_entropy": 8,
+   "derivative_or_differential": 1,
+   "independence_or_hypercontractivity": 3,
+   "interlacing_or_real_rootedness": 2,
+   "polynomial_or_rank_method": 3
+  }
+ },
+ "freedom=no": {
+  "n": 74,
+  "algebraic": 48,
+  "structureless": 6,
+  "classes": {
+   "frobenius_or_extra_endomorphism": 4,
+   "polynomial_or_rank_method": 7,
+   "transference_to_model": 3,
+   "symmetry_or_eigenstructure": 12,
+   "derivative_or_differential": 4,
+   "other": 10,
+   "interlacing_or_real_rootedness": 2,
+   "monotone_quantity_or_entropy": 4,
+   "induction_on_scales": 7,
+   "computer_exhaustion": 2,
+   "exact_identity_or_magic_function": 7,
+   "new_bilinear_structure": 4,
+   "independence_or_hypercontractivity": 2,
+   "rigidity_of_measures": 6
+  }
+ },
+ "structureless_by": {
+  "object": {
+   "class": 13,
+   "fixed": 5,
+   "structured_class": 2
+  },
+  "conclusion": {
+   "bound": 12,
+   "pointwise": 3,
+   "average": 2,
+   "existence": 3
+  },
+  "freedom": {
+   "no": 6,
+   "yes": 14
+  }
+ }
+}
