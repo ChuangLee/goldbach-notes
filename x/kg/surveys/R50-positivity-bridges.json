@@ -1,0 +1,106 @@
+{
+ "id": "R50-positivity-bridges",
+ "date": "2026-12-17",
+ "question": "正性的机制及其障碍；带符号量与不带符号量之间的桥及其障碍，跨领域是否同形",
+ "aliases": [
+  "positivity mechanism",
+  "pseudo-expectation",
+  "pseudo-object",
+  "sum of squares",
+  "Hodge-Riemann",
+  "reflection positivity",
+  "Perron",
+  "Kasteleyn",
+  "frustration",
+  "reference signal",
+  "heterodyne",
+  "Linial-Nisan",
+  "critical depth",
+  "direct methods",
+  "Sayre",
+  "idempotence",
+  "正性",
+  "伪对象"
+ ],
+ "queries": [
+  "positivity mechanisms across fields",
+  "signed versus unsigned counts bridges"
+ ],
+ "targets": [
+  "rev:R0"
+ ],
+ "scope": "experiments/R50",
+ "next": "数论里的参考信号；幂等性与三项不变量",
+ "reading_log": {
+  "read": [],
+  "reused": [],
+  "pending": []
+ },
+ "facts": [
+  {
+   "id": "pseudo",
+   "relation": "boundary",
+   "statement": "[二手] 十四个领域里正性机制的障碍都是有界阶检验锥内、真集合外的一个伪对象，常由奇偶扭转造出；过关都靠加入不同阶的信息。",
+   "scope": "experiments/R50；两份账本经子代理",
+   "locator": "experiments/R50/positivity.md (c)",
+   "sources": [
+    "il:cb26c0"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "types",
+   "relation": "analogy",
+   "statement": "[灵感] 圈型障碍靠定向（代价 2^{2g}），整体对合型靠参考信号（一次额外测量）；筛法奇偶属后者，数论没有参考信号型的桥。",
+   "scope": "experiments/R50；两份账本经子代理",
+   "locator": "experiments/R50/bridges.md (b)(d)",
+   "sources": [
+    "il:3c1447"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "depth",
+   "relation": "component",
+   "statement": "[二手] 未优化截断：e×邻居数×权≤1，五个领域同式；临界深度处失败见证是线性规划对偶的一对世界。",
+   "scope": "experiments/R50；两份账本经子代理",
+   "locator": "experiments/R50/bridges.md (c)",
+   "sources": [
+    "il:55d05d"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "empty",
+   "relation": "lead",
+   "statement": "[二手] 反射正性从未输出到物理之外；Perron 保锥在数论 0 行；30 次解锁中平方 13、Hodge 或实根性 6、熵 4。",
+   "scope": "experiments/R50；两份账本经子代理",
+   "locator": "experiments/R50/positivity.md (a)(b)",
+   "sources": [
+    "il:066e2f"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "idem",
+   "relation": "lead",
+   "statement": "[灵感] 直接法用到而筛法没用的两件事：三项相位不变量；密度的幂等性（自卷积恒等式）。",
+   "scope": "experiments/R50；两份账本经子代理",
+   "locator": "experiments/R50/positivity.md (d)",
+   "sources": [
+    "il:6bcb9f"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  }
+ ]
+}
