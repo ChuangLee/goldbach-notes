@@ -1,0 +1,491 @@
+{
+  "diagonal": {
+    "alphabet": 256,
+    "density_second_moment": {
+      "1": "259/256",
+      "2": "271/256"
+    },
+    "lower_allocation_bits": 4,
+    "peaks": [
+      "1/2",
+      "1/2"
+    ],
+    "ranks_bits": [
+      0,
+      8,
+      8,
+      8
+    ],
+    "upper_distribution_bits": "4"
+  },
+  "gates": [
+    {
+      "bits": 2,
+      "coupled": {
+        "history": [
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "value": 12,
+        "worst": [
+          1,
+          0,
+          0,
+          1,
+          1,
+          0,
+          0,
+          1,
+          3
+        ]
+      },
+      "first_difference": [
+        0,
+        2,
+        8
+      ],
+      "independent": {
+        "history": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "value": 9,
+        "worst": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "indices_start_at": 0,
+      "joint_agreement_by_order": {
+        "1": 9,
+        "2": 36,
+        "3": 76
+      },
+      "last_cell_removed": {
+        "history": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "value": 8,
+        "worst": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "paths": 81,
+      "raw": [
+        [
+          1,
+          8
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          10
+        ],
+        [
+          1,
+          11
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          1,
+          13
+        ],
+        [
+          1,
+          14
+        ],
+        [
+          1,
+          15
+        ],
+        [
+          1,
+          2,
+          3,
+          4
+        ]
+      ],
+      "shares": 2,
+      "support_counts": [
+        196,
+        324
+      ]
+    },
+    {
+      "bits": 1,
+      "coupled": {
+        "history": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          0
+        ],
+        "value": 8,
+        "worst": [
+          1,
+          0,
+          1,
+          0,
+          0,
+          1,
+          1
+        ]
+      },
+      "first_difference": [
+        0,
+        2,
+        4,
+        6
+      ],
+      "independent": {
+        "history": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "value": 7,
+        "worst": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "indices_start_at": 0,
+      "joint_agreement_by_order": {
+        "1": 7,
+        "2": 21,
+        "3": 35,
+        "4": 27
+      },
+      "last_cell_removed": {
+        "history": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "value": 6,
+        "worst": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "paths": 27,
+      "raw": [
+        [
+          1,
+          4
+        ],
+        [
+          1,
+          5
+        ],
+        [
+          1,
+          6
+        ],
+        [
+          1,
+          7
+        ],
+        [
+          1,
+          8
+        ],
+        [
+          1,
+          9
+        ],
+        [
+          1,
+          2
+        ]
+      ],
+      "shares": 3,
+      "support_counts": [
+        46,
+        54
+      ]
+    }
+  ],
+  "growth": [
+    {
+      "failure_log_bound_approx": -1.999993347792,
+      "k": 1,
+      "ordinary_bits": 8,
+      "pairs": 4,
+      "terminal_bits": 2
+    },
+    {
+      "failure_log_bound_approx": -4.0,
+      "k": 2,
+      "ordinary_bits": 32,
+      "pairs": 8,
+      "terminal_bits": 4
+    },
+    {
+      "failure_log_bound_approx": -16.0,
+      "k": 3,
+      "ordinary_bits": 128,
+      "pairs": 16,
+      "terminal_bits": 8
+    },
+    {
+      "failure_log_bound_approx": -256.0,
+      "k": 4,
+      "ordinary_bits": 512,
+      "pairs": 32,
+      "terminal_bits": 16
+    },
+    {
+      "failure_log_bound_approx": -65536.0,
+      "k": 5,
+      "ordinary_bits": 2048,
+      "pairs": 64,
+      "terminal_bits": 32
+    }
+  ],
+  "horizons": {
+    "combinations": 4131,
+    "exact_checks_per_combination": 20,
+    "examples": [
+      {
+        "best_universal_fraction": "1/2",
+        "maximizing_chain": [
+          0,
+          1,
+          2
+        ],
+        "scales": [
+          1,
+          2,
+          4,
+          1
+        ]
+      },
+      {
+        "best_universal_fraction": "4/7",
+        "maximizing_chain": [
+          0,
+          1
+        ],
+        "scales": [
+          1,
+          4,
+          1,
+          4
+        ]
+      },
+      {
+        "best_universal_fraction": "1",
+        "maximizing_chain": [
+          0
+        ],
+        "scales": [
+          4,
+          4,
+          2,
+          1
+        ]
+      }
+    ],
+    "rank_functions": 51,
+    "scale_vectors": 81
+  },
+  "merger_bits": [
+    {
+      "group_sizes": [
+        1,
+        7
+      ],
+      "redraw": 12.0,
+      "scales": [
+        1,
+        1,
+        4
+      ],
+      "true": 5.57273455
+    },
+    {
+      "group_sizes": [
+        1,
+        7
+      ],
+      "redraw": 12.0,
+      "scales": [
+        4,
+        1,
+        1
+      ],
+      "true": 12.0
+    },
+    {
+      "group_sizes": [
+        3,
+        5
+      ],
+      "redraw": 12.0,
+      "scales": [
+        1,
+        1,
+        4
+      ],
+      "true": 5.96520172
+    },
+    {
+      "group_sizes": [
+        3,
+        5
+      ],
+      "redraw": 12.0,
+      "scales": [
+        4,
+        1,
+        1
+      ],
+      "true": 12.0
+    },
+    {
+      "group_sizes": [
+        4,
+        4
+      ],
+      "redraw": 12.0,
+      "scales": [
+        1,
+        1,
+        4
+      ],
+      "true": 6.0
+    },
+    {
+      "group_sizes": [
+        4,
+        4
+      ],
+      "redraw": 12.0,
+      "scales": [
+        4,
+        1,
+        1
+      ],
+      "true": 12.0
+    }
+  ],
+  "paired": {
+    "cross": {
+      "history": [
+        1,
+        1
+      ],
+      "value": 3,
+      "worst": [
+        0,
+        7
+      ]
+    },
+    "projections_in_order": [
+      "empty",
+      "first",
+      "second",
+      "both"
+    ],
+    "raw": [
+      [
+        1,
+        2,
+        4,
+        5,
+        6,
+        8,
+        11,
+        12
+      ],
+      [
+        1,
+        2,
+        3,
+        5,
+        7,
+        9,
+        10,
+        13
+      ]
+    ],
+    "sizes": [
+      1,
+      8,
+      8,
+      16
+    ],
+    "stripes": {
+      "history": [
+        7,
+        7
+      ],
+      "value": 13,
+      "worst": [
+        0,
+        1
+      ]
+    }
+  }
+}

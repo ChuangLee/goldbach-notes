@@ -2646,3 +2646,7 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [B] X130 · bus 516、517 · [一个系统为什么允许一次失败](../x/kg/research-X130.md) · [全部推导和重放](../experiments/X130/RESULTS.md) · [前例](../x/kg/surveys/X130-worlds.json)
 
 [推过] 同一层宽、同一批独立时钟，只改接续可分开逐条有限、全体有共同期限、事后可选出无限时间路线。[三种量词的判据](../experiments/X130/trees/RESULTS.md)从住房和星云互相出题长出。恰半密度的双向一致复现非周期词至多漏一个和，正向三维旋转换起点可在整个和集中只失去一个任意远的和。[同一列真偶数](../experiments/X130/ATLAS.md)能重现任意允许的单幅有理极限图。假想反例迫出同截距跨斜率的过量，仍未推出第二个反例。[灵感] 下一问放在所有接续必须共用的东西上。分支在慢步骤前已汇合时，展开成树会重复计时。所有尺子在同一份素数表上，谁迫使它们一直共用同一个乘法原点？
+
+[B] X131 · bus 518、519 · [一处空白究竟约束了谁](../x/kg/research-X131.md) · [入口和重放](../experiments/X131/RESULTS.md) · [前例](../x/kg/surveys/X131-shared.json)
+
+[推过] [同一列真素数](../experiments/X131/ORDER.md)的两两和名次可保序实现任意逐行有界的正整数表，逐行真替补也能逐列开关。[同一列真偶数](../experiments/X131/COMMON-CENTER.md)允许整片固定小加数消失，各行仍有大量大表示。预定平移可同时读出同一组大加数的任意有限交集。给所有负平移索取固定搭档会迫出无穷多种反复出现的 p+3 间距。[乘法整基](../experiments/X131/primes/COMMON.md)的生成整数密度可共用，预定长段内的漏和任取。单模重建的统一密度门槛为 [exp(−1/2)](../experiments/X131/audit/SEMIGROUP.md)。[两批观察者](../experiments/X131/audit/HISTORY.md)的每个期限最优值相同，一条固定路线可保比例为 0 与 1。[环道与波](../experiments/X131/outside/RESULTS.md)相互改题，同一处真零可以确定全部流量，候选相减也会抹掉共同错误。[灵感] 下一问取同一原式下的全部自由、永久起点与连续对称。

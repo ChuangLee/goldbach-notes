@@ -1,0 +1,1056 @@
+{
+ "id": "X131-shared",
+ "date": "2026-12-18",
+ "question": "当所有平移都必须共用一份真实地址，一处空白到底约束了谁？",
+ "targets": [
+  "X131"
+ ],
+ "scope": "真素平移、可更换的乘法整基、共钟历史、车流与量子环独立。固定小搭档缺席与整行无解分开。",
+ "aliases": [
+  "第一分解",
+  "名次",
+  "固定搭档",
+  "Galvin Prikry",
+  "Sauer Shelah",
+  "POL",
+  "prime-producing",
+  "universal graph",
+  "infinite partial sumsets",
+  "shifted primes",
+  "minimal additive complement",
+  "multiplicative Sidon basis",
+  "quasi-uniform",
+  "Ramanujan expansion",
+  "one-way trading",
+  "phase retrieval",
+  "ARZ",
+  "time cone"
+ ],
+ "queries": [
+  "2026 December Goldbach minimal summand",
+  "Tao Ziegler Proposition 5.1 prime orbit closure hereditary subset",
+  "infinite shattering block sequences cofinal VC dimension",
+  "linear prime patterns Maynard gaps consecutive primes residue classes",
+  "infinite sumset configurations P-1 Li Su",
+  "Erdos additive complement primes multiplicative Sidon integer basis",
+  "Beurling generalized integers multiplicative semigroup density",
+  "Ramanujan expansion Wintner smooth",
+  "random maxima exponential clocks spread quasi-uniform entropy",
+  "uniform value trading under inventory constraints",
+  "ARZ traffic ring observability relaxation",
+  "quantum ring inverse phase retrieval density current",
+  "structure currents stable time cone"
+ ],
+ "next": "共用方程后还留几种自由？所有有限团能否保住一个永久根？量子环换成更多方向后，无穷种解释是否一定来自连续对称？",
+ "reading_log": {
+  "read": [
+   "paper:X131-fr-min",
+   "paper:X131-fr-tz",
+   "paper:X131-fr-gp",
+   "paper:X131-fr-may",
+   "paper:X131-fr-poly",
+   "paper:X131-fr-kmrr",
+   "paper:X131-fr-lisu",
+   "paper:X131-fr-banks",
+   "paper:X131-fr-gos",
+   "paper:X131-fr-han",
+   "paper:X131-fr-par",
+   "paper:X131-fr-kk",
+   "paper:X131-fr-gt",
+   "paper:X131-fr-bien",
+   "paper:X131-fr-hr",
+   "paper:X131-fr-rt",
+   "paper:X131-fr-suth",
+   "paper:X131-fr-bl",
+   "paper:X131-fr-nath",
+   "paper:X131-fr-rad",
+   "paper:X131-fr-dlz",
+   "paper:X131-ha-kuo",
+   "paper:X131-ha-renault",
+   "paper:X131-ha-dk",
+   "paper:X131-ha-bpv",
+   "paper:X131-oa-poly",
+   "paper:X131-oa-tz",
+   "paper:X131-oa-tzj",
+   "paper:X131-oa-kwx",
+   "paper:X131-oa-leng",
+   "paper:X131-oa-tt",
+   "paper:X131-oa-kum",
+   "paper:X131-oa-ks",
+   "paper:X131-oa-lisu",
+   "paper:X131-oa-banks",
+   "paper:X131-oa-rank",
+   "paper:X131-oa-oeis",
+   "paper:X131-oa-min",
+   "paper:X131-oa-short",
+   "paper:X131-oa-gp",
+   "paper:X131-oa-bg",
+   "paper:X131-sm-coppola",
+   "paper:X131-sm-smooth",
+   "paper:X131-sm-delange",
+   "paper:X131-sm-murty",
+   "paper:X131-sm-ross",
+   "paper:X131-sm-olofsson",
+   "paper:X131-sm-debruyne",
+   "paper:X131-hi-kool",
+   "paper:X131-hi-nested",
+   "paper:X131-hi-latala",
+   "paper:X131-hi-hu",
+   "paper:X131-hi-hazan",
+   "paper:X131-hi-perturb",
+   "paper:X131-hi-feng",
+   "paper:X131-hi-baire",
+   "paper:X131-hi-chan",
+   "paper:X131-hi-edmonds",
+   "paper:X131-hi-von",
+   "paper:X131-hi-bobkov",
+   "paper:X131-hi-dv",
+   "paper:X131-hi-osrb",
+   "paper:X131-hi-tsallis",
+   "paper:X131-hi-fknp",
+   "paper:X131-hi-park",
+   "paper:X131-hi-spread",
+   "paper:X131-hi-secret",
+   "paper:X131-hi-lin",
+   "paper:X131-hi-el",
+   "paper:X131-hi-online",
+   "paper:X131-ou-stern",
+   "paper:X131-ou-sugiyama",
+   "paper:X131-ou-wright",
+   "paper:X131-ou-arz",
+   "paper:X131-ou-yu",
+   "paper:X131-ou-area",
+   "paper:X131-ou-rnl",
+   "paper:X131-ou-laurent",
+   "paper:X131-ou-pineau",
+   "paper:X131-ou-stationary",
+   "paper:X131-ou-impertro",
+   "paper:X131-ou-priebe",
+   "paper:X131-ou-shi",
+   "paper:X131-ou-kiukas",
+   "paper:X131-ou-weyl",
+   "paper:X131-ou-suhr",
+   "paper:X131-ou-ergodic",
+   "paper:X131-ou-datasets",
+   "paper:X131-ou-archive",
+   "paper:X131-ou-wagner",
+   "paper:X131-ou-boundary",
+   "paper:X131-ou-hysteresis",
+   "paper:X131-ou-mit",
+   "paper:X131-ou-bat",
+   "paper:X131-ou-pump",
+   "paper:X131-ou-pump2",
+   "paper:X131-ou-ghost",
+   "paper:X131-ou-colloid",
+   "paper:X131-ou-franks",
+   "paper:X131-ou-suhr2",
+   "paper:X131-ou-laurent2",
+   "paper:X131-ou-tdreview",
+   "paper:X131-ou-atomdecay",
+   "paper:X131-ou-gluza",
+   "paper:X131-ou-sums",
+   "paper:X131-ou-talbot",
+   "paper:X131-ou-molecular",
+   "paper:X131-ou-rotation",
+   "paper:X131-ou-xray",
+   "paper:X131-pr-guth",
+   "paper:X131-pr-ford",
+   "paper:X131-pr-erdos",
+   "paper:X131-pr-sidon",
+   "paper:X131-pr-liu",
+   "paper:X131-pr-radomskii",
+   "paper:X131-pr-dai",
+   "paper:X131-pr-nistal",
+   "paper:X131-pr-bailleul",
+   "paper:X131-pr-vanrijn",
+   "paper:X131-pr-krisman",
+   "paper:X131-pr-bhowmik",
+   "paper:X131-pr-mean",
+   "paper:X131-pr-linnik",
+   "paper:X131-pr-smooth",
+   "paper:X131-pr-zhang",
+   "paper:X131-pr-broucke",
+   "paper:X131-pr-olofsson",
+   "paper:X131-pr-ross",
+   "paper:X131-pr-conductor",
+   "paper:X131-pr-evolution",
+   "paper:X131-pr-dedekind",
+   "paper:X131-pr-beurling",
+   "paper:X131-pr-power",
+   "paper:X131-pr-acm",
+   "paper:X131-pr-beurling-omega",
+   "paper:X131-pr-adeles",
+   "paper:X131-pr-poisson",
+   "paper:X131-tz",
+   "paper:X131-poly",
+   "paper:X131-banks",
+   "paper:X131-gowers",
+   "paper:X131-tt",
+   "paper:X131-ramsey",
+   "paper:X131-ks",
+   "paper:X131-ls",
+   "paper:X131-kum",
+   "paper:X131-small",
+   "paper:X131-may",
+   "paper:X131-leh",
+   "paper:X131-kus",
+   "paper:X131-hr",
+   "paper:X131-exception",
+   "paper:X131-order",
+   "paper:X131-ban",
+   "paper:X131-pol",
+   "paper:X131-han",
+   "paper:X131-par",
+   "paper:X131-sauer",
+   "paper:X131-complement"
+  ],
+  "reused": [
+   "paper:R46-zhihu-atg",
+   "paper:X130-kwx",
+   "paper:X128-tt",
+   "paper:GT-Dickson",
+   "paper:X130-ar-exceptions",
+   "paper:X130-dir"
+  ],
+  "pending": [
+   "paper:X131-battery",
+   "paper:X131-sum1",
+   "paper:X131-sum2",
+   "paper:X131-sum3",
+   "paper:X131-tensor",
+   "paper:X131-thin",
+   "paper:X131-vcr",
+   "paper:X131-vct",
+   "paper:X131-vcf",
+   "paper:X131-ranko",
+   "paper:X131-ranka"
+  ]
+ },
+ "facts": [
+  {
+   "id": "world",
+   "grade": "灵感",
+   "statement": "先问哪些地方必须反复使用同一份事实，再问哪一条原有约束可能由所有候选共同违反。对手差为零也会掩盖共同失败。",
+   "relation": "lead",
+   "sources": [
+    "kg:research-X131",
+    "paper:R46-zhihu-atg",
+    "bus:504",
+    "bus:513",
+    "bus:518",
+    "fact:X130-worlds.world",
+    "fact:X130-worlds.atlas"
+   ],
+   "locator": "x/kg/research-X131.md"
+  },
+  {
+   "id": "two",
+   "grade": "推过",
+   "statement": "任意无限可容许位置集能挑出同一无限子集，正负两向各自的任意取舍都在真素平移闭包中，集合外全部关闭。",
+   "relation": "implied",
+   "sources": [
+    "kg:research-X131",
+    "paper:X131-tz",
+    "paper:X131-ramsey",
+    "paper:X131-fr-gp",
+    "paper:X131-fr-tz"
+   ],
+   "locator": "experiments/X131/COMMON-CENTER.md",
+   "map": {
+    "from": [
+     "paper:X131-tz",
+     "paper:X131-ramsey",
+     "paper:X131-fr-gp",
+     "paper:X131-fr-tz"
+    ],
+    "via": "对 TZ 命题5.1 得到的闭族作 Galvin–Prikry 二染色，闭性补有限集。按相反数再作一次，向原向缩小。"
+   }
+  },
+  {
+   "id": "rich",
+   "grade": "推过",
+   "statement": "固定任意相容单位余数与预先的无穷尺度，经一次对角选择，每个固定整窗都可保留对数幂损失下的样本数。每个块内无界子集含有一个块内无界的全窗极限。",
+   "relation": "local",
+   "sources": [
+    "kg:research-X131",
+    "paper:X131-tz",
+    "paper:X131-poly",
+    "paper:X131-banks",
+    "paper:X131-oa-poly",
+    "paper:X131-oa-tz",
+    "paper:X131-oa-tzj",
+    "paper:X131-fr-poly"
+   ],
+   "locator": "experiments/X131/ORDER.md",
+   "contrast": {
+    "from": [
+     "paper:X131-tz",
+     "paper:X131-poly",
+     "paper:X131-banks",
+     "paper:X131-oa-poly",
+     "paper:X131-oa-tz",
+     "paper:X131-oa-tzj",
+     "paper:X131-fr-poly"
+    ],
+    "via": "任意固定有限元组、各块一二阶矩。",
+    "delta": "积分原函数修正约数权，另乘一个紧支因子排除所有固定的元组外地址。整数个数从权重二次矩取回。",
+    "test": "按两倍放大截断张量验平方。先对固定元组取极限，再增块数，逐阶不要求统一收敛。"
+   }
+  },
+  {
+   "id": "blocks",
+   "grade": "推过",
+   "statement": "若有限块上的紧族在每个块内无界子集中都含一个块内无界成员，就存在块内无界位置集，所有子集能同时作为迹。",
+   "relation": "local",
+   "sources": [
+    "kg:research-X131",
+    "paper:X131-ramsey",
+    "paper:X131-fr-gp",
+    "paper:X131-sauer",
+    "paper:X131-oa-gp"
+   ],
+   "locator": "experiments/X131/ORDER.md",
+   "contrast": {
+    "from": [
+     "paper:X131-ramsey",
+     "paper:X131-fr-gp",
+     "paper:X131-sauer",
+     "paper:X131-oa-gp"
+    ],
+    "via": "无限 Ramsey 保持无限，Sauer 控制每块迹数。",
+    "delta": "每个历史分支在同一尾集上保持充分。判坏就缩到没有任何无界成员的尾集，逼出统一切片大小。",
+    "test": "一块最多取一个的紧族满足普通无限子集性质却没有二点同块。独立复核以有限 Ramsey 代替迹计数。"
+   }
+  },
+  {
+   "id": "fourier",
+   "grade": "推过",
+   "statement": "对数密度的任意多个独立行变量与共同列变量，每个变量对只查一个差加常数，在固定小素模条件下能同时指定真素和合数。",
+   "relation": "implied",
+   "sources": [
+    "kg:research-X131",
+    "paper:X131-kum",
+    "paper:X131-oa-kum",
+    "paper:X131-gowers",
+    "paper:X131-tt",
+    "paper:X131-oa-leng",
+    "paper:X131-oa-tt",
+    "paper:X131-oa-kwx",
+    "paper:X130-kwx",
+    "paper:X128-tt"
+   ],
+   "locator": "experiments/X131/audit/ORDER.md",
+   "map": {
+    "from": [
+     "paper:X131-kum",
+     "paper:X131-oa-kum",
+     "paper:X131-gowers",
+     "paper:X131-tt",
+     "paper:X131-oa-leng",
+     "paper:X131-oa-tt",
+     "paper:X131-oa-kwx",
+     "paper:X130-kwx",
+     "paper:X128-tt"
+    ],
+    "via": "Parseval 逐边换 Cramér 权。主次弧或 U² 均给任意对数幂。固定行后每列用 Bonferroni、局部乘积及一个额外素条件排误素。"
+   }
+  },
+  {
+   "id": "rank",
+   "grade": "推过",
+   "statement": "真奇素数按和中较小加数的顺序计名次。任意逐行有界的正整数上三角矩阵均可保序实现，并可逐行逐位指定所有抢先搭档的真身份在各列的取舍。",
+   "relation": "local",
+   "sources": [
+    "kg:research-X131",
+    "paper:X131-order",
+    "paper:X131-fr-min",
+    "paper:X131-tz",
+    "paper:X131-poly",
+    "paper:X131-ls",
+    "paper:X131-ks",
+    "paper:X131-oa-ks",
+    "paper:X131-oa-lisu",
+    "paper:X131-fr-may",
+    "paper:X131-sauer",
+    "paper:X131-kum"
+   ],
+   "locator": "experiments/X131/ORDER.md",
+   "contrast": {
+    "from": [
+     "paper:X131-order",
+     "paper:X131-fr-min",
+     "paper:X131-tz",
+     "paper:X131-poly",
+     "paper:X131-ls",
+     "paper:X131-ks",
+     "paper:X131-oa-ks",
+     "paper:X131-oa-lisu",
+     "paper:X131-fr-may",
+     "paper:X131-sauer",
+     "paper:X131-kum"
+    ],
+    "via": "固定排序、可容许集的无限子列、单侧移位。Dickson 条件下有直接短证。",
+    "delta": "无条件在选出永久起点之前同时备下每种旧整窗与新反向要求的真样本。错开各块并排除三项等差。",
+    "test": "13 的 7、11 四种取舍；5 和 29 两行共八种。顶点固定成 5 强制 3 无限次抢先即孪生素数。"
+   }
+  },
+  {
+   "id": "center",
+   "grade": "推过",
+   "statement": "先为所有有限集合 U 各选定一个平移，后给任意逐行标签 D_j。在同一列真偶数上各指定平移的小搭档数为交集大小，非正一侧全空，整个窗口每个偶数仍有足量大分解。",
+   "relation": "local",
+   "sources": [
+    "kg:research-X131",
+    "paper:X131-tz",
+    "paper:X131-ramsey",
+    "paper:X131-poly",
+    "paper:X131-kum",
+    "paper:X131-exception",
+    "paper:X131-oa-bg",
+    "paper:X131-fr-tz",
+    "paper:X131-fr-gp",
+    "paper:X130-ar-exceptions"
+   ],
+   "locator": "experiments/X131/COMMON-CENTER.md",
+   "contrast": {
+    "from": [
+     "paper:X131-tz",
+     "paper:X131-ramsey",
+     "paper:X131-poly",
+     "paper:X131-kum",
+     "paper:X131-exception",
+     "paper:X131-oa-bg",
+     "paper:X131-fr-tz",
+     "paper:X131-fr-gp"
+    ],
+    "via": "双向子集闭包和几乎处处素数对数。",
+    "delta": "先负向给平移赋值，再正向取中心，所有平移同用 N_j+a_i。筛权取回对数密度后交去整批例外。",
+    "test": "八个中心给 488 个全窗分解表，248 处偶数总量至少 4913。调换两个地址保持边际却错 16 格。"
+   }
+  },
+  {
+   "id": "localgap",
+   "grade": "推过",
+   "statement": "真素偶中心极限 F 的固定搭档要么在整条偶进程消失，要么每条偶进程内与 x/log x 比的正尾命中数趋无穷。分界在有限个不同奇素数各一个类能否盖住 F。",
+   "relation": "implied",
+   "sources": [
+    "kg:research-X131",
+    "paper:X131-pr-ford",
+    "paper:X131-fr-han",
+    "paper:X130-dir"
+   ],
+   "locator": "experiments/X131/COMMON-CENTER.md",
+   "map": {
+    "from": [
+     "paper:X131-pr-ford",
+     "paper:X131-fr-han",
+     "paper:X130-dir"
+    ],
+    "via": "CRT 将每个撞类的搭档逼成一枚固定素数，再加另一素模排除。未覆盖时取任意多固定平移，用等差素数和两式上筛控制交集。"
+   }
+  },
+  {
+   "id": "chains",
+   "grade": "推过",
+   "statement": "若所有充分负的偶平移都有固定搭档，则真素对有无穷多个不同的 p+3 间距反复实现。模 6 类 2、4 各有反复实现的连续素数间距。",
+   "relation": "local",
+   "sources": [
+    "kg:research-X131",
+    "paper:X131-fr-han",
+    "paper:X131-fr-gos",
+    "paper:X131-fr-kk",
+    "paper:X131-fr-par",
+    "paper:X131-par",
+    "paper:X131-pol",
+    "paper:X131-han",
+    "paper:X131-fr-banks",
+    "paper:X131-ban",
+    "paper:X131-fr-suth"
+   ],
+   "locator": "experiments/X131/audit/FRONT.md",
+   "contrast": {
+    "from": [
+     "paper:X131-fr-han",
+     "paper:X131-fr-gos",
+     "paper:X131-fr-kk",
+     "paper:X131-fr-par",
+     "paper:X131-par",
+     "paper:X131-pol",
+     "paper:X131-han",
+     "paper:X131-fr-banks",
+     "paper:X131-ban",
+     "paper:X131-fr-suth"
+    ],
+    "via": "已知无限差集的 Ramsey 结论与异余类筛障碍。",
+    "delta": "负尾共同覆盖强迫模 3 两类反复切换。沿 y−3 不断取更早的点，可容许集没有有界步长的负无穷路。",
+    "test": "区分 p+3 的非相邻结论与两方向的相邻结论。只有有限团的反例保留全窗取舍。"
+   }
+  },
+  {
+   "id": "anchors",
+   "grade": "推过",
+   "statement": "同一真名次表可令每一行的抢先者两两差加一都是素，跨块差加减一都合成。有序素数和能保留任意大有限团却可没有固定根的无穷星。",
+   "relation": "local",
+   "sources": [
+    "kg:research-X131",
+    "paper:X131-fr-lisu",
+    "paper:X131-fr-kmrr",
+    "paper:X131-fr-gt",
+    "paper:X131-fr-bien",
+    "paper:X131-fr-rt",
+    "paper:X131-fr-hr",
+    "paper:X131-ls",
+    "paper:X131-tz",
+    "paper:GT-Dickson"
+   ],
+   "locator": "experiments/X131/audit/FRONT.md",
+   "contrast": {
+    "from": [
+     "paper:X131-fr-lisu",
+     "paper:X131-fr-kmrr",
+     "paper:X131-fr-gt",
+     "paper:X131-fr-bien",
+     "paper:X131-fr-rt",
+     "paper:X131-fr-hr",
+     "paper:X131-ls",
+     "paper:X131-tz"
+    ],
+    "via": "Li–Su 的单侧版本容许整体平移。GTZ 可放入任意固定大小的不平行系统。",
+    "delta": "给共同选块额外加差边，保留 Fourier 分离。跨块用旧偏移加减一的素因子清空星。",
+    "test": "所有顶点同一阶的任意图仍能实现。两侧 P−1 且和加一为素的双无限题需同一永久起点。"
+   }
+  },
+  {
+   "id": "inverse",
+   "grade": "推过",
+   "statement": "可容许全负奇数集 H 与奇素数相加，可指定非正偶半轴全部正或无限次数及有限漏行，正侧任意正下界与任意趋于无穷的加法松量。",
+   "relation": "local",
+   "sources": [
+    "kg:research-X131",
+    "paper:X131-complement",
+    "paper:X131-fr-bl",
+    "paper:X131-fr-nath",
+    "paper:X131-fr-rad",
+    "paper:X131-fr-dlz",
+    "paper:X131-ks",
+    "paper:X131-fr-gp"
+   ],
+   "locator": "experiments/X131/audit/FRONT.md",
+   "contrast": {
+    "from": [
+     "paper:X131-complement",
+     "paper:X131-fr-bl",
+     "paper:X131-fr-nath",
+     "paper:X131-fr-rad",
+     "paper:X131-fr-dlz",
+     "paper:X131-ks",
+     "paper:X131-fr-gp"
+    ],
+    "via": "已有任意大缺口集的双极小补集和可变两侧表示函数逆问题。",
+    "delta": "固定一侧为奇素，另一侧全负且任意稀，旧负行永远精确保留，正行只给有限多次误伤。",
+    "test": "负行全一给出永不合流四叉树，正行上界若非降则必须无界。将指定 H 整体恢复成真素平移极限时用线性 Dickson。"
+   }
+  },
+  {
+   "id": "small",
+   "grade": "数值",
+   "statement": "13 与 137、151、199、227 配对给 {11}、{7}、空集、{7,11}。3,282,278 首个小加数 67、总数 11,513，平移 6、12、8 的两个大搭档被反复共用。",
+   "relation": "implied",
+   "sources": [
+    "kg:research-X131",
+    "paper:X131-order",
+    "paper:X131-fr-min"
+   ],
+   "locator": "experiments/X131/RESULTS.md",
+   "map": {
+    "from": [
+     "paper:X131-order",
+     "paper:X131-fr-min"
+    ],
+    "via": "按较小加数次序枚举每个不超过上界的素数，保留两个端点的原始数值。"
+   }
+  },
+  {
+   "id": "replace",
+   "grade": "推过",
+   "statement": "存在含 2 的乘法整基，与真素表仅差 O(log² x) 个位置，所有大数可二元表示。事后任给足够大 N，把所有较大端翻倍，整个和集恰少 N。",
+   "relation": "local",
+   "sources": [
+    "kg:research-X131",
+    "paper:X131-pr-guth",
+    "paper:X131-pr-ford",
+    "paper:X131-pr-erdos",
+    "paper:X131-pr-sidon",
+    "paper:X131-pr-radomskii",
+    "paper:X131-pr-liu",
+    "paper:X131-pr-dai",
+    "paper:X131-pr-bhowmik",
+    "paper:X131-pr-linnik"
+   ],
+   "locator": "experiments/X131/primes/RESULTS.md",
+   "contrast": {
+    "from": [
+     "paper:X131-pr-guth",
+     "paper:X131-pr-ford",
+     "paper:X131-pr-erdos",
+     "paper:X131-pr-sidon",
+     "paper:X131-pr-radomskii",
+     "paper:X131-pr-liu",
+     "paper:X131-pr-dai",
+     "paper:X131-pr-bhowmik",
+     "paper:X131-pr-linnik"
+    ],
+    "via": "Erdős 薄补集、Kiss–Sándor 乘法 Sidon 和二元加法基、短区间素数和上筛。",
+    "delta": "薄平移量与大素因子组成同一加法 Sidon 集，按最大素因子恢复整基，对别行误伤逐项有界。",
+    "test": "与真素表的差在单点修改后允许依赖 N。有限例的旧表示全失时，新增一枚偶生成元仍可能救回。"
+   }
+  },
+  {
+   "id": "shared",
+   "grade": "推过",
+   "statement": "同一列任意长整数区段可任意指定漏和，生成整数总密度共用且可任意接近一。对同一批密度任意近一的模数，每一剩余类的极限密度相同。",
+   "relation": "local",
+   "sources": [
+    "kg:research-X131",
+    "paper:X131-pr-erdos",
+    "paper:X131-pr-mean",
+    "paper:X131-pr-nistal",
+    "paper:X131-pr-vanrijn",
+    "paper:X131-pr-krisman",
+    "paper:X131-pr-bailleul",
+    "paper:X131-pr-smooth",
+    "paper:X131-pr-zhang",
+    "paper:X131-pr-broucke",
+    "paper:X131-pr-ross",
+    "paper:X131-sm-ross",
+    "paper:X131-sm-olofsson"
+   ],
+   "locator": "experiments/X131/primes/COMMON.md",
+   "contrast": {
+    "from": [
+     "paper:X131-pr-erdos",
+     "paper:X131-pr-mean",
+     "paper:X131-pr-nistal",
+     "paper:X131-pr-vanrijn",
+     "paper:X131-pr-krisman",
+     "paper:X131-pr-bailleul",
+     "paper:X131-pr-smooth",
+     "paper:X131-pr-zhang",
+     "paper:X131-pr-broucke",
+     "paper:X131-pr-ross",
+     "paper:X131-sm-ross",
+     "paper:X131-sm-olofsson"
+    ],
+    "via": "加法补集与广义素数系的局部修改、欧拉积修正。",
+    "delta": "基元散布的空档里选整段，备选改动均用一个固定素数放大，几何序列补齐总量。逐类卷积把余项对所有 E 同时控制。",
+    "test": "指定全部大 N 只取有限模配平。限定共用稀疏区间后得到同批大量模数。对有限 E 保持扭曲半平面零极点。"
+   }
+  },
+  {
+   "id": "moduli",
+   "grade": "推过",
+   "statement": "真素表示图上用 −log(1−1/p) 定价的最小顶点覆盖给出强制一批禁和时坏模数的最小密度。单行翻倍同时使每个前缀的可生成整数数目达到最大。",
+   "relation": "local",
+   "sources": [
+    "kg:research-X131",
+    "paper:X131-pr-ford",
+    "paper:X131-pr-mean",
+    "paper:X131-pr-sidon",
+    "paper:X131-pr-ross",
+    "paper:X131-pr-olofsson",
+    "paper:X131-sm-ross"
+   ],
+   "locator": "experiments/X131/primes/MODULI.md",
+   "contrast": {
+    "from": [
+     "paper:X131-pr-ford",
+     "paper:X131-pr-mean",
+     "paper:X131-pr-sidon",
+     "paper:X131-pr-ross",
+     "paper:X131-pr-olofsson",
+     "paper:X131-sm-ross"
+    ],
+    "via": "乘法独立、欧拉因子计数与按真素定价的覆盖。",
+    "delta": "满秩子式把每个新合数匹配给不同缺素，逐项给前缀支配。模数极值另按失去均匀的素数取全部倍数。",
+    "test": "覆盖须满足给定最低密度。整基时单顶点覆盖的下确界不取到。真素题只规定所禁和。"
+   }
+  },
+  {
+   "id": "allmod",
+   "grade": "推过",
+   "statement": "乘法独立集生成整数若密度为正，则全体相对剩余类比例恢复生成元。",
+   "relation": "implied",
+   "sources": [
+    "kg:research-X131",
+    "paper:X131-sm-coppola",
+    "paper:X131-sm-smooth",
+    "paper:X131-sm-delange",
+    "paper:X131-sm-murty"
+   ],
+   "locator": "experiments/X131/audit/SEMIGROUP.md",
+   "map": {
+    "from": [
+     "paper:X131-sm-coppola",
+     "paper:X131-sm-smooth",
+     "paper:X131-sm-delange",
+     "paper:X131-sm-murty"
+    ],
+    "via": "将 1_M/δ 作 Ramanujan 光滑求和。也可在模数 n 乘以增长素数初段积时直接取第 n 类卷积极限。"
+   }
+  },
+  {
+   "id": "threshold",
+   "grade": "推过",
+   "statement": "任意独立整数表，生成集合密度至少 exp(−1/2) 时每个 n 只凭模 n 的相对分布即可恢复其生成元身份。统一门槛不能降低。",
+   "relation": "local",
+   "sources": [
+    "kg:research-X131",
+    "paper:X131-sm-coppola",
+    "paper:X131-sm-smooth",
+    "paper:X131-sm-murty",
+    "paper:X131-pr-mean",
+    "paper:X131-sm-olofsson",
+    "paper:X131-sm-debruyne"
+   ],
+   "locator": "experiments/X131/audit/SEMIGROUP.md",
+   "contrast": {
+    "from": [
+     "paper:X131-sm-coppola",
+     "paper:X131-sm-smooth",
+     "paper:X131-sm-murty",
+     "paper:X131-pr-mean",
+     "paper:X131-sm-olofsson",
+     "paper:X131-sm-debruyne"
+    ],
+    "via": "全模 Wintner 型反演与自由乘法生成元的自然密度。",
+    "delta": "有限约数代数对数给每个约数的贡献。行列式展开至多一次使用公共 n 列，其余缺素的损失同时支付所有合数。",
+    "test": "奇素模 p 的临界为 (2(p−1)/(2p−1))^p。两张整基可精确配齐总体及模 p 比例，固定整基下模 2 的临界为 9/25。"
+   }
+  },
+  {
+   "id": "clock",
+   "grade": "推过",
+   "statement": "任意闭历史族的实际钟地址按时标重排，联合投影熵的加权上确界刻画统一有界。是否逐条有限由可数个有限上界闭集能否覆盖决定。",
+   "relation": "local",
+   "sources": [
+    "kg:research-X131",
+    "paper:X131-hi-kool",
+    "paper:X131-hi-nested",
+    "paper:X131-hi-latala",
+    "paper:X131-hi-hu",
+    "paper:X131-hi-hazan",
+    "paper:X131-hi-perturb",
+    "paper:X131-hi-feng",
+    "paper:X131-hi-baire",
+    "paper:X131-hi-bobkov"
+   ],
+   "locator": "experiments/X131/history/RESULTS.md",
+   "contrast": {
+    "from": [
+     "paper:X131-hi-kool",
+     "paper:X131-hi-nested",
+     "paper:X131-hi-latala",
+     "paper:X131-hi-hu",
+     "paper:X131-hi-hazan",
+     "paper:X131-hi-perturb",
+     "paper:X131-hi-feng",
+     "paper:X131-hi-baire",
+     "paper:X131-hi-bobkov"
+    ],
+    "via": "选择 Gumbel 时钟、Poincaré 方差、嵌套熵及 Baire。",
+    "delta": "对慢钟先投影再按地址顺序取实际选择，不将合流后的同一钟复制。",
+    "test": "原序展开时多出未来能区分的前缀。给各路径逐条上界与所有路径共享上界分开。"
+   }
+  },
+  {
+   "id": "joint",
+   "grade": "推过",
+   "statement": "准均匀闭历史族与紧观察者族在同层各换名像不同的前提下，共同发散受一份观察者分布控制。没有准均匀性时删除固定选 0 的坐标也会翻转存在性。",
+   "relation": "local",
+   "sources": [
+    "kg:research-X131",
+    "paper:X131-hi-chan",
+    "paper:X131-hi-edmonds",
+    "paper:X131-hi-von",
+    "paper:X131-hi-bobkov",
+    "paper:X131-hi-dv",
+    "paper:X131-hi-osrb",
+    "paper:X131-hi-fknp",
+    "paper:X131-hi-park",
+    "paper:X131-hi-spread",
+    "paper:X131-hi-secret"
+   ],
+   "locator": "experiments/X131/history/RESULTS.md",
+   "contrast": {
+    "from": [
+     "paper:X131-hi-chan",
+     "paper:X131-hi-edmonds",
+     "paper:X131-hi-von",
+     "paper:X131-hi-bobkov",
+     "paper:X131-hi-dv",
+     "paper:X131-hi-osrb",
+     "paper:X131-hi-fknp",
+     "paper:X131-hi-park",
+     "paper:X131-hi-spread",
+     "paper:X131-hi-secret"
+    ],
+    "via": "准均匀性、次模秩与碰撞计数、极小极大。",
+    "delta": "在每个有限投影控制加时的相对熵成本，退回后统一对所有观察者和期限选一条史。",
+    "test": "同一批真实钟。9 格的全部 36 个二阶投影一致，最大最小耗时 9 对 12。"
+   }
+  },
+  {
+   "id": "horizons",
+   "grade": "推过",
+   "statement": "所有远期同时可达的最好最坏比例由固定无穷分配表精确给出。单观察者的普适下界由尾部时标上升链代价的倒数给出。",
+   "relation": "local",
+   "sources": [
+    "kg:research-X131",
+    "paper:X131-hi-lin",
+    "paper:X131-hi-el",
+    "paper:X131-hi-online",
+    "paper:X131-hi-edmonds",
+    "paper:X131-hi-bobkov",
+    "paper:X131-ha-renault",
+    "paper:X131-ha-dk",
+    "paper:X131-ha-bpv"
+   ],
+   "locator": "experiments/X131/history/RESULTS.md §6–7",
+   "contrast": {
+    "from": [
+     "paper:X131-hi-lin",
+     "paper:X131-hi-el",
+     "paper:X131-hi-online",
+     "paper:X131-hi-edmonds",
+     "paper:X131-hi-bobkov",
+     "paper:X131-ha-renault",
+     "paper:X131-ha-dk",
+     "paper:X131-ha-bpv"
+    ],
+    "via": "单向交易库存消耗和确定性动态规划中的统一值。",
+    "delta": "逐份跟踪次模分配，随机共同时钟的下界同时对全部期限和观察者成立。裁接尾部可使最大值达到。",
+    "test": "单字反复出现的上升链是反例。不同期限的最优值分别可达仍可能无法由一条路线长期维持。"
+   }
+  },
+  {
+   "id": "pair",
+   "grade": "推过",
+   "statement": "两套观察者制度让各个期限的确定最优值完全相同，任一预定阶的观察者边际也可配平，但固定路线的长期最优比例为 0 和 1。",
+   "relation": "local",
+   "sources": [
+    "kg:research-X131",
+    "paper:X131-ha-kuo",
+    "paper:X131-ha-renault",
+    "paper:X131-ha-dk",
+    "paper:X131-ha-bpv",
+    "paper:X131-hi-lin",
+    "paper:X131-hi-secret"
+   ],
+   "locator": "experiments/X131/audit/HISTORY.md",
+   "contrast": {
+    "from": [
+     "paper:X131-ha-kuo",
+     "paper:X131-ha-renault",
+     "paper:X131-ha-dk",
+     "paper:X131-ha-bpv",
+     "paper:X131-hi-lin",
+     "paper:X131-hi-secret"
+    ],
+    "via": "交替差分、单向交易与统一值分离。",
+    "delta": "保护格匹配低阶投影，普通格的原对偶金额逐期限一致。跨块固定分配在分组制度须支付谐和数代价。",
+    "test": "2、3、5 格逐分数验算，相同严格递减时标。5 格分组上界 0.43831，独立已达 0.99967。"
+   }
+  },
+  {
+   "id": "traffic",
+   "grade": "推过",
+   "statement": "环上已知松弛、迟疑和目标速度时，规定的曲率下有界弱 ARZ 流只有均匀密度能隐藏两种流量。关掉松弛，任意两正密度图样匀速平移可隐藏它。",
+   "relation": "local",
+   "sources": [
+    "kg:research-X131",
+    "paper:X131-ou-arz",
+    "paper:X131-ou-yu",
+    "paper:X131-ou-area",
+    "paper:X131-ou-boundary",
+    "paper:X131-ou-hysteresis"
+   ],
+   "locator": "experiments/X131/outside/ARZ.md",
+   "contrast": {
+    "from": [
+     "paper:X131-ou-arz",
+     "paper:X131-ou-yu",
+     "paper:X131-ou-area",
+     "paper:X131-ou-boundary",
+     "paper:X131-ou-hysteresis"
+    ],
+    "via": "守恒质量坐标、行波、边界观测和面积公式。",
+    "delta": "共同时间给出的标量流与固定空间值的逆斜率关系。消去两比容的同一时间函数，用指数和多项式独立。",
+    "test": "两套解释的差方程成立，原方程界面缺口同为 −3/16。取 λ=0 后均合法。"
+   }
+  },
+  {
+   "id": "wave",
+   "grade": "推过",
+   "statement": "一维量子环同一外势下，整段密度有一处零就唯一确定波至全局相位。无零多解的非均匀影片只能是匀速移动且至多两支。",
+   "relation": "implied",
+   "sources": [
+    "kg:research-X131",
+    "paper:X131-ou-rnl",
+    "paper:X131-ou-laurent",
+    "paper:X131-ou-pineau",
+    "paper:X131-ou-stationary",
+    "paper:X131-ou-tdreview"
+   ],
+   "locator": "experiments/X131/outside/WAVE.md",
+   "map": {
+    "from": [
+     "paper:X131-ou-rnl",
+     "paper:X131-ou-laurent",
+     "paper:X131-ou-pineau",
+     "paper:X131-ou-stationary",
+     "paper:X131-ou-tdreview"
+    ],
+    "via": "由共同受力守恒总动量差，质量式钉住差流。非零区比值常数时用周期唯一延拓。无零分支以相位整数与势公式 (10) 比较。"
+   }
+  },
+  {
+   "id": "mask",
+   "grade": "推过",
+   "statement": "自由量子环上一种定幅正弦相位扫描、固定一次无理延时就能分辨所有混态。所有共同有理分母的时钟允许自适应相位也失败。",
+   "relation": "local",
+   "sources": [
+    "kg:research-X131",
+    "paper:X131-ou-priebe",
+    "paper:X131-ou-shi",
+    "paper:X131-ou-kiukas",
+    "paper:X131-ou-weyl",
+    "paper:X131-ou-talbot",
+    "paper:X131-ou-xray"
+   ],
+   "locator": "experiments/X131/outside/CLOCK.md",
+   "contrast": {
+    "from": [
+     "paper:X131-ou-priebe",
+     "paper:X131-ou-shi",
+     "paper:X131-ou-kiukas",
+     "paper:X131-ou-weyl",
+     "paper:X131-ou-talbot",
+     "paper:X131-ou-xray"
+    ],
+    "via": "相位扫描中 Bessel 乘子和 Weyl 变换的稠密性。",
+    "delta": "按位置谐波逐斜对角取可见位移。允许变频时用二次等分布使每个矩阵元的反演有共同上界。",
+    "test": "同一频率下有近共振正交态。只读偶频并换二倍频相位使奇对角全部失效。"
+   }
+  },
+  {
+   "id": "void",
+   "grade": "推过",
+   "statement": "只知严格速度限制、正密度开集和总量，光滑守恒流存在恰当每点都在可走闭路上且开集非空。可行转数恰是可走闭路转数凸包的相对内部。",
+   "relation": "local",
+   "sources": [
+    "kg:research-X131",
+    "paper:X131-ou-suhr",
+    "paper:X131-ou-suhr2",
+    "paper:X131-ou-ergodic",
+    "paper:X131-ou-franks",
+    "paper:X131-ou-rotation"
+   ],
+   "locator": "experiments/X131/outside/VOID.md",
+   "contrast": {
+    "from": [
+     "paper:X131-ou-suhr",
+     "paper:X131-ou-suhr2",
+     "paper:X131-ou-ergodic",
+     "paper:X131-ou-franks",
+     "paper:X131-ou-rotation"
+    ],
+    "via": "回归、同调锥与平滑闭流。",
+    "delta": "允许任意断开的开集，规定正好为正的区域，靠紧支内的带符号闭路微扰同时保留边界附近原流。",
+    "test": "一维两个交替阀门每一帧都有零，全部可行转数仍为开区间 (−1,1)。"
+   }
+  },
+  {
+   "id": "measure",
+   "grade": "数值",
+   "statement": "三段环道论文标称量换算可得净通过下界 38、48、51。量子环密度共同且流量不同，两个相反相位输入的二阶短时差可读出原总动量。",
+   "relation": "local",
+   "sources": [
+    "kg:research-X131",
+    "paper:X131-ou-sugiyama",
+    "paper:X131-ou-stern",
+    "paper:X131-ou-wright",
+    "paper:X131-ou-datasets",
+    "paper:X131-ou-archive",
+    "paper:X131-ou-gluza",
+    "paper:X131-ou-sums"
+   ],
+   "locator": "experiments/X131/outside/RESULTS.md",
+   "contrast": {
+    "from": [
+     "paper:X131-ou-sugiyama",
+     "paper:X131-ou-stern",
+     "paper:X131-ou-wright",
+     "paper:X131-ou-datasets",
+     "paper:X131-ou-archive",
+     "paper:X131-ou-gluza",
+     "paper:X131-ou-sums"
+    ],
+    "via": "波速、平均通过量、释放后成像与格点流干预。",
+    "delta": "以端点相对位移和求整圈下界，连续空间另用密度导数的两个投影。",
+    "test": "未取得车辆逐帧包，数字为论文汇总量条件推算。量子与车流主动干预均为合成。"
+   }
+  },
+  {
+   "id": "scope",
+   "grade": "推过",
+   "statement": "保留逐项排查的替代版本、仅摘要、误命中和范围。有限图例未断言全表随机；时钟、环流与整数使用各自的动力条件。",
+   "relation": "boundary",
+   "sources": [
+    "kg:research-X131",
+    "paper:X131-oa-banks",
+    "paper:X131-oa-rank",
+    "paper:X131-oa-oeis",
+    "paper:X131-oa-min",
+    "paper:X131-oa-short",
+    "paper:X131-hi-tsallis",
+    "paper:X131-ou-impertro",
+    "paper:X131-ou-wagner",
+    "paper:X131-ou-mit",
+    "paper:X131-ou-bat",
+    "paper:X131-ou-pump",
+    "paper:X131-ou-pump2",
+    "paper:X131-ou-ghost",
+    "paper:X131-ou-colloid",
+    "paper:X131-ou-laurent2",
+    "paper:X131-ou-atomdecay",
+    "paper:X131-ou-molecular",
+    "paper:X131-pr-conductor",
+    "paper:X131-pr-evolution",
+    "paper:X131-pr-dedekind",
+    "paper:X131-pr-beurling",
+    "paper:X131-pr-power",
+    "paper:X131-pr-acm",
+    "paper:X131-pr-beurling-omega",
+    "paper:X131-pr-adeles",
+    "paper:X131-pr-poisson",
+    "paper:X131-small",
+    "paper:X131-may",
+    "paper:X131-leh",
+    "paper:X131-kus",
+    "paper:X131-hr",
+    "paper:X131-battery",
+    "paper:X131-sum1",
+    "paper:X131-sum2",
+    "paper:X131-sum3",
+    "paper:X131-tensor",
+    "paper:X131-thin",
+    "paper:X131-vcr",
+    "paper:X131-vct",
+    "paper:X131-vcf",
+    "paper:X131-ranko",
+    "paper:X131-ranka"
+   ],
+   "locator": "x/kg/research-X131.md"
+  }
+ ]
+}
