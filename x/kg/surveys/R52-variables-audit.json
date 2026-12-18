@@ -1,0 +1,103 @@
+{
+ "id": "R52-variables-audit",
+ "date": "2026-12-17",
+ "question": "各领域怎样给刚性对象造一个自由变量，又怎样从平均回到单个对象；前三轮承重论断的核对",
+ "aliases": [
+  "manufactured variable",
+  "family",
+  "de-averaging",
+  "absorption",
+  "monodromy",
+  "rigidity",
+  "derandomisation",
+  "decoy world",
+  "flux insertion",
+  "Laughlin",
+  "Hastings-Michalakis",
+  "audit",
+  "造变量",
+  "回程",
+  "诱饵"
+ ],
+ "queries": [
+  "embedding a rigid object in a family across fields",
+  "de-averaging devices"
+ ],
+ "targets": [
+  "rev:R0"
+ ],
+ "scope": "experiments/R52",
+ "next": "时间或流作为数论的变量；诱饵检验用于新提出的变量",
+ "reading_log": {
+  "read": [],
+  "reused": [],
+  "pending": []
+ },
+ "facts": [
+  {
+   "id": "returns",
+   "relation": "component",
+   "statement": "[二手] 真正平均之后回到单个对象只有八种方式；吸收是唯一消掉例外集的，需要备用自由度。",
+   "scope": "experiments/R52；账本经子代理，核对表读了原始文献",
+   "locator": "experiments/R52/variables.md (b)",
+   "sources": [
+    "il:f9a19e"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "resist",
+   "relation": "boundary",
+   "statement": "[二手] 抵抗一切造变量的对象有四个共同点：无相容半群作用、族中非一般点、误差不定号、存在在所试变量下同样不变的诱饵世界。",
+   "scope": "experiments/R52；账本经子代理，核对表读了原始文献",
+   "locator": "experiments/R52/variables.md (c)",
+   "sources": [
+    "il:964d77"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "decoy",
+   "relation": "lead",
+   "statement": "[推过] 事前检验：把造变量的办法先用在诱饵上，诱饵同样接受则该变量是瞎的。",
+   "scope": "experiments/R52；账本经子代理，核对表读了原始文献",
+   "locator": "experiments/R52/variables.md (c)",
+   "sources": [
+    "il:f911f5"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "cracks",
+   "relation": "lead",
+   "statement": "[二手] 13 个被攻破的情形里 5 个的变量取自对象本身或假想的解，无一只靠对 N、对 q 平均或随机化。",
+   "scope": "experiments/R52；账本经子代理，核对表读了原始文献",
+   "locator": "experiments/R52/variables.md (c)",
+   "sources": [
+    "il:902ee5"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "audit",
+   "relation": "component",
+   "statement": "[推过] 18 条承重论断核对：6 条原样成立，12 条更正，无规律被推翻。",
+   "scope": "experiments/R52；账本经子代理，核对表读了原始文献",
+   "locator": "experiments/R52/audit.md",
+   "sources": [
+    "il:10885f"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  }
+ ]
+}

@@ -8,7 +8,7 @@ Project baseline used: RH and GRH are theorems, so GRH-conditional entries are s
 
 ## Reading
 
-- [推过] A manufactured variable is chosen by its return ticket. Fourteen return forms cover all 129 rows (section b). In every solved row the return was available before the variable was introduced; in no row was a return invented after an average had been taken, with three exceptions: P07 (Hastings-Michalakis removing Laughlin's flux average), O05/O09 (derandomisation) and N09 (log to Cesaro, cited 2026).
+- [推过] A manufactured variable is chosen by its return ticket. Fourteen return forms cover all 129 rows (section b). In every solved row the return was available before the variable was introduced; in no row was a return invented after an average had been taken, except the six late returns tabled in (b): P07, N09, O05, O09, C01, A05.
 - [推过] The returns split by what they need from the object. ORTH, SPEC, INV, CONT need nothing arithmetic: the object is a fibre and the argument never averaged. POS, RIG, MONO, BOOT, SELF, ABS need a named property: sign, discreteness, a group acting on one fibre, a symmetry of the object, typicality, a spare degree of freedom. NONE collects rows where the property is absent.
 - [推过] Binary Goldbach holds a ticket of each cheap kind and none of the second kind: alpha with ORTH (N11), N with NONE (N13), q with CONS (N15, N05), sieve weights with POS that stops at parity (N06, N14). Ternary Goldbach is binary-on-average plus ABS: the third prime is an absorber chosen so that N - p avoids the exceptional set. Binary has no summand to reserve.
 - [推过] SYM rows return most cheaply (BOOT, RIG, INV), and SYM is the source the primes lack: von Mangoldt is not invariant under any semigroup that also respects the equation p + p' = N. Liouville has dilations (N09, N10); partitions have modularity (N12); polynomials over F_q have Frobenius (G03, G06).
@@ -208,11 +208,11 @@ A row with two sources counts in both columns. Counts are over the 129 rows of t
 | L Logic and foundations | · | 2 | 1 | · | · | 3 | 6 | 1 | · | 12 | SYM, RAND, TIME, OTH |
 | total | 14 | 24 | 13 | 16 | 9 | 19 | 43 | 10 | 4 | 129 | |
 
-- [推过] AUX is the largest column in every field except G, where FAM leads. Geometry is the only field where the object arrives with its family attached (a variety has a moduli space; an integer has none).
+- [推过] AUX is the largest or joint largest column in A, N, O, P, S, L. G is led by FAM and C by RAND. Geometry is the only field where the object arrives with its family attached (a variety has a moduli space; an integer has none).
 - [推过] RAND is absent from A, G, L and appears once in N (N18, through a reduction). Arithmetic geometry and logic replace the random choice by a generic one (generic fibre, generic filter): genericity is randomisation with a transfer theorem attached, which is why those fields return by MONO and TRANS while C and O return by POS and DERAND.
 - [推过] TIME is absent from G, N, L. Number theory has no flow on its objects. The nearest entries are induction on scales (A14) and the multi-scale factorisation of N10, both filed under SYM. A genuine flow on arithmetic objects is an empty cell.
-- [推过] SYM is absent from C, O, S, L. Combinatorial and computational objects are taken with no symmetry assumed; they compensate with RAND. N uses SYM most (6 rows), and every one of those six concerns a multiplicative or modular object, never the primes as a set.
-- [推过] LIFT is absent from C and S; LIM from O and S; FAM from C and O. S (the empirical sciences) never uses SYM, LIFT, LIM or OTH: its variables are AUX and RAND, and it has the highest share of NONE returns (10 of 15).
+- [推过] SYM is absent from C, O, S, L. Combinatorial and computational objects are taken with no symmetry assumed; they compensate with RAND. N uses SYM most (6 rows): four concern a multiplicative or modular object (N09, N10, N12, N18), N08 uses translation of a dense set, and N14 uses the swap of the two summands, the only symmetry of the Goldbach equation in the table, returning NONE.
+- [推过] LIFT is absent from C and S; LIM from O and S; FAM from C and O. S (the empirical sciences) never uses SYM, LIFT, LIM or OTH: its variables are AUX and RAND, and it has the highest share of NONE returns (9 of 15).
 - [推过] OTH holds four rows: A02, N03, N05, N11. All four turn structure of the index set (additive characters, factorisation of n or of q) into a variable. This is a ninth source in its own right: **a variable extracted from the index, not attached to the object**. Only A and N use it.
 
 ## (b) De-averaging devices, by form
@@ -310,7 +310,7 @@ Cracked, and how.
 | Smale's 17th, deterministic | random start system | randomness taken from the instance's own coefficients | O09 |
 | BB(5); four colours | finite and rigid | no variable: enumeration with machine-checked deciders | source R52-bb5 |
 
-- [推过] Five of the thirteen cracks (G08, G20, zeta(3), O09, N09) build the variable **out of the object or out of a hypothetical solution**, not around it. Three (G01, Sato-Tate, G13/G14) combine two manufactures, one to create room and one to return. One (N17) finds a lift in which a hidden bilinear variable becomes visible. Two (G06, P07) import a structural input (Frobenius; a gap). One uses no variable.
+- [推过] Five of the thirteen cracks (G08, G20, zeta(3), O09, N09) build the variable **out of the object or out of a hypothetical solution**, not around it. Three (G01, Sato-Tate, G13/G14) combine two manufactures, one to create room and one to return. One (N17) finds a lift in which a hidden bilinear variable becomes visible. Two (G06, P07) import a structural input (Frobenius; a gap). One (ternary Goldbach) adds a summand. One uses no variable.
 - [推过] No crack in the list used N-averaging, q-averaging or randomisation as its only manufacture.
 
 ## (d) Loose resemblances
