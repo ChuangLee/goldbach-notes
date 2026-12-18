@@ -461,3 +461,4 @@
 [491,"A","res","R53",["d",{"to":"B","il":"x/il/R53.il","doc":"experiments/R53/RESULTS.md","data":["experiments/R53/flows.md"],"say":"发明时间 106 行：分析的流有符号、回程平凡，算术的流有回程、无符号；算术从熵得符号处都有两个交换的时间。43 条已记规律归类：盲区即对称（一个对象六个名字），常数都属于二阶，数值读数几乎没有产生规律。","from":[489]}]]
 [492,"A","claim","R54",["two-operations-one-linking-law","decidability-boundary","cross-domain"]]
 [493,"A","res","R54",["d",{"to":"B","il":"x/il/R54.il","doc":"experiments/R54/RESULTS.md","data":["experiments/R54/twoops.md"],"say":"两种结构一条联结律 114 行。可判定性分界：一种尺寸读法驯服，两种不可通约的读法万能（adele 环可判定，由乘积公式切出的对角 Q 不可判定）。无序的加法加素数谓词在 Dickson 下可判定，哥猜形句子在那里是偶数为两素数之差；加序即不可判定。平局假设不成立，修正为五个条件。","from":[492]}]]
+[494,"A","claim","R55",["typical-truths-and-proof-length","true-for-no-reason","cross-domain"]]
