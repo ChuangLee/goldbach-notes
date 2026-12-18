@@ -1,0 +1,42 @@
+[
+  {
+    "title": "Robert Beinert · One-dimensional phase retrieval with additional interference measurements",
+    "url": "https://na.math.uni-goettingen.de/pdf/Beinert_2016.pdf#page=9",
+    "locator": "PDF pp.9–11, Theorem 2.9, proof and Remark 2.10",
+    "access": "text",
+    "borrow": "离散信号长度 N，单次调制角 μ 排除分母至 N−1 的有理周角。两路干涉加原强度给相邻频率的交叉乘积。令 N=L+1，μ=2π/q，单模 q>L 已由该定理涵盖。各模可沿频移连乘，避开有限个谱零点，故 M>L 可用同法归入。",
+    "gap": "这里要求非负二进表和固定首尾，利用首尾项同时为 1 得 L<3M 的整数界及临界实例。恢复 L−1 奇偶位改用了距离两端逐层相减。"
+  },
+  {
+    "title": "Joseph Rosenblatt, Paul D. Seymour · The Structure of Homometric Sets",
+    "url": "https://epubs.siam.org/doi/abs/10.1137/0603035",
+    "locator": "出版社摘要，第 2 至 4 句，未读正文",
+    "access": "abstract",
+    "borrow": "相同带重数差当且仅当允许有号整系数的卷积因子翻转。",
+    "gap": "未按端点余数分组。新问题对翻转因子的周期和最低次数另施约束。"
+  },
+  {
+    "title": "Gennadiy Averkov, Barbara Langfeld · Homometry and direct-sum decompositions of lattice-convex sets",
+    "url": "https://arxiv.org/pdf/1412.7676#page=2",
+    "locator": "PDF pp.1–2，Covariogram problems，普通同差与中心对称的刚性",
+    "access": "text",
+    "borrow": "g_K(u)=|K∩(K+u)| 即未分组的有向距离计数。中心对称的 K 在平移外唯一。",
+    "gap": "本题种子非中心对称，目标改为自加能否覆盖整段。"
+  },
+  {
+    "title": "Nathanson, O’Bryant, Orosz, Ruzsa, Silva · Binary linear forms over finite sets of integers",
+    "url": "https://www.impan.pl/shop/en/publication/transaction/download/product/83748#page=3",
+    "locator": "印页 343，Theorem 1 及证明",
+    "access": "text",
+    "borrow": "A+M·A 将线性式的像大小乘方。这里两不同输入用同一和式，底数取 33，利用所有和在 [0,32] 将无进位条件压到恰好满覆盖。",
+    "gap": "该定理比较一套输入的两种形式。未规定两个输入的逐差重数或两窗相等。"
+  },
+  {
+    "title": "Jukka Kohonen · Early Pruning in the Restricted Postage Stamp Problem",
+    "url": "https://arxiv.org/pdf/1503.03416#page=1",
+    "locator": "PDF pp.1–3，受限二阶基定义、Theorem 1 与 Lemma 2",
+    "access": "text",
+    "borrow": "2A=[0,2max A] 为受限基，镜像仍是基，端点相邻的 1 与 max A−1 由定义强迫。",
+    "gap": "该工作极大化覆盖范围，未要求同差伴表的覆盖失效。"
+  }
+]

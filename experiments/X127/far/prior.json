@@ -1,0 +1,58 @@
+[
+  {
+    "title":"Butler, Hajiaghayi, Kleinberg, Leighton, Hat Guessing Games",
+    "url":"https://www.cs.cornell.edu/~rdk/papers/hats.pdf#page=4",
+    "where":"pp.4, 8–9, Lemma 4 proof, Theorem 10",
+    "read":"二色帽在环上让一条边相异、其余相同即可保证有人猜中。去环后按拓扑序解。定理 10 还显式使用可见图与猜测图的并。",
+    "scope":"map。把猜中换成阻止该份双中，加第三种地址实现两端各有两个一。分端有向无环及固定伙伴计数给出独立投影。",
+    "access":"secondary"
+  },
+  {
+    "title":"Blažej, Dvořák, Opler, Bears with Hats and Independence Polynomials",
+    "url":"https://arxiv.org/pdf/2103.07401#page=6",
+    "where":"v5 §4 pp.6–7 Theorem 2 and proof",
+    "read":"完全图的多次猜帽可全覆盖当且仅当各自猜数与帽色数之比的和至少为一。把颜色加权后模最小公倍数，依次覆盖圆上的区间。",
+    "scope":"map。取 K2，帽色数 r_i,l_j，猜数 r_i−a_i,l_j−a_j。猜中对应本端没标，定理恰判 H_ij=0。比例和不足一时取不交区间即得剩余格数公式。零猜数直接用空集。本文还给固定其余三位表的最少修改数。",
+    "access":"secondary"
+  },
+  {
+    "title":"Nelsen, An Introduction to Copulas",
+    "url":"https://mistis.inrialpes.fr/docs/Nelsen_2006.pdf#page=40",
+    "where":"§2.5, p.30, (2.5.1)",
+    "read":"二维联合分布有 Fréchet–Hoeffding 界。",
+    "scope":"map。单格分别取 l_i/m_i,r_i/m_i 得 f_i。交叉矩形的总量下界同理。固定每行每列的取等构造另用猜帽法。",
+    "access":"secondary"
+  },
+  {
+    "title":"Guérin et al., Composition rules for quantum processes: a no-go theorem",
+    "url":"https://inspirehep.net/files/fdc373a281f9db01fb25f06a8461f611#page=5",
+    "where":"§1, §3, Fig.3",
+    "read":"同序过程可张量合成。两方操作覆盖多份且顺序相反时，朴素张量积会引入环和未归一化概率。",
+    "scope":"contrast。本文输入直接给定，概率始终归一，损失在联合事件的下界。",
+    "access":"secondary"
+  },
+  {
+    "title":"Molina, Watrous, Hedging bets with correlated quantum strategies",
+    "url":"https://cs.uwaterloo.ca/~watrous/Papers/HedgingWithQuantumStrategies.pdf#page=11",
+    "where":"pp.2–3, 10–11, classical case (3)",
+    "read":"单问答者面对独立的经典测试时特定结果的最小概率可乘。量子版本出现两次都失败的概率为零。",
+    "scope":"contrast。本文两个端口各自受配额与读序约束，允许跨地址选择。单问答者的策略类不直接适用。",
+    "access":"secondary"
+  },
+  {
+    "title":"Arieli et al., Feasible Joint Posterior Beliefs",
+    "url":"https://www.tamuz.caltech.edu/papers/feasible.pdf#page=11",
+    "where":"pp.11–12 Theorems 2, 3, appendix A",
+    "read":"在同一潜在状态下，两人的后验能否共存可由矩形不等式判定，多人用零获利条件。",
+    "scope":"contrast。这里只固定两种事件的个数，事件并不要求相同。共同分格后直接用计数。",
+    "access":"secondary"
+  },
+  {
+    "title":"Gadouleau, Richard, Riis, Fixed points of Boolean networks, guessing graphs, and coding theory",
+    "url":"https://arxiv.org/pdf/1409.6144#page=5",
+    "where":"Example 1, Proposition 2, Theorem 1",
+    "read":"有符号依赖图无非负环时猜测图完全，固定点数由独立集控制。",
+    "scope":"contrast。本文需排除所有固定点并实现两端不同的给定边际。使用 Butler 的二色环更直接。",
+    "access":"secondary"
+  }
+]

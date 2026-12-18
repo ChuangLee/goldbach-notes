@@ -1,0 +1,642 @@
+{
+ "id": "X127-return",
+ "date": "2026-12-18",
+ "question": "方向来自发声者、传递的关系，还是来自听者的遗忘？自由选择在图发生变化之前能到达吗？",
+ "targets": [
+  "X127"
+ ],
+ "aliases": [
+  "三点图案",
+  "triplet STDP",
+  "Lancaster interaction",
+  "reentrance",
+  "动力 Borel Cantelli",
+  "shrinking target",
+  "homometry",
+  "mirror covariance",
+  "Barban Davenport Halberstam",
+  "phase retrieval",
+  "hat guessing"
+ ],
+ "queries": [
+  "triplet learning equal pairwise correlations direction time reversal glider",
+  "conceptual pact turn taking auditory fusion memory rewriting",
+  "stirring rod braid entropy ratchet relative phase",
+  "reswitching ABA morphology sodium thermal power spanning trees affinity",
+  "Morton order shrinking targets odometer",
+  "Goldbach reflected covariance prime variance short moduli displacement singular series in progressions",
+  "labelled differences binary modulus phase retrieval",
+  "directed hats joint posterior dependence"
+ ],
+ "scope": "实际核对范围逐篇记于阅读卡。分路代读、摘要和未得原文分列。首创范围不作判断。",
+ "next": "让旁观者加入群体，看方向如何变成规则。分开查旧约定的回归和旧条件为新问题选择初相。核视觉倒放相关器的适用范围。",
+ "reading_log": {
+  "read": [
+   "paper:X127-prime1",
+   "paper:X127-prime2",
+   "paper:X127-prime3",
+   "paper:X127-prime4",
+   "paper:X127-prime5",
+   "paper:X127-prime6",
+   "paper:X127-prime7",
+   "paper:X127-prime8",
+   "paper:X127-prime9",
+   "paper:X127-prime10",
+   "paper:X127-prime11",
+   "paper:X127-prime12",
+   "paper:X127-prime13",
+   "paper:X127-near1",
+   "paper:X127-near2",
+   "paper:X127-near3",
+   "paper:X127-near4",
+   "paper:X127-near5",
+   "paper:X127-far1",
+   "paper:X127-far2",
+   "paper:X127-far3",
+   "paper:X127-far4",
+   "paper:X127-far5",
+   "paper:X127-far6",
+   "paper:X127-far7",
+   "paper:X127-away-bobaljik",
+   "paper:X127-away-martin",
+   "paper:X127-away-na-prl",
+   "paper:X127-away-na-reentry",
+   "paper:X127-away-na-pnas",
+   "paper:X127-away-champagne",
+   "paper:X127-away-nielsen",
+   "paper:X127-away-lyons",
+   "paper:X127-away-aba-control",
+   "paper:X127-away-impedance",
+   "paper:X127-glider-clark",
+   "paper:X127-glider-lancaster",
+   "paper:X127-glider-gjorgjieva",
+   "paper:X127-glider-loop",
+   "paper:X127-glider-pitch",
+   "paper:X127-pf",
+   "paper:X127-gj",
+   "paper:X127-plos",
+   "paper:X127-pitch",
+   "paper:X127-hodge",
+   "paper:X127-vid",
+   "paper:X127-brain",
+   "paper:X127-berry",
+   "paper:X127-partner",
+   "paper:X127-repeat",
+   "paper:X127-paste",
+   "paper:X127-ear",
+   "paper:X127-pact",
+   "paper:X127-tool",
+   "paper:X127-lead",
+   "paper:X127-stream",
+   "paper:X127-echo",
+   "paper:X127-braid",
+   "paper:X127-entropy",
+   "paper:X127-ratchet",
+   "paper:X127-cyclic",
+   "paper:X127-motion",
+   "paper:X127-fay",
+   "paper:X127-dfs",
+   "paper:X127-hw",
+   "paper:X127-notes",
+   "paper:X127-sw",
+   "paper:X127-k",
+   "paper:X127-tail",
+   "paper:X127-leung",
+   "paper:X127-hole",
+   "paper:X127-ag",
+   "paper:X127-fm",
+   "paper:X127-hs",
+   "paper:X127-harper",
+   "paper:X127-tao",
+   "paper:X127-bias",
+   "paper:X127-kow",
+   "paper:X127-mh",
+   "paper:X127-listing"
+  ],
+  "reused": [
+   "paper:R46-zhihu-atg"
+  ],
+  "pending": [
+   "paper:X127-large",
+   "paper:X127-reverse",
+   "paper:X127-index"
+  ]
+ },
+ "facts": [
+  {
+   "id": "agenda",
+   "relation": "lead",
+   "grade": "灵感",
+   "statement": "汇合时偏向能直接结算的旧题，外域的作用逐渐丢失。重新让暂不接回素数的原件互相出题。",
+   "locator": "experiments/X127/RESULTS.md",
+   "sources": [
+    "kg:research-X127",
+    "paper:R46-zhihu-atg",
+    "bus:451",
+    "bus:457",
+    "bus:460",
+    "bus:481"
+   ]
+  },
+  {
+   "id": "words",
+   "relation": "analogy",
+   "grade": "灵感",
+   "statement": "两段不同的历史能否同时保留，三人给同一幅画起的名字能否按方向分开并被预期。",
+   "locator": "experiments/X127/worlds/ROUND.md",
+   "sources": [
+    "kg:research-X127",
+    "paper:X127-paste",
+    "paper:X127-ear",
+    "paper:X127-pact",
+    "paper:X127-tool",
+    "paper:X127-lead",
+    "paper:X127-stream",
+    "paper:X127-echo",
+    "paper:X127-partner",
+    "paper:X127-repeat"
+   ]
+  },
+  {
+   "id": "return",
+   "relation": "implied",
+   "grade": "推过",
+   "statement": "外部响应完全一致时，分路热份额重叠的排序可反转。正单项式元件和仅共端点的两支路上，条件树重叠比由三点电流比确定。",
+   "locator": "experiments/X127/elsewhere/RETURN.md",
+   "sources": [
+    "kg:research-X127",
+    "paper:X127-away-nielsen",
+    "paper:X127-away-lyons"
+   ],
+   "map": {
+    "via": "树上有向单位流取期望。按路径分组后用两端树权的几何均值计算重叠。代入四电阻替换。",
+    "from": [
+     "paper:X127-away-nielsen",
+     "paper:X127-away-lyons"
+    ]
+   }
+  },
+  {
+   "id": "root",
+   "relation": "analogy",
+   "grade": "灵感",
+   "statement": "回来的那一方内部是否换得最多。比较级的词义与最高级的词根在同方言内是否联动。",
+   "locator": "experiments/X127/elsewhere/RETURN.md",
+   "sources": [
+    "kg:research-X127",
+    "paper:X127-away-bobaljik",
+    "paper:X127-away-martin",
+    "paper:X127-away-na-prl",
+    "paper:X127-away-na-reentry",
+    "paper:X127-away-na-pnas",
+    "paper:X127-away-champagne",
+    "paper:X127-away-aba-control",
+    "paper:X127-away-impedance"
+   ]
+  },
+  {
+   "id": "pump",
+   "relation": "local",
+   "grade": "数值",
+   "statement": "两条全向前的周期词删除任一字母后同圈，各滞后有向对全同。X121 泵的五格复位排序与周期稳态相反。",
+   "locator": "experiments/X127/drift/RETURN.md",
+   "sources": [
+    "kg:research-X127",
+    "paper:X127-braid",
+    "paper:X127-entropy",
+    "paper:X127-ratchet",
+    "fact:X121-history.pump"
+   ],
+   "contrast": {
+    "via": "删除棒的操作移入全向前周期词，用一倍频的隔拍乘积产生二倍频。",
+    "delta": "删除后独立选起点，固定八点泵检验复位。",
+    "test": "drift/observed.json，间隔 1 到 32",
+    "from": [
+     "paper:X127-braid",
+     "paper:X127-entropy",
+     "paper:X127-ratchet"
+    ]
+   }
+  },
+  {
+   "id": "triangle",
+   "relation": "local",
+   "grade": "推过",
+   "statement": "逐边两点无偏的六段控制，三条边的学习差在所有遗忘速度上同为正。倒放后等衰减时符号为 q⁷−(1−q)(1+q³)。",
+   "locator": "experiments/X127/CIRCLE.md",
+   "sources": [
+    "kg:research-X127",
+    "paper:X127-pf",
+    "paper:X127-gj",
+    "paper:X127-hodge"
+   ],
+   "contrast": {
+    "via": "全历史增强项对独立的 20 拍周期求和，方向差沿三角形累加。图 4 已展示同两点的三阶选择。",
+    "delta": "需要一组三通道谱使三边同时偏向同一绕向，且确定倒放操作下的阈值。",
+    "test": "circle.json 312 个正系数。拼成一圈相邻对为 16 比 15。",
+    "from": [
+     "paper:X127-pf",
+     "paper:X127-gj",
+     "paper:X127-hodge"
+    ]
+   }
+  },
+  {
+   "id": "fit",
+   "relation": "implied",
+   "grade": "数值",
+   "statement": "全历史正反差是增强和减弱的两个三项差加权之和。表 4 拟合参数在 2、10、50 毫秒重放倒序时得正、负、正。",
+   "locator": "experiments/X127/CIRCLE.md 交叉复核",
+   "sources": [
+    "kg:research-X127",
+    "paper:X127-pf",
+    "fact:X127-return.triangle"
+   ],
+   "map": {
+    "via": "两边作差后减弱项调换前后角色，负号抵消。代入原文全模型的两表参数和六段排程。",
+    "from": [
+     "paper:X127-pf"
+    ]
+   }
+  },
+  {
+   "id": "build",
+   "relation": "local",
+   "grade": "推过",
+   "statement": "独立块的三元项消去全部两点，任意两拍独立。正放三边差恒正，倒放能指定任意有限组等速遗忘阈值。",
+   "locator": "experiments/X127/elsewhere/GLIDER.md",
+   "sources": [
+    "kg:research-X127",
+    "paper:X127-glider-clark",
+    "paper:X127-glider-lancaster",
+    "paper:X127-pf",
+    "paper:X127-gj"
+   ],
+   "contrast": {
+    "via": "三点图案改取三色模和的零边缘函数。全历史增强项在三点跨度上给两种指数权。",
+    "delta": "将记忆阈值的多项式反写成块密度，倒放计算倒数多项式。",
+    "test": "glider.json 四拍一根、五拍两根。",
+    "from": [
+     "paper:X127-glider-clark",
+     "paper:X127-glider-lancaster",
+     "paper:X127-pf",
+     "paper:X127-gj"
+    ]
+   }
+  },
+  {
+   "id": "seam",
+   "relation": "local",
+   "grade": "推过",
+   "statement": "四拍块撤去相互独立后，保持所有连续四拍与全部二点分布，正放方向也可变号。",
+   "locator": "experiments/X127/elsewhere/GLIDER.md 末节",
+   "sources": [
+    "kg:research-X127",
+    "paper:X127-glider-lancaster",
+    "paper:X127-pf"
+   ],
+   "contrast": {
+    "via": "加入仅在同时读到第 0 与第 4 拍时出现的三点项。",
+    "delta": "同四拍完备观测的方向反转。",
+    "test": "八拍块 6561 词枚举，q=9/10。",
+    "from": [
+     "paper:X127-glider-lancaster",
+     "paper:X127-pf"
+    ]
+   }
+  },
+  {
+   "id": "adjacent",
+   "relation": "boundary",
+   "grade": "灵感",
+   "statement": "三点视觉的极性、听觉升降、运动方向、倒放时间以及生成连接的回路是不同操作。",
+   "locator": "experiments/X127/CIRCLE.md",
+   "sources": [
+    "kg:research-X127",
+    "paper:X127-glider-gjorgjieva",
+    "paper:X127-glider-loop",
+    "paper:X127-glider-pitch",
+    "paper:X127-plos",
+    "paper:X127-pitch",
+    "paper:X127-vid",
+    "paper:X127-reverse",
+    "paper:X127-brain",
+    "paper:X127-berry",
+    "paper:X127-cyclic"
+   ]
+  },
+  {
+   "id": "scan",
+   "relation": "local",
+   "grade": "推过",
+   "statement": "每层扫描的期望收获 2^k。逐行每层必遇，交错扫描对同一随机时钟几乎必然只遇有限层。",
+   "locator": "experiments/X127/SCANS.md",
+   "sources": [
+    "kg:research-X127",
+    "paper:X127-motion",
+    "paper:X127-fay"
+   ],
+   "contrast": {
+    "via": "按三进制交错坐标，动态目标固定低位测试，全部同位不同才亮。",
+    "delta": "比较同一二维目标的两条扫描轨道，并保留所有行列灯数。",
+    "test": "scans.json 第六层，逐行恒中，交错的 729 个对齐块有 513 个空。",
+    "from": [
+     "paper:X127-motion",
+     "paper:X127-fay"
+    ]
+   }
+  },
+  {
+   "id": "birth",
+   "relation": "implied",
+   "grade": "推过",
+   "statement": "固定 z 后任意自由奇素向量最终兑现。首个有效偶数 z²+1 减一在所有旧奇素数处为非零平方。固定一条 p 的嵌套筛存活历史由最后一次存活决定各阶乘积。",
+   "locator": "experiments/X127/SCANS.md 末节",
+   "sources": [
+    "kg:research-X127",
+    "bus:478",
+    "fact:X127-return.scan"
+   ],
+   "map": {
+    "via": "CRT 和相邻素数比趋于一。L=z²−2 时幸存恰对应大素数对，另查小素数端。嵌套集合的乘积取最小集合。",
+    "from": [
+     "bus:478",
+     "fact:X127-return.scan"
+    ]
+   }
+  },
+  {
+   "id": "clocks",
+   "relation": "lead",
+   "grade": "灵感",
+   "statement": "若观察者随后加入，它读出的方向会不会成为群体真正的约定。",
+   "locator": "experiments/X127/CIRCLE.md",
+   "sources": [
+    "kg:research-X127",
+    "paper:X127-dfs",
+    "fact:R49-crossfield.mute",
+    "fact:X127-return.words",
+    "fact:X127-return.build"
+   ]
+  },
+  {
+   "id": "row",
+   "relation": "local",
+   "grade": "推过",
+   "statement": "余类反射内积的段平均保留 G。GRH 下 Q,H 满足 ROW 式 1 的幂域时余项为 o(N)。无条件对数幂段有有限尺度修正，素数阶乘显示不能通换。",
+   "locator": "experiments/X127/ROW.md",
+   "sources": [
+    "kg:research-X127",
+    "paper:X127-prime1",
+    "paper:X127-prime2",
+    "paper:X127-prime4",
+    "paper:X127-prime5",
+    "paper:X127-prime7",
+    "paper:X127-notes"
+   ],
+   "contrast": {
+    "via": "差的补除数换成 n+m−N 的补除数，分出整条零位移，使用短和步窗与 Siegel–Walfisz。",
+    "delta": "单个 q 自身单位类中心，短段及有限尺度的三角权修正。",
+    "test": "one.json 素数阶乘，mirror.json 真表。",
+    "from": [
+     "paper:X127-prime1",
+     "paper:X127-prime2",
+     "paper:X127-prime4",
+     "paper:X127-prime5",
+     "paper:X127-prime7",
+     "paper:X127-notes"
+    ]
+   }
+  },
+  {
+   "id": "one",
+   "relation": "local",
+   "grade": "推过",
+   "statement": "依赖 GRH 与 Zhou 等命题 6.2。每个 N，在 ONE 幂范围内几乎所有模数单独读出同一目标缺口。",
+   "locator": "experiments/X127/ONE.md",
+   "sources": [
+    "kg:research-X127",
+    "paper:X127-prime9",
+    "paper:X127-prime10",
+    "paper:X127-k",
+    "paper:X127-notes"
+   ],
+   "contrast": {
+    "via": "卷积换窗，除数重数控制非零位移，局部模型三角和对照固定模引理。",
+    "delta": "普通余类中心还须单独估分母不整除模数的局部均方。",
+    "test": "one.json 的 3030 个素模均方根及高合成输入。",
+    "from": [
+     "paper:X127-prime9",
+     "paper:X127-prime10",
+     "paper:X127-k",
+     "paper:X127-notes"
+    ]
+   }
+  },
+  {
+   "id": "sharp",
+   "relation": "local",
+   "grade": "推过",
+   "statement": "共同截断版保留同一反射对角。仅抽 p 的倍数可在对数幂范围产生固定偏差。",
+   "locator": "experiments/X127/prime/RESULTS.md",
+   "sources": [
+    "kg:research-X127",
+    "paper:X127-prime1",
+    "paper:X127-prime2",
+    "paper:X127-prime4",
+    "paper:X127-prime9",
+    "paper:X127-prime10"
+   ],
+   "contrast": {
+    "via": "固定截断时提取两条对角，补除数外对 p 的倍数重算共振项。",
+    "delta": "相同样本量不足保证修正有效。",
+    "test": "sharp.json 的 p=17 原样本与修复。",
+    "from": [
+     "paper:X127-prime1",
+     "paper:X127-prime2",
+     "paper:X127-prime4",
+     "paper:X127-prime9",
+     "paper:X127-prime10"
+    ]
+   }
+  },
+  {
+   "id": "mark",
+   "relation": "implied",
+   "grade": "推过",
+   "statement": "在同一真表的两种符号重加权中，GRH 下幂大模数逐格误差 o(N) 可遮住差与错位和。对准位置的期望差为去中点行和的两倍。",
+   "locator": "experiments/X127/MARK.md",
+   "sources": [
+    "kg:research-X127",
+    "paper:X127-prime7",
+    "paper:X127-hw",
+    "bus:472"
+   ],
+   "map": {
+    "via": "给同一真对两端相同或相反的号，二次型集中加联合界。真表的奇差可读回点。",
+    "from": [
+     "paper:X127-prime7",
+     "paper:X127-hw"
+    ]
+   }
+  },
+  {
+   "id": "literature",
+   "relation": "boundary",
+   "grade": "推过",
+   "statement": "普通方差、全区间尾、条件表、筛法和孤立点这几类资料各有独立前提。没有把抽样余类的结论当作单行反射界。",
+   "locator": "experiments/X127/ONE.md 与 MARK.md",
+   "sources": [
+    "kg:research-X127",
+    "paper:X127-prime3",
+    "paper:X127-prime6",
+    "paper:X127-prime8",
+    "paper:X127-prime11",
+    "paper:X127-prime12",
+    "paper:X127-prime13",
+    "paper:X127-tail",
+    "paper:X127-leung",
+    "paper:X127-hole",
+    "paper:X127-ag",
+    "paper:X127-fm",
+    "paper:X127-hs",
+    "paper:X127-harper",
+    "paper:X127-tao",
+    "paper:X127-bias",
+    "paper:X127-kow",
+    "paper:X127-mh",
+    "paper:X127-large",
+    "paper:X127-listing",
+    "paper:X127-index",
+    "paper:X127-sw"
+   ]
+  },
+  {
+   "id": "near",
+   "relation": "local",
+   "grade": "推过",
+   "statement": "人工二进表逐差给左端分组，统一恢复界 L<3M。允许奇偶位时可用 L−1 次回答，至多末次自适应。",
+   "locator": "experiments/X127/near/RESULTS.md 与 far/BITS.md",
+   "sources": [
+    "kg:research-X127",
+    "paper:X127-near1",
+    "paper:X127-near2",
+    "paper:X127-near3"
+   ],
+   "contrast": {
+    "via": "频移连乘得到有理函数的旋转不变性。",
+    "delta": "二进首尾与奇偶域各自保留门槛。",
+    "test": "3M 临界三点与 bits.json 穷举。",
+    "from": [
+     "paper:X127-near1",
+     "paper:X127-near2",
+     "paper:X127-near3"
+    ]
+   }
+  },
+  {
+   "id": "sums",
+   "relation": "local",
+   "grade": "推过",
+   "statement": "两张人工表有相同差重数，33 进制直积后自加和集一方满、另一方比例趋零。",
+   "locator": "experiments/X127/near/RESULTS.md §2",
+   "sources": [
+    "kg:research-X127",
+    "paper:X127-near3",
+    "paper:X127-near4",
+    "paper:X127-near5"
+   ],
+   "contrast": {
+    "via": "同差对照及无进位直积，逐位相乘。",
+    "delta": "同宽自加、一侧满和、两窗嵌入。",
+    "test": "直径 16 的两张表，一侧只缺 25。",
+    "from": [
+     "paper:X127-near3",
+     "paper:X127-near4",
+     "paper:X127-near5"
+    ]
+   }
+  },
+  {
+   "id": "cycle",
+   "relation": "implied",
+   "grade": "推过",
+   "statement": "端点各自无环且逐线计数给定，合图无环有积下界，有环则存在所有真子集联合独立且全中为零的三地址模型。",
+   "locator": "experiments/X127/far/RESULTS.md",
+   "sources": [
+    "kg:research-X127",
+    "paper:X127-far1",
+    "paper:X127-far2"
+   ],
+   "map": {
+    "via": "环上一次取反的猜帽解改成阻止全命中，用第三地址补齐每线的 11、10、01。删去一点即可消元。",
+    "from": [
+     "paper:X127-far1",
+     "paper:X127-far2"
+    ]
+   }
+  },
+  {
+   "id": "other",
+   "relation": "boundary",
+   "grade": "灵感",
+   "statement": "边缘固定、多个后验、量子关联与布尔网络中的可行性限制分别计。",
+   "locator": "experiments/X127/far/prior.json",
+   "sources": [
+    "kg:research-X127",
+    "paper:X127-far3",
+    "paper:X127-far4",
+    "paper:X127-far5",
+    "paper:X127-far6",
+    "paper:X127-far7"
+   ]
+  },
+  {
+   "id": "ledger",
+   "relation": "component",
+   "grade": "数值",
+   "statement": "R41 两点比值低于 0.5。R46 程序截掉 Ω(m)>6 的尾部，256000000 处补入 3920 项后越界变界内。",
+   "locator": "experiments/X127/audit.py",
+   "sources": [
+    "kg:research-X127",
+    "bus:464",
+    "bus:475"
+   ]
+  },
+  {
+   "id": "switch",
+   "grade": "推过",
+   "relation": "implied",
+   "statement": "交换 X 与 Z 在二点层是对合，在三点响应的三角图上改掉沿圈的符号积。逐顶点变号改不掉该积。",
+   "locator": "x/kg/research-X127.md 汇合时改写问题",
+   "sources": [
+    "kg:research-X127"
+   ],
+   "map": {
+    "from": [
+     "fact:X127-return.build",
+     "bus:484"
+    ],
+    "via": "模三的 h 取反，三条边各反号。局部顶点号在乘积中各出现两次。"
+   }
+  },
+  {
+   "id": "sample",
+   "grade": "推过",
+   "relation": "implied",
+   "statement": "三声过程几乎每条同一录音的时间均值同时适用全部固定记忆参数。交错图逐层增大的平均访问却可伴随最终绝迹。",
+   "locator": "x/kg/research-X127.md 同一份历史能给很多人听吗",
+   "sources": [
+    "kg:research-X127"
+   ],
+   "map": {
+    "from": [
+     "fact:X127-return.build",
+     "fact:X127-return.scan",
+     "bus:488"
+    ],
+    "via": "固定词长和块相位，有限再分组使用独立强大数律。取可数交后由遗忘的几何尾得紧集一致收敛。"
+   }
+  }
+ ]
+}

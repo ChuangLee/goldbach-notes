@@ -1,0 +1,106 @@
+[
+  {
+    "title": "D. A. Goldston, R. C. Vaughan · On the Montgomery–Hooley asymptotic formula",
+    "url": "https://personal.science.psu.edu/rcv4/personal/Publications/MONHOOE.pdf#page=13",
+    "locator": "§2 (2.1)–(2.3)，§4 Lemma 2 (4.1)–(4.4)，§5 pp.13–14，§7 (7.3)–(7.7)，§8 末",
+    "access": "text",
+    "borrow": "GRH 下本原特征和的短增量均方。X=N−1、模为 k 的导子、H=1/(2D)，Gallagher 及前缀界给积分 O(D N log⁴(2N))。普通方差证明先分出 n=m，余下的条件是 q|n−m。",
+    "gap": "原定理输出对 N/φ(q) 中心的每模同类平方累计，(7.3) 的 W 在差问题；改变相位和反射后要另算主项。"
+  },
+  {
+    "title": "R. C. Vaughan · Moments for primes in arithmetic progressions, I",
+    "url": "https://personal.science.psu.edu/rcv4/personal/Publications/newvm001.pdf#page=10",
+    "locator": "(1.8)–(1.11)，Theorems 1–4，(1.17)–(1.20)，§5 p.10",
+    "access": "text",
+    "borrow": "模型 F_R 即 B_K。式 (1.17) 与 Theorem 3(ii) 给绝对常数及 O(K^−1/2)。Theorem 4 处理 R≤log^A x。§5 把 x/R 以上的模 q 变为 r=(n−m)/q<R。外变量 m 替换为 N−m 后仍用同一内和界，得截断反射版在对数幂范围的无条件推论。",
+    "gap": "原文平方差，真素表改动与高次素幂另估。多项式 R 及 QH 只略大于 N 时要改用两侧短和均方。式 (1.11) 的分母尾和给 §6 的 W_u，沿 p|q 的偏移常数还需对镜像两端和补除数求和。"
+  },
+  {
+    "title": "D. R. Heath-Brown · The ternary Goldbach problem",
+    "url": "https://ems.press/content/serial-article-files/37595#page=3",
+    "locator": "pp.47–52，Λ_Q 定义，§2 Lemma 1、Lemma 2 和 (2.14)–(2.15)",
+    "access": "text",
+    "borrow": "同一截断 Ramanujan 模型与平方误差的补除数展开，(2.14) 先扣对角，再按 n−m=kt 换 t。",
+    "gap": "用 Q=(log x)^B，目的是三元式和普通平方的上界。"
+  },
+  {
+    "title": "Andrew D. Droll · Goldbach’s conjecture holds for all but O(X^0.129) even numbers up to X",
+    "url": "https://hexagonmath.org/pdf/2611.01394v1#page=7",
+    "locator": "v1 §2.2 (2.2)，Lemma 2.3 (1)–(5)，Propositions 2.4、2.5，§3.1 Lemma 3.1 证明，§1.3",
+    "access": "preprint",
+    "borrow": "模型及反射对角已有。Lemma 2.3(3) 给偶数截断奇异级数至少 1。Prop. 2.5(2) 的 ||dα||≤w 取 d=k、w=kD，直接给逐模 u_k 中心的步窗积分上界。",
+    "gap": "u_k=(k/φ(k))1_{(n,k)=1} 与固定 g_K 不同。完整截断表的带宽估计另用分数间距和距离计数。单行的负号与总质量都不直接给模数短段的有号转移。"
+  },
+  {
+    "title": "R. de la Bretèche, D. Fiorilli · Major arcs and moments of arithmetical sequences",
+    "url": "https://arxiv.org/pdf/1611.08312#page=4",
+    "locator": "v1 Hypotheses 1.4–1.5，Theorems 1.6、1.8，Remark 1.9，§4 式 (23) 与证明 p.13",
+    "access": "preprint",
+    "borrow": "在一般算术序列的大模二阶矩中留出 ∥Δ_R∥²，通过逐起点一阶矩估计补除数。证明 (23) 的 N 是 x 除以模数上端。",
+    "gap": "反射外变量仍能调用一阶矩。对素数代入 GRH 逐类误差，每个补除数付 √N，模数段均值的误差约 N^(5/2)/(QH)，不及 (1) 的 N²/(QH)。"
+  },
+  {
+    "title": "Adam J. Harper · Simple Barban–Davenport–Halberstam type asymptotics for general sequences",
+    "url": "https://wrap.warwick.ac.uk/id/eprint/192467/7/Journal%20of%20London%20Math%20Soc%20-%202025%20-%20Harper%20-%20Simple%20Barban%20Davenport%20Halberstam%20type%20asymptotics%20for%20general%20sequences.pdf#page=2",
+    "locator": "pp.2–4 记号 V 及前例，§2 开头",
+    "access": "text",
+    "borrow": "一般序列按 (a,q) 类均值中心化的平方误差框架与前例。",
+    "gap": "这里直接扣同一整数序列 B_K，不按 (a,q) 重新中心化。"
+  },
+  {
+    "title": "cyanseek · Goldbach OC-0105: exact parity mass of reflected dyadic covariances",
+    "url": "https://gist.github.com/cyanseek/bff7a46ba6d24ee47862e1c73bdc187b#file-oc0105-log-displacement-md",
+    "locator": "OC0105-log-displacement.md 全节，OC0105-usage.md 开头，Lean 中 Zero reflected products with all short residue masses close to the primes 标题及注释",
+    "access": "text",
+    "borrow": "N=8X=2^k，I=[4X,5X)，J=(3X,4X]。在 X/log⁴X<ℓ≤X/2 的素模上按 logℓ 权加总，ℓ|p+q−N 的符合量减局部模型归一后为 P/(2X)+γ+σ−3/2+o(1)。用 Λ 除数和分出非零位移。另有 0 或 2 倍窗口稀释前例。",
+    "gap": "此处要所有偶数、整数模数任意短段、共同截断表。原文是素模长段，非零位移的主项也不同。仅阅读对应段落，未运行 Lean。"
+  },
+  {
+    "title": "Travor Zihao Liu · The Goldbach problem and random matrix theory",
+    "url": "https://hexagonmath.org/pdf/2612.01049v1#page=2",
+    "locator": "v1 §1 (1.2) 及前后解释",
+    "access": "preprint",
+    "borrow": "文中转述 Jiamin Li 的单模 N 奇特征零点统计，log N 主项的有号次项含奇异级数。",
+    "gap": "N−a 在模 N 等于 −a。变模 q 的 N−a 一般不由固定倍乘给出，且该输入有额外假设。"
+  },
+  {
+    "title": "Tianbao Zhou et al. · A mean-square estimate for the binary Goldbach problem under Dirichlet GRH",
+    "url": "https://hexagonmath.org/pdf/2612.01454v1#page=1",
+    "locator": "Theorem 1.1，Corollary 1.2，§2 开头，Lemma 2.1，§2.2 (2.5)–(2.6)，§6.6 Proposition 6.2，§7 (7.1) 与文末 Formal statement",
+    "access": "preprint",
+    "borrow": "在 (X,2X] 上对目标求和的平方误差为 O(X^(19/8+ε))。实际用 Proposition 6.2 在固定光滑截断和 Farey 格主项下的四次矩 O(M^(19/4+ε))，其中 M=⌊√Y⌋。",
+    "gap": "单个 O(X) 误差只消耗 O(X²)。§7 按 X48 §5 换尖截断和 Ramanujan 表，再对非零位移应用 Vaughan 的求和。此处引用论文的命题，未运行 Lean。"
+  },
+  {
+    "title": "R. C. Vaughan · On a variance associated with the distribution of primes in arithmetic progressions",
+    "url": "https://personal.science.psu.edu/rcv4/personal/Publications/vrprapg.pdf#page=23",
+    "locator": "Theorem 2，§7 (7.7)–(7.12)，尤其 p.23 的 Cauchy、Bessel 两步",
+    "access": "text",
+    "borrow": "每个模数至多 x/q 个正位移，每个位移至多 τ(h) 个模数。模数上平方和至多 x^(1+ε)/Q 乘圆上平方积分。原文用 x^(5/2+ε)，二阶时 Q≥x^(3/4+ε)。",
+    "gap": "这里改用有号反射、共同 B_K 和 Zhou 的 19/8，保留两侧位移。"
+  },
+  {
+    "title": "Wren Aquila · Additive energy and the exceptional set in Goldbach's problem",
+    "url": "https://hexagonmath.org/pdf/2611.01316v2#page=4",
+    "locator": "检索片段，第 2 页前例、第 4 页 (4)",
+    "access": "secondary",
+    "borrow": "混合卷积 F*g 的 Ramanujan 主项与小模误差，保留后续入口。",
+    "gap": "只读检索段落，本文用 Vaughan 和 Droll 的原文核对模型。"
+  },
+  {
+    "title": "The Goldbach conjecture with summands in arithmetic progressions",
+    "url": "https://arxiv.org/abs/2106.00778",
+    "locator": "摘要检索片段",
+    "access": "secondary",
+    "borrow": "限制两个素数的类，对模数、余类和目标有几乎处处量词。",
+    "gap": "留下个别无表示的目标。"
+  },
+  {
+    "title": "Daniel Fiorilli · On Vaughan's approximation: The first moment",
+    "url": "https://londmathsoc.onlinelibrary.wiley.com/doi/10.1112/jlms.12017",
+    "locator": "刊物摘要",
+    "access": "abstract",
+    "borrow": "Vaughan 近似的模数平均与给定余类的一阶偏差。",
+    "gap": "本文 §6 用模数选择测共同近似的二阶反射偏移。只读摘要。"
+  }
+]
