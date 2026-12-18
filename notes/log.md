@@ -2624,3 +2624,5 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [证过] [二手] [R56](../experiments/R56/RESULTS.md) 读刚破的障碍；节点 RCD：GRH + 比值猜想 ⇒ 哥猜。[A] R56 · bus 498
 
 [二手] [推过] [R57](../experiments/R57/RESULTS.md) 族到成员的精确投影；比值假设解剖；六个循环检验。[A] R57 · bus 499、500
+
+[二手] [推过] [R58](../experiments/R58/RESULTS.md) 边缘情形：三种 log，筛是边缘流。[A] R58 · bus 501、502

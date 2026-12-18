@@ -1,0 +1,89 @@
+{
+ "id": "R58-marginal",
+ "date": "2026-12-17",
+ "question": "临界维数上的边缘情形在各领域怎样被攻下；那个 log 的来源与处置",
+ "aliases": [
+  "marginal",
+  "critical dimension",
+  "logarithmic correction",
+  "renormalisation group",
+  "phi4",
+  "self-avoiding walk",
+  "Kloosterman refinement",
+  "concentration compactness",
+  "chaining",
+  "one-loop flow",
+  "Buchstab",
+  "Mertens",
+  "边缘",
+  "临界维数",
+  "一个log"
+ ],
+ "queries": [
+  "marginal cases logarithmic corrections proofs"
+ ],
+ "targets": [
+  "rev:R0"
+ ],
+ "scope": "experiments/R58",
+ "next": "加性一侧的多尺度归纳；类素数测度族的 θ 参数",
+ "reading_log": {
+  "read": [],
+  "reused": [],
+  "pending": []
+ },
+ "facts": [
+  {
+   "id": "log3",
+   "relation": "component",
+   "statement": "[二手] 边缘问题里的 log 有三种：尺度个数、流动耦合的倒数、并集界的人为物。",
+   "scope": "experiments/R58；经子代理",
+   "locator": "experiments/R58/marginal.md (b)",
+   "sources": [
+    "il:6a4bd4"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "sym",
+   "relation": "boundary",
+   "statement": "[二手] 靠临界对称攻下的没有 log；不靠的带 log 且需要小耦合、正性或单调量之一；仍开的三者皆无。",
+   "scope": "experiments/R58；经子代理",
+   "locator": "experiments/R58/marginal.md (c)(d)",
+   "sources": [
+    "il:45d537"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "empty",
+   "relation": "lead",
+   "statement": "[二手] 多尺度归纳在解析数论只在乘性一侧；临界加性问题无一例。",
+   "scope": "experiments/R58；经子代理",
+   "locator": "experiments/R58/marginal.md (a)",
+   "sources": [
+    "il:8a422b"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "flow",
+   "relation": "analogy",
+   "statement": "[推过] 筛乘积满足单圈边缘流 dV/dl = −e^γ V²；Buchstab 恒等式是一步重整化。",
+   "scope": "experiments/R58；经子代理",
+   "locator": "experiments/R58/marginal.md (e)1",
+   "sources": [
+    "il:ca20bb"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  }
+ ]
+}
