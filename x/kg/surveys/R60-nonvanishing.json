@@ -1,0 +1,104 @@
+{
+ "id": "R60-nonvanishing",
+ "date": "2026-12-18",
+ "question": "在指定点上怎样排除恰好抵消；比例到指定点的升级靠什么",
+ "aliases": [
+  "non-vanishing",
+  "nonvanishing",
+  "accidental zeros",
+  "mollifier",
+  "proportion",
+  "specified point",
+  "saturation",
+  "Knutson-Tao",
+  "categorification",
+  "Khovanov",
+  "Littlewood-Offord",
+  "anti-concentration",
+  "deletion test",
+  "Legendre conjecture",
+  "非零性",
+  "删除检验",
+  "范畴化"
+ ],
+ "queries": [
+  "non-vanishing at a specified point across fields"
+ ],
+ "targets": [
+  "rev:R0"
+ ],
+ "scope": "experiments/R60",
+ "next": "筛同调：Euler 示性数为筛和、秩下界 r(N) 的对象",
+ "reading_log": {
+  "read": [],
+  "reused": [],
+  "pending": []
+ },
+ "facts": [
+  {
+   "id": "upgrade",
+   "relation": "boundary",
+   "statement": "[二手] 比例到指定点的升级靠多一个变量、群、整性或秩，无一靠做细。",
+   "scope": "experiments/R60；经子代理",
+   "locator": "experiments/R60/nonvanish.md (c)",
+   "sources": [
+    "il:ba3fde"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "noacc",
+   "relation": "boundary",
+   "statement": "[二手] 「没有偶然零点」成立的三个条件；r(N) 三者皆缺。",
+   "scope": "experiments/R60；经子代理",
+   "locator": "experiments/R60/nonvanish.md (b)",
+   "sources": [
+    "il:f42f40"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "dir",
+   "relation": "component",
+   "statement": "[二手] 拓扑只强制零点；反集中只给概率。",
+   "scope": "experiments/R60；经子代理",
+   "locator": "experiments/R60/nonvanish.md (a)",
+   "sources": [
+    "il:d2b690"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "del",
+   "relation": "boundary",
+   "statement": "[推过] 删除检验：对删除 o(1) 比例素数稳定的论证证不出 r(N)>0。",
+   "scope": "experiments/R60；经子代理",
+   "locator": "experiments/R60/nonvanish.md (d)",
+   "sources": [
+    "il:a236d1"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "euler",
+   "relation": "lead",
+   "statement": "[灵感] 筛和是 Euler 示性数，所需的是秩；范畴化是纽结论里过同一堵墙的办法。",
+   "scope": "experiments/R60；经子代理",
+   "locator": "experiments/R60/RESULTS.md",
+   "sources": [
+    "il:d805da"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  }
+ ]
+}

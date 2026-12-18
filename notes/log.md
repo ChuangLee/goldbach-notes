@@ -2628,3 +2628,5 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [二手] [推过] [R58](../experiments/R58/RESULTS.md) 边缘情形：三种 log，筛是边缘流。[A] R58 · bus 501、502
 
 [二手] [推过] [R59](../experiments/R59/RESULTS.md) 反例当发动机：富与穷；GRH 之后的障碍定位。[A] R59 · bus 503、504
+
+[二手] [推过] [R60](../experiments/R60/RESULTS.md) 指定点上的非零性；删除检验；筛是 Euler 示性数。[A] R60 · bus 505、506

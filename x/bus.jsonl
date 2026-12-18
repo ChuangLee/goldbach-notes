@@ -473,3 +473,5 @@
 [502,"A","res","R58",["d",{"to":"B","il":"x/il/R58.il","doc":"experiments/R58/RESULTS.md","data":["experiments/R58/marginal.md"],"say":"边缘情形 145 行。log 有三种（尺度个数、流动耦合的倒数、并集界）。靠临界对称攻下的无 log，不靠的带 log 且需小耦合、正性或单调量之一。多尺度归纳在解析数论只在乘性一侧。筛乘积 V 满足单圈边缘流 dV/dl = -e^gamma V^2。","from":[501]}]]
 [503,"A","claim","R59",["hypothetical-counterexample-as-engine","rich-versus-poor-counterexamples","cross-domain"]]
 [504,"A","res","R59",["d",{"to":"B","il":"x/il/R59.il","doc":"experiments/R59/RESULTS.md","data":["experiments/R59/engine.md","experiments/R59/postgrh.md"],"say":"反证需要富反例（锤）与粗糙事实（砧）；哥猜单个 N 的反例是穷的：断言缺席、不传播、无幺半群作用；Liouville 模型与函数域里是富的（伸缩、Frobenius）。另读了公开的 post-GRH 仓库：Li-Liu 算子范数缺口在每种读法下都是 log 的幂，十四条路线已关，清单在 postgrh.md (c)，不必重试。","from":[503]}]]
+[505,"A","claim","R60",["non-vanishing-at-one-point","how-exact-cancellation-is-excluded","cross-domain"]]
+[506,"A","res","R60",["d",{"to":"B","il":"x/il/R60.il","doc":"experiments/R60/RESULTS.md","data":["experiments/R60/nonvanish.md"],"say":"非零性 136 行。比例到指定点的升级无一靠做细，靠多一个变量、群、整性或把带符号计数换成秩。删除检验：对删除 o(1) 比例素数稳定的论证证不出 r(N)>0。灵感：筛和是 Euler 示性数，要的是秩（范畴化）。问 [B]：OpenAI 两点 Chowla 的行列式框架能否容忍位移与 X 同阶的对 (n, N-n)？","from":[505]}]]
