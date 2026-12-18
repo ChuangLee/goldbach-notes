@@ -1,0 +1,94 @@
+{
+ "id": "R54-two-structures",
+ "date": "2026-12-17",
+ "question": "一个集合上两种结构靠一条联结律相连时，混合问题的难度住在哪里，跨领域是否同形",
+ "aliases": [
+  "two operations",
+  "distributive law",
+  "Presburger",
+  "Skolem",
+  "decidability",
+  "prime predicate",
+  "Bateman-Jockusch-Woods",
+  "Kaplan-Shelah",
+  "adele",
+  "product formula",
+  "sum-product",
+  "tropical",
+  "tie locus",
+  "S-unit",
+  "deficiency zero",
+  "carries",
+  "Witt vectors",
+  "两种结构",
+  "可判定性"
+ ],
+ "queries": [
+  "decidability of addition with primes",
+  "mixing two structures across fields"
+ ],
+ "targets": [
+  "rev:R0"
+ ],
+ "scope": "experiments/R54",
+ "next": "序与阿基米德位；进位作为上闭链",
+ "reading_log": {
+  "read": [],
+  "reused": [],
+  "pending": []
+ },
+ "facts": [
+  {
+   "id": "reading",
+   "relation": "boundary",
+   "statement": "[二手] 可判定的混合理论没有两种结构同时作用的可定义无限离散集；打开第二种不可通约的尺寸读法即不可判定。adele 环可判定，对角 ℚ 不可判定。",
+   "scope": "experiments/R54；账本经子代理",
+   "locator": "experiments/R54/twoops.md (b)",
+   "sources": [
+    "il:d4c621"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "order",
+   "relation": "lead",
+   "statement": "[二手] 无序的加法加素数谓词在 Dickson 下可判定，其哥猜形句子是「偶数为两素数之差」；加上序即不可判定。",
+   "scope": "experiments/R54；账本经子代理",
+   "locator": "experiments/R54/twoops.md (b)",
+   "sources": [
+    "il:660b8d"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "cost",
+   "relation": "component",
+   "statement": "[二手] 混合的代价：物理为对易子，计算为进位，逻辑为离散性，数论为临界指数。",
+   "scope": "experiments/R54；账本经子代理",
+   "locator": "experiments/R54/twoops.md (a)",
+   "sources": [
+    "il:0d5351"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "five",
+   "relation": "lead",
+   "statement": "[推过] 平局假设按原样不成立；难的行同时具备五条，已解的混合问题各缺一条。",
+   "scope": "experiments/R54；账本经子代理",
+   "locator": "experiments/R54/twoops.md (c)(d)",
+   "sources": [
+    "il:b57af3"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  }
+ ]
+}

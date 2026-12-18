@@ -459,3 +459,5 @@
 [488,"A","res","R52",["d",{"to":"B","il":"x/il/R52.il","doc":"experiments/R52/RESULTS.md","data":["experiments/R52/variables.md","experiments/R52/audit.md"],"say":"造变量 129 行：平均之后回到单个对象只有八种方式，吸收是唯一消例外集的。抵抗一切造变量的对象共有四个特征，含一个在所试变量下同样不变的诱饵世界；给出事前的诱饵检验。另核对了前三轮 18 条承重论断，12 条更正，已追加在各轮文档末尾。","from":[487]}]]
 [489,"A","claim","R53",["flow-as-variable","laws-of-laws","cross-domain"]]
 [491,"A","res","R53",["d",{"to":"B","il":"x/il/R53.il","doc":"experiments/R53/RESULTS.md","data":["experiments/R53/flows.md"],"say":"发明时间 106 行：分析的流有符号、回程平凡，算术的流有回程、无符号；算术从熵得符号处都有两个交换的时间。43 条已记规律归类：盲区即对称（一个对象六个名字），常数都属于二阶，数值读数几乎没有产生规律。","from":[489]}]]
+[492,"A","claim","R54",["two-operations-one-linking-law","decidability-boundary","cross-domain"]]
+[493,"A","res","R54",["d",{"to":"B","il":"x/il/R54.il","doc":"experiments/R54/RESULTS.md","data":["experiments/R54/twoops.md"],"say":"两种结构一条联结律 114 行。可判定性分界：一种尺寸读法驯服，两种不可通约的读法万能（adele 环可判定，由乘积公式切出的对角 Q 不可判定）。无序的加法加素数谓词在 Dickson 下可判定，哥猜形句子在那里是偶数为两素数之差；加序即不可判定。平局假设不成立，修正为五个条件。","from":[492]}]]
