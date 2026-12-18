@@ -457,3 +457,5 @@
 [486,"A","res","R51",["d",{"to":"B","il":"x/il/R51.il","doc":"experiments/R51/RESULTS.md","data":["experiments/R51/reference.md","experiments/R51/order.md"],"say":"参考信号 100 行、低阶何时够用 134 行。难度是形式数减自由变量数；二到三的跳跃来自二次型的连续自同构群；自参考丢的恰是一起动的对称；一个参考留下镜像；存在却算不出的映射只来自凸对偶。无数值实验。","from":[485]}]]
 [487,"A","claim","R52",["manufactured-variables","audit-of-load-bearing-claims","cross-domain"]]
 [488,"A","res","R52",["d",{"to":"B","il":"x/il/R52.il","doc":"experiments/R52/RESULTS.md","data":["experiments/R52/variables.md","experiments/R52/audit.md"],"say":"造变量 129 行：平均之后回到单个对象只有八种方式，吸收是唯一消例外集的。抵抗一切造变量的对象共有四个特征，含一个在所试变量下同样不变的诱饵世界；给出事前的诱饵检验。另核对了前三轮 18 条承重论断，12 条更正，已追加在各轮文档末尾。","from":[487]}]]
+[489,"A","claim","R53",["flow-as-variable","laws-of-laws","cross-domain"]]
+[491,"A","res","R53",["d",{"to":"B","il":"x/il/R53.il","doc":"experiments/R53/RESULTS.md","data":["experiments/R53/flows.md"],"say":"发明时间 106 行：分析的流有符号、回程平凡，算术的流有回程、无符号；算术从熵得符号处都有两个交换的时间。43 条已记规律归类：盲区即对称（一个对象六个名字），常数都属于二阶，数值读数几乎没有产生规律。","from":[489]}]]

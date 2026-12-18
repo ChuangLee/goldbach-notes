@@ -1,0 +1,101 @@
+{
+ "id": "R53-flows-metalaws",
+ "date": "2026-12-17",
+ "question": "各领域怎样用发明的时间与单调量解静态问题并回到零时刻；已记规律之间的共同形状",
+ "aliases": [
+  "flow",
+  "monotone quantity",
+  "Ricci flow",
+  "heat flow",
+  "de Bruijn-Newman",
+  "Deninger",
+  "entropy decrement",
+  "two commuting times",
+  "last iterate",
+  "laws of laws",
+  "blindness group",
+  "流",
+  "单调量",
+  "元规律"
+ ],
+ "queries": [
+  "invented time and monotone quantities across fields"
+ ],
+ "targets": [
+  "rev:R0"
+ ],
+ "scope": "experiments/R53",
+ "next": "两个交换的时间；把回程写进泛函",
+ "reading_log": {
+  "read": [],
+  "reused": [],
+  "pending": []
+ },
+ "facts": [
+  {
+   "id": "sign",
+   "relation": "boundary",
+   "statement": "[二手] 分析的流有符号、回程靠积分；算术的流靠不变量或字典回程，半数没有单调量。缺口三种形状：方向反、无符号、符号只对集体。",
+   "scope": "experiments/R53；账本经子代理，§2 为本机归类",
+   "locator": "experiments/R53/flows.md (a)(c)",
+   "sources": [
+    "il:9f61d4"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "times",
+   "relation": "analogy",
+   "statement": "[灵感] 算术从熵得到符号处都有两个交换的时间；加法与乘法不交换。",
+   "scope": "experiments/R53；账本经子代理，§2 为本机归类",
+   "locator": "experiments/R53/flows.md (e)3",
+   "sources": [
+    "il:7a82ef"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "names",
+   "relation": "component",
+   "statement": "[推过] 诱饵、伪对象、盲纤维、统计查询难类、自参考的商、标准对手是同一对象：方法数据的对称群中不固定答案的部分。",
+   "scope": "experiments/R53；账本经子代理，§2 为本机归类",
+   "locator": "experiments/R53/RESULTS.md §2",
+   "sources": [
+    "il:097216"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "order2",
+   "relation": "component",
+   "statement": "[推过] 已记规律里的常数（1/2、2、√n、一个 log）都追到二阶数据是有谱理论的二次型。",
+   "scope": "experiments/R53；账本经子代理，§2 为本机归类",
+   "locator": "experiments/R53/RESULTS.md §2",
+   "sources": [
+    "il:4d0745"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "numerics",
+   "relation": "rejected",
+   "statement": "[推过] R42 以来 6 条数值读数只有 1 条在别的领域找到同形，5 条未被后续规律用到。",
+   "scope": "experiments/R53；账本经子代理，§2 为本机归类",
+   "locator": "experiments/R53/RESULTS.md §2",
+   "sources": [
+    "il:acbc91"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  }
+ ]
+}
