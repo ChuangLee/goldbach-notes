@@ -1,0 +1,210 @@
+{
+  "binary": [
+    {
+      "d": 2,
+      "p": "1/16",
+      "q": "1/4",
+      "t": "1/4",
+      "price": "23/16",
+      "tests": 9,
+      "inclusion_exclusion": [
+        {
+          "a": "7/16",
+          "conditional_empty": "27/49"
+        },
+        {
+          "a": "1/4",
+          "conditional_empty": "-3/16"
+        }
+      ]
+    },
+    {
+      "d": 3,
+      "p": "1/81",
+      "q": "1/9",
+      "t": "1/3",
+      "price": "358/243",
+      "tests": 27,
+      "inclusion_exclusion": [
+        {
+          "a": "115/243",
+          "conditional_empty": "44850115627260329984/80911154714158203125"
+        },
+        {
+          "a": "3/10",
+          "conditional_empty": "-11129446701451/205891132094649"
+        }
+      ]
+    }
+  ],
+  "exact": [
+    {
+      "graph": "star",
+      "k": 4,
+      "d": 3,
+      "t": "1/3",
+      "q": "1/27",
+      "p": "1/27",
+      "children": [
+        [
+          1,
+          2,
+          3
+        ],
+        [],
+        [],
+        []
+      ],
+      "hit_sizes": {
+        "3": "1"
+      },
+      "price_by_vertex": [
+        "8668/6561",
+        "4/3",
+        "4/3",
+        "4/3"
+      ],
+      "atoms": 150,
+      "all_tests": 625,
+      "forbidden": 244,
+      "max_error": 0
+    },
+    {
+      "graph": "star",
+      "k": 4,
+      "d": 3,
+      "t": "1/2",
+      "q": "1/8",
+      "p": "1/8",
+      "children": [
+        [
+          1,
+          2,
+          3
+        ],
+        [],
+        [],
+        []
+      ],
+      "hit_sizes": {
+        "2": "1/2",
+        "3": "1/2"
+      },
+      "price_by_vertex": [
+        "3955/2304",
+        "5/3",
+        "5/3",
+        "5/3"
+      ],
+      "atoms": 1536,
+      "all_tests": 625,
+      "forbidden": 244,
+      "max_error": 0
+    },
+    {
+      "graph": "tree",
+      "k": 3,
+      "d": 3,
+      "t": "1/2",
+      "q": "1/16",
+      "p": "1/64",
+      "children": [
+        [
+          1,
+          2
+        ],
+        [
+          3,
+          4
+        ],
+        [],
+        [],
+        []
+      ],
+      "hit_sizes": {
+        "2": "1"
+      },
+      "price_by_vertex": [
+        "861/512",
+        "861/512",
+        "3/2",
+        "3/2",
+        "3/2"
+      ],
+      "atoms": 322,
+      "all_tests": 1024,
+      "forbidden": 546,
+      "max_error": 0
+    }
+  ],
+  "forced": [
+    {
+      "k": 3,
+      "leaves": 3,
+      "centers": 1,
+      "p": "1/54",
+      "forced_atom": "0",
+      "conditional_any_center": "1"
+    },
+    {
+      "k": 3,
+      "leaves": 3,
+      "centers": 2,
+      "p": "1/54",
+      "forced_atom": "-13/57395628",
+      "conditional_any_center": "53/27"
+    },
+    {
+      "k": 4,
+      "leaves": 3,
+      "centers": 1,
+      "p": "1/27",
+      "forced_atom": "-55/11337408",
+      "conditional_any_center": "64/9"
+    }
+  ],
+  "bounds": [
+    {
+      "k": 20,
+      "d": 4,
+      "log_inverse_p": 400,
+      "star": 1.0,
+      "tree_upper": 1.000000006
+    },
+    {
+      "k": 20,
+      "d": 100,
+      "log_inverse_p": 400,
+      "star": 1.018315639,
+      "tree_upper": 1.02237098
+    },
+    {
+      "k": 20,
+      "d": 400,
+      "log_inverse_p": 400,
+      "star": 1.537330701,
+      "tree_upper": 1.58308841
+    },
+    {
+      "k": 20,
+      "d": 2000,
+      "log_inverse_p": 400,
+      "star": 4.555884308,
+      "tree_upper": 4.71224296
+    },
+    {
+      "k": 20,
+      "d": 8000,
+      "log_inverse_p": 400,
+      "star": 10.733590655,
+      "tree_upper": 11.186174322
+    },
+    {
+      "k": 20,
+      "d": 40000,
+      "log_inverse_p": 400,
+      "star": 18.109468412,
+      "tree_upper": 18.205047501
+    }
+  ]
+}

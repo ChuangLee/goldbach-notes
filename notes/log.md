@@ -2654,3 +2654,7 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [B] X132 · bus 520、521 · [谁还避不开](../x/kg/research-X132.md) · [逐支入口与复现](../experiments/X132/RESULTS.md)
 
 [推过] [全表](../experiments/X132/NOFIRST.md)只许第一名或第二名，并写明替补位移。任一有限份都能按整批真素数无穷重放，全部合并却连每行取一枚也不成。迫使开头失败的列号由开头自己决定。[整批名次](../experiments/X132/ALLPAIRS.md)的共同正厚度能用有限整窗判，取到上限可需无限名单。[真子表](../experiments/X132/audit/ERASE.md)能挖空指定稀疏和并保留其余偶数的通常主尺度，原表与子表的每个固定阶 Gowers 距离趋零。普通 EH 给偏移 1 的根，无条件偏移名单及多项式回路在 [ROOT](../experiments/X132/audit/ROOT.md)。[海岸](../experiments/X132/far/RESULTS.md)的逐对通路与全体连续运动分开。[量子环面](../experiments/X132/rival/ONE.md)把一条余弦化为恰两支和无限支的判定。[数值] 16 个程序输出一致。[灵感] 下一问取没有重复固定步长的接力，先于已知一对的整张互补表上，什么会被每一种避让共同打破？
+
+[B] X133 · bus 522、523 · [两行都淘汰同一个素数，为什么又要换一整套理由](../x/kg/research-X133.md) · [逐支推导与复现](../experiments/X133/RESULTS.md)
+
+[推过] [真素数](../experiments/X133/ARROWS.md)里相邻偶数的共用有向旧记录为零，共用旧和仅小量，绝大多数落选者仍相同。[预定的有限表](../experiments/X133/audit/ARROWS.md)每行两份分解却能让任意两目标会合。[固定奇合数表](../experiments/X133/GAS.md)可漏每倍增窗内有界多的任意指定和，其他大偶数与不直接含恒定禁配的全部固定仿射型组仍有预测主项，同时保留全部固定阶乘法矩的主项。[四异乘积、同一批相位两次读](../experiments/X133/audit/GAS.md)能识破全合数。让两表的重放极限同律，[逐行撤点的费用](../experiments/X133/PRICE.md)仍能从几乎全额到零比例。[生长材料](../experiments/X133/audit/PALM.md)和相位独立走到早晚两帧，几何跳步后三次相对位置的联合律能认回未知有限链。[数值] 21 个程序逐字节复现。[灵感] 直接把 Poisson 核套到 N−p 会重遇 R22。下一问保留什么是真实过程本身给出的。也把实轴弯成圆，追丢掉端点后什么还能定位。

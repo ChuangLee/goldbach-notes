@@ -1,0 +1,671 @@
+{
+  "controls": {
+    "delete_all": {
+      "T": 256,
+      "X": 4096,
+      "Y": 128,
+      "counts": {
+        "B": 660,
+        "D": 0,
+        "H": 1.983639202,
+        "V": 0.100353296,
+        "n": 54
+      },
+      "h": 1,
+      "rows": 660,
+      "seed_limit": 32,
+      "sha256": "3f9ef0b66f6a6c7e22e75b4997505a341cc2e5f5f8f599e5360b120cb98d659f"
+    },
+    "dividing_h": {
+      "T": 256,
+      "X": 4096,
+      "Y": 128,
+      "counts": {
+        "B": 385,
+        "D": 0,
+        "H": 0.333333333,
+        "V": 0.666666667,
+        "n": 1
+      },
+      "delete": [
+        3
+      ],
+      "h": 3,
+      "rows": 699,
+      "seed_limit": 32,
+      "sha256": "a95ba10af7d0680b0ba17c95210affe5170355bc39cb0a51c1b74e929a5e7c15"
+    },
+    "epsilon_zero": {
+      "T": 101,
+      "X": 101,
+      "Y": 56,
+      "degree": 0,
+      "h": 99,
+      "only_x": 103,
+      "p": 101,
+      "rows": 53,
+      "seed_limit": 17,
+      "sha256": "63aaa9f1ea224b619a55311c1cd442d209868b37a320d4cfa65b717c984fdf1a"
+    }
+  },
+  "exhaustive": [
+    {
+      "T": 36,
+      "X": 216,
+      "Y": 23,
+      "cuts": 128,
+      "examples": [
+        {
+          "D_light": 8,
+          "D_min": 6,
+          "actual_missing": [
+            11,
+            13,
+            17,
+            23,
+            31
+          ],
+          "best": [
+            11,
+            13,
+            17,
+            23
+          ],
+          "edges": 2,
+          "light": [
+            11,
+            13
+          ],
+          "sums": [
+            18
+          ],
+          "tau": "24/143",
+          "trace": [
+            4,
+            6
+          ]
+        },
+        {
+          "D_light": 7,
+          "D_min": 6,
+          "actual_missing": [
+            11,
+            13,
+            17,
+            23,
+            31
+          ],
+          "best": [
+            11,
+            13,
+            17,
+            23
+          ],
+          "edges": 2,
+          "light": [
+            13,
+            17
+          ],
+          "sums": [
+            20
+          ],
+          "tau": "30/221",
+          "trace": [
+            4,
+            6
+          ]
+        },
+        {
+          "D_light": 7,
+          "D_min": 7,
+          "actual_missing": [
+            11,
+            13,
+            17,
+            19,
+            23,
+            29,
+            31
+          ],
+          "best": [
+            11,
+            13,
+            17,
+            19,
+            23,
+            29,
+            31
+          ],
+          "edges": 28,
+          "light": [
+            11,
+            13,
+            17,
+            19,
+            23,
+            29,
+            31
+          ],
+          "sums": [
+            18,
+            20,
+            22,
+            24,
+            26,
+            28,
+            30,
+            32,
+            34,
+            36
+          ],
+          "tau": "371998031/955049953",
+          "trace": [
+            4
+          ]
+        }
+      ],
+      "families": 56,
+      "h": 1,
+      "rows": 30,
+      "seed_limit": 9,
+      "sha256": "20c82a4c18be504e2ea611c3c06d5f57be207874a33cb04d4918c08e6b9cde16",
+      "strict_supersets": 50,
+      "weight_min_costlier": 48
+    },
+    {
+      "T": 64,
+      "X": 512,
+      "Y": 38,
+      "cuts": 4096,
+      "examples": [
+        {
+          "D_light": 20,
+          "D_min": 17,
+          "actual_missing": [
+            17,
+            19,
+            23,
+            29,
+            31,
+            37
+          ],
+          "best": [
+            17,
+            19,
+            23,
+            29,
+            31,
+            37
+          ],
+          "edges": 4,
+          "light": [
+            17,
+            23,
+            29,
+            31
+          ],
+          "sums": [
+            34
+          ],
+          "tau": "59420/351509",
+          "trace": [
+            6,
+            12
+          ]
+        },
+        {
+          "D_light": 17,
+          "D_min": 16,
+          "actual_missing": [
+            19,
+            23,
+            29,
+            31,
+            37
+          ],
+          "best": [
+            19,
+            23,
+            29,
+            31,
+            37
+          ],
+          "edges": 4,
+          "light": [
+            19,
+            23,
+            29,
+            31
+          ],
+          "sums": [
+            36
+          ],
+          "tau": "63978/392863",
+          "trace": [
+            6,
+            13
+          ]
+        },
+        {
+          "D_light": 27,
+          "D_min": 27,
+          "actual_missing": [
+            17,
+            19,
+            23,
+            29,
+            31,
+            37,
+            41,
+            43,
+            47,
+            53,
+            59,
+            61
+          ],
+          "best": [
+            17,
+            19,
+            23,
+            29,
+            31,
+            37,
+            41,
+            43,
+            47,
+            53,
+            59,
+            61
+          ],
+          "edges": 64,
+          "light": [
+            17,
+            19,
+            23,
+            29,
+            31,
+            37,
+            41,
+            43,
+            47,
+            53,
+            59,
+            61
+          ],
+          "sums": [
+            32,
+            34,
+            36,
+            38,
+            40,
+            42,
+            44,
+            46,
+            48,
+            50,
+            52,
+            54,
+            56,
+            58,
+            60,
+            62,
+            64
+          ],
+          "tau": "1444464778197518420/3905707004975257109",
+          "trace": [
+            6
+          ]
+        }
+      ],
+      "families": 154,
+      "h": 1,
+      "rows": 72,
+      "seed_limit": 13,
+      "sha256": "1bf940379365f0aaaf868c748e6e5e7a931d73d50a149729e03db4b18d31d795",
+      "strict_supersets": 64,
+      "weight_min_costlier": 119
+    }
+  ],
+  "scales": [
+    {
+      "G": 5,
+      "T": 64,
+      "X": 512,
+      "Y": 38,
+      "actual_missing": 5,
+      "degree": 3,
+      "first_K_instead": {
+        "G": 5,
+        "rounds": [
+          6,
+          18
+        ]
+      },
+      "h": 1,
+      "larger": {
+        "B": 19,
+        "D": 19,
+        "H": 0.097877359,
+        "V": 0.905859785,
+        "n": 5
+      },
+      "larger_blocked_rounds": [
+        6,
+        13
+      ],
+      "largest_prime": 61,
+      "least_unseeded_degree": 3,
+      "missing": [],
+      "p_degree_over_X": [
+        0.121094,
+        0.460938
+      ],
+      "p_witness_over_X": [
+        0.039062,
+        0.460938
+      ],
+      "pi": 18,
+      "rounds": [
+        6,
+        18
+      ],
+      "rows": 72,
+      "sample": {
+        "left": [
+          29,
+          7,
+          3
+        ],
+        "right": [
+          61,
+          5,
+          2
+        ],
+        "x": 609
+      },
+      "seed_limit": 13,
+      "sha256": "1bf940379365f0aaaf868c748e6e5e7a931d73d50a149729e03db4b18d31d795",
+      "smaller": {
+        "B": 52,
+        "D": 11,
+        "H": 0.726544215,
+        "V": 0.436487639,
+        "n": 5
+      },
+      "zero_witness": []
+    },
+    {
+      "G": 8,
+      "T": 256,
+      "X": 4096,
+      "Y": 128,
+      "actual_missing": 8,
+      "degree": 5,
+      "first_K_instead": {
+        "G": 8,
+        "rounds": [
+          11,
+          54
+        ]
+      },
+      "h": 1,
+      "larger": {
+        "B": 57,
+        "D": 57,
+        "H": 0.040421218,
+        "V": 0.960283003,
+        "n": 8
+      },
+      "larger_blocked_rounds": [
+        11,
+        46
+      ],
+      "largest_prime": 251,
+      "least_unseeded_degree": 4,
+      "missing": [],
+      "p_degree_over_X": [
+        0.152832,
+        0.4729
+      ],
+      "p_witness_over_X": [
+        0.039551,
+        0.466797
+      ],
+      "pi": 54,
+      "rounds": [
+        11,
+        54
+      ],
+      "rows": 660,
+      "sample": {
+        "left": [
+          79,
+          3,
+          2
+        ],
+        "right": [
+          251,
+          17
+        ],
+        "x": 4266
+      },
+      "seed_limit": 32,
+      "sha256": "3f9ef0b66f6a6c7e22e75b4997505a341cc2e5f5f8f599e5360b120cb98d659f",
+      "smaller": {
+        "B": 338,
+        "D": 161,
+        "H": 0.386363644,
+        "V": 0.661519151,
+        "n": 8
+      },
+      "zero_witness": []
+    },
+    {
+      "G": 22,
+      "T": 1024,
+      "X": 32768,
+      "Y": 430,
+      "actual_missing": 22,
+      "degree": 12,
+      "first_K_instead": {
+        "G": 22,
+        "rounds": [
+          21,
+          172
+        ]
+      },
+      "h": 1,
+      "larger": {
+        "B": 347,
+        "D": 347,
+        "H": 0.02815456,
+        "V": 0.972219656,
+        "n": 22
+      },
+      "larger_blocked_rounds": [
+        21,
+        150
+      ],
+      "largest_prime": 1021,
+      "least_unseeded_degree": 8,
+      "missing": [],
+      "p_degree_over_X": [
+        0.171997,
+        0.514709
+      ],
+      "p_witness_over_X": [
+        0.043945,
+        0.486115
+      ],
+      "pi": 172,
+      "rounds": [
+        21,
+        172
+      ],
+      "rows": 5883,
+      "sample": {
+        "left": [
+          29,
+          19,
+          7,
+          3
+        ],
+        "right": [
+          1021,
+          17,
+          2
+        ],
+        "x": 34713
+      },
+      "seed_limit": 76,
+      "sha256": "399d8e67981eec2ac25618734bd43adf02ebd429db78bd260b5b7064842667ca",
+      "smaller": {
+        "B": 4163,
+        "D": 1219,
+        "H": 0.771984825,
+        "V": 0.417825225,
+        "n": 22
+      },
+      "zero_witness": []
+    },
+    {
+      "G": 53,
+      "T": 4096,
+      "X": 262144,
+      "Y": 1448,
+      "actual_missing": 53,
+      "degree": 26,
+      "first_K_instead": {
+        "G": 53,
+        "rounds": [
+          42,
+          564
+        ]
+      },
+      "h": 1,
+      "larger": {
+        "B": 1753,
+        "D": 1753,
+        "H": 0.017058529,
+        "V": 0.983083329,
+        "n": 53
+      },
+      "larger_blocked_rounds": [
+        42,
+        511
+      ],
+      "largest_prime": 4093,
+      "least_unseeded_degree": 21,
+      "missing": [],
+      "p_degree_over_X": [
+        0.187225,
+        0.514431
+      ],
+      "p_witness_over_X": [
+        0.0485,
+        0.499733
+      ],
+      "pi": 564,
+      "rounds": [
+        42,
+        564
+      ],
+      "rows": 50904,
+      "sample": {
+        "left": [
+          293,
+          227,
+          2
+        ],
+        "right": [
+          4093,
+          13,
+          5
+        ],
+        "x": 266044
+      },
+      "seed_limit": 181,
+      "sha256": "7b4088313cd74428e8d9d24c4f1edb518ea77f79def23e2e8b80a96a851c2ea2",
+      "smaller": {
+        "B": 34795,
+        "D": 11168,
+        "H": 0.766140044,
+        "V": 0.421167533,
+        "n": 53
+      },
+      "zero_witness": []
+    },
+    {
+      "G": 127,
+      "T": 10000,
+      "X": 1000000,
+      "Y": 3162,
+      "actual_missing": 127,
+      "degree": 38,
+      "first_K_instead": {
+        "G": 127,
+        "rounds": [
+          65,
+          1229
+        ]
+      },
+      "h": 1,
+      "larger": {
+        "B": 6688,
+        "D": 6688,
+        "H": 0.017024992,
+        "V": 0.983117948,
+        "n": 127
+      },
+      "larger_blocked_rounds": [
+        65,
+        1102
+      ],
+      "largest_prime": 9973,
+      "least_unseeded_degree": 33,
+      "missing": [],
+      "p_degree_over_X": [
+        0.194968,
+        0.507098
+      ],
+      "p_witness_over_X": [
+        0.05056,
+        0.496663
+      ],
+      "pi": 1229,
+      "rounds": [
+        65,
+        1229
+      ],
+      "rows": 201267,
+      "sample": {
+        "left": [
+          691,
+          79,
+          19
+        ],
+        "right": [
+          9973,
+          13,
+          2
+        ],
+        "x": 1037191
+      },
+      "seed_limit": 316,
+      "sha256": "f8fc18d88e1c878206d6cfeeace88d08999e6956e03a26cf8c8a7f93b5e3ea96",
+      "smaller": {
+        "B": 52305,
+        "D": 37297,
+        "H": 0.151068633,
+        "V": 0.859432534,
+        "n": 127
+      },
+      "zero_witness": []
+    }
+  ],
+  "test_exponents": {
+    "beta": "5/8",
+    "epsilon": "1/2",
+    "eta": "1/8"
+  }
+}

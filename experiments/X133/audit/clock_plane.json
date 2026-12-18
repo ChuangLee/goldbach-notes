@@ -1,0 +1,113 @@
+[
+  {
+    "all_active": false,
+    "degrees": {
+      "0": 10,
+      "5": 20
+    },
+    "diagonal_equal": true,
+    "easy_peak": 2,
+    "easy_runs": 10,
+    "edges": 50,
+    "group_size": 200,
+    "hard_distinct_edges": 50,
+    "hard_distinct_max_overlap": 1,
+    "incidence_equal": false,
+    "m": 2,
+    "points": 30,
+    "q": 5,
+    "totals_equal": true
+  },
+  {
+    "all_active": true,
+    "degrees": {
+      "5": 40
+    },
+    "diagonal_equal": true,
+    "easy_peak": 8,
+    "easy_runs": 40,
+    "edges": 100,
+    "group_size": 200,
+    "hard_distinct_edges": 50,
+    "hard_distinct_max_overlap": 1,
+    "incidence_equal": true,
+    "m": 2,
+    "points": 40,
+    "q": 5,
+    "totals_equal": true
+  },
+  {
+    "all_active": false,
+    "degrees": {
+      "0": 44,
+      "11": 88
+    },
+    "diagonal_equal": true,
+    "easy_peak": 4,
+    "easy_runs": 44,
+    "edges": 484,
+    "group_size": 1936,
+    "hard_distinct_edges": 484,
+    "hard_distinct_max_overlap": 1,
+    "incidence_equal": false,
+    "m": 4,
+    "points": 132,
+    "q": 11,
+    "totals_equal": true
+  },
+  {
+    "all_active": true,
+    "degrees": {
+      "11": 176
+    },
+    "diagonal_equal": true,
+    "easy_peak": 24,
+    "easy_runs": 220,
+    "edges": 968,
+    "group_size": 1936,
+    "hard_distinct_edges": 484,
+    "hard_distinct_max_overlap": 1,
+    "incidence_equal": true,
+    "m": 4,
+    "points": 176,
+    "q": 11,
+    "totals_equal": true
+  },
+  {
+    "all_active": false,
+    "degrees": {
+      "0": 136,
+      "17": 272
+    },
+    "diagonal_equal": true,
+    "easy_peak": 8,
+    "easy_runs": 136,
+    "edges": 2312,
+    "group_size": 9248,
+    "hard_distinct_edges": 2312,
+    "hard_distinct_max_overlap": 1,
+    "incidence_equal": false,
+    "m": 8,
+    "points": 408,
+    "q": 17,
+    "totals_equal": true
+  },
+  {
+    "all_active": true,
+    "degrees": {
+      "17": 544
+    },
+    "diagonal_equal": true,
+    "easy_peak": 64,
+    "easy_runs": 816,
+    "edges": 4624,
+    "group_size": 9248,
+    "hard_distinct_edges": 2312,
+    "hard_distinct_max_overlap": 1,
+    "incidence_equal": true,
+    "m": 8,
+    "points": 544,
+    "q": 17,
+    "totals_equal": true
+  }
+]

@@ -1,0 +1,427 @@
+{
+  "profile_checks": [
+    {
+      "g": 2,
+      "lam": 1,
+      "terms": 1716,
+      "min_mass": 0.00059429889
+    },
+    {
+      "g": 2,
+      "lam": -1,
+      "terms": 1716,
+      "min_mass": 0.00059429889
+    },
+    {
+      "g": 2,
+      "lam": 0,
+      "terms": 1716,
+      "min_mass": 0.00059429889
+    },
+    {
+      "g": 4,
+      "lam": 3,
+      "terms": 1716,
+      "min_mass": 0.00010632904
+    },
+    {
+      "g": 5,
+      "lam": -4,
+      "terms": 1716,
+      "min_mass": 0.00012537784
+    },
+    {
+      "g": 9,
+      "lam": 8,
+      "terms": 1716,
+      "min_mass": 1.016318e-05
+    },
+    {
+      "g": 35,
+      "lam": 0,
+      "terms": 1716,
+      "min_mass": 3.29e-09
+    }
+  ],
+  "phase_closure": {
+    "candidates": 15840,
+    "closed": 384
+  },
+  "integer_trials": [
+    {
+      "g": 2,
+      "phase_sign": 1,
+      "lam": 1,
+      "profile": true,
+      "initial_m": 6,
+      "upto": 857375,
+      "forbidden": [
+        250000,
+        500094,
+        746496
+      ],
+      "largest_other_hole": 618,
+      "count": 68155,
+      "P_count": 68155,
+      "switch": [
+        {
+          "from_m": 6,
+          "to_m": 12,
+          "at": 216000,
+          "initial_l1": 346.97983,
+          "done": 357911,
+          "remaining_l1": 1.33333
+        }
+      ],
+      "max_gap": 0.01433569,
+      "max_first_error": 0.00503981,
+      "finite_repairs": 4,
+      "hash": "40f20b92af454a6ad2d1abf9b4a55e0038b01dcda5686ebf47df996f8a3cfa71",
+      "m6_m12_l1_over_prime_count": {
+        "360000": [
+          0.58758917,
+          0.58758917
+        ],
+        "857375": [
+          0.01231026,
+          0.21160359
+        ]
+      }
+    },
+    {
+      "g": 2,
+      "phase_sign": 1,
+      "lam": 1,
+      "profile": true,
+      "initial_m": 12,
+      "upto": 857375,
+      "forbidden": [
+        250000,
+        500094,
+        746496
+      ],
+      "largest_other_hole": 252,
+      "count": 68155,
+      "P_count": 68155,
+      "switch": [],
+      "max_gap": 0.01725265,
+      "max_first_error": 0.00515678,
+      "finite_repairs": 2,
+      "hash": "73a336b18cf48b48c8e04aa4d3d2ec2e9b1f9c3044a40e689761c43732088624",
+      "m6_m12_l1_over_prime_count": {
+        "360000": [
+          0.38704032,
+          0.38704032
+        ],
+        "857375": [
+          0.03535108,
+          0.14027841
+        ]
+      }
+    },
+    {
+      "g": 2,
+      "phase_sign": 1,
+      "lam": 1,
+      "profile": false,
+      "initial_m": 6,
+      "upto": 857375,
+      "forbidden": [
+        250000,
+        500094,
+        746496
+      ],
+      "largest_other_hole": 618,
+      "count": 68156,
+      "P_count": 68155,
+      "switch": [
+        {
+          "from_m": 6,
+          "to_m": 12,
+          "at": 216000,
+          "initial_l1": 211.0,
+          "done": 287496,
+          "remaining_l1": 0.66667
+        }
+      ],
+      "max_gap": 0.01433569,
+      "max_first_error": 0.00620787,
+      "finite_repairs": 3,
+      "hash": "6ed7a693329772890cd61e62868eea7a589530970d00f584793f3f2f4ebc8b74",
+      "m6_m12_l1_over_prime_count": {
+        "360000": [
+          0.58759909,
+          0.58759909
+        ],
+        "857375": [
+          0.01233,
+          0.19393166
+        ]
+      }
+    },
+    {
+      "g": 2,
+      "phase_sign": 1,
+      "lam": 1,
+      "profile": false,
+      "initial_m": 12,
+      "upto": 857375,
+      "forbidden": [
+        250000,
+        500094,
+        746496
+      ],
+      "largest_other_hole": 302,
+      "count": 68156,
+      "P_count": 68155,
+      "switch": [],
+      "max_gap": 0.01725265,
+      "max_first_error": 0.0055301,
+      "finite_repairs": 2,
+      "hash": "09695a62ea563a815cbc38e73aef7a634b3da4892c76c3e6b59dcc1171a8b892",
+      "m6_m12_l1_over_prime_count": {
+        "360000": [
+          0.38601254,
+          0.38601254
+        ],
+        "857375": [
+          0.03569923,
+          0.15881533
+        ]
+      }
+    },
+    {
+      "g": 2,
+      "phase_sign": 1,
+      "lam": -1,
+      "profile": true,
+      "initial_m": 6,
+      "upto": 857375,
+      "forbidden": [
+        250000,
+        500094,
+        746496
+      ],
+      "largest_other_hole": 480,
+      "count": 68156,
+      "P_count": 68155,
+      "switch": [
+        {
+          "from_m": 6,
+          "to_m": 12,
+          "at": 216000,
+          "initial_l1": 328.50799,
+          "done": 328509,
+          "remaining_l1": 2.0
+        }
+      ],
+      "max_gap": 0.01638365,
+      "max_first_error": 0.00652048,
+      "finite_repairs": 4,
+      "hash": "9d6e63cdae43a95acf45261e5154d7128c47db12c4609d4206743c8c86feb143",
+      "m6_m12_l1_over_prime_count": {
+        "360000": [
+          0.58317454,
+          0.58317454
+        ],
+        "857375": [
+          0.02098706,
+          0.17891151
+        ]
+      }
+    },
+    {
+      "g": 2,
+      "phase_sign": 1,
+      "lam": -1,
+      "profile": true,
+      "initial_m": 12,
+      "upto": 857375,
+      "forbidden": [
+        250000,
+        500094,
+        746496
+      ],
+      "largest_other_hole": 566,
+      "count": 68156,
+      "P_count": 68155,
+      "switch": [],
+      "max_gap": 0.01306083,
+      "max_first_error": 0.00443631,
+      "finite_repairs": 1,
+      "hash": "50f491313026108bdbcd20042d04678e2aaf3e09dc0accd1d7af5131fd8aa327",
+      "m6_m12_l1_over_prime_count": {
+        "360000": [
+          0.39555575,
+          0.39555575
+        ],
+        "857375": [
+          0.03629326,
+          0.14198122
+        ]
+      }
+    },
+    {
+      "g": 2,
+      "phase_sign": 1,
+      "lam": -1,
+      "profile": false,
+      "initial_m": 6,
+      "upto": 857375,
+      "forbidden": [
+        250000,
+        500094,
+        746496
+      ],
+      "largest_other_hole": 480,
+      "count": 68156,
+      "P_count": 68155,
+      "switch": [
+        {
+          "from_m": 6,
+          "to_m": 12,
+          "at": 216000,
+          "initial_l1": 250.0,
+          "done": 314432,
+          "remaining_l1": 0.66667
+        }
+      ],
+      "max_gap": 0.01638365,
+      "max_first_error": 0.00913758,
+      "finite_repairs": 4,
+      "hash": "27cdb66432c4f542a2fdfe3e7bd33bc15e27adb6f24b8bbf45bff81148b22040",
+      "m6_m12_l1_over_prime_count": {
+        "360000": [
+          0.58317324,
+          0.58317324
+        ],
+        "857375": [
+          0.02098142,
+          0.16665484
+        ]
+      }
+    },
+    {
+      "g": 2,
+      "phase_sign": 1,
+      "lam": -1,
+      "profile": false,
+      "initial_m": 12,
+      "upto": 857375,
+      "forbidden": [
+        250000,
+        500094,
+        746496
+      ],
+      "largest_other_hole": 302,
+      "count": 68156,
+      "P_count": 68155,
+      "switch": [],
+      "max_gap": 0.01306083,
+      "max_first_error": 0.00678351,
+      "finite_repairs": 1,
+      "hash": "450bd9a7f090a61b7fb94b0aacd5f94a9060f492464dd37089a052105edfd8a0",
+      "m6_m12_l1_over_prime_count": {
+        "360000": [
+          0.38690499,
+          0.38690499
+        ],
+        "857375": [
+          0.03684655,
+          0.15882399
+        ]
+      }
+    },
+    {
+      "g": 5,
+      "phase_sign": 1,
+      "lam": -4,
+      "forbidden": [
+        250000,
+        500094,
+        746496
+      ],
+      "solver_stopped": [
+        62,
+        12,
+        11
+      ],
+      "slots": 396,
+      "moments": [
+        324,
+        158.48806228,
+        106.2339402
+      ],
+      "witness": {
+        "r": 2,
+        "slope_num": 16914,
+        "slope_den": 11719,
+        "attainable": [
+          -149.57842774,
+          -122.8966708
+        ],
+        "want": -122.51143785
+      }
+    },
+    {
+      "g": 5,
+      "phase_sign": -1,
+      "lam": -4,
+      "profile": false,
+      "initial_m": 6,
+      "upto": 857375,
+      "forbidden": [
+        250000,
+        500094,
+        746496
+      ],
+      "largest_other_hole": 774,
+      "count": 68155,
+      "P_count": 68155,
+      "switch": [
+        {
+          "from_m": 6,
+          "to_m": 12,
+          "at": 216000,
+          "initial_l1": 168.36576,
+          "done": 274625,
+          "remaining_l1": 2.0
+        }
+      ],
+      "max_gap": 0.01331927,
+      "max_first_error": 0.00394829,
+      "finite_repairs": 1,
+      "hash": "942c5aadb3bd1ff14c793713680298c73b2aa14eb25ffbb9fc7c5f4d457a49f4"
+    },
+    {
+      "g": 5,
+      "phase_sign": -1,
+      "lam": -4,
+      "profile": false,
+      "initial_m": 6,
+      "upto": 857375,
+      "forbidden": [
+        297754,
+        549250,
+        810448
+      ],
+      "largest_other_hole": 774,
+      "count": 68155,
+      "P_count": 68155,
+      "switch": [
+        {
+          "from_m": 6,
+          "to_m": 12,
+          "at": 216000,
+          "initial_l1": 78.22767,
+          "done": 238328,
+          "remaining_l1": 1.61237
+        }
+      ],
+      "max_gap": 0.014472,
+      "max_first_error": 0.00512297,
+      "finite_repairs": 1,
+      "hash": "efe65e0129b9afb522654d7f4c9e5bbfd554f5b199b2ecaaaccbb5703c79904e"
+    }
+  ]
+}

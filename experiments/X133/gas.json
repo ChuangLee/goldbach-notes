@@ -1,0 +1,416 @@
+[
+  {
+    "groups": [
+      [
+        25,
+        35
+      ],
+      [
+        49,
+        55
+      ],
+      [
+        65,
+        77
+      ],
+      [
+        85,
+        91
+      ],
+      [
+        95,
+        115
+      ]
+    ],
+    "baseline": {
+      "cells": 5,
+      "holes": [],
+      "p": "1/1000",
+      "cell_edges": 0,
+      "positive_atoms": 1024,
+      "smallest": "1/32000000000000000",
+      "sha256": "d34fdf5c3b6b0eee46f8812a11df13380d29e25f0b9412440ca4cd0684734285",
+      "tested": 243,
+      "nonempty_groups": "3/400"
+    },
+    "trials": [
+      {
+        "cells": 5,
+        "holes": [
+          120
+        ],
+        "p": "1/1000",
+        "cell_edges": 3,
+        "positive_atoms": 290,
+        "smallest": "1/1000000000000000",
+        "sha256": "7c26bfd1c29c3fb4db12cf4fd5cb50b0179041b7d06f10c642eff2702924dad7",
+        "tested": 243,
+        "nonempty_groups": "3/400",
+        "changed_ordered": [
+          [
+            120,
+            "3/500000",
+            "0"
+          ]
+        ],
+        "lost_third": [
+          25,
+          35,
+          91,
+          "1/2000000",
+          "0"
+        ],
+        "coarse_false_negative": [
+          25,
+          85,
+          "1/1000000"
+        ]
+      },
+      {
+        "cells": 5,
+        "holes": [
+          120,
+          140,
+          150
+        ],
+        "p": "1/1000",
+        "cell_edges": 6,
+        "positive_atoms": 118,
+        "smallest": "1/1000000000000",
+        "sha256": "1c7a4679fe0bdba0e486cf47a18e9d7e07681deb7c97b01705131953feddffa7",
+        "tested": 243,
+        "nonempty_groups": "3/400",
+        "changed_ordered": [
+          [
+            120,
+            "3/500000",
+            "0"
+          ],
+          [
+            140,
+            "3/500000",
+            "0"
+          ],
+          [
+            150,
+            "3/500000",
+            "0"
+          ]
+        ],
+        "lost_third": [
+          25,
+          35,
+          91,
+          "1/2000000",
+          "0"
+        ],
+        "coarse_false_negative": [
+          25,
+          85,
+          "1/1000000"
+        ]
+      }
+    ],
+    "smallest_atom_if_p_half": "-3/16"
+  },
+  {
+    "groups": [
+      [
+        25
+      ],
+      [
+        35
+      ],
+      [
+        49
+      ],
+      [
+        55
+      ],
+      [
+        65
+      ],
+      [
+        77
+      ],
+      [
+        85
+      ],
+      [
+        91
+      ],
+      [
+        95
+      ],
+      [
+        115
+      ]
+    ],
+    "baseline": {
+      "cells": 10,
+      "holes": [],
+      "p": "1/1000",
+      "cell_edges": 0,
+      "positive_atoms": 1024,
+      "smallest": "1/1000000000000000000000000000000",
+      "sha256": "224110e06b7bfb6d65160a451df1a5f716a3ae5d9683521314929f8059383bb7",
+      "tested": 1024,
+      "nonempty_groups": "1/100"
+    },
+    "trials": [
+      {
+        "cells": 10,
+        "holes": [
+          120
+        ],
+        "p": "1/1000",
+        "cell_edges": 3,
+        "positive_atoms": 432,
+        "smallest": "1/1000000000000000000000",
+        "sha256": "2a9f315bb2516bab442fa8f0becf944d6b41353942c2e2dcfffe9b0642674529",
+        "tested": 1024,
+        "nonempty_groups": "1/100",
+        "changed_ordered": [
+          [
+            120,
+            "3/500000",
+            "0"
+          ]
+        ],
+        "lost_third": null,
+        "coarse_false_negative": null
+      },
+      {
+        "cells": 10,
+        "holes": [
+          120,
+          140,
+          150
+        ],
+        "p": "1/1000",
+        "cell_edges": 9,
+        "positive_atoms": 156,
+        "smallest": "1/1000000000000000",
+        "sha256": "5ed5563f203b655c61f196f27fc36226053b7ce961560a9f70a0a390315f65a1",
+        "tested": 1024,
+        "nonempty_groups": "1/100",
+        "changed_ordered": [
+          [
+            120,
+            "3/500000",
+            "0"
+          ],
+          [
+            140,
+            "3/500000",
+            "0"
+          ],
+          [
+            150,
+            "3/500000",
+            "0"
+          ]
+        ],
+        "lost_third": null,
+        "coarse_false_negative": null
+      }
+    ],
+    "smallest_atom_if_p_half": "-1/16"
+  },
+  {
+    "groups": [
+      [
+        9,
+        15
+      ],
+      [
+        21,
+        25
+      ],
+      [
+        27,
+        33
+      ],
+      [
+        35,
+        39
+      ]
+    ],
+    "baseline": {
+      "cells": 4,
+      "holes": [],
+      "p": "1/1000",
+      "cell_edges": 0,
+      "positive_atoms": 256,
+      "smallest": "1/16000000000000",
+      "sha256": "5a1251193f9beaee870f416a21612e86c552b2632e9d0c71ab5669905460a6cb",
+      "tested": 81,
+      "nonempty_groups": "3/500"
+    },
+    "trials": [
+      {
+        "cells": 4,
+        "holes": [
+          36
+        ],
+        "p": "1/1000",
+        "cell_edges": 2,
+        "positive_atoms": 116,
+        "smallest": "1/2000000000000",
+        "sha256": "c15831e12db3dc0aec15f68ac8d0b0b6fbcfcc52fe861d40a220f316fcf64982",
+        "tested": 81,
+        "nonempty_groups": "3/500",
+        "changed_ordered": [
+          [
+            36,
+            "1/250000",
+            "0"
+          ]
+        ],
+        "lost_third": [
+          9,
+          15,
+          25,
+          "1/2000000",
+          "0"
+        ],
+        "coarse_false_negative": [
+          9,
+          21,
+          "1/1000000"
+        ]
+      },
+      {
+        "cells": 4,
+        "holes": [
+          36,
+          48
+        ],
+        "p": "1/1000",
+        "cell_edges": 4,
+        "positive_atoms": 65,
+        "smallest": "1/1000000000000",
+        "sha256": "cbef9fc18eb1ea4fe170851e34e7b93143650bca9f5f5b1e0079fd112d5feb35",
+        "tested": 81,
+        "nonempty_groups": "3/500",
+        "changed_ordered": [
+          [
+            36,
+            "1/250000",
+            "0"
+          ],
+          [
+            48,
+            "3/500000",
+            "0"
+          ]
+        ],
+        "lost_third": [
+          9,
+          15,
+          25,
+          "1/2000000",
+          "0"
+        ],
+        "coarse_false_negative": [
+          9,
+          21,
+          "1/1000000"
+        ]
+      }
+    ],
+    "smallest_atom_if_p_half": "-1/4"
+  },
+  {
+    "groups": [
+      [
+        9
+      ],
+      [
+        15
+      ],
+      [
+        21
+      ],
+      [
+        25
+      ],
+      [
+        27
+      ],
+      [
+        33
+      ],
+      [
+        35
+      ],
+      [
+        39
+      ]
+    ],
+    "baseline": {
+      "cells": 8,
+      "holes": [],
+      "p": "1/1000",
+      "cell_edges": 0,
+      "positive_atoms": 256,
+      "smallest": "1/1000000000000000000000000",
+      "sha256": "b599c20bd6466b82adf0fc84e332e699ece4614ceffda6595734ea4323e4373b",
+      "tested": 256,
+      "nonempty_groups": "1/125"
+    },
+    "trials": [
+      {
+        "cells": 8,
+        "holes": [
+          36
+        ],
+        "p": "1/1000",
+        "cell_edges": 2,
+        "positive_atoms": 144,
+        "smallest": "1/1000000000000000000",
+        "sha256": "c4116b416e052533ff26385bf3f32b4557c0cf46132401cdbf1dc159fe65f139",
+        "tested": 256,
+        "nonempty_groups": "1/125",
+        "changed_ordered": [
+          [
+            36,
+            "1/250000",
+            "0"
+          ]
+        ],
+        "lost_third": null,
+        "coarse_false_negative": null
+      },
+      {
+        "cells": 8,
+        "holes": [
+          36,
+          48
+        ],
+        "p": "1/1000",
+        "cell_edges": 5,
+        "positive_atoms": 84,
+        "smallest": "1/1000000000000000",
+        "sha256": "605c6aa4d0233a9d90d80e636f62907447b988d82309b9654076a595fbeb1039",
+        "tested": 256,
+        "nonempty_groups": "1/125",
+        "changed_ordered": [
+          [
+            36,
+            "1/250000",
+            "0"
+          ],
+          [
+            48,
+            "3/500000",
+            "0"
+          ]
+        ],
+        "lost_third": null,
+        "coarse_false_negative": null
+      }
+    ],
+    "smallest_atom_if_p_half": "-1/32"
+  }
+]
