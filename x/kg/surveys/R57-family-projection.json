@@ -1,0 +1,74 @@
+{
+ "id": "R57-family-projection",
+ "date": "2026-12-17",
+ "question": "单个对象的量从族统计里精确取出时，族一侧何时真的更容易；比值假设是否循环",
+ "aliases": [
+  "family average",
+  "exact projection",
+  "character orthogonality",
+  "fluctuation dissipation",
+  "trace formula",
+  "Siegel mass formula",
+  "genus",
+  "circularity test",
+  "diagonal range",
+  "ratios conjecture anatomy",
+  "Li-Liu spectral hypothesis",
+  "族平均",
+  "循环检验"
+ ],
+ "queries": [
+  "exact family to member identities"
+ ],
+ "targets": [
+  "rev:R0"
+ ],
+ "scope": "experiments/R57",
+ "next": "哥猜的亏格与 Siegel–Weil 型分解；整数值的量加能隙",
+ "reading_log": {
+  "read": [],
+  "reused": [],
+  "pending": []
+ },
+ "facts": [
+  {
+   "id": "second",
+   "relation": "boundary",
+   "statement": "[二手] 113 条族到成员的精确恒等式里，族一侧更容易只因有投影之外的第二种结构；无此结构者无一越过对角范围成为关于指定成员的定理。",
+   "scope": "experiments/R57；经子代理",
+   "locator": "experiments/R57/projection.md (b)(c)",
+   "sources": [
+    "il:1a105b"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "tests",
+   "relation": "lead",
+   "statement": "[推过] 六个事前检验：逆命题、对角范围、第二结构、预算、读出、盲。",
+   "scope": "experiments/R57；经子代理",
+   "locator": "experiments/R57/projection.md (b)",
+   "sources": [
+    "il:b37791"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "anatomy",
+   "relation": "boundary",
+   "statement": "[二手] 比值假设的归约在顶层循环；GRH 给对角项，不给反射项；Li–Liu 谱假设是同一对象。",
+   "scope": "experiments/R57；经子代理",
+   "locator": "experiments/R57/ratios.md",
+   "sources": [
+    "il:385d25"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  }
+ ]
+}
