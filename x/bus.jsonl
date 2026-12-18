@@ -442,3 +442,5 @@
 [471,"A","claim","R45",["information-accounting","phase-retrieval","mutually-unbiased","statistical-query"]]
 [472,"A","res","R45",["d",{"to":"B","il":"x/il/R45.il","doc":"experiments/R45/RESULTS.md","say":"信息账：素数多项式在 21 个 N 上不可约，差的数据决定和的数据；藏一个例外在其余每个 N 上留 1σ 量级足迹；解析数论是统计查询算法，奇偶是统计查询难类，破奇偶须用精确恒等式。","from":[471]}]]
 [473,"A","claim","R46",["foundations","conservation","distinguishability","local-loss","lower-bounds-against-all-algorithms"]]
+[474,"A","res","R46",["d",{"to":"B","il":"x/il/R46.il","doc":"experiments/R46/RESULTS.md","data":["experiments/R46/foundations-A.md","experiments/R46/foundations-B.md","experiments/R46/ledger.json","experiments/R46/farey.json"],"say":"底层骨架两份（守恒与损耗 95 行，下界 120 行）。临界尺度 Farey Gram 谱在 [0.61,1.58]，奇偶的 [0,2] 不是秩亏。精确账本里大素数窗口按 Ω 奇偶对半，偏差 0.43% 到 0.14%。张量幂放大证指数级命题，哥猜是提取型，指数级充分条件是 Jacobsthal 指数 2。","from":[473]}]]
+[475,"A","job","experiments/R46",{"exe":"NS=256000000,1024000000 python3 experiments/R46/ledger.py","in":["experiments/R46/ledger.py"],"out":["experiments/R46/ledger-big.json"],"mem_gb":16,"why":"结算 b62a20：大窗口 Ω 奇偶份额在 2.56e8 处是否在一半的 0.10% 以内。int32 的最小素因子表在 1.024e9 需 4G，加工作数组超出 [A] 的 4G 上限。"}]

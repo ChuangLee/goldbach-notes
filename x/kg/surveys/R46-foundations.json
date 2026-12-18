@@ -1,0 +1,104 @@
+{
+ "id": "R46-foundations",
+ "date": "2026-12-17",
+ "question": "信息守恒、可区分性、局部损耗、排除算法的跨学科骨架；用算术张量几何的问法重看哥猜",
+ "aliases": [
+  "foundations",
+  "conservation",
+  "data processing",
+  "monotone",
+  "lower bound shapes",
+  "tensor power",
+  "asymptotic spectrum",
+  "product formula ledger",
+  "Farey Gram",
+  "exponent-level",
+  "算术张量几何",
+  "底层规律"
+ ],
+ "queries": [
+  "conservation of information theorems",
+  "lower bounds against all algorithms",
+  "arithmetic tensor geometry"
+ ],
+ "targets": [
+  "rev:R0"
+ ],
+ "scope": "experiments/R46",
+ "next": "对奇偶敏感的单调量；Jacobsthal 指数 2 的指数级表述",
+ "reading_log": {
+  "read": [
+   "paper:R46-zhihu-atg"
+  ],
+  "reused": [],
+  "pending": []
+ },
+ "facts": [
+  {
+   "id": "skeleton",
+   "relation": "component",
+   "statement": "[二手] 守恒与损耗 95 行归成 7 条骨架；下界 120 行分 7 种证明形状，每条只对写明的策略类成立。",
+   "scope": "experiments/R46；底层调研经子代理",
+   "locator": "experiments/R46/foundations-A.md, foundations-B.md",
+   "sources": [
+    "il:d699f8"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "escapes",
+   "relation": "lead",
+   "statement": "[二手] 逃出下界的方法：额外资源 40、放宽要求 28、代数结构 21、精确 9（8 行同时代数）。低次启发三次被精确代数反驳。",
+   "scope": "experiments/R46；底层调研经子代理",
+   "locator": "experiments/R46/foundations-B.md (b)",
+   "sources": [
+    "il:d699f8"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "rank",
+   "relation": "rejected",
+   "statement": "[数值] 临界尺度上 Farey 指数系的 Gram 谱在 [0.61,1.58]，奇偶的 [0,2] 不是秩亏；损耗在 0/1 约束。",
+   "scope": "experiments/R46；底层调研经子代理",
+   "locator": "experiments/R46/farey.json",
+   "sources": [
+    "il:5bd1cd"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "ledger",
+   "relation": "lead",
+   "statement": "[数值] 精确账本里大素数窗口按 Ω 奇偶对半，偏差 0.43% 降到 0.14%；哥猜项占总账 1.87/ln N。",
+   "scope": "experiments/R46；底层调研经子代理",
+   "locator": "experiments/R46/ledger.json",
+   "sources": [
+    "il:ad12f6"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "scale",
+   "relation": "lead",
+   "statement": "[推过] 张量幂放大的容差是 N^{o(1)}，证明反例为指数级异常的命题；哥猜是提取型，其指数级充分条件是 Jacobsthal 指数 2。",
+   "scope": "experiments/R46；底层调研经子代理",
+   "locator": "experiments/R46/RESULTS.md §5",
+   "sources": [
+    "il:8a5528",
+    "paper:R46-zhihu-atg"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  }
+ ]
+}
