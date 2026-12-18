@@ -1,0 +1,1508 @@
+{
+ "id": "X132-motion",
+ "date": "2026-12-19",
+ "question": "当每一批有限位置都可以让开，谁在全部选择中无论如何也避不开？",
+ "targets": [
+  "X132"
+ ],
+ "scope": "所有真素数的交叉配对及精确替补，自由选权与永久后继，保留主尺度的删点反例。另取乘法群、海岸与疲劳、正密度量子波，各有独立条件。",
+ "aliases": [
+  "Polignac numbers",
+  "首名",
+  "固定替补",
+  "infinite partial sumset",
+  "finite intersection",
+  "limsup probability",
+  "tall families",
+  "Pták",
+  "approximate degree OR",
+  "arithmetic derivative",
+  "A003958",
+  "Cauchy kernel",
+  "Poisson binomial",
+  "Raikov Stöhr",
+  "Schreier family",
+  "rainflow counting",
+  "topological complexity",
+  "phase retrieval",
+  "Madelung",
+  "eikonal",
+  "harmonic maps",
+  "winding number",
+  "Pell"
+ ],
+ "queries": [
+  "Goldbach 2026 fixed minimal partition",
+  "ordered sumset shifted primes Maynard Tao Ziegler Li Su",
+  "Polignac numbers fixed gap arithmetic progressions prime triples",
+  "Green Tao restriction sieve primes Fourier polynomial images",
+  "Wilson finite joint distributions Borel Cantelli",
+  "tall families dual polynomials approximate degree OR",
+  "fractional chromatic number locally finite graph ordinal",
+  "fixed subset sumsets g-adic minimal asymptotic basis",
+  "multiplicative arithmetic derivative prime factor deformation",
+  "joint moment problem grouped samples Poisson binomial",
+  "coastal inundation motion planning Lipschitz contour statistics",
+  "rainflow fatigue cycles inverse",
+  "Schrodinger phase retrieval standard torus sphere homogeneous cone",
+  "quantum phase reconstruction zero nodal sets",
+  "Pell equations Hilbert tenth rational analytic geometry"
+ ],
+ "next": "从整张互补表上共同违反的要求出发，先于一对素数的存在迫使一条路闭合。另看不重复固定间距的接力与全体连续选路。",
+ "reading_log": {
+  "read": [
+   "paper:X132-du-edgar",
+   "paper:X132-du-oeis",
+   "paper:X132-du-oeispair",
+   "paper:X132-du-gnedin",
+   "paper:X132-du-fredholm",
+   "paper:X132-du-stielt",
+   "paper:X132-du-karp",
+   "paper:X132-du-pade",
+   "paper:X132-du-pade2",
+   "paper:X132-du-baryatt",
+   "paper:X132-du-musin",
+   "paper:X132-du-powers",
+   "paper:X132-du-ll",
+   "paper:X132-du-ap",
+   "paper:X132-du-mix",
+   "paper:X132-an-lisu",
+   "paper:X132-an-kmrr",
+   "paper:X132-an-tz",
+   "paper:X132-an-tzpost",
+   "paper:X132-an-poly",
+   "paper:X132-an-may",
+   "paper:X132-an-gt",
+   "paper:X132-an-gtz",
+   "paper:X132-an-bg",
+   "paper:X132-an-gp",
+   "paper:X132-an-amp",
+   "paper:X132-an-tao",
+   "paper:X132-an-ju",
+   "paper:X132-an-cj",
+   "paper:X132-an-cjwithdrawn",
+   "paper:X132-an-hr",
+   "paper:X132-an-kus",
+   "paper:X132-an-rt",
+   "paper:X132-an-green",
+   "paper:X132-an-st",
+   "paper:X132-an-lic",
+   "paper:X132-ck-poly",
+   "paper:X132-ck-gt",
+   "paper:X132-ck-st",
+   "paper:X132-ck-cci",
+   "paper:X132-ck-ccp",
+   "paper:X132-ck-gp",
+   "paper:X132-ck-gtz",
+   "paper:X132-ck-miller",
+   "paper:X132-ck-unfriendly",
+   "paper:X132-ck-finite-perturb",
+   "paper:X132-ca-scott",
+   "paper:X132-ca-dr",
+   "paper:X132-ca-gale",
+   "paper:X132-ca-michael",
+   "paper:X132-ca-brock",
+   "paper:X132-ca-curry",
+   "paper:X132-ca-ziem",
+   "paper:X132-ca-fluid",
+   "paper:X132-ca-mot",
+   "paper:X132-ca-group",
+   "paper:X132-ca-nag",
+   "paper:X132-ca-cp",
+   "paper:X132-ca-unified",
+   "paper:X132-ca-borel",
+   "paper:X132-ca-bruhat",
+   "paper:X132-ca-cube",
+   "paper:X132-ca-fool",
+   "paper:X132-ca-gs",
+   "paper:X132-in-bftb",
+   "paper:X132-in-gtz",
+   "paper:X132-in-miller",
+   "paper:X132-in-wilson",
+   "paper:X132-in-poly",
+   "paper:X132-in-tz",
+   "paper:X132-in-ls",
+   "paper:X132-in-gp",
+   "paper:X132-in-sauer",
+   "paper:X132-in-lopez",
+   "paper:X132-in-ju",
+   "paper:X132-in-davis",
+   "paper:X132-in-lf",
+   "paper:X132-in-random",
+   "paper:X132-in-depth",
+   "paper:X132-rk-selberg",
+   "paper:X132-rk-miller",
+   "paper:X132-rk-minimal",
+   "paper:X132-rk-density",
+   "paper:X132-rk-bftb",
+   "paper:X132-rk-sumsets",
+   "paper:X132-rk-oeis",
+   "paper:X132-rk-oeis-prior",
+   "paper:X132-rk-least",
+   "paper:X132-rk-clusters",
+   "paper:X132-rk-polymath",
+   "paper:X132-rk-ideal",
+   "paper:X132-ra-poly",
+   "paper:X132-ra-ls",
+   "paper:X132-ra-kmrr",
+   "paper:X132-ra-tz",
+   "paper:X132-ra-tzj",
+   "paper:X132-ra-gtz",
+   "paper:X132-ra-gt",
+   "paper:X132-ra-st",
+   "paper:X132-ra-chow",
+   "paper:X132-ra-ms",
+   "paper:X132-ra-gtap",
+   "paper:X132-ra-may",
+   "paper:X132-ra-al",
+   "paper:X132-ra-hr",
+   "paper:X132-ra-zhao",
+   "paper:X132-ra-fs",
+   "paper:X132-ra-bgll",
+   "paper:X132-ra-bst",
+   "paper:X132-ra-tzblog",
+   "paper:X132-ra-ccp",
+   "paper:X132-ra-cci",
+   "paper:X132-ra-tzp",
+   "paper:X132-ra-pintz",
+   "paper:X132-ra-bfm",
+   "paper:X132-ra-rcp",
+   "paper:X132-ra-bft",
+   "paper:X132-ra-ll",
+   "paper:X132-ra-ford",
+   "paper:X132-ra-schreier",
+   "paper:X132-fr-coast",
+   "paper:X132-fr-marsh",
+   "paper:X132-fr-load",
+   "paper:X132-fr-insert",
+   "paper:X132-fr-dressler",
+   "paper:X132-fr-khos",
+   "paper:X132-fr-markov",
+   "paper:X132-fr-curry",
+   "paper:X132-fr-leygonie",
+   "paper:X132-fr-trees",
+   "paper:X132-fr-montoya",
+   "paper:X132-fr-sv",
+   "paper:X132-fr-svprint",
+   "paper:X132-fr-wotzlaw",
+   "paper:X132-fr-3p",
+   "paper:X132-fr-brock",
+   "paper:X132-fr-brock95",
+   "paper:X132-fr-delga",
+   "paper:X132-fr-circle",
+   "paper:X132-fr-bobok",
+   "paper:X132-fr-survey",
+   "paper:X132-fr-ct",
+   "paper:X132-fr-nuss",
+   "paper:X132-fr-retract",
+   "paper:X132-fr-farber",
+   "paper:X132-fr-ps",
+   "paper:X132-fr-raussen",
+   "paper:X132-fr-ziem",
+   "paper:X132-rv-bls",
+   "paper:X132-rv-bls-talk",
+   "paper:X132-rv-ring",
+   "paper:X132-rv-prt",
+   "paper:X132-rv-prt-stationary",
+   "paper:X132-rv-tie",
+   "paper:X132-rv-bangun",
+   "paper:X132-rv-bangun-web",
+   "paper:X132-rv-jpe",
+   "paper:X132-rv-axler",
+   "paper:X132-rv-fischer-ghent",
+   "paper:X132-rv-fischer-tns",
+   "paper:X132-rv-bezout",
+   "paper:X132-rv-bony",
+   "paper:X132-rv-bochner",
+   "paper:X132-rv-leung",
+   "paper:X132-rv-jost",
+   "paper:X132-rv-ou",
+   "paper:X132-rv-kasue",
+   "paper:X132-rv-oneill",
+   "paper:X132-rv-gudmundsson",
+   "paper:X132-rv-baird-wood",
+   "paper:X132-rv-baird-wood-book",
+   "paper:X132-rv-baird-gauss",
+   "paper:X132-rv-pantilie",
+   "paper:X132-rv-djaa",
+   "paper:X132-rv-general-f",
+   "paper:X132-rv-mustafa",
+   "paper:X132-rv-eikonal",
+   "paper:X132-rv-aronszajn",
+   "paper:X132-rv-liouville",
+   "paper:X132-rv-pell",
+   "paper:X132-rv-pell-pm340",
+   "paper:X132-rv-an",
+   "paper:X132-rv-an-local",
+   "paper:X132-rv-an-hybrid",
+   "paper:X132-rv-an-global",
+   "paper:X132-rv-an-beltrami",
+   "paper:X132-rv-briane",
+   "paper:X132-rv-treibergs",
+   "paper:X132-rv-submersion",
+   "paper:X132-rv-zelditch",
+   "paper:X132-rv-dprm",
+   "paper:X132-rv-dprm-bp",
+   "paper:X132-rv-kieu",
+   "paper:X132-rv-chabaud",
+   "paper:X132-rv-bondar",
+   "paper:X132-rv-cubitt",
+   "paper:X132-rv-castilla",
+   "paper:X132-rv-euler",
+   "paper:X132-rv-milne",
+   "paper:X132-rv-mustata",
+   "paper:X132-rv-rectangle",
+   "paper:X132-rv-stieltjes",
+   "paper:X132-rv-multi-bezout",
+   "paper:X132-rv-multi-homotopy",
+   "paper:X132-rv-kmm",
+   "paper:X132-rv-ermakov",
+   "paper:X132-rv-amplitude",
+   "paper:X132-uf",
+   "paper:X132-kov",
+   "paper:X132-gi",
+   "paper:X132-hauk",
+   "paper:X132-kovacs",
+   "paper:X132-church",
+   "paper:X132-shift",
+   "paper:X132-both",
+   "paper:X132-sach",
+   "paper:X132-rud",
+   "paper:X132-group",
+   "paper:X132-group2",
+   "paper:X132-td",
+   "paper:X132-init",
+   "paper:X132-we",
+   "paper:X132-cc",
+   "paper:X132-dprm",
+   "paper:X132-farber",
+   "paper:X132-pairpen",
+   "paper:X132-bohm",
+   "paper:X132-infty",
+   "paper:X132-wil",
+   "paper:X132-ptak",
+   "paper:X132-tall",
+   "paper:X132-secret",
+   "paper:X132-boros",
+   "paper:X132-bun",
+   "paper:X132-cass",
+   "paper:X132-gbase",
+   "paper:X132-zbase",
+   "paper:X132-invbase",
+   "paper:X132-maxbase",
+   "paper:X132-baseind",
+   "paper:X132-polh",
+   "paper:X132-polb",
+   "paper:X132-clusters",
+   "paper:X132-short",
+   "paper:X132-narrow",
+   "paper:X132-bfm",
+   "paper:X132-sieve",
+   "paper:X132-hl"
+  ],
+  "reused": [
+   "paper:R46-zhihu-atg",
+   "paper:X131-tz",
+   "paper:X131-poly",
+   "paper:X130-ar-exceptions",
+   "paper:X130-dir",
+   "paper:GT-Dickson",
+   "paper:Bozek-GFG",
+   "paper:X51-g-GFG",
+   "paper:X52-kel",
+   "paper:X131-pol",
+   "paper:X131-fr-han",
+   "paper:R63-pz",
+   "paper:X131-oa-ks"
+  ],
+  "pending": [
+   "paper:X132-miss-ju",
+   "paper:X132-miss-ph",
+   "paper:X132-miss-ha",
+   "paper:X132-miss-tp",
+   "paper:X132-exp",
+   "paper:X132-rank",
+   "paper:X132-hr-s",
+   "paper:X132-du-oeisplus",
+   "paper:X132-ph",
+   "paper:X132-miss-or",
+   "paper:X132-miss-diff",
+   "paper:X132-miss-88",
+   "paper:X132-miss-89",
+   "paper:X132-miss-kl",
+   "paper:X132-miss-ig",
+   "paper:X132-miss-sp"
+  ]
+ },
+ "facts": [
+  {
+   "id": "kernel",
+   "grade": "推过",
+   "statement": "每份固定的足够大可容许元组可取两枚以上的整窗图案，窗内其他素位全关。沿同一子列每个固定窗有统一对数幂和主系数下界。",
+   "relation": "implied",
+   "sources": [
+    "kg:research-X132",
+    "paper:X132-clusters",
+    "paper:X132-sieve",
+    "paper:X132-rk-bftb",
+    "paper:X132-rk-selberg",
+    "paper:X132-rk-clusters",
+    "paper:X132-ra-al",
+    "paper:X132-short"
+   ],
+   "locator": "experiments/X132/NOFIRST.md",
+   "map": {
+    "from": [
+     "paper:X132-clusters",
+     "paper:X132-sieve",
+     "paper:X132-rk-bftb",
+     "paper:X132-rk-selberg",
+     "paper:X132-rk-clusters",
+     "paper:X132-ra-al",
+     "paper:X132-short"
+    ],
+    "via": "Maynard (6.2) 正值保住全部粗糙条件。对命中集抽屉，外位用同阶加一的筛排除。"
+   }
+  },
+  {
+   "id": "nofirst",
+   "grade": "推过",
+   "statement": "在全部真奇素数上，存在一张只写第一名或第二名与唯一替补位移的表。任意有限部分可用任意长区间中的对数厚块反复实现。全表连每个位置只放一枚也不可能。",
+   "relation": "local",
+   "sources": [
+    "kg:research-X132",
+    "paper:X132-polh",
+    "paper:X132-polb",
+    "paper:X132-rk-bftb",
+    "paper:X132-clusters",
+    "paper:X132-rk-minimal",
+    "paper:X131-pol",
+    "paper:X131-fr-han",
+    "paper:R63-pz",
+    "paper:X131-oa-ks",
+    "fact:X131-shared.rank"
+   ],
+   "locator": "experiments/X132/NOFIRST.md",
+   "contrast": {
+    "from": [
+     "paper:X132-polh",
+     "paper:X132-polb",
+     "paper:X132-rk-bftb",
+     "paper:X132-clusters",
+     "paper:X132-rk-minimal"
+    ],
+    "via": "任何足够大素数集的差撞上一枚反复出现的间距。",
+    "delta": "给间距两端同时配完整整数窗。先写第二个命中，后写第一个。表内每格至多一项，某一项必与开头的第一名矛盾。",
+    "test": "等式 (9) 与 rows.py。仅记名次忘掉位移，X131 可实现无限表。"
+   }
+  },
+  {
+   "id": "stars",
+   "grade": "推过",
+   "statement": "若真素数名单中没有无限子列两两都排前 k，则除固定 k 个同心步长的有限多类外可以稀到任一固定对数幂。固定厚度的无团子名单存在等价于同厚度的固定同心星存在。",
+   "relation": "local",
+   "sources": [
+    "kg:research-X132",
+    "paper:X132-sieve",
+    "paper:X132-narrow",
+    "paper:X132-rk-selberg",
+    "paper:X132-rk-density",
+    "paper:X132-rk-minimal"
+   ],
+   "locator": "experiments/X132/ALLPAIRS.md",
+   "contrast": {
+    "from": [
+     "paper:X132-sieve",
+     "paper:X132-narrow",
+     "paper:X132-rk-selberg",
+     "paper:X132-rk-density",
+     "paper:X132-rk-minimal"
+    ],
+    "via": "固定位置素数筛与窄等差列。",
+    "delta": "先取整轴右位极限。若无界增长的窗口中右位始终少，则极限有限，原点的左右重合位给全体先后对的名次。",
+    "test": "α 小于 2k+1 强制无穷团。若有同心星，沿同一 d 改动两边反向排除团。"
+   }
+  },
+  {
+   "id": "chart",
+   "grade": "推过",
+   "statement": "可数多角色的交叉名次全表用一组右位名单 U_i 和所有旧 p 的全部左位交集判定。有限角色有正厚度时只需每个角色一份有限整轴图案。",
+   "relation": "local",
+   "sources": [
+    "kg:research-X132",
+    "paper:X132-sieve",
+    "paper:X132-rk-density",
+    "paper:X132-rk-sumsets",
+    "paper:X132-bfm"
+   ],
+   "locator": "experiments/X132/ALLPAIRS.md",
+   "contrast": {
+    "from": [
+     "paper:X132-sieve",
+     "paper:X132-rk-density",
+     "paper:X132-rk-sumsets",
+     "paper:X132-bfm"
+    ],
+    "via": "对固定位置集用同时为素的上筛。",
+    "delta": "每个角色的经验律极限集中于可数个有限图案。在有限角色时将所有出现的位移装进首窗。可数角色保留 (3) 的整条左侧。",
+    "test": "式 (5) 逐 d 是矩形。NOFIRST 所有有限子表可行却无共同第一步。"
+   }
+  },
+  {
+   "id": "endpoint",
+   "grade": "推过",
+   "statement": "在真素数上有一份名单，跨批全排第一的最大上厚度恰为 1，达到上限需要无限个正位移，所有有限名单可任意逼近。",
+   "relation": "local",
+   "sources": [
+    "kg:research-X132",
+    "paper:X132-clusters",
+    "paper:X132-short",
+    "paper:X132-sieve",
+    "paper:X132-rk-clusters",
+    "paper:X132-ra-al"
+   ],
+   "locator": "experiments/X132/ENDPOINT.md",
+   "contrast": {
+    "from": [
+     "paper:X132-clusters",
+     "paper:X132-short",
+     "paper:X132-sieve",
+     "paper:X132-rk-clusters",
+     "paper:X132-ra-al"
+    ],
+    "via": "Maynard (6.28) 与 Alweiss–Luo (1.2) 让固定整窗在指数 4/5 的短段可重现。",
+    "delta": "每类用一个大素数拉开固定元组，低位格号定类型。对特殊素数随机补禁类，按顺序抽点使所有夹在两层间的区间也服从上界。",
+    "test": "有限正位名单漏掉一整型，上厚度损失与位置无关。保留前 r 型得到下界 1−2^(−r)。"
+   }
+  },
+  {
+   "id": "complex",
+   "grade": "推过",
+   "statement": "第一名无穷团存在对真素数子集是解析完备。要求正对数上厚度的交叉块，逐行禁型可取有限右谱，第一名及前 k 位判定为 Σ⁰₃ 完全。",
+   "relation": "local",
+   "sources": [
+    "kg:research-X132",
+    "paper:X132-rk-miller",
+    "paper:X132-rk-ideal",
+    "paper:X132-rk-minimal",
+    "paper:X132-rk-selberg",
+    "fact:X131-shared.rank"
+   ],
+   "locator": "experiments/X132/audit/RANK.md",
+   "contrast": {
+    "from": [
+     "paper:X132-rk-miller",
+     "paper:X132-rk-ideal",
+     "paper:X132-rk-minimal",
+     "paper:X132-rk-selberg"
+    ],
+    "via": "无穷枝完全性与固定素数元组上界。",
+    "delta": "无厚度用 X131 保序编码。厚名单均匀抽样只留有限支撑的右谱，条件降为可数个量词。",
+    "test": "即使加入一串公共稀疏第一名团，正厚度下界归约保持。"
+   }
+  },
+  {
+   "id": "rows",
+   "grade": "推过",
+   "statement": "同一真偶中心极限的固定搭档，在密度一的平移集合上，哪些大加数只参与有限个多项行可编码任意可数图。固定两点 HL 下删行容许量在 X/log²X 和任意缓增倍间发生分界。",
+   "relation": "local",
+   "sources": [
+    "kg:research-X132",
+    "paper:X132-sieve",
+    "paper:X132-hl",
+    "paper:X132-in-miller",
+    "paper:X132-an-tz",
+    "paper:X132-rk-bftb",
+    "fact:X131-shared.two",
+    "fact:X131-shared.center"
+   ],
+   "locator": "experiments/X132/ROWS.md",
+   "contrast": {
+    "from": [
+     "paper:X132-sieve",
+     "paper:X132-hl",
+     "paper:X132-in-miller",
+     "paper:X132-an-tz",
+     "paper:X132-rk-bftb"
+    ],
+    "via": "双向整窗抽取与给任一位移的上筛。",
+    "delta": "同一空间的反向整窗先给每对分配一条保留行，非零差互异保住周围整段。平均奇异因子控制所有删行。",
+    "test": "全看时任意两点在无限多行相遇。无条件删 O(X/log^k X) 行时由 (N) 取不交 k 组限制样本总数。"
+   }
+  },
+  {
+   "id": "ordinal",
+   "grade": "推过",
+   "statement": "固定一张可容许的真素数差图，选择子集要求每点边际一半且几乎处处所选子图局部有限，其可行性为解析完备。允许任意不可和的正缺口仍可保留完备性。",
+   "relation": "local",
+   "sources": [
+    "kg:research-X132",
+    "paper:X132-in-bftb",
+    "paper:X132-in-gtz",
+    "paper:X132-in-miller",
+    "paper:X132-in-lopez",
+    "paper:X132-in-lf",
+    "paper:X132-in-depth",
+    "paper:X132-ck-miller",
+    "paper:X132-ck-gtz",
+    "paper:X132-ck-unfriendly"
+   ],
+   "locator": "experiments/X132/audit/ORDINAL.md",
+   "contrast": {
+    "from": [
+     "paper:X132-in-bftb",
+     "paper:X132-in-gtz",
+     "paper:X132-in-miller",
+     "paper:X132-in-lopez",
+     "paper:X132-in-lf",
+     "paper:X132-in-depth",
+     "paper:X132-ck-miller",
+     "paper:X132-ck-gtz",
+     "paper:X132-ck-unfriendly"
+    ],
+    "via": "可数树无穷枝与连续归约，固定有限元组取足够多真命中。",
+    "delta": "负元组内多个分离差配真正的线性素式，旧端点可由任意多层共同邻点强制同色。整段预算和 1/2 可将异色传过去。",
+    "test": "固定图可令所有可和缺口都失败。29 点相同度序列调换配对后极值改变。"
+   }
+  },
+  {
+   "id": "operator",
+   "grade": "推过",
+   "statement": "单根真星可在整块有限阶联合算子相同、单点权及指定块内二阶上界同时成立时，分开根上的无穷和有限支撑。",
+   "relation": "local",
+   "sources": [
+    "kg:research-X132",
+    "paper:X132-in-wilson",
+    "paper:X132-in-poly",
+    "paper:X132-in-gtz",
+    "paper:X132-an-poly"
+   ],
+   "locator": "experiments/X132/audit/INFINITY.md",
+   "contrast": {
+    "from": [
+     "paper:X132-in-wilson",
+     "paper:X132-in-poly",
+     "paper:X132-in-gtz",
+     "paper:X132-an-poly"
+    ],
+    "via": "有限相交同律与真实整数窗。",
+    "delta": "自由正算子测度在同一批真整数中心用秩一权重实现。",
+    "test": "无穷星算子仅为根的百分之一。没有把任意线性权等同于指定 Selberg 约数和。"
+   }
+  },
+  {
+   "id": "or",
+   "grade": "推过",
+   "statement": "每块 n 位允许 k 次共同观测时，归一化的非空下界在 tanh²(k arctanh(1/√n)) 与 min(1,k²/n) 之间。",
+   "relation": "implied",
+   "sources": [
+    "kg:research-X132",
+    "paper:X132-bun",
+    "paper:X132-boros",
+    "paper:X132-secret"
+   ],
+   "locator": "experiments/X132/WITNESS.md",
+   "map": {
+    "from": [
+     "paper:X132-bun",
+     "paper:X132-boros",
+     "paper:X132-secret"
+    ],
+    "via": "把投点概率当单变量，Markov 界给上界，Chebyshev 在非空点夹住并在零端归一。原子概率的有限线性对偶给两套权。"
+   }
+  },
+  {
+   "id": "witness",
+   "grade": "推过",
+   "statement": "任意向下封闭的获准联合询问族，能判别闭支撑中有无限记录当且仅当每个无限名单含一个无限且所有有限片都获准的子名单。判别无限记录概率是否为正由尾窗非空的统一多项式下界决定。",
+   "relation": "local",
+   "sources": [
+    "kg:research-X132",
+    "paper:X132-ptak",
+    "paper:X132-tall",
+    "paper:X132-wil",
+    "paper:X132-in-wilson",
+    "paper:X132-boros",
+    "paper:X132-bun",
+    "paper:X132-secret"
+   ],
+   "locator": "experiments/X132/WITNESS.md",
+   "contrast": {
+    "from": [
+     "paper:X132-ptak",
+     "paper:X132-tall",
+     "paper:X132-wil",
+     "paper:X132-in-wilson",
+     "paper:X132-boros",
+     "paper:X132-bun",
+     "paper:X132-secret"
+    ],
+    "via": "Pták 的凸平均、Wilson 的固定阶无穷事件与有限原子对偶。",
+    "delta": "对所有有符号高阶项作良基混合差分归纳，再对整块激活做绝对可和容斥。任意多组一起查时，精确概率门槛为 liminf k_j²/n_j>0。",
+    "test": "两批各 64 枚真素数中心，允许的 20 组全同，非空概率 1 与 5/13，首次额外问两位为 0 与 4/13。"
+   }
+  },
+  {
+   "id": "moving",
+   "grade": "推过",
+   "statement": "无条件在任意无限奇素数名单内取一列位置，让一批共享偶平移的真素性窗任意开关。交换同一行的两枚加数可让多个起点共用一枚新素数。",
+   "relation": "local",
+   "sources": [
+    "kg:research-X132",
+    "paper:X132-an-tz",
+    "paper:X132-an-gp",
+    "paper:X132-ck-gp",
+    "paper:X132-an-gtz",
+    "fact:X131-shared.center"
+   ],
+   "locator": "experiments/X132/anchors/MOVING.md",
+   "contrast": {
+    "from": [
+     "paper:X132-an-tz",
+     "paper:X132-an-gp",
+     "paper:X132-ck-gp",
+     "paper:X132-an-gtz"
+    ],
+    "via": "双向的真平移极限与 Ramsey 三点同色。",
+    "delta": "每个固定位置既作早先搭档又作后续输入。完整窗的下截断在名单上无界为必要充分。",
+    "test": "5、7、17、37 的三对共用 181639，完整窗检验和改动后的名次保留在 replay.json。"
+   }
+  },
+  {
+   "id": "eh",
+   "grade": "推过",
+   "statement": "若普通 EH 分布指数超过 1−exp(−2)，对每个与 6 互素的固定偏移可任意指定交错两列的有序素性表，保留反向空窗。特别给 Li–Su 注 13.2 中两列和有序和同在 P−1。",
+   "relation": "local",
+   "sources": [
+    "kg:research-X132",
+    "paper:X132-an-lisu",
+    "paper:X132-an-kmrr",
+    "paper:X132-an-tz",
+    "paper:X132-an-poly",
+    "paper:X132-an-may",
+    "paper:X132-ck-poly",
+    "paper:X132-ra-poly",
+    "paper:X132-ra-ls",
+    "paper:X132-ra-kmrr",
+    "paper:X132-ra-tz",
+    "paper:X132-an-gtz",
+    "paper:X132-an-rt"
+   ],
+   "locator": "experiments/X132/anchors/ROOT.md",
+   "contrast": {
+    "from": [
+     "paper:X132-an-lisu",
+     "paper:X132-an-kmrr",
+     "paper:X132-an-tz",
+     "paper:X132-an-poly",
+     "paper:X132-an-may",
+     "paper:X132-ck-poly",
+     "paper:X132-ra-poly",
+     "paper:X132-ra-ls",
+     "paper:X132-ra-kmrr",
+     "paper:X132-ra-tz",
+     "paper:X132-an-gtz",
+     "paper:X132-an-rt"
+    ],
+    "via": "三层真整数位置、单素权平均与分块二次上界。",
+    "delta": "原点张量分段后留一枚素权，把另一位换成宽度 T−t 的一维权。无固定星时根与两批块必须互斥。",
+    "test": "最优比值为半个 log(1/(1−2T))。普通 EH 不用 GEH。3 的倍数失去三类位置。"
+   }
+  },
+  {
+   "id": "split",
+   "grade": "推过",
+   "statement": "同一普通 EH 下，r=1 可在一侧保留任意取舍的整轴真素数极限，另一侧只留共同有限基底。",
+   "relation": "local",
+   "sources": [
+    "kg:research-X132",
+    "paper:X132-in-ls",
+    "paper:X132-in-gp",
+    "paper:X132-in-poly",
+    "paper:X132-an-gp",
+    "paper:X132-an-rt",
+    "paper:X132-in-sauer",
+    "paper:X132-ck-poly"
+   ],
+   "locator": "experiments/X132/audit/INFINITY.md",
+   "contrast": {
+    "from": [
+     "paper:X132-in-ls",
+     "paper:X132-in-gp",
+     "paper:X132-in-poly",
+     "paper:X132-an-gp",
+     "paper:X132-an-rt",
+     "paper:X132-in-sauer",
+     "paper:X132-ck-poly"
+    ],
+    "via": "先由固定根的无穷后继得有序表。",
+    "delta": "先反方向抽同一份后继清单，第二次筛只用共同的后继块。按与主点相交的有限历史作 Ramsey，再把根放在最后一枚基底。",
+    "test": "C={0} 的结论只有其中一支。双向使用不同中心。"
+   }
+  },
+  {
+   "id": "rare",
+   "grade": "推过",
+   "statement": "无条件，固定绝对 K 后，去小素因子的失败偏移在任意平移短窗、任一固定阶、任意分布下的和重合概率乘窗长趋无穷。任意平移固定多项式的整数或素数底数中的失败者稀少。",
+   "relation": "local",
+   "sources": [
+    "kg:research-X132",
+    "paper:X132-ra-gt",
+    "paper:X132-ra-st",
+    "paper:X132-ra-chow",
+    "paper:X132-ra-gtap",
+    "paper:X132-ra-ccp",
+    "paper:X132-ra-cci",
+    "paper:X132-ra-ms",
+    "paper:X132-ck-gt",
+    "paper:X132-ck-st",
+    "paper:X132-ck-ccp",
+    "paper:X132-ck-cci"
+   ],
+   "locator": "experiments/X132/audit/ROOT.md",
+   "contrast": {
+    "from": [
+     "paper:X132-ra-gt",
+     "paper:X132-ra-st",
+     "paper:X132-ra-chow",
+     "paper:X132-ra-gtap",
+     "paper:X132-ra-ccp",
+     "paper:X132-ra-cci",
+     "paper:X132-ra-ms",
+     "paper:X132-ck-gt",
+     "paper:X132-ck-st",
+     "paper:X132-ck-ccp",
+     "paper:X132-ck-cci"
+    ],
+    "via": "带相位的分布定理、Selberg 限制估计与多项式像的高阶矩。",
+    "delta": "只将新位置限制在假定失败的名单。新位置日后在别人的行上做素数。正负两向依次抽取给单点基底整窗。",
+    "test": "(Q)、(Q′)、(R) 对照；同一小素因子反复出现的同步试法在模该素数时失败。"
+   }
+  },
+  {
+   "id": "splice",
+   "grade": "推过",
+   "statement": "任意固定阶同分布和均有强碰撞，仍可用两个互补来源精确填满全部大偶数。控制两个数字集合的删除使空行恰为笛卡尔积。",
+   "relation": "local",
+   "sources": [
+    "kg:research-X132",
+    "paper:X132-cass",
+    "paper:X132-gbase",
+    "paper:X132-zbase",
+    "paper:X132-invbase",
+    "paper:X132-maxbase",
+    "paper:X132-baseind"
+   ],
+   "locator": "experiments/X132/SPLICE.md",
+   "contrast": {
+    "from": [
+     "paper:X132-cass",
+     "paper:X132-gbase",
+     "paper:X132-zbase",
+     "paper:X132-invbase",
+     "paper:X132-maxbase",
+     "paper:X132-baseind"
+    ],
+    "via": "Raikov–Stöhr 位分解与极小基的长块。",
+    "delta": "四个余类标签和两条外部轴保护所有其他目标。缺位让纯卷积浓缩，交叉只保留两对。",
+    "test": "单删无损，两枚同删只缺 635669184150。预删整份名单后再动一处可令名单全缺。"
+   }
+  },
+  {
+   "id": "cycle",
+   "grade": "推过",
+   "statement": "无条件，任意有限族不同非常数整数多项式 P(0)=0，有一张有限状态表。逐次任选多项式，回到相应状态时全部早先要求的 x_j+1+P_i(x_i) 为素，其他同组多项式为合数。",
+   "relation": "local",
+   "sources": [
+    "kg:research-X132",
+    "paper:X132-ra-tz",
+    "paper:X132-ra-tzp",
+    "paper:X132-ra-hr",
+    "paper:X132-an-hr",
+    "paper:X132-ra-tzblog"
+   ],
+   "locator": "experiments/X132/audit/ROOT.md",
+   "contrast": {
+    "from": [
+     "paper:X132-ra-tz",
+     "paper:X132-ra-tzp",
+     "paper:X132-ra-hr",
+     "paper:X132-an-hr",
+     "paper:X132-ra-tzblog"
+    ],
+    "via": "定性平移极限和可容许集抽取。",
+    "delta": "把每个真中心反过来写成以后要用的位置，有限抽样同时照顾每个指令的出边。",
+    "test": "P=x 得某个固定有限周期，不能由后继质量推出自环或二周期。"
+   }
+  },
+  {
+   "id": "erase",
+   "grade": "推过",
+   "statement": "真素数相对密度一的子表可使每个倍增窗内有界多个指定偶数全空。其余偶数的表示损失一致为 O(N(loglog N)^5/log³N)。所有固定阶 Gowers 距离趋零。",
+   "relation": "local",
+   "sources": [
+    "kg:research-X132",
+    "paper:X132-ra-ford",
+    "paper:X132-ra-schreier",
+    "paper:X132-ra-gtz",
+    "paper:X132-ra-may",
+    "paper:X132-ra-bft",
+    "paper:X132-ck-gtz",
+    "paper:X132-ra-st",
+    "paper:X130-ar-exceptions"
+   ],
+   "locator": "experiments/X132/audit/ERASE.md",
+   "contrast": {
+    "from": [
+     "paper:X132-ra-ford",
+     "paper:X132-ra-schreier",
+     "paper:X132-ra-gtz",
+     "paper:X132-ra-may",
+     "paper:X132-ra-bft",
+     "paper:X132-ck-gtz",
+     "paper:X132-ra-st"
+    ],
+    "via": "三式上筛、射线切片、固定张量补入额外素位。",
+    "delta": "先处理行内必毁的反射或平移，再对外部多出的素数统一估价。只查和时仍保留所有固定平移元组的原权计量。",
+    "test": "可让两侧任意长邻窗都有大量大表示。直接查询互补和恒等于目标的两式即失效。"
+   }
+  },
+  {
+   "id": "family",
+   "grade": "推过",
+   "statement": "在同一批预留真中心上可令某个选定素数偏移的全部正负永久后继集合恰为任意非空闭遗传族。可与指定漏和、双向整窗及大部分可选偏移构造共存。",
+   "relation": "local",
+   "sources": [
+    "kg:research-X132",
+    "paper:X132-ra-schreier",
+    "paper:X132-ra-may",
+    "paper:X132-ra-ford",
+    "paper:X132-ra-tz",
+    "paper:X132-ck-gp"
+   ],
+   "locator": "experiments/X132/audit/ERASE.md",
+   "contrast": {
+    "from": [
+     "paper:X132-ra-schreier",
+     "paper:X132-ra-may",
+     "paper:X132-ra-ford",
+     "paper:X132-ra-tz",
+     "paper:X132-ck-gp"
+    ],
+    "via": "Schreier 条件限制每根能留多少后继，双向真平移重现。",
+    "delta": "先取外层孤立位置。以同一批整窗固定检测半径，再把允许族作为递归选择的输入。",
+    "test": "全体与首项所限的所有有限集一并重放。对手改动了可用素数表。"
+   }
+  },
+  {
+   "id": "fan",
+   "grade": "推过",
+   "statement": "在正有理数的完全乘性表中，把同一组素因子同时移到 p−1、p+1，两值与第一坐标落在指定直线，恰为两素数的和为 N。",
+   "relation": "implied",
+   "sources": [
+    "kg:research-X132",
+    "paper:X132-uf",
+    "paper:X132-kov",
+    "paper:X132-shift",
+    "paper:X132-both",
+    "paper:X132-du-edgar",
+    "paper:X132-du-oeis",
+    "paper:X132-du-oeispair"
+   ],
+   "locator": "experiments/X132/FAN.md",
+   "map": {
+    "from": [
+     "paper:X132-uf",
+     "paper:X132-kov",
+     "paper:X132-shift",
+     "paper:X132-both",
+     "paper:X132-du-edgar",
+     "paper:X132-du-oeis",
+     "paper:X132-du-oeispair"
+    ],
+    "via": "x−F(x) 为整数先迫使既约分母 d 整除 F(d)<d 或 d=1。两侧相加后偶次高项系数质量为一，只能恰有两因子。"
+   }
+  },
+  {
+   "id": "copies",
+   "grade": "推过",
+   "statement": "同一条和的缺失在整个正有理数乘法群各点同时表现，但每一次移动可约回同一个商。三坐标能在实处和有限多个地方同时逼近任一目标，限制新素数的次数时有级数分界。",
+   "relation": "local",
+   "sources": [
+    "kg:research-X132",
+    "paper:X132-shift",
+    "paper:X132-both",
+    "paper:X132-rud",
+    "paper:X132-sach",
+    "paper:X132-du-ap",
+    "paper:X132-kovacs",
+    "paper:X132-hauk",
+    "paper:Bozek-GFG",
+    "paper:X51-g-GFG",
+    "paper:X52-kel"
+   ],
+   "locator": "experiments/X132/FAN.md",
+   "contrast": {
+    "from": [
+     "paper:X132-shift",
+     "paper:X132-both",
+     "paper:X132-rud",
+     "paper:X132-sach",
+     "paper:X132-du-ap",
+     "paper:X132-kovacs",
+     "paper:X132-hauk"
+    ],
+    "via": "给定每个有限模的相容单位，取固定比例小区间内的素数。",
+    "delta": "奇偶对数差分别控一次与二次小量，第二种方向由新指数上限 b_p 的 b_p/p² 级数决定。",
+    "test": "新位无平方时留有不变量；取 b_p=p 时恢复全部。"
+   }
+  },
+  {
+   "id": "marks",
+   "grade": "推过",
+   "statement": "用分母 E₁ 趋零的有理数列逼近固定和，在三个不同正点检查偶向乘积等价于存在真素数对。任意两点仍可让无解奇数通过。",
+   "relation": "local",
+   "sources": [
+    "kg:research-X132",
+    "paper:X132-du-gnedin",
+    "paper:X132-du-fredholm",
+    "paper:X132-du-baryatt",
+    "paper:X132-du-ap"
+   ],
+   "locator": "experiments/X132/MARKS.md",
+   "contrast": {
+    "from": [
+     "paper:X132-du-gnedin",
+     "paper:X132-du-fredholm",
+     "paper:X132-du-baryatt",
+     "paper:X132-du-ap"
+    ],
+    "via": "独立标记与概率母函数，三阶差商消去二次项。",
+    "delta": "把三次标记及以上的概率压低后，所有额外因子可统一去掉。只取两点时指数尾部能补齐两读数。",
+    "test": "fan.py 按同一分子全枚举到三次及更高标记。"
+   }
+  },
+  {
+   "id": "high",
+   "grade": "推过",
+   "statement": "E_m(B)→0 时认回 k 枚给定候选是否全为素，任意 m+k 个不同固定偶向样本足够且一致最少。若每个固定有限位和实处都靠向给定有理积，k≥2 只需 m+k−1 个。",
+   "relation": "local",
+   "sources": [
+    "kg:research-X132",
+    "paper:X132-du-musin",
+    "paper:X132-du-stielt",
+    "paper:X132-du-karp",
+    "paper:X132-du-pade",
+    "paper:X132-du-pade2",
+    "paper:X132-du-powers",
+    "paper:X132-du-ll",
+    "paper:X132-du-ap"
+   ],
+   "locator": "experiments/X132/anchors/HIGH.md",
+   "contrast": {
+    "from": [
+     "paper:X132-du-musin",
+     "paper:X132-du-stielt",
+     "paper:X132-du-karp",
+     "paper:X132-du-pade",
+     "paper:X132-du-pade2",
+     "paper:X132-du-powers",
+     "paper:X132-du-ll",
+     "paper:X132-du-ap"
+    ],
+    "via": "计数阶梯与 Cauchy 核的除差。",
+    "delta": "符号变化由真正的整数跳跃控制，低阶允许抵消。固定有限位后所有活动因子都被推到无穷，减少一个约束。",
+    "test": "m=k=2，59 的三点误差与遗漏读数分开，LOCAL 给 173 同积下的两点伪造。"
+   }
+  },
+  {
+   "id": "mean",
+   "grade": "推过",
+   "statement": "混合平均可以用 3×7、3×11 在每个正点共同替代 3×8。同一份原件的二次量可以改变判断。m=k=2 且共同积时，最小点 c 给方差并查 c<u<v 三个均值，统一认回恰要求 uv<2c(u+v−c)。",
+   "relation": "local",
+   "sources": [
+    "kg:research-X132",
+    "paper:X132-group",
+    "paper:X132-group2",
+    "paper:X132-du-mix",
+    "paper:X132-du-gnedin",
+    "paper:X132-du-ap"
+   ],
+   "locator": "experiments/X132/anchors/MIX.md",
+   "contrast": {
+    "from": [
+     "paper:X132-group",
+     "paper:X132-group2",
+     "paper:X132-du-mix",
+     "paper:X132-du-gnedin",
+     "paper:X132-du-ap"
+    ],
+    "via": "组内共享一次抽取的来源，读其二阶积分。",
+    "delta": "不限制混合组分数。允许小质量组负担均值，第三阶尾巴决定等号。",
+    "test": "c=1/10,u=3/10，v=7/20 可认回，2/5 有伪造。"
+   }
+  },
+  {
+   "id": "alternate",
+   "grade": "推过",
+   "statement": "共同整数积的整批识别可改成在对数曲线下放插值多项式。二因子时 r 个内部点的方差加交错的 2r+1 个均值可认到 m=2r。三因子在上限处可错。",
+   "relation": "local",
+   "sources": [
+    "kg:research-X132",
+    "paper:X132-group2",
+    "paper:X132-du-mix",
+    "paper:X132-du-musin",
+    "paper:X132-du-powers"
+   ],
+   "locator": "experiments/X132/ALTERNATE.md",
+   "contrast": {
+    "from": [
+     "paper:X132-group2",
+     "paper:X132-du-mix",
+     "paper:X132-du-musin",
+     "paper:X132-du-powers"
+    ],
+    "via": "典型批次下 Jensen 与交错差商；稀有批次以局部峰补差。",
+    "delta": "分开均值上界、涨落与对数曲线下方的多项式。m≥2r+1 时任意足够光滑的正目标曲线可重放。",
+    "test": "三枚 37、211、307 对同积另一组总和，四、五阶项异号。"
+   }
+  },
+  {
+   "id": "flat",
+   "grade": "推过",
+   "statement": "标准平直 d 维环面上，固定共同势与光滑正密度影片。除去沿影片不变方向的整数速度后，至多有 2^r 支且可达到，r 为全部空间频率的实秩。",
+   "relation": "local",
+   "sources": [
+    "kg:research-X132",
+    "paper:X132-rv-bls",
+    "paper:X132-rv-prt",
+    "paper:X132-rv-tie",
+    "paper:X132-rv-bezout",
+    "paper:X132-rv-bochner",
+    "paper:X132-rv-eikonal",
+    "paper:X132-td",
+    "paper:X132-init",
+    "paper:X132-we",
+    "paper:X132-bohm",
+    "paper:X132-cc"
+   ],
+   "locator": "experiments/X132/WAVE.md",
+   "contrast": {
+    "from": [
+     "paper:X132-rv-bls",
+     "paper:X132-rv-prt",
+     "paper:X132-rv-tie",
+     "paper:X132-rv-bezout",
+     "paper:X132-rv-bochner",
+     "paper:X132-rv-eikonal",
+     "paper:X132-td",
+     "paper:X132-init",
+     "paper:X132-we",
+     "paper:X132-bohm",
+     "paper:X132-cc"
+    ],
+    "via": "连续性方程得到加权调和绕数，剩余相位条件给二次方程。",
+    "delta": "复常模条件对实虚两向量同时积分，排掉无穷远点。只读一帧及两阶的对称空间需另取。",
+    "test": "自由波的正密度乘积达到上界。非矩形格、非零曲率与有节点例另查。"
+   }
+  },
+  {
+   "id": "switch",
+   "grade": "推过",
+   "statement": "同一时刻切换一次已知余弦外势，从密度期望值的三阶跳跃和一次导数可读各维总动量。单粒子纯态在该帧严格为正时可唯一恢复。",
+   "relation": "local",
+   "sources": [
+    "kg:research-X132",
+    "paper:X132-we",
+    "paper:X132-bohm",
+    "paper:X132-rv-bls",
+    "paper:X132-rv-prt",
+    "paper:X132-rv-jpe"
+   ],
+   "locator": "experiments/X132/SWITCH.md",
+   "contrast": {
+    "from": [
+     "paper:X132-we",
+     "paper:X132-bohm",
+     "paper:X132-rv-bls",
+     "paper:X132-rv-prt",
+     "paper:X132-rv-jpe"
+    ],
+    "via": "对密度方程求导，代入外势跳跃。",
+    "delta": "直接读出总动量投影，结合初始密度与一阶变化解绕数。",
+    "test": "ZERO 的两个简单零点能让整场三阶不分，四阶分开。"
+   }
+  },
+  {
+   "id": "sphere",
+   "grade": "推过",
+   "statement": "自由球面 S² 上有限谱带纯态，允许零点，三张等时距无理时间照片至多两支。较高维球面不同能级不可能给同一特征模。",
+   "relation": "local",
+   "sources": [
+    "kg:research-X132",
+    "paper:X132-rv-bls",
+    "paper:X132-rv-axler",
+    "paper:X132-rv-fischer-ghent",
+    "paper:X132-rv-fischer-tns",
+    "paper:X132-rv-bangun",
+    "paper:X132-rv-jpe"
+   ],
+   "locator": "experiments/X132/rival/SPHERE.md",
+   "contrast": {
+    "from": [
+     "paper:X132-rv-bls",
+     "paper:X132-rv-axler",
+     "paper:X132-rv-fischer-ghent",
+     "paper:X132-rv-fischer-tns",
+     "paper:X132-rv-bangun",
+     "paper:X132-rv-jpe"
+    ],
+    "via": "Fischer 分解及同能级特征态问题。",
+    "delta": "在复零锥上逐层重建最高频交叉项，时间分离相邻层的两个方向。",
+    "test": "有限谱带和 t/π 无理各自用于递推，未去掉。"
+   }
+  },
+  {
+   "id": "pell",
+   "grade": "推过",
+   "statement": "离开标准平直环面，三维定向、无外势、无连续等距变换时，正的静密度仍能恰好留下整条 Pell 曲线的解。",
+   "relation": "local",
+   "sources": [
+    "kg:research-X132",
+    "paper:X132-rv-bochner",
+    "paper:X132-rv-pell",
+    "paper:X132-rv-an",
+    "paper:X132-rv-treibergs",
+    "paper:X132-rv-oneill",
+    "paper:X132-rv-submersion",
+    "paper:X132-rv-general-f",
+    "paper:X132-rv-baird-wood"
+   ],
+   "locator": "experiments/X132/ORIENT.md",
+   "contrast": {
+    "from": [
+     "paper:X132-rv-bochner",
+     "paper:X132-rv-pell",
+     "paper:X132-rv-an",
+     "paper:X132-rv-treibergs",
+     "paper:X132-rv-oneill",
+     "paper:X132-rv-submersion",
+     "paper:X132-rv-general-f",
+     "paper:X132-rv-baird-wood"
+    ],
+    "via": "带密度的调和一形式，体积与相位方程联立。",
+    "delta": "控制目标能量差和共同量子势，不用反射商空间。",
+    "test": "D=2 得无穷支而无无限直线，D=1 与奇 N 得 2τ(N) 支。FREE 比较闭曲面。"
+   }
+  },
+  {
+   "id": "universal",
+   "grade": "推过",
+   "statement": "单个固定的实解析环面自由演化，给定正静密度和一个解，承诺只有两支或无穷支时可不可判定。可在相同编码中消掉一切可反复用的固定步长。",
+   "relation": "local",
+   "sources": [
+    "kg:research-X132",
+    "paper:X132-dprm",
+    "paper:X132-rv-dprm",
+    "paper:X132-rv-dprm-bp",
+    "paper:X132-rv-cubitt",
+    "paper:X132-rv-chabaud",
+    "paper:X132-rv-kieu",
+    "paper:X132-rv-pell"
+   ],
+   "locator": "experiments/X132/UNIVERSAL.md",
+   "contrast": {
+    "from": [
+     "paper:X132-dprm",
+     "paper:X132-rv-dprm",
+     "paper:X132-rv-dprm-bp",
+     "paper:X132-rv-cubitt",
+     "paper:X132-rv-chabaud",
+     "paper:X132-rv-kieu",
+     "paper:X132-rv-pell"
+    ],
+    "via": "固定可枚举集用齐次二次电路写成整数周期条件。",
+    "delta": "近标准度量的谐波逐项钉住全部绕数。附加坐标为二次乘积使固定步长只能有限重现。",
+    "test": "windings.py 只核有限电路与 Pell 门，判定结论来自全体整数。"
+   }
+  },
+  {
+   "id": "one",
+   "grade": "推过",
+   "statement": "度量也可固定为无 Killing 场的有理解析度量。输入密度只改一条余弦的有理系数，恰两支和无限支的承诺判定仍不可解。",
+   "relation": "local",
+   "sources": [
+    "kg:research-X132",
+    "paper:X132-rv-dprm",
+    "paper:X132-rv-milne",
+    "paper:X132-rv-mustata",
+    "paper:X132-rv-stieltjes",
+    "paper:X132-rv-ermakov",
+    "paper:X132-rv-amplitude",
+    "paper:X132-rv-pell"
+   ],
+   "locator": "experiments/X132/rival/ONE.md",
+   "contrast": {
+    "from": [
+     "paper:X132-rv-dprm",
+     "paper:X132-rv-milne",
+     "paper:X132-rv-mustata",
+     "paper:X132-rv-stieltjes",
+     "paper:X132-rv-ermakov",
+     "paper:X132-rv-amplitude",
+     "paper:X132-rv-pell"
+    ],
+    "via": "Pell 序列、倾斜周期与移动分母。",
+    "delta": "通量只需固定有限维，速度分母必须容许变动。若密度与量子势同受有限维限制，只剩有限种密度。",
+    "test": "one.py 两组有理输入和换位对照，FINITE 和 RATIONAL 分别定位哪些量固定。"
+   }
+  },
+  {
+   "id": "coast",
+   "grade": "推过",
+   "statement": "固定每个水位的淹没长度和与海相通长度。地形解可有连续统多个分支。斜率上限统一翻倍时原空间在新空间中零伦，且二倍最佳。",
+   "relation": "local",
+   "sources": [
+    "kg:research-X132",
+    "paper:X132-fr-coast",
+    "paper:X132-fr-dressler",
+    "paper:X132-fr-brock",
+    "paper:X132-fr-montoya",
+    "paper:X132-fr-circle",
+    "paper:X132-fr-ct",
+    "paper:X132-fr-retract",
+    "paper:X132-fr-farber",
+    "paper:X132-farber",
+    "paper:X132-ca-michael",
+    "paper:X132-ca-gale"
+   ],
+   "locator": "experiments/X132/far/RESULTS.md",
+   "contrast": {
+    "from": [
+     "paper:X132-fr-coast",
+     "paper:X132-fr-dressler",
+     "paper:X132-fr-brock",
+     "paper:X132-fr-montoya",
+     "paper:X132-fr-circle",
+     "paper:X132-fr-ct",
+     "paper:X132-fr-retract",
+     "paper:X132-fr-farber",
+     "paper:X132-farber",
+     "paper:X132-ca-michael",
+     "paper:X132-ca-gale"
+    ],
+    "via": "把每个洼地从去程回程重排为带原子的高度分布。",
+    "delta": "谷深交接时先给上下支分配最低必要时间。整体零伦给出所有端点的连续规划。",
+    "test": "三谷例逐对连接需 2，连续全体规划需 3。额外固定疲劳循环则加速未必足够。"
+   }
+  },
+  {
+   "id": "rain",
+   "grade": "推过",
+   "statement": "对有限无平段、极值高度不同的折线，保留雨流表后完整循环不可分。m 次停顿时按 2m/(m+1) 加速能将分拆解放回真实载荷，系数最优。",
+   "relation": "local",
+   "sources": [
+    "kg:research-X132",
+    "paper:X132-fr-marsh",
+    "paper:X132-fr-load",
+    "paper:X132-fr-insert",
+    "paper:X132-fr-curry",
+    "paper:X132-fr-trees",
+    "paper:X132-fr-3p",
+    "paper:X132-fr-leygonie"
+   ],
+   "locator": "experiments/X132/far/CYCLES.md",
+   "contrast": {
+    "from": [
+     "paper:X132-fr-marsh",
+     "paper:X132-fr-load",
+     "paper:X132-fr-insert",
+     "paper:X132-fr-curry",
+     "paper:X132-fr-trees",
+     "paper:X132-fr-3p",
+     "paper:X132-fr-leygonie"
+    ],
+    "via": "四点规则与下水平集的配对。",
+    "delta": "最外循环必须整体分配。先处理能耗紧的层再安排内部循环。",
+    "test": "不提速的判定强 NP 完全。模型折线的同表转交和换位另有重放。"
+   }
+  },
+  {
+   "id": "memory",
+   "grade": "推过",
+   "statement": "带原子的同一份海岸记录可用排列多面体子复形处理可行谷底次序。在读过完全相同的前缀标签集时，4m 峰仍可需 m! 个状态。还可只让所有二进开关的一种取值失效。",
+   "relation": "local",
+   "sources": [
+    "kg:research-X132",
+    "paper:X132-ca-ziem",
+    "paper:X132-ca-cp",
+    "paper:X132-ca-brock",
+    "paper:X132-ca-fool",
+    "paper:X132-ca-cube",
+    "paper:X132-ca-borel",
+    "paper:X132-fr-raussen",
+    "paper:X132-fr-ziem"
+   ],
+   "locator": "experiments/X132/audit/COAST.md",
+   "contrast": {
+    "from": [
+     "paper:X132-ca-ziem",
+     "paper:X132-ca-cp",
+     "paper:X132-ca-brock",
+     "paper:X132-ca-fool",
+     "paper:X132-ca-cube",
+     "paper:X132-ca-borel",
+     "paper:X132-fr-raussen",
+     "paper:X132-fr-ziem"
+    ],
+    "via": "逐点 Hall 约束与有序道路的面结构。",
+    "delta": "后续能否接在同一批已走过的峰后依赖过去的排列。用同一模型的真实曲线回读。",
+    "test": "3214、2341 可行，3241 不可行，2314 可行。4、8、12 个开关各只空全零。"
+   }
+  },
+  {
+   "id": "small",
+   "grade": "数值",
+   "statement": "本轮 16 个程序在 Mac 的 Python 3 下重放与保存的输出一致。真实整数、有限曲线模型、重编后的合成数据分别留在各文件。",
+   "relation": "boundary",
+   "sources": [
+    "kg:research-X132",
+    "paper:X132-rk-minimal",
+    "paper:X132-du-mix",
+    "paper:X132-fr-coast"
+   ],
+   "locator": "experiments/X132/RESULTS.md"
+  },
+  {
+   "id": "world",
+   "grade": "灵感",
+   "statement": "同一枚对象在所有条件中反复出现，并不保证每次复用都带来新限制。要找一次变化后任何未固定地址的后续选择都避不开的冲突。让远处的题各自发展它的运动与替换。",
+   "relation": "lead",
+   "sources": [
+    "kg:research-X132",
+    "paper:R46-zhihu-atg",
+    "bus:513",
+    "bus:519",
+    "bus:520",
+    "fact:X131-shared.world"
+   ],
+   "locator": "x/kg/research-X132.md"
+  },
+  {
+   "id": "scope",
+   "grade": "推过",
+   "statement": "其他版本、相邻主题、摘要线索与误命中分开记录。原始问题中指定偶数的无解没有由局部模型迁回。",
+   "relation": "boundary",
+   "sources": [
+    "kg:research-X132",
+    "paper:X132-du-oeisplus",
+    "paper:X132-an-tzpost",
+    "paper:X132-an-gt",
+    "paper:X132-an-bg",
+    "paper:X132-an-amp",
+    "paper:X132-an-tao",
+    "paper:X132-an-ju",
+    "paper:X132-an-cj",
+    "paper:X132-an-cjwithdrawn",
+    "paper:X132-an-kus",
+    "paper:X132-an-green",
+    "paper:X132-an-st",
+    "paper:X132-an-lic",
+    "paper:X132-ck-finite-perturb",
+    "paper:X132-ca-scott",
+    "paper:X132-ca-dr",
+    "paper:X132-ca-curry",
+    "paper:X132-ca-fluid",
+    "paper:X132-ca-mot",
+    "paper:X132-ca-group",
+    "paper:X132-ca-nag",
+    "paper:X132-ca-unified",
+    "paper:X132-ca-bruhat",
+    "paper:X132-ca-gs",
+    "paper:X132-in-tz",
+    "paper:X132-in-ju",
+    "paper:X132-in-davis",
+    "paper:X132-in-random",
+    "paper:X132-rk-oeis",
+    "paper:X132-rk-oeis-prior",
+    "paper:X132-rk-least",
+    "paper:X132-rk-polymath",
+    "paper:X132-ra-tzj",
+    "paper:X132-ra-zhao",
+    "paper:X132-ra-fs",
+    "paper:X132-ra-bgll",
+    "paper:X132-ra-bst",
+    "paper:X132-ra-pintz",
+    "paper:X132-ra-bfm",
+    "paper:X132-ra-rcp",
+    "paper:X132-ra-ll",
+    "paper:X132-fr-khos",
+    "paper:X132-fr-markov",
+    "paper:X132-fr-sv",
+    "paper:X132-fr-svprint",
+    "paper:X132-fr-wotzlaw",
+    "paper:X132-fr-brock95",
+    "paper:X132-fr-delga",
+    "paper:X132-fr-bobok",
+    "paper:X132-fr-survey",
+    "paper:X132-fr-nuss",
+    "paper:X132-fr-ps",
+    "paper:X132-rv-bls-talk",
+    "paper:X132-rv-ring",
+    "paper:X132-rv-prt-stationary",
+    "paper:X132-rv-bangun-web",
+    "paper:X132-rv-bony",
+    "paper:X132-rv-leung",
+    "paper:X132-rv-jost",
+    "paper:X132-rv-ou",
+    "paper:X132-rv-kasue",
+    "paper:X132-rv-gudmundsson",
+    "paper:X132-rv-baird-wood-book",
+    "paper:X132-rv-baird-gauss",
+    "paper:X132-rv-pantilie",
+    "paper:X132-rv-djaa",
+    "paper:X132-rv-mustafa",
+    "paper:X132-rv-aronszajn",
+    "paper:X132-rv-liouville",
+    "paper:X132-rv-pell-pm340",
+    "paper:X132-rv-an-local",
+    "paper:X132-rv-an-hybrid",
+    "paper:X132-rv-an-global",
+    "paper:X132-rv-an-beltrami",
+    "paper:X132-rv-briane",
+    "paper:X132-rv-zelditch",
+    "paper:X132-rv-bondar",
+    "paper:X132-rv-castilla",
+    "paper:X132-rv-euler",
+    "paper:X132-rv-rectangle",
+    "paper:X132-rv-multi-bezout",
+    "paper:X132-rv-multi-homotopy",
+    "paper:X132-rv-kmm",
+    "paper:X132-ph",
+    "paper:X132-gi",
+    "paper:X132-church",
+    "paper:X132-pairpen",
+    "paper:X132-infty",
+    "paper:X132-miss-ju",
+    "paper:X132-miss-ph",
+    "paper:X132-miss-ha",
+    "paper:X132-miss-tp",
+    "paper:X132-exp",
+    "paper:X132-rank",
+    "paper:X132-hr-s",
+    "paper:X132-miss-or",
+    "paper:X132-miss-diff",
+    "paper:X132-miss-88",
+    "paper:X132-miss-89",
+    "paper:X132-miss-kl",
+    "paper:X132-miss-ig",
+    "paper:X132-miss-sp",
+    "paper:X131-tz",
+    "paper:X131-poly",
+    "paper:X130-dir",
+    "paper:GT-Dickson"
+   ],
+   "locator": "x/kg/research-X132.md"
+  }
+ ]
+}

@@ -1,0 +1,1 @@
+{"high_first": {"time": 10, "floors": [2, 2, 2, 1], "bottom_atom_limit": [0, 0, 0, 0], "worst": "-1/2", "minimizing_rows": [1]}, "low_first_checked": 1572, "atomic_ramp": [0, "1/8", "1/4", "3/8", "1/2"], "seed": 261219, "held_out": 24}

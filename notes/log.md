@@ -2650,3 +2650,7 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [B] X131 · bus 518、519 · [一处空白究竟约束了谁](../x/kg/research-X131.md) · [入口和重放](../experiments/X131/RESULTS.md) · [前例](../x/kg/surveys/X131-shared.json)
 
 [推过] [同一列真素数](../experiments/X131/ORDER.md)的两两和名次可保序实现任意逐行有界的正整数表，逐行真替补也能逐列开关。[同一列真偶数](../experiments/X131/COMMON-CENTER.md)允许整片固定小加数消失，各行仍有大量大表示。预定平移可同时读出同一组大加数的任意有限交集。给所有负平移索取固定搭档会迫出无穷多种反复出现的 p+3 间距。[乘法整基](../experiments/X131/primes/COMMON.md)的生成整数密度可共用，预定长段内的漏和任取。单模重建的统一密度门槛为 [exp(−1/2)](../experiments/X131/audit/SEMIGROUP.md)。[两批观察者](../experiments/X131/audit/HISTORY.md)的每个期限最优值相同，一条固定路线可保比例为 0 与 1。[环道与波](../experiments/X131/outside/RESULTS.md)相互改题，同一处真零可以确定全部流量，候选相减也会抹掉共同错误。[灵感] 下一问取同一原式下的全部自由、永久起点与连续对称。
+
+[B] X132 · bus 520、521 · [谁还避不开](../x/kg/research-X132.md) · [逐支入口与复现](../experiments/X132/RESULTS.md)
+
+[推过] [全表](../experiments/X132/NOFIRST.md)只许第一名或第二名，并写明替补位移。任一有限份都能按整批真素数无穷重放，全部合并却连每行取一枚也不成。迫使开头失败的列号由开头自己决定。[整批名次](../experiments/X132/ALLPAIRS.md)的共同正厚度能用有限整窗判，取到上限可需无限名单。[真子表](../experiments/X132/audit/ERASE.md)能挖空指定稀疏和并保留其余偶数的通常主尺度，原表与子表的每个固定阶 Gowers 距离趋零。普通 EH 给偏移 1 的根，无条件偏移名单及多项式回路在 [ROOT](../experiments/X132/audit/ROOT.md)。[海岸](../experiments/X132/far/RESULTS.md)的逐对通路与全体连续运动分开。[量子环面](../experiments/X132/rival/ONE.md)把一条余弦化为恰两支和无限支的判定。[数值] 16 个程序输出一致。[灵感] 下一问取没有重复固定步长的接力，先于已知一对的整张互补表上，什么会被每一种避让共同打破？
