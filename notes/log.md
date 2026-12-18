@@ -2634,3 +2634,5 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [二手] [推过] [证过] [R61](../experiments/R61/RESULTS.md) 带符号和提升成秩；筛的同调语言；奇偶即补对偶的符号。[A] R61 · bus 507、508
 
 [二手] [灵感] [R62](../experiments/R62/RESULTS.md) 否定定义的对象与正把手；把手对反射的相容性；胸腺筛。[A] R62 · bus 509、510
+
+[二手] [推过] [R63](../experiments/R63/RESULTS.md) 「顺序是第三种结构」证伪；截断价目表；哥猜在 GRH 尺度。[A] R63 · bus 511、512

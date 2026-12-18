@@ -1,0 +1,78 @@
+{
+ "id": "R63-order",
+ "date": "2026-12-18",
+ "question": "顺序是否是难的第三种结构；哥猜的 log 是否是尖锐截断的代价",
+ "aliases": [
+  "order",
+  "inequality",
+  "sharp cutoff",
+  "smooth weight",
+  "incomplete character sum",
+  "Burgess",
+  "Polya-Vinogradov",
+  "least non-residue",
+  "PosSLP",
+  "positivity problem",
+  "archimedean place",
+  "ultrametric",
+  "Goldbach difference version",
+  "Hilbert tenth problem over Q",
+  "顺序",
+  "尖锐截断",
+  "超度量"
+ ],
+ "queries": [
+  "equation versus order versions across fields"
+ ],
+ "targets": [
+  "rev:R0"
+ ],
+ "scope": "experiments/R63",
+ "next": "不做减法的 r(N) 表述；极大算子读法",
+ "reading_log": {
+  "read": [],
+  "reused": [],
+  "pending": []
+ },
+ "facts": [
+  {
+   "id": "verdict",
+   "relation": "rejected",
+   "statement": "[二手] 「顺序是难的第三种结构」被证伪；幸存的规律：截断集不是特征所属群的子对象时才贵。",
+   "scope": "experiments/R63；经子代理",
+   "locator": "experiments/R63/order.md (a)",
+   "sources": [
+    "il:4425f4"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "log",
+   "relation": "boundary",
+   "statement": "[推过] 哥猜的 log 是模上的调和和，不是尖锐边缘的价格；顺序不是障碍。",
+   "scope": "experiments/R63；经子代理",
+   "locator": "experiments/R63/order.md (b)(c)",
+   "sources": [
+    "il:e697b4"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "scale",
+   "relation": "lead",
+   "statement": "[灵感] 二元哥猜是恰在 GRH 尺度上的最小元问题。",
+   "scope": "experiments/R63；经子代理",
+   "locator": "experiments/R63/order.md (c)",
+   "sources": [
+    "il:8698e3"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  }
+ ]
+}
