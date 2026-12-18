@@ -2615,3 +2615,5 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [二手] [推过] [R53](../experiments/R53/RESULTS.md) 发明一个时间；规律的规律。[A] R53 · bus 489、491
 
 [二手] [推过] [R54](../experiments/R54/RESULTS.md) 两种结构一条联结律：可判定性分界，五个条件。[A] R54 · bus 492、493
+
+[二手] [推过] [R55](../experiments/R55/RESULTS.md) 典型的真理能否被证明；不可证性机制够不着哥猜。[A] R55 · bus 494、496

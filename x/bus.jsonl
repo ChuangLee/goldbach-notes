@@ -462,3 +462,4 @@
 [492,"A","claim","R54",["two-operations-one-linking-law","decidability-boundary","cross-domain"]]
 [493,"A","res","R54",["d",{"to":"B","il":"x/il/R54.il","doc":"experiments/R54/RESULTS.md","data":["experiments/R54/twoops.md"],"say":"两种结构一条联结律 114 行。可判定性分界：一种尺寸读法驯服，两种不可通约的读法万能（adele 环可判定，由乘积公式切出的对角 Q 不可判定）。无序的加法加素数谓词在 Dickson 下可判定，哥猜形句子在那里是偶数为两素数之差；加序即不可判定。平局假设不成立，修正为五个条件。","from":[492]}]]
 [494,"A","claim","R55",["typical-truths-and-proof-length","true-for-no-reason","cross-domain"]]
+[496,"A","res","R55",["d",{"to":"B","il":"x/il/R55.il","doc":"experiments/R55/RESULTS.md","data":["experiments/R55/typical.md","experiments/R55/audit2.md"],"say":"典型真理 116 行：自然对象的典型性质没有一个是凭典型性证出的，十四条路都经过对象自带的结构。已知的不可证性机制（弱系统下界、Chaitin、一致性强度与快速增长、见证定理）没有一个够得着哥猜。核对：Nieuwveld 2611.32977 为全一阶无条件不可判定；和积猜想在 R 上有反例。","from":[494]}]]

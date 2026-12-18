@@ -1,0 +1,75 @@
+{
+ "id": "R55-typical-truths",
+ "date": "2026-12-17",
+ "question": "因统计原因被相信的命题能否被证明；有无任何不可证性机制适用于哥猜形状的命题",
+ "aliases": [
+  "typical truth",
+  "proof complexity",
+  "random CNF",
+  "Chaitin",
+  "independence",
+  "Pi1",
+  "feasible incompleteness",
+  "witnessing",
+  "natural proofs",
+  "true for no reason",
+  "unprovable",
+  "不可证",
+  "典型性"
+ ],
+ "queries": [
+  "proof complexity of typical truths",
+  "could Goldbach be independent"
+ ],
+ "targets": [
+  "rev:R0"
+ ],
+ "scope": "experiments/R55",
+ "next": "哪种语言里哥猜是一行的",
+ "reading_log": {
+  "read": [],
+  "reused": [],
+  "pending": []
+ },
+ "facts": [
+  {
+   "id": "routes",
+   "relation": "boundary",
+   "statement": "[二手] 自然对象的典型性质被证出的十四条路都经过对象自带的结构；同样多的自然对象在找到结构后被发现不典型。",
+   "scope": "experiments/R55；账本经子代理，audit2 读原文",
+   "locator": "experiments/R55/typical.md (c)",
+   "sources": [
+    "il:8f2a6f"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "reason",
+   "relation": "component",
+   "statement": "[二手] 有理由的真只有相对于信息量、证明系统、检验类的严格版本。",
+   "scope": "experiments/R55；账本经子代理，audit2 读原文",
+   "locator": "experiments/R55/typical.md (d)",
+   "sources": [
+    "il:a8838c"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "reach",
+   "relation": "boundary",
+   "statement": "[推过] 已知的不可证性与证明长度机制需要的四类特征哥猜都没有；其独立性只能通过在更强系统里证明它来确立。",
+   "scope": "experiments/R55；账本经子代理，audit2 读原文",
+   "locator": "experiments/R55/typical.md (b)",
+   "sources": [
+    "il:6cb8e1"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  }
+ ]
+}
