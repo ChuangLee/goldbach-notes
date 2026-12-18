@@ -1,0 +1,201 @@
+{
+  "three": {
+    "roots": [
+      2,
+      3,
+      6
+    ],
+    "limit": 45000,
+    "rows": [
+      {
+        "q": 0,
+        "common_prefix": 45000,
+        "missing": [
+          2,
+          3,
+          5,
+          7,
+          9,
+          14,
+          16,
+          21
+        ],
+        "at_h_with_neighbours": null,
+        "reference_at_h": null,
+        "small_return_test": null
+      },
+      {
+        "q": 821,
+        "common_prefix": 3,
+        "missing": [
+          2,
+          3,
+          5,
+          6,
+          7,
+          9,
+          10,
+          14,
+          21,
+          137,
+          1641
+        ],
+        "at_h_with_neighbours": [
+          567,
+          0,
+          568
+        ],
+        "reference_at_h": 184,
+        "small_return_test": true
+      },
+      {
+        "q": 3911,
+        "common_prefix": 19,
+        "missing": [
+          2,
+          3,
+          5,
+          7,
+          9,
+          14,
+          16,
+          21,
+          7821
+        ],
+        "at_h_with_neighbours": [
+          2725,
+          0,
+          2726
+        ],
+        "reference_at_h": 752,
+        "small_return_test": true
+      },
+      {
+        "q": 11226,
+        "common_prefix": 19,
+        "missing": [
+          2,
+          3,
+          5,
+          7,
+          9,
+          14,
+          16,
+          21,
+          22451
+        ],
+        "at_h_with_neighbours": [
+          7807,
+          0,
+          7808
+        ],
+        "reference_at_h": 1430,
+        "small_return_test": true
+      }
+    ]
+  },
+  "other_field": {
+    "roots": [
+      2,
+      5,
+      10
+    ],
+    "limit": 45000,
+    "rows": [
+      {
+        "q": 0,
+        "common_prefix": 45000,
+        "missing": [
+          3,
+          4,
+          7
+        ],
+        "at_h_with_neighbours": null,
+        "reference_at_h": null,
+        "small_return_test": null
+      },
+      {
+        "q": 5041,
+        "common_prefix": 7,
+        "missing": [
+          3,
+          4,
+          7,
+          10081
+        ],
+        "at_h_with_neighbours": [
+          2689,
+          0,
+          2690
+        ],
+        "reference_at_h": 990,
+        "small_return_test": true
+      }
+    ]
+  },
+  "one": {
+    "roots": [
+      2
+    ],
+    "limit": 45000,
+    "rows": [
+      {
+        "q": 0,
+        "common_prefix": 45000,
+        "missing": [
+          3,
+          4,
+          6,
+          11,
+          23,
+          28,
+          40,
+          69,
+          139,
+          168,
+          238,
+          407,
+          815,
+          984,
+          1392,
+          2377,
+          4755,
+          5740,
+          8118,
+          13859,
+          27719,
+          33460
+        ],
+        "at_h_with_neighbours": null,
+        "reference_at_h": null,
+        "small_return_test": null
+      },
+      {
+        "q": 3911,
+        "common_prefix": 19,
+        "missing": [
+          3,
+          4,
+          6,
+          11,
+          23,
+          279,
+          687,
+          3065,
+          5443,
+          7821,
+          13562,
+          21681,
+          41282
+        ],
+        "at_h_with_neighbours": [
+          3239,
+          0,
+          3240
+        ],
+        "reference_at_h": 166,
+        "small_return_test": true
+      }
+    ]
+  }
+}

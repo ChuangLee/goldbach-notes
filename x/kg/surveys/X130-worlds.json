@@ -1,0 +1,506 @@
+{
+ "id": "X130-worlds",
+ "date": "2026-12-18",
+ "question": "一次失败如何约束所有可能的接续？哪些世界只允许一次事故？",
+ "targets": [
+  "X130"
+ ],
+ "scope": "有理图案与真素数受迫过量按已知定理短推。树与非周期序列、住房、光源另设生成规则。未推出真例外必有第二个。",
+ "aliases": [
+  "传播",
+  "必经点",
+  "例外集",
+  "uniform recurrence",
+  "nested logit",
+  "branching random walk",
+  "Gumbel max",
+  "paradigm gaps",
+  "dipole conservation",
+  "profinite completion",
+  "affine prime patterns"
+ ],
+ "queries": [
+  "Green Tao Ziegler prescribed prime composite patterns affine systems",
+  "sumset of uniformly recurrent automatic sequences",
+  "linear sieve switching Buchstab Goldbach exceptional set",
+  "housing vacancy causal migration chains",
+  "planetary nebula recombination afterglow",
+  "stratigraphic completeness stasis erosion",
+  "Russian paradigm gaps social network model",
+  "Pretko dipole conservation subdiffusion",
+  "boundedness random sum on trees explosion exponential edge weights entropy",
+  "nested logit conditional entropy Gumbel selection"
+ ],
+ "next": "合流与共享的等待在时标起伏时保留哪些选择？整列真偶数上，所有尺子必须共用一份整数表时，哪条约束不能在任意单幅图中表达？",
+ "reading_log": {
+  "read": [
+   "paper:X130-ad-niederreiter",
+   "paper:X130-ad-borda",
+   "paper:X130-ad-beal",
+   "paper:X130-ad-allouche",
+   "paper:X130-ad-bell",
+   "paper:X130-ad-fijalkow",
+   "paper:X130-ad-schlage",
+   "paper:X130-ad-hartmanis",
+   "paper:X130-ad-phillips",
+   "paper:X130-ad-hegarty",
+   "paper:X130-ad-symmetry",
+   "paper:X130-ad-levin",
+   "paper:X130-ad-shal",
+   "paper:X130-ar-closure",
+   "paper:X130-ar-finite",
+   "paper:X130-ar-pollack",
+   "paper:X130-ar-adjacent",
+   "paper:X130-ar-poly",
+   "paper:X130-ar-smith",
+   "paper:X130-ar-switch",
+   "paper:X130-ar-bv",
+   "paper:X130-ar-tao",
+   "paper:X130-ar-short",
+   "paper:X130-ar-hex-gap",
+   "paper:X130-ar-hex-energy",
+   "paper:X130-ar-misid-energy",
+   "paper:X130-ar-misid-gap",
+   "paper:X130-ar-exceptions",
+   "paper:X130-rm-bratu",
+   "paper:X130-rm-mast",
+   "paper:X130-rm-serial",
+   "paper:X130-rm-tree",
+   "paper:X130-rm-reichel",
+   "paper:X130-rm-bateman",
+   "paper:X130-rm-keel",
+   "paper:X130-rm-tan",
+   "paper:X130-rm-straub",
+   "paper:X130-rm-paola",
+   "paper:X130-rm-binette",
+   "paper:X130-rm-wiebe",
+   "paper:X130-rm-market",
+   "paper:X130-rm-rank",
+   "paper:X130-rm-toby",
+   "paper:X130-rm-sagitov",
+   "paper:X130-tr-pemantle",
+   "paper:X130-tr-latala",
+   "paper:X130-tr-nested",
+   "paper:X130-tr-kool",
+   "paper:X130-tr-moore",
+   "paper:X130-tr-hazan",
+   "paper:X130-tr-hu",
+   "paper:X130-tr-lifshits",
+   "paper:X130-words",
+   "paper:X130-spanish",
+   "paper:X130-dipole",
+   "paper:X130-hydro",
+   "paper:X130-bu",
+   "paper:X130-pump",
+   "paper:X130-anti",
+   "paper:X130-dir",
+   "paper:X130-sg",
+   "paper:X130-gumbel",
+   "paper:X130-gtfix",
+   "paper:X130-linear",
+   "paper:X130-leng",
+   "paper:X130-kwx",
+   "paper:X130-short",
+   "paper:X130-normal",
+   "paper:X130-explosion"
+  ],
+  "reused": [
+   "paper:R46-zhihu-atg",
+   "paper:GT-Dickson",
+   "paper:X128-tt"
+  ],
+  "pending": [
+   "paper:X130-missing",
+   "paper:X130-jacob",
+   "paper:X130-square",
+   "paper:X130-exp",
+   "paper:X130-ap",
+   "paper:X130-polyp",
+   "paper:X130-shiu",
+   "paper:X130-ghost",
+   "paper:X130-seq",
+   "paper:X130-min"
+  ]
+ },
+ "facts": [
+  {
+   "id": "world",
+   "grade": "灵感",
+   "statement": "先比较所有允许的历史，区分每条固定路径、允许事后选择、所有路径共有上界。一个坏点的同类复现、异类后果、因果传播可分离。",
+   "relation": "lead",
+   "sources": [
+    "kg:research-X130",
+    "paper:R46-zhihu-atg",
+    "bus:504",
+    "bus:513",
+    "bus:516",
+    "fact:X128-propagation.agenda",
+    "fact:X129-reflection.view",
+    "fact:R59-counterexample-engine.poor"
+   ],
+   "locator": "x/kg/research-X130.md"
+  },
+  {
+   "id": "trees",
+   "grade": "推过",
+   "statement": "任意逐层有限无叶树上的独立指数等待。均值可和时用后续均值最大值给逐层自信息加权。某个确定路径分布下正质量的无穷自信息等价于几乎必然有无限时间射线。加权条件熵对所有路径分布统一有界等价于几乎必然有共同有限时间上界。",
+   "relation": "local",
+   "sources": [
+    "kg:research-X130",
+    "paper:X130-tr-pemantle",
+    "paper:X130-tr-latala",
+    "paper:X130-tr-nested",
+    "paper:X130-tr-kool",
+    "paper:X130-tr-moore",
+    "paper:X130-tr-hazan",
+    "paper:X130-tr-hu",
+    "paper:X130-gumbel"
+   ],
+   "locator": "experiments/X130/trees/RESULTS.md",
+   "contrast": {
+    "from": [
+     "paper:X130-tr-pemantle",
+     "paper:X130-tr-latala",
+     "paper:X130-tr-nested",
+     "paper:X130-tr-kool",
+     "paper:X130-tr-moore",
+     "paper:X130-tr-hazan",
+     "paper:X130-tr-hu",
+     "paper:X130-gumbel"
+    ],
+    "via": "一般随机过程极差估计、球对称支配、有限树嵌套熵、Gumbel 抽样和可测选择。",
+    "delta": "把时钟按后续最大均值的常值段合并，以同一末端时钟产生规定分布的选择，超鞅给所有路径同时上界。单条射线与统一上界分开。",
+    "test": "同宽三树和非单调时钟。去掉后续最大值的替代判据在快慢交替树上失效。"
+   }
+  },
+  {
+   "id": "genealogy",
+   "grade": "推过",
+   "statement": "同一层人数与相同独立时钟可分开共同期限、逐条有限但无共同期限、存在无限时间射线。极大时间段能否接续决定三者。",
+   "relation": "local",
+   "sources": [
+    "kg:research-X130",
+    "paper:X130-tr-pemantle",
+    "paper:X130-rm-sagitov",
+    "paper:X130-tr-nested"
+   ],
+   "locator": "experiments/X130/trees/RESULTS.md 逐层人数与有向图",
+   "contrast": {
+    "from": [
+     "paper:X130-tr-pemantle",
+     "paper:X130-rm-sagitov",
+     "paper:X130-tr-nested"
+    ],
+    "via": "同层人数下球对称树的路径事件支配和单线纯死亡过程等待时间。",
+    "delta": "三树同用 i 的平方为速率，宽为 2 的三角数次方。每段有限分岔给逐条有限而整体无界。",
+    "test": "主干一次离开、主干接有限分岔块、处处连续分支。数值重放至深度 676。"
+   }
+  },
+  {
+   "id": "merge",
+   "grade": "推过",
+   "statement": "反复有全体必经的顶点时，最慢的各段可接到同一条路上。快快慢三层中进入慢边前合流为 m_k 组，统一有界恰当 Σ 2^(-k) log m_k 有限。",
+   "relation": "local",
+   "sources": [
+    "kg:research-X130",
+    "paper:X130-tr-pemantle",
+    "paper:X130-tr-kool"
+   ],
+   "locator": "experiments/X130/RESULTS.md",
+   "contrast": {
+    "from": [
+     "paper:X130-tr-pemantle",
+     "paper:X130-tr-kool"
+    ],
+    "via": "独立指数钟次序统计和分层路径事件。",
+    "delta": "保留实际的合流关系，不对共享慢边重抽。",
+    "test": "从每轮共用一只钟到 2 的 2^k 次方只。任意两点有共同后代仍容许只转一次的双轨。"
+   }
+  },
+  {
+   "id": "adjacent",
+   "grade": "推过",
+   "statement": "双向恰半密度、非周期、一致复现的词至多漏一个和。正向三维代数旋转在无穷多次换起点后，全域只少一个任意远的和。",
+   "relation": "local",
+   "sources": [
+    "kg:research-X130",
+    "paper:X130-ad-niederreiter",
+    "paper:X130-ad-borda",
+    "paper:X130-ad-beal",
+    "paper:X130-ad-bell",
+    "paper:X130-ad-fijalkow",
+    "paper:X130-ad-schlage",
+    "paper:X130-ad-phillips",
+    "paper:X130-ad-hegarty",
+    "paper:X130-ad-symmetry",
+    "paper:X130-ad-levin",
+    "paper:X130-ad-shal"
+   ],
+   "locator": "experiments/X130/adjacent/RESULTS.md",
+   "contrast": {
+    "from": [
+     "paper:X130-ad-niederreiter",
+     "paper:X130-ad-borda",
+     "paper:X130-ad-beal",
+     "paper:X130-ad-bell",
+     "paper:X130-ad-fijalkow",
+     "paper:X130-ad-schlage",
+     "paper:X130-ad-phillips",
+     "paper:X130-ad-hegarty",
+     "paper:X130-ad-symmetry",
+     "paper:X130-ad-levin",
+     "paper:X130-ad-shal"
+    ],
+    "via": "极小性、代数坐标 Kronecker 差异、加法基前例。",
+    "delta": "两反射造成零密度差异，一致复现迫其为真周期。三维多数决用一个双中坐标和另外两票保住其余全部正和。",
+    "test": "降到一维有 Pell 例外。改换代数域或取尚小的返回分母，见 returns.json。"
+   }
+  },
+  {
+   "id": "automatic",
+   "grade": "推过",
+   "statement": "识别规范漏和的有限状态机一旦接受长度不小于状态数的词，就接受无限多个词。高位可行集在读一段后只缩小也足以传播。",
+   "relation": "implied",
+   "sources": [
+    "kg:research-X130",
+    "paper:X130-ad-allouche",
+    "paper:X130-bu",
+    "paper:X130-pump",
+    "paper:X130-anti"
+   ],
+   "locator": "experiments/X130/RESULTS.md 全体接法",
+   "map": {
+    "from": [
+     "paper:X130-ad-allouche",
+     "paper:X130-bu",
+     "paper:X130-pump",
+     "paper:X130-anti"
+    ],
+    "via": "将存在两个加数的公式取补，在规范语言接受路径上重复环。另在保留全部高位与进位的单调转移中重复一段。"
+   }
+  },
+  {
+   "id": "pull",
+   "grade": "推过",
+   "statement": "两位宽和任意固定半径下，可使两目标同时有真素表示，却有一对新素数的两段高位附近找不到任何旧解端点。",
+   "relation": "implied",
+   "sources": [
+    "kg:research-X130",
+    "paper:X130-dir",
+    "paper:X130-ar-bv",
+    "paper:X130-ar-exceptions",
+    "paper:X130-ad-hartmanis"
+   ],
+   "locator": "experiments/X130/arithmetic/RESULTS.md 回拉",
+   "map": {
+    "from": [
+     "paper:X130-dir",
+     "paper:X130-ar-bv",
+     "paper:X130-ar-exceptions",
+     "paper:X130-ad-hartmanis"
+    ],
+    "via": "CRT 分配不同素因子令全部近端点合，固定 X、Y 奇偶使旧目标为偶。定量等差素数和例外集界给双侧真解。"
+   }
+  },
+  {
+   "id": "atlas",
+   "grade": "推过",
+   "statement": "固定任意相容单位余数，可以先选同一列有大量真表示的偶数，其合数中心实现这些余数。后来给定任何中心为零的有理比例素性图，都有相应尺长列逐点实现。非单位极限只有全零图。均匀选尺几乎必然读到全零。",
+   "relation": "implied",
+   "sources": [
+    "kg:research-X130",
+    "paper:X130-ar-exceptions",
+    "paper:X130-linear",
+    "paper:X130-gtfix",
+    "paper:GT-Dickson",
+    "paper:X128-tt"
+   ],
+   "locator": "experiments/X130/ATLAS.md",
+   "map": {
+    "from": [
+     "paper:X130-ar-exceptions",
+     "paper:X130-linear",
+     "paper:X130-gtfix",
+     "paper:GT-Dickson",
+     "paper:X128-tt"
+    ],
+    "via": "每张有限表各有自由尺长，中心共用。凸域素线性式定理剔除零位误素，再加独立 e 的两式。局部因子之比统一正。逐阶取极限，每阶的误素概率总和可和。"
+   }
+  },
+  {
+   "id": "pin",
+   "grade": "推过",
+   "statement": "固定左端为负一且只读正负三分之一时，两点同素精确等价于一对奇 Sophie Germain 素数 p 和 2p+1。",
+   "relation": "implied",
+   "sources": [
+    "kg:research-X130",
+    "paper:X130-sg",
+    "paper:GT-Dickson"
+   ],
+   "locator": "experiments/X130/ATLAS.md",
+   "map": {
+    "from": [
+     "paper:X130-sg",
+     "paper:GT-Dickson"
+    ],
+    "via": "写 a=3m−1，取 d=a+1，两式变成 2m−1 和 4m−1。去掉全图条件和中心限制。"
+   }
+  },
+  {
+   "id": "trace",
+   "grade": "推过",
+   "statement": "固定 N 的整数解、单位逆极限解、扩张的固定点是三种对象。同一个零能留下无限多个无固定点的扩张，扩张本身可以有很多解。",
+   "relation": "local",
+   "sources": [
+    "kg:research-X130",
+    "paper:X130-ar-closure",
+    "paper:X130-ar-finite",
+    "paper:X130-ar-pollack",
+    "paper:X130-ar-poly",
+    "paper:X130-ar-smith",
+    "paper:X130-ar-bv"
+   ],
+   "locator": "experiments/X130/arithmetic/RESULTS.md",
+   "contrast": {
+    "from": [
+     "paper:X130-ar-closure",
+     "paper:X130-ar-finite",
+     "paper:X130-ar-pollack",
+     "paper:X130-ar-poly",
+     "paper:X130-ar-smith",
+     "paper:X130-ar-bv"
+    ],
+    "via": "完备化中的素元闭包、扩域不可约分解和群作用固定点。",
+    "delta": "整数一次式零和系数条件恰使固定点为原来的有序素对。",
+    "test": "2T² 在 3 元域无解，在 27 元域有 52 个三元轨道。去掉系数和限制后 N=10 的固定点错位。"
+   }
+  },
+  {
+   "id": "surplus",
+   "grade": "推过",
+   "statement": "充分大坏偶数的粗合数配对除以奇异级数校准后，受迫下界高于跨偶数加权均值。这批斜率仍共享同一截距。",
+   "relation": "implied",
+   "sources": [
+    "kg:research-X130",
+    "paper:X130-ar-switch",
+    "paper:X130-ar-bv",
+    "paper:X130-ar-tao"
+   ],
+   "locator": "experiments/X130/arithmetic/RESULTS.md 缺席可以迫出过量",
+   "map": {
+    "from": [
+     "paper:X130-ar-switch",
+     "paper:X130-ar-bv",
+     "paper:X130-ar-tao"
+    ],
+    "via": "z=N^(1/10) 且筛 s=4，坏行粗数全合，得到 5log3。反序先平均粗合数得到 10ω(10)−1≤5。"
+   }
+  },
+  {
+   "id": "city",
+   "grade": "推过",
+   "statement": "顺序选房可让全城搬迁记录和首选相同，撤回一房时中间改变者任取。全部至多 k 套撤回响应只确定有效备选的前 k 位。",
+   "relation": "local",
+   "sources": [
+    "kg:research-X130",
+    "paper:X130-rm-bratu",
+    "paper:X130-rm-mast",
+    "paper:X130-rm-serial",
+    "paper:X130-rm-tree",
+    "paper:X130-rm-rank"
+   ],
+   "locator": "experiments/X130/remote/RESULTS.md",
+   "contrast": {
+    "from": [
+     "paper:X130-rm-bratu",
+     "paper:X130-rm-mast",
+     "paper:X130-rm-serial",
+     "paper:X130-rm-tree",
+     "paper:X130-rm-rank"
+    ],
+    "via": "登记搬家链、反事实地址、顺序分配和递归树。",
+    "delta": "按更大地址的备选排序构造全体单撤的共同实现。",
+    "test": "五房 288 张表，四房两城全部单撤相同但双撤分叉。"
+   }
+  },
+  {
+   "id": "sky",
+   "grade": "数值",
+   "statement": "同起时、密度在既定范围、两级且无补源的合成星云无论初始混合都受端点比上界约束。实际观测与限制模型分开。地层缺时归因能随分辨率反转。",
+   "relation": "local",
+   "sources": [
+    "kg:research-X130",
+    "paper:X130-rm-reichel",
+    "paper:X130-rm-bateman",
+    "paper:X130-rm-keel",
+    "paper:X130-rm-straub",
+    "paper:X130-rm-sagitov"
+   ],
+   "locator": "experiments/X130/remote/RESULTS.md",
+   "contrast": {
+    "from": [
+     "paper:X130-rm-reichel",
+     "paper:X130-rm-bateman",
+     "paper:X130-rm-keel",
+     "paper:X130-rm-straub",
+     "paper:X130-rm-sagitov"
+    ],
+    "via": "复合时间和级联公式、观测光程与地层实验。",
+    "delta": "将纯上游的最慢衰减比作为所有非负混合共享的界。",
+    "test": "加入 15 年起始差，合成端点比可从上界 0.890574 下方越过 1。"
+   }
+  },
+  {
+   "id": "branches",
+   "grade": "灵感",
+   "statement": "空白能否被学习依赖替代方案，单个对象移动与集体松弛依赖不同守恒量。用一次撤去多种绕说的方法向变位模型出题。",
+   "relation": "analogy",
+   "sources": [
+    "kg:research-X130",
+    "paper:X130-words",
+    "paper:X130-spanish",
+    "paper:X130-dipole",
+    "paper:X130-hydro"
+   ],
+   "locator": "experiments/X130/RESULTS.md 语言和物理"
+  },
+  {
+   "id": "scope",
+   "grade": "推过",
+   "statement": "区分最快路径、最大时间、单个无限时间射线及高斯增量。固定中心的量化模型替换与短区间均未用于正文。",
+   "relation": "boundary",
+   "sources": [
+    "kg:research-X130",
+    "paper:X130-tr-lifshits",
+    "paper:X130-normal",
+    "paper:X130-explosion",
+    "paper:X130-ar-adjacent",
+    "paper:X130-ar-short",
+    "paper:X130-ar-hex-gap",
+    "paper:X130-ar-hex-energy",
+    "paper:X130-ar-misid-energy",
+    "paper:X130-ar-misid-gap",
+    "paper:X130-rm-tan",
+    "paper:X130-rm-paola",
+    "paper:X130-rm-binette",
+    "paper:X130-rm-wiebe",
+    "paper:X130-rm-market",
+    "paper:X130-rm-toby",
+    "paper:X130-leng",
+    "paper:X130-kwx",
+    "paper:X130-short",
+    "paper:X130-missing",
+    "paper:X130-jacob",
+    "paper:X130-square",
+    "paper:X130-exp",
+    "paper:X130-ap",
+    "paper:X130-polyp",
+    "paper:X130-shiu",
+    "paper:X130-ghost",
+    "paper:X130-seq",
+    "paper:X130-min"
+   ],
+   "locator": "x/kg/research-X130.md"
+  }
+ ]
+}

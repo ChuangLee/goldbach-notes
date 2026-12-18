@@ -1,0 +1,548 @@
+{
+  "city": [
+    {
+      "deleting_zero": [
+        {
+          "changed": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "profiles": 2
+        },
+        {
+          "changed": [
+            0,
+            1,
+            3
+          ],
+          "profiles": 2
+        },
+        {
+          "changed": [
+            0,
+            2,
+            3
+          ],
+          "profiles": 4
+        },
+        {
+          "changed": [
+            0,
+            3
+          ],
+          "profiles": 4
+        }
+      ],
+      "destinations": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "n": 3,
+      "observed_origins": [
+        1,
+        2,
+        3,
+        null
+      ],
+      "profiles": 12,
+      "responses_up_to_k": [
+        1,
+        6,
+        12
+      ]
+    },
+    {
+      "deleting_zero": [
+        {
+          "changed": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "profiles": 12
+        },
+        {
+          "changed": [
+            0,
+            1,
+            2,
+            4
+          ],
+          "profiles": 12
+        },
+        {
+          "changed": [
+            0,
+            1,
+            3,
+            4
+          ],
+          "profiles": 24
+        },
+        {
+          "changed": [
+            0,
+            1,
+            4
+          ],
+          "profiles": 24
+        },
+        {
+          "changed": [
+            0,
+            2,
+            3,
+            4
+          ],
+          "profiles": 36
+        },
+        {
+          "changed": [
+            0,
+            2,
+            4
+          ],
+          "profiles": 36
+        },
+        {
+          "changed": [
+            0,
+            3,
+            4
+          ],
+          "profiles": 72
+        },
+        {
+          "changed": [
+            0,
+            4
+          ],
+          "profiles": 72
+        }
+      ],
+      "destinations": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "n": 4,
+      "observed_origins": [
+        1,
+        2,
+        3,
+        4,
+        null
+      ],
+      "profiles": 288,
+      "responses_up_to_k": [
+        1,
+        24,
+        144,
+        288
+      ]
+    }
+  ],
+  "sky": [
+    {
+      "delayed_15y_max_ratio_2022_37": 1.276093160994132,
+      "flat_2007_22_H_share_of_HM": 0.606500794812671,
+      "flat_incoming": 0.1821634330409283,
+      "flat_middle": 0.6088568959107904,
+      "flat_outgoing": 0.1821634330409283,
+      "max_ratio_2022_37": 0.8905730684191782,
+      "ne": 140,
+      "peak_year": 25.1837308276337,
+      "tab4_endpoint_ratio_2007_22": 0.7793784644601034
+    },
+    {
+      "delayed_15y_max_ratio_2022_37": 1.1795136649064866,
+      "flat_2007_22_H_share_of_HM": 0.7067415151696456,
+      "flat_incoming": 0.20409245654985703,
+      "flat_middle": 0.5923203294409496,
+      "flat_outgoing": 0.20409245654985703,
+      "max_ratio_2022_37": 0.8333315972148236,
+      "ne": 160,
+      "peak_year": 22.035764474179487,
+      "tab4_endpoint_ratio_2007_22": 0.7475492313482593
+    },
+    {
+      "delayed_15y_max_ratio_2022_37": 1.0926123870306539,
+      "flat_2007_22_H_share_of_HM": 0.8260014761046683,
+      "flat_incoming": 0.2261608072044333,
+      "flat_middle": 0.5784247503788552,
+      "flat_outgoing": 0.2261608072044333,
+      "max_ratio_2022_37": 0.7821563507680652,
+      "ne": 180,
+      "peak_year": 19.58734619927065,
+      "tab4_endpoint_ratio_2007_22": 0.7165988234630696
+    }
+  ],
+  "strata": [
+    {
+      "mobile": {
+        "coarse": {
+          "erased": 3,
+          "preserved": 1
+        },
+        "fine": {
+          "erased": 6,
+          "preserved": 1,
+          "stasis": 9
+        },
+        "kept": [
+          13
+        ],
+        "steps": [
+          1,
+          -1,
+          0,
+          0,
+          1,
+          -1,
+          0,
+          0,
+          1,
+          -1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      "static": {
+        "coarse": {
+          "preserved": 1,
+          "stasis": 3
+        },
+        "fine": {
+          "preserved": 1,
+          "stasis": 15
+        },
+        "kept": [
+          13
+        ],
+        "steps": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      "width": 4
+    },
+    {
+      "mobile": {
+        "coarse": {
+          "erased": 3,
+          "preserved": 1
+        },
+        "fine": {
+          "erased": 6,
+          "preserved": 1,
+          "stasis": 25
+        },
+        "kept": [
+          25
+        ],
+        "steps": [
+          1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          -1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "static": {
+        "coarse": {
+          "preserved": 1,
+          "stasis": 3
+        },
+        "fine": {
+          "preserved": 1,
+          "stasis": 31
+        },
+        "kept": [
+          25
+        ],
+        "steps": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          1,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ]
+      },
+      "width": 8
+    }
+  ],
+  "tails": [
+    {
+      "common_rates": [
+        2,
+        6
+      ],
+      "deadline": 4,
+      "fast_lower": 0.75,
+      "from_state": 2624400,
+      "slow_upper": 0.00454344894250799
+    },
+    {
+      "common_rates": [
+        2,
+        6,
+        12,
+        20
+      ],
+      "deadline": 4,
+      "fast_lower": 0.75,
+      "from_state": 25828032600,
+      "slow_upper": 0.0020642944023921877
+    },
+    {
+      "common_rates": [
+        2,
+        6,
+        12,
+        20,
+        30,
+        42,
+        56,
+        72,
+        90,
+        110,
+        132,
+        156,
+        182,
+        210,
+        240,
+        272
+      ],
+      "deadline": 4,
+      "fast_lower": 0.75,
+      "from_state": 6180630876526522472384128360705800,
+      "slow_upper": 1.8158774677979667e-05
+    }
+  ],
+  "witness": {
+    "outside_option": [
+      [
+        0
+      ],
+      [
+        1,
+        2,
+        3,
+        0
+      ],
+      [
+        2,
+        3,
+        0,
+        1
+      ],
+      [
+        3,
+        0,
+        1,
+        2
+      ]
+    ],
+    "profiles": [
+      [
+        [
+          0,
+          1,
+          2,
+          3
+        ],
+        [
+          1,
+          2,
+          3,
+          0
+        ],
+        [
+          2,
+          3,
+          0,
+          1
+        ],
+        [
+          3,
+          0,
+          1,
+          2
+        ]
+      ],
+      [
+        [
+          0,
+          1,
+          3,
+          2
+        ],
+        [
+          1,
+          2,
+          3,
+          0
+        ],
+        [
+          2,
+          3,
+          0,
+          1
+        ],
+        [
+          3,
+          0,
+          1,
+          2
+        ]
+      ]
+    ],
+    "removals": [
+      [],
+      [
+        0
+      ],
+      [
+        1
+      ],
+      [
+        2
+      ],
+      [
+        3
+      ]
+    ],
+    "remove_01": [
+      [
+        2,
+        3,
+        null,
+        null
+      ],
+      [
+        3,
+        2,
+        null,
+        null
+      ]
+    ],
+    "remove_0_with_outside_option": [
+      null,
+      1,
+      2,
+      3
+    ],
+    "same": [
+      [
+        0,
+        1,
+        2,
+        3
+      ],
+      [
+        1,
+        2,
+        3,
+        null
+      ],
+      [
+        0,
+        2,
+        3,
+        null
+      ],
+      [
+        0,
+        1,
+        3,
+        null
+      ],
+      [
+        0,
+        1,
+        2,
+        null
+      ]
+    ]
+  }
+}
