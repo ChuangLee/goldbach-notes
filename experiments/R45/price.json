@@ -1,0 +1,121 @@
+[
+ {
+  "z": 7,
+  "theta": 0.141,
+  "swaps": 5402,
+  "failed": 0,
+  "median_dist": 12.0,
+  "r_world_N0": 0,
+  "other_N_rms_sigma": 2.4655050009216843,
+  "other_N_mean_sigma": 0.02972881412780169,
+  "other_N_std_sigma": 2.4653257608641477,
+  "class_change_q_le_7": 163,
+  "class_change_q_above_z": 799,
+  "moduli_above_z": [
+   11,
+   13,
+   17,
+   19
+  ],
+  "sqrt_x": 1000
+ },
+ {
+  "z": 13,
+  "theta": 0.186,
+  "swaps": 5402,
+  "failed": 0,
+  "median_dist": 30.0,
+  "r_world_N0": 0,
+  "other_N_rms_sigma": 1.5527353454645914,
+  "other_N_mean_sigma": 0.013268970884595143,
+  "other_N_std_sigma": 1.5526786491308198,
+  "class_change_q_le_7": 84,
+  "class_change_q_above_z": 564,
+  "moduli_above_z": [
+   17,
+   19,
+   23,
+   29
+  ],
+  "sqrt_x": 1000
+ },
+ {
+  "z": 23,
+  "theta": 0.227,
+  "swaps": 5402,
+  "failed": 117,
+  "median_dist": 210.0,
+  "r_world_N0": 0,
+  "other_N_rms_sigma": 1.1043121699939578,
+  "other_N_mean_sigma": -0.23296817472281586,
+  "other_N_std_sigma": 1.07945875250659,
+  "class_change_q_le_7": 117,
+  "class_change_q_above_z": 337,
+  "moduli_above_z": [
+   29,
+   31,
+   37,
+   41
+  ],
+  "sqrt_x": 1000
+ },
+ {
+  "z": 37,
+  "theta": 0.261,
+  "swaps": 5402,
+  "failed": 1022,
+  "median_dist": 2610.0,
+  "r_world_N0": 0,
+  "other_N_rms_sigma": 3.8777483582130867,
+  "other_N_mean_sigma": -3.0083782452317807,
+  "other_N_std_sigma": 2.446751451055142,
+  "class_change_q_le_7": 1022,
+  "class_change_q_above_z": 233,
+  "moduli_above_z": [
+   41,
+   43,
+   47,
+   53
+  ],
+  "sqrt_x": 1000
+ },
+ {
+  "z": 60,
+  "theta": 0.296,
+  "swaps": 5402,
+  "failed": 2654,
+  "median_dist": 2868.0,
+  "r_world_N0": 0,
+  "other_N_rms_sigma": 10.631577032906897,
+  "other_N_mean_sigma": -8.460707542217346,
+  "other_N_std_sigma": 6.437923430089856,
+  "class_change_q_le_7": 2654,
+  "class_change_q_above_z": 107,
+  "moduli_above_z": [
+   61,
+   67,
+   71,
+   73
+  ],
+  "sqrt_x": 1000
+ },
+ {
+  "z": 100,
+  "theta": 0.333,
+  "swaps": 5402,
+  "failed": 3794,
+  "median_dist": 2910.0,
+  "r_world_N0": 0,
+  "other_N_rms_sigma": 15.214540167348602,
+  "other_N_mean_sigma": -12.137520301244251,
+  "other_N_std_sigma": 9.174030381503416,
+  "class_change_q_le_7": 3794,
+  "class_change_q_above_z": 55,
+  "moduli_above_z": [
+   101,
+   103,
+   107
+  ],
+  "sqrt_x": 1000
+ }
+]

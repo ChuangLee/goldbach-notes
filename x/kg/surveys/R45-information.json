@@ -1,0 +1,85 @@
+{
+ "id": "R45-information",
+ "date": "2026-12-17",
+ "question": "信息守恒在哪、损耗在哪、怎么排除算法不够聪明",
+ "aliases": [
+  "information",
+  "homometric",
+  "phase retrieval",
+  "statistical query",
+  "SQ",
+  "mutually unbiased",
+  "price of hiding",
+  "信息账"
+ ],
+ "queries": [
+  "sieve parity statistical query",
+  "homometric primes"
+ ],
+ "targets": [
+  "rev:R0"
+ ],
+ "scope": "experiments/R45",
+ "next": "price.py 到 8·10^6",
+ "reading_log": {
+  "read": [],
+  "reused": [],
+  "pending": []
+ },
+ "facts": [
+  {
+   "id": "homometric",
+   "relation": "lead",
+   "statement": "[数值] 素数多项式在 21 个 N（50 到 1230）上不可约，素数差的多重集决定素数集合至多反射。",
+   "scope": "experiments/R45",
+   "locator": "experiments/R45/homometric.log",
+   "sources": [
+    "il:308efe"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "price",
+   "relation": "lead",
+   "statement": "[数值] N0=10^6 处藏一个例外的集合世界在其余每个 N 上留下 1.08 到 2.47σ 的足迹，z>23 后材料不足。",
+   "scope": "experiments/R45",
+   "locator": "experiments/R45/price.json",
+   "sources": [
+    "il:de18c4"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "sq",
+   "relation": "analogy",
+   "statement": "[灵感] 解析数论是统计查询算法，奇偶是统计查询难类；破奇偶须用精确恒等式。检索无前例。",
+   "scope": "experiments/R45",
+   "locator": "experiments/R45/RESULTS.md §4",
+   "sources": [
+    "il:68879b",
+    "paper:R45-bkw"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "mub",
+   "relation": "analogy",
+   "statement": "[灵感] 加法与乘法特征互无偏，Gauss 和模 √q；半程律的 1/2 是重叠指数。",
+   "scope": "experiments/R45",
+   "locator": "experiments/R45/RESULTS.md §2",
+   "sources": [
+    "il:d1bee5",
+    "paper:R45-planat-rosu"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  }
+ ]
+}
