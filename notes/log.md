@@ -2630,3 +2630,5 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [二手] [推过] [R59](../experiments/R59/RESULTS.md) 反例当发动机：富与穷；GRH 之后的障碍定位。[A] R59 · bus 503、504
 
 [二手] [推过] [R60](../experiments/R60/RESULTS.md) 指定点上的非零性；删除检验；筛是 Euler 示性数。[A] R60 · bus 505、506
+
+[二手] [推过] [证过] [R61](../experiments/R61/RESULTS.md) 带符号和提升成秩；筛的同调语言；奇偶即补对偶的符号。[A] R61 · bus 507、508

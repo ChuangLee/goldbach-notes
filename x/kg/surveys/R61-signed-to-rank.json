@@ -1,0 +1,105 @@
+{
+ "id": "R61-signed-to-rank",
+ "date": "2026-12-18",
+ "question": "带符号的和提升成秩何时交付新不等式；筛在同调语言里是什么",
+ "aliases": [
+  "categorification",
+  "Euler characteristic",
+  "homological sieve",
+  "discrete Morse",
+  "shifted complex",
+  "Bjorner cell complex",
+  "quota complex",
+  "Bonferroni",
+  "Morse inequalities",
+  "supertrace",
+  "Witten index",
+  "complement duality",
+  "half Moebius sum",
+  "范畴化",
+  "筛同调",
+  "超迹"
+ ],
+ "queries": [
+  "homological sieve",
+  "Euler characteristic parity problem",
+  "discrete Morse combinatorial sieve"
+ ],
+ "targets": [
+  "rev:R0"
+ ],
+ "scope": "experiments/R61",
+ "next": "带 Type II 映射的链群；log d 作第二分次",
+ "reading_log": {
+  "read": [],
+  "reused": [],
+  "pending": []
+ },
+ "facts": [
+  {
+   "id": "access",
+   "relation": "boundary",
+   "statement": "[二手] 提升只在秩有第二通路时交付。",
+   "scope": "experiments/R61",
+   "locator": "experiments/R61/lift.md (b.2)",
+   "sources": [
+    "il:675ab1"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "taut",
+   "relation": "rejected",
+   "statement": "[推过] 筛的朴素提升是同义反复，已发表（Björner；Pakianathan–Winfree）。",
+   "scope": "experiments/R61",
+   "locator": "experiments/R61/lift.md (d.1)(d.4)",
+   "sources": [
+    "il:3b55a5"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "shift",
+   "relation": "component",
+   "statement": "[推过] β 筛是移位复形；上界筛奇数次同调，下界筛偶数次；损失是总 Betti 数。",
+   "scope": "experiments/R61",
+   "locator": "experiments/R61/lift.md (d.2)",
+   "sources": [
+    "il:c4f83f"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "dual",
+   "relation": "component",
+   "statement": "[证过] λ(n) 是因子格补对偶的奇偶；半 Möbius 和在偶 ω 上为零。",
+   "scope": "experiments/R61",
+   "locator": "experiments/R61/half.py",
+   "sources": [
+    "il:e98a6f"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "super",
+   "relation": "lead",
+   "statement": "[推过] 筛算维数，缺超迹；需要一个离不开筛后集合的奇算子。",
+   "scope": "experiments/R61",
+   "locator": "experiments/R61/lift.md (d.3)",
+   "sources": [
+    "il:d35831"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  }
+ ]
+}
