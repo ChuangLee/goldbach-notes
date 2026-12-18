@@ -1,0 +1,88 @@
+{
+ "id": "R56-fallen-barriers",
+ "date": "2026-12-17",
+ "question": "VP≠VNP 与两点 Chowla 是怎么被攻破的；2026-12 陈型前沿；哥猜经比值猜想的充分条件",
+ "aliases": [
+  "VP VNP",
+  "asymptotic spectrum",
+  "arithmetic tensor geometry",
+  "two-point Chowla",
+  "dilation graph",
+  "ratios conjecture",
+  "RC_D",
+  "Gou Wang Xu",
+  "fractional Chen",
+  "1+1.699998",
+  "Lichtman",
+  "mu(p+2)",
+  "比值猜想",
+  "算术张量几何"
+ ],
+ "queries": [
+  "ratios conjecture Dirichlet L-functions proof 2026"
+ ],
+ "targets": [
+  "rev:R0"
+ ],
+ "scope": "experiments/R56",
+ "next": "GRH 的证明怎样处理 L 函数之比；RC_D 的族平均能否用张量几何方法",
+ "reading_log": {
+  "read": [],
+  "reused": [],
+  "pending": []
+ },
+ "facts": [
+  {
+   "id": "ratios",
+   "relation": "lead",
+   "statement": "[证过] GRH（本工程定理）+ RC_D(ω>0) ⇒ 二元哥猜渐近式带幂次节省，对每个偶数 N。[依赖预印本: Gou–Wang–Xu 2611.18825 Thm 1.1]",
+   "scope": "experiments/R56；逐行阅读经子代理",
+   "locator": "experiments/R56/frontier.md S7",
+   "sources": [
+    "il:6d8198"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "vpvnp",
+   "relation": "component",
+   "statement": "[二手] VP≠VNP 两份证明同骨架：谱泛函作腿间距离、同时界住所有平衡割、难实例搬到连线乘积、双赢加对角线；符号不进入度量。",
+   "scope": "experiments/R56；逐行阅读经子代理",
+   "locator": "experiments/R56/vpvnp.md",
+   "sources": [
+    "il:8b2c4f"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "chowla",
+   "relation": "boundary",
+   "statement": "[二手] 两点 Chowla 靠伸缩得自由变量，抵消只在带窗口内素因子的整数上；素数是除数图的孤立点；对标准对手 passes。",
+   "scope": "experiments/R56；逐行阅读经子代理",
+   "locator": "experiments/R56/chowla.md",
+   "sources": [
+    "il:405e51"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "frontier",
+   "relation": "component",
+   "statement": "[证过] Σ_p μ(p+2)=o(π(x))；分数陈型 1.699998（大 N）、1.9996（全体）；1+2 对全体偶数 N≥4。",
+   "scope": "experiments/R56；逐行阅读经子代理",
+   "locator": "experiments/R56/frontier.md",
+   "sources": [
+    "il:cfd19c"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  }
+ ]
+}
