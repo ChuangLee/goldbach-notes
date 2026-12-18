@@ -1,0 +1,172 @@
+{
+ "id": "X129-reflection",
+ "date": "2026-12-18",
+ "question": "复核 A 机 R46 至 R63 总评。指定偶数如何从统计中读出？",
+ "targets": [
+  "X129"
+ ],
+ "scope": "真素子集的精确有限核验。额外假设按原文区分，未将四种研究方向判为等价。",
+ "aliases": [
+  "homometric sets",
+  "phase retrieval",
+  "character orthogonality",
+  "even odd deficit",
+  "导子",
+  "反射相位"
+ ],
+ "queries": [
+  "homometric sets prime addresses Fourier phase Bloom",
+  "Dirichlet character odd orthogonality Goldbach projection",
+  "ratios Goldbach Gou Wang Xu hypothesis",
+  "Gauss sums quadratic square"
+ ],
+ "next": "用位于同一导子的两个特征检验第二条关系是在读出目标之前还是之后取得。",
+ "reading_log": {
+  "read": [
+   "paper:X129-orth",
+   "paper:X129-ratios",
+   "paper:X129-li",
+   "paper:X129-mis",
+   "paper:X129-homo",
+   "paper:X129-bloom",
+   "paper:X129-gauss",
+   "paper:X129-bjorner"
+  ],
+  "reused": [
+   "paper:X127-near3",
+   "paper:X128-sieve",
+   "paper:X128-vin",
+   "paper:R57-gwx",
+   "paper:R59-ll"
+  ],
+  "pending": [
+   "paper:X129-sets",
+   "paper:X129-random"
+  ]
+ },
+ "facts": [
+  {
+   "id": "view",
+   "grade": "灵感",
+   "statement": "反证要从一处缺席推出别处改变，平均法要从别处推回指定和。两路都需要一个没有预先读答案的联系。",
+   "relation": "lead",
+   "sources": [
+    "kg:research-X129",
+    "bus:513",
+    "bus:514",
+    "fact:R59-counterexample-engine.poor",
+    "fact:X128-propagation.delete",
+    "fact:R57-family-projection.second",
+    "fact:X128-propagation.single",
+    "paper:X128-sieve",
+    "paper:X128-vin"
+   ],
+   "locator": "x/kg/research-X129.md"
+  },
+  {
+   "id": "identity",
+   "grade": "推过",
+   "statement": "在模 N 的单位中，指定和的有序表示数等于偶特征总强度减奇特征总强度再除以 φ(N)。两者相加再除以 φ(N) 是集合大小。",
+   "relation": "implied",
+   "sources": [
+    "kg:research-X129",
+    "paper:X129-orth",
+    "paper:X129-li"
+   ],
+   "locator": "x/kg/research-X129.md 乘法特征",
+   "map": {
+    "from": [
+     "paper:X129-orth",
+     "paper:X129-li"
+    ],
+    "via": "将第二正交关系代入 −a/b 及 a/b，1≤a,b<N 时同余和零只能为 N。"
+   }
+  },
+  {
+   "id": "probe",
+   "grade": "数值",
+   "statement": "24 以下与它互素的七个真素数的子集共 128 个。首尾、逐差、各导子内所有强度的无标签清单分成 111 组。4 组内有无表示分歧。",
+   "relation": "local",
+   "sources": [
+    "kg:research-X129",
+    "paper:X129-orth",
+    "paper:X129-homo",
+    "fact:X129-reflection.identity",
+    "fact:X127-return.sums"
+   ],
+   "locator": "experiments/X129/check.json N24",
+   "contrast": {
+    "from": [
+     "paper:X129-orth",
+     "paper:X129-homo"
+    ],
+    "via": "自相关与有限群正交关系分别给出两个读数。",
+    "delta": "按导子保留重数，但不标各强度属于哪一条特征，再和有序差多重集合并。",
+    "test": "固定 5 和 13，只换 11 与 7。导子 8 的两项交换，正负总量从 20、4 变成 12、12。"
+   }
+  },
+  {
+   "id": "phase",
+   "grade": "推过",
+   "statement": "平坦的非零频率模长不决定指定和。排除整表镜像，仍有两张全真素地址表同差而在 5278 上 2 对 0。",
+   "relation": "implied",
+   "sources": [
+    "kg:research-X129",
+    "paper:X129-gauss",
+    "paper:X129-bloom",
+    "paper:X129-homo",
+    "paper:X127-near3",
+    "fact:R62-negative-definitions.refl"
+   ],
+   "locator": "experiments/X129/check.py controls",
+   "map": {
+    "from": [
+     "paper:X129-gauss",
+     "paper:X129-bloom",
+     "paper:X129-homo"
+    ],
+    "via": "模 7 两组逐差重数均为 3、1、1、1、1、1、1。对 Bloom 两组刻度取 2579+30x，逐项验素，再检查 2×2579+4×30 的表示。"
+   }
+  },
+  {
+   "id": "scope",
+   "grade": "推过",
+   "statement": "比值路线在 GRH 和额外比值假设下给出指定偶数的带权渐近。读出公式可行，输入中的非对角相关还需独立控制。",
+   "relation": "implied",
+   "sources": [
+    "kg:research-X129",
+    "paper:X129-ratios",
+    "paper:X129-li",
+    "paper:R57-gwx",
+    "paper:R59-ll",
+    "fact:R57-family-projection.anatomy"
+   ],
+   "locator": "x/kg/research-X129.md 总评第 1 条",
+   "map": {
+    "from": [
+     "paper:X129-ratios",
+     "paper:X129-li"
+    ],
+    "via": "定理 1.1，§3.1 恢复奇偶组合，式 (1.9) 后先取倍数再截出 N。Li–Liu 定理 1.1 另需假设 S。"
+   }
+  },
+  {
+   "id": "limit",
+   "grade": "推过",
+   "statement": "R61 的逐整数提升仍要求计数。半除数和在无平方因子偶数个素因子时为零，反向不成立。一重对数只说明特定绝对值估计的开销。",
+   "relation": "boundary",
+   "sources": [
+    "kg:research-X129",
+    "paper:X129-bjorner",
+    "paper:X129-mis",
+    "paper:X129-sets",
+    "paper:X129-random",
+    "fact:R61-signed-to-rank.dual",
+    "fact:R61-signed-to-rank.taut",
+    "fact:R63-order.log",
+    "fact:X129-reflection.identity"
+   ],
+   "locator": "x/kg/research-X129.md 总评第 3–4 条"
+  }
+ ]
+}

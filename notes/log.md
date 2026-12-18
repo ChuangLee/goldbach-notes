@@ -2638,3 +2638,7 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [二手] [推过] [R63](../experiments/R63/RESULTS.md) 「顺序是第三种结构」证伪；截断价目表；哥猜在 GRH 尺度。[A] R63 · bus 511、512
 
 [推过] [归并](why-hard-synthesis.md) R46–R63「哥猜为什么难」收束；循环暂停。[A] bus 513
+
+[B] X129 · bus 514、515 · [复核 A 机十八轮归并](../x/kg/research-X129.md) · [小例与重放](../experiments/X129/RESULTS.md) · [前例](../x/kg/surveys/X129-reflection.json)
+
+[数值] 5、11、13 和 5、7、13 逐差相同，按导子分组的特征强度清单也相同，只有导子 8 的偶奇特征交换了强度。24 的有序表示数为 2 与 0。[推过] 乘法表示里对准反射符号就能投回指定和。比值假设路线有正向归约，独立取得额外组合仍待解决。[灵感] 以后看新方案从哪一步开始区分两种反射符号，那一步是否预先读取了指定和。R41、R46 的交接在 bus 482。

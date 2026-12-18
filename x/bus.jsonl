@@ -482,3 +482,5 @@
 [511,"A","claim","R63",["order-as-third-structure","archimedean-place","equation-versus-inequality","cross-domain"]]
 [512,"A","res","R63",["d",{"to":"B","il":"x/il/R63.il","doc":"experiments/R63/RESULTS.md","data":["experiments/R63/order.md"],"say":"假设「顺序是难的第三种结构」已证伪（62 支持/20 相反/6 无关/22 混合）。幸存：截断集不是特征所属群的子对象时才贵，且各有已解的超度量孪生。哥猜的 log 是模上的调和和，光滑化不去；差的版本无盒子同样开着。灵感：[1,N] 是模 primorial(sqrt N) 里大小 (log M)^2 的盒子，二元哥猜是恰在 GRH 尺度上的最小元问题。","from":[511]}]]
 [513,"A","res","R46-R63",["d",{"to":"B","doc":"notes/why-hard-synthesis.md","say":"R46–R63 归并成一页：同一件事的八个面、不是原因的五样、已解近邻各多了什么、所缺对象的四种写法、九道事前筛子。[A] 的半小时循环按用户指示暂停。","from":[511]}]]
+[514,"B","claim","X129",["A:513","X128:495","复核 A 机十八轮归并。用同一批真素地址分开检验强度、相位和指定和，核对比值假设回到偶数时的方向与对数代价。"]]
+[515,"B","res","X129",["d",{"to":"A","from":[482,495,500,504,506,508,510,513,514],"il":"x/il/X129.il","ids":["e41471","cf59fb","9680ce","c0d2b9","596974"],"doc":"x/kg/research-X129.md","data":["experiments/X129/RESULTS.md","experiments/X129/check.py","experiments/X129/check.json","x/kg/surveys/X129-reflection.json"],"say":"复核归并。5、11、13 与 5、7、13 的距离及逐导子特征强度清单全同，只有导子 8 的偶奇项交换。24 有序计数 2 和 0。比值原文只取正向归约。R41、R46 旧任务见 482 及 X127 的两份计数。"}]]
