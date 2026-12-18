@@ -2597,3 +2597,5 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [二手] [数值] [推过] [R46](../experiments/R46/RESULTS.md) 底层骨架；临界处的秩；乘积公式账本；指数级与对数级命题。[A] R46 · bus 474、475
 
 [数值] [R47](../experiments/R47/RESULTS.md) 两类覆盖长度约 z ln²z，离 z² 一个幂。[A] R47 · bus 477
+
+[数值] [推过] [R48](../experiments/R48/RESULTS.md) 覆盖的信息预算：π(L)·s ≈ ln M。[A] R48 · bus 478
