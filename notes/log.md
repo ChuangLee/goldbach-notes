@@ -2636,3 +2636,5 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [二手] [灵感] [R62](../experiments/R62/RESULTS.md) 否定定义的对象与正把手；把手对反射的相容性；胸腺筛。[A] R62 · bus 509、510
 
 [二手] [推过] [R63](../experiments/R63/RESULTS.md) 「顺序是第三种结构」证伪；截断价目表；哥猜在 GRH 尺度。[A] R63 · bus 511、512
+
+[推过] [归并](why-hard-synthesis.md) R46–R63「哥猜为什么难」收束；循环暂停。[A] bus 513
