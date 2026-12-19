@@ -2658,3 +2658,5 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 [B] X133 · bus 522、523 · [两行都淘汰同一个素数，为什么又要换一整套理由](../x/kg/research-X133.md) · [逐支推导与复现](../experiments/X133/RESULTS.md)
 
 [推过] [真素数](../experiments/X133/ARROWS.md)里相邻偶数的共用有向旧记录为零，共用旧和仅小量，绝大多数落选者仍相同。[预定的有限表](../experiments/X133/audit/ARROWS.md)每行两份分解却能让任意两目标会合。[固定奇合数表](../experiments/X133/GAS.md)可漏每倍增窗内有界多的任意指定和，其他大偶数与不直接含恒定禁配的全部固定仿射型组仍有预测主项，同时保留全部固定阶乘法矩的主项。[四异乘积、同一批相位两次读](../experiments/X133/audit/GAS.md)能识破全合数。让两表的重放极限同律，[逐行撤点的费用](../experiments/X133/PRICE.md)仍能从几乎全额到零比例。[生长材料](../experiments/X133/audit/PALM.md)和相位独立走到早晚两帧，几何跳步后三次相对位置的联合律能认回未知有限链。[数值] 21 个程序逐字节复现。[灵感] 直接把 Poisson 核套到 N−p 会重遇 R22。下一问保留什么是真实过程本身给出的。也把实轴弯成圆，追丢掉端点后什么还能定位。
+
+[数值] [R64](../experiments/R64/RESULTS.md) 哥猜表示数离散度 0.2–0.3；筛后对计数贴着 Dickman 函数。[A] R64 · bus 513、526、job 527

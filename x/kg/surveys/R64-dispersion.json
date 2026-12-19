@@ -1,0 +1,75 @@
+{
+ "id": "R64-dispersion",
+ "date": "2026-12-18",
+ "question": "哥猜表示数偏离 Hardy–Littlewood 值的方差是否为泊松；筛后对计数的方差随筛深怎样变",
+ "aliases": [
+  "dispersion index",
+  "variance of Goldbach representations",
+  "sub-Poisson",
+  "Dickman function",
+  "sifted pair count",
+  "Goldbach comet fluctuations",
+  "Montgomery-Soundararajan",
+  "Gorodetsky",
+  "离散度",
+  "方差",
+  "泊松"
+ ],
+ "queries": [
+  "variance of Goldbach representations Poisson",
+  "variance sifted integers Dickman"
+ ],
+ "targets": [
+  "rev:R0"
+ ],
+ "scope": "experiments/R64",
+ "next": "更大 N 定极限律；差的版本；推对计数的方差公式",
+ "reading_log": {
+  "read": [],
+  "reused": [],
+  "pending": [
+   "R64-gorodetsky"
+  ]
+ },
+ "facts": [
+  {
+   "id": "sub",
+   "relation": "lead",
+   "statement": "[数值] 哥猜表示数的方差是泊松值的 0.20–0.29（N≤2^24），残差高斯。",
+   "scope": "experiments/R64",
+   "locator": "experiments/R64/disp.json",
+   "sources": [
+    "il:6ce3ff"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "dickman",
+   "relation": "lead",
+   "statement": "[数值] 筛到 N^(1/s) 的对计数离散度在 10% 内贴着 Dickman ρ(s)，连续穿过 s=2。",
+   "scope": "experiments/R64",
+   "locator": "experiments/R64/rough.json",
+   "sources": [
+    "il:ca1ea0"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "prior",
+   "relation": "analogy",
+   "statement": "单点版本已有：短区间里筛后整数的方差由光滑数分布给出。",
+   "scope": "experiments/R64",
+   "locator": "arXiv:2111.00853 摘要",
+   "sources": [
+    "paper:R64-gorodetsky"
+   ],
+   "targets": [
+    "rev:R0"
+   ]
+  }
+ ]
+}
