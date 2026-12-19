@@ -1,0 +1,63 @@
+{
+ "id": "R64B-windows",
+ "date": "2026-12-19",
+ "question": "A 的窗口上移六级后，筛后对的方差还跟着 ρ 吗？只让一端经过整个周期会怎样？",
+ "scope": "job 527，k=N/2，2^(b−1)≤k<2^b。真素数用离散 HL，粗数用固定 z 和局部均值。平移对照固定 H。",
+ "targets": ["rev:R0"],
+ "aliases": ["Goldbach dispersion", "rough pairs", "Dickman distribution", "GD(2)", "singular series variance", "反射平移", "筛后对计数"],
+ "queries": ["variance Goldbach representations Hardy Littlewood Rios", "sifted integers rough pairs Dickman variance", "twin primes variance generalized Dickman decoupling"],
+ "next": "固定同一左半表，在同一 W 段重编两种均值，再看缩短 W 范围后哪些模数之间出现交叉项。",
+ "reading_log": {
+  "read": ["paper:R64B-rios","paper:R64B-code","paper:R64B-rough","paper:R64B-gd","paper:R64B-chen","paper:R64B-aryan","paper:R64B-pinsky","paper:R64B-sum","paper:R64B-padua","paper:R64B-mo","paper:R64B-squares","paper:R64B-gaps"],
+  "reused": ["paper:X133-aqe","paper:X127-prime9","paper:R64-gorodetsky","paper:X53-index-104","paper:X53-index-235","paper:X102-3ab4531a849c"],
+  "pending": []
+ },
+ "facts": [
+  {
+   "id":"prime","grade":"数值","relation":"local",
+   "statement":"原 HL 定义的 29 窗方差 0.324112746，高于 1b1456 的 0.320 上界。28 窗仍为 0.319199419。",
+   "sources":["bus:527","il:1b1456","fact:R64-dispersion.sub","paper:X127-prime9"],
+   "locator":"experiments/R64/disp-big.json primes.29.all.var",
+   "contrast":{"from":["paper:X133-aqe"],"via":"普通有序对 k 换成本轮 2k，H 是同一离散和。定理 1 在 (X/1000,X] 的两个模 6 类给平方和下界。","delta":"逐点除 2HL 后去均值的整窗方差不同。Zhou 等采用 Λ 权且给 GRH 上界。","test":"对同一批 N 同时报原方差、非中心平方差总和除 2ΣHL 及模 3 子类。"}
+  },
+  {
+   "id":"family","grade":"数值","relation":"local",
+   "statement":"23 窗五个 s 均在 ρ 的 10% 内，29 窗四个出界。s=4 高 54.07%。",
+   "locator":"experiments/R64/rough-big.json 29 与 experiments/R64/shift.json plateau",
+   "sources":["fact:R64-dispersion.dickman","fact:R64-dispersion.prior","paper:R64-gorodetsky","bus:527"],
+   "contrast":{"from":["paper:R64B-rough"],"via":"y 取 z。原文 (1.14) 处理单筛，归一化主项含积分尾 λ₁，(1.18) 才用 ρ。","delta":"固定 s 时 y=X^(1/s) 与 H 趋于无穷越出 (1.7)。还需处理同一反射和的两端。","test":"改半径为 128 与 8192。27 窗在 113 和 127 之间固定同一筛，改变 s 足以让两个 10% 带不交。"}
+  },
+  {
+   "id":"half","grade":"数值","relation":"local",
+   "statement":"29 整窗，半侧真素作预测均值，外置平方差比为 0.319087，逐项标准化方差为 0.324205。",
+   "sources":["bus:527","paper:R64B-code"],
+   "locator":"experiments/R64/disp-big.json primes.29.half_side",
+   "contrast":{"from":["paper:R64B-rios"],"via":"n=2k，r=(R+1_P(k))/2，按表 2 用 CX 作分母。","delta":"原文用短窗，理论式 (4) 另有两次 HL 启发。只复用实测定义。","test":"固定整窗，同时换真素均值和比值内外次序，检查是否改变有限窗结算。"}
+  },
+  {
+   "id":"shift","grade":"推过","relation":"local",
+   "statement":"右端均匀平移时内置方差是左侧实表对随机模数的同余类方差。双侧平移把差核中奇素的入选率改为 (2p−1)/(p(p−1))。",
+   "sources":["bus:527"],"locator":"experiments/R64/SHIFT.md 一端与两端平移",
+   "contrast":{"from":["paper:R64B-rios","paper:R64B-gd"],"via":"前者对真素数用差的奇异级数。后者对固定图案平均局部非零频率。","delta":"用完整周期 W 和可选的 U 直接平均，把条件密度留在分母。左侧真表只需自相关。","test":"Q=30、210 且 H=11、29、60，逐个 W、U 计数，与差核和随机模展开按有理数比。"}
+  },
+  {
+   "id":"tail","grade":"推过","relation":"implied",
+   "statement":"整周期双平移的极限是两份标准 Dickman 独立和的右尾，s=2 时为 0.45545648。",
+   "sources":["fact:R64B-windows.shift"],
+   "map":{"from":["paper:R64B-gd"],"via":"§9 定理 7、8 令 L=H、y=z，逐素率为 2/p+O(1/p²)。误差乘 log p 可和，拉氏变换与三段取极限原样适用。"},
+   "locator":"experiments/R64/SHIFT.md 同一份筛，极限取决于平移"
+  },
+  {
+   "id":"ordering","grade":"数值","relation":"local",
+   "statement":"四个 b 各五个 s 上，原表 D 小于右端平移值，右端平移值小于双平移值。小周期例子可逆序。",
+   "sources":["fact:R64B-windows.shift"],"locator":"experiments/R64/shift.json points 与 exact",
+   "contrast":{"from":["paper:R64B-gd"],"via":"把同一有限 z 和窗中部 H 放入独立素数乘积的分桶式。","delta":"真实窗沿 k 移动且换均值。全周期模型只决定最后一列。","test":"直接数 Q=30、H=60，固定左端给 7/225，双侧给零。"}
+  },
+  {
+   "id":"neighbors","relation":"rejected","grade":"灵感",
+   "statement":"固定图案、单侧间隙、光滑数比例、随机抽表示、例外集和一阶权平均分别保留作邻题。",
+   "sources":["paper:R64B-chen","paper:R64B-aryan","paper:R64B-pinsky","paper:R64B-sum","paper:R64B-padua","paper:R64B-mo","paper:R64B-squares","paper:R64B-gaps","paper:X53-index-104","paper:X53-index-235","paper:X102-3ab4531a849c"],
+   "locator":"x/kg/literature.jsonl R64B"
+  }
+ ]
+}
