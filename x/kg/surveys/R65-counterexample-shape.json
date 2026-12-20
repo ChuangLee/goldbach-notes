@@ -1,0 +1,124 @@
+{
+ "id": "R65-counterexample-shape",
+ "date": "2026-12-20",
+ "question": "哥猜若有反例或不可证，各自对应什么对象",
+ "aliases": [
+  "parity energy balance",
+  "twisted pair count",
+  "characters mod N",
+  "independence of Goldbach",
+  "open induction",
+  "Presburger with primes",
+  "无主谋的合谋",
+  "奇偶世界模型"
+ ],
+ "queries": [
+  "Goldbach independent Peano arithmetic",
+  "Shepherdson open induction primes",
+  "Presburger arithmetic prime predicate decidability"
+ ],
+ "targets": [
+  "rev:R0"
+ ],
+ "scope": "experiments/R65",
+ "next": "低高度傅里叶系数上的规整性从哪里来：对固定高度推离散度的公式，并与 R64 的平移模型对齐。",
+ "facts": [
+  {
+   "id": "energy",
+   "relation": "lead",
+   "statement": "[证过] N=2p 时 G(N)=(1/φ)Σ(−1)^k|ψ(N,χ_k)|²，反例等价于奇偶特征的能量平衡；GRH 下至少 N/log⁴N 个特征参与。",
+   "sources": [
+    "il:50aebf"
+   ],
+   "locator": "experiments/R65/RESULTS.md 甲·恒等式",
+   "scope": "experiments/R65",
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "family",
+   "relation": "local",
+   "statement": "[数值] 扭曲对计数 G_c 的离散度在高度≤7 时为 0.21–0.32，随高度对数上升至 0.55，置换对照 0.65–0.76；同一高度跨 80 倍 N 读数相近。",
+   "sources": [
+    "il:554b4b"
+   ],
+   "locator": "experiments/R65/twist.json",
+   "scope": "experiments/R65",
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "adversary",
+   "relation": "lead",
+   "statement": "[推过] PA 证不了哥猜等价于无标记奇偶世界可做成 PA 的模型；覆盖、分解、互反障碍三种反例引擎对 p+q 都不适用。",
+   "sources": [
+    "il:291c32",
+    "paper:R65-bfh"
+   ],
+   "locator": "experiments/R65/RESULTS.md 乙丙·推过",
+   "scope": "experiments/R65",
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "ladder",
+   "relation": "boundary",
+   "statement": "[二手] 开归纳对无穷处的哥猜两边不定；IΔ0 连素数无界未定；无序 (Z,+,Pr) 在 Dickson 下可判定，带序 (N,+,P) 不可判定，完整哥猜恰需序。",
+   "sources": [
+    "il:ae67b0",
+    "paper:R65-berarducci-otero",
+    "paper:R65-denbesten",
+    "paper:R65-daquino",
+    "paper:R65-kaplan-shelah",
+    "paper:R65-bjw",
+    "paper:R65-nieuwveld"
+   ],
+   "locator": "experiments/R65/logic.jsonl",
+   "scope": "experiments/R65",
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "natural",
+   "relation": "boundary",
+   "statement": "[二手] 已知自然独立句靠强度（等价于一致性或 1-一致性）或靠编码计算；未找到两者皆非的自然 Π1 例子。",
+   "sources": [
+    "paper:R65-cheng",
+    "paper:R65-golshani",
+    "paper:R65-montalban-walsh",
+    "paper:R65-avigad"
+   ],
+   "locator": "experiments/R65/logic.jsonl",
+   "scope": "experiments/R65",
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "machines",
+   "relation": "rejected",
+   "statement": "[二手] 哥猜图灵机 19 态、ZF 独立界 155 态、程序长度 756 比特只量陈述的大小，不给结构。",
+   "sources": [
+    "paper:R65-goldbach-tm",
+    "paper:R65-bb-zf",
+    "paper:R65-calude",
+    "paper:R65-knuth",
+    "paper:R65-adamowicz"
+   ],
+   "locator": "experiments/R65/logic.jsonl",
+   "scope": "experiments/R65",
+   "targets": [
+    "rev:R0"
+   ]
+  }
+ ],
+ "reading_log": {
+  "read": [],
+  "reused": [],
+  "pending": []
+ }
+}
