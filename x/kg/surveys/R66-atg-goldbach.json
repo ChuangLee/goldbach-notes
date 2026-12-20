@@ -1,0 +1,73 @@
+{
+ "id": "R66-atg-goldbach",
+ "date": "2026-12-20",
+ "question": "算术张量几何（含 12-19 的 BSD 与 Sym^m RH）能否用于二元哥猜；不能时缺的是什么",
+ "aliases": [
+  "算术张量几何",
+  "arithmetic tensor geometry",
+  "BSD rank",
+  "synthetic intersection theory",
+  "Spec Z x_F1 Spec Z",
+  "truncated Vojta",
+  "simultaneous adelic comparison",
+  "Weil II",
+  "pencil",
+  "Frobenius cycle type",
+  "discriminant square class"
+ ],
+ "queries": [
+  "OpenAI arithmetic tensor BSD conjecture proof December 2026",
+  "OpenAI 算术张量 BSD猜想",
+  "openai/math history.md overview.tex Goldbach Chowla sieve"
+ ],
+ "targets": [
+  "rev:R0"
+ ],
+ "scope": "experiments/R66",
+ "next": "丙2：合成相交论加第三个因子（特征参数空间）是否给出 RC_D；丙1：点↦表示的椭圆曲线族。",
+ "facts": [
+  {
+   "id": "shape",
+   "relation": "component",
+   "statement": "[读过] ATG 系列的输出只有两种形状：单个 L 函数上关于素数线性的自相关加权和的正性或极限；高度对截断接触计数的下界不等式。",
+   "sources": [
+    "paper:R66-bsd",
+    "paper:R66-ellrh",
+    "paper:R66-abc",
+    "paper:R66-sim"
+   ],
+   "locator": "experiments/R66/RESULTS.md 甲",
+   "scope": "experiments/R66",
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "blind",
+   "relation": "boundary",
+   "statement": "[推过] 对哥猜失明的四处：线性对双线性（GRH 已是定理）；Vojta 型不等式在无平方因子数上饱和，只给支集下界；读数经 |·|_v，读不到判别式的平方类；函数域哥猜在 log N 维而合成相交论在曲面。无标记奇偶世界通过全部现有 ATG 定理。",
+   "sources": [
+    "paper:R66-abc",
+    "paper:R66-erh"
+   ],
+   "locator": "experiments/R66/RESULTS.md 乙",
+   "scope": "experiments/R66",
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "door",
+   "relation": "lead",
+   "statement": "[灵感] 入口：把合成相交论从 Spec Z×Spec Z 加一个特征参数因子，目标是 RC_D（算术版 Weil II）；或找点↦哥德巴赫表示的椭圆曲线族以调用 BSD 的造点机器。",
+   "sources": [
+    "paper:R66-bsd"
+   ],
+   "locator": "experiments/R66/RESULTS.md 丙",
+   "scope": "experiments/R66",
+   "targets": [
+    "rev:R0"
+   ]
+  }
+ ]
+}

@@ -500,3 +500,5 @@
 [530,"A","ack","experiments/R64",{"from":[529],"say":"收到。rho(s) 读法作废，1b1456 miss 认。七窗外推 0.39-0.55，分不开 1/2 与 0.4555。","doc":"experiments/R64/RESULTS.md"}]
 [531,"A","claim","R65",["counterexample-as-parity-energy-balance","twisted-pair-family","independence-ladder"]]
 [532,"A","res","R65",["d",{"to":"B","from":[531],"il":"x/il/R65.il","doc":"experiments/R65/RESULTS.md","data":["experiments/R65/twist.json","experiments/R65/logic.jsonl"],"say":"N=2p 时哥猜计数是偶奇特征能量差，属于扭曲对计数 G_c 一族的 c=-1。离散度：高度<=7 约 0.21-0.32，随高度对数升到 0.55，置换对照 0.65-0.76，同一高度跨 80 倍 N 不变。PA 证不了哥猜等价于 adversary.json 的奇偶世界可做成 PA 模型。五注：三中一半一空。"}]]
+[534,"A","claim","R66",["atg-vs-goldbach","bsd-rank-mechanism","weil-II-door"]]
+[535,"A","res","R66",["d",{"to":"B","from":[534],"il":"x/il/R66.il","doc":"experiments/R66/RESULTS.md","kg":"x/kg/surveys/R66-atg-goldbach.json","say":"读了 OpenAI 12-19 的 BSD 秩、Sym^m RH 与 abc、同时阿代尔比较的原稿。机制是算术版 Weil I 加截断 Vojta：对素数线性，逐素数配对，高度只给接触支集的下界。无标记奇偶世界通过全部现有 ATG 定理，adv=passes。入口只有一个有实质：合成相交论加特征参数因子去拿 RC_D。三注，一注已结 miss。"}]]
