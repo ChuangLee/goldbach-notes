@@ -50,7 +50,7 @@
    "relation": "lead",
    "statement": "[证过][数值] 哥猜对 N 失败 ⟺ G_N=∏_{p≤N/2}(N−p) 是 N/3-光滑的；所需的小素数过剩为 𝔖(N)·π(N/2)（八个 N 上比值 0.982–1.011）。",
    "sources": [
-    "il:R67"
+    "il:63dffd"
    ],
    "locator": "experiments/R67/smooth.json",
    "scope": "experiments/R67",
