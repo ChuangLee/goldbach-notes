@@ -2669,3 +2669,4 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 - R66：bus 534/535，算术张量几何对哥猜：线性对双线性、截断计数饱和、平方类失明；入口为算术版 Weil II，experiments/R66/RESULTS.md
 - R67：bus 536/537，ATG 引擎=算术版 Stepanov；哥猜⟺G_N 非 N/3-光滑，过剩=𝔖(N)π(N/2)；缺模数族一致的上界，experiments/R67/RESULTS.md
 - R68：bus 538/539，素数的第三种身份（指标=位）：Pascal 行 gcd=e^Λ、加法余积多项式 P_N(t,s)、耦合矩阵，experiments/R68/RESULTS.md
+- R69：bus 540/541，对角算术张量骨架：对角环 D_a、折叠标签矩阵 r(N)=π−rank(B_N)、三层待证，experiments/R69/RESULTS.md

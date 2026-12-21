@@ -1,0 +1,59 @@
+{
+ "defect_zero_iff_prime_fail": [],
+ "composite_defect": {
+  "15": {
+   "support": 6,
+   "nonzero_positions_gcd": 1
+  },
+  "21": {
+   "support": 6,
+   "nonzero_positions_gcd": 1
+  },
+  "35": {
+   "support": 8,
+   "nonzero_positions_gcd": 1
+  },
+  "77": {
+   "support": 14,
+   "nonzero_positions_gcd": 1
+  },
+  "91": {
+   "support": 18,
+   "nonzero_positions_gcd": 1
+  },
+  "143": {
+   "support": 14,
+   "nonzero_positions_gcd": 1
+  }
+ },
+ "fold": [
+  {
+   "N": 1000,
+   "primes": 167,
+   "rank_B": 139,
+   "collisions": 28,
+   "r_unordered": 28
+  },
+  {
+   "N": 10000,
+   "primes": 1228,
+   "rank_B": 1101,
+   "collisions": 127,
+   "r_unordered": 127
+  },
+  {
+   "N": 100000,
+   "primes": 9591,
+   "rank_B": 8781,
+   "collisions": 810,
+   "r_unordered": 810
+  },
+  {
+   "N": 199998,
+   "primes": 17982,
+   "rank_B": 15838,
+   "collisions": 2144,
+   "r_unordered": 2144
+  }
+ ]
+}
