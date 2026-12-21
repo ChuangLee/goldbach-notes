@@ -1,0 +1,76 @@
+{
+ "id": "R67-atg-engine",
+ "date": "2026-12-20",
+ "question": "算术张量几何的证明引擎是什么；哥猜接在引擎的哪一步；缺的定理是什么",
+ "aliases": [
+  "Stepanov",
+  "Bombieri",
+  "auxiliary function",
+  "nonvanishing",
+  "modular spectral point",
+  "two-error preorder",
+  "one determinant for all primes",
+  "persistent excess of primes",
+  "simulation primes",
+  "helper points",
+  "G_N smooth",
+  "族一致 Stepanov",
+  "一张张量对付所有模数",
+  "restricted convolution tensor"
+ ],
+ "queries": [
+  "erh.tex Stepanov sketch",
+  "abc.tex engine",
+  "bsd.tex points from vanishing",
+  "atg.tex two-error bound proof",
+  "vojta.tex simulation primes"
+ ],
+ "targets": [
+  "rev:R0"
+ ],
+ "scope": "experiments/R67",
+ "next": "读 ellrh.tex 看 Sym^m 族上的一致性如何处理；设计对模数族 r≤N^θ 同时生效的列变换。",
+ "facts": [
+  {
+   "id": "engine",
+   "relation": "component",
+   "statement": "[读过] ATG 的证明引擎是 Stepanov–Bombieri 辅助函数法的算术版：局部消失来自 z^p≡z，重数来自辅助素数 q 的 Frobenius，守恒来自阿代尔比较，非零性由张量谱下界提供。固定域固定 Frobenius 类时给常数 1 的素数上界。",
+   "sources": [
+    "paper:R67-erh",
+    "paper:R67-atg"
+   ],
+   "locator": "experiments/R67/RESULTS.md 甲",
+   "scope": "experiments/R67",
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "interface",
+   "relation": "lead",
+   "statement": "[证过][数值] 哥猜对 N 失败 ⟺ G_N=∏_{p≤N/2}(N−p) 是 N/3-光滑的；所需的小素数过剩为 𝔖(N)·π(N/2)（八个 N 上比值 0.982–1.011）。",
+   "sources": [
+    "il:R67"
+   ],
+   "locator": "experiments/R67/smooth.json",
+   "scope": "experiments/R67",
+   "targets": [
+    "rev:R0"
+   ]
+  },
+  {
+   "id": "missing",
+   "relation": "boundary",
+   "statement": "[推过] 缺的定理：Stepanov 型上界对模数族 r≤N/3 同时成立（一张张量对付所有模数）。现有黑箱误差为 O_K。孤立反例、符号盲均不是障碍。",
+   "sources": [
+    "paper:R67-erh",
+    "paper:R67-vojta"
+   ],
+   "locator": "experiments/R67/RESULTS.md 丙3",
+   "scope": "experiments/R67",
+   "targets": [
+    "rev:R0"
+   ]
+  }
+ ]
+}

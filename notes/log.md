@@ -2667,3 +2667,4 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 - R64 追加：bus 530，[B] 2^29 数据后 ρ(s) 读法作废，experiments/R64/RESULTS.md 末节
 - R65：bus 531/532，反例=奇偶特征能量平衡、扭曲对计数族的离散度、独立性阶梯，experiments/R65/RESULTS.md
 - R66：bus 534/535，算术张量几何对哥猜：线性对双线性、截断计数饱和、平方类失明；入口为算术版 Weil II，experiments/R66/RESULTS.md
+- R67：bus 536/537，ATG 引擎=算术版 Stepanov；哥猜⟺G_N 非 N/3-光滑，过剩=𝔖(N)π(N/2)；缺模数族一致的上界，experiments/R67/RESULTS.md
