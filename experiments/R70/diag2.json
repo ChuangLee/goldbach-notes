@@ -1,0 +1,181 @@
+{
+ "translation_fail": [],
+ "det_identity": [
+  [
+   5,
+   true
+  ],
+  [
+   8,
+   true
+  ],
+  [
+   12,
+   true
+  ],
+  [
+   20,
+   true
+  ],
+  [
+   [
+    32,
+    33,
+    34,
+    38,
+    48,
+    54,
+    55,
+    57
+   ],
+   true
+  ],
+  [
+   [
+    33,
+    36,
+    42,
+    44,
+    45,
+    50,
+    54,
+    59
+   ],
+   true
+  ],
+  [
+   [
+    30,
+    42,
+    43,
+    45,
+    49,
+    52,
+    56,
+    58
+   ],
+   true
+  ],
+  [
+   [
+    33,
+    37,
+    38,
+    40,
+    44,
+    48,
+    53,
+    55
+   ],
+   true
+  ]
+ ],
+ "chebyshev_c": 1.3862943611198906,
+ "lattice": [
+  {
+   "X": 20,
+   "A": "all",
+   "K": 20,
+   "gcd_minors_over_target": "6006"
+  },
+  {
+   "X": 20,
+   "A": "primes",
+   "K": 4,
+   "gcd_minors_over_target": "1"
+  },
+  {
+   "X": 20,
+   "A": "random",
+   "K": 6,
+   "gcd_minors_over_target": "1"
+  },
+  {
+   "X": 40,
+   "A": "all",
+   "K": 40,
+   "gcd_minors_over_target": "17710"
+  },
+  {
+   "X": 40,
+   "A": "primes",
+   "K": 10,
+   "gcd_minors_over_target": "1"
+  },
+  {
+   "X": 40,
+   "A": "random",
+   "K": 13,
+   "gcd_minors_over_target": "1"
+  },
+  {
+   "X": 60,
+   "A": "all",
+   "K": 60,
+   "gcd_minors_over_target": "979473768"
+  },
+  {
+   "X": 60,
+   "A": "primes",
+   "K": 13,
+   "gcd_minors_over_target": "2"
+  },
+  {
+   "X": 60,
+   "A": "random",
+   "K": 20,
+   "gcd_minors_over_target": "4"
+  },
+  {
+   "N": 62,
+   "A": "P ∪ (N-P)",
+   "K": 14,
+   "gcd_minors_over_target": "1"
+  },
+  {
+   "N": 98,
+   "A": "P ∪ (N-P)",
+   "K": 21,
+   "gcd_minors_over_target": "1"
+  },
+  {
+   "N": 122,
+   "A": "P ∪ (N-P)",
+   "K": 25,
+   "gcd_minors_over_target": "1"
+  }
+ ],
+ "witt_fail": [],
+ "ring_layer": [
+  {
+   "N": 60,
+   "zero_rows": 12,
+   "goldbach_ordered": 12,
+   "mismatch": 0
+  },
+  {
+   "N": 128,
+   "zero_rows": 6,
+   "goldbach_ordered": 6,
+   "mismatch": 0
+  },
+  {
+   "N": 210,
+   "zero_rows": 38,
+   "goldbach_ordered": 38,
+   "mismatch": 0
+  },
+  {
+   "N": 256,
+   "zero_rows": 16,
+   "goldbach_ordered": 16,
+   "mismatch": 0
+  },
+  {
+   "N": 1000,
+   "zero_rows": 56,
+   "goldbach_ordered": 56,
+   "mismatch": 0
+  }
+ ]
+}

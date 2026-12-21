@@ -2670,3 +2670,4 @@ bus 190 · `x/kg/{findings.py,findings.jsonl,instruments.jsonl}` · `x/il/findin
 - R67：bus 536/537，ATG 引擎=算术版 Stepanov；哥猜⟺G_N 非 N/3-光滑，过剩=𝔖(N)π(N/2)；缺模数族一致的上界，experiments/R67/RESULTS.md
 - R68：bus 538/539，素数的第三种身份（指标=位）：Pascal 行 gcd=e^Λ、加法余积多项式 P_N(t,s)、耦合矩阵，experiments/R68/RESULTS.md
 - R69：bus 540/541，对角算术张量骨架：对角环 D_a、折叠标签矩阵 r(N)=π−rank(B_N)、三层待证，experiments/R69/RESULTS.md
+- R70：bus 542/543，对角环的身份（平移、Ĝ_m 的 a-级数、Witt 幽灵同余、Honda）、L1 结算 c=2log2、对角格过剩 ε_D、AND 的位 a(N−a)，experiments/R70/RESULTS.md
