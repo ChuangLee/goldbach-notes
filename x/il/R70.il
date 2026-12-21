@@ -5,3 +5,4 @@
 ?35 excess-law : 哥猜行集的 D*(A_N)/K 在 N≤1000 的 20 个偶数上全部落在 [2,4] | why:N≤240 七个值为 2.2–3.5，2 进尾巴随 N 缓慢变长 | settle:excess.gp 加 parisizemax 跑到 N=1000 的读数 | src:experiments/R70/excess.txt | by:A
 ?20 pair-rank : 对的对角张量 𝒫₂ 的行族 {I_a·I_{N−a}} 的对角格 covol 含一项随 r(N) 单调的秩亏 | why:折叠秩 K=π−r(N) 已进入单行版本的行数，乘积位把两条腿绑在同一读数里 | settle:下一轮算 N≤300 的 𝒫₂ Smith 形并对 r(N) 回归 | src:experiments/R70/RESULTS.md | by:A
 ?2 diag-goldbach-2 : 对角线在本工程内给出通过验收的哥猜证明 | why:三个读数都是恒等改写，D* 之后账本失明，无一条不等式；唯一有机制的入口是二次族的退化 | settle:pair-rank 结算后重估 | src:experiments/R70/RESULTS.md | by:A
++ diag-novelty : [读过] 查新：对角环的四种身份为经典重述；fold-rank 被 goldbach-atg（12-17）先占；乘积位判据属 Dilcher–Stolarsky、Shevelev 一类；对角格过剩未检到前例 | src:x/kg/literature.jsonl | by:A
